@@ -2,12 +2,19 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#171210">
-<meta name="description" content="gavel-echo：逆转裁判风格法庭剧引擎 Demo《停摆的第十二响》">
+<meta name="description" content="gavel-echo：逆转裁判风格法庭剧引擎 Demo《停摆的第十二响》，支持触屏手势与离线游玩">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="回声法庭">
 <title>回声法庭 · 第一章 Demo</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/presentation.css">
 </head>
 <body>
 <div id="app">
@@ -26,12 +33,15 @@
       <div id="hud-health" aria-label="惩罚值"></div>
       <div id="hud-actions">
         <button type="button" id="btn-record" class="hud-btn" title="法庭记录 (E)">记录</button>
-        <button type="button" id="btn-save" class="hud-btn" title="快速存档">存档</button>
+        <button type="button" id="btn-save" class="hud-btn" title="存档 / 读档">存档</button>
         <button type="button" id="btn-menu" class="hud-btn" title="菜单">菜单</button>
       </div>
     </header>
 
     <div id="scene-chip" aria-hidden="true"></div>
+    <div id="gesture-hint" aria-hidden="true">
+      <span><b>←</b> 左滑追问</span><span class="sep">·</span><span>右滑出示 <b>→</b></span><span class="sep">·</span><span>上滑记录</span>
+    </div>
 
     <div id="dialogue" class="panel hidden" role="log" aria-live="polite">
       <div id="speaker"><span id="speaker-name"></span></div>
@@ -84,6 +94,8 @@
 
     <div id="modal" class="layer hidden" role="dialog" aria-modal="true"></div>
     <div id="toasts" aria-live="polite"></div>
+    <div id="offline-badge" aria-hidden="true">离线模式 · 已缓存</div>
+    <div id="pwa-banner" class="hidden" role="status"></div>
     <div id="fx" aria-hidden="true"></div>
     <div id="flash" aria-hidden="true"></div>
     <div id="stamp" class="hidden" aria-hidden="true"></div>
@@ -99,15 +111,16 @@
         <div class="title-actions">
           <button type="button" id="btn-new" class="primary-btn">开始新游戏</button>
           <button type="button" id="btn-continue" class="ghost-btn" disabled>继续游戏</button>
+          <button type="button" id="btn-load" class="ghost-btn" disabled>读取存档</button>
           <button type="button" id="btn-help" class="ghost-btn">操作说明</button>
           <button type="button" id="btn-archive" class="ghost-btn">逆转档案</button>
         </div>
         <div class="title-meta">
-          <span>键盘 + 触屏</span><span>纯静态 · 无构建链</span><span>约 15 分钟</span>
+          <span>键盘 + 触屏手势</span><span>纯静态 · 可离线</span><span>约 15 分钟</span>
         </div>
         <div class="title-save" id="title-save"></div>
       </div>
-      <div class="title-foot">gavel-echo · W-01 引擎 Demo · 所有素材由 SVG 代码生成</div>
+      <div class="title-foot">gavel-echo · W-01b UI · 所有素材由 SVG 代码生成</div>
     </section>
 
     <section id="ending-screen" class="hidden">
@@ -138,10 +151,12 @@
 <script src="js/art.js"></script>
 <script src="js/audio.js"></script>
 <script src="js/save.js"></script>
+<script src="js/presentation.js"></script>
 <script src="js/mechanism.js"></script>
 <script src="js/story.js"></script>
 <script src="js/ui.js"></script>
 <script src="js/game.js"></script>
 <script src="js/main.js"></script>
+<script src="js/pwa.js"></script>
 </body>
 </html>

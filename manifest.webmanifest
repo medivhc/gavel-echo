@@ -1,0 +1,47 @@
+{
+  "name": "回声法庭 · gavel-echo",
+  "short_name": "回声法庭",
+  "description": "逆转裁判风格法庭剧：调查、证言询问、出示证物、异议演出，支持触屏手势与离线游玩。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "fullscreen", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#070605",
+  "theme_color": "#171210",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "开始 Demo · 停摆的第十二响",
+      "short_name": "Demo",
+      "url": "./index.html?story=stories/demo/story.yaml"
+    },
+    {
+      "name": "机制试炼场",
+      "short_name": "机制",
+      "url": "./index.html?story=stories/mechanisms/story.yaml"
+    }
+  ]
+}

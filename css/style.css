@@ -810,7 +810,7 @@ button {
 #toasts {
   position: absolute;
   z-index: 45;
-  top: calc(64px + env(safe-area-inset-top));
+  top: calc(132px + env(safe-area-inset-top));
   left: 50%;
   transform: translateX(-50%);
   display: flex;
@@ -853,6 +853,7 @@ button {
 }
 #flash.go { animation: flash-hit 0.5s ease-out; }
 #flash.red { background: #ff4d3f; }
+#flash.gold { background: #ffd98a; }
 @keyframes flash-hit {
   0% { opacity: 0; }
   8% { opacity: 0.85; }

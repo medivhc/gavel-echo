@@ -7,6 +7,9 @@
     const sound = new G.Sound();
     const settings = G.Save.settings();
     sound.enabled = settings.sound !== false;
+    sound.setVolume(settings.sfxVolume == null ? 0.7 : settings.sfxVolume);
+    const music = new G.Music(sound, settings);
+    global.Gavel.music = music;
 
     const storyUrl = new URLSearchParams(location.search).get("story") || "stories/demo/story.yaml";
 
@@ -39,7 +42,7 @@
     ui.showTitle(usable);
     ui.loaded();
 
-    global.Gavel.app = { game, ui, sound, story };
+    global.Gavel.app = { game, ui, sound, music, story };
     console.log(
       "%c gavel-echo %c " + story.meta.title + " · " + (story.meta.subtitle || "") + " ",
       "background:#d8b45a;color:#1a140c;font-weight:bold",

@@ -30,7 +30,7 @@ python3 -m http.server 8765
 | 空格 / Enter / 点击画面 | 推进对话（打字中先显示全文） |
 | ← / → | 证言上一句 / 下一句 |
 | P / E | 威慑 / 出示证物 |
-| R / L / S | 法庭记录 / 对话记录 / 存档读档 |
+| R / L / S / M | 法庭记录 / 对话记录 / 存档读档 / 静音 |
 | 1–9 | 选项、调查点 |
 | HUD | 法庭记录、存档、菜单 |
 
@@ -43,7 +43,8 @@ python3 -m http.server 8765
 index.html               入口 + PWA 元信息
 css/style.css            引擎主题与响应式
 css/presentation.css     W-01b 演出 / 血槽 / 记录 / 存档 / 手势 / PWA
-js/                      引擎（状态机 / UI / SVG / 音效 / 存档）
+js/                      引擎（状态机 / UI / SVG / 音效 / BGM / 存档）
+js/music.js              W-01b 程序化 BGM（9 首循环曲，零音频文件）
 js/presentation.js       W-01b 大字演出、血槽、手势、横竖屏
 js/pwa.js                Service Worker 注册、安装与离线横幅
 manifest.webmanifest     PWA 清单
@@ -56,6 +57,7 @@ docs/mechanisms.md       机制层写法与 ACCEPTANCE 对照
 docs/schema.md           作者指南
 docs/engine.md           引擎架构、存档、发布
 docs/ui.md               UI/演出/移动端层说明与接口缺口
+docs/audio.md            程序化 BGM / SFX 曲目、触发点与音量 API
 docs/demo-walkthrough.md 验收路径（含剧透）
 tools/validate-story.mjs 剧本校验器（旧版）
 tools/make-icons.py      纯标准库生成 PWA 图标

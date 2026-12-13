@@ -1,8 +1,8 @@
 # UI / 演出 / 移动端层 · W-01b
 
 > 依赖 W-01 引擎的 schema 与状态机，**不改变**场景/证言/惩罚判定。
-> 入口仍是 `index.html`；新增 `js/presentation.js`、`js/pwa.js`、`css/presentation.css`、
-> `manifest.webmanifest`、`sw.js`、`icons/`、`tools/make-icons.py`。
+> 入口仍是 `index.html`；新增 `js/presentation.js`、`js/music.js`、`js/pwa.js`、
+> `css/presentation.css`、`manifest.webmanifest`、`sw.js`、`icons/`、`tools/make-icons.py`。
 
 ## 1. 分层与加载顺序
 
@@ -10,7 +10,8 @@
 index.html
   vendor/js-yaml.min.js
   js/art.js            W-01  SVG 素材
-  js/audio.js          W-01  WebAudio
+  js/audio.js          W-01  WebAudio SFX（31 项）
+  js/music.js          W-01b 程序化 BGM（9 曲，场景交叉淡入淡出）
   js/save.js           W-01b 存档（兼容旧 API + 多槽位）
   js/presentation.js   W-01b 演出原语（大字/血槽/入册/手势/横竖屏）
   js/mechanism.js      W-01  机制判定
@@ -36,8 +37,12 @@ index.html
 | 新证物入册 | 卡片从下方弹入，`NEW EVIDENCE / NEW PROFILE`；进入记录/证言/弹窗时自动收起，避免遮挡 |
 | 逆转盖章 | 保留 W-01 的红色印章；新增金色闪光（心灵枷锁解锁） |
 | 3D 证物 | 记录详情可用鼠标/手指拖动旋转（rotateX/Y），也可切换自动旋转 |
+| BGM | 场景 `music` 字段驱动，9 首程序化循环曲交叉淡入淡出 |
+| SFX | 异议/敲锤/证言切换/指认/扣血/枷锁/看穿/存档/判决等 31 项，全部实时合成 |
 
-大字演出时长约 1.25s，动画结束自动移除；音频仅在已有 WebAudio 音效上叠加。
+大字演出时长约 1.25s，动画结束自动移除。音频分两层：`js/audio.js` 的 SFX 与
+`js/music.js` 的程序化 BGM；场景 `music` 字段驱动切曲，演出事件驱动音效。
+曲目、触发点与音量 API 见 [audio.md](audio.md)。
 
 ## 3. 法庭记录（B12）
 
@@ -55,7 +60,7 @@ index.html
 | `auto` | 自动存档（引擎每个步骤写入） |
 | `manual` | 快速存档（兼容 W-01；菜单「快速存档」/返回标题时写入） |
 | `slot1`–`slot3` | 手动槽位 |
-| `settings` | 音效、文字速度 |
+| `settings` | 音效/BGM 开关、BGM/音效音量、全部静音、文字速度 |
 
 界面（标题「读取存档」/ HUD「存档」/ 菜单 / `S`）：
 
@@ -77,7 +82,7 @@ index.html
 | **下滑** | 对话记录 |
 | 底部 2×2 按钮 | 上一句 / 威慑 / 出示 / 下一句 |
 | `←` `→` / `P` / `E` | 切换证言 / 威慑 / 出示 |
-| `R` / `L` / `S` | 记录 / 对话记录 / 存档 |
+| `R` / `L` / `S` / `M` | 记录 / 对话记录 / 存档 / 静音 |
 | `Esc` | 关闭弹窗 |
 
 手势阈值 38px（随屏幕短边缩放），触摸区域使用 `touch-action` 隔离滚动；首次进入证言在触屏设备显示一次手势提示（之后靠证言框内文案）。
@@ -109,6 +114,7 @@ python3 tests/e2e_release.py     # W-01b：打包→静态服务→首屏启动�
 - 校验 manifest/图标/Service Worker/缓存；
 - 打字机截断与跳过、血槽段数/低血量、异议演出 DOM；
 - 写入/读取槽位、记录 NEW 角标与 3D 详情；
+- BGM 曲目 ≥ 7、SFX ≥ 12、场景 `music` 自动切曲、音量/静音 API；
 - 真实 `Input.dispatchTouchEvent` 左滑追问 / 右滑出示；
 - 844×390 横屏状态与无横向溢出。
 

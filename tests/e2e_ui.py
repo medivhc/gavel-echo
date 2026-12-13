@@ -205,6 +205,17 @@ def main():
         time.sleep(0.7)
         check("进入游戏 HUD", ev("!document.getElementById('hud').classList.contains('hidden')") is True)
         check("游戏内不显示安装横幅", ev("document.getElementById('pwa-banner').classList.contains('hidden')") is True)
+        check("BGM 曲目 ≥ 7", ev("Object.keys(Gavel.MUSIC_TRACKS || {}).length >= 7"))
+        check("SFX 数量 ≥ 12", ev("(Gavel.Sound.SFX_NAMES || []).length >= 12"), ev("(Gavel.Sound.SFX_NAMES || []).length"))
+        time.sleep(0.4)
+        check("场景 music 自动切 BGM", ev("Gavel.app.ui.music.currentId") == "court_open", ev("Gavel.app.ui.music.currentId"))
+        ev("Gavel.app.ui.setSceneMusic('trial_tension')")
+        time.sleep(0.3)
+        check("切换场景切 BGM", ev("Gavel.app.ui.music.currentId") == "trial_tension", ev("Gavel.app.ui.music.currentId"))
+        ev("Gavel.app.ui.setSceneMusic('court_open')")
+        ev("Gavel.app.ui.music.setVolume(0.2); Gavel.app.ui.music.setMuted(true)")
+        check("BGM 音量/静音 API", ev("Gavel.app.ui.music.volume") == 0.2 and ev("Gavel.app.ui.music.muted") is True)
+        ev("Gavel.app.ui.music.setMuted(false); Gavel.app.ui.music.setVolume(0.5)")
         for _ in range(12):
             ev("if (Gavel.app.ui.mode==='advance') Gavel.app.ui.onAdvance();")
             time.sleep(0.08)
@@ -264,6 +275,7 @@ def main():
             time.sleep(0.09)
         if not check("进入证言询问", cross):
             return 1
+        check("切场景跟随 music 字段", ev("Gavel.app.ui.music.currentId") == "trial_tension", ev("Gavel.app.ui.music.currentId"))
         ev("Gavel.app.game.health=3; Gavel.app.ui.setHealth(3,5); Gavel.app.ui.consult('钟楼三年前就停了。先想想十二响从哪里来。')")
         time.sleep(0.35)
         consult = json.loads(ev("JSON.stringify({open:!document.getElementById('modal').classList.contains('hidden'),"

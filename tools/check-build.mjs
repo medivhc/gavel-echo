@@ -40,7 +40,7 @@ function note(rel) {
 const REQUIRED = [
   "index.html", "favicon.svg", "manifest.webmanifest", "sw.js",
   "css/style.css", "css/presentation.css",
-  "js/art.js", "js/audio.js", "js/save.js", "js/presentation.js",
+  "js/art.js", "js/audio.js", "js/music.js", "js/save.js", "js/presentation.js",
   "js/mechanism.js", "js/story.js", "js/ui.js", "js/game.js", "js/main.js", "js/pwa.js",
   "vendor/js-yaml.min.js", "vendor/js-yaml.LICENSE",
   "stories/schema.yaml", "stories/demo/story.yaml", "stories/mechanisms/story.yaml",

@@ -11,6 +11,18 @@
       this.game = game;
       this.sound = sound;
       this.settings = global.Gavel.Save.settings();
+      if (typeof this.settings.musicVolume !== "number") this.settings.musicVolume = 0.55;
+      if (typeof this.settings.sfxVolume !== "number") this.settings.sfxVolume = 0.7;
+      this.settings.sound = this.settings.sound !== false;
+      this.settings.music = this.settings.music !== false;
+      this.music = global.Gavel.music || new global.Gavel.Music(this.sound, this.settings);
+      this.music.setVolume(this.settings.musicVolume);
+      this.music.setMuted(!this.settings.music || this.settings.muted === true);
+      this.sound.setVolume(this.settings.sfxVolume);
+      this.sound.enabled = this.settings.sound;
+      this.sound.setMuted(this.settings.muted === true);
+      global.Gavel.music = this.music;
+      this.sceneMusic = null;
       this.mode = "idle";
       this.prevMode = "idle";
       this.typing = null;
@@ -257,6 +269,16 @@
       }
       if (this.mode === "modal" || this.mode === "idle") return;
 
+      if (key === "m" || key === "M") {
+        e.preventDefault();
+        const muted = !this.settings.muted;
+        this.settings.muted = muted;
+        this.sound.setMuted(muted);
+        if (this.music) this.music.setMuted(muted || this.settings.music === false);
+        global.Gavel.Save.saveSettings(this.settings);
+        this.toast(muted ? "已静音" : "声音已开启");
+        return;
+      }
       if (key === "l" || key === "L") {
         e.preventDefault();
         this.showLog();
@@ -313,7 +335,7 @@
 
     clickCross(act) {
       if (!this.pendingCross) return;
-      this.sound.play("select");
+      this.sound.play(act === "prev" || act === "next" ? "testimony" : act === "present" ? "present" : "press");
       const resolve = this.pendingCross;
       this.pendingCross = null;
       resolve({ type: act });
@@ -345,6 +367,26 @@
 
     setScene(title) {
       this.el.hudScene.textContent = title || "";
+      const scene = this.game && this.game.sceneMap ? this.game.sceneMap[this.game.sceneId] : null;
+      this.setSceneMusic(scene && scene.music, scene);
+    }
+
+    setSceneMusic(id, scene) {
+      if (!this.music) return;
+      let track = id;
+      if (!track && scene) {
+        const bg = scene.background || "";
+        if (/court/.test(bg)) track = "court_open";
+        else if (/tower|night/.test(bg)) track = "suspense";
+        else if (/workshop|office|archive|street|lab/.test(bg)) track = "investigation";
+      }
+      if (!track) return;
+      this.sceneMusic = track;
+      if (this.settings.music === false) {
+        this.music.stop(0.6);
+        return;
+      }
+      this.music.play(track);
     }
 
     setDay(day, location) {
@@ -728,6 +770,7 @@
 
     openEvidence(mode) {
       const self = this;
+      this.sound.play("ui_open");
       const game = this.game;
       const present = mode === "present";
       return new Promise(function (resolve) {
@@ -855,7 +898,7 @@
             use.className = "primary-btn";
             use.textContent = isEvidence ? "出示此证物" : "出示此档案";
             use.addEventListener("click", function () {
-              self.sound.play("evidence");
+              self.sound.play("present");
               finish(isEvidence ? item.id : "profile:" + item.id);
             });
             foot.appendChild(use);
@@ -1297,7 +1340,7 @@
     }
 
     async breakdown(char) {
-      this.sound.play("damage");
+      this.sound.play("breakdown");
       this.flash("red");
       this.shake();
       global.Gavel.Presentation.breakdown(this.el.stage, this.el.fx);
@@ -1377,7 +1420,7 @@
             return;
           }
           self.lastSlot = id;
-          self.sound.play("select");
+          self.sound.play("save");
           const name = (SLOT_DEFS.find(function (s) { return s.id === id; }) || {}).label || id;
           self.toast("已保存到「" + name + "」");
           armed = null;
@@ -1389,7 +1432,7 @@
             self.toast("这份存档属于其他剧本，无法读取。");
             return;
           }
-          self.sound.play("select");
+          self.sound.play("load");
           finish(save);
         }
 
@@ -1649,6 +1692,7 @@
     menu() {
       const self = this;
       const game = this.game;
+      this.sound.play("menu");
       return new Promise(function (resolve) {
         let finished = false;
         function finish(action) {
@@ -1752,6 +1796,8 @@
             self.settings.sound = self.settings.sound === false;
             global.Gavel.Save.saveSettings(self.settings);
             self.sound.enabled = self.settings.sound !== false;
+            if (!self.settings.sound) self.sound.setMuted(true);
+            else self.sound.setMuted(self.settings.muted === true);
             soundBtn.textContent = self.settings.sound === false ? "关闭" : "开启";
           });
           const soundWrap = document.createElement("div");
@@ -1759,6 +1805,73 @@
           setting.appendChild(soundLabel);
           setting.appendChild(soundWrap);
           body.appendChild(setting);
+
+          const bgmSetting = document.createElement("div");
+          bgmSetting.className = "setting-row";
+          const bgmLabel = document.createElement("span");
+          bgmLabel.textContent = "BGM";
+          const bgmBtn = document.createElement("button");
+          bgmBtn.type = "button";
+          bgmBtn.className = "ghost-btn";
+          bgmBtn.textContent = self.settings.music === false ? "关闭" : "开启";
+          bgmBtn.addEventListener("click", function () {
+            self.settings.music = self.settings.music === false;
+            global.Gavel.Save.saveSettings(self.settings);
+            self.music.setMuted(!self.settings.music || self.settings.muted === true);
+            if (!self.settings.music) self.music.stop(0.5);
+            else if (self.sceneMusic) self.music.play(self.sceneMusic);
+            bgmBtn.textContent = self.settings.music === false ? "关闭" : "开启";
+          });
+          const bgmRange = document.createElement("input");
+          bgmRange.type = "range";
+          bgmRange.min = "0";
+          bgmRange.max = "100";
+          bgmRange.value = String(Math.round((self.settings.musicVolume == null ? 0.55 : self.settings.musicVolume) * 100));
+          bgmRange.setAttribute("aria-label", "BGM 音量");
+          bgmRange.addEventListener("input", function () {
+            self.settings.musicVolume = Number(bgmRange.value) / 100;
+            self.music.setVolume(self.settings.musicVolume);
+            global.Gavel.Save.saveSettings(self.settings);
+          });
+          bgmSetting.appendChild(bgmLabel);
+          bgmSetting.appendChild(bgmRange);
+          bgmSetting.appendChild(bgmBtn);
+          body.appendChild(bgmSetting);
+
+          const sfxSetting = document.createElement("div");
+          sfxSetting.className = "setting-row";
+          const sfxLabel = document.createElement("span");
+          sfxLabel.textContent = "音效音量";
+          const sfxRange = document.createElement("input");
+          sfxRange.type = "range";
+          sfxRange.min = "0";
+          sfxRange.max = "100";
+          sfxRange.value = String(Math.round((self.settings.sfxVolume == null ? 0.7 : self.settings.sfxVolume) * 100));
+          sfxRange.setAttribute("aria-label", "音效音量");
+          sfxRange.addEventListener("input", function () {
+            self.settings.sfxVolume = Number(sfxRange.value) / 100;
+            self.sound.setVolume(self.settings.sfxVolume);
+            global.Gavel.Save.saveSettings(self.settings);
+          });
+          sfxSetting.appendChild(sfxLabel);
+          sfxSetting.appendChild(sfxRange);
+          body.appendChild(sfxSetting);
+
+          const mute = document.createElement("button");
+          mute.type = "button";
+          mute.className = "ghost-btn";
+          mute.textContent = self.settings.muted ? "恢复声音" : "全部静音";
+          mute.addEventListener("click", function () {
+            self.settings.muted = !self.settings.muted;
+            self.sound.setMuted(self.settings.muted);
+            self.music.setMuted(self.settings.muted);
+            global.Gavel.Save.saveSettings(self.settings);
+            mute.textContent = self.settings.muted ? "恢复声音" : "全部静音";
+          });
+          const muteRow = document.createElement("div");
+          muteRow.className = "setting-row";
+          muteRow.appendChild(mute);
+          body.appendChild(muteRow);
 
           const speed = document.createElement("div");
           speed.className = "setting-row";
@@ -1821,6 +1934,9 @@
 
     async turnabout(tb, no) {
       if (!tb) return;
+      this.sound.play("point");
+      if (this.music && tb.level === "chapter") this.music.play("turnabout");
+      else if (this.music) this.music.stinger("turnabout", 9000, this.sceneMusic || "trial_tension");
       this.sound.play("turnabout");
       this.flash();
       const el = this.el.stamp;
@@ -1849,6 +1965,7 @@
     async gameOver() {
       this.hideCross();
       this.hideDialogue();
+      if (this.music) this.music.play("sad");
       this.mode = "idle";
       this.sound.play("damage");
       this.shake();
@@ -1896,6 +2013,8 @@
         this.prevMode = "idle";
         this.mode = "modal";
         const win = step.result === "not_guilty";
+        this.sound.play(win ? "verdict_win" : "verdict_lose");
+        if (this.music) this.music.play(win ? "victory" : "sad");
         this.el.modal.innerHTML =
           '<div class="modal-box panel verdict-box">' +
           '<div class="verdict-kicker">' + (win ? "NOT GUILTY" : "GUILTY") + "</div>" +
@@ -1905,7 +2024,6 @@
           '<div class="modal-foot" style="justify-content:center">' +
           '<button type="button" class="primary-btn" id="verdict-ok">退 庭</button></div></div>';
         this.el.modal.classList.remove("hidden");
-        this.sound.play("turnabout");
         const self = this;
         this.modalClose = function () { self.closeModal(); };
         $("#verdict-ok", this.el.modal).addEventListener("click", function () {
@@ -1930,6 +2048,7 @@
         "<div><b>" + stats.evidence + "</b>证物收集</div>" +
         "<div><b>" + stats.health + " / " + stats.maxHealth + "</b>剩余惩罚值</div>";
       this.el.ending.classList.remove("hidden");
+      if (this.music) this.music.play(step.ending === "lose" ? "sad" : "victory");
       this.sound.play("turnabout");
       if (global.Gavel.pwa && global.Gavel.pwa.flush) global.Gavel.pwa.flush();
     }
@@ -1949,6 +2068,7 @@
       this.showHud(false);
       this.closeModal();
       this.el.title.classList.remove("hidden");
+      if (this.music) this.music.stop(0.8);
       const any = global.Gavel.Save.hasAny();
       if (global.Gavel.pwa && global.Gavel.pwa.flush) global.Gavel.pwa.flush();
       this.el.btnContinue.disabled = !save;

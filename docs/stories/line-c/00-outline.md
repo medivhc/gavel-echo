@@ -366,7 +366,7 @@
 
 ## 10. 与 W-01 schema v1 的接口
 
-- 已落 `stories/line-c/story.yaml`，通过 `stories/schema.yaml` v1 校验（含 W-01 的 `layer` / `mechanism` 扩展）。
+- 已落 `stories/line-c/story.yaml`；结构对齐 `stories/schema.yaml` v1，并按 W-01 正在扩展的 `layer` / `mechanism` 字段登记（以 W-01 最终提交为准）。
 - `turnabouts[]` 20 条全部登记：`id`、`type`、`level`、`title`、`hintRefs` 必填；`description`、`scene`、`setupRefs` 齐全。
 - 反转 ID：`C-R01` ~ `C-R20`；第 5/10/15/20 条 `level=chapter`。
 - 当前 `scenes[]` 是“大纲骨架”：4 个调查段 + 8 个法庭日（每章 2 天），steps 为剧情梗概与基调台词，不是最终台本。

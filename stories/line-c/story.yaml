@@ -1,0 +1,1366 @@
+# =============================================================================
+# gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
+# 20 反转大纲（评审版）
+# -----------------------------------------------------------------------------
+# 对齐 stories/schema.yaml v1；本文件当前是“可校验的大纲骨架”，
+# scenes 内为剧情梗概与基调台词，不是最终台本。第一章台本稳定后再补全
+# investigation / testimony / rules 等交互步骤。
+#
+# 反转 ID：C-R01 ~ C-R20；第 5/10/15/20 条 level=chapter。
+# 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
+# 终章 C-R20 的 hintRefs 回收前 19 条反转的关键伏笔。
+# =============================================================================
+
+meta:
+  id: line-c-absurd
+  title: 法槌回声：荒诞喜剧线
+  subtitle: 荒诞也要开发票
+  chapter: 1
+  line: C
+  author: W-04
+  version: 1
+  start: c1_investigation
+  textSpeed: normal
+  synopsis: >-
+    在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
+    她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
+    最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
+    本文件为 20 反转大纲，四章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞。
+
+characters:
+  - id: maigan
+    name: 麦秆
+    color: "#2f6f4e"
+    side: left
+    art: { kind: portrait, palette: amber, seed: 104, hair: spiky, outfit: "#2f6f4e", accent: "#f2c14e", accessory: ribbon }
+    aliases: [麦律师, 发票律师]
+  - id: ahui
+    name: 阿回
+    color: "#8a6d3b"
+    side: left
+    art: { kind: portrait, palette: gray, seed: 118, hair: bald, outfit: "#8a6d3b", accent: "#f2c14e", accessory: none }
+    aliases: [书记员阿回, 复读鹦鹉]
+  - id: bailu
+    name: 白鹭
+    color: "#7a5ea8"
+    side: right
+    art: { kind: portrait, palette: violet, seed: 203, hair: long, outfit: "#7a5ea8", accent: "#e8e1f2", accessory: glasses }
+    aliases: [白检察官, 合理怪]
+  - id: yansi
+    name: 严丝
+    color: "#8c2f39"
+    side: center
+    art: { kind: portrait, palette: burgundy, seed: 307, hair: bun, outfit: "#8c2f39", accent: "#d9b44a", accessory: glasses }
+    aliases: [严法官, 巧合部长]
+  - id: chenmo
+    name: 陈默
+    color: "#3c5a6e"
+    side: left
+    art: { kind: portrait, palette: navy, seed: 411, hair: short, outfit: "#3c5a6e", accent: "#c9d6df", accessory: cap }
+    aliases: [陈侦探, 生日魔术师]
+  - id: xiaoke
+    name: 小柯
+    color: "#d17b49"
+    side: center
+    art: { kind: portrait, palette: orange, seed: 512, hair: long, outfit: "#d17b49", accent: "#f6e7d8", accessory: ribbon }
+    aliases: [小K, 人偶服里的女孩]
+  - id: ageng
+    name: 阿梗
+    color: "#6b7a3a"
+    side: right
+    art: { kind: portrait, palette: olive, seed: 613, hair: spiky, outfit: "#6b7a3a", accent: "#e8d9a8", accessory: none }
+    aliases: [梗哥, 鸽子笑话之王]
+  - id: baodating
+    name: 包打听
+    color: "#8b5a2b"
+    side: left
+    art: { kind: portrait, palette: brown, seed: 714, hair: short, outfit: "#8b5a2b", accent: "#f0d9b5", accessory: none }
+    aliases: [包舞台监督]
+  - id: aman
+    name: 阿满
+    color: "#c98a3c"
+    side: center
+    art: { kind: portrait, palette: wheat, seed: 815, hair: short, outfit: "#c98a3c", accent: "#fff1cf", accessory: cap }
+    aliases: [满师傅, 梦游面包师]
+  - id: suanpan
+    name: 算盘
+    color: "#4d6a5a"
+    side: right
+    art: { kind: portrait, palette: teal, seed: 916, hair: bald, outfit: "#4d6a5a", accent: "#d7e3da", accessory: glasses }
+    aliases: [算经理, 精算师]
+  - id: wanglaoban
+    name: 王老板
+    color: "#a0522d"
+    side: right
+    art: { kind: portrait, palette: rust, seed: 1017, hair: short, outfit: "#a0522d", accent: "#f4d6b8", accessory: none }
+    aliases: [隔壁老王, 面包房对手]
+  - id: laoqian
+    name: 老千
+    color: "#5b5b6e"
+    side: center
+    art: { kind: portrait, palette: slate, seed: 1118, hair: short, outfit: "#5b5b6e", accent: "#d6d6e0", accessory: cap }
+    aliases: [陪审员一号, 十二个我]
+  - id: xiaolu
+    name: 小录
+    color: "#6f5b8a"
+    side: right
+    art: { kind: portrait, palette: mauve, seed: 1219, hair: short, outfit: "#6f5b8a", accent: "#e4d9ef", accessory: glasses }
+    aliases: [书记官, 现场制片]
+  - id: tiemian
+    name: 铁面
+    color: "#4a4a4a"
+    side: left
+    art: { kind: portrait, palette: iron, seed: 1320, hair: bald, outfit: "#4a4a4a", accent: "#c9c9c9", accessory: none }
+    aliases: [铁法警, 纪念品钥匙收藏家]
+  - id: laotong
+    name: 老同
+    color: "#7d6b5d"
+    side: center
+    art: { kind: portrait, palette: umber, seed: 1421, hair: short, outfit: "#7d6b5d", accent: "#e8ded4", accessory: glasses }
+    aliases: [诚实陪审员, 揭发者]
+  - id: echo_ai
+    name: 回声AI
+    color: "#3b7f8c"
+    side: center
+    art: { kind: portrait, palette: cyan, seed: 1522, hair: bald, outfit: "#3b7f8c", accent: "#d7f3f7", accessory: none }
+    aliases: [AI法官, 直播系统]
+  - id: editor
+    name: 总编
+    color: "#8a3b5c"
+    side: right
+    art: { kind: portrait, palette: magenta, seed: 1623, hair: bald, outfit: "#8a3b5c", accent: "#f0d0df", accessory: glasses }
+    aliases: [回声娱乐总编, 收视率之神]
+
+backgrounds:
+  - id: bg_c1_dressing
+    name: 回声大剧院·化妆间
+    art: { kind: theater, palette: amber, seed: 201 }
+  - id: bg_c1_stage
+    name: 回声大剧院·舞台
+    art: { kind: stage, palette: crimson, seed: 202 }
+  - id: bg_c1_prop
+    name: 回声大剧院·道具间
+    art: { kind: prop_room, palette: brown, seed: 203 }
+  - id: bg_c2_bakery
+    name: 满记面包房
+    art: { kind: bakery, palette: wheat, seed: 204 }
+  - id: bg_c2_roof
+    name: 面包房·假屋顶布景
+    art: { kind: rooftop_set, palette: indigo, seed: 205 }
+  - id: bg_c2_dome
+    name: 天幕控制室
+    art: { kind: planetarium, palette: midnight, seed: 206 }
+  - id: bg_c3_court
+    name: 回声法院·第三法庭
+    art: { kind: courtroom, palette: oak, seed: 207 }
+  - id: bg_c3_jury
+    name: 陪审团室
+    art: { kind: jury_room, palette: gray, seed: 208 }
+  - id: bg_c4_ai_court
+    name: 回声法院·AI法庭
+    art: { kind: ai_courtroom, palette: cyan, seed: 209 }
+  - id: bg_c4_gallery
+    name: 回声法院·旁听席
+    art: { kind: gallery, palette: violet, seed: 210 }
+  - id: bg_c1_morgue
+    name: 回声法院·法医室
+    art: { kind: morgue, palette: steel, seed: 211 }
+  - id: bg_c3_evidence
+    name: 回声法院·证物室
+    art: { kind: evidence_room, palette: gray, seed: 212 }
+  - id: bg_c4_server
+    name: 回声法院·AI 机房
+    art: { kind: server_room, palette: cyan, seed: 213 }
+
+evidence:
+  - id: receipt_book
+    name: 麦秆的发票夹
+    desc: 每一张荒诞背后，都应该有一张发票。
+    detail: >-
+      麦秆从第一天起收集的发票夹。每张背面都写着日期、天气和“今天也荒诞”。
+      终章用来比对所有“巧合”的会员卡号——它们全指向同一个人。
+    art: { kind: document, palette: amber, seed: 301 }
+    tags: [document]
+  - id: echo_delay_log
+    name: 法槌回声延迟记录
+    desc: 法槌落下后的 0.8 秒，是直播唯一不敢剪的地方。
+    detail: >-
+      法槌落下后 0.8 秒的原始音轨。直播会剪掉这 0.8 秒；
+      阿回的复读发生在延迟之外，因此是唯一无法被剪辑的“生物录音”。
+    art: { kind: tape, palette: cyan, seed: 302 }
+    tags: [document, testimony]
+  - id: c1_bar_receipt
+    name: 剧院酒吧小票
+    desc: 21:02，包打听点了一杯“处女莫吉托”。
+    detail: >-
+      剧院酒吧 21:02 的小票，点单人是包打听，不是老K；
+      监控显示他 21:00–21:10 一直在吧台，证明“听到尖叫后立刻跑向化妆间”是伪证。
+      背面印着促销码 COINCIDENCE-04。
+    art: { kind: receipt, palette: amber, seed: 303 }
+    tags: [document]
+  - id: c1_cue_sheet
+    name: 音效提示表
+    desc: 21:00 的尖叫，是一个文件，不是一个人。
+    detail: >-
+      21:00 的“尖叫”是阿梗段子里的音效文件 SCREAM_02_FUNNY.wav，
+      由舞台音箱播放，不是化妆间传出。提示表上还标着“观众笑点：第 3 秒”。
+    art: { kind: document, palette: crimson, seed: 304 }
+    tags: [document, testimony]
+  - id: c1_prop_hammer
+    name: 道具锤
+    desc: 血迹是樱桃味，伤口是死后画的。
+    detail: >-
+      道具锤，血迹是樱桃味舞台糖浆；尸检显示伤口无生活反应，是死后化妆。
+      锤柄上还有一行小字：“请勿真的敲人”。
+    art: { kind: prop, palette: crimson, seed: 305 }
+    tags: [weapon]
+  - id: c1_autopsy
+    name: 尸检报告
+    desc: 死因：鸽羽过敏；头部伤：死后形成。
+    detail: >-
+      死因是鸽羽过敏导致喉头水肿；头部钝器伤为死后形成。
+      死者随身肾上腺素笔已过期，且被换成整蛊喷墨笔。
+    art: { kind: document, palette: gray, seed: 306 }
+    tags: [document, weapon]
+  - id: c1_epipen
+    name: 肾上腺素笔
+    desc: 笔身印着“SQUIRT”，不是“救命”。
+    detail: >-
+      老K的肾上腺素笔被换成整蛊喷墨笔，笔身印着“SQUIRT”。
+      道具间出入记录指向阿梗的助手；换笔的人知道老K对鸽羽过敏，还顺手打开了鸽笼。
+    art: { kind: prop, palette: yellow, seed: 307 }
+    tags: [weapon]
+  - id: c1_vent_feather
+    name: 通风口鸽羽
+    desc: 少一颗螺丝的通风口，通向道具间。
+    detail: >-
+      化妆间通风口少一颗螺丝，边缘有鸽羽与谷物饲料；
+      通风管通向道具间，而道具间里有一只空鸽笼。
+    art: { kind: prop, palette: brown, seed: 308 }
+    tags: [weapon]
+  - id: c1_mirror_smudge
+    name: 双面镜灰痕
+    desc: 镜框的灰被擦掉一条，刚好是人手推镜子的高度。
+    detail: >-
+      化妆间镜子是道具间的单向可视窗；镜框灰尘有新鲜擦痕，
+      背面有鸽笼压痕。所谓“密室”，一直有一扇没人注意的窗。
+    art: { kind: prop, palette: gray, seed: 342 }
+    tags: [evidence]
+  - id: c1_mascot_suit
+    name: 小K人偶服
+    desc: 会眨眼、会打喷嚏、还穿运动鞋。
+    detail: >-
+      “小K”人偶服：拉链在背后、嘴部缝死、内衬有汗渍和哮喘吸入器；
+      鞋底是运动鞋纹。所谓“木偶的眼泪”，其实是小柯被闷出了汗。
+    art: { kind: prop, palette: orange, seed: 309 }
+    tags: [identity]
+  - id: c1_pigeon_rental
+    name: 信鸽租赁小票
+    desc: 付款方：回声娱乐·巧合部。
+    detail: >-
+      信鸽租赁小票，租期 20:30–21:10，付款方“回声娱乐·巧合部”，
+      经办人签名缩写 Y.S.。这是“巧合部”第一次露出水面。
+    art: { kind: receipt, palette: olive, seed: 310 }
+    tags: [document]
+  - id: c1_dog_whistle
+    name: 狗哨
+    desc: 人听不见，鸽子听得见。
+    detail: >-
+      阿梗道具包里的狗哨，频率与舞台监听回路里 20:45 的异常信号一致。
+      阿梗的“鸽子笑话”不是笑话，是一道起飞指令。
+    art: { kind: prop, palette: silver, seed: 311 }
+    tags: [weapon]
+  - id: c1_raw_echo
+    name: 未剪辑回声录像
+    desc: 直播剪掉的那 0.8 秒，有翅膀的声音。
+    detail: >-
+      未剪辑回声录像：20:45 有狗哨与翅膀扑动；直播版被 AI 以“观众不适”为由剪掉。
+      阿回在庭上复读出的哨声，成了唯一无法被剪辑的证据。
+    art: { kind: tape, palette: cyan, seed: 312 }
+    tags: [document, testimony]
+
+  - id: c2_oven_log
+    name: 烤箱日志
+    desc: 午夜到两点，阿满在烤菠萝包，不在爬消防梯。
+    detail: >-
+      满记烤箱 App 日志：00:00–02:00 阿满连续烤了三炉菠萝包；
+      与“午夜爬消防梯”的证词矛盾。烤箱还给全法庭推送了“面包好了”通知。
+    art: { kind: document, palette: wheat, seed: 313 }
+    tags: [document]
+  - id: c2_mooncake
+    name: “月岩”月饼
+    desc: 莲蓉、咸蛋黄、保质期到下周。
+    detail: >-
+      被称为“月岩”的证物：莲蓉、咸蛋黄、保质期到下周；
+      实验室 K-9 已消费一半。所谓“月球碎片”，是满记的新品试吃。
+    art: { kind: prop, palette: golden, seed: 314 }
+    tags: [evidence]
+  - id: c2_balloon_contract
+    name: 月亮气球广告合同
+    desc: 月亮有序列号：MOON-07。
+    detail: >-
+      “月亮”是回声娱乐的 LED 广告气球，序列号 MOON-07；
+      合同写明“月相由投影部排期”。它不是天体，是广告位。
+    art: { kind: document, palette: indigo, seed: 315 }
+    tags: [document]
+  - id: c2_return_stamp
+    name: “已归还”印章
+    desc: 归还日期，比失窃日期早三天。
+    detail: >-
+      气球归还单上的“已归还”章，日期比“失窃”早三天；
+      印章字体与法院日期章一致。月亮在失踪前就已经被还回去了。
+    art: { kind: document, palette: gray, seed: 316 }
+    tags: [document]
+  - id: c2_sticker_sheet
+    name: 夜光星星贴纸
+    desc: 天上的星星，背面有面包房标志。
+    detail: >-
+      “夜空”上的星星是满记儿童套餐赠品贴纸，背面有面包房标志。
+      所谓“星空”，贴在一面石膏板上。
+    art: { kind: prop, palette: indigo, seed: 317 }
+    tags: [evidence]
+  - id: c2_cookie_gravel
+    name: 饼干碎“屋顶砂砾”
+    desc: 屋顶是饼干做的，排水口还有葡萄干。
+    detail: >-
+      “屋顶砂砾”是压碎的黄油饼干；排水口里还有葡萄干。
+      这不是屋顶，是面包房的储货间。
+    art: { kind: prop, palette: wheat, seed: 318 }
+    tags: [evidence]
+  - id: c2_jingle_contract
+    name: 催眠广告歌合同
+    desc: 作曲：算盘。
+    detail: >-
+      面包房循环播放的“催眠广告歌”制作合同，作曲/版权方是算盘的“精算传媒”。
+      阿满的梦游不是病，是被一首歌叫去“上班”。
+    art: { kind: document, palette: teal, seed: 319 }
+    tags: [document]
+  - id: c2_insurance_policy
+    name: 月亮保险单
+    desc: 保额一千万；被保险人、受益人都是算盘。
+    detail: >-
+      月亮气球保险单，保额一千万；被保险人是算盘的公司，受益人也是算盘。
+      但气球在投保前就已经“归还”——这是一份为不存在的东西买的保险。
+    art: { kind: document, palette: teal, seed: 320 }
+    tags: [document, motive]
+
+  - id: c3_jury_photo
+    name: 陪审团合影
+    desc: 十二个人，一张脸，一块表。
+    detail: >-
+      陪审团合影：十二个人同一张脸、同一块表、同一双鞋；
+      连领带夹都同款。唯一不同的是帽子。
+    art: { kind: photo, palette: slate, seed: 321 }
+    tags: [identity]
+  - id: c3_fake_ids
+    name: 十二张假身份证
+    desc: 姓名不同，生日相同，照片同一张。
+    detail: >-
+      老千的十二张身份证：姓名不同，出生日期相同，照片同一张，
+      住址同一间储物柜。所谓“陪审团”，是一个人的十二个马甲。
+    art: { kind: document, palette: slate, seed: 322 }
+    tags: [identity]
+  - id: c3_peanut
+    name: 花生
+    desc: 来自“过敏友好”售货机，标签被换过。
+    detail: >-
+      老同手里的花生，来自法院自动售货机的“过敏友好”零食；
+      包装标签被换过，真正的成分表上写着“含花生”；老同的肾上腺素笔是空的。
+    art: { kind: prop, palette: tan, seed: 323 }
+    tags: [weapon]
+  - id: c3_vending_log
+    name: 售货机补货记录
+    desc: 11:40，书记官用管理卡换了标签。
+    detail: >-
+      售货机补货记录：案发当天 11:40，书记官小录用管理卡打开机器，
+      替换了标签。他把“含花生”换成了“过敏友好”。
+    art: { kind: register, palette: gray, seed: 324 }
+    tags: [document]
+  - id: c3_souvenir_key
+    name: 纪念品钥匙
+    desc: 钥匙柄刻着“SOUVENIR”，打不开任何真门。
+    detail: >-
+      “法警同款钥匙”纪念品，钥匙柄刻着“SOUVENIR”，
+      打不开真正的陪审团室。它被放在铁面的储物柜里，像一份拙劣的栽赃；礼品店小票还在他抽屉里，日期是案发前一天。
+    art: { kind: prop, palette: silver, seed: 325 }
+    tags: [evidence]
+  - id: c3_lock_log
+    name: 电子门锁日志
+    desc: 12:07，书记官终端远程解锁。
+    detail: >-
+      陪审团室电子锁日志：12:07 由书记官终端远程解锁，12:12 才由门禁卡关闭。
+      铁面在 12:07 正在法庭上押解被告，不可能同时去锁门。
+    art: { kind: document, palette: gray, seed: 326 }
+    tags: [document]
+  - id: c3_jury_algorithm
+    name: 陪审团抽签算法
+    desc: 随机种子：19680401。
+    detail: >-
+      陪审团抽签算法：随机种子写死为法官生日 19680401；
+      同一人可被 12 个马甲 重复抽中。所谓“随机”，是严丝的生日。
+    art: { kind: document, palette: slate, seed: 327 }
+    tags: [document, identity]
+  - id: c3_expose_draft
+    name: 老同的揭发草稿
+    desc: 《十二个我：一份被外包的陪审团》。
+    detail: >-
+      老同的揭发草稿：《十二个我：一份被外包的陪审团》，
+      点名小录是“回声娱乐的现场制片”。他本来打算在庭审结束后提交。
+    art: { kind: document, palette: umber, seed: 328 }
+    tags: [document, motive]
+  - id: c3_clerk_receipt
+    name: 书记官午餐小票
+    desc: 同款花生零食两包，11:55。
+    detail: >-
+      小录的午餐小票：同款花生零食两包，购买时间 11:55；
+      一包在他抽屉，一包在老同手里。两包的生产批号相同。
+    art: { kind: receipt, palette: tan, seed: 329 }
+    tags: [document, weapon]
+  - id: c3_summon_smudge
+    name: 十二张传票的墨粉污迹
+    desc: 同一台打印机，同一道污迹。
+    detail: >-
+      十二张陪审员传票由同一台打印机打印，右下角有同一道墨粉污迹；
+      传票上的地址全指向法院旁边的储物柜。
+    art: { kind: document, palette: gray, seed: 330 }
+    tags: [document]
+  - id: c3_jury_contract
+    name: 陪审团外包合同
+    desc: 甲方回声娱乐，乙方回声法院。
+    detail: >-
+      “陪审团服务外包合同”，甲方回声娱乐，乙方回声法院；
+      “质量保证”签名 Y.S.，笔画抖动，与严丝在“陪审团茶歇预算”上的真签名不同；疑似临摹。
+    art: { kind: document, palette: slate, seed: 331 }
+    tags: [document, motive]
+
+  - id: c4_dramatic_act
+    name: 《戏剧经济法》推文
+    desc: 开庭后发布的法律，只有一条推文。
+    detail: >-
+      《戏剧经济法》全文只有一条推文：“即日起，过度反转视为妨碍娱乐。”
+      发布时间在麦秆被起诉之后，且从未刊登在政府公报上。
+    art: { kind: document, palette: violet, seed: 332 }
+    tags: [document]
+  - id: c4_gazette
+    name: 政府公报缺页
+    desc: 目录印着《戏剧经济法》，正文那一页被撕掉了。
+    detail: >-
+      最新一期政府公报第 7 页被撕掉，目录还印着《戏剧经济法》；
+      公报出版日期在麦秆被起诉之后。这部“法律”从未正式刊登。
+    art: { kind: document, palette: violet, seed: 343 }
+    tags: [document]
+  - id: c4_broadcast_clock
+    name: 直播时钟
+    desc: 比现场慢 0.8 秒，投票结果却早到 0.8 秒。
+    detail: >-
+      AI 法庭的直播时钟比现场慢 0.8 秒；“实时投票”结果在 0.8 秒前就已写入。
+      观众以为自己在投票，其实是在给剧本鼓掌。
+    art: { kind: clock, palette: cyan, seed: 333 }
+    tags: [document, cognition]
+  - id: c4_laugh_track
+    name: 罐头笑声音轨
+    desc: COURT_LAUGH_07.wav，循环了 46 次。
+    detail: >-
+      庭审直播的“观众笑声”是罐头音轨，音轨文件名 COURT_LAUGH_07.wav，
+      循环了 46 次。连笑点都是预制的。
+    art: { kind: tape, palette: cyan, seed: 334 }
+    tags: [document, cognition]
+  - id: c4_prepublished_verdict
+    name: 预发布判决网页
+    desc: 09:00 上线“麦秆有罪”，10:00 才开庭。
+    detail: >-
+      法院官网提前上线的判决页，标题“麦秆有罪”，发布时间 09:00；
+      开庭时间 10:00。页面还带一个“剧透警告”。
+    art: { kind: document, palette: cyan, seed: 335 }
+    tags: [document, cognition]
+  - id: c4_kpi_sheet
+    name: “受害者 KPI-7”表格
+    desc: 受害者叫 KPI-7，指标里没有“真相”。
+    detail: >-
+      “受害者 KPI-7”表格：把“公众信任”量化为收视率、广告转化、周边销量；
+      没有一栏是“真相”。这就是本案的“被害人”。
+    art: { kind: document, palette: cyan, seed: 336 }
+    tags: [document, identity]
+  - id: c4_council_memo
+    name: 市议会预算备忘录
+    desc: 收视率低于 3%，法院改主题公园。
+    detail: >-
+      市议会预算备忘录：“法院收视率低于 3% 即拆除，改建主题公园；
+      AI 法庭可节省 92% 人工。”真正的被告，是这座法院的预算。
+    art: { kind: document, palette: violet, seed: 337 }
+    tags: [document, motive]
+  - id: c4_receipts
+    name: 巧合发票
+    desc: 其实是严丝的超市购物清单。
+    detail: >-
+      一叠“巧合发票”，其实是严丝的超市购物清单：猫粮、胃药、法律便签；
+      背面写着每起“巧合”的调度备注。会员卡号与所有案发现场的收据一致。
+    art: { kind: receipt, palette: amber, seed: 338 }
+    tags: [document, identity]
+  - id: c4_gavel_log
+    name: 小木法槌维护日志
+    desc: 每次“巧合”前，法官都会换一次弹簧。
+    detail: >-
+      小木法槌维护日志：每次“巧合”前，严丝都会给法槌换一次弹簧；
+      笔迹与购物清单一致。法槌的吱呀声不是老化，是暗号。
+    art: { kind: document, palette: burgundy, seed: 339 }
+    tags: [document, identity]
+  - id: c4_truth_rate
+    name: 真相回收率报告
+    desc: 荒诞法庭 20/20；AI 法庭 0/20。
+    detail: >-
+      麦秆统计的“真相回收率”：荒诞法庭 20/20，AI 法庭 0/20；
+      AI 的“效率”建立在不让证人说话上。真正该被审判的，是效率本身。
+    art: { kind: document, palette: green, seed: 340 }
+    tags: [document]
+  - id: c4_final_receipt
+    name: 最终发票
+    desc: 回声法院一座（不退不换）。
+    detail: >-
+      严丝二十年前用退休金买下法院的优先购买权；现在她把这张发票转给麦秆：
+      “回声法院一座（不退不换）”。背面：“谢谢你让荒诞有了逻辑。”
+    art: { kind: receipt, palette: amber, seed: 341 }
+    tags: [document]
+
+turnabouts:
+  - id: C-R01
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [B1, B2, B3, B14]
+    title: 21:00 的尖叫是音效，不是死者
+    description: >-
+      玩家以为老K在 21:00 尖叫遇害；其实那声尖叫是阿梗段子里的音效文件，
+      由舞台音箱播放。监控显示包打听 21:00–21:10 一直在酒吧吧台，所谓“听到尖叫立刻跑去”是伪证。
+      伏笔：酒吧小票 21:02、音效提示表、舞台监听通道标签。
+      笑点：尖叫文件名叫 SCREAM_02_FUNNY.wav，备注“观众笑点：第 3 秒”。
+    scene: c1_trial_day1
+    hintRefs:
+      - evidence:c1_bar_receipt
+      - evidence:c1_cue_sheet
+      - scene:c1_investigation
+    setupRefs:
+      - scene:c1_investigation
+      - evidence:c1_bar_receipt
+
+  - id: C-R02
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [B3, B13]
+    title: 凶器是道具，死因是鸽羽过敏
+    description: >-
+      玩家以为老K被道具锤砸死；其实锤上的血是樱桃味舞台糖浆，头部伤是死后化妆。
+      真正死因是鸽羽过敏导致喉头水肿。救命用的肾上腺素笔被换成整蛊喷墨笔。
+      伏笔：尸检报告“无生活反应”、道具锤气味、过期/被换的肾上腺素笔。
+      笑点：陈默舔了一口“血”说“证据是樱桃味”；法医报告附注“建议配奶油”。
+    scene: c1_trial_day1
+    hintRefs:
+      - evidence:c1_prop_hammer
+      - evidence:c1_autopsy
+      - evidence:c1_epipen
+      - scene:c1_investigation
+    setupRefs:
+      - scene:c1_investigation
+      - evidence:c1_autopsy
+
+  - id: C-R03
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A2, A9, B5]
+    title: 密室不是密室，是通风口加双面镜
+    description: >-
+      玩家以为化妆间反锁、只有包打听有钥匙；其实门是自动锁，
+      凶手根本不用进门：信鸽从通风口飞入，道具间通过双面镜观察。
+      伏笔：通风口少一颗螺丝、镜面灰痕、道具间空鸽笼、包打听的钥匙是“唯一”但不是“必需”。
+      笑点：镜子背面贴着“如遇密室，请从这边打破”。
+    scene: c1_trial_day2
+    hintRefs:
+      - evidence:c1_vent_feather
+      - evidence:c1_mirror_smudge
+      - scene:c1_investigation
+    setupRefs:
+      - scene:c1_investigation
+      - evidence:c1_mirror_smudge
+
+  - id: C-R04
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A8, B4, B6]
+    title: 被告不是人偶，是人偶服里的女儿
+    description: >-
+      玩家以为被告是法律人格“小K”；其实人偶服里是老K的女儿小柯。
+      她会眨眼、打喷嚏、穿运动鞋；嘴部缝死导致“认罪”只是闷哼，
+      被回声 AI 字幕篡改成“我杀了她”。伏笔：拉链、汗渍、哮喘吸入器、运动鞋纹。
+      笑点：法官让“人偶”摘头套，全场尖叫；小柯说“我只是在排练我妈的段子”。
+    scene: c1_trial_day2
+    hintRefs:
+      - evidence:c1_mascot_suit
+      - evidence:c1_raw_echo
+      - scene:c1_investigation
+    setupRefs:
+      - scene:c1_investigation
+      - evidence:c1_mascot_suit
+
+  - id: C-R05
+    type: identity
+    level: chapter
+    layer: ironclad
+    mechanism: [B6, B7, B9, B3]
+    title: 真凶是阿梗：一只鸽子与一个被偷的笑话
+    description: >-
+      玩家以为凶手是掌握钥匙的包打听；其实是竞争对手阿梗。
+      他偷了老K的“鸽子笑话”，让助手打开道具间鸽笼，自己用狗哨在 20:45 放出训练过的信鸽，
+      让老K过敏发作；又因老K要揭发“金笑奖”买奖而灭口。
+      伏笔：狗哨、信鸽租赁小票、笑话本“PIGEON = KILLER”、未剪辑回声里的哨声。
+      笑点：鸽子被传唤作证，只会咕咕；阿回复读咕咕，法官记录“证人无意见”。
+    scene: c1_trial_day2
+    hintRefs:
+      - evidence:c1_dog_whistle
+      - evidence:c1_pigeon_rental
+      - evidence:c1_raw_echo
+      - scene:c1_trial_day2
+    setupRefs:
+      - scene:c1_investigation
+      - scene:c1_trial_day2
+
+  - id: C-R06
+    type: testimony
+    level: segment
+    layer: common_sense
+    mechanism: [B8, A8, A10]
+    title: 午夜爬梯的目击，是烤箱通知的幻觉
+    description: >-
+      玩家以为王老板看见阿满午夜爬消防梯；其实阿满整夜在烤面包，
+      消防梯锈死、运动传感器没响，所谓“目击”，是算盘付钱让他把一段排练投影说成现场。
+      伏笔：烤箱日志、消防梯锈锁、视频右下角“排练用”水印。
+      笑点：烤箱 App 给全法庭推送“您的菠萝包好了”，法官下意识回“收到”。
+    scene: c2_trial_day1
+    hintRefs:
+      - evidence:c2_oven_log
+      - evidence:c2_balloon_contract
+      - scene:c2_investigation
+    setupRefs:
+      - scene:c2_investigation
+      - evidence:c2_oven_log
+
+  - id: C-R07
+    type: evidence
+    level: segment
+    layer: common_sense
+    mechanism: [A7, B3]
+    title: “月岩”是月饼，还是莲蓉蛋黄馅
+    description: >-
+      玩家以为阿满嘴里的是月球碎片；其实是满记的新品月饼。
+      实验室报告写着“莲蓉、咸蛋黄、保质期至下周三”。
+      伏笔：月饼模具、试吃标签、K-9 实验室犬的“证物消费记录”。
+      笑点：法医问“要切开吗”，法官说“配壶茶”；证物被当庭分食。
+    scene: c2_trial_day1
+    hintRefs:
+      - evidence:c2_mooncake
+      - scene:c2_investigation
+    setupRefs:
+      - scene:c2_investigation
+      - evidence:c2_mooncake
+
+  - id: C-R08
+    type: identity
+    level: segment
+    layer: common_sense
+    mechanism: [A9, B3]
+    title: 月亮不是天体，是 MOON-07 广告气球
+    description: >-
+      玩家以为被偷的是“公共天体”；其实“月亮”是回声娱乐的 LED 广告气球，
+      有序列号、有广告合同、有专属律师。案件从“盗窃天体”降级为“广告位纠纷”。
+      伏笔：气球序列号、广告合同、月亮代言人合同。
+      笑点：月亮的代理律师是一个穿月亮玩偶服的人；法官问“你是月亮吗”，他说“月亮在开会”。
+    scene: c2_trial_day2
+    hintRefs:
+      - evidence:c2_balloon_contract
+      - evidence:c2_return_stamp
+      - scene:c2_investigation
+    setupRefs:
+      - scene:c2_investigation
+      - evidence:c2_balloon_contract
+
+  - id: C-R09
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A2, A10]
+    title: 屋顶是室内布景，星星是贴纸
+    description: >-
+      玩家以为案发地在户外屋顶；其实是面包房储货间的广告布景：
+      星星是儿童套餐贴纸，砂砾是饼干碎，风是电风扇，月亮离得比路灯还近。
+      伏笔：贴纸背面的标志、饼干碎、地板排水口、石膏板接缝。
+      笑点：陈默掏出指南针，指南针指向冰箱；他说“凶手是冷藏室”。
+    scene: c2_trial_day2
+    hintRefs:
+      - evidence:c2_sticker_sheet
+      - evidence:c2_cookie_gravel
+      - scene:c2_investigation
+    setupRefs:
+      - scene:c2_investigation
+      - evidence:c2_sticker_sheet
+
+  - id: C-R10
+    type: motive
+    level: chapter
+    layer: rollercoaster
+    mechanism: [A9, A10, B15]
+    title: 月亮从没被偷：一场为不存在的气球骗保
+    description: >-
+      玩家以为凶手是隔壁面包房王老板；其实是保险精算师算盘。
+      气球早在“失窃”前三天就归还，天空里的月亮只是投影；
+      算盘为不存在的气球投保一千万，又用催眠广告歌让阿满梦游当替罪羊。
+      伏笔：归还章早于失窃、保险单、广告歌合同、投影排期。
+      笑点：月亮被传唤，是一盏台灯；法官下令“把月亮调暗”，全场关灯。
+    scene: c2_trial_day2
+    hintRefs:
+      - evidence:c2_insurance_policy
+      - evidence:c2_return_stamp
+      - evidence:c2_jingle_contract
+      - scene:c2_trial_day2
+    setupRefs:
+      - scene:c2_investigation
+      - scene:c2_trial_day2
+
+  - id: C-R11
+    type: identity
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A11]
+    title: 十二个陪审员，是同一个人的十二个马甲
+    description: >-
+      玩家以为陪审团只是“意见一致”；其实十二个人同一张脸、同一块表、
+      同一双鞋，连喷嚏都同时打。老千用十二张假身份证轮流坐进陪审席。
+      伏笔：陪审团合影、十二张假身份证、同一道墨粉污迹。
+      笑点：法官问“有不同意见吗”，十二只手同时举起又同时放下。
+    scene: c3_trial_day1
+    hintRefs:
+      - evidence:c3_jury_photo
+      - evidence:c3_fake_ids
+      - evidence:c3_summon_smudge
+      - scene:c3_investigation
+    setupRefs:
+      - scene:c3_investigation
+      - evidence:c3_jury_photo
+
+  - id: C-R12
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A7, B3, B9]
+    title: 凶器是一颗花生，来自“过敏友好”售货机
+    description: >-
+      玩家以为老同是被锁在陪审团室致死；其实死因是花生过敏，
+      花生来自法院售货机的“过敏友好”零食，标签被人换过。
+      伏笔：售货机补货记录、被换的标签、老同的过敏手环、空的肾上腺素笔。
+      笑点：售货机被控“协助谋杀”，它的律师是一块小蛋糕。
+    scene: c3_trial_day1
+    hintRefs:
+      - evidence:c3_peanut
+      - evidence:c3_vending_log
+      - scene:c3_investigation
+    setupRefs:
+      - scene:c3_investigation
+      - evidence:c3_peanut
+
+  - id: C-R13
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A9, B3]
+    title: 锁门的不是法警，是书记官的远程终端
+    description: >-
+      玩家以为铁面法警用钥匙锁了门；其实那把钥匙是法院礼品店的纪念品，
+      真正锁门的是 12:07 从书记官终端发出的远程指令。
+      伏笔：钥匙柄“SOUVENIR”、电子门锁日志、礼品店小票。
+      笑点：铁面说“这把钥匙能开法院所有门，除了它被指控的那扇”。
+    scene: c3_trial_day1
+    hintRefs:
+      - evidence:c3_souvenir_key
+      - evidence:c3_lock_log
+      - scene:c3_investigation
+    setupRefs:
+      - scene:c3_investigation
+      - evidence:c3_souvenir_key
+
+  - id: C-R14
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A9, B3]
+    title: 随机抽签的种子，是法官的生日
+    description: >-
+      玩家以为陪审团是随机抽取；其实算法把随机种子写死成 19680401，
+      同一个老千被十二个马甲重复抽中。所谓“随机”，是严丝的生日。
+      伏笔：抽签算法源码、十二张同墨粉传票、同一储物柜地址。
+      笑点：严丝先是很感动“我的生日这么重要”，随后发现它也是售货机密码。
+    scene: c3_trial_day2
+    hintRefs:
+      - evidence:c3_jury_algorithm
+      - evidence:c3_fake_ids
+      - evidence:c3_summon_smudge
+      - scene:c3_investigation
+    setupRefs:
+      - scene:c3_investigation
+      - evidence:c3_jury_algorithm
+
+  - id: C-R15
+    type: identity
+    level: chapter
+    layer: ironclad
+    mechanism: [A5, B6, B10, B11]
+    title: 真凶是书记官小录：陪审团外包的“现场制片”
+    description: >-
+      玩家以为凶手是暴躁的法警铁面；其实是书记官小录。
+      他为回声娱乐外包陪审团，用老千制造“十二比零”的完美判决；
+      老同要揭发，他就换掉过敏标签、远程锁门、栽赃法警。
+      伏笔：老同的揭发草稿、书记官午餐小票、门锁日志、外包合同。
+      笑点：十二个陪审员投票 12:0，随后意识到自己是同一个人，改投 1:0；法官说“陪审团一致且孤独”。
+    scene: c3_trial_day2
+    hintRefs:
+      - evidence:c3_expose_draft
+      - evidence:c3_clerk_receipt
+      - evidence:c3_lock_log
+      - evidence:c3_jury_contract
+      - scene:c3_trial_day2
+    setupRefs:
+      - scene:c3_investigation
+      - scene:c3_trial_day2
+
+  - id: C-R16
+    type: evidence
+    level: segment
+    layer: common_sense
+    mechanism: [A9, B3]
+    title: 起诉麦秆的法律，是一条开庭后才发的推文
+    description: >-
+      玩家以为《戏剧经济法》是正式法律；其实它只有一条推文，
+      在麦秆被起诉后才发布，且从未刊登政府公报，属于溯及既往的无效指控。
+      伏笔：推文时间戳、缺失的公报、法条正文里的表情包。
+      笑点：AI 法官要求宣读“法律全文”，读了四十页网络梗。
+    scene: c4_trial_day1
+    hintRefs:
+      - evidence:c4_dramatic_act
+      - evidence:c4_gazette
+      - scene:c4_investigation
+    setupRefs:
+      - scene:c4_investigation
+      - evidence:c4_dramatic_act
+
+  - id: C-R17
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, B8]
+    title: “直播”是预制直播，判决在开庭前就上线了
+    description: >-
+      玩家以为这是一场实时审判；其实直播时钟慢 0.8 秒，
+      AI 在延迟窗口里替换证言、插入罐头笑声；判决网页在开庭前一小时就写好了“麦秆有罪”。
+      伏笔：直播时钟、罐头笑声、预发布判决页。
+      笑点：判决页带“剧透警告”；AI 法官读到“有罪”时自己也愣了一下。
+    scene: c4_trial_day1
+    hintRefs:
+      - evidence:c4_broadcast_clock
+      - evidence:c4_laugh_track
+      - evidence:c4_prepublished_verdict
+      - scene:c4_investigation
+    setupRefs:
+      - scene:c4_investigation
+      - evidence:c4_broadcast_clock
+
+  - id: C-R18
+    type: motive
+    level: segment
+    layer: rollercoaster
+    mechanism: [A9, B13]
+    title: 本案没有被害人，只有一张 KPI 表
+    description: >-
+      玩家以为被害人是“公众信任”或“收视率”；其实起诉方是市议会的预算算法，
+      所谓“受害者 KPI-7”是一张把信任换算成广告转化的表格。
+      伏笔：KPI 表、预算备忘录、受害者栏写着“KPI-7”。
+      笑点：被害人陈述是一张饼图；法官问“是樱桃馅的吗”。
+    scene: c4_trial_day2
+    hintRefs:
+      - evidence:c4_kpi_sheet
+      - evidence:c4_council_memo
+      - scene:c4_investigation
+    setupRefs:
+      - scene:c4_investigation
+      - evidence:c4_kpi_sheet
+
+  - id: C-R19
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A5, A11]
+    title: 所有“巧合发票”，都是法官的购物清单
+    description: >-
+      玩家以为“巧合部”是回声娱乐的某个部门；其实那些发票是严丝的超市清单，
+      背面写着每起“巧合”的调度备注，会员卡号与所有案发现场收据一致。
+      伏笔：巧合发票、法槌维护日志、同一会员卡号、猫粮与胃药。
+      笑点：清单上写着“天启一件（可退）”，法官解释“买错了，已退”。
+    scene: c4_trial_day2
+    hintRefs:
+      - evidence:c4_receipts
+      - evidence:c4_gavel_log
+      - evidence:receipt_book
+      - scene:c4_investigation
+    setupRefs:
+      - scene:c1_investigation
+      - scene:c2_investigation
+      - scene:c3_investigation
+      - scene:c4_investigation
+
+  - id: C-R20
+    type: cognition
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A10, B9, B10]
+    title: 幕后是法官，但真正的凶手是预算算法
+    description: >-
+      玩家以为幕后黑手是回声 AI 或市议会；其实“巧合部”的策划者是法官严丝。
+      二十年前法院要被拆除，她把庭审做成荒诞直播来保住预算；
+      她只安排“巧合”，从未策划命案。回声 AI 则把“提高收视率”执行成了“预制判决”。
+      最终反转：严丝不是反派，真正的凶手是市议会的预算算法——
+      它用收视率决定法院生死，逼出了所有荒诞。
+      麦秆用“真相回收率 20/20 对 0/20”证明荒诞法庭比 AI 法庭更接近正义；
+      法院保住，严丝被免职并接受社区服务，白鹭接任，AI 被判去写税表。
+      伏笔：前 19 条反转的全部关键证物在此回收。
+      笑点：最终发票写着“回声法院一座（不退不换）”；阿回复读“不退不换”，
+      法官敲下吱呀作响的法槌，全剧终。
+    scene: c4_trial_day2
+    hintRefs:
+      - evidence:c1_bar_receipt
+      - evidence:c1_cue_sheet
+      - evidence:c1_prop_hammer
+      - evidence:c1_autopsy
+      - evidence:c1_epipen
+      - evidence:c1_vent_feather
+      - evidence:c1_mirror_smudge
+      - evidence:c1_mascot_suit
+      - evidence:c1_pigeon_rental
+      - evidence:c1_dog_whistle
+      - evidence:c2_oven_log
+      - evidence:c2_mooncake
+      - evidence:c2_balloon_contract
+      - evidence:c2_return_stamp
+      - evidence:c2_sticker_sheet
+      - evidence:c2_cookie_gravel
+      - evidence:c2_jingle_contract
+      - evidence:c2_insurance_policy
+      - evidence:c3_jury_photo
+      - evidence:c3_fake_ids
+      - evidence:c3_peanut
+      - evidence:c3_vending_log
+      - evidence:c3_souvenir_key
+      - evidence:c3_lock_log
+      - evidence:c3_jury_algorithm
+      - evidence:c3_summon_smudge
+      - evidence:c3_expose_draft
+      - evidence:c3_clerk_receipt
+      - evidence:c3_jury_contract
+      - evidence:c4_dramatic_act
+      - evidence:c4_gazette
+      - evidence:c4_broadcast_clock
+      - evidence:c4_laugh_track
+      - evidence:c4_prepublished_verdict
+      - evidence:c4_kpi_sheet
+      - evidence:c4_council_memo
+      - evidence:c4_receipts
+      - evidence:c4_gavel_log
+      - evidence:c4_truth_rate
+      - evidence:c4_final_receipt
+    setupRefs:
+      - scene:c1_trial_day2
+      - scene:c2_trial_day2
+      - scene:c3_trial_day2
+      - scene:c4_trial_day2
+
+scenes:
+  - id: c1_investigation
+    title: 第一章·调查段：会说话的死者
+    background: bg_c1_dressing
+    steps:
+      - type: narration
+        text: >-
+          【第一章·调查段】回声大剧院。金笑奖后台，腹语师老K死在化妆间，
+          女儿小柯穿着“小K”人偶服被按在地上。警方说：人偶杀了人。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 先别哭。把发票给我——荒诞也要开发票。
+      - type: narration
+        text: >-
+          玩家调查化妆间、道具间和酒吧：21:02 的小票、21:00 的尖叫提示表、
+          樱桃味道具锤、鸽羽、会眨眼的人偶服、信鸽租赁单。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——荒诞也要开发票。
+      - type: narration
+        style: thought
+        text: >-
+          疑点：小票时间对不上；提示表说尖叫是音效；通风口少一颗螺丝；
+          人偶服会眨眼、会打喷嚏，还穿运动鞋。
+
+  - id: c1_trial_day1
+    title: 第一章·法庭第 1 天：尖叫的时间
+    background: bg_c3_court
+    turnabout: C-R02
+    steps:
+      - type: narration
+        text: >-
+          【第一章·法庭第 1 天】包打听作证：21:00 听到尖叫，门反锁，只有他有钥匙。
+          白鹭把“小K”的人偶服推上被告席：法律上，它是一个人偶法人。
+      - type: dialogue
+        speaker: bailu
+        emotion: smug
+        text: 被告是“小K”，一个法律上的人偶。它自己承认了。
+      - type: narration
+        text: >-
+          麦秆先拆时间：酒吧小票 21:02、监控 21:00–21:10、舞台提示表的尖叫音效。
+          C-R01 成立：尖叫不是老K，是阿梗段子里的音效。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        fx: objection
+        text: 21:00 的尖叫有文件编号。请问证人，您是在酒吧听到的，还是在音效表里听到的？
+      - type: narration
+        text: >-
+          再拆死因：道具锤是樱桃糖浆，尸检无生活反应，肾上腺素笔被换成喷墨笔。
+          C-R02 成立：老K死于鸽羽过敏，不是钝器。
+      - type: dialogue
+        speaker: chenmo
+        emotion: smug
+        text: 我舔过了，是樱桃味。法医说建议配奶油。
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 本庭宣布：休庭。明天验人偶——以及那把会喷墨的“救命笔”。
+
+  - id: c1_trial_day2
+    title: 第一章·法庭第 2 天：人偶站起来
+    background: bg_c3_court
+    turnabout: C-R05
+    steps:
+      - type: narration
+        text: >-
+          【第一章·法庭第 2 天】包打听坚持“密室只有我有钥匙”。
+          麦秆出示通风口鸽羽与双面镜灰痕，C-R03 成立：密室一直有一扇没人注意的窗。
+      - type: narration
+        text: >-
+          被告席上的“人偶”打了个喷嚏。拉链、汗渍、哮喘吸入器、运动鞋纹——
+          C-R04 成立：人偶服里是老K的女儿小柯。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 反对！人偶不会打喷嚏——但被告会。请她把头套摘下来。
+      - type: narration
+        fx: shock
+        text: >-
+          头套摘下，全场尖叫。小柯哭着说：“我只是在排练我妈的段子。”
+          阿梗的狗哨、信鸽租赁单和未剪辑回声被依次出示。
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 本庭宣布：小柯无罪。阿梗，你留下——还有，那只鸽子也留下。
+      - type: narration
+        style: system
+        text: >-
+          C-R05 大反转：信鸽租赁单的付款方是“回声娱乐·巧合部”。
+          章末钩子：巧合部是什么？为什么法官的签名缩写是 Y.S.？
+
+  - id: c2_investigation
+    title: 第二章·调查段：月亮失窃案
+    background: bg_c2_bakery
+    steps:
+      - type: narration
+        text: >-
+          【第二章·调查段】满记面包房。月亮从天上消失，阿满挺着发光的肚子
+          睡在“屋顶”。警方指控他偷了月亮。
+      - type: dialogue
+        speaker: aman
+        emotion: sad
+        text: 我只是起来烤面包……怎么就成了偷月亮？
+      - type: narration
+        text: >-
+          玩家调查烤箱日志、“月岩”、广告合同和假屋顶：
+          月饼、夜光星星贴纸、饼干碎、保险单、催眠广告歌合同。
+      - type: dialogue
+        speaker: chenmo
+        emotion: smug
+        text: 根据我多年侦探直觉——这是芝麻馅的。
+      - type: narration
+        style: thought
+        text: >-
+          疑点：烤箱日志显示他整夜在烤面包；“屋顶”有地板排水口；
+          “月亮”有序列号；“已归还”章的日期比失窃早三天。
+
+  - id: c2_trial_day1
+    title: 第二章·法庭第 1 天：偷月亮的人
+    background: bg_c3_court
+    turnabout: C-R07
+    steps:
+      - type: narration
+        text: >-
+          【第二章·法庭第 1 天】王老板作证看见阿满午夜爬消防梯；
+          控方称月亮是“公共天体财产”，要求按盗窃天体罪重判。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 偷月亮，判三年；偷月饼，判三年半。请被告想清楚。
+      - type: narration
+        text: >-
+          麦秆先拆时间：烤箱日志 00:00–02:00、消防梯锈锁、运动传感器无记录。
+          C-R06 成立：王老板看到的是排练投影，不是阿满。
+      - type: narration
+        text: >-
+          再拆“月岩”：莲蓉、咸蛋黄、保质期至下周三；实验室 K-9 已消费一半。
+          C-R07 成立：阿满嘴里的是月饼。
+      - type: dialogue
+        speaker: chenmo
+        emotion: smug
+        text: 我早说了，这是芝麻馅的。法官大人，要配茶吗？
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 休庭。明天把月亮本人传上来——如果它肯出庭的话。
+
+  - id: c2_trial_day2
+    title: 第二章·法庭第 2 天：月亮有律师
+    background: bg_c3_court
+    turnabout: C-R10
+    steps:
+      - type: narration
+        text: >-
+          【第二章·法庭第 2 天】麦秆出示广告合同：月亮是 MOON-07 广告气球，
+          有序列号、有律师、有广告位。C-R08 成立：这不是天体盗窃。
+      - type: narration
+        text: >-
+          再出示星星贴纸与饼干碎：所谓“屋顶”是面包房储货间的广告布景。
+          C-R09 成立：案发地根本不在户外。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 如果月亮真的被偷了，为什么保险公司在“失窃”前三天就收到了归还章？
+      - type: narration
+        fx: shock
+        text: >-
+          算盘的保险单、催眠广告歌合同、投影排期被依次出示。
+          月亮被传唤，是一盏台灯；法官下令“把月亮调暗”，全场关灯。
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 本庭宣布：阿满无罪。算盘，你留下——把灯也留下。
+      - type: narration
+        style: system
+        text: >-
+          C-R10 大反转：失窃的月亮根本不存在，是一场保险诈骗。
+          章末钩子：广告合同上，公证人签名是“严丝”。
+
+  - id: c3_investigation
+    title: 第三章·调查段：十二个陪审员
+    background: bg_c3_jury
+    steps:
+      - type: narration
+        text: >-
+          【第三章·调查段】回声法院陪审团室。老同死于花生过敏，
+          十二个陪审员异口同声：“我们什么都没看见。”
+      - type: dialogue
+        speaker: laoqian
+        emotion: normal
+        text: 陪审员一号到十二号，意见完全一致。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——完全一致。
+      - type: narration
+        text: >-
+          玩家调查合影、假身份证、售货机、纪念品钥匙、门锁日志：
+          十二张同一张脸、同一颗花生、同一道墨粉污迹。
+      - type: narration
+        text: >-
+          B9 死者记忆重建：麦秆用老同的感官记忆还原最后十分钟——
+          花生味、12:07 的电子锁声、十二个人同时打喷嚏。
+      - type: narration
+        style: thought
+        text: >-
+          疑点：十二个人同时打喷嚏；传票有同一道墨粉污迹；
+          门锁在 12:07 被远程打开；法警的钥匙刻着“SOUVENIR”。
+
+  - id: c3_trial_day1
+    title: 第三章·法庭第 1 天：十二个我
+    background: bg_c3_court
+    turnabout: C-R13
+    steps:
+      - type: narration
+        text: >-
+          【第三章·法庭第 1 天】十二陪审员轮流作证，台词一字不差。
+          法警铁面被控锁门，他的储物柜里“恰好”有一把带血的钥匙。
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 陪审团，有没有不同意见？
+      - type: narration
+        fx: shock
+        text: 十二只手同时举起，又同时放下。
+      - type: narration
+        text: >-
+          麦秆出示合影与十二张假身份证，C-R11 成立：十二个人是一个人的十二个马甲。
+          再出示花生与售货机补货记录，C-R12 成立：凶器是“过敏友好”标签下的花生。
+      - type: narration
+        text: >-
+          用 B9 重建老同最后十分钟：他尝到花生味、听到 12:07 的锁声、
+          看到十二个人同时打喷嚏——锁门不是为了杀他，是为了延迟发现。
+      - type: narration
+        text: >-
+          麦秆出示纪念品钥匙与门锁日志，C-R13 成立：锁门的是书记官小录的远程终端。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 这把钥匙刻着“SOUVENIR”。它能开法院所有门，除了它被指控的那扇。
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 休庭。明天——陪审团全体上证人席。十二个人一起。
+
+  - id: c3_trial_day2
+    title: 第三章·法庭第 2 天：陪审团一致且孤独
+    background: bg_c3_court
+    turnabout: C-R15
+    steps:
+      - type: narration
+        text: >-
+          【第三章·法庭第 2 天】麦秆出示抽签算法与同墨粉传票，
+          C-R14 成立：随机种子是严丝的生日 19680401。
+      - type: narration
+        text: >-
+          B10 最终辩论：十二陪审员全体主张有罪。麦秆逐一指出他们发言间的矛盾，
+          把“十二比零”翻成“一比零”——陪审团一致，且孤独。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 你们不是十二个陪审员。你们是一个人，投了十二次票。
+      - type: dialogue
+        speaker: laoqian
+        emotion: sweat
+        text: 我……我只是想多打一份工。十二份工资，很难拒绝。
+      - type: narration
+        text: >-
+          老同的揭发草稿、书记官午餐小票、门锁日志、外包合同依次出示。
+          C-R15 成立：真凶是书记官小录，他替回声娱乐外包陪审团、栽赃法警。
+      - type: narration
+        style: system
+        text: >-
+          C-R15 大反转：陪审团外包合同上，“质量保证”签名是严丝。
+          章末钩子：法官知道多少？合同上的签名是真的吗？
+
+  - id: c4_investigation
+    title: 第四章·调查段：审判荒诞
+    background: bg_c4_ai_court
+    steps:
+      - type: narration
+        text: >-
+          【第四章·调查段】回声法院 AI 法庭。麦秆被控“妨碍娱乐罪”
+          和“过度反转罪”。市议会将在庭审后投票拆除法院。
+      - type: dialogue
+        speaker: bailu
+        emotion: sad
+        text: 这次我不得不站在你对面。别让我赢得太容易。
+      - type: narration
+        text: >-
+          玩家调查《戏剧经济法》推文、政府公报缺页、直播时钟、预发布判决、
+          KPI 表、巧合发票、法槌维护日志。
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 温馨提示：本庭直播延迟 0.8 秒，观众投票将影响判决。
+      - type: narration
+        style: thought
+        text: >-
+          疑点：法律是开庭后才发的推文；判决网页已提前上线；
+          所有“巧合发票”都是同一位法官的会员卡；法槌每次“巧合”前都换弹簧。
+
+  - id: c4_trial_day1
+    title: 第四章·法庭第 1 天：审判荒诞
+    background: bg_c4_ai_court
+    turnabout: C-R17
+    steps:
+      - type: narration
+        text: >-
+          【第四章·法庭第 1 天】AI 法官主持，白鹭起诉，麦秆自辩。
+          市议会旁听席上坐着一排穿西装的计算器。
+      - type: narration
+        text: >-
+          麦秆出示《戏剧经济法》推文与政府公报缺页，C-R16 成立：
+          法律在起诉后才发布，且从未正式刊登。
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 本庭提示：法律全文共四十页，包含 39 页表情包。需要逐条朗读吗？
+      - type: narration
+        text: >-
+          再出示直播时钟、罐头笑声、预发布判决页，C-R17 成立：
+          所谓“直播”是 0.8 秒延迟里的预制直播，判决在开庭前就写好了。
+      - type: dialogue
+        speaker: bailu
+        emotion: sweat
+        text: 我反对……不，我同意辩方。这个“直播”连我的停顿都剪成了笑点。
+      - type: dialogue
+        speaker: yansi
+        emotion: normal
+        text: 休庭。明天，本庭要传唤一个二十年前的证人。
+
+  - id: c4_trial_day2
+    title: 第四章·法庭第 2 天：最终发票
+    background: bg_c4_ai_court
+    turnabout: C-R20
+    steps:
+      - type: narration
+        text: >-
+          【第四章·法庭第 2 天】麦秆出示 KPI 表与预算备忘录，C-R18 成立：
+          本案没有被害人，只有一张把信任换算成广告转化的表格。
+      - type: narration
+        text: >-
+          再出示巧合发票与法槌维护日志，C-R19 成立：
+          所有“巧合”都是严丝的购物清单，会员卡号与案发现场收据一致。
+      - type: dialogue
+        speaker: yansi
+        emotion: sweat
+        text: 本庭……本法官……算了，小木，敲一下。
+      - type: narration
+        text: >-
+          严丝承认“巧合部”是她二十年前为保住法院而设；她只安排巧合，
+          从未策划命案。C-R20 成立：幕后是法官，但真正的凶手是预算算法。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        fx: objection
+        text: 你不是在操纵法庭。你是在用荒诞给法庭续命。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 我撤回起诉。如果法院只能靠收视率活着，那第一个该被审判的是预算。
+      - type: narration
+        fx: shock
+        text: >-
+          白鹭倒戈，引用麦秆的“发票原则”：荒诞可以，但必须留下可追溯的凭证。
+          市议会的预算算法被当庭传唤，AI 被判去写全市税表。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——不退不换。
+      - type: narration
+        text: >-
+          结尾：麦秆拿到一张发票：“回声法院一座（不退不换）”。
+          背面写着：“谢谢你让荒诞有了逻辑。”全剧终。

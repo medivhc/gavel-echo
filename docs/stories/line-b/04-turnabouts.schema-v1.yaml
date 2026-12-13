@@ -1,0 +1,323 @@
+# 剧情线 B《潮退之后》· 20 条 turnabouts（schema v1 片段）
+#
+# 用途：待第一章台本与 scene id 稳定后，整体并入 stories/line-b/story.yaml。
+# 约束：对齐 stories/schema.yaml v1；第 5/10/15/20 条 level=chapter。
+# 说明：本文件只含 turnabouts 数组，不是完整 story.yaml，不参与引擎校验。
+#
+# id 约定：
+#   scene      s01_north_dike ... s15_north_dike_ebb
+#   evidence   e01_flashlight ... e24_han_daughter_tuition
+#   statement  以 st_ 开头，后续写台本时补
+turnabouts:
+  - id: B-R01
+    type: evidence
+    level: segment
+    title: 凶器指纹不是案发夜留下的
+    description: >-
+      手电筒上的苏木指纹，来自案发当天下午他帮沈知微修车灯；指纹被自行车链条油封住，
+      事后擦拭只擦掉表层。控方“凶器指纹”不成立。
+    scene: s05_bail_hearing
+    hintRefs:
+      - evidence:e01_flashlight
+      - evidence:e05_repair_stall_cctv
+      - scene:s04_repair_stall
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s04_repair_stall
+
+  - id: B-R02
+    type: testimony
+    level: segment
+    title: 目击证人把直播画面当成了当晚记忆
+    description: >-
+      陈伯“看见黄外套推人下水”，实际混入了三天前的直播画面；苏木当晚穿雨衣，
+      球赛因暴雨停播。目击证词被媒体画面污染。
+    scene: s05_bail_hearing
+    hintRefs:
+      - statement:st_chen_radio
+      - evidence:e06_weather_log
+      - evidence:e07_sumu_raincoat
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s03_sumu_home
+
+  - id: B-R03
+    type: evidence
+    level: segment
+    title: “遗言”是提前在工作室录好的
+    description: >-
+      沈知微手机里的“如果我出事，找苏木”不是临死留言，而是提前录制；
+      背景有工作室空调提示音。录音把警方引向苏木，是死者计划的一部分。
+    scene: s05_bail_hearing
+    hintRefs:
+      - evidence:e03_shen_phone
+      - scene:s08_chaosheng_studio
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s08_chaosheng_studio
+
+  - id: B-R04
+    type: motive
+    level: segment
+    title: 20 万不是勒索，是“材料费”
+    description: >-
+      转账附言写明“材料费”，苏木一分未动；他给母亲买药只花自己的钱。
+      “勒索不成杀人”的动机崩塌。
+    scene: s05_bail_hearing
+    hintRefs:
+      - evidence:e04_transfer_200k
+      - statement:st_sumu_mother_medicine
+    setupRefs:
+      - scene:s02_detention_visit
+      - scene:s03_sumu_home
+
+  - id: B-R05
+    type: evidence
+    level: chapter
+    title: 北堤不是第一现场，尸体是被“送回”来的
+    description: >-
+      肺水硅藻与北堤海水不符，含船底防污漆颗粒与柴油；沈知微在港内某艘船上溺亡，
+      死后被潮水送回北堤。北堤是展示台，不是凶案现场。
+    scene: s05_bail_hearing
+    hintRefs:
+      - evidence:e02_autopsy
+      - evidence:e21_tide_table
+      - evidence:e22_propeller_fiber
+      - scene:s01_north_dike
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s06_yacht
+
+  - id: B-R06
+    type: evidence
+    level: segment
+    title: 白鹭号的备用 SD 卡
+    description: >-
+      游艇航行日志被删，但救生衣里的备用 SD 卡记录案发夜 22:30–23:30 停泊北堤外海；
+      陆鸿年“市政府直播会议”的不在场证明出现 12 分钟断流。
+    scene: s06_yacht
+    hintRefs:
+      - evidence:e09_yacht_sd_card
+      - evidence:e08_yacht_model
+      - statement:st_lu_live_stream
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s06_yacht
+
+  - id: B-R07
+    type: testimony
+    level: segment
+    title: 认罪直播被剪掉了后半句
+    description: >-
+      白晓直播里苏木“我杀了她”是剪辑结果；完整素材原话是“我到的时候她已经躺着”。
+      媒体证据反转为辩方证据。
+    scene: s07_live_studio
+    hintRefs:
+      - evidence:e10_raw_footage
+      - scene:s07_live_studio
+    setupRefs:
+      - scene:s07_live_studio
+
+  - id: B-R08
+    type: identity
+    level: segment
+    title: 沈知微是望潮村火灾遗属
+    description: >-
+      她是十五年前火灾死者沈玉兰的女儿，19 岁离乡，三年前回鹭港。
+      她的调查不是职业选题，是旧案复仇与追问。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e11_stopped_watch
+      - scene:s08_chaosheng_studio
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s08_chaosheng_studio
+
+  - id: B-R09
+    type: identity
+    level: segment
+    title: 苏木是十五年前的“儿童证人”
+    description: >-
+      苏木 9 岁时被诱导指认父亲纵火，证词由郑砚秋口述、杜衡代写，签名系伪造。
+      被告从“杀人犯之子”变成旧案受害者。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e12_old_case_file
+      - statement:st_sumu_nightmare
+    setupRefs:
+      - scene:s02_detention_visit
+      - scene:s10_archive
+
+  - id: B-R10
+    type: cognition
+    level: chapter
+    title: 勒索短信是暗号，苏木是信使
+    description: >-
+      “潮水几点退”是沈知微与苏木约定的证据交接暗号，短信从未提钱；
+      她约苏木是交付旧案材料，不是勒索。苏木不是凶手，是信使；案件核心转向十五年前。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e03_shen_phone
+      - evidence:e13_old_usb
+      - evidence:e04_transfer_200k
+    setupRefs:
+      - scene:s02_detention_visit
+      - scene:s09_courtroom
+
+  - id: B-R11
+    type: evidence
+    level: segment
+    title: 起火点在化工仓库，不在苏家柴房
+    description: >-
+      2011 年消防原始报告显示起火点为村口化工仓库，仓库违规堆放废溶剂；
+      现卷宗里的鉴定页被调包。
+    scene: s10_archive
+    hintRefs:
+      - evidence:e14_fire_report_2011
+      - evidence:e12_old_case_file
+    setupRefs:
+      - scene:s10_archive
+      - scene:s11_wangchao_village
+
+  - id: B-R12
+    type: testimony
+    level: segment
+    title: 何秀莲的烧伤来自偷排污样本
+    description: >-
+      她不是救火受伤，而是去仓库偷排污样本时被烧；她手里有十五年前的水样瓶，
+      一直被陆鸿年以苏木的命要挟。
+    scene: s12_hexiulian_home
+    hintRefs:
+      - evidence:e15_water_sample
+      - statement:st_he_iron_box
+    setupRefs:
+      - scene:s03_sumu_home
+      - scene:s12_hexiulian_home
+
+  - id: B-R13
+    type: identity
+    level: segment
+    title: 郑砚秋就是泄密者
+    description: >-
+      她保存了十五年前被撕掉的上级批示，并把它泄露给沈知微；
+      审判者同时是旧案的共犯与忏悔者。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e16_suppressed_order
+      - statement:st_zheng_court_cannot_hold
+    setupRefs:
+      - scene:s08_chaosheng_studio
+      - scene:s09_courtroom
+
+  - id: B-R14
+    type: evidence
+    level: segment
+    title: “老办法”的授权者是周秉坤
+    description: >-
+      陆鸿年录音里的“按十五年前的老办法”，签字人不是陆，是现任常务副市长周秉坤；
+      个人犯罪升级为制度共谋。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e17_zhou_signature
+      - evidence:e16_suppressed_order
+    setupRefs:
+      - scene:s10_archive
+      - scene:s11_wangchao_village
+
+  - id: B-R15
+    type: identity
+    level: chapter
+    title: 苏望山不是纵火者，是救火者
+    description: >-
+      十五年前纵火是韩峙奉陆鸿年之命烧仓库灭证；苏望山去救火、报警，
+      因陆威胁“你儿子当晚也在现场”而认罪。英雄变囚犯，父亲替儿子顶下整座城的罪。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e18_su_wangshan_letter
+      - evidence:e12_old_case_file
+      - statement:st_sumu_fire_nightmare
+    setupRefs:
+      - scene:s02_detention_visit
+      - scene:s03_sumu_home
+      - scene:s11_wangchao_village
+
+  - id: B-R16
+    type: evidence
+    level: segment
+    title: 项链是微型摄像头
+    description: >-
+      尸体清单里的“损坏吊坠”是沈知微的项链摄像头，落水后仍工作 11 分钟；
+      48 小时自动上传，但被警方以“非法窃听”扣押。
+    scene: s13_evidence_room
+    hintRefs:
+      - evidence:e19_necklace_camera
+      - statement:st_ye_always_wears_it
+    setupRefs:
+      - scene:s02_detention_visit
+      - scene:s08_chaosheng_studio
+
+  - id: B-R17
+    type: testimony
+    level: segment
+    title: 韩峙翻供：陆鸿年亲手溺死她
+    description: >-
+      韩峙承认自己只抢证据、抬尸上船；陆鸿年在游艇上亲手溺死沈知微。
+      他描述的锚绳结法与物证吻合。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e24_han_daughter_tuition
+      - evidence:e22_propeller_fiber
+    setupRefs:
+      - scene:s06_yacht
+      - scene:s09_courtroom
+
+  - id: B-R18
+    type: identity
+    level: segment
+    title: 陆鸿年的“实时直播”是预录+换脸
+    description: >-
+      直播背景钟、窗外雨停时间、耳返指令都证明画面是提前录制；
+      白晓反水，播放完整素材，陆的不在场证明崩塌。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e10_raw_footage
+      - statement:st_lu_live_stream
+      - scene:s07_live_studio
+    setupRefs:
+      - scene:s07_live_studio
+      - scene:s09_courtroom
+
+  - id: B-R19
+    type: evidence
+    level: segment
+    title: 两次移尸的物理闭环
+    description: >-
+      游艇螺旋桨检出死者衣物纤维；潮汐表与肺水分布证明尸体被移动两次：
+      韩峙抬上船，陆鸿年溺死后“送回”北堤。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e22_propeller_fiber
+      - evidence:e21_tide_table
+      - evidence:e02_autopsy
+    setupRefs:
+      - scene:s01_north_dike
+      - scene:s06_yacht
+
+  - id: B-R20
+    type: cognition
+    level: chapter
+    title: 她不是被灭口的受害者，是把自己变成证据的公诉人
+    description: >-
+      沈知微患脑瘤只剩三个月，早知自己可能死；她把旧案材料拆成四份留给苏木、郑砚秋、
+      白晓、叶蓁，并布置项链摄像头、定时邮件、暗号短信。她无法控制怎么死，
+      但算准了死后谁能拼出真相。这不是一桩谋杀案，而是一个人用死亡提起的公诉。
+    scene: s09_courtroom
+    hintRefs:
+      - evidence:e20_four_letters
+      - evidence:e23_medical_record
+      - evidence:e19_necklace_camera
+      - scene:s15_north_dike_ebb
+    setupRefs:
+      - scene:s08_chaosheng_studio
+      - scene:s09_courtroom
+      - scene:s13_evidence_room

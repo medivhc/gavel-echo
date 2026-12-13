@@ -174,7 +174,11 @@
           if (!Array.isArray(step.rules) || !step.rules.length) err("证言缺少 rules", path);
           (step.rules || []).forEach((r, i) => {
             if (!stmtIds.has(r.statement)) err("规则引用了不存在的证言句 " + r.statement, path + ".rules[" + i + "]");
-            if (!evs.has(r.evidence)) err("规则引用了不存在的证物 " + r.evidence, path + ".rules[" + i + "]");
+            if (typeof r.evidence === "string" && r.evidence.indexOf("profile:") === 0) {
+              if (!chars.has(r.evidence.slice(8))) err("规则引用了不存在的人物档案 " + r.evidence, path + ".rules[" + i + "]");
+            } else if (!evs.has(r.evidence)) {
+              err("规则引用了不存在的证物 " + r.evidence, path + ".rules[" + i + "]");
+            }
             if (r.turnabout && !turnabouts.has(r.turnabout)) err("规则引用了不存在的反转 " + r.turnabout, path + ".rules[" + i + "]");
             (r.reply || []).forEach((st, j) => checkStep(st, path + ".rules[" + i + "].reply[" + j + "]"));
           });

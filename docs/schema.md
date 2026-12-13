@@ -283,6 +283,36 @@ scenes:
 
 ---
 
+### 7.7 `mechanism`（ACCEPTANCE 机制层）/ `add_profile`
+
+```yaml
+- { type: add_profile, profile: xiaoke }   # A6 人物档案入册
+
+- type: mechanism
+  id: m_logic                             # 唯一 id，读档恢复用
+  kind: logic                             # A5/A7-A11、B7-B10
+  prompt: 把两条事实连起来。
+  penalty: 1
+  consult: 门锁时间与午餐小票在同一分钟附近。  # B11 连错两次的救场提示
+  rounds:
+    - prompt: 选择两条事实
+      select: 2
+      correct: [f_time, f_food]
+      hint: 注意 12:05 与 12:07。
+      targets:
+        - { id: f_time, name: 12:07 门锁指令 }
+        - { id: f_food, name: 12:05 食堂小票 }
+      success:
+        - { type: narration, text: 结论：书记官远程锁门。 }
+  success:
+    - { type: narration, text: 逻辑整合完成。 }
+```
+
+`kind` 取值与机制对应见 `docs/mechanisms.md`。`psyche_lock` 用 `locks`（红锁可出示、黑锁不可强解）；
+`final_debate` 用 `votes` 指定所需翻转票数；`memory` 的每轮可加 `sense`。
+证言规则可用 `evidence: profile:<characterId>` 出示人物档案（B4）；`choice` 支持
+`penalty` + `options[].correct/wrongText` 实现 B13 法官提问。
+
 ## 8. 条件与状态
 
 引擎维护两份状态：

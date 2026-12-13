@@ -1,0 +1,346 @@
+# =============================================================================
+# gavel-echo · 机制试炼场（W-01 引擎验收用）
+# 访问：index.html?story=stories/mechanisms/story.yaml
+# 覆盖 ACCEPTANCE：A5/A7/A8/A9/A10/A11、B7/B8/B9/B10/B11/B13
+# =============================================================================
+meta:
+  id: mechanism-lab
+  title: 机制试炼场
+  subtitle: 引擎验收 · 全机制
+  chapter: 1
+  line: demo
+  author: W-01
+  version: 1
+  start: lab
+  synopsis: 用最短流程跑通调查与法庭的全部交互机制，便于回归测试。
+
+characters:
+  - id: judge
+    name: 大隈法官
+    color: "#d8b45a"
+    side: center
+    art: { kind: portrait, hair: bald, accessory: beard, outfit: "#3b2f4a", accent: "#d8b45a" }
+  - id: defense
+    name: 御堂 律
+    color: "#7fb2ff"
+    side: left
+    art: { kind: portrait, hair: spiky, outfit: "#1f3b73", accent: "#d64545" }
+  - id: witness
+    name: 田所 勤
+    color: "#e0a45f"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#6b5a3e", accent: "#b99b62" }
+  - id: assistant
+    name: 阿回
+    color: "#8a6d3b"
+    side: left
+    art: { kind: portrait, hair: short, outfit: "#8a6d3b", accent: "#f2c14e" }
+
+backgrounds:
+  - id: courtroom
+    name: 机制试炼场
+    art: { kind: courtroom, seed: 7 }
+
+evidence:
+  - id: ev_key
+    name: 铜钥匙
+    desc: 刻着“SOUVENIR”。
+    detail: 礼品店纪念品，打不开电子锁。
+    art: { kind: prop, palette: amber, seed: 1 }
+  - id: ev_note
+    name: 便签
+    desc: “12:07 在食堂。”
+    detail: 书记官的字迹。
+    art: { kind: document, palette: gray, seed: 2 }
+  - id: ev_hammer
+    name: 道具锤
+    desc: 樱桃味。
+    detail: 可旋转查看底部刻字。
+    art: { kind: prop, palette: crimson, seed: 3 }
+
+scenes:
+  - id: lab
+    title: 机制试炼场
+    background: courtroom
+    steps:
+      - type: narration
+        text: >-
+          这里不是案件，是引擎的试炼场。接下来依次体验：
+          逻辑整合、脑内整理、科学搜查、案件重建、看穿、心理分析、
+          死者记忆、3D 证物、法官提问、心灵枷锁、最终辩论。
+      - type: add_evidence
+        evidence: ev_key
+      - type: add_evidence
+        evidence: ev_note
+      - type: add_evidence
+        evidence: ev_hammer
+      - type: add_profile
+        profile: witness
+      - type: dialogue
+        speaker: assistant
+        emotion: normal
+        text: 答错会扣血；连错两次，我会给你提示。
+
+      # A9 逻辑整合
+      - type: mechanism
+        id: m_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把两条“注意到的事实”连起来。
+        rounds:
+          - prompt: 选择两条能推出结论的事实
+            select: 2
+            correct: [f_time, f_food]
+            hint: 门锁时间与午餐小票在同一分钟附近。
+            targets:
+              - { id: f_time, name: 12:07 门锁指令, desc: 来源：书记官终端 }
+              - { id: f_food, name: 12:05 食堂小票, desc: 书记官点了双份三明治 }
+              - { id: f_rain, name: 当天有雨, desc: 与推论无关 }
+            success:
+              - type: narration
+                text: 结论：小录 12:05 在食堂，12:07 用终端远程锁门。
+          - prompt: 再选一条能补强动机的事实
+            correct: [f_draft]
+            targets:
+              - { id: f_draft, name: 老同的揭发草稿, desc: 要揭发外包陪审团 }
+              - { id: f_cat, name: 法官的猫粮, desc: 与本案无关 }
+            success:
+              - type: narration
+                text: 动机成立：老同要揭发，小录必须让他“意外”过敏。
+
+      # A11 脑内整理
+      - type: mechanism
+        id: m_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把散乱情报重组为“值得追问的点”。
+        rounds:
+          - prompt: 选出三个最值得追问的方向
+            select: 3
+            correct: [q_who, q_how, q_why]
+            targets:
+              - { id: q_who, name: 谁有终端权限？ }
+              - { id: q_how, name: 门是怎么锁的？ }
+              - { id: q_why, name: 谁受益于“十二比零”？ }
+              - { id: q_weather, name: 当天天气如何？ }
+            success:
+              - type: narration
+                text: 三条线合并成一条：小录 → 终端 → 外包合同。
+
+      # A7 科学搜查
+      - type: mechanism
+        id: m_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】选择工具与调查点，找出被清洗过的血迹。
+        rounds:
+          - prompt: 用哪种工具、查哪里？
+            select: 2
+            correct: [t_luminol, s_locker]
+            hint: 鲁米诺遇血会发蓝光。
+            targets:
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol }
+              - { id: t_metal, name: 金属探测器, tool: metal }
+              - { id: s_locker, name: 储物柜内壁, desc: 有擦拭痕迹 }
+              - { id: s_door, name: 门把手, desc: 已采样 }
+            success:
+              - type: narration
+                text: 储物柜内壁检出清洗过的血迹；指纹比对指向同一人。
+
+      # A10 案件重建
+      - type: mechanism
+        id: m_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建 12:05—12:10。
+        rounds:
+          - prompt: 选出与时间线一致的两条数据
+            select: 2
+            correct: [r_canteen, r_terminal]
+            targets:
+              - { id: r_canteen, name: 12:05 食堂小票 }
+              - { id: r_terminal, name: 12:07 终端指令 }
+              - { id: r_key, name: 12:07 机械钥匙开门, desc: 与电子日志矛盾 }
+            success:
+              - type: narration
+                text: 重建通过：食堂 → 终端 → 远程锁门。机械钥匙是误导。
+
+      # B7 看穿
+      - type: mechanism
+        id: m_perception
+        kind: perception
+        prompt: 【B7 看穿】证人语速放慢。指认他重复出现的小动作。
+        rounds:
+          - prompt: 哪一个动作在每次说谎时出现？
+            correct: [p_sleeve]
+            hint: 注意“不知道”三个字之后的动作。
+            targets:
+              - { id: p_sleeve, name: 摸左袖口, desc: 出现 3 次 }
+              - { id: p_tie, name: 摸领结, desc: 出现 1 次 }
+            success:
+              - type: narration
+                text: 看穿成功：袖口里藏着第二枚钥匙。错误指认不扣血。
+
+      # B8 心理分析
+      - type: mechanism
+        id: m_mood
+        kind: mood_matrix
+        prompt: 【B8 心理分析】指出情绪矩阵中的矛盾。
+        rounds:
+          - prompt: 哪一句的“恐惧”掩盖了“愤怒”？
+            correct: [e3]
+            targets:
+              - { id: e1, name: “我很害怕”, emotion: fear }
+              - { id: e2, name: “我报了警”, emotion: joy }
+              - { id: e3, name: “我无冤无仇”, emotion: angry, desc: 愤怒值高于恐惧值 }
+            success:
+              - type: narration
+                text: 矛盾命中：他不是目击者，是想借新闻搞垮对手。
+
+      # B9 死者记忆
+      - type: mechanism
+        id: m_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感修正死者的主观记忆。
+        rounds:
+          - prompt: 视觉：最后看见的是什么？
+            sense: 视觉
+            correct: [v_feather]
+            targets:
+              - { id: v_feather, name: 通风口的鸽羽 }
+              - { id: v_hammer, name: 举起锤子的人偶, desc: 疼痛造成的错觉 }
+            success:
+              - type: narration
+                text: 视觉修正：不是人偶，是鸽子。
+          - prompt: 听觉：尖叫声之前听见了什么？
+            sense: 听觉
+            correct: [a_whistle]
+            targets:
+              - { id: a_whistle, name: 一声极尖的狗哨 }
+              - { id: a_laugh, name: 观众的笑声, desc: 时间在后 }
+            success:
+              - type: narration
+                text: 听觉修正：20:45 狗哨，21:00 才是伪造的尖叫。
+
+      # A8 3D 证物
+      - type: mechanism
+        id: m_3d
+        kind: evidence3d
+        prompt: 【A8 3D 证物】旋转道具锤，找出底部的刻字。
+        rounds:
+          - prompt: 选择你看到的刻字
+            correct: [d_best]
+            targets:
+              - { id: d_best, name: “金笑奖·最佳道具” }
+              - { id: d_real, name: “请勿真的敲人” }
+            success:
+              - type: narration
+                text: 刻字确认：这是舞台道具，不是真凶器。
+
+      # B13 法官提问（choice + penalty）
+      - type: choice
+        prompt: 【B13 法官提问】死因是什么？答错扣血。
+        penalty: 1
+        options:
+          - text: 鸽羽过敏
+            correct: true
+            steps:
+              - type: narration
+                text: 回答正确：死因是过敏，头部伤为死后形成。
+          - text: 被道具锤砸死
+            correct: false
+            wrongText: 尸检说伤口没有生活反应。再想想。
+
+      # A5 心灵枷锁
+      - type: mechanism
+        id: m_locks
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】红锁可以出示证物解；黑锁是无意识秘密，不可强解。
+        locks:
+          - id: lk_red
+            level: red
+            text: 他在刻意隐瞒“钥匙”的事。
+            evidence: ev_key
+            success:
+              - type: narration
+                text: 红锁碎裂：他承认钥匙只是纪念品。
+          - id: lk_black
+            level: black
+            text: 他把母亲的死当成自己的错。
+        rounds:
+          - prompt: 红锁已解，继续。
+            correct: [done]
+            targets:
+              - { id: done, name: 继续 }
+        success:
+          - type: narration
+            text: 黑锁仍在，但已经松动。它需要真相，不是证物。
+
+      # B10 最终辩论
+      - type: mechanism
+        id: m_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】指认陪审员发言间的矛盾，翻转至少 2 票。
+        votes: 2
+        rounds:
+          - prompt: 第一处矛盾
+            correct: [j1]
+            votes: 1
+            targets:
+              - { id: j1, name: 一号说被告 12:07 在陪审团室 }
+              - { id: j2, name: 五号说被告 12:07 在食堂 }
+            success:
+              - type: narration
+                text: 翻转 1 票。
+          - prompt: 第二处矛盾
+            correct: [j2]
+            votes: 1
+            targets:
+              - { id: j2, name: 五号说被告 12:07 在食堂 }
+              - { id: j1, name: 一号说被告 12:07 在陪审团室 }
+            success:
+              - type: narration
+                text: 翻转 2 票，达到半数。
+        success:
+          - type: narration
+            text: 判决被推翻。最终辩论机制通过。
+
+      # B1/B2/B3/B4/B5 证言 × 人物档案
+      - type: testimony
+        id: t_mech
+        title: 机制证言
+        speaker: witness
+        health: 3
+        consult: 先看“目击者”和“钥匙”两句话，哪一句能被档案或证物直接击穿。
+        statements:
+          - id: ts1
+            text: 我是当晚唯一的目击者。
+            hint: 人物档案也可能说谎。
+            press:
+              - type: dialogue
+                speaker: witness
+                emotion: sweat
+                text: 我……我只是路过。
+          - id: ts2
+            text: 这把钥匙能打开法院所有的门。
+            hint: 钥匙上刻着什么？
+        rules:
+          - statement: ts1
+            evidence: profile:witness
+            reply:
+              - type: narration
+                fx: objection
+                text: 出示人物档案：你不是目击者，你是被告的助手。档案里的雇佣记录出卖了你。
+          - statement: ts2
+            evidence: ev_key
+            reply:
+              - type: narration
+                text: 钥匙上刻着“SOUVENIR”——它只是礼品店纪念品，打不开任何门。
+        outro:
+          - type: narration
+            text: B4 人物档案出示、B3 证物矛盾、B2 追问均已通过。
+
+      - type: dialogue
+        speaker: judge
+        emotion: normal
+        text: 本庭宣布：机制试炼，全部通过。
+      - type: end
+        title: 机制试炼完成
+        ending: true_end
+        text: ACCEPTANCE A5/A7–A11、B7–B10、B11、B13 均已跑通。

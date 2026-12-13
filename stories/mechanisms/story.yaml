@@ -336,6 +336,78 @@ scenes:
           - type: narration
             text: B4 人物档案出示、B3 证物矛盾、B2 追问均已通过。
 
+      # A1 场景移动 / 隐藏地点
+      - type: travel
+        prompt: 第一试炼室完成。前往下一间。
+        locations:
+          - id: to_lab2
+            name: 第二试炼室
+            desc: 继续验收 A1/A3/A4/A12/B14。
+            scene: lab2
+          - id: hidden_room
+            name: 隐藏的证物间（新地点）
+            desc: 收集到铜钥匙后解锁。
+            hidden: true
+            requiresEvidence: ev_key
+            scene: lab2
+          - id: locked_room
+            name: 上锁的档案室
+            desc: 需要便签才能进入。
+            requiresEvidence: ev_note
+            scene: lab2
+
+  - id: lab2
+    title: 第二试炼室
+    background: courtroom
+    day: 2
+    location: 机制试炼场 · 第二室
+    steps:
+      - type: narration
+        text: 【A3 对话话题 / A4 出示证物 / A12 调查门控】最后一间试炼室。
+      # A3 话题
+      - type: topics
+        prompt: 要问助手什么？
+        character: assistant
+        exitText: 问完了
+        topics:
+          - id: top_ok
+            name: 你们在试炼什么？
+            desc: 了解验收范围。
+            once: true
+            steps:
+              - type: dialogue
+                speaker: assistant
+                text: 从调查到法庭，A1 到 A12、B1 到 B16，一个都不能少。
+          - id: top_profile
+            name: 关于那位证人
+            desc: 他的档案已经入册。
+            once: true
+            requiresProfile: witness
+            steps:
+              - type: dialogue
+                speaker: assistant
+                text: 人物档案也能当证物出示——这就是 A6 与 B4。
+      # A4 出示证物给人物
+      - type: ask_evidence
+        prompt: 把便签拿给助手看，也许能引出新对话。
+        character: assistant
+        once: true
+        wrongText: 助手摇摇头：这个和现在要说的事无关。
+        answers:
+          - ref: evidence:ev_key
+            steps:
+              - type: dialogue
+                speaker: assistant
+                text: 这把纪念品钥匙打不开电子锁——这就是 A4：出示证物引出新对话。
+      # A12 调查门控（此处条件已满足）
+      - type: gate
+        text: 还有关键记录没拿到，先回去调查。
+        fallback: lab2
+        requiresEvidence: [ev_key, ev_note, ev_hammer]
+      # B14 证人崩坏
+      - type: breakdown
+        speaker: witness
+        text: 我……我不该拿那枚纪念品钥匙骗人。
       - type: dialogue
         speaker: judge
         emotion: normal
@@ -343,4 +415,4 @@ scenes:
       - type: end
         title: 机制试炼完成
         ending: true_end
-        text: ACCEPTANCE A5/A7–A11、B7–B10、B11、B13 均已跑通。
+        text: ACCEPTANCE A1–A12、B1–B16 的引擎机制已全部跑通。

@@ -138,6 +138,8 @@ properties:
         id: { type: string }
         title: { type: string }
         background: { type: string, description: "backgrounds[].id" }
+        day: { type: integer, minimum: 1, description: "第几天（B16 多日庭审，HUD 显示）" }
+        location: { type: string, description: "地点名（A1，HUD 显示）" }
         turnabout: { type: string, description: "本章/本场反转 turnabouts[].id" }
         steps:
           type: array
@@ -166,7 +168,14 @@ definitions:
       - $ref: "#/definitions/stepSetFlag"
       - $ref: "#/definitions/stepChoice"
       - $ref: "#/definitions/stepInvestigation"
+      - $ref: "#/definitions/stepTravel"
+      - $ref: "#/definitions/stepTopics"
+      - $ref: "#/definitions/stepAskEvidence"
+      - $ref: "#/definitions/stepGate"
       - $ref: "#/definitions/stepMechanism"
+      - $ref: "#/definitions/stepUpdateTestimony"
+      - $ref: "#/definitions/stepProsecutor"
+      - $ref: "#/definitions/stepBreakdown"
       - $ref: "#/definitions/stepAddProfile"
       - $ref: "#/definitions/stepTestimony"
       - $ref: "#/definitions/stepGoto"
@@ -179,7 +188,7 @@ definitions:
     required: [type]
     properties:
       type: { type: string }
-      fx: { type: string, enum: [objection, take_that, shock, flash, shake, gavel], description: "演出效果" }
+      fx: { type: string, enum: [objection, hold_it, take_that, shock, flash, shake, gavel], description: "演出效果" }
       whenFlag: { type: string, description: "仅当 flag 为真时执行" }
       unlessFlag: { type: string, description: "仅当 flag 为假时执行" }
 
@@ -204,6 +213,7 @@ definitions:
           text: { type: string }
           emotion: { type: string, enum: [normal, smile, angry, shock, sad, smug, sweat, think], default: normal }
           position: { type: string, enum: [left, center, right] }
+          voice: { type: string, description: "语音占位 id（B14，可后期配音；当前引擎只记录不播放）" }
 
   stepAddEvidence:
     allOf:
@@ -281,6 +291,182 @@ definitions:
                 steps:
                   type: array
                   items: { $ref: "#/definitions/step" }
+
+  stepTravel:
+    description: "A1 场景移动/地点列表：可隐藏、可解锁的地点。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type, prompt, locations]
+        properties:
+          type: { const: travel }
+          prompt: { type: string }
+          locations:
+            type: array
+            minItems: 1
+            items:
+              type: object
+              required: [id, name, scene]
+              properties:
+                id: { type: string }
+                name: { type: string }
+                desc: { type: string }
+                scene: { type: string, description: "目标 scene id" }
+                hidden: { type: boolean, default: false, description: "未满足条件时不显示，满足后以“新地点”出现" }
+                requiresFlag: { type: string }
+                requiresEvidence: { type: string }
+                requiresProfile: { type: string }
+                steps:
+                  type: array
+                  items: { $ref: "#/definitions/step" }
+
+  stepTopics:
+    description: "A3 对话话题：多话题、随进度解锁/隐藏、可重复追问。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type, prompt, topics]
+        properties:
+          type: { const: topics }
+          prompt: { type: string }
+          character: { type: string, description: "对话人物 character id" }
+          exitText: { type: string, default: "结束对话" }
+          topics:
+            type: array
+            minItems: 1
+            items:
+              type: object
+              required: [id, name, steps]
+              properties:
+                id: { type: string }
+                name: { type: string }
+                desc: { type: string }
+                once: { type: boolean, default: false }
+                requiresFlag: { type: string }
+                requiresEvidence: { type: string }
+                requiresProfile: { type: string }
+                steps:
+                  type: array
+                  items: { $ref: "#/definitions/step" }
+
+  stepAskEvidence:
+    description: "A4 出示证物给人物：命中则引出新对话/证据，未命中可扣血或重试。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type, prompt, answers]
+        properties:
+          type: { const: ask_evidence }
+          character: { type: string }
+          prompt: { type: string }
+          penalty: { type: integer, minimum: 0, default: 0 }
+          once: { type: boolean, default: true }
+          wrongText: { type: string }
+          answers:
+            type: array
+            minItems: 1
+            items:
+              type: object
+              required: [ref, steps]
+              properties:
+                ref: { type: string, description: "evidence:<id> 或 profile:<id>" }
+                steps:
+                  type: array
+                  items: { $ref: "#/definitions/step" }
+
+  stepGate:
+    description: "A12 调查门控：必要证物/档案/flag 未集齐时不能进入下一段，回退到 fallback 场景。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type, fallback]
+        properties:
+          type: { const: gate }
+          requiresEvidence:
+            type: array
+            items: { type: string }
+          requiresProfiles:
+            type: array
+            items: { type: string }
+          requiresFlags:
+            type: array
+            items: { type: string }
+          text: { type: string }
+          fallback: { type: string, description: "未满足时回退的 scene id（通常是调查段）" }
+
+  stepUpdateTestimony:
+    description: "B5 证词更新：追加/替换/删除当前证言句，并可追加规则、标记需回头复查。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type]
+        properties:
+          type: { const: update_testimony }
+          add:
+            type: array
+            items:
+              type: object
+              required: [id, text]
+              properties:
+                id: { type: string }
+                text: { type: string }
+                speaker: { type: string }
+                witness: { type: string }
+          replace:
+            type: array
+            items:
+              type: object
+              required: [id, text]
+              properties:
+                id: { type: string }
+                text: { type: string }
+                speaker: { type: string }
+          remove:
+            type: array
+            items: { type: string }
+          rules:
+            type: array
+            items: { type: object, additionalProperties: true }
+          recheck:
+            type: array
+            items: { type: string }
+          reopenRules: { type: boolean, default: false }
+          message: { type: string }
+
+  stepProsecutor:
+    description: "B15 检察官追加证据/证言，制造第二层逆转。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type, text]
+        properties:
+          type: { const: prosecutor }
+          speaker: { type: string, description: "检察官 character id" }
+          text: { type: string }
+          evidence: { type: string }
+          profile: { type: string }
+          add:
+            type: array
+            items:
+              type: object
+              required: [id, text]
+              properties:
+                id: { type: string }
+                text: { type: string }
+                speaker: { type: string }
+                witness: { type: string }
+          reopen: { type: boolean, default: true }
+
+  stepBreakdown:
+    description: "B14 证人崩坏演出。"
+    allOf:
+      - $ref: "#/definitions/baseStep"
+      - type: object
+        required: [type, speaker, text]
+        properties:
+          type: { const: breakdown }
+          speaker: { type: string }
+          text: { type: string }
 
   stepMechanism:
     description: >-
@@ -390,6 +576,15 @@ definitions:
             items: { $ref: "#/definitions/step" }
           health: { type: integer, minimum: 1, default: 5, description: "本段证言开始时恢复的惩罚值" }
           consult: { type: string, description: "连败两次后的救场提示（B11）" }
+          witnesses:
+            type: array
+            description: "B6 多证人同席；缺省时按 statements[].speaker 归组"
+            items:
+              type: object
+              required: [id]
+              properties:
+                id: { type: string }
+                name: { type: string }
           statements:
             type: array
             minItems: 1
@@ -400,8 +595,19 @@ definitions:
               properties:
                 id: { type: string }
                 speaker: { type: string }
+                witness: { type: string, description: "B6 所属证人；缺省用 speaker/step.speaker" }
                 text: { type: string }
                 hint: { type: string, description: "救场咨询针对本句的提示" }
+                reactions:
+                  type: array
+                  description: "B6 追问本句时其他证人的反应"
+                  items:
+                    type: object
+                    required: [speaker, text]
+                    properties:
+                      speaker: { type: string }
+                      emotion: { type: string }
+                      text: { type: string }
                 press:
                   type: array
                   items: { $ref: "#/definitions/step" }

@@ -9,10 +9,10 @@
 
 | 验收 | 引擎实现 | 剧本写法 |
 |---|---|---|
-| A1 场景移动/隐藏地点 | `goto` + 场景解锁（`whenFlag`/`requiresEvidence`） | `goto` / `choice` |
+| A1 场景移动/隐藏地点 | `travel` 地点列表（锁定/隐藏/解锁） | `type: travel` |
 | A2 场景调查 | `investigation`（必查点门控） | `type: investigation` |
-| A3 对话/话题 | `dialogue` + `choice`（`requiresFlag` 隐藏选项） | 现有 step |
-| A4 出示证物给人物 | `choice.options[].requiresEvidence` + `steps` | `choice` |
+| A3 对话/话题 | `topics`（多话题、按进度显示/隐藏、可重复） | `type: topics` |
+| A4 出示证物给人物 | `ask_evidence`（出示命中→新对话） | `type: ask_evidence` |
 | A5 心灵枷锁 | `mechanism kind: psyche_lock`（红锁可解、黑锁不可强解、错误扣血） | 见 §2.1 |
 | A6 人物档案 | `add_profile` + 法庭记录“人物”分页 + `profile:<id>` 出示 | `type: add_profile` |
 | A7 科学搜查 | `mechanism kind: forensics`（工具 + 调查点组合） | 见 §2.2 |
@@ -20,13 +20,13 @@
 | A9 逻辑整合 | `mechanism kind: logic`（选两条事实） | 见 §2.2 |
 | A10 案件重建 | `mechanism kind: reconstruction`（多轮修正） | 见 §2.2 |
 | A11 脑内整理 | `mechanism kind: mental_reorg`（多选追问点） | 见 §2.2 |
-| A12 调查门控 | `investigation.required` 未完成不可结束调查 | 现有 step |
+| A12 调查门控 | `investigation.required` + `gate`（缺证物回退调查段） | `type: gate` |
 | B1 证言逐句 | `testimony` | 现有 step |
 | B2 追问/威慑 | `testimony.statements[].press` | 现有 step |
 | B3 证物指认矛盾 | `testimony.rules[]` + 错误扣血 | 现有 step |
 | B4 人物档案指认 | `rules[].evidence: profile:<id>` | 见 §2.4 |
-| B5 证词更新 | `press.steps` 内追加证言/`set_flag` 控制 | 现有 step |
-| B6 多证人同席 | `statements[].speaker` 逐句换人；`press` 可切旁观证人 | 现有 step |
+| B5 证词更新 | `update_testimony`（追加/替换/删除 + 新规则 + 回头复查标记） | 见 §2.7 |
+| B6 多证人同席 | `witnesses` + `statements[].witness` + `reactions`，UI 可切换证人 | 见 §2.8 |
 | B7 看穿 | `mechanism kind: perception`（慢放/小动作，错误不扣血可配置） | 见 §2.2 |
 | B8 心理分析 | `mechanism kind: mood_matrix`（情绪标签矛盾） | 见 §2.2 |
 | B9 死者记忆 | `mechanism kind: memory`（按“视觉/听觉…”分轮修正） | 见 §2.2 |
@@ -34,9 +34,9 @@
 | B11 血槽 + 救场 | `testimony.health` / 连错两次触发 `ui.consult()` | `consult:` / `hint:` |
 | B12 法庭记录 | 证物/人物双分页、新证物入册提示 | 引擎 |
 | B13 法官提问 | `choice` + `penalty` + `correct: false` 重问 | 见 §2.6 |
-| B14 演出 | `fx` / `dialogue.fx`（异议、看招、震动、法槌） | 现有 step |
-| B15 检察官 AI | 剧情层：追加证据 → 第二层逆转 | 剧本 |
-| B16 多日庭审 | 剧情层：调查/庭审场景交替 | 剧本 |
+| B14 演出 | `fx`（异议/等等/看招大字）、`breakdown`（证人崩坏）、`voice` 占位 | 见 §2.9 |
+| B15 检察官 AI | `prosecutor`：追加证物/档案 + 追加证言 | `type: prosecutor` |
+| B16 多日庭审 | `scene.day` + HUD 显示“第 N 天 · 地点” | 场景字段 |
 
 ---
 
@@ -165,6 +165,79 @@ rules:
 
 答错扣血并重新选择；血槽归零进入 Game Over（可重试本段）。
 
+### 2.7 证词更新（B5）
+
+```yaml
+- type: update_testimony
+  message: 证词已更新：请回头复查前面的句子。
+  recheck: [t1-s1, t1-s2]
+  add:
+    - { id: t1-s4, speaker: witness, text: 十一点半的十二响是我用录音机放的。 }
+  replace:
+    - { id: t1-s2, text: 钟声不是钟楼发出的。 }
+  rules:
+    - statement: t1-s4
+      evidence: recorder
+      reply: [...]
+  reopenRules: false      # true 时，recheck 中已解明的规则会被重置
+```
+
+更新后当前证言会被“重播”：新增句子可继续逐句浏览，顶部提示“证词已更新”，
+`recheck` 中的句子会显示“需要回头复查”。`reopenRules: true` 会强制玩家重新出示。
+
+### 2.8 多证人（B6）
+
+```yaml
+- type: testimony
+  id: t3
+  witnesses: [{ id: witness, name: 田所勤 }, { id: defendant, name: 仓桥凛 }]
+  statements:
+    - { id: t3-s1, witness: witness, speaker: witness, text: ... }
+    - id: t3-d1
+      witness: defendant
+      speaker: defendant
+      text: 田所先生来过我家很多次。
+      reactions:
+        - { speaker: witness, emotion: angry, text: 你胡说！ }
+```
+
+UI 顶部出现证人切换页签；追问一句时，`reactions` 中的其他证人会依次插话。
+
+### 2.9 演出（B14）
+
+```yaml
+- { type: dialogue, speaker: defense, fx: objection, text: 异议！, voice: def_objection_01 }
+- { type: fx, effect: hold_it }
+- { type: fx, effect: take_that }
+- { type: breakdown, speaker: witness, text: 二十年了……他一次都没来找过我。 }
+```
+
+`objection/hold_it/take_that` 触发大字演出；`breakdown` 触发证人崩坏（红色闪屏 + 立绘下沉）；
+`voice` 为语音占位 id，当前引擎只记录，后续可接配音表。
+
+### 2.10 地点/话题/门控（A1/A3/A12）
+
+```yaml
+- type: travel
+  prompt: 去哪里？
+  locations:
+    - { id: workshop, name: 钟楼工坊, scene: workshop }
+    - { id: alley, name: 后巷（新地点）, hidden: true, requiresEvidence: bell_log, scene: alley }
+
+- type: topics
+  prompt: 要问什么？
+  character: detective
+  topics:
+    - { id: tp_bell, name: 关于大钟, requiresEvidence: bell_log, steps: [...] }
+
+- type: gate
+  requiresEvidence: [bell_log, recorder, ticket]
+  fallback: investigation
+  text: 关键证物还没集齐。
+```
+
+`travel` 的 `hidden` 地点在条件满足后才出现；`gate` 未满足时弹窗列出缺口并回到 fallback。
+
 ---
 
 ## 3. 验证
@@ -173,6 +246,7 @@ rules:
 node tests/mechanism.test.js        # 纯逻辑：判定/计票/枷锁/档案引用
 node tests/validate-stories.js      # 全部剧本 schema + 引用完整性
 python3 tests/e2e_mechanisms.py     # Chrome CDP 通关机制试炼场（无 JS 异常）
+python3 tests/e2e_demo.py           # Chrome CDP 通关 Demo 第一章（B5/B6/B14/B15）
 ```
 
 手动试玩：`python3 -m http.server` 后打开

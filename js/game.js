@@ -67,7 +67,8 @@
       if (global.Gavel.Mechanism.isProfileRef(ref)) {
         return this.profiles.indexOf(global.Gavel.Mechanism.profileId(ref)) >= 0;
       }
-      return this.inventory.indexOf(ref) >= 0;
+      const id = ref.indexOf("evidence:") === 0 ? ref.slice(9) : ref;
+      return this.inventory.indexOf(id) >= 0;
     }
 
     chapterLabel() {
@@ -192,6 +193,7 @@
       this.ui.showHud(true);
       this.ui.setChapter(this.chapterLabel());
       this.ui.setScene(scene.title || scene.id);
+      this.ui.setDay(scene.day, scene.location);
       this.ui.showSceneChip((this.story.meta.chapter ? "第 " + this.story.meta.chapter + " 章 · " : "") + (scene.title || scene.id));
       if (scene.background) this.ui.setBackground(this.bgMap[scene.background]);
 
@@ -228,26 +230,11 @@
           return null;
         }
         case "add_evidence": {
-          const ev = this.evMap[step.evidence];
-          if (!ev) return null;
-          const isNew = this.inventory.indexOf(ev.id) < 0;
-          if (isNew) {
-            this.inventory.push(ev.id);
-            this.sound.play("evidence");
-            if (!step.quiet) this.ui.toast("获得证物：" + ev.name);
-            this.autoSave();
-          }
+          this.giveEvidence(step.evidence, step.quiet);
           return null;
         }
         case "add_profile": {
-          const who = this.char(step.profile);
-          if (!who) return null;
-          if (this.profiles.indexOf(who.id) < 0) {
-            this.profiles.push(who.id);
-            this.sound.play("evidence");
-            if (!step.quiet) this.ui.toast("人物档案：" + who.name);
-            this.autoSave();
-          }
+          this.giveProfile(step.profile, step.quiet);
           return null;
         }
         case "set_flag": {
@@ -298,6 +285,38 @@
         case "mechanism": {
           if (step.kind === "psyche_lock") return await this.runPsycheLock(step, token);
           return await this.runMechanism(step, token);
+        }
+        case "travel": {
+          return await this.runTravel(step, token);
+        }
+        case "topics": {
+          return await this.runTopics(step, token);
+        }
+        case "ask_evidence": {
+          return await this.runAskEvidence(step, token);
+        }
+        case "gate": {
+          return await this.runGate(step, token);
+        }
+        case "update_testimony": {
+          this.applyTestimonyUpdate(step);
+          return null;
+        }
+        case "prosecutor": {
+          if (step.evidence) this.giveEvidence(step.evidence);
+          if (step.profile) this.giveProfile(step.profile);
+          const pros = this.char(step.speaker) || this.char("prosecutor") || this.char("bailu");
+          await this.ui.say({ type: "dialogue", speaker: pros ? pros.id : "", emotion: "smug", text: step.text }, pros);
+          if (step.add && this.liveTestimony) {
+            this.applyTestimonyUpdate({ add: step.add, reopenRules: step.reopen, message: "检方追加证言！请重新检查证词。" });
+          }
+          return null;
+        }
+        case "breakdown": {
+          const who = this.char(step.speaker);
+          await this.ui.breakdown(who);
+          await this.ui.say({ type: "dialogue", speaker: step.speaker, emotion: "shock", text: step.text }, who);
+          return null;
         }
         case "investigation": {
           const examined = {};
@@ -492,6 +511,176 @@
       return await this.runSteps(step.success || [], 0, token, false);
     }
 
+    /* ---------------------------------------------------------------- 调查/移动 */
+    missingFor(obj) {
+      const missing = [];
+      const arr = (v) => (Array.isArray(v) ? v : (v ? [v] : []));
+      arr(obj.requiresEvidence).forEach((id) => {
+        if (!this.hasPresentable("evidence:" + id) && !this.hasPresentable(id)) {
+          const ev = this.evMap[id];
+          missing.push("证物「" + (ev ? ev.name : id) + "」");
+        }
+      });
+      arr(obj.requiresProfiles).forEach((id) => {
+        if (this.profiles.indexOf(id) < 0) {
+          const ch = this.char(id);
+          missing.push("人物「" + (ch ? ch.name : id) + "」");
+        }
+      });
+      arr(obj.requiresFlags).forEach((id) => {
+        if (!this.flags[id]) missing.push("进度「" + id + "」");
+      });
+      if (obj.requiresFlag && !this.flags[obj.requiresFlag]) missing.push("进度「" + obj.requiresFlag + "」");
+      if (obj.requiresProfile && this.profiles.indexOf(obj.requiresProfile) < 0) {
+        const ch = this.char(obj.requiresProfile);
+        missing.push("人物「" + (ch ? ch.name : obj.requiresProfile) + "」");
+      }
+      return missing;
+    }
+
+    giveEvidence(id, quiet) {
+      const ev = this.evMap[id];
+      if (!ev || this.inventory.indexOf(id) >= 0) return false;
+      this.inventory.push(id);
+      this.sound.play("evidence");
+      this.ui.newEvidence(ev);
+      if (!quiet) this.ui.toast("获得证物：" + ev.name);
+      this.autoSave();
+      return true;
+    }
+
+    giveProfile(id, quiet) {
+      const ch = this.char(id);
+      if (!ch || this.profiles.indexOf(id) >= 0) return false;
+      this.profiles.push(id);
+      this.sound.play("evidence");
+      this.ui.newEvidence({ name: ch.name, tags: ["profile"], id: id });
+      if (!quiet) this.ui.toast("人物档案：" + ch.name);
+      this.autoSave();
+      return true;
+    }
+
+    async runTravel(step, token) {
+      while (true) {
+        if (token !== this.token) return "aborted";
+        const action = await this.ui.travel(step, this);
+        if (!action || action.type === "abort") return null;
+        const loc = (step.locations || []).find((l) => l.id === action.id);
+        if (!loc || this.missingFor(loc).length) continue;
+        this.ui.hideModal && this.ui.hideModal();
+        const r = await this.runSteps(loc.steps || [], 0, token, false);
+        if (r) return r;
+        if (loc.scene) {
+          await this.playScene(loc.scene, 0);
+          return "goto";
+        }
+      }
+    }
+
+    async runTopics(step, token) {
+      const done = {};
+      while (true) {
+        if (token !== this.token) return "aborted";
+        const action = await this.ui.topics(step, this, done);
+        if (!action || action.type === "abort") return null;
+        const topic = (step.topics || []).find((t) => t.id === action.id);
+        if (!topic || this.missingFor(topic).length) continue;
+        if (topic.once) done[topic.id] = true;
+        const r = await this.runSteps(topic.steps || [], 0, token, false);
+        if (r) return r;
+      }
+    }
+
+    async runAskEvidence(step, token) {
+      await this.ui.narration(step.prompt);
+      if (token !== this.token) return "aborted";
+      let answered = false;
+      while (true) {
+        const ref = await this.ui.openEvidence("present");
+        if (token !== this.token) return "aborted";
+        if (!ref) break;
+        const key = ref.indexOf("profile:") === 0 ? ref : "evidence:" + ref;
+        const ans = (step.answers || []).find((a) => a.ref === key);
+        if (ans) {
+          const r = await this.runSteps(ans.steps || [], 0, token, false);
+          if (r) return r;
+          answered = true;
+          if (step.once !== false) break;
+        } else {
+          this.ui.flash("red");
+          this.ui.shake();
+          this.sound.play("damage");
+          if (step.penalty) {
+            this.health = Math.max(0, this.health - step.penalty);
+            this.ui.setHealth(this.health, this.maxHealth);
+            if (this.health <= 0) {
+              const action = await this.ui.gameOver();
+              if (action === "retry") {
+                this.health = this.maxHealth;
+                this.ui.setHealth(this.health, this.maxHealth);
+                continue;
+              }
+              this.showTitle();
+              return "aborted";
+            }
+          }
+          await this.ui.narration(step.wrongText || "这件东西似乎说明不了什么。");
+        }
+      }
+      return answered ? null : null;
+    }
+
+    async runGate(step, token) {
+      const missing = this.missingFor(step);
+      if (!missing.length) return null;
+      await this.ui.gate(missing, step.text);
+      if (token !== this.token) return "aborted";
+      if (step.fallback && this.sceneMap[step.fallback]) {
+        await this.playScene(step.fallback, 0);
+        return "goto";
+      }
+      return null;
+    }
+
+    applyTestimonyUpdate(step) {
+      const live = this.liveTestimony;
+      if (!live) {
+        this.ui.toast("当前不在证言中，证词更新被忽略。");
+        return;
+      }
+      (step.add || []).forEach((a) => {
+        const found = live.statements.find((st) => st.id === a.id);
+        if (found) found.text = a.text;
+        else live.statements.push({ id: a.id, text: a.text, speaker: a.speaker || live.speaker, witness: a.witness });
+      });
+      (step.replace || []).forEach((a) => {
+        const found = live.statements.find((st) => st.id === a.id);
+        if (found) {
+          found.text = a.text;
+          if (a.speaker) found.speaker = a.speaker;
+        }
+      });
+      (step.remove || []).forEach((id) => {
+        live.statements = live.statements.filter((st) => st.id !== id);
+      });
+      (step.rules || []).forEach((r) => { live.rules.push(JSON.parse(JSON.stringify(r))); });
+      if (step.reopenRules && this.crossState) {
+        const recheck = step.recheck || [];
+        const resolved = new Set(this.crossState.resolved || []);
+        live.rules.forEach((r, i) => {
+          if (recheck.indexOf(r.statement) >= 0) resolved.delete(i);
+        });
+        this.crossState.resolved = Array.from(resolved);
+      }
+      if (this.crossState) {
+        this.crossState.updated = true;
+        this.crossState.recheck = step.recheck || [];
+        this.crossState.live = { statements: live.statements, rules: live.rules, witnesses: live.witnesses, speaker: live.speaker };
+      }
+      if (step.message) this.ui.toast(step.message);
+      this.autoSave();
+    }
+
     /* ---------------------------------------------------------------- 证言 */
     async runTestimony(step, token) {
       let resume = null;
@@ -501,10 +690,45 @@
       }
       this.resumeCross = null;
 
+      const deriveWitnesses = (statements) => {
+        if (step.witnesses) return step.witnesses.map((w) => w.id);
+        const ids = [];
+        (statements || []).forEach((st) => {
+          const id = st.witness || st.speaker || step.speaker;
+          if (id && ids.indexOf(id) < 0) ids.push(id);
+        });
+        return ids;
+      };
+
+      let live;
+      if (resume && resume.live) {
+        live = {
+          statements: JSON.parse(JSON.stringify(resume.live.statements || [])),
+          rules: JSON.parse(JSON.stringify(resume.live.rules || [])),
+          witnesses: (resume.live.witnesses || []).slice(),
+          speaker: resume.live.speaker || step.speaker,
+          title: step.title,
+          health: step.health,
+          consult: step.consult
+        };
+      } else {
+        live = {
+          statements: JSON.parse(JSON.stringify(step.statements || [])),
+          rules: JSON.parse(JSON.stringify(step.rules || [])),
+          witnesses: deriveWitnesses(step.statements),
+          speaker: step.speaker,
+          title: step.title,
+          health: step.health,
+          consult: step.consult
+        };
+      }
+      this.liveTestimony = live;
+
       if (resume && resume.phase === "done") {
         this.crossState = { phase: "done", testimonyId: step.id, statementIndex: 0, resolved: resume.resolved || [], health: this.health };
         const done = await this.runSteps(step.outro || [], 0, token, false);
         this.crossState = null;
+        this.liveTestimony = null;
         this.autoSave();
         return done;
       }
@@ -516,13 +740,7 @@
         this.health = step.health || this.maxHealth;
         this.ui.setHealth(this.health, this.maxHealth);
         this.ui.showSceneChip("证言 · " + (step.title || ""));
-        this.crossState = {
-          phase: "cross",
-          testimonyId: step.id,
-          statementIndex: 0,
-          resolved: [],
-          health: this.health
-        };
+        this.crossState = { phase: "cross", testimonyId: step.id, statementIndex: 0, resolved: [], health: this.health, witness: live.witnesses[0] || null };
         this.autoSave();
       } else {
         this.health = typeof resume.health === "number" ? resume.health : this.health;
@@ -532,47 +750,78 @@
           testimonyId: step.id,
           statementIndex: resume.statementIndex || 0,
           resolved: (resume.resolved || []).slice(),
-          health: this.health
+          health: this.health,
+          witness: resume.witness || live.witnesses[0] || null,
+          updated: resume.updated,
+          recheck: resume.recheck || []
         };
       }
 
-      const total = step.statements.length;
       const resolved = new Set(this.crossState.resolved || []);
-      let idx = Math.min(Math.max(this.crossState.statementIndex || 0, 0), total - 1);
+      let witness = this.crossState.witness || live.witnesses[0] || null;
+
+      const viewFor = (w) => {
+        if (!w || live.witnesses.length <= 1) return live.statements.slice();
+        return live.statements.filter((st) => (st.witness || st.speaker || step.speaker) === w);
+      };
+      let view = viewFor(witness);
+      let idx = Math.min(Math.max(this.crossState.statementIndex || 0, 0), Math.max(view.length - 1, 0));
 
       while (true) {
         if (token !== this.token) return "aborted";
-        idx = Math.min(Math.max(idx, 0), total - 1);
+        view = viewFor(witness);
+        if (!view.length) { witness = live.witnesses[0] || null; view = viewFor(witness); }
+        idx = Math.min(Math.max(idx, 0), Math.max(view.length - 1, 0));
         this.crossState.statementIndex = idx;
+        this.crossState.witness = witness;
         this.crossState.health = this.health;
-        this.ui.showCross(step, idx, resolved);
+        this.crossState.live = { statements: live.statements, rules: live.rules, witnesses: live.witnesses, speaker: live.speaker };
+        this.ui.showCross(live, idx, resolved, {
+          view: view,
+          witnesses: live.witnesses,
+          witness: witness,
+          updated: this.crossState.updated,
+          recheck: this.crossState.recheck || []
+        });
         const action = await this.ui.crossAction();
         if (token !== this.token) return "aborted";
 
         if (action.type === "prev") {
-          idx = (idx - 1 + total) % total;
+          idx = (idx - 1 + view.length) % view.length;
           this.sound.play("click");
         } else if (action.type === "next") {
-          idx = (idx + 1) % total;
+          idx = (idx + 1) % view.length;
           this.sound.play("click");
+        } else if (action.type === "witness") {
+          witness = action.id;
+          idx = 0;
+          this.sound.play("select");
         } else if (action.type === "press") {
           this.ui.hideCross();
           this.sound.play("select");
-          const r = await this.runSteps(step.statements[idx].press || [], 0, token, false);
+          const st = view[idx];
+          const r = await this.runSteps(st.press || [], 0, token, false);
           if (r) return r;
+          for (const rc of (st.reactions || [])) {
+            if (token !== this.token) return "aborted";
+            const other = this.char(rc.speaker);
+            await this.ui.say({ type: "dialogue", speaker: rc.speaker, emotion: rc.emotion || "shock", text: rc.text }, other);
+          }
         } else if (action.type === "present") {
           const evId = await this.ui.openEvidence("present");
           if (token !== this.token) return "aborted";
           if (!evId) continue;
-          const st = step.statements[idx];
+          const st = view[idx];
+          const key = evId.indexOf("profile:") === 0 ? evId : "evidence:" + evId;
 
           let ruleIndex = -1;
-          step.rules.forEach((rule, ri) => {
-            if (ruleIndex < 0 && rule.statement === st.id && rule.evidence === evId && !resolved.has(ri)) ruleIndex = ri;
+          live.rules.forEach((rule, ri) => {
+            const ruleKey = rule.evidence.indexOf("profile:") === 0 ? rule.evidence : "evidence:" + rule.evidence;
+            if (ruleIndex < 0 && rule.statement === st.id && ruleKey === key && !resolved.has(ri)) ruleIndex = ri;
           });
 
           if (ruleIndex >= 0) {
-            const rule = step.rules[ruleIndex];
+            const rule = live.rules[ruleIndex];
             this.ui.hideCross();
             if (rule.turnabout) {
               const tb = this.turnaboutMap[rule.turnabout];
@@ -588,26 +837,34 @@
             const r = await this.runSteps(rule.reply || [], 0, token, false);
             if (r) return r;
             if (token !== this.token) return "aborted";
+            if (this.crossState && Array.isArray(this.crossState.resolved)) {
+              resolved.clear();
+              this.crossState.resolved.forEach((n) => resolved.add(n));
+            }
             resolved.add(ruleIndex);
             this.wrongStreak = 0;
             this.crossState.resolved = Array.from(resolved);
             this.crossState.health = this.health;
+            this.crossState.live = { statements: live.statements, rules: live.rules, witnesses: live.witnesses, speaker: live.speaker };
             this.autoSave();
-            if (resolved.size >= step.rules.length) break;
-            this.ui.showSceneChip("矛盾指出！剩余 " + (step.rules.length - resolved.size) + " 处");
+            if (resolved.size >= live.rules.length) break;
+            this.ui.showSceneChip("矛盾指出！剩余 " + (live.rules.length - resolved.size) + " 处");
           } else {
-            const already = step.rules.some((rule, ri) => rule.statement === st.id && rule.evidence === evId && resolved.has(ri));
+            const already = live.rules.some((rule, ri) => {
+              const ruleKey = rule.evidence.indexOf("profile:") === 0 ? rule.evidence : "evidence:" + rule.evidence;
+              return rule.statement === st.id && ruleKey === key && resolved.has(ri);
+            });
             if (already) {
               this.ui.toast("这一处矛盾已经指出过了。");
               continue;
             }
-            const dead = await this.penalty(step, st, idx);
+            const dead = await this.penalty(live, st, idx);
             if (dead === "title") return "aborted";
             if (dead === "retry") {
               this.health = step.health || this.maxHealth;
               this.ui.setHealth(this.health, this.maxHealth);
               resolved.clear();
-              this.crossState = { phase: "cross", testimonyId: step.id, statementIndex: 0, resolved: [], health: this.health };
+              this.crossState = { phase: "cross", testimonyId: step.id, statementIndex: 0, resolved: [], health: this.health, witness: live.witnesses[0], live: { statements: live.statements, rules: live.rules, witnesses: live.witnesses, speaker: live.speaker } };
               idx = 0;
               this.autoSave();
             } else if (dead === "aborted") {
@@ -623,26 +880,30 @@
         testimonyId: step.id,
         statementIndex: idx,
         resolved: Array.from(resolved),
-        health: this.health
+        health: this.health,
+        witness: witness,
+        live: { statements: live.statements, rules: live.rules, witnesses: live.witnesses, speaker: live.speaker }
       };
       this.autoSave();
       const r = await this.runSteps(step.outro || [], 0, token, false);
       this.crossState = null;
+      this.liveTestimony = null;
       this.autoSave();
       return r;
     }
 
-    async penalty(step, statement, idx) {
+    async penalty(live, statement, idx) {
+      const step = live;
       this.wrongStreak++;
-      const hint = statement.hint || step.consult;
-      if (this.wrongStreak >= 2 && !this.consulted[step.id] && hint) {
-        this.consulted[step.id] = true;
+      const hint = statement.hint || live.consult;
+      if (this.wrongStreak >= 2 && !this.consulted[step.title] && hint) {
+        this.consulted[step.title] = true;
         this.ui.hideCross();
         await this.ui.consult(hint);
         return "continue";
       }
 
-      const rule = (step.rules || []).find((r) => r.statement === statement.id && !r.__used);
+      const rule = (live.rules || []).find((r) => r.statement === statement.id && !r.__used);
       const cost = rule && typeof rule.penalty === "number" ? rule.penalty : 1;
       this.health = Math.max(0, this.health - cost);
       this.ui.setHealth(this.health, this.maxHealth);
@@ -665,13 +926,14 @@
           this.ui.toast("重新开始本段证言。");
           return "retry";
         }
-        this.health = step.health || this.maxHealth;
-        if (this.crossState) this.crossState.health = this.health;
+        this.health = live.health || this.maxHealth;
+        this.crossState = null;
+        this.liveTestimony = null;
         this.autoSave();
         this.showTitle();
         return "title";
       }
-      this.ui.toast("惩罚值 -1。剩余 " + this.health + " 点。");
+      this.ui.toast("惩罚值 -" + cost + "。剩余 " + this.health + " 点。");
       return "continue";
     }
 

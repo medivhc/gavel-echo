@@ -313,6 +313,58 @@ scenes:
 证言规则可用 `evidence: profile:<characterId>` 出示人物档案（B4）；`choice` 支持
 `penalty` + `options[].correct/wrongText` 实现 B13 法官提问。
 
+### 7.8 `travel` / `topics` / `ask_evidence` / `gate`（A1/A3/A4/A12）
+
+```yaml
+- type: travel
+  prompt: 去哪里？
+  locations:
+    - { id: workshop, name: 钟楼工坊, scene: workshop }
+    - { id: alley, name: 后巷, hidden: true, requiresEvidence: bell_log, scene: alley }
+
+- type: topics
+  prompt: 要问什么？
+  character: detective
+  topics:
+    - { id: tp_bell, name: 关于大钟, once: true, requiresEvidence: bell_log, steps: [...] }
+
+- type: ask_evidence
+  prompt: 把证物拿给他看。
+  character: detective
+  once: true
+  answers:
+    - ref: evidence:recorder
+      steps: [...]
+
+- type: gate
+  requiresEvidence: [bell_log, recorder, ticket]
+  fallback: investigation
+```
+
+### 7.9 `update_testimony` / `prosecutor` / `breakdown`（B5/B14/B15）
+
+```yaml
+- type: update_testimony
+  message: 证词已更新：请回头复查。
+  recheck: [t1-s1]
+  add: [{ id: t1-s4, speaker: witness, text: ... }]
+  rules:
+    - { statement: t1-s4, evidence: recorder, reply: [...] }
+
+- type: prosecutor
+  speaker: prosecutor
+  evidence: receipt_copy
+  text: 检方追加一份证据。
+  add: [{ id: t2-s5, speaker: witness, text: ... }]
+
+- type: breakdown
+  speaker: witness
+  text: 二十年了……
+```
+
+证言可用 `witnesses` 声明多证人，句子用 `witness` 归属，`reactions` 写其他证人的插话；
+场景可写 `day` 与 `location`，HUD 显示“第 N 天 · 地点”。
+
 ## 8. 条件与状态
 
 引擎维护两份状态：

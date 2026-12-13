@@ -1334,3 +1334,26 @@ button {
 .mech-cube .back { transform: rotateY(180deg); }
 @keyframes mechspin { from { transform: rotateY(0); } to { transform: rotateY(360deg); } }
 @media (prefers-reduced-motion: reduce) { .mech-cube { animation: none; } }
+
+/* ===========================================================================
+   A1/A3/A12 + B6/B11/B14 交互补全
+   =========================================================================== */
+.hud-day { opacity: .72; font-size: 12px; letter-spacing: .04em; }
+.cross-witnesses { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+.witness-tab {
+  padding: 5px 12px; border-radius: 999px; cursor: pointer; font-size: 12px;
+  border: 1px solid rgba(216, 180, 90, 0.35);
+  background: rgba(216, 180, 90, 0.08); color: inherit;
+}
+.witness-tab.active { background: #d8b45a; color: #1a140c; font-weight: 700; }
+.spot-btn.locked { opacity: .55; cursor: not-allowed; }
+.spots-grid, #invest-spots { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.gate-list { margin: 4px 0 14px; padding-left: 20px; line-height: 1.9; }
+#btn-record.new { animation: recnew 1.2s ease; }
+@keyframes recnew {
+  0%, 100% { box-shadow: none; }
+  30% { box-shadow: 0 0 0 3px rgba(216, 180, 90, .75); }
+  60% { box-shadow: 0 0 0 8px rgba(216, 180, 90, 0); }
+}
+#sprite.breakdown { transform: translateY(10px) rotate(-6deg) scale(.94); filter: saturate(.4); transition: all .5s ease; }
+@media (prefers-reduced-motion: reduce) { #sprite.breakdown { transform: none; } }

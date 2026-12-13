@@ -127,6 +127,14 @@ evidence:
       被发现于被告公寓的垃圾桶内。
       握柄被仔细擦拭过，未检出任何指纹。
     art: { kind: wrench, palette: "#8d99a6" }
+  - id: receipt_copy
+    name: 小票复印件
+    desc: 检方提交的复印件，声称便利店小票“可能系伪造”。
+    detail: |
+      检方在第二次庭审前追加的证据。
+      复印件边缘模糊，收银机编号被刻意裁掉。
+      检方主张：“小票谁都能捡，不能证明被告当时在邻镇。”
+    art: { kind: ticket, palette: "#b0a08c" }
 
 turnabouts:
   - id: tb1
@@ -167,6 +175,8 @@ scenes:
   - id: prologue
     title: 序章 · 停摆的钟
     background: courtroom
+    day: 1
+    location: 地方法庭 · 第 3 法庭
     steps:
       - type: narration
         text: |
@@ -221,6 +231,8 @@ scenes:
   - id: investigation
     title: 调查 · 钟楼工坊
     background: workshop
+    day: 1
+    location: 钟楼工坊
     steps:
       - type: dialogue
         speaker: detective
@@ -321,6 +333,66 @@ scenes:
                 text: 三年前……那证人听见的十二响，是从哪儿来的？
               - type: add_evidence
                 evidence: bell_log
+      - type: topics
+        prompt: 还有什么要问糸井刑警的？
+        character: detective
+        exitText: 问完了
+        topics:
+          - id: tp_bell
+            name: 关于停摆的大钟
+            desc: 再确认一次检修记录。
+            once: true
+            steps:
+              - type: dialogue
+                speaker: detective
+                text: 三年前就停了。报时锤卸下来那天，还是我签的字。
+              - type: set_flag
+                flag: knows_bell_stopped
+          - id: tp_cups
+            name: 关于两只茶杯
+            desc: 桌上另一只杯子是谁的？
+            once: true
+            requiresEvidence: photo
+            steps:
+              - type: dialogue
+                speaker: detective
+                text: 另一只杯子？哦，田所老头常来。他说是来收旧货，一坐就是半宿。
+              - type: set_flag
+                flag: knows_regular_visitor
+          - id: tp_receipt
+            name: 关于便利店小票
+            desc: 检方似乎不打算承认它。
+            once: true
+            requiresEvidence: ticket
+            steps:
+              - type: dialogue
+                speaker: detective
+                text: 复印件这种东西，想裁哪儿裁哪儿。原件还在证物袋里。
+      - type: ask_evidence
+        prompt: 把关键证物拿给糸井刑警看，也许能问出点什么。
+        character: detective
+        once: true
+        wrongText: 糸井刑警皱了皱眉：这东西和案子有什么关系？
+        answers:
+          - ref: evidence:recorder
+            steps:
+              - type: dialogue
+                speaker: detective
+                text: 磁带停在 22:12……这不是案发前的争吵吗？你怎么拿到的？
+              - type: dialogue
+                speaker: defense
+                text: 草丛里。有人慌忙按了停止键，却没来得及带走它。
+          - ref: evidence:family_register
+            steps:
+              - type: dialogue
+                speaker: detective
+                text: 古谷勤……田所……你怀疑那个收旧货的？
+              - type: set_flag
+                flag: suspects_tsukuda
+      - type: gate
+        text: 关键证物还没有集齐，先回现场再查一遍。
+        fallback: investigation
+        requiresEvidence: [bell_log, recorder, ticket, family_register]
       - type: dialogue
         speaker: detective
         text: 时间到了。御堂律师，你最好真找到了什么。
@@ -335,6 +407,8 @@ scenes:
   - id: trial1
     title: 第一次证言 · 十二响
     background: courtroom
+    day: 2
+    location: 地方法庭 · 第 3 法庭
     steps:
       - type: dialogue
         speaker: judge
@@ -359,6 +433,7 @@ scenes:
         title: 目击证言 · 十二响
         speaker: witness
         health: 5
+        consult: 钟楼三年前就停了。先想想“十二响”是从哪里来的。
         intro:
           - type: narration
             text: 证人把手按在胸口，像是在宣誓，又像是在按住什么。
@@ -376,6 +451,7 @@ scenes:
           - id: t1-s2
             speaker: witness
             text: 十一点半，钟楼准时敲了十二下。我还特意对过表。
+            hint: 检修记录说大钟三年前就停了。
             press:
               - type: dialogue
                 speaker: defense
@@ -435,6 +511,32 @@ scenes:
                 speaker: witness
                 emotion: smug
                 text: ……好。我说实话。那钟声，是我用录音机放的。
+              - type: update_testimony
+                message: 证词已更新：请回头复查前面的句子。
+                recheck: [t1-s1, t1-s2, t1-s3]
+                add:
+                  - id: t1-s4
+                    speaker: witness
+                    witness: witness
+                    text: 就算钟是坏的，十一点半那十二响也是我放的——用我自己的录音机。
+                rules:
+                  - statement: t1-s4
+                    evidence: recorder
+                    reply:
+                      - type: dialogue
+                        speaker: defense
+                        fx: hold_it
+                        text: 等等！
+                      - type: dialogue
+                        speaker: defense
+                        text: 这台录音机确实能放钟声。可磁带停在 22:12，里面只有一段二十二点十二分的报时。
+                      - type: dialogue
+                        speaker: defense
+                        text: 你根本没有十一点半的录音。那十二响，是从别处来的——或者说，你根本没听见。
+                      - type: dialogue
+                        speaker: witness
+                        emotion: sweat
+                        text: 我……我记错了时间。
       - type: goto
         scene: trial2
 
@@ -442,6 +544,8 @@ scenes:
   - id: trial2
     title: 第二次证言 · 时间
     background: courtroom
+    day: 2
+    location: 地方法庭 · 第 3 法庭
     steps:
       - type: dialogue
         speaker: judge
@@ -452,11 +556,16 @@ scenes:
       - type: dialogue
         speaker: prosecutor
         text: 即便如此，证人在十一点十分目击被告离开钟楼的事实没有改变。请继续作证。
+      - type: prosecutor
+        speaker: prosecutor
+        evidence: receipt_copy
+        text: 检方追加一份证据。便利店小票的复印件——边缘模糊、收银机编号缺失，辩方凭什么说它可信？
       - type: testimony
         id: t2
         title: 时间证言 · 十一点十分
         speaker: witness
         health: 5
+        consult: 先别急着反驳时间，想想 22:12 的录音和 22:05 的末班车。
         intro:
           - type: narration
             text: 证人重新站定。这一次，他的声音比刚才低了一点。
@@ -594,6 +703,8 @@ scenes:
   - id: trial3
     title: 第三次证言 · 名字
     background: courtroom
+    day: 3
+    location: 地方法庭 · 第 3 法庭
     steps:
       - type: dialogue
         speaker: witness
@@ -604,6 +715,10 @@ scenes:
         title: 身份证言 · 收旧货的人
         speaker: witness
         health: 5
+        witnesses:
+          - { id: witness, name: 田所勤 }
+          - { id: defendant, name: 仓桥凛 }
+        consult: 他不是“老主顾”。户籍、年龄、铭牌，都在指向同一个名字。
         intro:
           - type: narration
             text: 证人的手在发抖。旁听席安静得能听见雨声。
@@ -632,7 +747,24 @@ scenes:
                 text: 看门和进门，是两码事！
           - id: t3-s3
             speaker: witness
+            witness: witness
             text: 仓桥小姐？我只见过她两三面，连话都没说过。
+          - id: t3-d1
+            speaker: defendant
+            witness: defendant
+            text: 田所先生来过我家很多次。他还问过爸爸那台「第十二响」。
+            reactions:
+              - speaker: witness
+                emotion: angry
+                text: 你胡说！我只去过两次！
+            press:
+              - type: dialogue
+                speaker: defendant
+                text: 他每次来，爸爸都会把里屋的门关上。我听见他们在吵“钟”的事。
+              - type: dialogue
+                speaker: witness
+                emotion: sweat
+                text: 那是……收旧货的价钱没谈拢。
         rules:
           - statement: t3-s1
             evidence: family_register
@@ -708,6 +840,8 @@ scenes:
   - id: epilogue
     title: 尾声 · 第十二响
     background: tower_night
+    day: 3
+    location: 钟楼 · 深夜
     steps:
       - type: narration
         text: |

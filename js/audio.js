@@ -56,6 +56,12 @@
       src.start(t0);
     }
 
+    voice(id) {
+      /* B14 语音占位：记录 id，不播放。接入配音表时在此查找 Audio。 */
+      this.lastVoice = id || null;
+      return this.lastVoice;
+    }
+
     play(name) {
       if (!this.enabled) return;
       this.init();

@@ -30,6 +30,7 @@
         hud: $("#hud"),
         hudChapter: $("#hud-chapter"),
         hudScene: $("#hud-scene"),
+        hudDay: $("#hud-day"),
         health: $("#hud-health"),
         sceneChip: $("#scene-chip"),
         dialogue: $("#dialogue"),
@@ -39,6 +40,7 @@
         choicePrompt: $("#choice-prompt"),
         choiceOptions: $("#choice-options"),
         crossLayer: $("#cross-layer"),
+        crossWitnesses: $("#cross-witnesses"),
         crossTitle: $("#cross-title"),
         crossCount: $("#cross-count"),
         crossName: $("#cross-name"),
@@ -211,6 +213,14 @@
       this.el.hudScene.textContent = title || "";
     }
 
+    setDay(day, location) {
+      if (!this.el.hudDay) return;
+      const bits = [];
+      if (day) bits.push("第 " + day + " 天");
+      if (location) bits.push(location);
+      this.el.hudDay.textContent = bits.join(" · ");
+    }
+
     showSceneChip(text) {
       const el = this.el.sceneChip;
       el.textContent = text;
@@ -332,6 +342,12 @@
       if (step.style === "thought") this.el.dialogue.classList.add("thought");
       if (step.fx === "objection" || step.fx === "take_that") this.el.dialogue.classList.add("shout");
       this.setSpeaker(char);
+      if (step.voice) {
+        this.el.dialogue.dataset.voice = step.voice;
+        this.sound.voice(step.voice);
+      } else {
+        delete this.el.dialogue.dataset.voice;
+      }
       this.showDialoguePanel(true);
       if (char) this.showSprite(char, step.emotion, step.position);
       else this.hideSprite();
@@ -420,22 +436,51 @@
     }
 
     /* ---------------------------------------------------------------- 证言 */
-    showCross(step, index, resolvedSet) {
+    showCross(step, index, resolvedSet, opts) {
+      opts = opts || {};
       this.mode = "cross";
       this.el.dialogue.classList.add("hidden");
-      const st = step.statements[index];
+      const view = opts.view || step.statements;
+      const st = view[index];
       const speaker = this.game.char(st.speaker || step.speaker);
       this.el.crossTitle.textContent = step.title || "证言";
-      this.el.crossCount.textContent = "第 " + (index + 1) + " 句 / 共 " + step.statements.length + " 句";
+      this.el.crossCount.textContent = "第 " + (index + 1) + " 句 / 共 " + view.length + " 句";
       this.el.crossName.textContent = speaker ? speaker.name : "";
       this.el.crossText.textContent = st.text;
       this.el.crossLayer.dataset.st = st.id;
+
+      const tabs = this.el.crossWitnesses;
+      if (tabs) {
+        tabs.innerHTML = "";
+        const ws = opts.witnesses || [];
+        if (ws.length > 1) {
+          ws.forEach((id) => {
+            const ch = this.game.char(id);
+            const b = document.createElement("button");
+            b.type = "button";
+            b.className = "witness-tab" + (opts.witness === id ? " active" : "");
+            b.dataset.witness = id;
+            b.textContent = ch ? ch.name : id;
+            b.addEventListener("click", () => {
+              if (!this.pendingCross) return;
+              this.sound.play("click");
+              const resolve = this.pendingCross;
+              this.pendingCross = null;
+              resolve({ type: "witness", id: id });
+            });
+            tabs.appendChild(b);
+          });
+        }
+      }
+
       const left = step.rules.filter(function (r, i) {
         return !resolvedSet || !resolvedSet.has(i);
       }).length;
-      this.el.crossHint.textContent = "威慑可追问细节；出示证物可指出矛盾。剩余矛盾：" + left + " 处。";
+      let hint = "威慑可追问细节；出示证物/档案可指出矛盾。剩余矛盾：" + left + " 处。";
+      if (opts.updated) hint = "【证词已更新】" + hint;
+      if (opts.recheck && opts.recheck.indexOf(st.id) >= 0) hint = "【这句需要回头复查】" + hint;
+      this.el.crossHint.textContent = hint;
       this.el.crossLayer.classList.remove("hidden");
-      // 让证人立绘保持在场
       if (speaker) this.showSprite(speaker, "normal");
     }
 
@@ -807,6 +852,145 @@
       });
     }
 
+    /* ---------------------------------------------------------------- A1/A3/A12 调查 UI */
+    travel(step, game) {
+      const self = this;
+      return new Promise(function (resolve) {
+        let done = false;
+        const body = self.openModalShell("移动 · " + (step.prompt || ""));
+        self.modalClose = function () { finish({ type: "abort" }); };
+        function finish(action) {
+          if (done) return;
+          done = true;
+          self.closeModal();
+          resolve(action);
+        }
+        (step.locations || []).forEach(function (loc) {
+          const missing = game.missingFor(loc);
+          if (loc.hidden && missing.length) return;
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "spot-btn" + (missing.length ? " locked" : "");
+          btn.dataset.loc = loc.id;
+          btn.innerHTML = "<strong>" + escapeHtml(loc.name) + "</strong><span>" +
+            escapeHtml(missing.length ? "需要：" + missing.join("、") : (loc.desc || "前往")) + "</span>";
+          btn.disabled = !!missing.length;
+          btn.addEventListener("click", function () {
+            self.sound.play("select");
+            finish({ type: "select", id: loc.id });
+          });
+          body.appendChild(btn);
+        });
+        const foot = document.createElement("div");
+        foot.className = "modal-foot";
+        const close = document.createElement("button");
+        close.type = "button";
+        close.className = "ghost-btn";
+        close.textContent = "留在这里";
+        close.addEventListener("click", function () { finish({ type: "abort" }); });
+        foot.appendChild(close);
+        body.appendChild(foot);
+      });
+    }
+
+    topics(step, game, done) {
+      const self = this;
+      return new Promise(function (resolve) {
+        let finished = false;
+        const body = self.openModalShell(step.character ? (game.char(step.character) || {}).name || "对话" : "对话");
+        self.modalClose = function () { finish({ type: "abort" }); };
+        function finish(action) {
+          if (finished) return;
+          finished = true;
+          self.closeModal();
+          resolve(action);
+        }
+        const p = document.createElement("p");
+        p.className = "mech-prompt";
+        p.textContent = step.prompt || "要问什么？";
+        body.appendChild(p);
+        (step.topics || []).forEach(function (tp) {
+          if (tp.once && done[tp.id]) return;
+          const missing = game.missingFor(tp);
+          if (missing.length) return;
+          const b = document.createElement("button");
+          b.type = "button";
+          b.className = "spot-btn";
+          b.dataset.topic = tp.id;
+          b.innerHTML = "<strong>" + escapeHtml(tp.name) + "</strong><span>" + escapeHtml(tp.desc || "") + "</span>";
+          b.addEventListener("click", function () {
+            self.sound.play("select");
+            finish({ type: "select", id: tp.id });
+          });
+          body.appendChild(b);
+        });
+        const foot = document.createElement("div");
+        foot.className = "modal-foot";
+        const close = document.createElement("button");
+        close.type = "button";
+        close.className = "ghost-btn";
+        close.textContent = step.exitText || "结束对话";
+        close.addEventListener("click", function () { finish({ type: "abort" }); });
+        foot.appendChild(close);
+        body.appendChild(foot);
+      });
+    }
+
+    gate(missing, text) {
+      const self = this;
+      return new Promise(function (resolve) {
+        const body = self.openModalShell("还不能进入法庭");
+        const p = document.createElement("p");
+        p.className = "consult-text";
+        p.textContent = text || "关键证物还没有集齐，回到现场再调查一次吧。";
+        body.appendChild(p);
+        const ul = document.createElement("ul");
+        ul.className = "gate-list";
+        missing.forEach(function (m) {
+          const li = document.createElement("li");
+          li.textContent = m;
+          ul.appendChild(li);
+        });
+        body.appendChild(ul);
+        const foot = document.createElement("div");
+        foot.className = "modal-foot";
+        const ok = document.createElement("button");
+        ok.type = "button";
+        ok.className = "primary-btn";
+        ok.textContent = "返回调查";
+        ok.addEventListener("click", function () {
+          self.sound.play("select");
+          self.closeModal();
+          resolve();
+        });
+        foot.appendChild(ok);
+        body.appendChild(foot);
+        self.modalClose = function () { self.closeModal(); resolve(); };
+      });
+    }
+
+    async breakdown(char) {
+      this.sound.play("damage");
+      this.flash("red");
+      this.shake();
+      if (char) {
+        this.showSprite(char, "shock");
+        this.el.sprite.classList.add("breakdown");
+        await sleep(650);
+        this.el.sprite.classList.remove("breakdown");
+      }
+    }
+
+    newEvidence(item) {
+      this.sound.play("evidence");
+      const btn = $("#btn-record");
+      if (btn) {
+        btn.classList.add("new");
+        setTimeout(function () { btn.classList.remove("new"); }, 1400);
+      }
+      if (item && item.name) this.toast("新记录：" + item.name);
+    }
+
     /* ---------------------------------------------------------------- 档案 / 帮助 */
     formatRef(ref) {
       const parts = String(ref).split(":");
@@ -1036,11 +1220,13 @@
       let label = text || "";
       if (!label) {
         if (word === "objection") label = "异议！";
-        else if (word === "take_that") label = "看这个！";
+        else if (word === "hold_it") label = "等等！";
+        else if (word === "take_that") label = "看招！";
         else if (word === "gavel") label = "肃静！";
         else if (word === "shock") label = "！？";
       }
       if (word === "objection") this.sound.play("objection");
+      else if (word === "hold_it") this.sound.play("objection");
       else if (word === "gavel") this.sound.play("gavel");
       else if (word === "flash") this.sound.play("damage");
       else if (word === "shock") this.sound.play("damage");

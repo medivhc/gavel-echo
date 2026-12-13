@@ -58,6 +58,7 @@ tests/                   机制单测 / 全剧本校验 / CDP E2E
 node tests/mechanism.test.js        # 机制判定纯逻辑
 node tests/validate-stories.js      # 全部剧本 schema + 引用完整性
 python3 tests/e2e_mechanisms.py     # Chrome CDP 通关机制试炼场（需本机 Chrome）
+python3 tests/e2e_demo.py           # Chrome CDP 通关 Demo 第一章
 ```
 
 也可对单个剧本校验：`node tests/validate-stories.js stories/<line>/story.yaml`。

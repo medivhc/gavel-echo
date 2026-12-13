@@ -4,7 +4,9 @@
 
   const STEP_TYPES = [
     "narration", "dialogue", "add_evidence", "add_profile", "set_flag", "choice",
-    "investigation", "mechanism", "testimony", "goto", "verdict", "end", "fx"
+    "investigation", "travel", "topics", "ask_evidence", "gate", "mechanism",
+    "update_testimony", "prosecutor", "breakdown", "testimony", "goto", "verdict",
+    "end", "fx"
   ];
 
   const MECHANISM_KINDS = [
@@ -103,6 +105,80 @@
           if (!step.profile) err("add_profile 缺少 profile", path);
           else if (!chars.has(step.profile)) err("add_profile 引用了不存在的角色 " + step.profile, path);
           break;
+        case "travel": {
+          if (!step.prompt) err("travel 缺少 prompt", path);
+          if (!Array.isArray(step.locations) || !step.locations.length) err("travel 缺少 locations", path);
+          (step.locations || []).forEach(function (loc, i) {
+            const lp = path + ".locations[" + i + "]";
+            if (!loc.id) err("地点缺少 id", lp);
+            if (!loc.name) err("地点缺少 name", lp);
+            if (!loc.scene) err("地点缺少 scene", lp);
+            else if (!sceneIds.has(loc.scene)) err("地点引用了不存在的场景 " + loc.scene, lp);
+            if (loc.requiresEvidence && !evs.has(loc.requiresEvidence)) err("地点引用了不存在的证物 " + loc.requiresEvidence, lp);
+            if (loc.requiresProfile && !chars.has(loc.requiresProfile)) err("地点引用了不存在的人物 " + loc.requiresProfile, lp);
+            (loc.steps || []).forEach(function (st, j) { checkStep(st, lp + ".steps[" + j + "]"); });
+          });
+          break;
+        }
+        case "topics": {
+          if (!step.prompt) err("topics 缺少 prompt", path);
+          if (!Array.isArray(step.topics) || !step.topics.length) err("topics 缺少 topics", path);
+          if (step.character && !chars.has(step.character)) err("topics 引用了不存在的角色 " + step.character, path);
+          (step.topics || []).forEach(function (tp, i) {
+            const tpPath = path + ".topics[" + i + "]";
+            if (!tp.id) err("话题缺少 id", tpPath);
+            if (!tp.name) err("话题缺少 name", tpPath);
+            if (tp.requiresEvidence && !evs.has(tp.requiresEvidence)) err("话题引用了不存在的证物 " + tp.requiresEvidence, tpPath);
+            if (tp.requiresProfile && !chars.has(tp.requiresProfile)) err("话题引用了不存在的人物 " + tp.requiresProfile, tpPath);
+            (tp.steps || []).forEach(function (st, j) { checkStep(st, tpPath + ".steps[" + j + "]"); });
+          });
+          break;
+        }
+        case "ask_evidence": {
+          if (!step.prompt) err("ask_evidence 缺少 prompt", path);
+          if (!Array.isArray(step.answers) || !step.answers.length) err("ask_evidence 缺少 answers", path);
+          if (step.character && !chars.has(step.character)) err("ask_evidence 引用了不存在的角色 " + step.character, path);
+          (step.answers || []).forEach(function (a, i) {
+            const ap = path + ".answers[" + i + "]";
+            if (!a.ref) err("答案缺少 ref", ap);
+            else if (a.ref.indexOf("profile:") === 0) {
+              if (!chars.has(a.ref.slice(8))) err("答案引用了不存在的人物 " + a.ref, ap);
+            } else if (a.ref.indexOf("evidence:") === 0) {
+              if (!evs.has(a.ref.slice(9))) err("答案引用了不存在的证物 " + a.ref, ap);
+            } else err("答案 ref 必须是 evidence:<id> 或 profile:<id>", ap);
+            (a.steps || []).forEach(function (st, j) { checkStep(st, ap + ".steps[" + j + "]"); });
+          });
+          break;
+        }
+        case "gate": {
+          if (!step.fallback) err("gate 缺少 fallback", path);
+          else if (!sceneIds.has(step.fallback)) err("gate fallback 指向不存在的场景 " + step.fallback, path);
+          (step.requiresEvidence || []).forEach(function (id) { if (!evs.has(id)) err("gate 引用了不存在的证物 " + id, path); });
+          (step.requiresProfiles || []).forEach(function (id) { if (!chars.has(id)) err("gate 引用了不存在的人物 " + id, path); });
+          break;
+        }
+        case "update_testimony": {
+          (step.add || []).forEach(function (a, i) { if (!a.id || !a.text) err("add 缺少 id/text", path + ".add[" + i + "]"); });
+          (step.replace || []).forEach(function (a, i) { if (!a.id || !a.text) err("replace 缺少 id/text", path + ".replace[" + i + "]"); });
+          (step.rules || []).forEach(function (r, i) {
+            if (!r.statement || !r.evidence || !Array.isArray(r.reply)) err("追加规则缺少 statement/evidence/reply", path + ".rules[" + i + "]");
+            (r.reply || []).forEach(function (st, j) { checkStep(st, path + ".rules[" + i + "].reply[" + j + "]"); });
+          });
+          break;
+        }
+        case "prosecutor": {
+          if (!step.text) err("prosecutor 缺少 text", path);
+          if (step.speaker && !chars.has(step.speaker)) err("prosecutor 引用了不存在的角色 " + step.speaker, path);
+          if (step.evidence && !evs.has(step.evidence)) err("prosecutor 引用了不存在的证物 " + step.evidence, path);
+          if (step.profile && !chars.has(step.profile)) err("prosecutor 引用了不存在的人物 " + step.profile, path);
+          break;
+        }
+        case "breakdown": {
+          if (!step.speaker) err("breakdown 缺少 speaker", path);
+          else if (!chars.has(step.speaker)) err("breakdown 引用了不存在的角色 " + step.speaker, path);
+          if (!step.text) err("breakdown 缺少 text", path);
+          break;
+        }
         case "mechanism": {
           if (!step.id) err("mechanism 缺少 id", path);
           if (MECHANISM_KINDS.indexOf(step.kind) < 0) err("mechanism 未知 kind " + step.kind, path);
@@ -171,6 +247,17 @@
             if (st.speaker && !chars.has(st.speaker)) err("证言引用了不存在的角色 " + st.speaker, path + ".statements." + st.id);
             (st.press || []).forEach((p, j) => checkStep(p, path + ".statements." + st.id + ".press[" + j + "]"));
           });
+          (step.witnesses || []).forEach(function (w, i) {
+            if (!w.id) err("证人缺少 id", path + ".witnesses[" + i + "]");
+            else if (!chars.has(w.id)) err("证言引用了不存在的证人 " + w.id, path + ".witnesses[" + i + "]");
+          });
+          (step.statements || []).forEach(function (st, i) {
+            if (st.witness && !chars.has(st.witness)) err("证言句引用了不存在的证人 " + st.witness, path + ".statements[" + i + "]");
+            (st.reactions || []).forEach(function (rc, j) {
+              if (!rc.speaker || !chars.has(rc.speaker)) err("反应引用了不存在的角色 " + rc.speaker, path + ".statements[" + i + "].reactions[" + j + "]");
+              if (!rc.text) err("反应缺少 text", path + ".statements[" + i + "].reactions[" + j + "]");
+            });
+          });
           if (!Array.isArray(step.rules) || !step.rules.length) err("证言缺少 rules", path);
           (step.rules || []).forEach((r, i) => {
             if (!stmtIds.has(r.statement)) err("规则引用了不存在的证言句 " + r.statement, path + ".rules[" + i + "]");
@@ -198,7 +285,7 @@
       }
       // 通用 fx 字段
       if (step.fx && step.type !== "fx") {
-        const allowed = ["objection", "take_that", "shock", "flash", "shake", "gavel"];
+        const allowed = ["objection", "hold_it", "take_that", "shock", "flash", "shake", "gavel"];
         if (allowed.indexOf(step.fx) < 0) err("未知 fx " + step.fx, path);
       }
     }

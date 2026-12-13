@@ -41,7 +41,9 @@ def cdp(ws, mid, method, params=None):
         if msg.get("id") == mid:
             return msg
         if msg.get("method") == "Runtime.exceptionThrown":
-            errors.append(msg["params"]["exceptionDetails"].get("text", "exception"))
+            det = msg["params"].get("exceptionDetails", {})
+            exc = det.get("exception", {}) or {}
+            errors.append((det.get("text", "exception") + " | " + str(exc.get("description") or exc.get("value") or ""))[:800])
 
 
 errors = []
@@ -168,6 +170,12 @@ def main():
               const evp = [...body.querySelectorAll('button')].find(b => b.textContent.includes('出示此证物'));
               if (evp) { window.__doneSt = $('#cross-layer').dataset.st; evp.click(); window.__want = null; return 'ev-present-want'; }
             }
+            const locBtn = body && body.querySelector('.spot-btn[data-loc]:not([disabled])');
+            if (locBtn) { locBtn.click(); return 'travel'; }
+            const topicBtn = body && body.querySelector('.spot-btn[data-topic]');
+            if (topicBtn) { topicBtn.click(); return 'topic'; }
+            const askCard = body && body.querySelector('.ev-card[data-ev="ev_key"]');
+            if (askCard && !shown($('#cross-layer'))) { askCard.click(); return 'ask-pick'; }
             const card = body && body.querySelector('.ev-card[data-ev="ev_key"]');
             if (card) { card.click(); return 'ev-pick'; }
             const all = [...(body ? body.querySelectorAll('button') : [])];
@@ -175,7 +183,7 @@ def main():
             if (present) { present.click(); return 'ev-present'; }
             const cont = all.find(b => b.textContent.includes('继续'));
             if (cont) { cont.click(); return 'consult'; }
-            const close = all.find(b => /关闭|取消|先离开/.test(b.textContent));
+            const close = all.find(b => /关闭|取消|先离开|问完了|结束对话|留在这里|知道了/.test(b.textContent));
             if (close) { close.click(); return 'close'; }
             return 'modal-other:' + (modal.querySelector('h2') || {}).textContent;
           }
@@ -227,6 +235,7 @@ def main():
                 print("DIAG", json.dumps(diag.get("result",{}), ensure_ascii=False)[:500])
             if same > 80:
                 print("STUCK at:", val)
+                print("JS ERRORS:", json.dumps(errors[:5], ensure_ascii=False))
                 return 1
             time.sleep(0.12)
         else:

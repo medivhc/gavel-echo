@@ -1,0 +1,843 @@
+{
+  "name": "gavel-echo asset pack",
+  "work": "W-05",
+  "version": "1.0.0",
+  "generatedAt": "2026-12-13",
+  "generator": "node tools/gen-assets.mjs",
+  "license": "Original SVG, generated in-repo. No third-party image/font assets.",
+  "canvas": {
+    "portrait": [
+      480,
+      640
+    ],
+    "background": [
+      1280,
+      720
+    ],
+    "evidence": [
+      480,
+      360
+    ]
+  },
+  "counts": {
+    "characters": 8,
+    "emotions": 6,
+    "portraitFiles": 48,
+    "backgrounds": 6,
+    "evidence": 20,
+    "svgFiles": 74
+  },
+  "emotions": [
+    {
+      "id": "normal",
+      "label": "常态"
+    },
+    {
+      "id": "smile",
+      "label": "微笑"
+    },
+    {
+      "id": "angry",
+      "label": "愤怒"
+    },
+    {
+      "id": "shock",
+      "label": "震惊"
+    },
+    {
+      "id": "sweat",
+      "label": "冒汗"
+    },
+    {
+      "id": "sad",
+      "label": "低落"
+    }
+  ],
+  "characters": [
+    {
+      "id": "lin-che",
+      "name": "林澈",
+      "role": "主角律师",
+      "roleKey": "protagonist",
+      "line": "B",
+      "lineName": "社会派",
+      "age": 36,
+      "desc": "市法援中心公设辩护人。十五年前望潮案的小书记员，习惯把情绪折进西装内袋。",
+      "palette": {
+        "skin": "#e6b98f",
+        "hair": "#26252c",
+        "outfit": "#2e3b47",
+        "accent": "#c9a24b"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/lin-che/lin-che-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/lin-che/lin-che-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/lin-che/lin-che-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/lin-che/lin-che-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/lin-che/lin-che-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/lin-che/lin-che-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "ye-zhen",
+      "name": "叶蓁",
+      "role": "助手",
+      "roleKey": "assistant",
+      "line": "B",
+      "lineName": "社会派",
+      "age": 26,
+      "desc": "“潮声”工作室助手，沈知微的继承者。随身带着导师留下的旧笔记本。",
+      "palette": {
+        "skin": "#f0c6a0",
+        "hair": "#4a2e2a",
+        "outfit": "#356070",
+        "accent": "#e0b45c"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/ye-zhen/ye-zhen-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/ye-zhen/ye-zhen-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/ye-zhen/ye-zhen-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/ye-zhen/ye-zhen-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/ye-zhen/ye-zhen-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/ye-zhen/ye-zhen-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "yan-duo",
+      "name": "严铎",
+      "role": "检察官",
+      "roleKey": "prosecutor",
+      "line": "A",
+      "lineName": "本格推理",
+      "age": 43,
+      "desc": "海雾镇地检检察官。把每一秒都写进时间轴，最讨厌“大概”和“可能”。",
+      "palette": {
+        "skin": "#dfb08a",
+        "hair": "#2f2b33",
+        "outfit": "#3d3450",
+        "accent": "#b9a6d8"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/yan-duo/yan-duo-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/yan-duo/yan-duo-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/yan-duo/yan-duo-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/yan-duo/yan-duo-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/yan-duo/yan-duo-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/yan-duo/yan-duo-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "ji-yunkai",
+      "name": "纪云开",
+      "role": "检察官",
+      "roleKey": "prosecutor",
+      "line": "B",
+      "lineName": "社会派",
+      "age": 34,
+      "desc": "市检察院检察官。父亲是当年望潮案的办案刑警，临终只说了一句“那案子不干净”。",
+      "palette": {
+        "skin": "#e4b78f",
+        "hair": "#3a3028",
+        "outfit": "#4c3b2b",
+        "accent": "#c8a24c"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/ji-yunkai/ji-yunkai-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/ji-yunkai/ji-yunkai-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/ji-yunkai/ji-yunkai-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/ji-yunkai/ji-yunkai-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/ji-yunkai/ji-yunkai-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/ji-yunkai/ji-yunkai-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "bai-lu",
+      "name": "白鹭",
+      "role": "检察官",
+      "roleKey": "prosecutor",
+      "line": "C",
+      "lineName": "荒诞喜剧",
+      "age": 30,
+      "desc": "回声市检察官，合理性强迫症患者。秘密运营一个法庭梗图账号，怕鸽子。",
+      "palette": {
+        "skin": "#f2cbaa",
+        "hair": "#33283d",
+        "outfit": "#6b4b8a",
+        "accent": "#e8e1f2"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/bai-lu/bai-lu-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/bai-lu/bai-lu-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/bai-lu/bai-lu-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/bai-lu/bai-lu-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/bai-lu/bai-lu-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/bai-lu/bai-lu-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "zheng-yanqiu",
+      "name": "郑砚秋",
+      "role": "法官",
+      "roleKey": "judge",
+      "line": "B",
+      "lineName": "社会派",
+      "age": 56,
+      "desc": "市中院刑一庭庭长。保存了十五年的原始卷宗，等一个愿意输的律师。",
+      "palette": {
+        "skin": "#e2b795",
+        "hair": "#77706c",
+        "outfit": "#4a1f2a",
+        "accent": "#d9b44a"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "chen-mo",
+      "name": "陈默",
+      "role": "证人 · 侦探",
+      "roleKey": "witness",
+      "line": "C",
+      "lineName": "荒诞喜剧",
+      "age": 38,
+      "desc": "黑色电影式旁白侦探，真实身份是儿童生日魔术师。证据袋里常出现鸽子。",
+      "palette": {
+        "skin": "#d9a982",
+        "hair": "#2f2a26",
+        "outfit": "#35505f",
+        "accent": "#c9d6df"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/chen-mo/chen-mo-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/chen-mo/chen-mo-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/chen-mo/chen-mo-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/chen-mo/chen-mo-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/chen-mo/chen-mo-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/chen-mo/chen-mo-sad.svg"
+        }
+      ]
+    },
+    {
+      "id": "he-xiulian",
+      "name": "何秀莲",
+      "role": "证人",
+      "roleKey": "witness",
+      "line": "B",
+      "lineName": "社会派",
+      "age": 53,
+      "desc": "苏木的母亲，清洁工。右手烧伤是十五年前去仓库偷排污样本留下的。",
+      "palette": {
+        "skin": "#e0b18c",
+        "hair": "#4a3f39",
+        "outfit": "#6d5a49",
+        "accent": "#d8c3a5"
+      },
+      "emotions": [
+        {
+          "id": "normal",
+          "label": "常态",
+          "file": "portraits/he-xiulian/he-xiulian-normal.svg"
+        },
+        {
+          "id": "smile",
+          "label": "微笑",
+          "file": "portraits/he-xiulian/he-xiulian-smile.svg"
+        },
+        {
+          "id": "angry",
+          "label": "愤怒",
+          "file": "portraits/he-xiulian/he-xiulian-angry.svg"
+        },
+        {
+          "id": "shock",
+          "label": "震惊",
+          "file": "portraits/he-xiulian/he-xiulian-shock.svg"
+        },
+        {
+          "id": "sweat",
+          "label": "冒汗",
+          "file": "portraits/he-xiulian/he-xiulian-sweat.svg"
+        },
+        {
+          "id": "sad",
+          "label": "低落",
+          "file": "portraits/he-xiulian/he-xiulian-sad.svg"
+        }
+      ]
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "court-classic",
+      "name": "刑事法庭（庄严）",
+      "line": "A/B",
+      "tags": [
+        "法庭",
+        "共用",
+        "雨窗",
+        "天平"
+      ],
+      "scenes": [
+        "A 线旧法院审判庭",
+        "B 线市中院刑一庭",
+        "S09 市中院刑一庭"
+      ],
+      "file": "backgrounds/court-classic.svg"
+    },
+    {
+      "id": "court-live",
+      "name": "直播法庭（综艺）",
+      "line": "C",
+      "tags": [
+        "法庭",
+        "直播",
+        "收视率",
+        "霓虹"
+      ],
+      "scenes": [
+        "C 线回声法院·第三法庭",
+        "C 线第四章 AI 法庭",
+        "C bg_c3_court / bg_c4_ai_court"
+      ],
+      "file": "backgrounds/court-live.svg"
+    },
+    {
+      "id": "harbor-night",
+      "name": "北堤潮位站（雨夜）",
+      "line": "B",
+      "tags": [
+        "调查",
+        "雨夜",
+        "海港",
+        "警戒线"
+      ],
+      "scenes": [
+        "S01 北堤（雨夜）",
+        "S15 北堤（退潮）可调色复用"
+      ],
+      "file": "backgrounds/harbor-night.svg"
+    },
+    {
+      "id": "clocktower",
+      "name": "钟楼机械层",
+      "line": "A",
+      "tags": [
+        "调查",
+        "钟楼",
+        "齿轮",
+        "月光"
+      ],
+      "scenes": [
+        "A 线回声钟楼",
+        "A 线钟表工坊",
+        "A 线旧翼火灾回忆"
+      ],
+      "file": "backgrounds/clocktower.svg"
+    },
+    {
+      "id": "archive",
+      "name": "档案馆旧卷宗库",
+      "line": "A/B",
+      "tags": [
+        "调查",
+        "档案",
+        "灰尘",
+        "复印机"
+      ],
+      "scenes": [
+        "S10 市档案馆",
+        "S08 潮声工作室资料墙可复用",
+        "A 线旧档案室"
+      ],
+      "file": "backgrounds/archive.svg"
+    },
+    {
+      "id": "theater-backstage",
+      "name": "剧院后台化妆间",
+      "line": "C",
+      "tags": [
+        "调查",
+        "剧院",
+        "化妆镜",
+        "鸽笼"
+      ],
+      "scenes": [
+        "C 线回声大剧院·化妆间",
+        "C 线道具间",
+        "C bg_c1_dressing / bg_c1_prop"
+      ],
+      "file": "backgrounds/theater-backstage.svg"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "a-scene-photo",
+      "name": "现场照片 P-03 / P-07",
+      "short": "现场照片",
+      "line": "A",
+      "refs": [
+        "A-P03",
+        "A-P07",
+        "A-R01",
+        "A-R05",
+        "A-R11"
+      ],
+      "kind": "photo",
+      "palette": "#c8a24c",
+      "desc": "钟楼现场照片：倒下的钟面、短了两厘米的时针、单侧血迹与证物标记。A 线密室与凶器反转的视觉锚点。",
+      "file": "evidence/a-scene-photo.svg"
+    },
+    {
+      "id": "a-paper-knife",
+      "name": "裁纸刀（伪装凶器）",
+      "short": "裁纸刀",
+      "line": "A",
+      "refs": [
+        "A-R01",
+        "A-R11",
+        "A-R20"
+      ],
+      "kind": "knife",
+      "palette": "#b9c2c8",
+      "desc": "检方认定的凶器。刀身血迹只附着单侧，刀尖铜绿与三角创口不吻合。",
+      "file": "evidence/a-paper-knife.svg"
+    },
+    {
+      "id": "a-clock-hand",
+      "name": "钟面旧时针（真凶器）",
+      "short": "钟面时针",
+      "line": "A",
+      "refs": [
+        "A-R11",
+        "A-R12",
+        "A-R19"
+      ],
+      "kind": "hand",
+      "palette": "#d9b44a",
+      "desc": "黄铜三角截面的旧时针，与伤口断面吻合。钟面上那根短针是后装备用件。",
+      "file": "evidence/a-clock-hand.svg"
+    },
+    {
+      "id": "a-punch-tape",
+      "name": "钟楼打点纸带",
+      "short": "打点纸带",
+      "line": "A",
+      "refs": [
+        "A-R07",
+        "A-R12"
+      ],
+      "kind": "tape",
+      "palette": "#d8c9a4",
+      "desc": "显示 23:00 准点报时的纸带，孔距与新齿轮不匹配，整卷被替换；背面有法院大钟维修编号。",
+      "file": "evidence/a-punch-tape.svg"
+    },
+    {
+      "id": "a-echo-cylinder",
+      "name": "回声管蜡筒",
+      "short": "回声蜡筒",
+      "line": "A",
+      "refs": [
+        "A-R10",
+        "A-R16",
+        "A-R20"
+      ],
+      "kind": "cylinder",
+      "palette": "#b8793d",
+      "desc": "藏在证物升降机井道检修口的蜡筒，标签“回声·勿动”。录下 20:40 的消防警报与杀人命令。",
+      "file": "evidence/a-echo-cylinder.svg"
+    },
+    {
+      "id": "a-fire-log",
+      "name": "二十年前火灾值班记录",
+      "short": "火灾值班记录",
+      "line": "A",
+      "refs": [
+        "A-R13",
+        "A-R16",
+        "A-R17"
+      ],
+      "kind": "ledger",
+      "palette": "#c46a3a",
+      "desc": "旧翼火灾当晚的钟楼值班记录，缺最后一页；缺失页记录着纵火分工，被藏在回声管检修口。",
+      "file": "evidence/a-fire-log.svg"
+    },
+    {
+      "id": "b-flashlight",
+      "name": "沈知微的修车灯",
+      "short": "修车手电",
+      "line": "B",
+      "refs": [
+        "B-E01",
+        "B-R01"
+      ],
+      "kind": "flashlight",
+      "palette": "#8aa6b2",
+      "desc": "表面是凶器，苏木指纹为下午修车所留；灯罩内残留链条油。",
+      "file": "evidence/b-flashlight.svg"
+    },
+    {
+      "id": "b-autopsy",
+      "name": "尸检报告（含附页）",
+      "short": "尸检报告",
+      "line": "B",
+      "refs": [
+        "B-E02",
+        "B-R05",
+        "B-R19"
+      ],
+      "kind": "report",
+      "palette": "#9aa6b2",
+      "desc": "肺水硅藻、船底漆与柴油证明移尸；附页被压在原始报告下面。",
+      "file": "evidence/b-autopsy.svg"
+    },
+    {
+      "id": "b-watch",
+      "name": "停摆的手表（3:17）",
+      "short": "停摆手表",
+      "line": "B",
+      "refs": [
+        "B-E11",
+        "B-R08"
+      ],
+      "kind": "watch",
+      "palette": "#c8a24c",
+      "desc": "沈知微的手表停在 3:17，她把时间调成了母亲遇难的时刻。",
+      "file": "evidence/b-watch.svg"
+    },
+    {
+      "id": "b-water-sample",
+      "name": "水样瓶与 2011 化验单",
+      "short": "水样瓶",
+      "line": "B",
+      "refs": [
+        "B-E15",
+        "B-R12",
+        "B-R14"
+      ],
+      "kind": "bottle",
+      "palette": "#6fae8a",
+      "desc": "何秀莲铁盒里的地下水样，瓶身标签写着望潮村 2011；与化工仓库排污记录对应。",
+      "file": "evidence/b-water-sample.svg"
+    },
+    {
+      "id": "b-necklace-cam",
+      "name": "项链摄像头",
+      "short": "项链摄像头",
+      "line": "B",
+      "refs": [
+        "B-E19",
+        "B-R16",
+        "B-R17"
+      ],
+      "kind": "necklace",
+      "palette": "#d8b44a",
+      "desc": "损坏的吊坠，落水后仍工作 11 分钟；录下韩峙与陆鸿年的通话。",
+      "file": "evidence/b-necklace-cam.svg"
+    },
+    {
+      "id": "b-letters",
+      "name": "四封信",
+      "short": "四封信",
+      "line": "B",
+      "refs": [
+        "B-E20",
+        "B-R20"
+      ],
+      "kind": "letters",
+      "palette": "#d8c9a4",
+      "desc": "分别给苏木、郑砚秋、白晓、林澈；日期留空的最后一封，是沈知微的死后证据链。",
+      "file": "evidence/b-letters.svg"
+    },
+    {
+      "id": "b-sd-card",
+      "name": "游艇航行 SD 卡",
+      "short": "航行 SD 卡",
+      "line": "B",
+      "refs": [
+        "B-E09",
+        "B-R06",
+        "B-R19"
+      ],
+      "kind": "sdcard",
+      "palette": "#6fc8e0",
+      "desc": "藏在白鹭号救生衣里的航行记录，证明案发夜游艇停泊在北堤外海。",
+      "file": "evidence/b-sd-card.svg"
+    },
+    {
+      "id": "c-bar-receipt",
+      "name": "剧院酒吧小票",
+      "short": "酒吧小票",
+      "line": "C",
+      "refs": [
+        "c1_bar_receipt",
+        "C-R01",
+        "C-R19"
+      ],
+      "kind": "receipt",
+      "palette": "#e0b45c",
+      "desc": "21:02，包打听点了一杯“处女莫吉托”。背面促销码 COINCIDENCE-04，最终与严丝的购物清单对上。",
+      "file": "evidence/c-bar-receipt.svg"
+    },
+    {
+      "id": "c-prop-hammer",
+      "name": "道具锤",
+      "short": "道具锤",
+      "line": "C",
+      "refs": [
+        "c1_prop_hammer",
+        "C-R02",
+        "C-R19"
+      ],
+      "kind": "hammer",
+      "palette": "#d85a5a",
+      "desc": "血迹是樱桃味舞台糖浆，伤口是死后化妆。锤柄小字：“请勿真的敲人”。",
+      "file": "evidence/c-prop-hammer.svg"
+    },
+    {
+      "id": "c-pigeon-feather",
+      "name": "通风口鸽羽",
+      "short": "通风口鸽羽",
+      "line": "C",
+      "refs": [
+        "c1_vent_feather",
+        "C-R03",
+        "C-R05"
+      ],
+      "kind": "feather",
+      "palette": "#b9c2c8",
+      "desc": "化妆间通风口少一颗螺丝，边缘有鸽羽与谷物饲料；通风管通向道具间的空鸽笼。",
+      "file": "evidence/c-pigeon-feather.svg"
+    },
+    {
+      "id": "c-mascot-suit",
+      "name": "小K人偶服",
+      "short": "小K人偶服",
+      "line": "C",
+      "refs": [
+        "c1_mascot_suit",
+        "C-R04"
+      ],
+      "kind": "mascot",
+      "palette": "#e08a4a",
+      "desc": "拉链在背后、嘴部缝死、内衬有汗渍与哮喘吸入器；鞋底是运动鞋纹。被告不是人偶，是人偶服里的女儿。",
+      "file": "evidence/c-mascot-suit.svg"
+    },
+    {
+      "id": "c-dog-whistle",
+      "name": "狗哨",
+      "short": "狗哨",
+      "line": "C",
+      "refs": [
+        "c1_dog_whistle",
+        "C-R05",
+        "C-R20"
+      ],
+      "kind": "whistle",
+      "palette": "#c9d6df",
+      "desc": "人听不见，鸽子听得见。频率与舞台监听回路里 20:45 的异常信号一致。",
+      "file": "evidence/c-dog-whistle.svg"
+    },
+    {
+      "id": "c-mooncake",
+      "name": "“月岩”月饼",
+      "short": "月岩月饼",
+      "line": "C",
+      "refs": [
+        "c2_mooncake",
+        "C-R07"
+      ],
+      "kind": "mooncake",
+      "palette": "#d9a441",
+      "desc": "莲蓉、咸蛋黄、保质期至下周三。所谓月球碎片，是满记的新品试吃。",
+      "file": "evidence/c-mooncake.svg"
+    },
+    {
+      "id": "c-peanut",
+      "name": "花生（过敏友好售货机）",
+      "short": "花生",
+      "line": "C",
+      "refs": [
+        "c3_peanut",
+        "C-R12",
+        "C-R15"
+      ],
+      "kind": "peanut",
+      "palette": "#c9a06a",
+      "desc": "来自“过敏友好”售货机，包装标签被换过；真正的成分表上写着“含花生”。",
+      "file": "evidence/c-peanut.svg"
+    }
+  ]
+}

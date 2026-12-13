@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAVEL ECHO · W-05 素材包</title>
+<style>
+:root{
+  --bg:#070a10; --bg2:#0b1019; --panel:#111824; --panel2:#0d131d;
+  --gold:#d8b45c; --gold2:#f1d99b; --text:#ece6d8; --muted:#94a0b2;
+  --line:#253142; --red:#d85a5a; --cyan:#5fd7e8; --violet:#a98bd8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--text);background:
+  radial-gradient(1100px 600px at 82% -12%, rgba(52,79,108,.42), transparent 62%),
+  radial-gradient(900px 520px at -8% 18%, rgba(120,76,40,.22), transparent 60%),
+  linear-gradient(180deg,var(--bg),var(--bg2) 55%,#05070b);
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  min-height:100vh}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent 75%)}
+a{color:var(--gold2)}
+.wrap{width:min(1480px,92vw);margin:0 auto}
+header{padding:58px 0 30px;border-bottom:1px solid var(--line);position:relative}
+.kicker{display:flex;align-items:center;gap:12px;color:var(--gold);font-size:12px;letter-spacing:.32em;text-transform:uppercase}
+.kicker::before{content:"";width:38px;height:1px;background:var(--gold)}
+h1{font-family:"Noto Serif SC","Songti SC",Georgia,serif;font-size:clamp(30px,4.4vw,58px);line-height:1.08;margin:18px 0 12px;letter-spacing:.03em}
+h1 span{color:var(--gold2)}
+.sub{max-width:830px;color:var(--muted);line-height:1.85;font-size:15px;margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 0}
+.stat{border:1px solid var(--line);background:rgba(17,24,36,.7);border-radius:999px;padding:9px 15px;font-size:12px;color:var(--muted)}
+.stat b{color:var(--text);font-size:15px;margin-right:4px}
+.stat.accent{border-color:rgba(216,180,92,.45);color:var(--gold2)}
+.toolbar{position:sticky;top:0;z-index:20;background:rgba(7,10,16,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.toolbar-in{width:min(1480px,92vw);margin:0 auto;display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:12px 0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tab,.chip,.emotion{appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:8px;padding:8px 12px;font:inherit;font-size:12px;cursor:pointer;transition:.18s}
+.tab:hover,.chip:hover,.emotion:hover{border-color:#43536b;color:var(--text)}
+.tab.is-active{background:var(--gold);border-color:var(--gold);color:#14100a;font-weight:700}
+.chip.is-active{border-color:var(--gold);color:var(--gold2);background:rgba(216,180,92,.1)}
+.spacer{flex:1}
+.search{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:7px 11px;background:rgba(13,19,29,.8);min-width:230px}
+.search input{appearance:none;border:0;outline:0;background:transparent;color:var(--text);font:inherit;font-size:13px;width:100%}
+.search input::placeholder{color:#657182}
+.count{font-size:12px;color:var(--muted);white-space:nowrap}
+main{padding:34px 0 70px}
+section{margin:0 0 52px;scroll-margin-top:84px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin:0 0 18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.section-head h2{font-family:"Noto Serif SC","Songti SC",Georgia,serif;font-size:26px;margin:0;letter-spacing:.04em}
+.section-head p{margin:0;color:var(--muted);font-size:12px;line-height:1.7;max-width:680px}
+.grid{display:grid;gap:18px}
+.char-grid{grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.bg-grid{grid-template-columns:repeat(auto-fill,minmax(360px,1fr))}
+.ev-grid{grid-template-columns:repeat(auto-fill,minmax(238px,1fr))}
+.card{border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(17,24,36,.92),rgba(9,13,20,.96));overflow:hidden;position:relative;transition:.2s;cursor:pointer}
+.card:hover{transform:translateY(-3px);border-color:rgba(216,180,92,.55);box-shadow:0 18px 46px rgba(0,0,0,.45)}
+.card::after{content:"";position:absolute;inset:0;border-radius:14px;pointer-events:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.portrait-wrap{aspect-ratio:3/4;background:
+  radial-gradient(80% 60% at 50% 32%,rgba(216,180,92,.13),transparent 70%),
+  repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 2px,transparent 2px 10px),
+  #0a0f17;
+  display:grid;place-items:center;padding:8px}
+.portrait-img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 24px rgba(0,0,0,.45))}
+.bg-wrap,.ev-wrap{background:#070b11;overflow:hidden}
+.bg-wrap{aspect-ratio:16/9}
+.ev-wrap{aspect-ratio:4/3}
+.bg-wrap img,.ev-wrap img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.card:hover .bg-wrap img,.card:hover .ev-wrap img{transform:scale(1.035)}
+.card-body{padding:14px 15px 15px}
+.eyebrow{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:7px; flex-wrap:wrap}
+.line{display:inline-flex;align-items:center;justify-content:center;min-width:20px;height:18px;padding:0 5px;border-radius:4px;font-size:10px;font-weight:800;letter-spacing:.06em;color:#0d1118}
+.line-A{background:#d8b45c}.line-B{background:#6fb6c9}.line-C{background:#d88a9d}.line-AB{background:#b9a6d8}
+h3{margin:8px 0 6px;font-size:18px;letter-spacing:.02em;line-height:1.3}
+.desc{margin:0;color:var(--muted);font-size:12px;line-height:1.7;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.desc.small{font-size:11px;-webkit-line-clamp:2}
+.refs{margin:0;color:var(--gold);font-size:10.5px;letter-spacing:.03em;line-height:1.6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.emotions{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+.emotion{padding:5px 8px;font-size:11px;border-radius:6px}
+.emotion.is-active{border-color:var(--gold);background:rgba(216,180,92,.14);color:var(--gold2)}
+.footer{border-top:1px solid var(--line);padding:26px 0 44px;color:var(--muted);font-size:12px;line-height:1.8}
+.footer code{color:var(--gold2);background:rgba(216,180,92,.08);padding:2px 6px;border-radius:4px}
+.hidden{display:none!important}
+.modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:24px}
+.modal[hidden]{display:none}
+.modal-bg{position:absolute;inset:0;background:rgba(3,5,9,.86);backdrop-filter:blur(8px)}
+.modal-panel{position:relative;width:min(1120px,94vw);max-height:90vh;overflow:auto;border:1px solid rgba(216,180,92,.4);border-radius:16px;background:#0b1018;box-shadow:0 30px 90px rgba(0,0,0,.7)}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(11,16,24,.95);z-index:2}
+.modal-title{font-size:16px;font-weight:700}
+.modal-sub{color:var(--muted);font-size:11px;margin-top:2px}
+.modal-close{appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:6px;padding:6px 10px;cursor:pointer;font:inherit}
+.modal-body{padding:18px}
+.modal-body img{max-width:100%;display:block;margin:0 auto;border-radius:8px}
+.modal-desc{color:var(--muted);font-size:12.5px;line-height:1.8;margin:14px 0 0}
+.modal-refs{color:var(--gold);font-size:11px;margin-top:8px;letter-spacing:.04em}
+.emotion-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.emotion-grid figure{margin:0;border:1px solid var(--line);border-radius:10px;background:#080c12;padding:8px}
+.emotion-grid img{width:100%;display:block}
+.emotion-grid figcaption{text-align:center;color:var(--muted);font-size:11px;padding-top:4px}
+.modal-nav{display:flex;justify-content:space-between;gap:10px;padding:0 18px 18px}
+.modal-nav button{appearance:none;border:1px solid var(--line);background:transparent;color:var(--text);border-radius:8px;padding:9px 14px;cursor:pointer;font:inherit}
+@media (max-width:760px){
+  header{padding-top:36px}
+  .toolbar-in{padding:10px 0}
+  .search{min-width:0;width:100%}
+  .spacer{display:none}
+  .char-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+  .bg-grid{grid-template-columns:1fr}
+  .ev-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .section-head{display:block}
+  .section-head p{margin-top:6px}
+  .modal{padding:10px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">GAVEL ECHO · ASSET PACK W-05</div>
+    <h1>法槌回声 <span>素材包</span></h1>
+    <p class="sub">SVG 代码生成：8 名跨线角色 × 6 种演出表情、6 张法庭/调查场景、20 件对照三线大纲的证物。全部原创路径与渐变，无外部版权素材；可直接被 W-01 引擎与 W-06 集成页引用。</p>
+    <div class="stats">
+      <div class="stat accent"><b>8</b>角色</div>
+      <div class="stat"><b>48</b>立绘文件</div>
+      <div class="stat"><b>6</b>表情/角色</div>
+      <div class="stat"><b>6</b>场景</div>
+      <div class="stat"><b>20</b>证物</div>
+      <div class="stat"><b>74</b>SVG 总计</div>
+    </div>
+  </div>
+</header>
+<div class="toolbar">
+  <div class="toolbar-in">
+    <div class="tabs" role="tablist">
+      <button class="tab is-active" data-tab="all" type="button">全部</button>
+      <button class="tab" data-tab="character" type="button">角色</button>
+      <button class="tab" data-tab="background" type="button">场景</button>
+      <button class="tab" data-tab="evidence" type="button">证物</button>
+    </div>
+    <div class="tabs" style="margin-left:6px">
+      <button class="chip is-active" data-line="all" type="button">三线</button>
+      <button class="chip" data-line="A" type="button">A 本格</button>
+      <button class="chip" data-line="B" type="button">B 社会派</button>
+      <button class="chip" data-line="C" type="button">C 荒诞</button>
+    </div>
+    <div class="spacer"></div>
+    <label class="search"><span style="color:#657182">⌕</span><input id="q" type="search" placeholder="搜索角色 / 证物 / 场景引用…" autocomplete="off"></label>
+    <div class="count" id="count"></div>
+  </div>
+</div>
+<main class="wrap">
+  <section id="characters" data-section="character">
+    <div class="section-head"><h2>角色立绘</h2><p>Q 版全身，透明底；每个角色含常态 / 微笑 / 愤怒 / 震惊 / 冒汗 / 低落 6 张。点击卡片查看全部表情，卡片内按钮可直接切换。</p></div>
+    <div class="grid char-grid"><article class="card char-card" data-kind="character" data-line="B" data-search="林澈 主角律师 b 市法援中心公设辩护人。十五年前望潮案的小书记员，习惯把情绪折进西装内袋。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/lin-che/lin-che-normal.svg" alt="林澈 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> 主角律师 · 社会派</div><h3>林澈</h3><p class="desc">市法援中心公设辩护人。十五年前望潮案的小书记员，习惯把情绪折进西装内袋。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="B" data-search="叶蓁 助手 b “潮声”工作室助手，沈知微的继承者。随身带着导师留下的旧笔记本。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/ye-zhen/ye-zhen-normal.svg" alt="叶蓁 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> 助手 · 社会派</div><h3>叶蓁</h3><p class="desc">“潮声”工作室助手，沈知微的继承者。随身带着导师留下的旧笔记本。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="A" data-search="严铎 检察官 a 海雾镇地检检察官。把每一秒都写进时间轴，最讨厌“大概”和“可能”。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/yan-duo/yan-duo-normal.svg" alt="严铎 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> 检察官 · 本格推理</div><h3>严铎</h3><p class="desc">海雾镇地检检察官。把每一秒都写进时间轴，最讨厌“大概”和“可能”。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="B" data-search="纪云开 检察官 b 市检察院检察官。父亲是当年望潮案的办案刑警，临终只说了一句“那案子不干净”。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/ji-yunkai/ji-yunkai-normal.svg" alt="纪云开 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> 检察官 · 社会派</div><h3>纪云开</h3><p class="desc">市检察院检察官。父亲是当年望潮案的办案刑警，临终只说了一句“那案子不干净”。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="C" data-search="白鹭 检察官 c 回声市检察官，合理性强迫症患者。秘密运营一个法庭梗图账号，怕鸽子。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/bai-lu/bai-lu-normal.svg" alt="白鹭 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> 检察官 · 荒诞喜剧</div><h3>白鹭</h3><p class="desc">回声市检察官，合理性强迫症患者。秘密运营一个法庭梗图账号，怕鸽子。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="B" data-search="郑砚秋 法官 b 市中院刑一庭庭长。保存了十五年的原始卷宗，等一个愿意输的律师。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/zheng-yanqiu/zheng-yanqiu-normal.svg" alt="郑砚秋 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> 法官 · 社会派</div><h3>郑砚秋</h3><p class="desc">市中院刑一庭庭长。保存了十五年的原始卷宗，等一个愿意输的律师。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="C" data-search="陈默 证人 · 侦探 c 黑色电影式旁白侦探，真实身份是儿童生日魔术师。证据袋里常出现鸽子。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/chen-mo/chen-mo-normal.svg" alt="陈默 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> 证人 · 侦探 · 荒诞喜剧</div><h3>陈默</h3><p class="desc">黑色电影式旁白侦探，真实身份是儿童生日魔术师。证据袋里常出现鸽子。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article><article class="card char-card" data-kind="character" data-line="B" data-search="何秀莲 证人 b 苏木的母亲，清洁工。右手烧伤是十五年前去仓库偷排污样本留下的。"><div class="portrait-wrap"><img class="portrait-img" src="portraits/he-xiulian/he-xiulian-normal.svg" alt="何秀莲 · 常态"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> 证人 · 社会派</div><h3>何秀莲</h3><p class="desc">苏木的母亲，清洁工。右手烧伤是十五年前去仓库偷排污样本留下的。</p><div class="emotions" role="group" aria-label="表情切换"><button class="emotion is-active" type="button" data-emotion="normal" title="常态">常态</button><button class="emotion" type="button" data-emotion="smile" title="微笑">微笑</button><button class="emotion" type="button" data-emotion="angry" title="愤怒">愤怒</button><button class="emotion" type="button" data-emotion="shock" title="震惊">震惊</button><button class="emotion" type="button" data-emotion="sweat" title="冒汗">冒汗</button><button class="emotion" type="button" data-emotion="sad" title="低落">低落</button></div></div></article></div>
+  </section>
+  <section id="backgrounds" data-section="background">
+    <div class="section-head"><h2>场景背景</h2><p>1280×720；A/B 共用庄严法庭，C 线直播法庭；北堤雨夜、钟楼、档案馆、剧院后台覆盖三线调查段。</p></div>
+    <div class="grid bg-grid"><article class="card bg-card" data-kind="background" data-line="A/B" data-search="刑事法庭（庄严） 法庭 共用 雨窗 天平 a 线旧法院审判庭 b 线市中院刑一庭 s09 市中院刑一庭"><div class="bg-wrap"><img src="backgrounds/court-classic.svg" alt="刑事法庭（庄严）"></div><div class="card-body"><div class="eyebrow"><span class="line line-AB">A/B</span> 法庭 · 共用 · 雨窗 · 天平</div><h3>刑事法庭（庄严）</h3><p class="desc small">A 线旧法院审判庭 / B 线市中院刑一庭 / S09 市中院刑一庭</p></div></article><article class="card bg-card" data-kind="background" data-line="C" data-search="直播法庭（综艺） 法庭 直播 收视率 霓虹 c 线回声法院·第三法庭 c 线第四章 ai 法庭 c bg_c3_court / bg_c4_ai_court"><div class="bg-wrap"><img src="backgrounds/court-live.svg" alt="直播法庭（综艺）"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> 法庭 · 直播 · 收视率 · 霓虹</div><h3>直播法庭（综艺）</h3><p class="desc small">C 线回声法院·第三法庭 / C 线第四章 AI 法庭 / C bg_c3_court / bg_c4_ai_court</p></div></article><article class="card bg-card" data-kind="background" data-line="B" data-search="北堤潮位站（雨夜） 调查 雨夜 海港 警戒线 s01 北堤（雨夜） s15 北堤（退潮）可调色复用"><div class="bg-wrap"><img src="backgrounds/harbor-night.svg" alt="北堤潮位站（雨夜）"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> 调查 · 雨夜 · 海港 · 警戒线</div><h3>北堤潮位站（雨夜）</h3><p class="desc small">S01 北堤（雨夜） / S15 北堤（退潮）可调色复用</p></div></article><article class="card bg-card" data-kind="background" data-line="A" data-search="钟楼机械层 调查 钟楼 齿轮 月光 a 线回声钟楼 a 线钟表工坊 a 线旧翼火灾回忆"><div class="bg-wrap"><img src="backgrounds/clocktower.svg" alt="钟楼机械层"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> 调查 · 钟楼 · 齿轮 · 月光</div><h3>钟楼机械层</h3><p class="desc small">A 线回声钟楼 / A 线钟表工坊 / A 线旧翼火灾回忆</p></div></article><article class="card bg-card" data-kind="background" data-line="A/B" data-search="档案馆旧卷宗库 调查 档案 灰尘 复印机 s10 市档案馆 s08 潮声工作室资料墙可复用 a 线旧档案室"><div class="bg-wrap"><img src="backgrounds/archive.svg" alt="档案馆旧卷宗库"></div><div class="card-body"><div class="eyebrow"><span class="line line-AB">A/B</span> 调查 · 档案 · 灰尘 · 复印机</div><h3>档案馆旧卷宗库</h3><p class="desc small">S10 市档案馆 / S08 潮声工作室资料墙可复用 / A 线旧档案室</p></div></article><article class="card bg-card" data-kind="background" data-line="C" data-search="剧院后台化妆间 调查 剧院 化妆镜 鸽笼 c 线回声大剧院·化妆间 c 线道具间 c bg_c1_dressing / bg_c1_prop"><div class="bg-wrap"><img src="backgrounds/theater-backstage.svg" alt="剧院后台化妆间"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> 调查 · 剧院 · 化妆镜 · 鸽笼</div><h3>剧院后台化妆间</h3><p class="desc small">C 线回声大剧院·化妆间 / C 线道具间 / C bg_c1_dressing / bg_c1_prop</p></div></article></div>
+  </section>
+  <section id="evidence" data-section="evidence">
+    <div class="section-head"><h2>证物图</h2><p>480×360 证物卡；角标为所属线，底部为大纲引用 ID。20 件覆盖 A 线钟楼密室、B 线北堤旧案、C 线荒诞四案的核心物证。</p></div>
+    <div class="grid ev-grid"><article class="card ev-card" data-kind="evidence" data-line="A" data-search="现场照片 p-03 / p-07 a-p03 a-p07 a-r01 a-r05 a-r11 钟楼现场照片：倒下的钟面、短了两厘米的时针、单侧血迹与证物标记。a 线密室与凶器反转的视觉锚点。"><div class="ev-wrap"><img src="evidence/a-scene-photo.svg" alt="现场照片 P-03 / P-07"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> PHOTO</div><h3>现场照片</h3><p class="refs">A-P03 · A-P07 · A-R01 · A-R05</p></div></article><article class="card ev-card" data-kind="evidence" data-line="A" data-search="裁纸刀（伪装凶器） a-r01 a-r11 a-r20 检方认定的凶器。刀身血迹只附着单侧，刀尖铜绿与三角创口不吻合。"><div class="ev-wrap"><img src="evidence/a-paper-knife.svg" alt="裁纸刀（伪装凶器）"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> KNIFE</div><h3>裁纸刀</h3><p class="refs">A-R01 · A-R11 · A-R20</p></div></article><article class="card ev-card" data-kind="evidence" data-line="A" data-search="钟面旧时针（真凶器） a-r11 a-r12 a-r19 黄铜三角截面的旧时针，与伤口断面吻合。钟面上那根短针是后装备用件。"><div class="ev-wrap"><img src="evidence/a-clock-hand.svg" alt="钟面旧时针（真凶器）"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> HAND</div><h3>钟面时针</h3><p class="refs">A-R11 · A-R12 · A-R19</p></div></article><article class="card ev-card" data-kind="evidence" data-line="A" data-search="钟楼打点纸带 a-r07 a-r12 显示 23:00 准点报时的纸带，孔距与新齿轮不匹配，整卷被替换；背面有法院大钟维修编号。"><div class="ev-wrap"><img src="evidence/a-punch-tape.svg" alt="钟楼打点纸带"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> TAPE</div><h3>打点纸带</h3><p class="refs">A-R07 · A-R12</p></div></article><article class="card ev-card" data-kind="evidence" data-line="A" data-search="回声管蜡筒 a-r10 a-r16 a-r20 藏在证物升降机井道检修口的蜡筒，标签“回声·勿动”。录下 20:40 的消防警报与杀人命令。"><div class="ev-wrap"><img src="evidence/a-echo-cylinder.svg" alt="回声管蜡筒"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> CYLINDER</div><h3>回声蜡筒</h3><p class="refs">A-R10 · A-R16 · A-R20</p></div></article><article class="card ev-card" data-kind="evidence" data-line="A" data-search="二十年前火灾值班记录 a-r13 a-r16 a-r17 旧翼火灾当晚的钟楼值班记录，缺最后一页；缺失页记录着纵火分工，被藏在回声管检修口。"><div class="ev-wrap"><img src="evidence/a-fire-log.svg" alt="二十年前火灾值班记录"></div><div class="card-body"><div class="eyebrow"><span class="line line-A">A</span> LEDGER</div><h3>火灾值班记录</h3><p class="refs">A-R13 · A-R16 · A-R17</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="沈知微的修车灯 b-e01 b-r01 表面是凶器，苏木指纹为下午修车所留；灯罩内残留链条油。"><div class="ev-wrap"><img src="evidence/b-flashlight.svg" alt="沈知微的修车灯"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> FLASHLIGHT</div><h3>修车手电</h3><p class="refs">B-E01 · B-R01</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="尸检报告（含附页） b-e02 b-r05 b-r19 肺水硅藻、船底漆与柴油证明移尸；附页被压在原始报告下面。"><div class="ev-wrap"><img src="evidence/b-autopsy.svg" alt="尸检报告（含附页）"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> REPORT</div><h3>尸检报告</h3><p class="refs">B-E02 · B-R05 · B-R19</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="停摆的手表（3:17） b-e11 b-r08 沈知微的手表停在 3:17，她把时间调成了母亲遇难的时刻。"><div class="ev-wrap"><img src="evidence/b-watch.svg" alt="停摆的手表（3:17）"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> WATCH</div><h3>停摆手表</h3><p class="refs">B-E11 · B-R08</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="水样瓶与 2011 化验单 b-e15 b-r12 b-r14 何秀莲铁盒里的地下水样，瓶身标签写着望潮村 2011；与化工仓库排污记录对应。"><div class="ev-wrap"><img src="evidence/b-water-sample.svg" alt="水样瓶与 2011 化验单"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> BOTTLE</div><h3>水样瓶</h3><p class="refs">B-E15 · B-R12 · B-R14</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="项链摄像头 b-e19 b-r16 b-r17 损坏的吊坠，落水后仍工作 11 分钟；录下韩峙与陆鸿年的通话。"><div class="ev-wrap"><img src="evidence/b-necklace-cam.svg" alt="项链摄像头"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> NECKLACE</div><h3>项链摄像头</h3><p class="refs">B-E19 · B-R16 · B-R17</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="四封信 b-e20 b-r20 分别给苏木、郑砚秋、白晓、林澈；日期留空的最后一封，是沈知微的死后证据链。"><div class="ev-wrap"><img src="evidence/b-letters.svg" alt="四封信"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> LETTERS</div><h3>四封信</h3><p class="refs">B-E20 · B-R20</p></div></article><article class="card ev-card" data-kind="evidence" data-line="B" data-search="游艇航行 sd 卡 b-e09 b-r06 b-r19 藏在白鹭号救生衣里的航行记录，证明案发夜游艇停泊在北堤外海。"><div class="ev-wrap"><img src="evidence/b-sd-card.svg" alt="游艇航行 SD 卡"></div><div class="card-body"><div class="eyebrow"><span class="line line-B">B</span> SDCARD</div><h3>航行 SD 卡</h3><p class="refs">B-E09 · B-R06 · B-R19</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="剧院酒吧小票 c1_bar_receipt c-r01 c-r19 21:02，包打听点了一杯“处女莫吉托”。背面促销码 coincidence-04，最终与严丝的购物清单对上。"><div class="ev-wrap"><img src="evidence/c-bar-receipt.svg" alt="剧院酒吧小票"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> RECEIPT</div><h3>酒吧小票</h3><p class="refs">c1_bar_receipt · C-R01 · C-R19</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="道具锤 c1_prop_hammer c-r02 c-r19 血迹是樱桃味舞台糖浆，伤口是死后化妆。锤柄小字：“请勿真的敲人”。"><div class="ev-wrap"><img src="evidence/c-prop-hammer.svg" alt="道具锤"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> HAMMER</div><h3>道具锤</h3><p class="refs">c1_prop_hammer · C-R02 · C-R19</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="通风口鸽羽 c1_vent_feather c-r03 c-r05 化妆间通风口少一颗螺丝，边缘有鸽羽与谷物饲料；通风管通向道具间的空鸽笼。"><div class="ev-wrap"><img src="evidence/c-pigeon-feather.svg" alt="通风口鸽羽"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> FEATHER</div><h3>通风口鸽羽</h3><p class="refs">c1_vent_feather · C-R03 · C-R05</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="小k人偶服 c1_mascot_suit c-r04 拉链在背后、嘴部缝死、内衬有汗渍与哮喘吸入器；鞋底是运动鞋纹。被告不是人偶，是人偶服里的女儿。"><div class="ev-wrap"><img src="evidence/c-mascot-suit.svg" alt="小K人偶服"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> MASCOT</div><h3>小K人偶服</h3><p class="refs">c1_mascot_suit · C-R04</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="狗哨 c1_dog_whistle c-r05 c-r20 人听不见，鸽子听得见。频率与舞台监听回路里 20:45 的异常信号一致。"><div class="ev-wrap"><img src="evidence/c-dog-whistle.svg" alt="狗哨"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> WHISTLE</div><h3>狗哨</h3><p class="refs">c1_dog_whistle · C-R05 · C-R20</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="“月岩”月饼 c2_mooncake c-r07 莲蓉、咸蛋黄、保质期至下周三。所谓月球碎片，是满记的新品试吃。"><div class="ev-wrap"><img src="evidence/c-mooncake.svg" alt="“月岩”月饼"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> MOONCAKE</div><h3>月岩月饼</h3><p class="refs">c2_mooncake · C-R07</p></div></article><article class="card ev-card" data-kind="evidence" data-line="C" data-search="花生（过敏友好售货机） c3_peanut c-r12 c-r15 来自“过敏友好”售货机，包装标签被换过；真正的成分表上写着“含花生”。"><div class="ev-wrap"><img src="evidence/c-peanut.svg" alt="花生（过敏友好售货机）"></div><div class="card-body"><div class="eyebrow"><span class="line line-C">C</span> PEANUT</div><h3>花生</h3><p class="refs">c3_peanut · C-R12 · C-R15</p></div></article></div>
+  </section>
+</main>
+<div class="footer"><div class="wrap">
+  <div>生成命令：<code>node tools/gen-assets.mjs</code>　｜　清单：<a href="manifest.json">manifest.json</a>　｜　说明：<a href="README.md">README.md</a></div>
+  <div style="margin-top:8px">素材许可：本项目原创 SVG，随仓库分发；禁止替换为外部版权资源。角色造型、场景与证物均为代码绘制，可继续用同一生成器扩展。</div>
+</div></div>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <div><div class="modal-title" id="modal-title"></div><div class="modal-sub" id="modal-sub"></div></div>
+      <button class="modal-close" type="button" data-close>关闭 Esc</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+    <div class="modal-nav"><button type="button" id="prev">← 上一件</button><button type="button" id="next">下一件 →</button></div>
+  </div>
+</div>
+
+<script>
+const DATA = {"name":"gavel-echo asset pack","work":"W-05","version":"1.0.0","generatedAt":"2026-12-13","generator":"node tools/gen-assets.mjs","license":"Original SVG, generated in-repo. No third-party image/font assets.","canvas":{"portrait":[480,640],"background":[1280,720],"evidence":[480,360]},"counts":{"characters":8,"emotions":6,"portraitFiles":48,"backgrounds":6,"evidence":20,"svgFiles":74},"emotions":[{"id":"normal","label":"常态"},{"id":"smile","label":"微笑"},{"id":"angry","label":"愤怒"},{"id":"shock","label":"震惊"},{"id":"sweat","label":"冒汗"},{"id":"sad","label":"低落"}],"characters":[{"id":"lin-che","name":"林澈","role":"主角律师","roleKey":"protagonist","line":"B","lineName":"社会派","age":36,"desc":"市法援中心公设辩护人。十五年前望潮案的小书记员，习惯把情绪折进西装内袋。","palette":{"skin":"#e6b98f","hair":"#26252c","outfit":"#2e3b47","accent":"#c9a24b"},"emotions":[{"id":"normal","label":"常态","file":"portraits/lin-che/lin-che-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/lin-che/lin-che-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/lin-che/lin-che-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/lin-che/lin-che-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/lin-che/lin-che-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/lin-che/lin-che-sad.svg"}]},{"id":"ye-zhen","name":"叶蓁","role":"助手","roleKey":"assistant","line":"B","lineName":"社会派","age":26,"desc":"“潮声”工作室助手，沈知微的继承者。随身带着导师留下的旧笔记本。","palette":{"skin":"#f0c6a0","hair":"#4a2e2a","outfit":"#356070","accent":"#e0b45c"},"emotions":[{"id":"normal","label":"常态","file":"portraits/ye-zhen/ye-zhen-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/ye-zhen/ye-zhen-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/ye-zhen/ye-zhen-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/ye-zhen/ye-zhen-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/ye-zhen/ye-zhen-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/ye-zhen/ye-zhen-sad.svg"}]},{"id":"yan-duo","name":"严铎","role":"检察官","roleKey":"prosecutor","line":"A","lineName":"本格推理","age":43,"desc":"海雾镇地检检察官。把每一秒都写进时间轴，最讨厌“大概”和“可能”。","palette":{"skin":"#dfb08a","hair":"#2f2b33","outfit":"#3d3450","accent":"#b9a6d8"},"emotions":[{"id":"normal","label":"常态","file":"portraits/yan-duo/yan-duo-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/yan-duo/yan-duo-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/yan-duo/yan-duo-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/yan-duo/yan-duo-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/yan-duo/yan-duo-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/yan-duo/yan-duo-sad.svg"}]},{"id":"ji-yunkai","name":"纪云开","role":"检察官","roleKey":"prosecutor","line":"B","lineName":"社会派","age":34,"desc":"市检察院检察官。父亲是当年望潮案的办案刑警，临终只说了一句“那案子不干净”。","palette":{"skin":"#e4b78f","hair":"#3a3028","outfit":"#4c3b2b","accent":"#c8a24c"},"emotions":[{"id":"normal","label":"常态","file":"portraits/ji-yunkai/ji-yunkai-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/ji-yunkai/ji-yunkai-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/ji-yunkai/ji-yunkai-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/ji-yunkai/ji-yunkai-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/ji-yunkai/ji-yunkai-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/ji-yunkai/ji-yunkai-sad.svg"}]},{"id":"bai-lu","name":"白鹭","role":"检察官","roleKey":"prosecutor","line":"C","lineName":"荒诞喜剧","age":30,"desc":"回声市检察官，合理性强迫症患者。秘密运营一个法庭梗图账号，怕鸽子。","palette":{"skin":"#f2cbaa","hair":"#33283d","outfit":"#6b4b8a","accent":"#e8e1f2"},"emotions":[{"id":"normal","label":"常态","file":"portraits/bai-lu/bai-lu-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/bai-lu/bai-lu-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/bai-lu/bai-lu-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/bai-lu/bai-lu-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/bai-lu/bai-lu-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/bai-lu/bai-lu-sad.svg"}]},{"id":"zheng-yanqiu","name":"郑砚秋","role":"法官","roleKey":"judge","line":"B","lineName":"社会派","age":56,"desc":"市中院刑一庭庭长。保存了十五年的原始卷宗，等一个愿意输的律师。","palette":{"skin":"#e2b795","hair":"#77706c","outfit":"#4a1f2a","accent":"#d9b44a"},"emotions":[{"id":"normal","label":"常态","file":"portraits/zheng-yanqiu/zheng-yanqiu-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/zheng-yanqiu/zheng-yanqiu-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/zheng-yanqiu/zheng-yanqiu-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/zheng-yanqiu/zheng-yanqiu-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/zheng-yanqiu/zheng-yanqiu-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/zheng-yanqiu/zheng-yanqiu-sad.svg"}]},{"id":"chen-mo","name":"陈默","role":"证人 · 侦探","roleKey":"witness","line":"C","lineName":"荒诞喜剧","age":38,"desc":"黑色电影式旁白侦探，真实身份是儿童生日魔术师。证据袋里常出现鸽子。","palette":{"skin":"#d9a982","hair":"#2f2a26","outfit":"#35505f","accent":"#c9d6df"},"emotions":[{"id":"normal","label":"常态","file":"portraits/chen-mo/chen-mo-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/chen-mo/chen-mo-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/chen-mo/chen-mo-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/chen-mo/chen-mo-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/chen-mo/chen-mo-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/chen-mo/chen-mo-sad.svg"}]},{"id":"he-xiulian","name":"何秀莲","role":"证人","roleKey":"witness","line":"B","lineName":"社会派","age":53,"desc":"苏木的母亲，清洁工。右手烧伤是十五年前去仓库偷排污样本留下的。","palette":{"skin":"#e0b18c","hair":"#4a3f39","outfit":"#6d5a49","accent":"#d8c3a5"},"emotions":[{"id":"normal","label":"常态","file":"portraits/he-xiulian/he-xiulian-normal.svg"},{"id":"smile","label":"微笑","file":"portraits/he-xiulian/he-xiulian-smile.svg"},{"id":"angry","label":"愤怒","file":"portraits/he-xiulian/he-xiulian-angry.svg"},{"id":"shock","label":"震惊","file":"portraits/he-xiulian/he-xiulian-shock.svg"},{"id":"sweat","label":"冒汗","file":"portraits/he-xiulian/he-xiulian-sweat.svg"},{"id":"sad","label":"低落","file":"portraits/he-xiulian/he-xiulian-sad.svg"}]}],"backgrounds":[{"id":"court-classic","name":"刑事法庭（庄严）","line":"A/B","tags":["法庭","共用","雨窗","天平"],"scenes":["A 线旧法院审判庭","B 线市中院刑一庭","S09 市中院刑一庭"],"file":"backgrounds/court-classic.svg"},{"id":"court-live","name":"直播法庭（综艺）","line":"C","tags":["法庭","直播","收视率","霓虹"],"scenes":["C 线回声法院·第三法庭","C 线第四章 AI 法庭","C bg_c3_court / bg_c4_ai_court"],"file":"backgrounds/court-live.svg"},{"id":"harbor-night","name":"北堤潮位站（雨夜）","line":"B","tags":["调查","雨夜","海港","警戒线"],"scenes":["S01 北堤（雨夜）","S15 北堤（退潮）可调色复用"],"file":"backgrounds/harbor-night.svg"},{"id":"clocktower","name":"钟楼机械层","line":"A","tags":["调查","钟楼","齿轮","月光"],"scenes":["A 线回声钟楼","A 线钟表工坊","A 线旧翼火灾回忆"],"file":"backgrounds/clocktower.svg"},{"id":"archive","name":"档案馆旧卷宗库","line":"A/B","tags":["调查","档案","灰尘","复印机"],"scenes":["S10 市档案馆","S08 潮声工作室资料墙可复用","A 线旧档案室"],"file":"backgrounds/archive.svg"},{"id":"theater-backstage","name":"剧院后台化妆间","line":"C","tags":["调查","剧院","化妆镜","鸽笼"],"scenes":["C 线回声大剧院·化妆间","C 线道具间","C bg_c1_dressing / bg_c1_prop"],"file":"backgrounds/theater-backstage.svg"}],"evidence":[{"id":"a-scene-photo","name":"现场照片 P-03 / P-07","short":"现场照片","line":"A","refs":["A-P03","A-P07","A-R01","A-R05","A-R11"],"kind":"photo","palette":"#c8a24c","desc":"钟楼现场照片：倒下的钟面、短了两厘米的时针、单侧血迹与证物标记。A 线密室与凶器反转的视觉锚点。","file":"evidence/a-scene-photo.svg"},{"id":"a-paper-knife","name":"裁纸刀（伪装凶器）","short":"裁纸刀","line":"A","refs":["A-R01","A-R11","A-R20"],"kind":"knife","palette":"#b9c2c8","desc":"检方认定的凶器。刀身血迹只附着单侧，刀尖铜绿与三角创口不吻合。","file":"evidence/a-paper-knife.svg"},{"id":"a-clock-hand","name":"钟面旧时针（真凶器）","short":"钟面时针","line":"A","refs":["A-R11","A-R12","A-R19"],"kind":"hand","palette":"#d9b44a","desc":"黄铜三角截面的旧时针，与伤口断面吻合。钟面上那根短针是后装备用件。","file":"evidence/a-clock-hand.svg"},{"id":"a-punch-tape","name":"钟楼打点纸带","short":"打点纸带","line":"A","refs":["A-R07","A-R12"],"kind":"tape","palette":"#d8c9a4","desc":"显示 23:00 准点报时的纸带，孔距与新齿轮不匹配，整卷被替换；背面有法院大钟维修编号。","file":"evidence/a-punch-tape.svg"},{"id":"a-echo-cylinder","name":"回声管蜡筒","short":"回声蜡筒","line":"A","refs":["A-R10","A-R16","A-R20"],"kind":"cylinder","palette":"#b8793d","desc":"藏在证物升降机井道检修口的蜡筒，标签“回声·勿动”。录下 20:40 的消防警报与杀人命令。","file":"evidence/a-echo-cylinder.svg"},{"id":"a-fire-log","name":"二十年前火灾值班记录","short":"火灾值班记录","line":"A","refs":["A-R13","A-R16","A-R17"],"kind":"ledger","palette":"#c46a3a","desc":"旧翼火灾当晚的钟楼值班记录，缺最后一页；缺失页记录着纵火分工，被藏在回声管检修口。","file":"evidence/a-fire-log.svg"},{"id":"b-flashlight","name":"沈知微的修车灯","short":"修车手电","line":"B","refs":["B-E01","B-R01"],"kind":"flashlight","palette":"#8aa6b2","desc":"表面是凶器，苏木指纹为下午修车所留；灯罩内残留链条油。","file":"evidence/b-flashlight.svg"},{"id":"b-autopsy","name":"尸检报告（含附页）","short":"尸检报告","line":"B","refs":["B-E02","B-R05","B-R19"],"kind":"report","palette":"#9aa6b2","desc":"肺水硅藻、船底漆与柴油证明移尸；附页被压在原始报告下面。","file":"evidence/b-autopsy.svg"},{"id":"b-watch","name":"停摆的手表（3:17）","short":"停摆手表","line":"B","refs":["B-E11","B-R08"],"kind":"watch","palette":"#c8a24c","desc":"沈知微的手表停在 3:17，她把时间调成了母亲遇难的时刻。","file":"evidence/b-watch.svg"},{"id":"b-water-sample","name":"水样瓶与 2011 化验单","short":"水样瓶","line":"B","refs":["B-E15","B-R12","B-R14"],"kind":"bottle","palette":"#6fae8a","desc":"何秀莲铁盒里的地下水样，瓶身标签写着望潮村 2011；与化工仓库排污记录对应。","file":"evidence/b-water-sample.svg"},{"id":"b-necklace-cam","name":"项链摄像头","short":"项链摄像头","line":"B","refs":["B-E19","B-R16","B-R17"],"kind":"necklace","palette":"#d8b44a","desc":"损坏的吊坠，落水后仍工作 11 分钟；录下韩峙与陆鸿年的通话。","file":"evidence/b-necklace-cam.svg"},{"id":"b-letters","name":"四封信","short":"四封信","line":"B","refs":["B-E20","B-R20"],"kind":"letters","palette":"#d8c9a4","desc":"分别给苏木、郑砚秋、白晓、林澈；日期留空的最后一封，是沈知微的死后证据链。","file":"evidence/b-letters.svg"},{"id":"b-sd-card","name":"游艇航行 SD 卡","short":"航行 SD 卡","line":"B","refs":["B-E09","B-R06","B-R19"],"kind":"sdcard","palette":"#6fc8e0","desc":"藏在白鹭号救生衣里的航行记录，证明案发夜游艇停泊在北堤外海。","file":"evidence/b-sd-card.svg"},{"id":"c-bar-receipt","name":"剧院酒吧小票","short":"酒吧小票","line":"C","refs":["c1_bar_receipt","C-R01","C-R19"],"kind":"receipt","palette":"#e0b45c","desc":"21:02，包打听点了一杯“处女莫吉托”。背面促销码 COINCIDENCE-04，最终与严丝的购物清单对上。","file":"evidence/c-bar-receipt.svg"},{"id":"c-prop-hammer","name":"道具锤","short":"道具锤","line":"C","refs":["c1_prop_hammer","C-R02","C-R19"],"kind":"hammer","palette":"#d85a5a","desc":"血迹是樱桃味舞台糖浆，伤口是死后化妆。锤柄小字：“请勿真的敲人”。","file":"evidence/c-prop-hammer.svg"},{"id":"c-pigeon-feather","name":"通风口鸽羽","short":"通风口鸽羽","line":"C","refs":["c1_vent_feather","C-R03","C-R05"],"kind":"feather","palette":"#b9c2c8","desc":"化妆间通风口少一颗螺丝，边缘有鸽羽与谷物饲料；通风管通向道具间的空鸽笼。","file":"evidence/c-pigeon-feather.svg"},{"id":"c-mascot-suit","name":"小K人偶服","short":"小K人偶服","line":"C","refs":["c1_mascot_suit","C-R04"],"kind":"mascot","palette":"#e08a4a","desc":"拉链在背后、嘴部缝死、内衬有汗渍与哮喘吸入器；鞋底是运动鞋纹。被告不是人偶，是人偶服里的女儿。","file":"evidence/c-mascot-suit.svg"},{"id":"c-dog-whistle","name":"狗哨","short":"狗哨","line":"C","refs":["c1_dog_whistle","C-R05","C-R20"],"kind":"whistle","palette":"#c9d6df","desc":"人听不见，鸽子听得见。频率与舞台监听回路里 20:45 的异常信号一致。","file":"evidence/c-dog-whistle.svg"},{"id":"c-mooncake","name":"“月岩”月饼","short":"月岩月饼","line":"C","refs":["c2_mooncake","C-R07"],"kind":"mooncake","palette":"#d9a441","desc":"莲蓉、咸蛋黄、保质期至下周三。所谓月球碎片，是满记的新品试吃。","file":"evidence/c-mooncake.svg"},{"id":"c-peanut","name":"花生（过敏友好售货机）","short":"花生","line":"C","refs":["c3_peanut","C-R12","C-R15"],"kind":"peanut","palette":"#c9a06a","desc":"来自“过敏友好”售货机，包装标签被换过；真正的成分表上写着“含花生”。","file":"evidence/c-peanut.svg"}]};
+const state = { tab: "all", line: "all", q: "" };
+const cards = Array.from(document.querySelectorAll(".card"));
+const sections = Array.from(document.querySelectorAll("main section"));
+const countEl = document.getElementById("count");
+const modal = document.getElementById("modal");
+const modalTitle = document.getElementById("modal-title");
+const modalSub = document.getElementById("modal-sub");
+const modalBody = document.getElementById("modal-body");
+const prevBtn = document.getElementById("prev");
+const nextBtn = document.getElementById("next");
+let modalList = [];
+let modalIndex = 0;
+
+function cardVisible(card) {
+  const kindOk = state.tab === "all" || card.dataset.kind === state.tab;
+  const line = card.dataset.line || "";
+  const lineOk = state.line === "all" || line === state.line || line.split("/").includes(state.line);
+  const qOk = !state.q || (card.dataset.search || "").includes(state.q);
+  return kindOk && lineOk && qOk;
+}
+
+function apply() {
+  let shown = 0;
+  cards.forEach((card) => {
+    const ok = cardVisible(card);
+    card.classList.toggle("hidden", !ok);
+    if (ok) shown++;
+  });
+  sections.forEach((section) => {
+    const visible = Array.from(section.querySelectorAll(".card")).some((c) => !c.classList.contains("hidden"));
+    section.classList.toggle("hidden", !visible);
+  });
+  countEl.textContent = "显示 " + shown + " / " + cards.length;
+}
+
+document.querySelectorAll(".tab[data-tab]").forEach((btn) => btn.addEventListener("click", () => {
+  state.tab = btn.dataset.tab;
+  document.querySelectorAll(".tab[data-tab]").forEach((b) => b.classList.toggle("is-active", b === btn));
+  apply();
+}));
+document.querySelectorAll(".chip[data-line]").forEach((btn) => btn.addEventListener("click", () => {
+  state.line = btn.dataset.line;
+  document.querySelectorAll(".chip[data-line]").forEach((b) => b.classList.toggle("is-active", b === btn));
+  apply();
+}));
+document.getElementById("q").addEventListener("input", (e) => {
+  state.q = e.target.value.trim().toLowerCase();
+  apply();
+});
+
+document.querySelectorAll(".char-card").forEach((card) => {
+  card.addEventListener("click", (e) => {
+    if (e.target.closest(".emotion")) return;
+    const ch = DATA.characters.find((c) => card.dataset.search.startsWith(c.name.toLowerCase()) || card.querySelector("h3").textContent === c.name);
+    if (ch) openCharacter(ch);
+  });
+  card.querySelectorAll(".emotion").forEach((btn) => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const img = card.querySelector(".portrait-img");
+      const ch = DATA.characters.find((c) => c.name === card.querySelector("h3").textContent);
+      if (!ch) return;
+      const emo = ch.emotions.find((x) => x.id === btn.dataset.emotion);
+      if (!emo) return;
+      img.src = emo.file;
+      img.alt = ch.name + " · " + emo.label;
+      card.querySelectorAll(".emotion").forEach((b) => b.classList.toggle("is-active", b === btn));
+    });
+  });
+});
+
+document.querySelectorAll(".bg-card,.ev-card").forEach((card) => {
+  card.addEventListener("click", () => {
+    const name = card.querySelector("h3").textContent;
+    const list = Array.from(document.querySelectorAll(card.classList.contains("bg-card") ? ".bg-card" : ".ev-card")).filter((c) => !c.classList.contains("hidden"));
+    const idx = list.indexOf(card);
+    const item = card.classList.contains("bg-card")
+      ? DATA.backgrounds.find((x) => x.name === name)
+      : DATA.evidence.find((x) => (x.short || x.name) === name);
+    if (!item) return;
+    openSingle(item, card.classList.contains("bg-card") ? "background" : "evidence", list, idx);
+  });
+});
+
+function openCharacter(ch) {
+  modalTitle.textContent = ch.name + " · " + ch.role;
+  modalSub.textContent = ch.line + " 线 · " + ch.lineName + " · " + ch.emotions.length + " 种演出表情";
+  modalBody.innerHTML = '<div class="emotion-grid">' + ch.emotions.map((e) =>
+    '<figure><img src="' + e.file + '" alt="' + ch.name + " " + e.label + '"><figcaption>' + e.label + "</figcaption></figure>"
+  ).join("") + '</div><p class="modal-desc">' + ch.desc + '</p><p class="modal-refs">' + ch.emotions.map((e) => e.file).join(" · ") + "</p>";
+  modalList = []; modalIndex = 0;
+  prevBtn.classList.add("hidden"); nextBtn.classList.add("hidden");
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function openSingle(item, kind, list, idx) {
+  modalList = list; modalIndex = idx;
+  modalTitle.textContent = item.name;
+  modalSub.textContent = kind === "background"
+    ? (item.line + " 线 · " + item.tags.join(" · "))
+    : (item.line + " 线 · " + item.kind.toUpperCase() + " · " + item.refs.join(" · "));
+  modalBody.innerHTML = '<img src="' + item.file + '" alt="' + item.name + '"><p class="modal-desc">' + (item.desc || item.scenes.join(" / ")) + '</p>' +
+    '<p class="modal-refs">' + (kind === "background" ? item.scenes.join(" / ") : item.refs.join(" · ")) + "</p>";
+  prevBtn.classList.remove("hidden"); nextBtn.classList.remove("hidden");
+  prevBtn.disabled = modalIndex <= 0; nextBtn.disabled = modalIndex >= modalList.length - 1;
+  modal.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeModal() {
+  modal.hidden = true;
+  document.body.style.overflow = "";
+  modalList = []; modalIndex = 0;
+}
+modal.querySelectorAll("[data-close]").forEach((el) => el.addEventListener("click", closeModal));
+prevBtn.addEventListener("click", () => { if (modalIndex > 0) { modalList[modalIndex - 1].click(); } });
+nextBtn.addEventListener("click", () => { if (modalIndex < modalList.length - 1) { modalList[modalIndex + 1].click(); } });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeModal();
+  if (e.key === "ArrowLeft") prevBtn.click();
+  if (e.key === "ArrowRight") nextBtn.click();
+});
+apply();
+</script>
+</body>
+</html>

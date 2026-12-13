@@ -59,6 +59,8 @@ docs/ui.md               UI/演出/移动端层说明与接口缺口
 docs/demo-walkthrough.md 验收路径（含剧透）
 tools/validate-story.mjs 剧本校验器（旧版）
 tools/make-icons.py      纯标准库生成 PWA 图标
+tools/check-build.mjs    发布清单自检（含 vendor/SW/manifest）
+tools/package.mjs        静态发布打包（含 vendor/）
 tests/                   机制单测 / 全剧本校验 / CDP E2E
 ```
 
@@ -70,6 +72,7 @@ node tests/validate-stories.js      # 全部剧本 schema + 引用完整性
 python3 tests/e2e_mechanisms.py     # Chrome CDP 通关机制试炼场（需本机 Chrome）
 python3 tests/e2e_demo.py           # Chrome CDP 通关 Demo 第一章
 python3 tests/e2e_ui.py             # Chrome CDP 移动端 UI / 手势 / 存档 / PWA
+python3 tests/e2e_release.py        # 打包→清单自检→浏览器首屏（vendor 回归）
 python3 tools/make-icons.py         # 重新生成 PWA 图标
 ```
 
@@ -80,6 +83,15 @@ python3 tools/make-icons.py         # 重新生成 PWA 图标
 ## 发布
 
 纯静态目录，直接把仓库根目录（或完整复制出的静态目录）放到 nexus `page-dir` / `.internal` 即可；无需构建、无需 Node 运行时。详见 [docs/engine.md](docs/engine.md#7-发布)。
+
+发布前建议用脚本生成只含运行期文件的小包，并做清单自检（显式包含 `vendor/js-yaml.min.js`）：
+
+```bash
+node tools/package.mjs dist          # 拷贝 + 自检
+node tools/check-build.mjs dist      # 只自检已有目录
+```
+
+清单会校验 index.html 引用、vendor 加载顺序、SW 预缓存、PWA 图标与剧本；任一项缺失直接非零退出。
 
 ## 第三方
 

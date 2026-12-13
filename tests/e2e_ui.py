@@ -29,6 +29,10 @@ def free_port():
     return port
 
 
+def node_bin():
+    return shutil.which("node") or "node"
+
+
 def wait_http(url, timeout=20):
     end = time.time() + timeout
     while time.time() < end:
@@ -111,6 +115,11 @@ def main():
             time.sleep(0.2)
         if not check("启动游戏", booted):
             return 1
+        check("vendor/js-yaml 已加载且可解析", ev("!!(window.jsyaml && window.jsyaml.load('a: 1').a === 1)"))
+        vendor_http = ev("fetch('vendor/js-yaml.min.js').then(r=>r.ok).catch(()=>false)", True)
+        check("vendor/js-yaml 可被静态服务器读取", vendor_http is True)
+        build = subprocess.run([node_bin(), "tools/check-build.mjs"], cwd=ROOT, capture_output=True, text=True)
+        check("发布清单自检（含 vendor）", build.returncode == 0, (build.stdout + build.stderr)[-400:])
 
         # ---------------- PWA ----------------
         manifest = ev("fetch('manifest.webmanifest').then(r=>r.json())", True)

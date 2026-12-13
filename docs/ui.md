@@ -94,10 +94,13 @@ index.html
 ## 7. 自测
 
 ```bash
-node tests/validate-stories.js
+node tools/validate-stories.js
+node tools/check-build.mjs       # 发布清单：含 vendor / SW / manifest / 剧本
+node tools/package.mjs dist      # 只拷贝运行期文件后再次自检
 python3 tests/e2e_demo.py        # 回归：W-01 全流程
 python3 tests/e2e_mechanisms.py  # 回归：机制全量
 python3 tests/e2e_ui.py          # W-01b：移动端/手势/演出/血槽/存档/PWA
+python3 tests/e2e_release.py     # W-01b：打包→静态服务→首屏启动（vendor 回归）
 ```
 
 `tests/e2e_ui.py` 使用 Chrome CDP：

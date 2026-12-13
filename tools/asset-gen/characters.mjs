@@ -2,6 +2,7 @@
  * 8 名跨线角色 × 6 种演出表情。全部由路径/渐变绘制，无位图、无外部字体依赖。
  */
 import { INK, shade, svgOpen, linear, radial } from "./palette.mjs";
+import { refineCharacter } from "./refine.mjs";
 
 export const EMOTIONS = [
   { id: "normal", label: "常态" },
@@ -9,7 +10,9 @@ export const EMOTIONS = [
   { id: "angry", label: "愤怒" },
   { id: "shock", label: "震惊" },
   { id: "sweat", label: "冒汗" },
-  { id: "sad", label: "低落" }
+  { id: "sad", label: "低落" },
+  { id: "tense", label: "紧张", tier: "tension" },
+  { id: "breakdown", label: "崩坏", tier: "breakdown" }
 ];
 
 export const CHARACTERS = [
@@ -247,7 +250,8 @@ export const CHARACTERS = [
   }
 ];
 
-const MOOD_TILT = { normal: 0, smile: -1.5, angry: 2, shock: -4, sweat: 2.5, sad: 4.5 };
+const MOOD_TILT = { normal: 0, smile: -1.5, angry: 2, shock: -4, sweat: 2.5, sad: 4.5, tense: 3.2, breakdown: -7 };
+const MOOD_BASE = { tense: "angry", breakdown: "shock" };
 const MOUTH_FILL = "#7c3b3a";
 
 function hx(ch, key, fallback) {
@@ -340,6 +344,8 @@ function hairFor(ch, mood) {
 }
 
 function eye(cx, cy, r, mood, color) {
+  if (mood === "tense") mood = "angry";
+  else if (mood === "breakdown") mood = "shock";
   const lash = "#2a2020";
   const white = "#fbf7ef";
   const iris = color;
@@ -398,6 +404,8 @@ function eye(cx, cy, r, mood, color) {
 }
 
 function brows(mood, color) {
+  if (mood === "tense") mood = "angry";
+  else if (mood === "breakdown") mood = "shock";
   const s = 'stroke="' + color + '" stroke-width="9" stroke-linecap="round" fill="none"';
   if (mood === "angry") {
     return '<path d="M158 176l56 18M322 176l-56 18" ' + s + "/>";
@@ -418,6 +426,8 @@ function brows(mood, color) {
 }
 
 function mouth(mood) {
+  if (mood === "tense") mood = "angry";
+  else if (mood === "breakdown") mood = "shock";
   if (mood === "smile") {
     return (
       '<path d="M214 286q26 34 52 0q-26 12-52 0z" fill="' + MOUTH_FILL + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/>' +
@@ -443,6 +453,7 @@ function mouth(mood) {
 }
 
 function faceExtras(ch, mood) {
+  mood = MOOD_BASE[mood] || mood;
   let out = "";
   if (mood === "smile") {
     out +=
@@ -470,6 +481,19 @@ function faceExtras(ch, mood) {
     out +=
       '<path d="M188 262q6 14 0 22-6-8 0-22z" fill="#9fd6e8" opacity=".9"/>' +
       '<path d="M150 158l-16-10M330 158l16-10" stroke="#6d7f8a" stroke-width="4" stroke-linecap="round" opacity=".5"/>';
+  }
+  if (mood === "tense") {
+    out +=
+      '<path d="M372 198q18 28 2 46-16-18-2-46z" fill="#9fd6e8" stroke="#5d9cb4" stroke-width="3"/>' +
+      '<path d="M124 236q12 20 0 32-12-12 0-32z" fill="#9fd6e8" opacity=".8"/>' +
+      '<path d="M204 292h72" stroke="#5b2525" stroke-width="4" stroke-linecap="round" opacity=".65"/>' +
+      '<path d="M150 166l-18-14M330 162l18-14" stroke="#6d7f8a" stroke-width="5" stroke-linecap="round" opacity=".55"/>';
+  }
+  if (mood === "breakdown") {
+    out +=
+      '<path d="M182 258q8 22 2 38-10-16-2-38zM302 256q8 24 2 40-10-16-2-40z" fill="#9fd6e8" stroke="#5d9cb4" stroke-width="3"/>' +
+      '<path d="M150 158l-26-20M338 154l26-22M120 206l-30-6M366 202l30-8" stroke="#6d7f8a" stroke-width="6" stroke-linecap="round" opacity=".55"/>' +
+      '<path d="M184 302q22 8 44 0M260 302q22 8 44 0" stroke="#7c3b3a" stroke-width="3" fill="none" opacity=".5"/>';
   }
   return out;
 }
@@ -646,6 +670,7 @@ function armPath(points, width, color, hand, ch, mood, side) {
 }
 
 function arms(ch, mood) {
+  const drawMood = MOOD_BASE[mood] || mood;
   const sleeve = ch.build === "robe" ? ch.outfit : ch.outfit;
   const width = ch.build === "robe" ? 34 : 27;
   const poses = {
@@ -654,10 +679,12 @@ function arms(ch, mood) {
     angry: { l: [[170, 382], [154, 432], [192, 468]], r: [[310, 382], [326, 432], [288, 468]] },
     shock: { l: [[170, 382], [128, 340], [114, 308]], r: [[310, 382], [352, 340], [366, 308]] },
     sweat: { l: [[170, 382], [144, 456], [150, 486]], r: [[310, 382], [346, 342], [326, 302]] },
-    sad: { l: [[170, 382], [150, 470], [154, 500]], r: [[310, 382], [330, 470], [326, 500]] }
+    sad: { l: [[170, 382], [150, 470], [154, 500]], r: [[310, 382], [330, 470], [326, 500]] },
+    tense: { l: [[170, 382], [158, 438], [188, 476]], r: [[310, 382], [322, 438], [292, 476]] },
+    breakdown: { l: [[170, 382], [128, 352], [112, 320]], r: [[310, 382], [352, 352], [368, 320]] }
   };
-  const p = poses[mood] || poses.normal;
-  return armPath(p.l, width, sleeve, true, ch, mood, "l") + armPath(p.r, width, sleeve, true, ch, mood, "r");
+  const p = poses[drawMood] || poses.normal;
+  return armPath(p.l, width, sleeve, true, ch, drawMood, "l") + armPath(p.r, width, sleeve, true, ch, drawMood, "r");
 }
 
 function propFor(ch, mood) {
@@ -706,7 +733,7 @@ export function renderCharacter(ch, mood = "normal") {
   const label = EMOTIONS.find((e) => e.id === mood)?.label || "常态";
   const title = ch.name + " · " + ch.role + " · " + label;
   const desc = ch.desc + " Q版立绘，演出表情：" + label + "。";
-  return (
+  const svg =
     svgOpen("0 0 480 640", title, desc, 'class="portrait" data-char="' + ch.id + '" data-mood="' + mood + '"') +
     defsFor(ch, mood) +
     '<ellipse cx="240" cy="612" rx="150" ry="22" fill="url(#' + p + '-floor)"/>' +
@@ -721,8 +748,8 @@ export function renderCharacter(ch, mood = "normal") {
       : "") +
     accessory(ch, mood) +
     propFor(ch, mood) +
-    "</svg>\n"
-  );
+    "</svg>\n";
+  return refineCharacter(svg, ch, mood);
 }
 
 export function characterManifest() {

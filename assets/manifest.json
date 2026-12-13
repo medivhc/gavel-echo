@@ -1,14 +1,15 @@
 {
   "name": "gavel-echo asset pack",
   "work": "W-05",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "generatedAt": "2026-12-13",
   "generator": "node tools/gen-assets.mjs",
   "license": "Original SVG, generated in-repo. No third-party image/font assets.",
+  "styleGuide": "style-guide.md",
   "canvas": {
     "portrait": [
-      480,
-      640
+      720,
+      960
     ],
     "background": [
       1280,
@@ -19,13 +20,35 @@
       360
     ]
   },
+  "quality": {
+    "portraitViewBox": [
+      720,
+      960
+    ],
+    "minPathsPerPortrait": 80,
+    "emotionTiers": [
+      "normal",
+      "tense",
+      "breakdown"
+    ],
+    "features": [
+      "multiLayerGradients",
+      "rimLight",
+      "castShadow",
+      "hairStrands",
+      "clothFolds",
+      "faceStructure",
+      "filters",
+      "backgroundDepth"
+    ]
+  },
   "counts": {
     "characters": 8,
-    "emotions": 6,
-    "portraitFiles": 48,
+    "emotions": 8,
+    "portraitFiles": 64,
     "backgrounds": 6,
     "evidence": 20,
-    "svgFiles": 74
+    "svgFiles": 90
   },
   "emotions": [
     {
@@ -51,6 +74,16 @@
     {
       "id": "sad",
       "label": "低落"
+    },
+    {
+      "id": "tense",
+      "label": "紧张",
+      "tier": "tension"
+    },
+    {
+      "id": "breakdown",
+      "label": "崩坏",
+      "tier": "breakdown"
     }
   ],
   "characters": [
@@ -99,6 +132,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/lin-che/lin-che-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/lin-che/lin-che-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/lin-che/lin-che-breakdown.svg"
         }
       ]
     },
@@ -147,6 +190,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/ye-zhen/ye-zhen-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/ye-zhen/ye-zhen-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/ye-zhen/ye-zhen-breakdown.svg"
         }
       ]
     },
@@ -195,6 +248,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/yan-duo/yan-duo-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/yan-duo/yan-duo-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/yan-duo/yan-duo-breakdown.svg"
         }
       ]
     },
@@ -243,6 +306,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/ji-yunkai/ji-yunkai-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/ji-yunkai/ji-yunkai-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/ji-yunkai/ji-yunkai-breakdown.svg"
         }
       ]
     },
@@ -291,6 +364,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/bai-lu/bai-lu-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/bai-lu/bai-lu-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/bai-lu/bai-lu-breakdown.svg"
         }
       ]
     },
@@ -339,6 +422,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/zheng-yanqiu/zheng-yanqiu-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/zheng-yanqiu/zheng-yanqiu-breakdown.svg"
         }
       ]
     },
@@ -387,6 +480,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/chen-mo/chen-mo-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/chen-mo/chen-mo-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/chen-mo/chen-mo-breakdown.svg"
         }
       ]
     },
@@ -435,6 +538,16 @@
           "id": "sad",
           "label": "低落",
           "file": "portraits/he-xiulian/he-xiulian-sad.svg"
+        },
+        {
+          "id": "tense",
+          "label": "紧张",
+          "file": "portraits/he-xiulian/he-xiulian-tense.svg"
+        },
+        {
+          "id": "breakdown",
+          "label": "崩坏",
+          "file": "portraits/he-xiulian/he-xiulian-breakdown.svg"
         }
       ]
     }

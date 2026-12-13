@@ -2,6 +2,7 @@
  * 6 张 1280×720 场景：3 线共用法庭 + 北堤 / 钟楼 / 档案馆 / 剧院后台。
  */
 import { svgOpen, linear, radial, rng, round } from "./palette.mjs";
+import { refineBackground } from "./refine.mjs";
 
 const W = 1280;
 const H = 720;
@@ -633,7 +634,7 @@ export const BACKGROUNDS = [
 ];
 
 export function renderAllBackgrounds() {
-  return BACKGROUNDS.map((b) => ({ path: b.file, content: b.render() }));
+  return BACKGROUNDS.map((b) => ({ path: b.file, content: refineBackground(b.render(), b.id) }));
 }
 
 export function backgroundManifest() {

@@ -19,6 +19,20 @@ export function renderPreview(data) {
     );
   }).join("");
 
+  const compareCards = data.characters.map((ch) => {
+    const normal = ch.emotions.find((e) => e.id === "normal");
+    const tense = ch.emotions.find((e) => e.id === "tense");
+    const breakdown = ch.emotions.find((e) => e.id === "breakdown");
+    return '<article class="compare-card" data-line="' + ch.line + '">' +
+      '<div class="compare-head"><h3>' + esc(ch.name) + '</h3><span>' + esc(ch.role) + ' · ' + esc(ch.line) + ' 线</span></div>' +
+      '<div class="compare-panes">' +
+      '<figure class="compare-pane old"><img src="legacy-v1/portraits/' + ch.id + "/" + ch.id + '-normal.svg" alt="' + esc(ch.name) + ' v1"><figcaption>v1 · 480×640 · 简笔</figcaption></figure>' +
+      '<figure class="compare-pane"><img src="' + normal.file + '" alt="' + esc(ch.name) + ' v2 normal"><figcaption>v2 · 常态</figcaption></figure>' +
+      '<figure class="compare-pane"><img src="' + tense.file + '" alt="' + esc(ch.name) + ' v2 tense"><figcaption>v2 · 紧张</figcaption></figure>' +
+      '<figure class="compare-pane"><img src="' + breakdown.file + '" alt="' + esc(ch.name) + ' v2 breakdown"><figcaption>v2 · 崩坏</figcaption></figure>' +
+      '</div></article>';
+  }).join("");
+
   const bgCards = data.backgrounds.map((bg) =>
     '<article class="card bg-card" data-kind="background" data-line="' + bg.line + '" data-search="' + esc((bg.name + " " + bg.tags.join(" ") + " " + bg.scenes.join(" ")).toLowerCase()) + '">' +
     '<div class="bg-wrap"><img src="' + bg.file + '" alt="' + esc(bg.name) + '"></div>' +
@@ -150,6 +164,19 @@ h3{margin:8px 0 6px;font-size:18px;letter-spacing:.02em;line-height:1.3}
   .section-head p{margin-top:6px}
   .modal{padding:10px}
 }
+.compare-grid{display:grid;gap:16px}
+.compare-card{border:1px solid var(--line);border-radius:14px;background:linear-gradient(180deg,rgba(17,24,36,.92),rgba(9,13,20,.96));padding:14px}
+.compare-head{display:flex;align-items:baseline;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.compare-head h3{margin:0;font-size:17px}
+.compare-head span{color:var(--muted);font-size:11px;letter-spacing:.08em}
+.compare-panes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.compare-pane{margin:0;border:1px solid var(--line);border-radius:10px;background:#080c12;padding:6px;text-align:center}
+.compare-pane img{width:100%;display:block;cursor:zoom-in}
+.compare-pane.old{opacity:.72;border-color:rgba(255,255,255,.12)}
+.compare-pane figcaption{color:var(--muted);font-size:10px;padding-top:6px;line-height:1.5}
+.zoom-overlay{position:fixed;inset:0;z-index:90;background:rgba(3,5,9,.96);overflow:auto;padding:30px;cursor:zoom-out}
+.zoom-overlay img{width:400%;max-width:none;display:block;margin:0 auto;image-rendering:auto}
+@media (max-width:760px){.compare-panes{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -157,7 +184,7 @@ h3{margin:8px 0 6px;font-size:18px;letter-spacing:.02em;line-height:1.3}
   <div class="wrap">
     <div class="kicker">GAVEL ECHO · ASSET PACK W-05</div>
     <h1>法槌回声 <span>素材包</span></h1>
-    <p class="sub">SVG 代码生成：8 名跨线角色 × 6 种演出表情、6 张法庭/调查场景、20 件对照三线大纲的证物。全部原创路径与渐变，无外部版权素材；可直接被 W-01 引擎与 W-06 集成页引用。</p>
+    <p class="sub">SVG 代码生成：8 名跨线角色 × 8 种演出表情（含常态/紧张/崩坏三档）、6 张带景深的法庭/调查场景、20 件对照三线大纲的证物。全部原创路径与渐变，无外部版权素材；可直接被 W-01 引擎与 W-06 集成页引用。</p>
     <div class="stats">
       <div class="stat accent"><b>${counts.characters}</b>角色</div>
       <div class="stat"><b>${counts.portraitFiles}</b>立绘文件</div>
@@ -173,6 +200,7 @@ h3{margin:8px 0 6px;font-size:18px;letter-spacing:.02em;line-height:1.3}
     <div class="tabs" role="tablist">
       <button class="tab is-active" data-tab="all" type="button">全部</button>
       <button class="tab" data-tab="character" type="button">角色</button>
+      <button class="tab" data-tab="compare" type="button">新旧对比</button>
       <button class="tab" data-tab="background" type="button">场景</button>
       <button class="tab" data-tab="evidence" type="button">证物</button>
     </div>
@@ -188,8 +216,12 @@ h3{margin:8px 0 6px;font-size:18px;letter-spacing:.02em;line-height:1.3}
   </div>
 </div>
 <main class="wrap">
+  <section id="compare" data-section="compare">
+    <div class="section-head"><h2>新旧精度对比</h2><p>左一为 v1（480×640，24–32 path）；后三为 v2（720×960，≥80 path，defs 渐变 + 滤镜 + 发丝/衣褶/面部结构）。点击任意立绘查看 4× 放大，检查矢量无锯齿。</p></div>
+    <div class="grid compare-grid">${compareCards}</div>
+  </section>
   <section id="characters" data-section="character">
-    <div class="section-head"><h2>角色立绘</h2><p>Q 版全身，透明底；每个角色含常态 / 微笑 / 愤怒 / 震惊 / 冒汗 / 低落 6 张。点击卡片查看全部表情，卡片内按钮可直接切换。</p></div>
+    <div class="section-head"><h2>角色立绘</h2><p>Q 版全身，透明底；每个角色含常态 / 紧张 / 崩坏 / 微笑 / 愤怒 / 震惊 / 冒汗 / 低落 8 张；三档核心差分可直接用于演出。点击卡片查看全部表情，卡片内按钮可直接切换。</p></div>
     <div class="grid char-grid">${charCards}</div>
   </section>
   <section id="backgrounds" data-section="background">
@@ -249,6 +281,7 @@ function apply() {
     if (ok) shown++;
   });
   sections.forEach((section) => {
+    if (section.id === "compare") return;
     const visible = Array.from(section.querySelectorAll(".card")).some((c) => !c.classList.contains("hidden"));
     section.classList.toggle("hidden", !visible);
   });
@@ -343,6 +376,13 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "ArrowLeft") prevBtn.click();
   if (e.key === "ArrowRight") nextBtn.click();
 });
+document.querySelectorAll(".compare-pane img").forEach((img) => img.addEventListener("click", () => {
+  const overlay = document.createElement("div");
+  overlay.className = "zoom-overlay";
+  overlay.innerHTML = '<img src="' + img.src + '" alt="' + img.alt + '">';
+  overlay.addEventListener("click", () => overlay.remove());
+  document.body.appendChild(overlay);
+}));
 apply();
 </script>
 </body>

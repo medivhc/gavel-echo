@@ -25,19 +25,38 @@ const portraitFiles = renderAllCharacters();
 const backgroundFiles = renderAllBackgrounds();
 const evidenceFiles = renderAllEvidence();
 
+/* 保留 v1 的 8 张常态立绘用于 preview 新旧对比（仅首次生成时拷贝） */
+const legacyDir = path.join(assets, "legacy-v1", "portraits");
+if (!fs.existsSync(path.join(legacyDir, "lin-che", "lin-che-normal.svg"))) {
+  for (const ch of CHARACTERS) {
+    const from = path.join(assets, "portraits", ch.id, ch.id + "-normal.svg");
+    if (!fs.existsSync(from)) continue;
+    const to = path.join(legacyDir, ch.id, ch.id + "-normal.svg");
+    fs.mkdirSync(path.dirname(to), { recursive: true });
+    fs.copyFileSync(from, to);
+  }
+}
+
 for (const f of [...portraitFiles, ...backgroundFiles, ...evidenceFiles]) write(f.path, f.content);
 
 const manifest = {
   name: "gavel-echo asset pack",
   work: "W-05",
-  version: "1.0.0",
+  version: "2.0.0",
   generatedAt: new Date().toISOString().slice(0, 10),
   generator: "node tools/gen-assets.mjs",
   license: "Original SVG, generated in-repo. No third-party image/font assets.",
+  styleGuide: "style-guide.md",
   canvas: {
-    portrait: [480, 640],
+    portrait: [720, 960],
     background: [1280, 720],
     evidence: [480, 360]
+  },
+  quality: {
+    portraitViewBox: [720, 960],
+    minPathsPerPortrait: 80,
+    emotionTiers: ["normal", "tense", "breakdown"],
+    features: ["multiLayerGradients", "rimLight", "castShadow", "hairStrands", "clothFolds", "faceStructure", "filters", "backgroundDepth"]
   },
   counts: {
     characters: CHARACTERS.length,

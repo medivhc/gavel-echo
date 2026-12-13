@@ -1,21 +1,24 @@
 # gavel-echo · W-05 素材包
 
-> 分支 `w05-assets`　｜　生成入口 `node tools/gen-assets.mjs`　｜　预览 `assets/preview.html`
+> 分支 `w05-assets`　｜　生成入口 `node tools/gen-assets.mjs`　｜　精度检查 `node tools/check-assets.mjs`　｜　预览 `assets/preview.html`
 >
 > 全部 SVG 由仓库内代码绘制，无外部位图、无外部字体、无版权素材。素材可直接被 W-01 引擎与 W-06 集成页引用。
+>
+> **v2 精修**：立绘 720×960、单角色 ≥80 path、多层渐变 + 滤镜、发丝/衣褶/面部结构、三档表情；背景增加远景雾/地面透视/前景压暗。规范见 `style-guide.md`，新旧对比见 `preview.html#compare`。
+>
 
 ## 1. 交付清单
 
 | 类别 | 数量 | 文件 |
 |---|---:|---|
 | 角色 | 8 人 | `assets/portraits/<id>/<id>-<emotion>.svg` |
-| 立绘文件 | 8 × 6 = 48 | 480×640，透明底 |
+| 立绘文件 | 8 × 8 = 64 | 720×960，透明底 |
 | 场景 | 6 张 | `assets/backgrounds/*.svg`，1280×720 |
 | 证物 | 20 件 | `assets/evidence/*.svg`，480×360 |
 | 预览页 | 1 | `assets/preview.html`（单文件，`file://` 可开） |
 | 清单 | 1 | `assets/manifest.json` |
 
-总计 **74 个 SVG**，约 750 KB（未压缩）。表情枚举：`normal / smile / angry / shock / sweat / sad`，对应中文「常态 / 微笑 / 愤怒 / 震惊 / 冒汗 / 低落」。
+总计 **90 个 SVG**。表情枚举：`normal / tense / breakdown / smile / angry / shock / sweat / sad`；其中 `normal / tense / breakdown` 为三档核心演出差分（常态 / 紧张 / 崩坏）。
 
 三线覆盖概览：
 
@@ -40,7 +43,7 @@
 | `chen-mo` | 陈默 | 证人·侦探 | C | 藏青风衣、报童帽、胡茬、肩头鸽子 |
 | `he-xiulian` | 何秀莲 | 证人 | B | 棕灰罩衫、米色围裙、头巾、围裙口袋里的水样瓶 |
 
-每人的 6 张表情共享同一套身体与配色，仅替换眉眼、嘴、汗滴、怒筋、泪滴、手部姿势与少量特效；表情差异在小尺寸下仍可读。
+每人的 8 张表情共享同一套身体与配色，仅替换眉眼、嘴、汗滴、怒筋、泪滴、手部姿势与少量特效；`normal / tense / breakdown` 为演出主用三档，其余为通用差分。
 
 ### 表情文件命名
 
@@ -205,7 +208,7 @@ function portrait(charId, mood) {
 - `preview.mjs`：单文件预览页模板
 - `gen-assets.mjs`：入口，写出全部 SVG、`manifest.json`、`preview.html`
 
-追加角色：在 `CHARACTERS` 增加一条（`id/name/role/line/skin/hair/hairStyle/outfit/accent/accessory/build`），重跑 `node tools/gen-assets.mjs` 即可得到 6 张表情。
+追加角色：在 `CHARACTERS` 增加一条（`id/name/role/line/skin/hair/hairStyle/outfit/accent/accessory/build`），重跑 `node tools/gen-assets.mjs` 即可得到 8 张表情（含 tension/breakdown 三档）。
 
 三条线其余角色的建议配方（未生成，供 W-06 扩展）：
 

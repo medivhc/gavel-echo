@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171210">
+<meta name="description" content="gavel-echo：逆转裁判风格法庭剧引擎 Demo《停摆的第十二响》">
+<title>回声法庭 · 第一章 Demo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+
+    <div id="bg" aria-hidden="true"></div>
+    <div id="vignette" aria-hidden="true"></div>
+    <div id="sprite-layer" aria-hidden="true"><div id="sprite"></div></div>
+
+    <header id="hud" class="hidden">
+      <div id="hud-left">
+        <span id="hud-chapter">第一章</span>
+        <span id="hud-scene"></span>
+      </div>
+      <div id="hud-health" aria-label="惩罚值"></div>
+      <div id="hud-actions">
+        <button type="button" id="btn-record" class="hud-btn" title="法庭记录 (E)">记录</button>
+        <button type="button" id="btn-save" class="hud-btn" title="快速存档">存档</button>
+        <button type="button" id="btn-menu" class="hud-btn" title="菜单">菜单</button>
+      </div>
+    </header>
+
+    <div id="scene-chip" aria-hidden="true"></div>
+
+    <div id="dialogue" class="panel hidden" role="log" aria-live="polite">
+      <div id="speaker"><span id="speaker-name"></span></div>
+      <div id="text"></div>
+      <div id="advance-mark" aria-hidden="true">▼</div>
+    </div>
+
+    <section id="choice-layer" class="layer hidden" aria-label="选择">
+      <div class="choice-box panel">
+        <p id="choice-prompt"></p>
+        <div id="choice-options"></div>
+      </div>
+    </section>
+
+    <section id="cross-layer" class="layer hidden" aria-label="证言询问">
+      <div class="cross-box panel">
+        <div class="cross-head">
+          <span id="cross-title">证言</span>
+          <span id="cross-count"></span>
+        </div>
+        <div class="cross-statement">
+          <span id="cross-name"></span>
+          <p id="cross-text"></p>
+        </div>
+        <div class="cross-hint" id="cross-hint">找出与证物矛盾的那一句，然后出示证物。</div>
+        <div class="cross-actions">
+          <button type="button" data-act="prev" class="act-btn">◀ 上一句</button>
+          <button type="button" data-act="press" class="act-btn press">威慑 <small>P</small></button>
+          <button type="button" data-act="present" class="act-btn present">出示证物 <small>E</small></button>
+          <button type="button" data-act="next" class="act-btn">下一句 ▶</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="invest-layer" class="layer hidden" aria-label="现场调查">
+      <div class="invest-box panel">
+        <div class="invest-head">
+          <h2>现场调查</h2>
+          <span id="invest-progress"></span>
+        </div>
+        <p id="invest-prompt"></p>
+        <div id="invest-spots"></div>
+        <div class="invest-foot">
+          <p class="invest-tip" id="invest-tip">点击可疑之处进行调查。</p>
+          <button type="button" id="invest-exit" class="primary-btn" disabled>结束调查</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="modal" class="layer hidden" role="dialog" aria-modal="true"></div>
+    <div id="toasts" aria-live="polite"></div>
+    <div id="fx" aria-hidden="true"></div>
+    <div id="flash" aria-hidden="true"></div>
+    <div id="stamp" class="hidden" aria-hidden="true"></div>
+
+    <section id="title-screen">
+      <div id="title-bg" aria-hidden="true"></div>
+      <div class="title-shade"></div>
+      <div class="title-inner">
+        <div class="title-kicker">GAVEL ECHO · 法庭剧引擎 Demo</div>
+        <h1 class="title-logo">回声法庭</h1>
+        <p class="title-sub">第一章 · 停摆的第十二响</p>
+        <p class="title-lead">钟楼停摆三年，证人却听见了十二响。<br>一桩"人证物证俱全"的案子，从一句不可能的证言开始崩塌。</p>
+        <div class="title-actions">
+          <button type="button" id="btn-new" class="primary-btn">开始新游戏</button>
+          <button type="button" id="btn-continue" class="ghost-btn" disabled>继续游戏</button>
+          <button type="button" id="btn-help" class="ghost-btn">操作说明</button>
+          <button type="button" id="btn-archive" class="ghost-btn">逆转档案</button>
+        </div>
+        <div class="title-meta">
+          <span>键盘 + 触屏</span><span>纯静态 · 无构建链</span><span>约 15 分钟</span>
+        </div>
+        <div class="title-save" id="title-save"></div>
+      </div>
+      <div class="title-foot">gavel-echo · W-01 引擎 Demo · 所有素材由 SVG 代码生成</div>
+    </section>
+
+    <section id="ending-screen" class="hidden">
+      <div class="ending-card panel">
+        <div class="ending-seal">完</div>
+        <h2 id="ending-title"></h2>
+        <p id="ending-text"></p>
+        <div class="ending-stats" id="ending-stats"></div>
+        <div class="ending-actions">
+          <button type="button" id="btn-ending-title" class="primary-btn">返回标题</button>
+          <button type="button" id="btn-ending-replay" class="ghost-btn">再玩一次</button>
+        </div>
+      </div>
+    </section>
+
+    <div id="loading">
+      <div class="loading-box">
+        <div class="loading-scales">⚖</div>
+        <p id="loading-text">正在打开法庭记录……</p>
+        <div class="loading-bar"><i></i></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="vendor/js-yaml.min.js"></script>
+<script src="js/art.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/save.js"></script>
+<script src="js/mechanism.js"></script>
+<script src="js/story.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

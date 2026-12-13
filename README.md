@@ -1,2 +1,7 @@
 # gavel-echo
-Ace-Attorney-style courtroom drama game - web-first, 3 storylines x 20 turnabouts
+逆转裁判风格法庭剧游戏（Web 优先，Win/Android 浏览器可玩）。3 条不同风格剧情 × 每线 20 段反转。
+
+- 引擎：纯 HTML5/JS（无构建链依赖），对话/证言询问/证物出示/威慑/矛盾指认完整闭环
+- 剧本：YAML 结构化，写作与引擎解耦，多路迭代
+- 素材：SVG 代码生成（角色立绘、法庭背景、证物图）
+- 品质标准：反转必须有公平伏笔（玩家可回溯发现线索），禁止天降设定

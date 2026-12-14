@@ -1,0 +1,1279 @@
+# =============================================================================
+# gavel-echo · 剧情线 B《潮退之后》· 四章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后
+# 20 段反转全部登记；第 5/10/15/20 条为章节级反转。
+# QA-08 机制：A7 指纹比对 / A8 拖拽旋转 / B7 慢放 已嵌入调查段。
+# =============================================================================
+meta:
+  id: line-b-ebb
+  title: 潮退之后
+  subtitle: 线 B · 北堤浮尸
+  chapter: 1
+  line: B
+  author: W-08
+  version: 1
+  start: prologue
+  synopsis: >-
+    调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
+    法援律师林澈从一枚被链条油封住的指纹开始，发现北堤不是第一现场；
+    退潮之后，露出的是十五年前的排污暗管与一整套被合法排除的证据。
+
+characters:
+  - id: linche
+    name: 林澈
+    color: "#7fb2ff"
+    side: left
+    art: { kind: portrait, hair: short, outfit: "#1f3b73", accent: "#d64545", skin: "#f0c9a8" }
+    aliases: [林律师, 法援律师]
+  - id: sumu
+    name: 苏木
+    color: "#e8d08a"
+    side: left
+    art: { kind: portrait, hair: spiky, outfit: "#4b5a44", accent: "#e8d08a", skin: "#e6c3a0" }
+    aliases: [苏骑手, 被告]
+  - id: shenzhiwei
+    name: 沈知微
+    color: "#c9d6df"
+    side: center
+    art: { kind: portrait, hair: long, outfit: "#3c4a56", accent: "#c9d6df", skin: "#f2cdb0", accessory: earring }
+    aliases: [沈记者, 死者]
+  - id: lu
+    name: 陆鸿年
+    color: "#c9a227"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2b2b33", accent: "#c9a227", skin: "#e6c3a0" }
+    aliases: [陆董事长]
+  - id: han
+    name: 韩峙
+    color: "#9c6b4a"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#3d332b", accent: "#9c6b4a", skin: "#d9ae86" }
+    aliases: [韩总监]
+  - id: zheng
+    name: 郑砚秋
+    color: "#d8b45a"
+    side: center
+    art: { kind: portrait, hair: bun, outfit: "#3b2f4a", accent: "#d8b45a", skin: "#e6c3a0" }
+    aliases: [郑庭长, 审判长]
+  - id: ji
+    name: 纪云开
+    color: "#ff8a97"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#5a1f2b", accent: "#cfd6e6", skin: "#f2cdb0" }
+    aliases: [纪检察官]
+  - id: ye
+    name: 叶蓁
+    color: "#9fd6c0"
+    side: left
+    art: { kind: portrait, hair: bob, outfit: "#274b4b", accent: "#9fd6c0", skin: "#dfb894" }
+    aliases: [叶助手]
+  - id: bai
+    name: 白晓
+    color: "#d17b49"
+    side: right
+    art: { kind: portrait, hair: long, outfit: "#7a3f2a", accent: "#f6e7d8", skin: "#f4d3b6" }
+    aliases: [白主播]
+  - id: he
+    name: 何秀莲
+    color: "#8b8f7a"
+    side: left
+    art: { kind: portrait, hair: bun, outfit: "#4b4a3f", accent: "#b8b09a", skin: "#d9ae86" }
+    aliases: [苏木母亲]
+  - id: du
+    name: 杜衡
+    color: "#74a6a6"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#274b4b", accent: "#9fd6c0", skin: "#e6c3a0" }
+    aliases: [杜法医]
+  - id: laoya
+    name: 老鸦
+    color: "#8b5a2b"
+    side: left
+    art: { kind: portrait, hair: short, accessory: cap, outfit: "#3a3128", accent: "#c9a227", skin: "#d9ae86" }
+    aliases: [前刑警]
+
+backgrounds:
+  - id: north_dike
+    name: 北堤 · 退潮
+    art: { kind: tower, seed: 201 }
+  - id: detention
+    name: 看守所 · 会见室
+    art: { kind: courtroom, seed: 202 }
+  - id: court
+    name: 鹭港中院 · 刑一庭
+    art: { kind: courtroom, seed: 203 }
+  - id: yacht
+    name: 白鹭号游艇
+    art: { kind: workshop, seed: 204 }
+  - id: studio
+    name: 潮声工作室
+    art: { kind: workshop, seed: 205 }
+  - id: archive
+    name: 旧案档案室
+    art: { kind: archive, seed: 206 }
+  - id: village
+    name: 望潮村旧址
+    art: { kind: tower, seed: 207 }
+  - id: evidence_room
+    name: 证物室
+    art: { kind: archive, seed: 208 }
+  - id: hospital
+    name: 市医院 · 病历室
+    art: { kind: courtroom, seed: 209 }
+
+evidence:
+  - id: e01_flashlight
+    name: 手电筒
+    desc: 柄上有苏木指纹，指纹被自行车链条油封住。
+    detail: |
+      金属手电筒，柄部有苏木的右手拇指指纹。
+      指纹缝隙里检出自行车链条油，说明按印发生在修车之后。
+      表面有事后擦拭痕迹，但油封指纹擦不掉。
+    art: { kind: wrench, palette: "#8d99a6" }
+  - id: e02_autopsy
+    name: 尸检与肺水报告
+    desc: 肺水含船底防污漆颗粒与柴油，北堤海水不符。
+    detail: |
+      肺水硅藻种类与北堤海水不符。
+      检出船底防污漆颗粒、柴油与螺旋桨纤维。
+      后脑撞击伤为系缆桩造成，昏迷后溺亡。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e03_shen_phone
+    name: 沈知微手机
+    desc: “如果我出事找苏木”是提前录制，背景有工作室空调声。
+    detail: |
+      语音备忘录创建时间：案发前 6 天。
+      背景有潮声工作室空调提示音与码头汽笛。
+      结尾一句：“苏木只是信使，别让他替我背。”
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e04_transfer_200k
+    name: 二十万转账
+    desc: 附言“材料费”，苏木一分未动。
+    detail: |
+      转账附言：材料费。
+      收款账户至今余额未变；苏木母亲药费来自他自己的工资。
+    art: { kind: ticket, palette: "#c98f6a" }
+  - id: e05_repair_stall_cctv
+    name: 修车摊监控
+    desc: 案发当天下午苏木帮沈知微修车灯，留下指纹。
+    detail: |
+      17:20，沈知微推车到修车摊。
+      苏木拆下手电筒检查线路，拇指按在柄上。
+      监控时间与指纹油封状态吻合。
+    art: { kind: photo, palette: "#8b7f6a" }
+  - id: e06_weather_log
+    name: 气象与转播记录
+    desc: 案发当晚暴雨，球赛停播；陈伯记忆混入三天前直播。
+    detail: |
+      案发夜 21:00—23:00 暴雨，能见度不足 50 米。
+      当晚球赛因暴雨停播；陈伯描述的“黄外套”来自三天前直播。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: e07_sumu_raincoat
+    name: 苏木的雨衣
+    desc: 案发夜穿深灰雨衣，不是直播里的黄外套。
+    detail: |
+      苏木家中的深灰雨衣，袖口有北堤淤泥。
+      直播画面里的黄外套是三天前另一名骑手。
+    art: { kind: photo, palette: "#8b7f6a" }
+  - id: e08_yacht_model
+    name: 白鹭号船模
+    desc: 陆鸿年的船模，船底防污漆与肺水颗粒同批。
+    detail: |
+      白鹭号 1:50 船模，船底涂同批防污漆。
+      漆料批号与肺水颗粒一致。
+    art: { kind: clock, palette: "#c8a24c" }
+  - id: e09_yacht_sd_card
+    name: 救生衣 SD 卡
+    desc: 记录案发夜 22:30—23:30 游艇停泊北堤外海。
+    detail: |
+      备用 SD 卡藏在救生衣内衬。
+      航行日志 22:30—23:30：北堤外海，主机怠速。
+      陆鸿年的“市政府直播会议”出现 12 分钟断流。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e10_raw_footage
+    name: 直播完整素材
+    desc: 苏木原话“我到的时候她已经躺着”，被剪成“我杀了她”。
+    detail: |
+      原始素材时间码 00:41:12。
+      苏木：“我杀了她……”（剪辑点）原话后半句：“……？我到的时候她已经躺着。”
+      剪辑点有 0.8 秒静音与画面跳帧。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e11_stopped_watch
+    name: 沈知微的停表
+    desc: 表停在 22:47，表盖内侧刻“望潮”。
+    detail: |
+      旧表停在 22:47，与北堤潮汐表退潮时间一致。
+      表盖内侧刻“望潮”，是母亲沈玉兰的遗物。
+    art: { kind: clock, palette: "#c8a24c" }
+  - id: e12_old_case_file
+    name: 望潮旧案卷宗
+    desc: 苏望山纵火案卷，儿童证词签名系伪造。
+    detail: |
+      2011 年望潮村纵火案：苏望山认罪，判死缓。
+      9 岁苏木的证词由郑砚秋口述、杜衡代写，签名笔迹不一致。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: e13_old_usb
+    name: 旧案 U 盘
+    desc: 沈知微留给苏木的旧案材料，含原始消防报告。
+    detail: |
+      U 盘藏在苏木外卖箱夹层。
+      目录：消防原始报告、水样检测、拆迁纪要、四封信草稿。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e14_fire_report_2011
+    name: 2011 消防原始报告
+    desc: 起火点是村口化工仓库，不是苏家柴房。
+    detail: |
+      起火点：村口化工仓库，违规堆放废溶剂。
+      原报告被调包，现卷宗鉴定页落款为杜衡。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: e15_water_sample
+    name: 十五年前水样瓶
+    desc: 何秀莲从仓库偷出的排污样本，含苯系物。
+    detail: |
+      玻璃瓶封蜡，标签：望潮村 2011.07。
+      检出苯系物与废溶剂成分。
+      何秀莲右手烧伤是偷样本时被火燎伤。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: e16_suppressed_order
+    name: 被撕掉的上级批示
+    desc: 郑砚秋保存的批示：“按老办法办，注意影响”。
+    detail: |
+      批示残页：“……按老办法办，注意影响。周。”
+      郑砚秋保存十五年，与沈知微的定时邮件一致。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e17_zhou_signature
+    name: 拆迁纪要签字
+    desc: 周秉坤签字批准“按老办法办”。
+    detail: |
+      2011 年拆迁纪要：常务副市长周秉坤签字。
+      批语与批示残页笔迹一致。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: e18_su_wangshan_letter
+    name: 苏望山遗书
+    desc: “我不是纵火，我是去救火。他们说苏木当晚也在。”
+    detail: |
+      苏望山在狱中写给儿子的信，未寄出。
+      “火不是我点的。我去砸窗救人。他们说苏木当晚也在，我只能认。”
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e19_necklace_camera
+    name: 项链摄像头
+    desc: 落水后仍工作 11 分钟，录下韩峙与陆鸿年通话。
+    detail: |
+      证物清单写作“损坏吊坠”，实为微型摄像头。
+      落水后仍录制 11 分钟；48 小时自动上传。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e20_four_letters
+    name: 四封信
+    desc: 给苏木、郑砚秋、白晓、林澈，合起来是完整证据链。
+    detail: |
+      四封信分别藏在四个信封，收件人不同。
+      合读后指向同一件事：“把自己变成证据。”
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e21_tide_table
+    name: 北堤潮汐表
+    desc: 案发夜 22:30 退潮，尸体在 23:10 被“送回”。
+    detail: |
+      22:30 退潮，北堤浅水区露出。
+      尸体肺水与北堤海水不符，说明死后被移动两次。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: e22_propeller_fiber
+    name: 螺旋桨纤维
+    desc: 白鹭号螺旋桨检出沈知微衣物纤维。
+    detail: |
+      游艇螺旋桨缠绕纤维，与死者围巾一致。
+      船底防污漆与肺水颗粒同批。
+    art: { kind: photo, palette: "#8b7f6a" }
+  - id: e23_medical_record
+    name: 沈知微病历
+    desc: 脑瘤晚期，只剩约三个月。
+    detail: |
+      市医院病历：胶质母细胞瘤晚期，预估生存期 3 个月。
+      她拒绝住院，签了自动出院。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e24_han_daughter_tuition
+    name: 韩峙女儿的学费
+    desc: 陆鸿年每年匿名支付，是控制韩峙的绳子。
+    detail: |
+      韩峙女儿国际学校学费由陆鸿年控制的基金会支付。
+      转账备注：助学金。
+    art: { kind: register, palette: "#b9a98c" }
+
+turnabouts:
+  - id: B-R01
+    scene: trial1
+    type: evidence
+    level: segment
+    title: 指纹不是案发夜留下的
+    description: 手电筒指纹被链条油封住，来自下午修车，控方凶器指纹不成立。
+    mechanism: [A7, B3]
+    hintRefs: [evidence:e01_flashlight, evidence:e05_repair_stall_cctv, statement:st_flashlight]
+    setupRefs: [scene:investigation1, evidence:e05_repair_stall_cctv]
+  - id: B-R02
+    scene: trial1
+    type: testimony
+    level: segment
+    title: 直播画面污染了记忆
+    description: 陈伯把三天前直播当成案发夜记忆；苏木穿雨衣，球赛停播。
+    mechanism: [B3]
+    hintRefs: [statement:st_chen_radio, evidence:e06_weather_log, evidence:e07_sumu_raincoat]
+    setupRefs: [scene:investigation1, evidence:e06_weather_log]
+  - id: B-R03
+    scene: trial1
+    type: evidence
+    level: segment
+    title: 遗言是提前录的
+    description: 手机录音背景有工作室空调声，是死者计划的一部分。
+    mechanism: [B7]
+    hintRefs: [evidence:e03_shen_phone, statement:st_phone_last_words]
+    setupRefs: [scene:investigation1, evidence:e03_shen_phone]
+  - id: B-R04
+    scene: trial1
+    type: motive
+    level: segment
+    title: 二十万不是勒索
+    description: 转账附言“材料费”，苏木一分未动，勒索动机崩塌。
+    mechanism: [B10]
+    hintRefs: [evidence:e04_transfer_200k, statement:st_sumu_mother_medicine]
+    setupRefs: [scene:investigation1, evidence:e04_transfer_200k]
+  - id: B-R05
+    scene: trial1
+    type: evidence
+    level: chapter
+    title: 北堤不是第一现场
+    description: 肺水含船底防污漆与柴油，尸体由游艇“送回”北堤。
+    mechanism: [B3, A5]
+    hintRefs: [evidence:e02_autopsy, evidence:e21_tide_table, evidence:e22_propeller_fiber, statement:st_lung_water]
+    setupRefs: [scene:investigation1, evidence:e02_autopsy]
+  - id: B-R06
+    scene: trial2
+    type: evidence
+    level: segment
+    title: 白鹭号的备用 SD 卡
+    description: 游艇 22:30—23:30 停泊北堤外海，陆的不在场证明断流。
+    mechanism: [A8, B3]
+    hintRefs: [evidence:e09_yacht_sd_card, evidence:e08_yacht_model, statement:st_lu_live_stream]
+    setupRefs: [scene:investigation2, evidence:e09_yacht_sd_card]
+  - id: B-R07
+    scene: trial2
+    type: testimony
+    level: segment
+    title: 认罪直播被剪掉后半句
+    description: 完整素材显示“我到的时候她已经躺着”，媒体证据反转。
+    mechanism: [B7]
+    hintRefs: [evidence:e10_raw_footage, statement:st_bai_clip]
+    setupRefs: [scene:investigation2, evidence:e10_raw_footage]
+  - id: B-R08
+    scene: trial2
+    type: identity
+    level: segment
+    title: 沈知微是火灾遗属
+    description: 她是望潮村火灾死者沈玉兰的女儿，调查不是选题，是追问。
+    mechanism: [B12]
+    hintRefs: [evidence:e11_stopped_watch, statement:st_ye_always_wears_it]
+    setupRefs: [scene:investigation2, evidence:e11_stopped_watch]
+  - id: B-R09
+    scene: trial2
+    type: identity
+    level: segment
+    title: 苏木是旧案儿童证人
+    description: 9 岁证词由郑砚秋口述、杜衡代写，签名伪造。
+    mechanism: [B12]
+    hintRefs: [evidence:e12_old_case_file, evidence:e13_old_usb, statement:st_sumu_nightmare]
+    setupRefs: [scene:investigation2, evidence:e12_old_case_file]
+  - id: B-R10
+    scene: trial2
+    type: cognition
+    level: chapter
+    title: 勒索短信是暗号
+    description: “潮水几点退”是证据交接暗号，苏木是信使，不是凶手。
+    mechanism: [B3, B16]
+    hintRefs: [evidence:e03_shen_phone, evidence:e13_old_usb, evidence:e04_transfer_200k, statement:st_tide_sms]
+    setupRefs: [scene:investigation1, evidence:e03_shen_phone]
+  - id: B-R11
+    scene: trial3
+    type: evidence
+    level: segment
+    title: 起火点在化工仓库
+    description: 2011 消防原始报告显示仓库废溶剂起火，卷宗鉴定页被调包。
+    mechanism: [B7]
+    hintRefs: [evidence:e14_fire_report_2011, evidence:e12_old_case_file]
+    setupRefs: [scene:investigation3, evidence:e14_fire_report_2011]
+  - id: B-R12
+    scene: trial3
+    type: testimony
+    level: segment
+    title: 何秀莲的烧伤
+    description: 她偷排污样本时被烧，水样瓶藏了十五年。
+    mechanism: [B3]
+    hintRefs: [evidence:e15_water_sample, statement:st_he_iron_box]
+    setupRefs: [scene:investigation3, evidence:e15_water_sample]
+  - id: B-R13
+    scene: trial3
+    type: identity
+    level: segment
+    title: 郑砚秋是泄密者
+    description: 她保存被撕批示并泄露给沈知微，审判者也是旧案共犯。
+    mechanism: [B12]
+    hintRefs: [evidence:e16_suppressed_order, statement:st_zheng_court_cannot_hold]
+    setupRefs: [scene:investigation3, evidence:e16_suppressed_order]
+  - id: B-R14
+    scene: trial3
+    type: evidence
+    level: segment
+    title: “老办法”的授权者
+    description: 签字人不是陆鸿年，是常务副市长周秉坤。
+    mechanism: [B7, B16]
+    hintRefs: [evidence:e17_zhou_signature, evidence:e16_suppressed_order]
+    setupRefs: [scene:investigation3, evidence:e17_zhou_signature]
+  - id: B-R15
+    scene: trial3
+    type: identity
+    level: chapter
+    title: 苏望山是救火者
+    description: 纵火是韩峙奉陆鸿年之命；苏望山救火报警，被威胁顶罪。
+    mechanism: [B3, B16]
+    hintRefs: [evidence:e18_su_wangshan_letter, statement:st_sumu_fire_nightmare]
+    setupRefs: [scene:investigation3, evidence:e18_su_wangshan_letter]
+  - id: B-R16
+    scene: trial4
+    type: evidence
+    level: segment
+    title: 项链是摄像头
+    description: 吊坠落水后仍工作 11 分钟，录下韩峙与陆鸿年通话。
+    mechanism: [A8, B7]
+    hintRefs: [evidence:e19_necklace_camera, statement:st_ye_always_wears_it]
+    setupRefs: [scene:investigation4, evidence:e19_necklace_camera]
+  - id: B-R17
+    scene: trial4
+    type: testimony
+    level: segment
+    title: 韩峙翻供
+    description: 韩峙承认抬尸上船，陆鸿年亲手溺死沈知微。
+    mechanism: [B3]
+    hintRefs: [evidence:e24_han_daughter_tuition, evidence:e22_propeller_fiber, statement:st_han_confession]
+    setupRefs: [scene:investigation4, evidence:e24_han_daughter_tuition]
+  - id: B-R18
+    scene: trial4
+    type: identity
+    level: segment
+    title: 实时直播是预录
+    description: 背景钟、雨停时间与耳返指令证明画面提前录制。
+    mechanism: [B7]
+    hintRefs: [evidence:e10_raw_footage, statement:st_lu_live_stream]
+    setupRefs: [scene:investigation2, evidence:e10_raw_footage]
+  - id: B-R19
+    scene: trial4
+    type: evidence
+    level: segment
+    title: 两次移尸闭环
+    description: 螺旋桨纤维与潮汐表证明尸体被移动两次。
+    mechanism: [A8, B3]
+    hintRefs: [evidence:e22_propeller_fiber, evidence:e21_tide_table, evidence:e02_autopsy]
+    setupRefs: [scene:investigation4, evidence:e22_propeller_fiber]
+  - id: B-R20
+    scene: trial4
+    type: cognition
+    level: chapter
+    title: 她把自己变成证据
+    description: 沈知微早知会死，把材料拆成四份，用死亡提起公诉。
+    mechanism: [B3, B16, A12]
+    hintRefs: [evidence:e20_four_letters, evidence:e23_medical_record, evidence:e19_necklace_camera, statement:st_four_letters]
+    setupRefs: [scene:investigation4, evidence:e20_four_letters]
+
+scenes:
+  - id: prologue
+    title: 序章 · 北堤浮尸
+    music: suspense
+    background: north_dike
+    day: 1
+    location: 鹭港 · 北堤
+    steps:
+      - type: narration
+        text: 退潮后的北堤露出一截排污暗管。沈知微躺在浅水里，围巾被潮水推向岸边。
+      - type: dialogue
+        speaker: laoya
+        text: 林律师，警方说是外卖员推人。直播已经把他判了。
+      - type: dialogue
+        speaker: linche
+        text: 那就从“已经判了”的地方开始查。
+      - type: add_evidence
+        evidence: e02_autopsy
+      - type: add_evidence
+        evidence: e21_tide_table
+      - type: goto
+        scene: investigation1
+
+  - id: investigation1
+    title: 调查 · 北堤与修车摊
+    music: investigation
+    background: north_dike
+    day: 1
+    location: 北堤 / 修车摊
+    steps:
+      - type: investigation
+        prompt: 调查北堤现场与修车摊，先拆掉“凶器指纹”。
+        required: [body, flashlight, stall, phone, transfer, raincoat, weather]
+        spots:
+          - id: body
+            name: 北堤遗体
+            desc: 后脑有撞击伤，肺水浑浊。
+            steps:
+              - type: dialogue
+                speaker: du
+                text: 肺水里有柴油和漆粒。北堤海水不该有这些。
+              - type: add_evidence
+                evidence: e02_autopsy
+              - type: add_evidence
+                evidence: e21_tide_table
+          - id: flashlight
+            name: 手电筒
+            desc: 柄上有苏木指纹，缝隙里是链条油。
+            steps:
+              - type: mechanism
+                id: a7_fingerprint
+                kind: forensics
+                prompt: 科学搜查 · 指纹比对：哪一枚指纹能解释“案发夜留下”？
+                rounds:
+                  - prompt: 对比手电筒柄上的指纹与修车摊样本。
+                    targets:
+                      - { id: fp_chain_oil, name: 链条油封指纹, tool: fingerprint, desc: 指纹缝隙有自行车链条油，按印在修车之后。 }
+                      - { id: fp_clean, name: "擦拭后的干净指纹", tool: fingerprint, desc: 表层被擦掉，只剩部分纹线。 }
+                      - { id: fp_glove, name: "手套压痕", tool: fingerprint, desc: 没有可比对纹线。 }
+                    correct: [fp_chain_oil]
+                    success:
+                      - type: dialogue
+                        speaker: linche
+                        text: 指纹被链条油封住，说明是下午修车时留下的，不是案发夜。
+              - type: add_evidence
+                evidence: e01_flashlight
+              - type: add_evidence
+                evidence: e05_repair_stall_cctv
+          - id: stall
+            name: 修车摊监控
+            desc: 17:20 苏木帮沈知微修车灯。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 监控拍到他拆手电筒。时间对得上。
+              - type: add_evidence
+                evidence: e05_repair_stall_cctv
+          - id: phone
+            name: 沈知微手机
+            desc: “如果我出事找苏木”是提前录制。
+            steps:
+              - type: dialogue
+                speaker: linche
+                text: 背景有工作室空调声。这不是遗言，是计划。
+              - type: add_evidence
+                evidence: e03_shen_phone
+          - id: transfer
+            name: 转账记录
+            desc: 二十万附言“材料费”。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 钱一分没动。勒索？不像。
+              - type: add_evidence
+                evidence: e04_transfer_200k
+          - id: raincoat
+            name: 苏木的雨衣
+            desc: 深灰雨衣，不是直播里的黄外套。
+            steps:
+              - type: add_evidence
+                evidence: e07_sumu_raincoat
+          - id: weather
+            name: 气象与转播记录
+            desc: 案发夜暴雨，球赛停播。
+            steps:
+              - type: add_evidence
+                evidence: e06_weather_log
+      - type: gate
+        text: 关键证据还不齐，再查一遍。
+        fallback: investigation1
+        requiresEvidence: [e01_flashlight, e02_autopsy, e03_shen_phone, e04_transfer_200k, e06_weather_log, e07_sumu_raincoat]
+      - type: goto
+        scene: trial1
+
+  - id: trial1
+    title: 第一次庭审 · 凶器与目击
+    music: trial_tension
+    background: court
+    day: 2
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R05
+    steps:
+      - type: dialogue
+        speaker: ji
+        text: 被告苏木，案发夜与被害人争执，将其推入北堤溺死。凶器手电筒上有他的指纹。
+      - type: testimony
+        id: t1
+        title: 检方证言 · 北堤之夜
+        speaker: ji
+        health: 5
+        consult: 指纹被链条油封住；北堤海水和肺水不一样；先拆时间和现场。
+        intro:
+          - type: narration
+            text: 纪云开把直播截图放在桌上，画面里苏木穿着黄色外套。
+        statements:
+          - id: st_flashlight
+            speaker: ji
+            text: 手电筒柄上有被告指纹，说明他案发夜握过凶器。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 指纹是什么时候留下的？
+              - type: dialogue
+                speaker: ji
+                text: 当然是案发夜。
+          - id: st_chen_radio
+            speaker: ji
+            text: 目击者陈伯看见穿黄外套的被告把被害人推下水。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 当晚下着暴雨，能见度不到五十米。
+              - type: dialogue
+                speaker: ji
+                text: 陈伯对直播画面印象很深。
+          - id: st_phone_last_words
+            speaker: ji
+            text: 被害人的遗言是“如果我出事，找苏木”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 遗言是什么时候录的？
+              - type: dialogue
+                speaker: ji
+                text: 当然是死前。
+          - id: st_sumu_mother_medicine
+            speaker: ji
+            text: 被告勒索二十万不成，才起杀心。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那二十万的附言是什么？
+              - type: dialogue
+                speaker: ji
+                text: 附言不重要。
+          - id: st_lung_water
+            speaker: ji
+            text: 被害人就是在北堤溺死的，现场没有疑点。
+        rules:
+          - statement: st_flashlight
+            evidence: e01_flashlight
+            turnabout: B-R01
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这枚指纹不是案发夜留下的。
+              - type: dialogue
+                speaker: linche
+                text: 指纹缝隙被自行车链条油封住，监控证明苏木下午修车时按过手电筒。
+              - type: dialogue
+                speaker: zheng
+                text: 凶器指纹的证明力存疑。
+          - statement: st_chen_radio
+            evidence: e06_weather_log
+            turnabout: B-R02
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 陈伯的记忆被直播污染了。当晚暴雨，球赛停播，他看见的是三天前的画面。
+              - type: dialogue
+                speaker: linche
+                text: 苏木穿的是深灰雨衣，不是直播里的黄外套。
+          - statement: st_phone_last_words
+            evidence: e03_shen_phone
+            turnabout: B-R03
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 这段“遗言”是案发前六天录的，背景有工作室空调声。
+              - type: dialogue
+                speaker: linche
+                text: 被害人不是临死指认，她在布置一条死后才启动的证据链。
+          - statement: st_sumu_mother_medicine
+            evidence: e04_transfer_200k
+            turnabout: B-R04
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 二十万附言写着“材料费”，苏木一分未动。勒索动机不成立。
+              - type: dialogue
+                speaker: zheng
+                text: 动机证据退回。
+          - statement: st_lung_water
+            evidence: e02_autopsy
+            turnabout: B-R05
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！北堤不是第一现场。
+              - type: dialogue
+                speaker: linche
+                text: 肺水里有船底防污漆、柴油和螺旋桨纤维。她是在港内某艘船上溺亡，死后被潮水送回北堤。
+              - type: dialogue
+                speaker: zheng
+                text: 本庭宣布：北堤现场前提不成立，休庭调查白鹭号。
+      - type: goto
+        scene: investigation2
+
+  - id: investigation2
+    title: 调查 · 白鹭号与直播工作室
+    music: investigation
+    background: yacht
+    day: 2
+    location: 白鹭号 / 潮声工作室
+    steps:
+      - type: investigation
+        prompt: 搜查游艇与直播素材，找出“不在场证明”的断点。
+        required: [sd, model, footage, watch, oldcase, usb]
+        spots:
+          - id: sd
+            name: 救生衣 SD 卡
+            desc: 航行日志 22:30—23:30 停泊北堤外海。
+            steps:
+              - type: mechanism
+                id: a8_sdcard
+                kind: evidence3d
+                prompt: 证物检查 · 拖动旋转 SD 卡，读取侧面批次号。
+                rounds:
+                  - prompt: 旋转证物，确认批次号与游艇日志一致。
+                    targets:
+                      - { id: sd_batch, name: 白鹭号备用卡, desc: 侧面刻着 22:30—23:30 北堤外海。 }
+                    correct: [sd_batch]
+                    success:
+                      - type: dialogue
+                        speaker: linche
+                        text: 船在案发夜就停在海堤外。陆鸿年的直播会议断了十二分钟。
+              - type: add_evidence
+                evidence: e09_yacht_sd_card
+              - type: add_evidence
+                evidence: e08_yacht_model
+          - id: model
+            name: 白鹭号船模
+            desc: 船底防污漆与肺水颗粒同批。
+            steps:
+              - type: add_evidence
+                evidence: e08_yacht_model
+          - id: footage
+            name: 直播完整素材
+            desc: 苏木原话被剪掉后半句。
+            steps:
+              - type: dialogue
+                speaker: bai
+                text: 完整素材在我这里。你要看，就得罪整个直播间。
+              - type: add_evidence
+                evidence: e10_raw_footage
+          - id: watch
+            name: 沈知微的停表
+            desc: 表盖内侧刻“望潮”。
+            steps:
+              - type: add_evidence
+                evidence: e11_stopped_watch
+          - id: oldcase
+            name: 望潮旧案卷宗
+            desc: 儿童证词签名伪造。
+            steps:
+              - type: add_evidence
+                evidence: e12_old_case_file
+          - id: usb
+            name: 旧案 U 盘
+            desc: 藏在苏木外卖箱夹层。
+            steps:
+              - type: add_evidence
+                evidence: e13_old_usb
+      - type: gate
+        text: 游艇与旧案材料还没串起来。
+        fallback: investigation2
+        requiresEvidence: [e08_yacht_model, e09_yacht_sd_card, e10_raw_footage, e11_stopped_watch, e12_old_case_file, e13_old_usb]
+      - type: goto
+        scene: trial2
+
+  - id: trial2
+    title: 第二次庭审 · 直播与暗号
+    music: trial_tension
+    background: court
+    day: 3
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R10
+    steps:
+      - type: testimony
+        id: t2
+        title: 直播证言 · 勒索杀人
+        speaker: bai
+        health: 5
+        consult: 直播时间码、苏木的旧案身份、短信里的“潮水几点退”。
+        intro:
+          - type: narration
+            text: 白晓把剪辑版直播投到大屏上，苏木的“我杀了她”在法庭里回荡。
+        statements:
+          - id: st_lu_live_stream
+            speaker: bai
+            text: 陆鸿年案发夜在市政府直播会议，全程在线。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 直播有断流吗？
+              - type: dialogue
+                speaker: bai
+                text: 只有十二分钟信号不好。
+          - id: st_bai_clip
+            speaker: bai
+            text: 苏木在直播里亲口说“我杀了她”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 后半句呢？
+              - type: dialogue
+                speaker: bai
+                text: 后面……后面卡了。
+          - id: st_ye_always_wears_it
+            speaker: bai
+            text: 沈知微只是个追热点的记者，和旧案无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 她表盖里刻着什么？
+              - type: dialogue
+                speaker: bai
+                text: 我没注意。
+          - id: st_sumu_nightmare
+            speaker: bai
+            text: 苏木是杀人犯的儿子，有暴力前科。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 他那年几岁？
+              - type: dialogue
+                speaker: bai
+                text: 九岁？直播里说的。
+          - id: st_tide_sms
+            speaker: bai
+            text: 苏木发短信问“潮水几点退”，就是在催赎金。
+        rules:
+          - statement: st_lu_live_stream
+            evidence: e09_yacht_sd_card
+            turnabout: B-R06
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！白鹭号案发夜就停泊在北堤外海。
+              - type: dialogue
+                speaker: linche
+                text: SD 卡航行日志与十二分钟断流吻合。陆鸿年的不在场证明不成立。
+          - statement: st_bai_clip
+            evidence: e10_raw_footage
+            turnabout: B-R07
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 完整素材里，苏木说的是“我到的时候她已经躺着”。
+              - type: dialogue
+                speaker: linche
+                text: 剪辑点有 0.8 秒静音和跳帧。媒体证据反过来证明他在救人。
+          - statement: st_ye_always_wears_it
+            evidence: e11_stopped_watch
+            turnabout: B-R08
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 表盖里刻着“望潮”。沈知微是十五年前火灾死者沈玉兰的女儿。
+              - type: dialogue
+                speaker: ye
+                text: 她回鹭港，从来不是为了热点。
+          - statement: st_sumu_nightmare
+            evidence: e12_old_case_file
+            turnabout: B-R09
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 苏木九岁的证词由郑砚秋口述、杜衡代写，签名是伪造的。
+              - type: dialogue
+                speaker: zheng
+                emotion: sweat
+                text: 这份卷宗……我保存了十五年。
+          - statement: st_tide_sms
+            evidence: e03_shen_phone
+            turnabout: B-R10
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！“潮水几点退”不是赎金，是证据交接暗号。
+              - type: dialogue
+                speaker: linche
+                text: 沈知微约苏木去北堤，是交付旧案材料。苏木不是凶手，是信使。
+              - type: dialogue
+                speaker: zheng
+                text: 案件核心转向十五年前的望潮村。
+      - type: goto
+        scene: investigation3
+
+  - id: investigation3
+    title: 调查 · 旧案与望潮村
+    music: suspense
+    background: archive
+    day: 3
+    location: 档案室 / 望潮村旧址
+    steps:
+      - type: investigation
+        prompt: 查旧案卷宗、消防原始报告与何秀莲的水样瓶。
+        required: [fire, order, water, letter, zhou]
+        spots:
+          - id: fire
+            name: 2011 消防原始报告
+            desc: 起火点是化工仓库。
+            steps:
+              - type: add_evidence
+                evidence: e14_fire_report_2011
+          - id: order
+            name: 被撕掉的批示
+            desc: “按老办法办，注意影响”。
+            steps:
+              - type: add_evidence
+                evidence: e16_suppressed_order
+          - id: water
+            name: 水样瓶
+            desc: 苯系物与废溶剂成分。
+            steps:
+              - type: mechanism
+                id: b7_slow
+                kind: perception
+                prompt: 看穿 · 慢放何秀莲的证词，找出她停顿的地方。
+                rounds:
+                  - prompt: 慢放证词：“我手上的伤……是救火……不，是那天晚上……”
+                    targets:
+                      - { id: st_he_iron_box, name: "“我去仓库拿样本”", desc: 她在“救火”后停顿了 0.8 秒。 }
+                      - { id: st_he_fire, name: "“我救火受伤”", desc: 语速正常，但眼神躲闪。 }
+                    correct: [st_he_iron_box]
+                    success:
+                      - type: dialogue
+                        speaker: linche
+                        text: 她不是救火，是去仓库偷排污样本。烧伤是那天留下的。
+              - type: add_evidence
+                evidence: e15_water_sample
+          - id: letter
+            name: 苏望山遗书
+            desc: “我是去救火。他们说苏木当晚也在。”
+            steps:
+              - type: add_evidence
+                evidence: e18_su_wangshan_letter
+          - id: zhou
+            name: 拆迁纪要
+            desc: 周秉坤签字“按老办法办”。
+            steps:
+              - type: add_evidence
+                evidence: e17_zhou_signature
+      - type: gate
+        text: 旧案证据链还不完整。
+        fallback: investigation3
+        requiresEvidence: [e14_fire_report_2011, e15_water_sample, e16_suppressed_order, e17_zhou_signature, e18_su_wangshan_letter]
+      - type: goto
+        scene: trial3
+
+  - id: trial3
+    title: 第三次庭审 · 十五年前的潮声
+    music: turnabout
+    background: court
+    day: 4
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R15
+    steps:
+      - type: testimony
+        id: t3
+        title: 旧案证言 · 苏望山纵火
+        speaker: du
+        health: 5
+        consult: 起火点、儿童证词、批示签字——旧案每一层都有人动过手。
+        intro:
+          - type: narration
+            text: 杜衡走上证人席，十五年前那份鉴定报告被他捏得发皱。
+        statements:
+          - id: st_fire_origin
+            speaker: du
+            text: 当年起火点是苏家柴房，苏望山纵火证据确凿。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始报告也这么写？
+              - type: dialogue
+                speaker: du
+                text: 原始报告……已经归档了。
+          - id: st_he_iron_box
+            speaker: du
+            text: 何秀莲的烧伤是救火时留下的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 她为什么半夜去仓库？
+              - type: dialogue
+                speaker: du
+                text: 我、我不知道。
+          - id: st_zheng_court_cannot_hold
+            speaker: du
+            text: 旧案程序合法，审判长郑砚秋可以作证。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那批示残页呢？
+              - type: dialogue
+                speaker: du
+                text: 什么批示？
+          - id: st_old_order
+            speaker: du
+            text: 拆迁和火灾没有关系，签字只是例行程序。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: “按老办法办”也是例行？
+              - type: dialogue
+                speaker: du
+                text: 那是周市长的批语。
+          - id: st_sumu_fire_nightmare
+            speaker: du
+            text: 苏木九岁时的证词清楚指认父亲纵火。
+        rules:
+          - statement: st_fire_origin
+            evidence: e14_fire_report_2011
+            turnabout: B-R11
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！原始报告写明起火点是化工仓库，不是苏家柴房。
+              - type: dialogue
+                speaker: linche
+                text: 卷宗里的鉴定页被调包，落款正是杜法医。
+          - statement: st_he_iron_box
+            evidence: e15_water_sample
+            turnabout: B-R12
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 何秀莲不是救火，是去仓库偷排污样本。这只水样瓶藏了十五年。
+              - type: dialogue
+                speaker: he
+                text: 他们拿苏木的命威胁我……
+          - statement: st_zheng_court_cannot_hold
+            evidence: e16_suppressed_order
+            turnabout: B-R13
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 郑庭长保存了被撕掉的批示，并把它交给了沈知微。
+              - type: dialogue
+                speaker: zheng
+                text: 我藏了十五年，不是为了等清官，是等一个愿意输的律师。
+          - statement: st_old_order
+            evidence: e17_zhou_signature
+            turnabout: B-R14
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 签字人是周秉坤，不是陆鸿年。个人犯罪升级为制度共谋。
+          - statement: st_sumu_fire_nightmare
+            evidence: e18_su_wangshan_letter
+            turnabout: B-R15
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！苏望山不是纵火者，是救火者。
+              - type: dialogue
+                speaker: linche
+                text: 他砸窗救人、报警，却被陆鸿年用“苏木当晚也在”逼着认罪。
+              - type: dialogue
+                speaker: zheng
+                text: 本庭宣布：望潮案再审。休庭，调查证物室与医院。
+      - type: goto
+        scene: investigation4
+
+  - id: investigation4
+    title: 调查 · 证物室与医院
+    music: suspense
+    background: evidence_room
+    day: 4
+    location: 证物室 / 市医院
+    steps:
+      - type: investigation
+        prompt: 找到项链摄像头、四封信与病历，补齐最后的证据链。
+        required: [necklace, letters, medical, fiber, han]
+        spots:
+          - id: necklace
+            name: 损坏吊坠
+            desc: 微型摄像头，落水后仍工作 11 分钟。
+            steps:
+              - type: add_evidence
+                evidence: e19_necklace_camera
+          - id: letters
+            name: 四封信
+            desc: 给苏木、郑砚秋、白晓、林澈。
+            steps:
+              - type: add_evidence
+                evidence: e20_four_letters
+          - id: medical
+            name: 病历
+            desc: 脑瘤晚期，只剩三个月。
+            steps:
+              - type: add_evidence
+                evidence: e23_medical_record
+          - id: fiber
+            name: 螺旋桨纤维
+            desc: 白鹭号螺旋桨缠绕死者围巾纤维。
+            steps:
+              - type: add_evidence
+                evidence: e22_propeller_fiber
+          - id: han
+            name: 韩峙女儿的学费
+            desc: 陆鸿年控制的基金会支付。
+            steps:
+              - type: add_evidence
+                evidence: e24_han_daughter_tuition
+      - type: gate
+        text: 最后的证据链还没合拢。
+        fallback: investigation4
+        requiresEvidence: [e19_necklace_camera, e20_four_letters, e22_propeller_fiber, e23_medical_record, e24_han_daughter_tuition]
+      - type: goto
+        scene: trial4
+
+  - id: trial4
+    title: 终审 · 退潮之后
+    music: turnabout
+    background: court
+    day: 5
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R20
+    steps:
+      - type: testimony
+        id: t4
+        title: 终审证言 · 陆鸿年
+        speaker: lu
+        health: 5
+        consult: 项链、四封信、病历与潮汐表——她不是被灭口，她在利用死亡。
+        intro:
+          - type: narration
+            text: 陆鸿年坐在证人席上，手指在桌面轻轻敲着，像在等一场直播结束。
+        statements:
+          - id: st_necklace_broken
+            speaker: lu
+            text: 那条项链只是损坏的吊坠，不能证明任何事。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 它落水后还工作了十一分钟。
+              - type: dialogue
+                speaker: lu
+                text: 那是警方保管不当。
+          - id: st_han_confession
+            speaker: lu
+            text: 韩峙已经认罪，是他一个人杀了沈知微。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 他女儿的学费是谁付的？
+              - type: dialogue
+                speaker: lu
+                text: 基金会助学金，与我无关。
+          - id: st_lu_live_stream
+            speaker: lu
+            text: 案发夜我在市政府直播会议，全程在线。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 十二分钟断流怎么解释？
+              - type: dialogue
+                speaker: lu
+                text: 信号不好。
+          - id: st_two_moves
+            speaker: lu
+            text: 尸体只在北堤出现过一次，没有移尸。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 螺旋桨上的纤维呢？
+              - type: dialogue
+                speaker: lu
+                text: 巧合。
+          - id: st_four_letters
+            speaker: lu
+            text: 沈知微只是一个想成名的记者，她的死没有阴谋。
+        rules:
+          - statement: st_necklace_broken
+            evidence: e19_necklace_camera
+            turnabout: B-R16
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这不是吊坠，是微型摄像头。
+              - type: dialogue
+                speaker: linche
+                text: 它录下了你和韩峙的通话：“把她放回北堤。”
+          - statement: st_han_confession
+            evidence: e24_han_daughter_tuition
+            turnabout: B-R17
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 韩峙认罪，但他只抢证据、抬尸上船。真正溺死她的是你。
+              - type: dialogue
+                speaker: han
+                text: 是他亲手按下去的。我在船上。
+          - statement: st_lu_live_stream
+            evidence: e10_raw_footage
+            turnabout: B-R18
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 直播背景的钟、雨停时间和耳返指令都证明画面是预录。
+              - type: dialogue
+                speaker: bai
+                text: 我这里有完整素材。陆鸿年，你输在剪辑上。
+          - statement: st_two_moves
+            evidence: e22_propeller_fiber
+            turnabout: B-R19
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 白鹭号螺旋桨检出死者围巾纤维，潮汐表证明尸体被移动两次。
+              - type: dialogue
+                speaker: linche
+                text: 韩峙抬上船，你溺死后“送回”北堤。物理闭环完成。
+          - statement: st_four_letters
+            evidence: e20_four_letters
+            turnabout: B-R20
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！她不是想成名的记者。她是一个没有时间等法律变好的人。
+              - type: dialogue
+                speaker: linche
+                text: 四封信、项链、病历、定时邮件——她把自己变成了证据。
+              - type: dialogue
+                speaker: zheng
+                text: 本庭宣判：苏木无罪。望潮案再审，陆鸿年、韩峙、周秉坤另案处理。
+      - type: goto
+        scene: epilogue
+
+  - id: epilogue
+    title: 尾声 · 退潮之后
+    music: sad
+    background: north_dike
+    day: 5
+    location: 北堤 · 退潮
+    steps:
+      - type: narration
+        text: 退潮后的北堤露出十五年前的排污暗管，像一道结痂的伤疤。
+      - type: dialogue
+        speaker: linche
+        text: 今天赢的不是正义，是证据。正义要等潮水退干净，才看得见底下那根管子。
+      - type: dialogue
+        speaker: sumu
+        text: 你们一直叫我“杀人犯的儿子”。可我爸是去救人的。
+      - type: narration
+        text: 林澈把沈知微最后一封信折好，放进西装内袋。

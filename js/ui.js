@@ -1089,12 +1089,39 @@
             const front = round.targets[0] ? round.targets[0].name : "证物";
             cube.innerHTML = '<div class="face front">' + escapeHtml(front) + '</div><div class="face back">背面</div>';
             stage.appendChild(cube);
+            let rx = -14, ry = 24, drag = null;
+            const apply = function () {
+              cube.style.animation = "none";
+              cube.style.transform = "rotateX(" + rx + "deg) rotateY(" + ry + "deg)";
+            };
+            stage.addEventListener("pointerdown", function (e) {
+              drag = { x: e.clientX, y: e.clientY, rx: rx, ry: ry };
+              stage.setPointerCapture(e.pointerId);
+            });
+            stage.addEventListener("pointermove", function (e) {
+              if (!drag) return;
+              rx = drag.rx - (e.clientY - drag.y) * 0.6;
+              ry = drag.ry + (e.clientX - drag.x) * 0.6;
+              apply();
+            });
+            stage.addEventListener("pointerup", function () { drag = null; });
+            stage.addEventListener("pointercancel", function () { drag = null; });
+            const hint = document.createElement("div");
+            hint.className = "mech-drag-hint";
+            hint.textContent = "拖动旋转证物";
+            stage.appendChild(hint);
             body.appendChild(stage);
           }
           const p = document.createElement("p");
-          p.className = "mech-prompt";
+          p.className = "mech-prompt" + (kind === "perception" ? " mech-slow" : "");
           p.textContent = round.prompt;
           body.appendChild(p);
+          if (kind === "perception") {
+            const slow = document.createElement("div");
+            slow.className = "mech-slow-badge";
+            slow.textContent = "慢放 ×0.5 · 注意证人的小动作";
+            body.appendChild(slow);
+          }
           if (kind === "final_debate") {
             const tally = document.createElement("div");
             tally.className = "mech-tally";
@@ -1115,6 +1142,7 @@
             b.dataset.id = t.id;
             b.className = "mech-target" + (picked.indexOf(t.id) >= 0 ? " picked" : "");
             b.innerHTML = "<strong>" + escapeHtml(t.name) + "</strong>" +
+              (t.tool ? '<em class="mech-tool">' + escapeHtml(t.tool === "fingerprint" ? "指纹比对" : t.tool) + "</em>" : "") +
               (t.desc ? "<span>" + escapeHtml(t.desc) + "</span>" : "") +
               (t.emotion ? '<em class="emotion ' + escapeHtml(t.emotion) + '">' + emotionLabel(t.emotion) + "</em>" : "");
             b.addEventListener("click", function () {

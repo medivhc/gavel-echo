@@ -1358,3 +1358,13 @@ button {
 }
 #sprite.breakdown { transform: translateY(10px) rotate(-6deg) scale(.94); filter: saturate(.4); transition: all .5s ease; }
 @media (prefers-reduced-motion: reduce) { #sprite.breakdown { transform: none; } }
+
+/* W-08 / QA-08 机制深度：A7 指纹比对、A8 拖拽旋转、B7 慢放 */
+.mech-cube { cursor: grab; }
+.mech-cube:active { cursor: grabbing; }
+.mech-drag-hint { position: absolute; bottom: 2px; font-size: 11px; opacity: .65; }
+.mech-3d { position: relative; }
+.mech-tool { font-style: normal; font-size: 11px; color: #d8b45a; border: 1px solid rgba(216,180,90,.45); border-radius: 999px; padding: 1px 7px; align-self: flex-start; }
+.mech-slow { animation: mechSlowReveal 1.2s ease-out both; }
+.mech-slow-badge { font-size: 12px; color: #9fd6c0; border: 1px dashed rgba(159,214,192,.5); border-radius: 999px; padding: 3px 10px; margin: 0 0 10px; width: fit-content; }
+@keyframes mechSlowReveal { from { opacity: 0; filter: blur(2px); letter-spacing: .06em; } to { opacity: 1; filter: none; letter-spacing: normal; } }

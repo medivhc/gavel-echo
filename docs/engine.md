@@ -66,7 +66,8 @@ python3 -m http.server 8765
 | 键 | 写入时机 |
 |---|---|
 | `auto` | 每个场景步骤、证言翻页/威慑/指认后自动写入 |
-| `manual` | 玩家点击 HUD「存档」或菜单「快速存档」 |
+| `manual` | 菜单「快速存档」/ 保存并返回标题（兼容旧版） |
+| `slot1`–`slot3` | 存档界面手动槽位（W-01b） |
 | `settings` | 音效开关、文字速度 |
 
 快照：
@@ -112,9 +113,11 @@ python3 -m http.server 8765
 | E | 出示证物 |
 | 1–9 | 选择选项 / 调查地点 |
 | Esc | 关闭弹窗 |
-| HUD | 记录（证物+档案）、快速存档、菜单 |
+| HUD | 记录（证物+档案）、存档 / 读档、菜单 |
 
-移动端：点击推进；证言动作按钮为 2×2 大按钮；调查点 2 列；证物 2 列；支持安全区 `env(safe-area-inset-*)`。
+移动端：点击推进；证言动作按钮为 2×2 大按钮，左滑追问 / 右滑出示；调查点 2 列；证物 2 列；支持安全区 `env(safe-area-inset-*)`。
+
+> UI / 演出 / 移动端细节与扩展点见 [docs/ui.md](ui.md)。
 
 ## 7. 发布
 
@@ -126,14 +129,26 @@ python3 -m http.server 8765
 
 注意：
 
-- 不要只上传 `index.html`，需要同时保留 `css/`、`js/`、`vendor/`、`stories/`；
-- `vendor/js-yaml.min.js` 是唯一第三方代码（MIT），如发布流程要求零依赖，可改用 JSON 剧本或在构建期预解析（当前 Demo 不需要）；
+- 不要只上传 `index.html`，需要同时保留 `css/`、`js/`、`vendor/`、`stories/`、`icons/`、`manifest.webmanifest`、`sw.js`；
+- `vendor/js-yaml.min.js` 是唯一第三方代码（MIT），**必须随发布包上传**，且必须先于 `js/story.js` / `js/main.js` 加载；漏掉会直接导致线上 YAML 解析失败、首屏停在加载页；
 - 剧本路径可通过 `?story=stories/<line>/story.yaml` 覆盖，便于三线联调。
+
+发布前执行（Node 仅开发期使用，产物仍是纯静态）：
+
+```bash
+node tools/package.mjs dist      # 只拷贝运行期文件 + 自检
+node tools/check-build.mjs dist  # 或只检查已有目录
+python3 tests/e2e_release.py     # 打包→托管→浏览器启动到标题（防 vendor 回归）
+```
+
+`tools/check-build.mjs` 会校验：index.html 引用、vendor/js-yaml.min.js 体积/内容/加载顺序、`js/` 无漏打包、SW 预缓存、manifest 图标、剧本文件。任一失败都会非零退出，禁止上线。
 
 ## 8. 验收自测
 
 ```bash
 node tools/validate-story.mjs
+node tools/check-build.mjs
+python3 tests/e2e_release.py
 python3 -m http.server 8765
 ```
 

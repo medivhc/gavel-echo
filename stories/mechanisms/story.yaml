@@ -61,6 +61,7 @@ evidence:
 scenes:
   - id: lab
     title: 机制试炼场
+    music: investigation
     background: courtroom
     steps:
       - type: narration
@@ -358,6 +359,7 @@ scenes:
 
   - id: lab2
     title: 第二试炼室
+    music: suspense
     background: courtroom
     day: 2
     location: 机制试炼场 · 第二室

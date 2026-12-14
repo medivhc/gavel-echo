@@ -141,6 +141,7 @@ properties:
         day: { type: integer, minimum: 1, description: "第几天（B16 多日庭审，HUD 显示）" }
         location: { type: string, description: "地点名（A1，HUD 显示）" }
         turnabout: { type: string, description: "本章/本场反转 turnabouts[].id" }
+        music: { type: string, enum: [title, court_open, trial_tension, investigation, suspense, interrogation, turnabout, victory, sad], description: "BGM 曲目 id，场景切换自动淡入淡出" }
         steps:
           type: array
           items: { $ref: "#/definitions/step" }

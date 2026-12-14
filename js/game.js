@@ -127,6 +127,7 @@
       this.ui.setChapter(this.chapterLabel());
       this.ui.setHealth(this.health, this.maxHealth);
       this.sound.init();
+      this.sound.play("load");
       this.playScene(save.sceneId, save.stepIndex || 0);
     }
 
@@ -163,7 +164,7 @@
         return;
       }
       global.Gavel.Save.saveManual(this.snapshot());
-      this.sound.play("select");
+      this.sound.play("save");
       this.ui.toast("已存档：" + this.sceneTitle(this.sceneId));
     }
 
@@ -434,6 +435,7 @@
         }
 
         this.wrongStreak = 0;
+        this.sound.play(step.kind === "perception" ? "perceive" : "point");
         votes = M.addVotes(votes, round);
         this.crossState.votes = votes;
         const r = await this.runSteps(round.success || [], 0, token, false);
@@ -493,7 +495,7 @@
         }
         if (result === "open") {
           opened[lock.id] = true;
-          this.sound.play("evidence");
+          this.sound.play("lock_break");
           this.ui.flash("gold");
           this.wrongStreak = 0;
           const r = await this.runSteps(lock.success || [], 0, token, false);
@@ -822,6 +824,7 @@
 
           if (ruleIndex >= 0) {
             const rule = live.rules[ruleIndex];
+            this.sound.play("point");
             this.ui.hideCross();
             if (rule.turnabout) {
               const tb = this.turnaboutMap[rule.turnabout];

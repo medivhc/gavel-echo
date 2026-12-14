@@ -1,7 +1,7 @@
 /* gavel-echo · Service Worker
  * 静态资源缓存 + 离线导航回退；剧本 YAML 采用网络优先，保证改词后即时更新。
  */
-const VERSION = "gavel-echo-w01b-v2";
+const VERSION = "gavel-echo-w07-v3";
 const CORE = [
   "./",
   "./index.html",

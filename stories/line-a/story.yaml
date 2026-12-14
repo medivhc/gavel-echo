@@ -1,0 +1,1314 @@
+# =============================================================================
+# gavel-echo · 剧情线 A《钟塔回声》· 三章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案四层反转，20 段反转全部登记。
+# 第 5/10/15/20 条为章节级反转。
+# =============================================================================
+meta:
+  id: line-a-echo
+  title: 钟塔回声
+  subtitle: 第一至三章 · 回声钟楼密室
+  chapter: 1
+  line: A
+  author: W-07
+  version: 1
+  start: prologue
+  synopsis: >-
+    旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
+    检方以“23:00 的十二响钟声”和一把裁纸刀锁定凶手。
+    苏叶必须在三章庭审中证明：钟声是录音，密室是升降机，
+    凶器是时针，而真正的杀人命令来自二十年前的纵火者。
+
+characters:
+  - id: suye
+    name: 苏叶
+    color: "#7fb2ff"
+    side: left
+    art: { kind: portrait, hair: long, outfit: "#1f3b73", accent: "#d64545", skin: "#f0c9a8" }
+    aliases: [苏律师, 辩护人]
+  - id: shenqing
+    name: 沈青
+    color: "#e8d08a"
+    side: left
+    art: { kind: portrait, hair: bob, outfit: "#55657a", accent: "#e8d08a", skin: "#f4d3b6" }
+    aliases: [小青, 沈学徒]
+  - id: yanduo
+    name: 严铎
+    color: "#ff8a97"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#5a1f2b", accent: "#cfd6e6", skin: "#f2cdb0" }
+    aliases: [严检察官]
+  - id: baichuan
+    name: 白川彻
+    color: "#c9a227"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2b2b33", accent: "#c9a227", skin: "#e6c3a0" }
+    aliases: [白川院长]
+  - id: guchengye
+    name: 顾承业
+    color: "#9c6b4a"
+    side: center
+    art: { kind: portrait, hair: short, outfit: "#4a3b2f", accent: "#c9a227", skin: "#d9ae86" }
+    aliases: [顾助理, 顾证人]
+  - id: judge
+    name: 白石衡
+    color: "#d8b45a"
+    side: center
+    art: { kind: portrait, hair: bald, accessory: beard, outfit: "#3b2f4a", accent: "#d8b45a", skin: "#e6c3a0" }
+    aliases: [审判长]
+  - id: guard
+    name: 门卫老赵
+    color: "#8b8f7a"
+    side: center
+    art: { kind: portrait, hair: short, accessory: cap, outfit: "#3c4038", accent: "#b8b09a", skin: "#d9ae86" }
+    aliases: [门卫, 老赵]
+  - id: medical
+    name: 法医韩青
+    color: "#74a6a6"
+    side: right
+    art: { kind: portrait, hair: bun, outfit: "#274b4b", accent: "#9fd6c0", skin: "#e6c3a0" }
+    aliases: [韩法医]
+  - id: secretary
+    name: 白川的秘书
+    color: "#7d8799"
+    side: right
+    art: { kind: portrait, hair: bun, accessary: glasses, outfit: "#3a3f4a", accent: "#c9d6df", skin: "#dfb894" }
+    aliases: [秘书]
+
+backgrounds:
+  - id: courtroom
+    name: 海雾镇旧法院 · 第三法庭
+    art: { kind: courtroom, seed: 71 }
+  - id: tower_night
+    name: 钟楼 · 深夜
+    art: { kind: tower, seed: 72 }
+  - id: workshop
+    name: 钟表工坊
+    art: { kind: workshop, seed: 73 }
+  - id: archive
+    name: 旧法院档案室
+    art: { kind: archive, seed: 74 }
+  - id: bellroom
+    name: 钟室 · 回声管
+    art: { kind: tower, seed: 75 }
+
+evidence:
+  - id: p01_knife
+    name: 裁纸刀
+    desc: 检方认定的凶器，刀身单侧血迹，伤口却呈三角铜绿。
+    detail: |
+      裁纸刀：刀刃 18cm，刀柄无指纹。
+      血迹只附着在刀身单侧，另一侧干净。
+      伤口边缘呈三角形，并检出铜绿（碱式碳酸铜）。
+    art: { kind: wrench, palette: "#8d99a6" }
+  - id: p02_photo
+    name: 现场照片 P-03/P-07
+    desc: 伤口三角断面，钟面时针比维修记录短 2 厘米。
+    detail: |
+      P-03：后脑伤口呈三角形，边缘有铜绿。
+      P-07：钟面时针短了 2 厘米，切口锉痕新鲜。
+      照片边缘有打点纸带的叠印墨痕。
+    art: { kind: photo, palette: "#8b7f6a" }
+  - id: p03_plan
+    name: 塔楼平面图
+    desc: 标出废弃证物升降机井道，直通钟室。
+    detail: |
+      旧法院塔楼一层：证物升降机井道（停用）。
+      井道检修口在钟室地板下，可容一人侧身通过。
+      塔楼正门为自闭锁，从内部反锁后无法打开。
+    art: { kind: document, palette: "#b9a98c" }
+  - id: p04_notice
+    name: 钟楼检修告示
+    desc: 案发前一周起“停止报时”，门卫值班表记录巡检。
+    detail: |
+      告示：钟楼大钟检修，停止报时。落款 20 年前旧翼火灾纪念日次日。
+      值班表：22:00—23:30 门卫巡检，钟楼正门封闭。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: p05_guard_log
+    name: 门卫值班表
+    desc: 22:00—23:30 巡检，记录“听见钟声”却未记录来源。
+    detail: |
+      22:00 巡检：钟室门锁完好。
+      23:00 记录：“钟响十二下，被告从侧门跑出。”
+      23:30 记录：“报警。”
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p06_note
+    name: 约见纸条
+    desc: “20:30 塔楼见”，字母 e 有旧打字机缺字。
+    detail: |
+      纸条内容：请到塔楼来，关于你父亲的事。——周
+      字母 e 的横杠缺失，与法院旧打字机缺陷一致。
+      背面写着：“别走正门。”
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p07_typewriter
+    name: 法院旧打字机
+    desc: 字母 e 缺横杠，与纸条字迹一致。
+    detail: |
+      档案室旧打字机，e 键横杠断裂。
+      纸条上的 e 缺横杠，打印压痕与这台机器一致。
+    art: { kind: document, palette: "#8b7f6a" }
+  - id: p08_transfer
+    name: 钟楼管理权转让书
+    desc: 被害人已签名，把钟楼管理权交给沈青。
+    detail: |
+      转让书：周鹤鸣自愿将钟楼管理权交予沈青。
+      签名日期：案发前三天。
+      附加条款：不得变卖旧钟与档案。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p09_keyring
+    name: 沈青的钥匙环
+    desc: 刻着“青·钟楼”，对应的是工坊侧门，不是钟室。
+    detail: |
+      钥匙环内刻“青·钟楼”，共三把：工坊门、器材柜、钟室检修口。
+      没有钟室正门钥匙。
+    art: { kind: key, palette: "#c8a24c" }
+  - id: p10_paper_tape
+    name: 打点纸带
+    desc: 显示 23:00 报时，但孔距与新齿轮不匹配，背面有叠印。
+    detail: |
+      打点纸带：23:00 处有十二个孔。
+      孔距与三年前旧齿轮一致，与新换齿轮差 0.4mm。
+      纸带背面有另一份记录的叠印墨痕。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: p11_gear_order
+    name: 新齿轮更换单
+    desc: 案发前更换新齿轮，旧纸带不可能出自这台钟。
+    detail: |
+      更换单：案发前两周更换主齿轮与报时凸轮。
+      旧纸带孔距对应旧齿轮，无法在新齿轮上打出。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: p12_autopsy
+    name: 胃内容物与尸检
+    desc: 死亡时间修正为 20:40—21:00，颅内无对冲伤。
+    detail: |
+      胃内容物：食物排空约两小时；晚餐收据 19:05。
+      死亡时间修正：20:40—21:00。
+      后脑为三角铜器伤，非裁纸刀。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p13_dinner
+    name: 晚餐收据
+    desc: 19:05 结账，与胃内容物排空时间一致。
+    detail: |
+      钟楼旁小馆收据：19:05，两人份。
+      邻桌证言：周鹤鸣与一名年轻女子吃饭。
+    art: { kind: ticket, palette: "#c98f6a" }
+  - id: p14_phone
+    name: 被害人手机记录
+    desc: 20:45 是语音信箱自动回拨，非通话。
+    detail: |
+      20:45 通话记录：时长 0 秒，语音信箱自动回拨。
+      手机电量 42% → 9%，曾被远程唤醒。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p15_echo_tube
+    name: 回声管蜡筒
+    desc: 检修口蜡筒，录有 20:40 消防警报与白川的杀人命令。
+    detail: |
+      蜡筒标签：“回声·勿动”。
+      录音：消防演习警报 + 男声“今晚必须让他闭嘴”。
+      管壁刻着法院大钟维修编号。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: p16_fire_drill
+    name: 消防演习记录
+    desc: 20:40 法院消防演习，警报声被录入蜡筒。
+    detail: |
+      法院消防演习：案发当晚 20:40—20:55。
+      警报声与蜡筒录音背景完全一致。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: p17_hour_hand
+    name: 旧时针与工具清单
+    desc: 工坊少一根旧时针，截面为三角铜。
+    detail: |
+      工具清单：缺一根旧时针（黄铜，三角截面）。
+      钟面现用时针为后装备用件，短 2 厘米。
+    art: { kind: clock, palette: "#c8a24c" }
+  - id: p18_repair_slip
+    name: 送修单
+    desc: 周鹤鸣案发前送修旧时针，要求“磨一根旧指针”。
+    detail: |
+      送修单：旧时针一根，磨尖，三角截面保留。
+      取件人签名：周鹤鸣。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p19_fire_record
+    name: 二十年前火灾值班记录
+    desc: 记录白川纵火分工，最后一页被撕走。
+    detail: |
+      旧翼火灾值班记录：白川彻、顾承业、周鹤鸣三人当值。
+      最后一页缺失，残留“账册已……”字样。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: p20_register
+    name: 户籍抄本
+    desc: 沈青是火灾死者沈砚之女，周鹤鸣收养了她。
+    detail: |
+      沈砚，火灾死者；女儿沈青，当年 4 岁。
+      收养记录：周鹤鸣，案发前 20 年。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p21_old_photo
+    name: 旧照片
+    desc: 背面写着“给小青，替爸爸还”。
+    detail: |
+      火灾前的法院合影，周鹤鸣、沈砚、年轻的白川。
+      背面钢笔字：“给小青，替爸爸还。”
+    art: { kind: photo, palette: "#8b7f6a" }
+  - id: p22_missing_page
+    name: 火灾档案缺失页
+    desc: 缺失页与蜡筒藏在回声管检修口。
+    detail: |
+      火灾档案缺最后一页，断口与检修口蜡筒封条一致。
+      缺失页记录：白川下令点火、顾承业望风、周鹤鸣改记录。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: p23_secretary_draft
+    name: 秘书原稿
+    desc: 白川口述、秘书改写的火灾证词原稿。
+    detail: |
+      原稿保留白川批注：“把‘点火’改成‘发现火情’。”
+      与二十年前证词逐字对照，只有这一处被改。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p24_watch
+    name: 被害人的怀表
+    desc: 停在 20:40，表盖内侧刻着“回声”。
+    detail: |
+      怀表停在 20:40:07，表盖内侧刻“回声”。
+      表链上挂着蜡筒盒的小钥匙。
+    art: { kind: clock, palette: "#c8a24c" }
+
+turnabouts:
+  - id: A01
+    scene: trial1
+    type: evidence
+    level: segment
+    title: 刀不对伤
+    description: 裁纸刀单侧血迹、伤口三角铜绿，真凶器不是裁纸刀。
+    mechanism: [B7]
+    hintRefs: [evidence:p01_knife, evidence:p02_photo, statement:t1-s1]
+    setupRefs: [scene:investigation1, evidence:p02_photo]
+  - id: A02
+    scene: trial1
+    type: testimony
+    level: segment
+    title: 停摆的钟
+    description: 钟楼检修停摆，门卫听见的十二响不是机械钟声。
+    mechanism: [B3]
+    hintRefs: [evidence:p04_notice, evidence:p05_guard_log, statement:t1-s2]
+    setupRefs: [scene:investigation1, evidence:p04_notice]
+  - id: A03
+    scene: trial1
+    type: evidence
+    level: segment
+    title: 缺字的约见
+    description: 纸条出自法院旧打字机，约见人是被害人本人。
+    mechanism: [B7]
+    hintRefs: [evidence:p06_note, evidence:p07_typewriter, statement:t1-s3]
+    setupRefs: [scene:investigation1, evidence:p07_typewriter]
+  - id: A04
+    scene: trial1
+    type: motive
+    level: segment
+    title: 管理权
+    description: 被害人准备把钟楼交给沈青，报复动机不成立。
+    mechanism: [B10]
+    hintRefs: [evidence:p08_transfer, evidence:p09_keyring, statement:t1-s4]
+    setupRefs: [scene:investigation1, evidence:p08_transfer]
+  - id: A05
+    scene: trial1
+    type: cognition
+    level: chapter
+    title: 不存在的密室
+    description: 塔门自闭锁，尸体由废弃证物升降机运入钟室。
+    mechanism: [B3, A5]
+    hintRefs: [evidence:p03_plan, evidence:p02_photo, evidence:p09_keyring, statement:t1-s5]
+    setupRefs: [scene:investigation1, evidence:p03_plan]
+  - id: A06
+    scene: trial2
+    type: testimony
+    level: segment
+    title: 管子里的争吵
+    description: 22:50 的争吵是定时录音，不是现场声音。
+    mechanism: [B3]
+    hintRefs: [evidence:p15_echo_tube, statement:t2-s1]
+    setupRefs: [scene:investigation2, evidence:p15_echo_tube]
+  - id: A07
+    scene: trial2
+    type: evidence
+    level: segment
+    title: 纸带的孔距
+    description: 23:00 报时纸带被整卷替换，孔距与新齿轮不符。
+    mechanism: [B7]
+    hintRefs: [evidence:p10_paper_tape, evidence:p11_gear_order, statement:t2-s2]
+    setupRefs: [scene:investigation2, evidence:p11_gear_order]
+  - id: A08
+    scene: trial2
+    type: cognition
+    level: segment
+    title: 胃里的时间
+    description: 死亡时间修正为 20:40—21:00，深夜作案前提崩塌。
+    mechanism: [B3]
+    hintRefs: [evidence:p12_autopsy, evidence:p13_dinner, statement:t2-s3]
+    setupRefs: [scene:investigation2, evidence:p12_autopsy]
+  - id: A09
+    scene: trial2
+    type: testimony
+    level: segment
+    title: 零秒通话
+    description: 顾承业 20:45 并未与被害人通话，只是语音信箱回拨。
+    mechanism: [B3]
+    hintRefs: [evidence:p14_phone, statement:t2-s4]
+    setupRefs: [scene:investigation2, evidence:p14_phone]
+  - id: A10
+    scene: trial2
+    type: cognition
+    level: chapter
+    title: 20:40 的钟声
+    description: 钟声是回声管录音，背景混入 20:40 消防警报。
+    mechanism: [B3, A5]
+    hintRefs: [evidence:p15_echo_tube, evidence:p16_fire_drill, statement:t2-s5]
+    setupRefs: [scene:investigation2, evidence:p16_fire_drill]
+  - id: A11
+    scene: trial3
+    type: evidence
+    level: segment
+    title: 时针凶器
+    description: 真凶器是旧时针，三角铜截面与伤口吻合。
+    mechanism: [B7]
+    hintRefs: [evidence:p17_hour_hand, evidence:p02_photo, statement:t3-s1]
+    setupRefs: [scene:investigation3, evidence:p17_hour_hand]
+  - id: A12
+    scene: trial3
+    type: testimony
+    level: segment
+    title: 后装备用针
+    description: 钟面时针是后装备用件，真针被取走磨尖。
+    mechanism: [B3]
+    hintRefs: [evidence:p18_repair_slip, evidence:p10_paper_tape, statement:t3-s2]
+    setupRefs: [scene:investigation3, evidence:p18_repair_slip]
+  - id: A13
+    scene: trial3
+    type: motive
+    level: segment
+    title: 旧案灭口
+    description: 顾承业不是为竞选，而是为二十年前伪证灭口。
+    mechanism: [B12]
+    hintRefs: [evidence:p19_fire_record, statement:t3-s3]
+    setupRefs: [scene:investigation3, evidence:p19_fire_record]
+  - id: A14
+    scene: trial3
+    type: identity
+    level: segment
+    title: 被收养的女儿
+    description: 沈青是火灾死者沈砚之女，周鹤鸣收养她赎罪。
+    mechanism: [B12]
+    hintRefs: [evidence:p20_register, evidence:p21_old_photo, statement:t3-s4]
+    setupRefs: [scene:investigation3, evidence:p20_register]
+  - id: A15
+    scene: trial3
+    type: identity
+    level: chapter
+    title: 院长是主谋
+    description: 顾承业只是执行者，主谋是院长白川彻。
+    mechanism: [B12, B16]
+    hintRefs: [evidence:p19_fire_record, evidence:p24_watch, statement:t3-s5]
+    setupRefs: [scene:investigation3, evidence:p24_watch]
+  - id: A16
+    scene: trial3
+    type: evidence
+    level: segment
+    title: 缺页与蜡筒
+    description: 火灾档案缺失页和记录蜡筒藏在回声管检修口。
+    mechanism: [B7]
+    hintRefs: [evidence:p22_missing_page, evidence:p15_echo_tube, statement:t3-s6]
+    setupRefs: [scene:investigation3, evidence:p22_missing_page]
+  - id: A17
+    scene: trial3
+    type: testimony
+    level: segment
+    title: 秘书翻供
+    description: 秘书承认按白川口述改写火灾记录，并保留原稿。
+    mechanism: [B3]
+    hintRefs: [evidence:p23_secretary_draft, statement:t3-s7]
+    setupRefs: [scene:investigation3, evidence:p23_secretary_draft]
+  - id: A18
+    scene: trial3
+    type: motive
+    level: segment
+    title: 替她而死
+    description: 白川要灭口的是发现蜡筒的沈青，周鹤鸣替她赴约。
+    mechanism: [B3]
+    hintRefs: [evidence:p06_note, evidence:p03_plan, evidence:p20_register, statement:t3-s8]
+    setupRefs: [scene:investigation3, evidence:p21_old_photo]
+  - id: A19
+    scene: trial3
+    type: cognition
+    level: segment
+    title: 被布置的血衣
+    description: 沈青被钟声震晕后遭布置血衣与指纹，她不是凶手。
+    mechanism: [B7, A5]
+    hintRefs: [evidence:p02_photo, evidence:p12_autopsy, statement:t3-s9]
+    setupRefs: [scene:investigation3, evidence:p12_autopsy]
+  - id: A20
+    scene: trial3
+    type: cognition
+    level: chapter
+    title: 回声闭环
+    description: 怀表停在 20:40，蜡筒录下杀人命令，钟声证据反转为定罪证据。
+    mechanism: [B3, B16, A12]
+    hintRefs: [evidence:p24_watch, evidence:p15_echo_tube, evidence:p16_fire_drill, statement:t3-s10]
+    setupRefs: [scene:investigation3, evidence:p24_watch]
+
+scenes:
+  - id: prologue
+    title: 序章 · 停摆的钟
+    music: court_open
+    background: courtroom
+    day: 1
+    location: 海雾镇旧法院 · 第三法庭
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。检方，请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 被告沈青，于案发当晚 23:00 在钟楼杀死管理员周鹤鸣，手段残忍，证据确凿。
+      - type: dialogue
+        speaker: suye
+        text: 辩护人苏叶。检方所说的“证据”，我现在只看到一把刀和一段钟声。
+      - type: dialogue
+        speaker: yanduo
+        text: 那就从这把刀开始。
+      - type: add_evidence
+        evidence: p01_knife
+      - type: add_evidence
+        evidence: p02_photo
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，你可以开始发问。
+      - type: goto
+        scene: investigation1
+
+  - id: investigation1
+    title: 调查 · 钟楼现场
+    music: investigation
+    background: tower_night
+    day: 1
+    location: 钟楼 · 深夜
+    steps:
+      - type: narration
+        text: 钟楼正门贴着“停止报时”的检修告示。门卫老赵在台阶下抽着烟。
+      - type: investigation
+        prompt: 调查钟楼现场，找出能推翻“23:00 杀人”的线索。
+        required: [body, wound, plan, notice, guard, note, workshop, keyring]
+        spots:
+          - id: body
+            name: 周鹤鸣的遗体
+            desc: 伏在钟室地板上，后脑有三角伤口。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 死亡时间初步看是深夜，但胃内容物排空只有两小时。我再核对晚餐收据。
+              - type: add_evidence
+                evidence: p12_autopsy
+          - id: wound
+            name: 伤口与裁纸刀
+            desc: 伤口边缘有铜绿，刀身只有单侧血迹。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 刀是平直的，伤口却是三角形。这把刀不是凶器。
+              - type: add_evidence
+                evidence: p02_photo
+          - id: plan
+            name: 塔楼平面图
+            desc: 钟室地板下有一条停用的证物升降机井道。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 那井道早封了。不过检修口……好像一直没焊死。
+              - type: add_evidence
+                evidence: p03_plan
+          - id: notice
+            name: 检修告示
+            desc: 钟楼停止报时，门卫值班表记录 22:00—23:30 巡检。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 钟早就不响了。可那天夜里，我确实听见了十二下。
+              - type: add_evidence
+                evidence: p04_notice
+              - type: add_evidence
+                evidence: p05_guard_log
+          - id: guard
+            name: 门卫老赵
+            desc: 他坚称 23:00 听见钟声，又看见沈青从侧门跑出。
+            steps:
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 我耳朵没毛病！那声音，一下一下，整整十二下。
+              - type: dialogue
+                speaker: suye
+                text: 可这座钟已经停摆。你听见的，也许不是钟。
+          - id: note
+            name: 钟室里的纸条
+            desc: “20:30 塔楼见”，字母 e 缺横杠。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 这不是绑架，是约见。约她的人，是周鹤鸣自己。
+              - type: add_evidence
+                evidence: p06_note
+          - id: workshop
+            name: 工坊旧打字机
+            desc: 档案室旧打字机的 e 键缺横杠。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 那台破机器只有院长办公室还在用。周老头常去借。
+              - type: add_evidence
+                evidence: p07_typewriter
+          - id: keyring
+            name: 沈青的钥匙环
+            desc: 三把钥匙，没有钟室正门钥匙。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 她连钟室正门都进不去。所谓“唯一钥匙”，根本不成立。
+              - type: add_evidence
+                evidence: p09_keyring
+              - type: add_evidence
+                evidence: p08_transfer
+      - type: gate
+        text: 还有关键线索没查到。再仔细看看钟楼。
+        fallback: investigation1
+        requiresEvidence: [p02_photo, p03_plan, p04_notice, p06_note, p09_keyring]
+      - type: dialogue
+        speaker: suye
+        text: 第一处矛盾，就在检方的凶器上。
+      - type: goto
+        scene: trial1
+
+  - id: trial1
+    title: 第一次证言 · 密室与凶器
+    music: trial_tension
+    background: courtroom
+    day: 2
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A05
+    steps:
+      - type: dialogue
+        speaker: yanduo
+        text: 传唤门卫赵德福。他将证明被告在 23:00 后逃离钟楼。
+      - type: testimony
+        id: t1
+        title: 门卫证言 · 十二响
+        speaker: guard
+        health: 5
+        consult: 钟楼停摆、刀不对伤、钥匙不对门——先拆检方的时间与凶器。
+        intro:
+          - type: narration
+            text: 老赵把手按在胸口，眼睛却躲着被告席。
+        statements:
+          - id: t1-s1
+            speaker: guard
+            text: 检方那把裁纸刀，就是从被告包里搜出来的凶器。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你亲眼看见她用这把刀？
+              - type: dialogue
+                speaker: guard
+                text: 那倒没有……可刀上有血。
+          - id: t1-s2
+            speaker: guard
+            text: 23:00，钟楼准时敲了十二下。我听完钟声，就看见她跑出来。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你确定是钟楼在响？
+              - type: dialogue
+                speaker: guard
+                text: 听了三十年，不会错。
+          - id: t1-s3
+            speaker: guard
+            text: 她半夜闯进钟楼，还能为什么？当然是偷东西。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她收到过一张约见纸条，你知道吗？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 纸条？我不知道什么纸条。
+          - id: t1-s4
+            speaker: guard
+            text: 周老头前阵子说要辞退她，她怀恨在心。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 辞退？可转让书上的签名，是周鹤鸣本人。
+              - type: dialogue
+                speaker: guard
+                text: 转让……什么转让？
+          - id: t1-s5
+            speaker: guard
+            text: 钟室只有一把钥匙，在她身上。不是她还能是谁？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟室正门的钥匙，你见过吗？
+              - type: dialogue
+                speaker: guard
+                text: 在、在周老头口袋里……
+        rules:
+          - statement: t1-s1
+            evidence: p02_photo
+            turnabout: A01
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！这把刀，根本造不出这样的伤口。
+              - type: dialogue
+                speaker: suye
+                text: 刀身只有单侧血迹，伤口却是三角形，还带着铜绿。裁纸刀是平刃，不会留下三角创口。
+              - type: dialogue
+                speaker: medical
+                text: 辩护人说得对。创口断面是黄铜三角，不是钢制刀锋。
+              - type: dialogue
+                speaker: judge
+                text: 凶器认定存在疑点。证人继续。
+          - statement: t1-s2
+            evidence: p04_notice
+            turnabout: A02
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！这座钟，根本不可能响。
+              - type: dialogue
+                speaker: suye
+                text: 检修告示写明停止报时，值班表也记录钟室封闭。你听见的十二响，不是钟楼机械钟。
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 可、可我真的听见了……
+              - type: dialogue
+                speaker: judge
+                text: 钟声来源需要查明。
+          - statement: t1-s3
+            evidence: p07_typewriter
+            turnabout: A03
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！她不是去偷东西，是去赴约。
+              - type: dialogue
+                speaker: suye
+                text: 纸条上的 e 缺横杠，和法院旧打字机一致。约她的人，是能使用那台机器的周鹤鸣。
+              - type: dialogue
+                speaker: guard
+                text: 周老头……约她？
+          - statement: t1-s4
+            evidence: p08_transfer
+            turnabout: A04
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报复动机不成立。周鹤鸣已经签了钟楼管理权转让书，要把钟楼交给沈青。
+              - type: dialogue
+                speaker: judge
+                emotion: shock
+                text: 转让书？
+              - type: dialogue
+                speaker: suye
+                text: 一个准备把毕生心血交出去的人，会突然辞退她吗？
+          - statement: t1-s5
+            evidence: p03_plan
+            turnabout: A05
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！密室不存在。
+              - type: dialogue
+                speaker: suye
+                text: 钟室地板下有停用的证物升降机井道。凶手根本不需要走正门。
+              - type: dialogue
+                speaker: suye
+                text: 沈青的钥匙环上没有钟室正门钥匙。所谓“唯一钥匙”，只是陈列假钥匙。
+              - type: dialogue
+                speaker: judge
+                text: 本庭宣布：密室前提不成立，休庭调查。
+      - type: goto
+        scene: investigation2
+
+  - id: investigation2
+    title: 调查 · 工坊与消防记录
+    music: investigation
+    background: workshop
+    day: 2
+    location: 钟表工坊 · 档案室
+    steps:
+      - type: narration
+        text: 工坊里少了一根旧时针，档案室的消防演习记录被翻得乱七八糟。
+      - type: investigation
+        prompt: 调查工坊和档案室，找出伪造时间的证据。
+        required: [tape, gear, dinner, phone, tube, drill]
+        spots:
+          - id: tape
+            name: 打点纸带
+            desc: 23:00 的孔距与旧齿轮一致。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 纸带是旧的。孔距对不上新齿轮。
+              - type: add_evidence
+                evidence: p10_paper_tape
+          - id: gear
+            name: 新齿轮更换单
+            desc: 案发前两周换了主齿轮。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 新齿轮不可能打出旧孔距。
+              - type: add_evidence
+                evidence: p11_gear_order
+          - id: dinner
+            name: 晚餐收据
+            desc: 19:05 两人份，胃内容物两小时。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 死亡时间不是 23:00，而是 20:40 到 21:00。
+              - type: add_evidence
+                evidence: p13_dinner
+              - type: add_evidence
+                evidence: p12_autopsy
+          - id: phone
+            name: 手机记录
+            desc: 20:45 通话 0 秒，语音信箱自动回拨。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 顾承业所谓“20:45 还在通话”，只是语音信箱。
+              - type: add_evidence
+                evidence: p14_phone
+          - id: tube
+            name: 回声管检修口
+            desc: 蜡筒标签“回声·勿动”。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 蜡筒里有一段消防警报，还有……白川院长的声音。
+              - type: add_evidence
+                evidence: p15_echo_tube
+          - id: drill
+            name: 消防演习记录
+            desc: 20:40 法院消防演习，警报声与蜡筒背景一致。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 那天 20:40 确实拉了警报。全法院都听见了。
+              - type: add_evidence
+                evidence: p16_fire_drill
+      - type: gate
+        text: 时间证据还不完整，再查一遍。
+        fallback: investigation2
+        requiresEvidence: [p10_paper_tape, p12_autopsy, p14_phone, p15_echo_tube, p16_fire_drill]
+      - type: dialogue
+        speaker: suye
+        text: 现在，让钟声自己说话。
+      - type: goto
+        scene: trial2
+
+  - id: trial2
+    title: 第二次证言 · 时间攻防
+    music: trial_tension
+    background: courtroom
+    day: 2
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A10
+    steps:
+      - type: dialogue
+        speaker: yanduo
+        text: 传唤院长助理顾承业。他掌握被告与被害人当晚的行踪。
+      - type: testimony
+        id: t2
+        title: 顾承业证言 · 23:00
+        speaker: guchengye
+        health: 5
+        consult: 胃内容物、纸带孔距、语音信箱与消防警报，四者指向同一时间。
+        intro:
+          - type: narration
+            text: 顾承业整了整领带，目光越过辩护席，落在旁听席的白川身上。
+        statements:
+          - id: t2-s1
+            speaker: guchengye
+            text: 22:50 我经过钟楼，听见周鹤鸣和沈青在争吵。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你听见他们说了什么？
+              - type: dialogue
+                speaker: guchengye
+                text: 没听清，只听见“账”“火”几个字。
+          - id: t2-s2
+            speaker: guchengye
+            text: 打点纸带显示 23:00 准点报时，钟楼当时运转正常。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 纸带能证明钟声来自这台钟吗？
+              - type: dialogue
+                speaker: guchengye
+                text: 当然，孔距就是证据。
+          - id: t2-s3
+            speaker: guchengye
+            text: 法医推定死亡时间 23:00，被告当时就在钟室。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 胃内容物你核对过吗？
+              - type: dialogue
+                speaker: guchengye
+                emotion: sweat
+                text: 那是法医的事。
+          - id: t2-s4
+            speaker: guchengye
+            text: 20:45 我还和周鹤鸣通过电话，他当时还好好的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 通话多久？
+              - type: dialogue
+                speaker: guchengye
+                text: 很、很短。
+          - id: t2-s5
+            speaker: guchengye
+            text: 所以 23:00 的钟声，就是周鹤鸣死亡的时间。
+        rules:
+          - statement: t2-s1
+            evidence: p15_echo_tube
+            turnabout: A06
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！你听见的争吵，是从管子里放出来的。
+              - type: dialogue
+                speaker: suye
+                text: 回声管蜡筒里录着一段争吵，和邻居描述的“尾音拖长”完全一致。
+              - type: dialogue
+                speaker: judge
+                text: 录音？谁放的？
+          - statement: t2-s2
+            evidence: p10_paper_tape
+            turnabout: A07
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 纸带的孔距对应旧齿轮，而钟楼两周前换了新齿轮。
+              - type: dialogue
+                speaker: suye
+                text: 这卷纸带是整卷替换的，23:00 的报时记录是伪造的。
+              - type: dialogue
+                speaker: guchengye
+                emotion: sweat
+                text: 我、我只是按记录说……
+          - statement: t2-s3
+            evidence: p12_autopsy
+            turnabout: A08
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！胃内容物和晚餐收据把死亡时间推到 20:40—21:00。
+              - type: dialogue
+                speaker: medical
+                text: 我修正尸检意见：死亡时间不晚于 21:00。
+              - type: dialogue
+                speaker: judge
+                emotion: shock
+                text: 那 23:00 的钟声……
+          - statement: t2-s4
+            evidence: p14_phone
+            turnabout: A09
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 20:45 的通话时长是 0 秒。那只是语音信箱自动回拨。
+              - type: dialogue
+                speaker: suye
+                text: 你根本没有和周鹤鸣通话。你在替他制造“还活着”的假象。
+              - type: dialogue
+                speaker: guchengye
+                text: 手机自己回拨的，关我什么事！
+          - statement: t2-s5
+            evidence: p15_echo_tube
+            turnabout: A10
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！钟声是录音，录音里混着 20:40 的消防警报。
+              - type: dialogue
+                speaker: suye
+                text: 凶手用回声管播放钟声，伪造 23:00 的死亡时间。真正的死亡，发生在消防警报响起的时候。
+              - type: dialogue
+                speaker: judge
+                text: 本庭采信修正后的死亡时间。休庭，调查旧案。
+      - type: goto
+        scene: investigation3
+
+  - id: investigation3
+    title: 调查 · 旧案与真凶
+    music: suspense
+    background: archive
+    day: 3
+    location: 旧法院档案室 · 钟室
+    steps:
+      - type: narration
+        text: 火灾档案缺了最后一页，钟室检修口藏着一只蜡筒盒。白川院长提前到了法院。
+      - type: investigation
+        prompt: 把凶器、旧案与回声管串起来。
+        required: [hand, slip, fire, missing, register, photo, draft, watch]
+        spots:
+          - id: hand
+            name: 旧时针
+            desc: 工坊少一根黄铜旧时针，三角截面。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 凶器不是刀，是这根时针。
+              - type: add_evidence
+                evidence: p17_hour_hand
+              - type: add_evidence
+                evidence: p18_repair_slip
+          - id: slip
+            name: 送修单
+            desc: 周鹤鸣案发前送修旧时针，要求磨尖。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 他早就知道有人要杀他，提前把真凶器藏进钟面。
+              - type: add_evidence
+                evidence: p18_repair_slip
+          - id: fire
+            name: 火灾值班记录
+            desc: 白川、顾承业、周鹤鸣三人当值，最后一页缺失。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 二十年前的旧翼火灾，不是意外。
+              - type: add_evidence
+                evidence: p19_fire_record
+          - id: missing
+            name: 缺失页与蜡筒
+            desc: 缺失页断口与蜡筒封条一致。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 周鹤鸣把最后一页和录音一起藏在回声管里。
+              - type: add_evidence
+                evidence: p22_missing_page
+          - id: register
+            name: 户籍抄本
+            desc: 沈青是沈砚之女，周鹤鸣收养。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 她不是普通学徒。她是火灾死者的女儿。
+              - type: add_evidence
+                evidence: p20_register
+          - id: photo
+            name: 旧照片
+            desc: “给小青，替爸爸还。”
+            steps:
+              - type: dialogue
+                speaker: shenqing
+                emotion: sad
+                text: 周叔说，他欠我父亲一条命。
+              - type: add_evidence
+                evidence: p21_old_photo
+          - id: draft
+            name: 秘书原稿
+            desc: 白川批注把“点火”改成“发现火情”。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 白川不仅纵火，还改写了所有人的证词。
+              - type: add_evidence
+                evidence: p23_secretary_draft
+          - id: watch
+            name: 怀表
+            desc: 停在 20:40:07，表盖内侧刻“回声”。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 20:40:07。这就是死亡时间，也是录音开始的时间。
+              - type: add_evidence
+                evidence: p24_watch
+      - type: gate
+        text: 旧案证据链还不完整，再查一遍。
+        fallback: investigation3
+        requiresEvidence: [p17_hour_hand, p19_fire_record, p22_missing_page, p23_secretary_draft, p24_watch]
+      - type: dialogue
+        speaker: suye
+        text: 现在，让二十年前的火和今晚的钟声一起说话。
+      - type: goto
+        scene: trial3
+
+  - id: trial3
+    title: 第三次证言 · 回声闭环
+    music: turnabout
+    background: courtroom
+    day: 3
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A20
+    steps:
+      - type: dialogue
+        speaker: yanduo
+        text: 传唤白川彻院长。他是最后接触被害人的人。
+      - type: testimony
+        id: t3
+        title: 白川证言 · 院长
+        speaker: baichuan
+        health: 5
+        consult: 时针、旧案、户籍、蜡筒——把二十年前的火和今晚的钟声接起来。
+        intro:
+          - type: narration
+            text: 白川走到证人席，先看了一眼墙上的旧法院照片。
+        statements:
+          - id: t3-s1
+            speaker: baichuan
+            text: 凶器就是裁纸刀，伤口只是巧合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 三角创口也是巧合？
+              - type: dialogue
+                speaker: baichuan
+                text: 法医也会有看错的时候。
+          - id: t3-s2
+            speaker: baichuan
+            text: 钟面时针一直在原位，没有人动过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那送修单上的“旧时针”是什么？
+              - type: dialogue
+                speaker: baichuan
+                text: 学徒的私活，与本案无关。
+          - id: t3-s3
+            speaker: baichuan
+            text: 顾承业是为了竞选，才一时糊涂。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 竞选需要烧掉二十年前的档案吗？
+              - type: dialogue
+                speaker: baichuan
+                text: 档案……我不知道什么档案。
+          - id: t3-s4
+            speaker: baichuan
+            text: 沈青只是周鹤鸣的学徒，一个被辞退的学徒。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 户籍抄本上的收养记录，也是学徒？
+              - type: dialogue
+                speaker: baichuan
+                emotion: sweat
+                text: 那是周鹤鸣的私事。
+          - id: t3-s5
+            speaker: baichuan
+            text: 顾承业一人作案，与法院其他人无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那蜡筒里的声音，是谁的？
+              - type: dialogue
+                speaker: baichuan
+                text: 我不知道什么蜡筒。
+          - id: t3-s6
+            speaker: baichuan
+            text: 二十年前的火灾档案完整无缺，我亲自封存。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 最后一页去哪了？
+              - type: dialogue
+                speaker: baichuan
+                text: 档案本来就没有最后一页。
+          - id: t3-s7
+            speaker: baichuan
+            text: 秘书的证词与我无关，她只是照实记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原稿上的批注也是照实？
+              - type: dialogue
+                speaker: baichuan
+                emotion: angry
+                text: 你从哪里弄来的原稿！
+          - id: t3-s8
+            speaker: baichuan
+            text: 周鹤鸣约沈青，是为了把钟楼交给她。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那为什么纸条背面写着“别走正门”？
+              - type: dialogue
+                speaker: baichuan
+                text: 那是老人家的谨慎。
+          - id: t3-s9
+            speaker: baichuan
+            text: 沈青的血衣和指纹，足以证明她杀人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她被钟声震晕后，谁都能布置这些。
+              - type: dialogue
+                speaker: baichuan
+                text: 荒唐。
+          - id: t3-s10
+            speaker: baichuan
+            text: 23:00 的钟声就是死亡时间，这一点不会变。
+        rules:
+          - statement: t3-s1
+            evidence: p17_hour_hand
+            turnabout: A11
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！真正的凶器是钟面时针。
+              - type: dialogue
+                speaker: suye
+                text: 旧时针是黄铜三角截面，与伤口完全吻合；裁纸刀只是事后伪装。
+              - type: dialogue
+                speaker: medical
+                text: 创口铜绿与时针材质一致。
+          - statement: t3-s2
+            evidence: p18_repair_slip
+            turnabout: A12
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 送修单证明周鹤鸣案发前取走旧时针，钟面那根是后装备用件。
+              - type: dialogue
+                speaker: suye
+                text: 真正的旧针被磨尖，成了凶器。
+          - statement: t3-s3
+            evidence: p19_fire_record
+            turnabout: A13
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！顾承业不是为竞选，是为二十年前的伪证灭口。
+              - type: dialogue
+                speaker: suye
+                text: 火灾值班记录上，白川、顾承业、周鹤鸣三人当值。最后一页被撕走。
+          - statement: t3-s4
+            evidence: p20_register
+            turnabout: A14
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 沈青是火灾死者沈砚的女儿。周鹤鸣收养她，是为了赎罪。
+              - type: dialogue
+                speaker: shenqing
+                emotion: sad
+                text: 周叔说，他欠我父亲一条命。
+          - statement: t3-s5
+            evidence: p24_watch
+            turnabout: A15
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！顾承业只是执行者，主谋是白川彻。
+              - type: dialogue
+                speaker: suye
+                text: 怀表内侧刻着“回声”，表链上挂着蜡筒盒钥匙。周鹤鸣早就知道白川会来。
+              - type: dialogue
+                speaker: judge
+                emotion: shock
+                text: 白川院长……？
+          - statement: t3-s6
+            evidence: p22_missing_page
+            turnabout: A16
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 缺失页和记录蜡筒藏在回声管检修口。断口与封条完全一致。
+              - type: dialogue
+                speaker: suye
+                text: 上面写着纵火分工：白川下令，顾承业望风，周鹤鸣改记录。
+          - statement: t3-s7
+            evidence: p23_secretary_draft
+            turnabout: A17
+            reply:
+              - type: dialogue
+                speaker: secretary
+                emotion: sweat
+                text: 我……我承认。原稿是白川口述，我改写的。
+              - type: dialogue
+                speaker: secretary
+                text: 他让我把“点火”改成“发现火情”。原稿我一直留着。
+          - statement: t3-s8
+            evidence: p06_note
+            turnabout: A18
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 白川要灭口的是发现蜡筒的沈青。周鹤鸣反锁钟室，自己带假蜡筒赴约。
+              - type: dialogue
+                speaker: suye
+                text: “别走正门”，是他留给沈青的最后一句提醒。
+          - statement: t3-s9
+            evidence: p12_autopsy
+            turnabout: A19
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！沈青是左撇子，现场持刀却是右手。她被钟声震晕后，才被布置成凶手。
+              - type: dialogue
+                speaker: medical
+                text: 体检记录：双耳鼓膜出血，符合近距离巨响冲击。
+          - statement: t3-s10
+            evidence: p15_echo_tube
+            turnabout: A20
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！钟声不是死亡时间，是杀人命令的录音。
+              - type: dialogue
+                speaker: suye
+                text: 蜡筒里录着 20:40 的消防警报，也录着白川的声音：“今晚必须让他闭嘴。”
+              - type: dialogue
+                speaker: suye
+                text: 怀表停在 20:40:07。钟声证据，反过来成了定罪证据。
+              - type: dialogue
+                speaker: judge
+                text: 本庭宣判——被告沈青，无罪。
+      - type: goto
+        scene: epilogue
+
+  - id: epilogue
+    title: 尾声 · 第十二响
+    music: victory
+    background: bellroom
+    day: 3
+    location: 钟楼 · 清晨
+    steps:
+      - type: narration
+        text: 清晨的钟楼没有钟声。沈青把旧时针放回钟面，指针重新开始走动。
+      - type: dialogue
+        speaker: shenqing
+        text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。
+      - type: dialogue
+        speaker: suye
+        text: 现在它真的响了。这一次，是新的时间。
+      - type: narration
+        text: —— 剧情线 A《钟塔回声》第一至三章 完 ——

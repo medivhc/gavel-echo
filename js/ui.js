@@ -31,6 +31,7 @@
       this.pendingCross = null;
       this.pendingInvest = null;
       this.modalClose = null;
+      this.modalPrevFocus = null;
       this.currentSpriteKey = "";
       this.sceneChipTimer = null;
       this.boundTrue = true;
@@ -116,6 +117,14 @@
       }
 
       document.addEventListener("keydown", function (e) { self.onKey(e); });
+      document.addEventListener("focusin", function (e) {
+        if (self.mode !== "modal" || self.el.modal.classList.contains("hidden")) return;
+        if (self.el.modal.contains(e.target)) return;
+        const box = $(".modal-box", self.el.modal);
+        if (box) {
+          try { box.focus({ preventScroll: true }); } catch (err) { box.focus(); }
+        }
+      });
 
       $$("[data-act]").forEach(function (btn) {
         btn.addEventListener("click", function () {
@@ -264,6 +273,25 @@
         if (this.modalClose) {
           e.preventDefault();
           this.modalClose();
+        }
+        return;
+      }
+      if (this.mode === "modal" && key === "Tab") {
+        const focusables = $$('button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])', this.el.modal)
+          .filter(function (el) { return el.offsetParent !== null; });
+        if (!focusables.length) {
+          e.preventDefault();
+          return;
+        }
+        const idx = focusables.indexOf(document.activeElement);
+        if (e.shiftKey) {
+          if (idx <= 0) {
+            e.preventDefault();
+            focusables[focusables.length - 1].focus();
+          }
+        } else if (idx === -1 || idx === focusables.length - 1) {
+          e.preventDefault();
+          focusables[0].focus();
         }
         return;
       }
@@ -728,20 +756,29 @@
 
     /* ---------------------------------------------------------------- modal */
     closeModal() {
+      const prevFocus = this.modalPrevFocus;
+      this.modalPrevFocus = null;
       this.el.modal.classList.add("hidden");
       this.el.modal.innerHTML = "";
       this.modalClose = null;
       this.mode = this.mode === "modal" ? (this.prevMode || "idle") : this.mode;
+      if (prevFocus && prevFocus !== document.body && document.contains(prevFocus) &&
+          typeof prevFocus.focus === "function" && prevFocus.offsetParent !== null) {
+        try { prevFocus.focus({ preventScroll: true }); } catch (err) { /* ignore */ }
+      }
     }
 
     openModalShell(title) {
       if (global.Gavel.Presentation && global.Gavel.Presentation.hideEvidenceBanner) {
         global.Gavel.Presentation.hideEvidenceBanner(this.el.stage);
       }
+      if (this.el.modal.classList.contains("hidden") || !this.el.modal.contains(document.activeElement)) {
+        this.modalPrevFocus = document.activeElement;
+      }
       this.prevMode = this.mode;
       this.mode = "modal";
       this.el.modal.innerHTML =
-        '<div class="modal-box panel">' +
+        '<div class="modal-box panel" tabindex="-1">' +
         '<div class="modal-head"><h2>' + escapeHtml(title) + "</h2>" +
         '<button type="button" class="modal-close" aria-label="关闭">×</button></div>' +
         '<div class="modal-body"></div>' +
@@ -752,6 +789,10 @@
         if (self.modalClose) self.modalClose();
         else self.closeModal();
       });
+      const box = $(".modal-box", this.el.modal);
+      if (box) {
+        try { box.focus({ preventScroll: true }); } catch (err) { box.focus(); }
+      }
       return $(".modal-body", this.el.modal);
     }
 

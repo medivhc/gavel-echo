@@ -1,10 +1,20 @@
 {
   "generator": "tools/gen-story-assets.mjs",
-  "version": 2,
+  "version": 3,
   "criteria": {
     "evidencePerLineMin": 25,
     "charactersPerLineMin": 12,
     "emotionsPerCharacter": 8,
+    "portraitViewBox": "960x1280",
+    "portraitMinPaths": 156,
+    "portraitMinGradients": 12,
+    "portraitMinFilters": 5,
+    "tierDifferentiation": [
+      "normal",
+      "tense",
+      "breakdown"
+    ],
+    "backgroundDepth": 3,
     "investigationBackgrounds": "every investigation scene must map to a declared background"
   },
   "lines": [

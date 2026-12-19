@@ -1,6 +1,6 @@
 /* gavel-echo · 剧情线人物立绘适配器
  * 将 story.yaml 的轻量 art 描述补全为 W-05 高精度立绘 rig 参数：
- * 720×960 矢量、≥80 path、多层渐变/滤镜、8 种表情差分。
+ * 960×1280 矢量、≥156 path、16+ 渐变/5 滤镜、8 种表情差分（Round 3）。
  */
 import { EMOTIONS, renderCharacter } from "./characters.mjs";
 import { resolveColor } from "./story-source.mjs";
@@ -71,7 +71,7 @@ export function adaptCharacter(ch, lineInfo, lineTitle) {
   const desc =
     "《" + lineTitle + "》" + role + "。" + ch.name +
     (aliases ? "（又称 " + aliases + "）" : "") +
-    "；配色取自剧本 art 描述，立绘采用 720×960 高精度矢量 rig。";
+    "；配色取自剧本 art 描述，立绘采用 960×1280 高精度矢量 rig（Round 3）。";
 
   let accessory = a.accessory || a.accessary || "none";
   if (accessory === "none") accessory = "";

@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 七章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时七层反转，35 段反转全部登记。
-# 第 5/10/15/20/25/30/35 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 八章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链八层反转，40 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至七章 · 回声钟楼密室
+  subtitle: 第一至八章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 4
+  version: 5
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -19,7 +19,8 @@ meta:
     凶器是时针，而真正的杀人命令来自二十年前的纵火者；
     第五章旧案重审，再从防火柜夹层里的第五页复写纸追出纵火真凶；
     第六章新钟揭幕前，铸钟师死在铁胎假钟下，不会存在的第十三响指向铜料差价与真凶；
-    第七章古钟机芯被调包，守钟人死在融冰延时的钟声里，被借走的半小时终于归还。
+    第七章古钟机芯被调包，守钟人死在融冰延时的钟声里，被借走的半小时终于归还；
+    第八章伪证链浮出水面，书记员的笔录与证人签名在交叉质证下全部翻供。
 
 characters:
   - id: suye
@@ -167,6 +168,24 @@ characters:
     side: right
     art: { kind: portrait, hair: short, accessory: glasses, outfit: "#342f2a", accent: "#c9a227", skin: "#d9ae86" }
     aliases: [贺老板, 贺顾问, 文物顾问]
+  - id: chen_jingmo
+    name: 书记员陈静默
+    color: "#a8b6a0"
+    side: left
+    art: { kind: portrait, hair: bun, accessory: glasses, outfit: "#3b4a5a", accent: "#a8b6a0", skin: "#e6c3a0" }
+    aliases: [陈书记, 陈静默, 书记]
+  - id: lu_yanqiu
+    name: 证人陆燕秋
+    color: "#e0a07a"
+    side: left
+    art: { kind: portrait, hair: long, outfit: "#4a3a30", accent: "#e0a07a", skin: "#f0c9a8" }
+    aliases: [陆燕秋, 陆小姐, 证人陆]
+  - id: duan_siyu
+    name: 律师段思育
+    color: "#9c6b4a"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2e3640", accent: "#9c6b4a", skin: "#d9ae86" }
+    aliases: [段律师, 段思育, 对方律师]
 
 backgrounds:
   - id: courtroom
@@ -595,6 +614,86 @@ evidence:
       签到前 22:00—22:55 无任何在场记录。
       从钟楼步行到拍卖行约十五分钟，22:35 离塔后正好赶上。
     art: { kind: register, palette: "#b9a98c" }
+  - id: p53_certified_copy
+    name: 认证笔录副本
+    desc: 书记员 certified copy 与庭审笔录不一致，签名页被整页换过。
+    detail: |
+      认证副本：落款“陈静默”，时间 22:40，笔录 18 页。
+      对照庭审笔录：第 7、12 页缺页，签名页页码被改写。
+      页脚编号：副本页码 1-18，庭审笔录页码 1-20，缺第 9、19 页。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p54_certified_seal
+    name: 认证印章压印
+    desc: 认证印章压印有二次压痕，说明盖章时笔录已被换页。
+    detail: |
+      认证印章：压印深度不均，右侧压痕浅，左侧压痕深。
+      鉴定结论：印章盖下时，纸张厚度不一致，纸页曾被二次装订。
+      印油成分与法院印章库一致，但盖印时间与落款时间不符。
+    art: { kind: document, palette: "#b9a98c" }
+  - id: p55_witness_signature
+    name: 证人签名页
+    desc: 陆燕秋签名页笔迹被临摹，签名日期与笔录落款日期不一致。
+    detail: |
+      签名页：陆燕秋签名笔迹与庭审签名样本不一致。
+      日期：签名页落款 22:40，笔录落款 22:10，时间倒置。
+      笔压分析：签名时纸张下方垫有硬物，非证人席桌面。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p56_audio_transcript
+    name: 庭审录音转写
+    desc: 庭审录音转写与 certified copy 不一致，关键证言被删改。
+    detail: |
+      录音转写：第 7 页证言完整，含“我不确定”的完整句子。
+      certified copy：第 7 页对应段落被删去，仅留“我不确定”。
+      转写时间戳与 certified copy 页码对照，缺漏 2 分 14 秒。
+    art: { kind: document, palette: "#8b7f6a" }
+  - id: p57_email_chain
+    name: 书记员邮件链
+    desc: 书记员与对方律师的邮件往来，显示笔录修改指令。
+    detail: |
+      邮件时间：22:15 发送，22:22 回复，22:31 确认。
+      内容：修改笔录第 7、12 页，签名页换页，落款 22:40。
+      发送人：陈静默；收件人：段思育；主题：“按要求修改”。
+    art: { kind: document, palette: "#9aa6b2" }
+  - id: p58_handwriting_analysis
+    name: 笔迹鉴定报告
+    desc: 签名页笔迹为临摹，笔压与签名速度均与证人样本不符。
+    detail: |
+      鉴定对象：陆燕秋签名页。
+      结论：签名系临摹，笔压 heavier，起笔拖尾异常。
+      与证人签名样本比对：相似度 61%，低于真签最低阈值 85%。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: p59_recorder_log
+    name: 庭审录音设备日志
+    desc: 录音设备在 22:35 停止 2 分 14 秒，与 certified copy 缺页时间吻合。
+    detail: |
+      日志：22:33:18 开始录音；22:35:02 停止；22:37:16 恢复。
+      停止时长：2 分 14 秒，与 certified copy 缺漏段落对应。
+      设备编号与法院庭审录音系统一致，操作者账号：chen_jingmo。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p60_recusal_motion
+    name: 回避申请书
+    desc: 对方律师提交的回避申请，要求苏叶回避，被驳回。
+    detail: |
+      申请书：以苏叶“与证人陆燕秋存在利益关系”为由，要求回避。
+      驳回理由：申请缺乏证据，且提交时间在 certified copy 签署后。
+      落款：段思育；提交时间 22:50。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p61_notary_archive
+    name: 公证档案库入库单
+    desc: 公证档案库入库单显示 certified copy 入库时间为 23:10，晚于落款。
+    detail: |
+      入库单： certified copy 入库时间 23:10，落款时间 22:40。
+      入库人员签名：陈静默。
+      与庭审录音转写对照，入库版本缺第 9、19 页。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p62_cross_exam_plan
+    name: 交叉质证提纲
+    desc: 苏叶的交叉质证提纲，列出八处笔录与录音不一致。
+    detail: |
+      提纲：八处不一致，含缺页、签名页换页、录音中断、邮件指令。
+      时序：22:10 笔录落款；22:15 邮件指令；22:31 确认；22:40 签署；23:10 入库。
+      结论：certified copy 在落款后仍被修改，非庭审实时笔录。
+    art: { kind: document, palette: "#a0784f" }
 
 turnabouts:
   - id: A01
@@ -912,6 +1011,51 @@ turnabouts:
     mechanism: [A5, A10, B3, B10]
     hintRefs: [evidence:p46_original_bob, evidence:p47_ice_latch, evidence:p48_puddle_sample, evidence:p49_bell_hammer_rope, evidence:p50_tower_access_log, evidence:p51_wen_notebook, evidence:p52_dinner_signin, statement:t26-s4]
     setupRefs: [scene:investigation7, evidence:p47_ice_latch, evidence:p52_dinner_signin]
+  - id: A36
+    scene: trial8
+    type: evidence
+    level: segment
+    title: 笔录被换过页
+    description: certified copy 的页码与录音转写不一致，第 7、12 页被整页换过，签名页页码也被改写。
+    mechanism: [B7, A7]
+    hintRefs: [evidence:p53_certified_copy, evidence:p56_audio_transcript, evidence:p61_notary_archive, statement:t27-s1]
+    setupRefs: [scene:investigation8, evidence:p53_certified_copy]
+  - id: A37
+    scene: trial8
+    type: testimony
+    level: segment
+    title: 邮件里的修改指令
+    description: 书记员与对方律师的邮件链显示笔录修改指令，落款时间在邮件确认之后，笔录不是庭审实时记录。
+    mechanism: [B3, B7]
+    hintRefs: [evidence:p57_email_chain, evidence:p53_certified_copy, evidence:p62_cross_exam_plan, statement:t29-s1]
+    setupRefs: [scene:investigation8, evidence:p57_email_chain]
+  - id: A38
+    scene: trial8
+    type: identity
+    level: segment
+    title: 书记员是伪证链
+    description: 书记员陈静默不是中立记录者，而是伪证链的节点，签名页笔迹被临摹。
+    mechanism: [B4, A4]
+    hintRefs: [evidence:p55_witness_signature, evidence:p58_handwriting_analysis, evidence:p57_email_chain, statement:t30-s1]
+    setupRefs: [scene:investigation8, evidence:p55_witness_signature]
+  - id: A39
+    scene: trial8
+    type: motive
+    level: segment
+    title: 回避申请的障眼法
+    description: 对方律师提交回避申请，目的是阻断交叉质证， certified copy 入库后仍被修改。
+    mechanism: [B12, B7]
+    hintRefs: [evidence:p60_recusal_motion, evidence:p61_notary_archive, evidence:p62_cross_exam_plan, statement:t30-s3]
+    setupRefs: [scene:investigation8, evidence:p60_recusal_motion]
+  - id: A40
+    scene: trial8
+    type: cognition
+    level: chapter
+    title: 伪证链的回声
+    description: 22:10 笔录落款、22:15 邮件指令、22:31 确认、22:35 录音中断、22:40 签署、23:10 入库； certified copy 在落款后仍被修改，伪证链在交叉质证下全部翻供。
+    mechanism: [A5, A10, B3, B10]
+    hintRefs: [evidence:p53_certified_copy, evidence:p54_certified_seal, evidence:p55_witness_signature, evidence:p56_audio_transcript, evidence:p57_email_chain, evidence:p58_handwriting_analysis, evidence:p59_recorder_log, evidence:p60_recusal_motion, evidence:p61_notary_archive, evidence:p62_cross_exam_plan, statement:t30-s4]
+    setupRefs: [scene:investigation8, evidence:p57_email_chain, evidence:p62_cross_exam_plan]
 
 scenes:
   - id: prologue
@@ -4349,13 +4493,622 @@ scenes:
         speaker: judge
         text: 海雾古钟的原装摆陀归还钟楼，拍卖第 07 号拍品撤销。闭庭。
       - type: goto
+        scene: investigation8
+
+  - id: investigation8
+    title: 调查 · 伪证链与交叉质证
+    music: investigation
+    background: archive
+    day: 14
+    location: 法院档案室 / 庭审录音室
+    steps:
+      - type: narration
+        text: 融冰延时案审结后，苏叶在档案室翻阅庭审 certified copy，发现笔录页码与录音转写不一致。书记员陈静默却在 certified copy 签署后，仍与对方律师段思育交换邮件。
+      - type: dialogue
+        speaker: yanduo
+        text: certified copy 是法院认证的官方笔录，书记员只是按庭审记录整理，不可能有伪证。陆燕秋的证言也已结案，不应再翻。
+      - type: dialogue
+        speaker: suye
+        text: 可 certified copy 的第 7、12 页与录音转写缺漏了 2 分 14 秒，签名页笔迹也不是陆燕秋的。先查笔录、印章、签名、录音与邮件链。
+      - type: investigation
+        prompt: 检查认证笔录、印章压印、证人签名页、庭审录音转写、录音设备日志、邮件链、公证入库单与交叉质证提纲，还原伪证链。
+        required: [copy, seal, signature, audio, email, log, archive, plan]
+        spots:
+          - id: copy
+            name: 认证笔录副本
+            desc: certified copy 与庭审笔录页码不一致，第 7、12 页缺页，签名页页码被改写。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。 certified copy 落款 22:40，笔录 18 页，但庭审笔录是 20 页，缺第 9、19 页。
+              - type: dialogue
+                speaker: suye
+                text:  certified copy 的第 7 页与录音转写对照，关键证言被删去，只留“我不确定”四个字。
+              - type: add_evidence
+                evidence: p53_certified_copy
+              - type: dialogue
+                speaker: archivist
+                emotion: sad
+                text: 签名页页码也被改写，落款时间 22:40 晚于庭审笔录落款 22:10，整页都被换过。
+              - type: add_evidence
+                evidence: p56_audio_transcript
+          - id: seal
+            name: 认证印章压印
+            desc: 印章压印有二次压痕，盖章时纸张厚度不一致，说明笔录曾被二次装订。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 认证印章压印深度不均，右侧浅、左侧深，纸张厚度在盖章时并不一致。
+              - type: dialogue
+                speaker: suye
+                text: 鉴定结论是印章盖下时纸页曾被二次装订，盖印时间与落款时间不符。
+              - type: add_evidence
+                evidence: p54_certified_seal
+          - id: signature
+            name: 证人签名页
+            desc: 陆燕秋签名页笔迹被临摹，笔压与签名速度均与证人样本不符。
+            steps:
+              - type: dialogue
+                speaker: lu_yanqiu
+                text: 我是证人陆燕秋。 certified copy 上的签名不是我写的，笔迹比我的重，起笔拖尾也不一样。
+              - type: add_profile
+                profile: lu_yanqiu
+              - type: dialogue
+                speaker: suye
+                text: 笔迹鉴定报告显示签名系临摹，相似度 61%，低于真签最低阈值 85%。
+              - type: add_evidence
+                evidence: p55_witness_signature
+              - type: dialogue
+                speaker: suye
+                text: 签名页落款 22:40，笔录落款 22:10，时间倒置；签名时纸张下方垫有硬物，非证人席桌面。
+              - type: add_evidence
+                evidence: p58_handwriting_analysis
+          - id: audio
+            name: 庭审录音与设备日志
+            desc: 录音设备在 22:35 停止 2 分 14 秒，与 certified copy 缺页时间吻合。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 庭审录音设备日志显示：22:33:18 开始录音，22:35:02 停止，22:37:16 恢复。
+              - type: dialogue
+                speaker: suye
+                text: 停止时长 2 分 14 秒，与 certified copy 缺漏段落对应；操作者账号是 chen_jingmo。
+              - type: add_evidence
+                evidence: p59_recorder_log
+              - type: dialogue
+                speaker: archivist
+                text: 录音转写第 7 页证言完整， certified copy 对应段落被删去，仅留“我不确定”。
+              - type: add_evidence
+                evidence: p56_audio_transcript
+          - id: email
+            name: 书记员邮件链
+            desc: 书记员与对方律师的邮件往来显示笔录修改指令，落款在邮件确认之后。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 邮件链显示：22:15 发送，22:22 回复，22:31 确认，内容是修改笔录第 7、12 页、签名页换页、落款 22:40。
+              - type: dialogue
+                speaker: suye
+                text: 发送人陈静默，收件人段思育，主题“按要求修改”。落款时间晚于邮件确认，说明笔录在落款后仍被修改。
+              - type: add_evidence
+                evidence: p57_email_chain
+              - type: dialogue
+                speaker: archivist
+                text: 书记员 certified copy 入库时间为 23:10，晚于落款 22:40，入库人员签名也是陈静默。
+              - type: add_evidence
+                evidence: p61_notary_archive
+          - id: log
+            name: 庭审录音设备日志复核
+            desc: 设备日志与 certified copy 入库时间对照，录音中断与入库版本缺页完全对应。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 录音中断 2 分 14 秒， certified copy 入库版本缺第 9、19 页，时间与页码完全对应。
+              - type: dialogue
+                speaker: archivist
+                text: 入库单与录音转写对照，入库版本缺第 9、19 页，与录音中断段落一致。
+              - type: add_evidence
+                evidence: p59_recorder_log
+              - type: add_evidence
+                evidence: p61_notary_archive
+          - id: archive
+            name: 公证档案库入库单
+            desc: 入库单显示 certified copy 入库时间为 23:10，晚于落款，入库人员是书记员。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 公证档案库入库单： certified copy 入库时间 23:10，落款时间 22:40，入库人员签名陈静默。
+              - type: dialogue
+                speaker: suye
+                text: 与庭审录音转写对照，入库版本缺第 9、19 页，说明入库前笔录已被二次修改。
+              - type: add_evidence
+                evidence: p61_notary_archive
+          - id: plan
+            name: 交叉质证提纲
+            desc: 苏叶的交叉质证提纲，列出八处笔录与录音不一致。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 我的交叉质证提纲列出八处不一致：缺页、签名页换页、录音中断、邮件指令、入库时间、笔迹临摹、印章压痕、落款倒置。
+              - type: dialogue
+                speaker: archivist
+                text: 提纲时序：22:10 笔录落款；22:15 邮件指令；22:31 确认；22:35 录音中断；22:40 签署；23:10 入库。
+              - type: dialogue
+                speaker: suye
+                text: 结论： certified copy 在落款后仍被修改，不是庭审实时笔录，伪证链在交叉质证下会全部翻供。
+              - type: add_evidence
+                evidence: p62_cross_exam_plan
+      - type: dialogue
+        speaker: suye
+        text: 22:10 笔录落款、22:15 邮件指令、22:31 确认、22:35 录音中断、22:40 签署、23:10 入库——伪证链的每一步都有时间戳。
+      - type: gate
+        text: 伪证链案还缺关键证物。再把笔录、印章、签名页、录音、邮件链与入库单查一遍。
+        fallback: investigation8
+        requiresEvidence: [p53_certified_copy, p54_certified_seal, p55_witness_signature, p56_audio_transcript, p57_email_chain, p58_handwriting_analysis, p59_recorder_log, p60_recusal_motion, p61_notary_archive, p62_cross_exam_plan]
+        requiresProfiles: [chen_jingmo, lu_yanqiu, duan_siyu]
+      - type: goto
+        scene: trial8
+
+  - id: trial8
+    title: 终审 · 伪证链的回声
+    music: turnabout
+    background: courtroom
+    day: 15
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A40
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。书记员陈静默被控伪造庭审 certified copy，并与对方律师段思育共同伪证。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 书记员 certified copy 是法院认证的官方笔录，页码差异只是整理时的页码调整，签名页笔迹差异也不代表伪证。对方律师的邮件只是正常沟通。
+      - type: dialogue
+        speaker: suye
+        text: 检方把 certified copy 当成铁证，可 certified copy 的每一页都在 22:40 之后被重新装订过。伪证链的回声，今天必须停。
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，请依序发问。
+      - type: testimony
+        id: t27
+        title: 书记员陈静默证言 · 笔录与印章
+        speaker: chen_jingmo
+        health: 5
+        consult: 认证笔录、印章压印与 certified copy 入库时间——先确认笔录是否被换页。
+        intro:
+          - type: narration
+            text: 陈静默把 certified copy 抱在胸前，印章压印页在灯下露出二次压痕。
+        statements:
+          - id: t27-s1
+            speaker: chen_jingmo
+            text: certified copy 是庭审实时笔录，页码差异只是整理时的页码调整，没有换页。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那 certified copy 第 7 页与录音转写缺漏的 2 分 14 秒，怎么解释？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 我、我只是删掉了重复的语气词，不是换页。
+          - id: t27-s2
+            speaker: chen_jingmo
+            text: 认证印章是庭审结束后盖的，压痕不均只是盖章时用力不均。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定结论说印章盖下时纸张厚度不一致，说明笔录曾被二次装订，对吗？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 我……我盖章时 certified copy 已经装订好了。
+          - id: t27-s3
+            speaker: chen_jingmo
+            text: certified copy 入库时间与落款时间一致，没有晚于落款。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 入库单写的是 23:10，落款写的是 22:40，这 30 分钟你在哪里？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 我在整理笔录…… certified copy 入库前又改了一版。
+          - id: t27-s4
+            speaker: chen_jingmo
+            text:  certified copy 与庭审笔录完全一致，没有缺页。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 庭审笔录 20 页， certified copy 18 页，缺第 9、19 页，这算一致吗？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: 页码……页码是后来调整的，内容没有少。
+        rules:
+          - statement: t27-s1
+            evidence: p53_certified_copy
+            turnabout: A36
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！ certified copy 第 7、12 页与录音转写不一致，关键证言被删去，只留“我不确定”。
+              - type: dialogue
+                speaker: suye
+                text: 庭审笔录 20 页， certified copy 18 页，缺第 9、19 页；签名页页码被改写，整页被换过。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 我……我只是删掉了重复的语气词……
+              - type: dialogue
+                speaker: judge
+                text: certified copy 与庭审笔录不一致，记录在案。
+          - statement: t27-s2
+            evidence: p54_certified_seal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 认证印章压印深度不均，纸张厚度在盖章时并不一致，说明笔录曾被二次装订。
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 我盖章时 certified copy 已经装订好了……
+          - statement: t27-s3
+            evidence: p61_notary_archive
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 入库单显示 certified copy 入库时间 23:10，落款时间 22:40，入库人员签名陈静默。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 入库前又改了一版……
+          - statement: t27-s4
+            evidence: p56_audio_transcript
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 录音转写第 7 页证言完整， certified copy 对应段落被删去，仅留“我不确定”。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: 页码……页码是后来调整的……
+      - type: testimony
+        id: t28
+        title: 证人陆燕秋证言 · 签名与笔录
+        speaker: lu_yanqiu
+        health: 5
+        consult: 签名页笔迹、 certified copy 缺页与录音转写——确认证人证言是否被篡改。
+        intro:
+          - type: narration
+            text: 陆燕秋坐上证人席， certified copy 上的签名页摊在她面前，笔迹比她的重得多。
+        statements:
+          - id: t28-s1
+            speaker: lu_yanqiu
+            text: certified copy 上的签名是我写的， certified copy 也是我看过之后才签署的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那笔迹鉴定报告说签名相似度只有 61%，低于真签最低阈值 85%，怎么解释？
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: sweat
+                text: 我……我那天手抖，签名有点变形。
+          - id: t28-s2
+            speaker: lu_yanqiu
+            text:  certified copy 第 7 页的内容与我证言完全一致，没有被删改。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 录音转写里你说了“我不确定”， certified copy 里只剩“我不确定”四个字，少了什么？
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: shock
+                text: 我说了……“我不确定，因为当时光线不好，我只看见一个背影。” certified copy 里没有这句。
+          - id: t28-s3
+            speaker: lu_yanqiu
+            text: 我签名时 certified copy 已经装订好，签名页没有被换过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 签名页落款 22:40，笔录落款 22:10，签名时纸张下方垫有硬物，非证人席桌面，对吗？
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: sad
+                text: 我……我签名时 certified copy 已经装订好，但签名页可能被换过。
+          - id: t28-s4
+            speaker: lu_yanqiu
+            text: 我从未与书记员或对方律师私下沟通， certified copy 是独立记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那邮件链里 22:15 的“按要求修改”邮件，收件人是谁？
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: shock
+                text: 段律师…… certified copy 的签名页是段律师让书记员换的？
+        rules:
+          - statement: t28-s1
+            evidence: p58_handwriting_analysis
+            turnabout: A38
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 笔迹鉴定结论：签名系临摹，笔压 heavier，起笔拖尾异常；相似度 61%，低于真签最低阈值 85%。
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: sad
+                text: 签名……签名不是我写的……
+          - statement: t28-s2
+            evidence: p56_audio_transcript
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 录音转写第 7 页证言完整， certified copy 对应段落被删去，仅留“我不确定”。
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: shock
+                text: 我说了……“我不确定，因为当时光线不好，我只看见一个背影。” certified copy 里没有这句。
+          - statement: t28-s3
+            evidence: p55_witness_signature
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 签名页落款 22:40，笔录落款 22:10，时间倒置；签名时纸张下方垫有硬物，非证人席桌面。
+              - type: dialogue
+                speaker: lu_yanqiu
+                text: 签名页……签名页被换过了……
+          - statement: t28-s4
+            evidence: p57_email_chain
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 邮件链显示 22:15 发送、22:22 回复、22:31 确认，内容是修改笔录第 7、12 页、签名页换页、落款 22:40。
+              - type: dialogue
+                speaker: lu_yanqiu
+                emotion: shock
+                text: 段律师…… certified copy 的签名页是段律师让书记员换的？
+      - type: testimony
+        id: t29
+        title: 律师段思育证言 · 邮件与回避
+        speaker: duan_siyu
+        health: 5
+        consult: 邮件链、 certified copy 入库时间与回避申请——确认对方律师是否参与伪证。
+        intro:
+          - type: narration
+            text: 段思育整理了一下领带， certified copy 与邮件链被并排放在证人席上。
+        statements:
+          - id: t29-s1
+            speaker: duan_siyu
+            text: 我与书记员的邮件只是正常沟通， certified copy 的修改与我无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那邮件链里 22:15 发送、22:22 回复、22:31 确认的“按要求修改”邮件，是谁发出的？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sweat
+                text: 我……我只是回复了“收到”，没有要求修改。
+          - id: t29-s2
+            speaker: duan_siyu
+            text:  certified copy 入库时间与落款时间一致，没有晚于落款。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 入库单写的是 23:10，落款写的是 22:40， certified copy 入库前又改了一版，对吗？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sweat
+                text: 我……我不知道 certified copy 入库前又改了一版。
+          - id: t29-s3
+            speaker: duan_siyu
+            text: 回避申请是正常程序， certified copy 与回避申请无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 回避申请提交时间 22:50， certified copy 签署时间 22:40， certified copy 入库时间 23:10， certified copy 的签名页是谁换的？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: 我……我不知道 certified copy 的签名页是谁换的。
+          - id: t29-s4
+            speaker: duan_siyu
+            text: 我从未要求书记员修改 certified copy， certified copy 是独立记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那邮件链里 22:31 的确认邮件，内容是什么？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: “按要求修改”…… certified copy 的签名页是按要求换的……
+        rules:
+          - statement: t29-s1
+            evidence: p57_email_chain
+            turnabout: A37
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！邮件链显示：22:15 发送、22:22 回复、22:31 确认，内容是修改笔录第 7、12 页、签名页换页、落款 22:40。
+              - type: dialogue
+                speaker: suye
+                text: 发送人陈静默，收件人段思育，主题“按要求修改”。 certified copy 不是庭审实时记录，而是落款后仍被修改的伪证。
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sweat
+                text: 我……我只是回复了“收到”……
+              - type: dialogue
+                speaker: judge
+                text: 邮件链显示 certified copy 被修改，记录在案。
+          - statement: t29-s2
+            evidence: p61_notary_archive
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 入库单显示 certified copy 入库时间 23:10，落款时间 22:40，入库人员签名陈静默。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 我……我不知道 certified copy 入库前又改了一版。
+          - statement: t29-s3
+            evidence: p60_recusal_motion
+            turnabout: A39
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！回避申请提交时间 22:50， certified copy 签署时间 22:40， certified copy 入库时间 23:10。
+              - type: dialogue
+                speaker: suye
+                text: 回避申请的目的，是阻断交叉质证， certified copy 入库后仍被修改， certified copy 不是庭审实时记录。
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: 我……我不知道 certified copy 的签名页是谁换的。
+          - statement: t29-s4
+            evidence: p57_email_chain
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 邮件链里 22:31 的确认邮件内容是“按要求修改”， certified copy 的签名页是按要求换的。
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: “按要求修改”…… certified copy 的签名页是按要求换的……
+      - type: testimony
+        id: t30
+        title: 交叉质证 · 伪证链翻供
+        speaker: suye
+        health: 5
+        consult: 八处不一致与交叉质证提纲——在交叉质证下，伪证链会全部翻供。
+        intro:
+          - type: narration
+            text: 苏叶把交叉质证提纲摊开在证人席上，八处不一致被依次列出， certified copy 的每一页都被重新审视。
+        statements:
+          - id: t30-s1
+            speaker: chen_jingmo
+            text: 我从未修改 certified copy， certified copy 是庭审实时笔录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那 certified copy 第 7、12 页与录音转写不一致，签名页笔迹被临摹， certified copy 是谁修改的？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 我…… certified copy 是按要求修改的……
+          - id: t30-s2
+            speaker: chen_jingmo
+            text:  certified copy 的签名页是陆燕秋亲笔签名，没有被换过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 笔迹鉴定显示签名相似度 61%，低于真签最低阈值 85%， certified copy 的签名页是谁换的？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: 段律师…… certified copy 的签名页是按要求换的……
+          - id: t30-s3
+            speaker: duan_siyu
+            text: 我从未要求修改 certified copy， certified copy 是独立记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那邮件链里 22:15 发送、22:22 回复、22:31 确认的“按要求修改”邮件， certified copy 的签名页是谁换的？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: 我…… certified copy 的签名页是按要求换的……
+          - id: t30-s4
+            speaker: chen_jingmo
+            text:  certified copy 在落款后没有被修改， certified copy 是庭审实时笔录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text:  certified copy 落款 22:40，入库 23:10， certified copy 在落款后仍被修改， certified copy 不是庭审实时笔录。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: certified copy…… certified copy 是按要求修改的……
+        rules:
+          - statement: t30-s1
+            evidence: p53_certified_copy
+            reply:
+              - type: dialogue
+                speaker: suye
+                text:  certified copy 第 7、12 页与录音转写不一致， certified copy 不是庭审实时笔录。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: certified copy…… certified copy 是按要求修改的……
+          - statement: t30-s2
+            evidence: p58_handwriting_analysis
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 笔迹鉴定显示签名相似度 61%，低于真签最低阈值 85%， certified copy 的签名页被临摹。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: certified copy…… certified copy 的签名页是按要求换的……
+          - statement: t30-s3
+            evidence: p57_email_chain
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 邮件链显示 certified copy 被修改， certified copy 不是庭审实时笔录。
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: certified copy…… certified copy 的签名页是按要求换的……
+          - statement: t30-s4
+            evidence: p62_cross_exam_plan
+            turnabout: A40
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！ certified copy 落款 22:40，入库 23:10， certified copy 在落款后仍被修改， certified copy 不是庭审实时笔录。
+              - type: dialogue
+                speaker: suye
+                text: 22:10 笔录落款、22:15 邮件指令、22:31 确认、22:35 录音中断、22:40 签署、23:10 入库——伪证链的每一步都有时间戳。
+              - type: dialogue
+                speaker: suye
+                text: 伪证链的回声，今天必须停。 certified copy 不是庭审实时笔录， certified copy 是伪证。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: certified copy…… certified copy 是按要求修改的……
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: 我…… certified copy 的签名页是按要求换的……
+              - type: dialogue
+                speaker: judge
+                text: 本庭确认：书记员陈静默与对方律师段思育共同伪造 certified copy， certified copy 在落款后仍被修改， certified copy 不是庭审实时笔录。罪名成立。
+      - type: dialogue
+        speaker: judge
+        text: 本庭宣判：被告陈静默、段思育犯伪证罪、伪造证据罪，数罪并罚。 certified copy 作废，庭审笔录恢复原件。
+      - type: dialogue
+        speaker: chen_jingmo
+        emotion: sad
+        text: certified copy…… certified copy 是按要求修改的……
+      - type: dialogue
+        speaker: duan_siyu
+        emotion: shock
+        text: 我…… certified copy 的签名页是按要求换的……
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对 certified copy 的认证…… certified copy 不是庭审实时笔录， certified copy 是伪证。
+      - type: dialogue
+        speaker: judge
+        text: 海雾钟楼的 certified copy 作废，庭审笔录恢复原件。闭庭。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
-    title: 尾声 · 归还的半小时
+    title: 尾声 · 伪证链的回声
     music: victory
     background: bellroom
-    day: 13
+    day: 16
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -4384,8 +5137,21 @@ scenes:
       - type: dialogue
         speaker: archivist
         text: 闻师傅的手记和原装摆陀的编号，会一起收进档案室。被调包的机芯，也终于有了完整的记录。
+      - type: dialogue
+        speaker: qi_ke
+        text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人。
+      - type: dialogue
+        speaker: archivist
+        text: 闻师傅的手记和原装摆陀的编号，会一起收进档案室。被调包的机芯，也终于有了完整的记录。
+      - type: dialogue
+        speaker: chen_jingmo
+        emotion: sad
+        text: certified copy…… certified copy 是按要求修改的……
+      - type: dialogue
+        speaker: judge
+        text: 海雾钟楼的 certified copy 作废，庭审笔录恢复原件。伪证链的回声，今天终于停了。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至七章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至八章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
@@ -4393,4 +5159,5 @@ scenes:
           清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；
           第五页复写纸被收进法院档案室，钟楼旧翼开始重建。
           铁胎假钟与融冰延时两案也相继审结，闻守时的原装摆陀归还钟楼。
-          剧情线 A《钟塔回声》第一至七章 完。
+          伪证链案审结， certified copy 作废，庭审笔录恢复原件。
+          剧情线 A《钟塔回声》第一至八章 完。

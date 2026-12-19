@@ -1,15 +1,15 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 八章 · 40 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转 + 第七章 5 反转 + 第八章 5 反转）
+# 九章 · 45 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转 + 第七章 5 反转 + 第八章 5 反转 + 第九章 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六、七、八章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六、七、八、九章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
-# C-R31 ~ C-R35 为第七章新增，C-R36 ~ C-R40 为第八章新增；
-# 第 5/10/15/20/25/30/35/40 条 level=chapter。
+# C-R31 ~ C-R35 为第七章新增，C-R36 ~ C-R40 为第八章新增，C-R41 ~ C-R45 为第九章新增；
+# 第 5/10/15/20/25/30/35/40/45 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20、第五章 C-R25、第六章 C-R30、第七章 C-R35 与第八章 C-R40 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20、第五章 C-R25、第六章 C-R30、第七章 C-R35、第八章 C-R40 与第九章 C-R45 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -19,16 +19,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 5
+  version: 6
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 40 反转大纲，八章结构：会说话的死者 / 月亮失窃案 /
-    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审
-    （第五至八章含完整调查与两日庭审台本）。
+    本文件为 45 反转大纲，九章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴
+    （第五至九章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -193,6 +193,18 @@ characters:
     side: right
     art: { kind: portrait, palette: amber, seed: 2633, hair: bald, outfit: "#3f4a3a", accent: "#d6dfc2", accessory: beard }
     aliases: [老墨, 票据鉴定师, 印刷厂退休技师]
+  - id: tushen
+    name: 图神
+    color: "#5a4f8a"
+    side: right
+    art: { kind: portrait, palette: violet, seed: 2734, hair: short, outfit: "#362f45", accent: "#d9d2e8", accessory: glasses }
+    aliases: [证据图鉴作者, 图鉴先生, 老图]
+  - id: shenpan
+    name: 审判
+    color: "#7a6a3f"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 2835, hair: bald, outfit: "#4a3f2a", accent: "#e8d9a8", accessory: beard }
+    aliases: [终审庭主审, 审判长先生]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -270,6 +282,15 @@ backgrounds:
   - id: bg_c8_workshop
     name: 回声票据鉴定室
     art: { kind: workshop, palette: cyan, seed: 225 }
+  - id: bg_c9_final_court
+    name: 回声市·终审法庭
+    art: { kind: courtroom, palette: oak, seed: 226 }
+  - id: bg_c9_atlas_archive
+    name: 回声市·证据图鉴馆
+    art: { kind: evidence_room, palette: violet, seed: 227 }
+  - id: bg_c9_appraisal_room
+    name: 回声市·终审证据鉴定室
+    art: { kind: workshop, palette: cyan, seed: 228 }
 
 evidence:
   - id: receipt_book
@@ -1355,6 +1376,210 @@ evidence:
       签收单最下方审批人签名：复审官。
     art: { kind: receipt, palette: steel, seed: 421 }
     tags: [document, motive]
+  - id: c9_final_summons
+    name: 终审传票
+    desc: 回声市终审庭就麦秆律师“证据图鉴造假”案发出传票，要求她出庭。
+    detail: >-
+      传票落款“回声市终审庭”，案由“证据图鉴造假与不当诉讼”，
+      传唤麦秆律师于三日内出庭。附件是一份《证据图鉴第 9 版·麦秆篇》，作者署名“图神”，
+      封面写着“本图鉴经终审庭认证，所有证据编号与来源均已核实”。
+      传票右下角盖着终审庭红章，却只写“编号待补”。
+    art: { kind: document, palette: steel, seed: 422 }
+    tags: [document, motive]
+  - id: c9_atlas_book
+    name: 《证据图鉴·麦秆篇》
+    desc: 图神出版的图鉴把麦秆的证物描述成“伪造证据”，却删掉了所有编号。
+    detail: >-
+      全彩图鉴 312 页，把麦秆七案的证物逐个画成漫画，配文却写
+      “编号不明、来源可疑、真伪待定”。每页右下角印着“图神认证”，
+      但没有任何证据编号、鉴定报告号或来源页码。书后附赠“麦秆律师可疑证据清单”。
+    art: { kind: document, palette: violet, seed: 423 }
+    tags: [document, cognition]
+  - id: c9_atlas_index
+    name: 图鉴索引与编号清单
+    desc: 图鉴各页引用的“证据编号”与法院实际编号完全对不上。
+    detail: >-
+      图鉴内页索引表列出 120 条“证据编号”，格式类似“C4-FINAL-0”“C7-ERROR-0”；
+      与法院实际编号 C4-FINAL、C7-ERROR_REPORT 等一一对照，
+      发现所有编号都被人为改写，且至少有 17 条对应的是空白页或重复页。
+    art: { kind: document, palette: violet, seed: 424 }
+    tags: [document, evidence]
+  - id: c9_atlas_draft
+    name: 图鉴原稿与修改痕迹
+    desc: 原稿里麦秆的证物描述是“真实证据”，终稿被改成“可疑证据”。
+    detail: >-
+      图神的原稿 PDF 里，麦秆的发票、台账、母带、配重铁等证物描述为“真实、有效、编号清晰”；
+      终稿却把这些描述全部改成“可疑、编号不明、真伪待定”。
+      修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+    art: { kind: document, palette: violet, seed: 425 }
+    tags: [document, cognition]
+  - id: c9_atlas_contract
+    name: 图鉴出版与推广合同
+    desc: 合同约定图鉴销量达标后，图神可获终审庭“证据图鉴认证”授权。
+    detail: >-
+      《证据图鉴出版与推广合同》：甲方“回声市终审庭证据认证办公室”，乙方图神；
+      约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+      可在图鉴上印“终审认证”印章，并享有全市证据编号解释权。
+      合同落款日期在图鉴送审前一周。
+    art: { kind: document, palette: violet, seed: 426 }
+    tags: [document, motive]
+  - id: c9_final_court_rules
+    name: 终审庭审理规则
+    desc: 终审庭只能审理“证据真伪与编号”，不得审理人身攻击。
+    detail: >-
+      《回声市终审庭审理规则》第 3 条：“终审庭只审理证据编号、来源与真伪，
+      不得因当事人形象、 popularity 或 popularity 相关因素作出裁定。”
+      第 7 条：“终审庭不得在判决中使用未经鉴定的图鉴作为证据。”
+      第 9 条：“终审庭的认证印章不得授权给任何私人出版物。”
+    art: { kind: document, palette: steel, seed: 427 }
+    tags: [document, evidence]
+  - id: c9_evidence_cert
+    name: 证据真伪鉴定书
+    desc: 独立鉴定机构对麦秆的发票、台账、母带、配重铁出具的真伪鉴定。
+    detail: >-
+      《回声法院证据真伪鉴定书》：对 C4-FINAL 发票、C4 旧台账、C7 母带、C7 配重铁、
+      C8 存根纸张等 12 件证物逐一鉴定，结论均为“真实、编号清晰、来源可溯”。
+      鉴定机构为“回声市独立司法鉴定中心”，鉴定日期在图鉴出版前两个月。
+    art: { kind: document, palette: cyan, seed: 428 }
+    tags: [document, evidence]
+  - id: c9_witness_list
+    name: 终审庭证人名单
+    desc: 名单上 9 名证人里，有 6 人是图神的“图鉴粉丝团”成员。
+    detail: >-
+      《终审庭证人名单》共 9 人，包括包打听、小票、算盘、甄号、金主、阿播、小录、
+      安静与图神。其中 6 人的职业栏写着“证据图鉴粉丝团成员”，
+      备注栏统一写着“图鉴销量达标后可获签名版图鉴”。名单落款：图神。
+    art: { kind: document, palette: violet, seed: 429 }
+    tags: [document, evidence]
+  - id: c9_fan_group
+    name: 图鉴粉丝团名册
+    desc: 粉丝团成员按图鉴销量排名，排名靠前者可获“证据编号解释权”。
+    detail: >-
+      《证据图鉴粉丝团名册》：成员按图鉴销量排名，前 20 名可获“证据编号解释权”，
+      即有权在图鉴后续版本中决定哪些证据编号被“标疑”。名册末尾有图神签字，
+      以及一句批注：“麦秆篇销量破 10 万，粉丝团升级为‘认证团’。”
+    art: { kind: document, palette: violet, seed: 430 }
+    tags: [document, motive]
+  - id: c9_sales_report
+    name: 图鉴销量与收益报告
+    desc: 图鉴销量在终审庭开庭前一周突破 10 万册，收益进入图神与终审庭分成账户。
+    detail: >-
+      《证据图鉴销量与收益报告》：开庭前一周，图鉴销量突破 10 万册，
+      总收益 280 万元。合同约定：图神分 60%，终审庭证据认证办公室分 40%。
+      报告末尾附有分成账户编号，开户行与终审庭财务室相同。
+    art: { kind: receipt, palette: steel, seed: 431 }
+    tags: [document, motive]
+  - id: c9_review_record
+    name: 终审庭审理记录
+    desc: 审判庭主审在审理记录上批注“图鉴不得作为证据”。
+    detail: >-
+      《终审庭审理记录》第 1 页，主审审判在空白处手写批注：
+      “图鉴内容未经鉴定，不得作为证据；不得以图鉴销量作为证据真伪依据。”
+      批注日期在终审庭开庭前一天，与图鉴销量突破 10 万册同一天。
+    art: { kind: document, palette: steel, seed: 432 }
+    tags: [document, evidence]
+  - id: c9_atlas_original
+    name: 图鉴原稿与终稿对比
+    desc: 原稿描述麦秆证物为“真实”，终稿改为“可疑”。
+    detail: >-
+      图鉴原稿第 47 页描述 C4-FINAL 发票为“编号清晰、来源可溯、真实有效”；
+      终稿第 47 页却改为“编号不明、来源可疑、真伪待定”。
+      修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+    art: { kind: document, palette: violet, seed: 433 }
+    tags: [document, cognition]
+  - id: c9_atlas_watermark
+    name: 图鉴内页水印
+    desc: 图鉴内页印着“终审认证”水印，但终审庭从未授权。
+    detail: >-
+      紫外灯下，图鉴内页显出“终审认证 · ECHO FINAL COURT”的荧光水印；
+      终审庭审理规则第 9 条明确：“终审庭的认证印章不得授权给任何私人出版物。”
+      水印图案与终审庭内部文件的骑缝章完全一致，说明图神自行复制了终审庭的印章。
+    art: { kind: photo, palette: violet, seed: 434 }
+    tags: [document, identity]
+  - id: c9_atlas_sales_contract
+    name: 图鉴销量分成协议
+    desc: 协议约定图鉴销量达标后，图神与终审庭分成收益。
+    detail: >-
+      《证据图鉴销量分成协议》：甲方图神，乙方终审庭证据认证办公室；
+      约定图鉴销量达到 10 万册后，双方按 60/40 分成收益。
+      协议落款日期在图鉴出版前，与《证据图鉴出版与推广合同》为同一天。
+    art: { kind: document, palette: steel, seed: 435 }
+    tags: [document, motive]
+  - id: c9_fan_testimony
+    name: 粉丝团证人证言台本
+    desc: 9 名证人共用一份台本，连“图鉴销量破 10 万”都要强调。
+    detail: >-
+      《终审庭证人统一口播台本》：9 名证人按编号排列，关键句完全一致：
+      “麦秆的证据编号不明”“图鉴销量破 10 万证明公众信任”“我们自愿作证”。
+      侧栏标注表演提示：“说到销量时微笑 0.8 秒”“被追问就复读‘图鉴有终审认证’”。
+      封底印着“终审庭证据认证办公室·会后回收”。
+    art: { kind: document, palette: violet, seed: 436 }
+    tags: [document, testimony]
+  - id: c9_rehearsal_signin2
+    name: 终审庭证人预演签到表
+    desc: 9 名证人前一天在终审庭预演，每人都签了“台词熟练度”。
+    detail: >-
+      《终审庭证人预演签到（禁止外传）》：签到时间为终审庭前一天下午，
+      名单包括包打听、小票、算盘、甄号、金主、阿播、小录、安静与图神。
+      每人签名旁有一栏“台词熟练度”，图神和阿播均被打了“A+”，备注“表情自然，强调销量”。
+    art: { kind: document, palette: violet, seed: 437 }
+    tags: [document, evidence]
+  - id: c9_master_footage2
+    name: 终审庭预演母带
+    desc: 母带里图神说漏嘴：“只要销量破 10 万，认证章就是我们的。”
+    detail: >-
+      从终审庭预演现场回收的原始录音：图神在正式录制前问：
+      “只要销量破 10 万，认证章就是我们的，麦秆的证据编号谁说了算？”
+      终审庭主审回答：“销量就是公信力，公信力就是编号解释权。”
+      母带时间戳比终审庭开庭早一天，未经剪辑，能听见现场所有人的笑声。
+    art: { kind: tape, palette: violet, seed: 438 }
+    tags: [evidence, identity, motive]
+  - id: c9_witness_fee2
+    name: 终审庭证人补贴签收单
+    desc: 图神给每名证人发放 1000 元“出庭补贴”，备注“按台本完成另加 300”。
+    detail: >-
+      一张折叠的签收单，抬头“终审庭证人出庭补贴发放表”，付款方“终审庭证据认证办公室”。
+      9 名证人每人签收 1000 元；备注栏印着：
+      “按台本完成全部问答另加 300 元；如被追问失控，扣发补贴。”
+      签收单最下方审批人签名：图神。
+    art: { kind: receipt, palette: steel, seed: 439 }
+    tags: [document, motive]
+  - id: c9_edit_log2
+    name: 终审庭证言剪辑日志
+    desc: 9 名证人的作证视频前一天已录好，逐条按 0.8 秒节奏剪辑。
+    detail: >-
+      剪辑软件工程记录：文件创建于终审庭前一天 14:00，包含 9 名证人的“预录素材”，
+      每段之间用 0.8 秒黑场衔接；导出文件名“终审证言_终版_已审核.mov”。
+      日志显示所有证人都在“终审庭临时摄影棚”完成录制，时间集中在两小时内。
+    art: { kind: tape, palette: violet, seed: 440 }
+    tags: [document, testimony]
+  - id: c9_memory_record
+    name: 麦秆的庭审记忆重建记录
+    desc: 麦秆在终审庭上重建自己七案的庭审记忆，还原证据编号。
+    detail: >-
+      麦秆在终审庭上提交的《庭审记忆重建记录》：把七案的庭审过程按时间线还原，
+      每件证物的编号、来源、鉴定结论都与法院档案一一对应。
+      记录末尾附有《证据编号对照表》，把图鉴里被改写的编号还原为真实编号。
+    art: { kind: document, palette: cyan, seed: 441 }
+    tags: [document, cognition]
+  - id: c9_final_verdict_draft
+    name: 终审庭判决书草稿
+    desc: 草稿显示图神试图让终审庭“认可图鉴为证据”。
+    detail: >-
+      《终审庭判决书草稿》：图神在开庭前提交的判决书草稿，要求终审庭
+      “认可《证据图鉴》为终审证据，并以图鉴销量作为公信力依据”。
+      草稿被主审审判批注：“不予认可。图鉴为私人出版物，销量不构成证据。”
+    art: { kind: document, palette: steel, seed: 442 }
+    tags: [document, motive]
+  - id: c9_judge_note
+    name: 审判主审的批注
+    desc: 主审在审理记录上批注“图鉴不得作为证据”。
+    detail: >-
+      审判主审在《终审庭审理记录》上手写批注：
+      “图鉴内容未经鉴定，不得作为证据；不得以图鉴销量作为证据真伪依据。”
+      批注日期在终审庭开庭前一天，与图鉴销量突破 10 万册同一天。
+    art: { kind: document, palette: steel, seed: 443 }
+    tags: [document, evidence]
 
 turnabouts:
   - id: C-R01
@@ -2295,6 +2520,125 @@ turnabouts:
     setupRefs:
       - scene:c8_investigation_archive
       - scene:c8_trial_day2
+  - id: C-R41
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B2, B3]
+    title: 《证据图鉴》把麦秆的证物描述成“伪造”，却删掉了所有编号
+    description: >-
+      玩家以为图神出版的图鉴是“证据图鉴”，能作为终审证据；其实图鉴把麦秆七案的证物
+      全部描述为“编号不明、来源可疑、真伪待定”，却删掉了所有证据编号与鉴定报告号；
+      图鉴内页索引与法院实际编号完全对不上，至少 17 条对应空白页或重复页。
+      伏笔：图鉴内页、索引表、编号对照、空白页。
+      笑点：一本“证据图鉴”，证据编号全被涂成空白，像一本把所有答案撕掉的参考书。
+    scene: c9_trial_day1
+    hintRefs:
+      - evidence:c9_atlas_book
+      - evidence:c9_atlas_index
+      - evidence:c9_atlas_original
+      - statement:c9_t1_s2
+    setupRefs:
+      - scene:c9_investigation_atlas
+      - evidence:c9_atlas_book
+
+  - id: C-R42
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, A9, B3, B8]
+    title: 图鉴原稿把麦秆证物描述为“真实”，终稿被改成“可疑”
+    description: >-
+      玩家以为图鉴出版时描述就是原样；其实图神的原稿 PDF 里，麦秆的发票、台账、母带、
+      配重铁等证物描述为“真实、有效、编号清晰”，终稿却全部改成“可疑、编号不明、真伪待定”；
+      修改记录显示终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+      伏笔：原稿 PDF、终稿修改记录、修改时间与开庭的关系。
+      笑点：图神先写“真实”，再把“真实”两个字涂掉改成“可疑”，像把正确答案改成错误答案。
+    scene: c9_trial_day1
+    hintRefs:
+      - evidence:c9_atlas_draft
+      - evidence:c9_atlas_original
+      - evidence:c9_atlas_index
+      - statement:c9_t3_s2
+    setupRefs:
+      - scene:c9_investigation_atlas
+      - evidence:c9_atlas_draft
+
+  - id: C-R43
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A4, A5, B4, B6, B7]
+    title: 图神不是中立图鉴作者，他就是终审庭证据认证办公室的负责人
+    description: >-
+      玩家以为图神只是出版图鉴的作者；其实图鉴出版合同与销量分成协议显示，
+      甲方是“回声市终审庭证据认证办公室”，图神作为乙方获得“证据图鉴认证”授权；
+      图鉴内页印着“终审认证”水印，但终审庭从未授权；图鉴销量突破 10 万册后，
+      图神与终审庭按 60/40 分成收益。
+      伏笔：出版合同、销量分成协议、水印、分成账户。
+      笑点：图神说自己是“独立作者”，可合同甲方栏写着“终审庭证据认证办公室”。
+    scene: c9_trial_day2
+    hintRefs:
+      - evidence:c9_atlas_contract
+      - evidence:c9_atlas_watermark
+      - evidence:c9_atlas_sales_contract
+      - evidence:c9_sales_report
+      - statement:c9_t9_s1
+    setupRefs:
+      - scene:c9_investigation_atlas
+      - evidence:c9_atlas_contract
+
+  - id: C-R44
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A7, A9, A10, B9, B13]
+    title: 九名证人的“独立证言”是预录台本：粉丝团、预演签到与剪辑日志全对上了
+    description: >-
+      玩家以为九名证人是独立自愿作证；其实图神前一天在终审庭预演现场集中预录了全部证言，
+      9 名证人共用一份《终审庭证人统一口播台本》，连“说到销量时微笑 0.8 秒”都写进表演提示；
+      预演签到表、剪辑日志、补贴签收单把时间、人员、台词一一锁定，每人还领了 1000 元补贴。
+      伏笔：统一台本、预演签到表、剪辑日志、补贴签收单、未剪辑预演母带。
+      笑点：九个证人异口同声，不是串供串得好，是同一份 Word 文档没改格式——这次连“销量”都要微笑 0.8 秒。
+    scene: c9_trial_day1
+    hintRefs:
+      - evidence:c9_fan_testimony
+      - evidence:c9_rehearsal_signin2
+      - evidence:c9_edit_log2
+      - evidence:c9_witness_fee2
+      - evidence:c9_master_footage2
+      - statement:c9_t6_s2
+    setupRefs:
+      - scene:c9_investigation_atlas
+      - evidence:c9_fan_testimony
+
+  - id: C-R45
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A9, A10, B3, B10, B15]
+    title: 终审不是为了审理证据，而是用图鉴销量换取“证据编号解释权”
+    description: >-
+      玩家以为终审庭只是审理证据真伪；其实图神与终审庭签订合同，约定图鉴销量达到 10 万册后，
+      图神获得“证据图鉴认证”授权与“证据编号解释权”，可自行决定哪些证据编号被“标疑”；
+      终审庭审理规则第 7 条与第 9 条明确禁止图鉴作为证据与认证章授权，但图神仍试图让终审庭
+      “认可图鉴为证据”。最终反转：麦秆以证据真伪鉴定书、编号对照表、预演母带证明全部指控不成立；
+      听证团十票翻转，终审驳回，图神与终审庭证据认证办公室被调查，麦秆恢复全部证据编号。
+      伏笔：出版合同、销量分成协议、终审庭审理规则、判决书草稿、预演母带。
+      笑点：他们为了拿到“证据编号解释权”，先出版一本没有编号的图鉴，再用销量证明自己有资格解释编号。
+    scene: c9_trial_day2
+    hintRefs:
+      - evidence:c9_atlas_contract
+      - evidence:c9_atlas_sales_contract
+      - evidence:c9_final_court_rules
+      - evidence:c9_final_verdict_draft
+      - evidence:c9_master_footage2
+      - evidence:c9_evidence_cert
+      - evidence:c9_memory_record
+      - statement:c9_t10_s1
+    setupRefs:
+      - scene:c9_investigation_atlas
+      - scene:c9_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -10291,9 +10635,7 @@ scenes:
           大厅外，钟楼传来整点的钟声，清脆、平稳，一声接一声。麦秆抬头数了数，这一次，
           钟声后面没有零点八秒的争论，只有广场上人们的说话声、脚步声和笑声。
           她低头看着手里的文件袋，忽然觉得，律师执照上那张证件照笑得比平时更像自己。
-      - type: end
-        title: 第八章完成 · 不退不换的律师执照
-        ending: true_end
+      - type: narration
         text: >-
           回声资产托管会被依法调查并撤销，严复审因伪造证据、指使作伪证、利益冲突等被追究责任；
           《回声法院资产临时托管办法》第 9 条被撤销，法院、钟楼与发票窗口恢复由原管理人经营。
@@ -10302,3 +10644,2536 @@ scenes:
           小票把两本台账并排锁进柜子——一本纸的，一本电子的；钥匙由她保管，任何人调阅都要登记。
           钟楼开放日的整点钟声照常响起，广场上有人举起旧闹钟，有人举起手机，
           而麦秆在人群里听见有人小声说：“看，那个不退不换的律师来了。”
+          ——第八章结束。一周后，一张盖着终审庭红章的传票，送到了麦秆的发票窗口。
+      - type: goto
+        scene: c9_investigation_atlas
+  - id: c9_investigation_atlas
+    title: 第九章·调查段（一）：证据图鉴馆
+    background: bg_c9_atlas_archive
+    day: 8
+    location: 回声市·证据图鉴馆
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第九章·调查段（一）】回声市证据图鉴馆。馆内灯光昏黄，展柜里摆着各种“证据漫画”：
+          发票被画成会飞的纸飞机，配重铁被画成会说话的铁块，母带被画成会唱歌的磁带。
+          墙上贴着巨幅海报：“《证据图鉴·麦秆篇》——销量破 10 万，终审认证！”
+          麦秆站在海报下，手里攥着一张盖着终审庭红章的传票。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 终审传票？案由“证据图鉴造假与不当诉讼”？我打赢了八场官司，救了法院两次，结果终审庭说我“证据图鉴造假”？
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 你没出版过图鉴，怎么造假？这传票的附件是一本《证据图鉴·麦秆篇》，作者署名“图神”，
+          封面写着“本图鉴经终审庭认证，所有证据编号与来源均已核实”。
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 证据图鉴认证？终审庭什么时候开始认证图鉴了？白审判长，这合法吗？
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 终审庭审理规则第 3 条写明：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+          第 7 条禁止以未经鉴定的图鉴作为证据。第 9 条禁止终审庭认证印章授权给私人出版物。
+          这本图鉴，至少有三条规则踩到。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 那就先查图鉴馆，再查终审庭。我倒要看看，是谁把我的证据编号全涂成了空白。
+      - type: investigation
+        prompt: 调查证据图鉴馆。查清图鉴内容、编号、原稿与出版合同。
+        required: [atlas_display, index_table, original_draft, publish_contract]
+        spots:
+          - id: atlas_display
+            name: 图鉴展台
+            desc: 展台上摆着《证据图鉴·麦秆篇》，每页把证物画成漫画，配文却是“编号不明”。
+            steps:
+              - type: narration
+                text: >-
+                  展台中央是《证据图鉴·麦秆篇》的精装本，312 页全彩印刷。每页把麦秆七案的证物
+                  画成漫画：发票是纸飞机，配重铁是铁块，母带是磁带，钟楼是钟表。
+                  配文却一律写着“编号不明、来源可疑、真伪待定”，右下角印着“图神认证”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 我的发票编号 C4-FINAL，图鉴里画成纸飞机，配文“编号不明”。这不是图鉴，这是把证据编号全涂黑的漫画书。
+              - type: dialogue
+                speaker: chenmo
+                text: 书后还附赠“麦秆律师可疑证据清单”，把你的七案证物全部列为“待定”，
+                  连老钟的母带都被画成“可疑磁带”。
+              - type: add_evidence
+                evidence: c9_atlas_book
+          - id: index_table
+            name: 图鉴内页索引表
+            desc: 索引表列出 120 条“证据编号”，与法院实际编号完全对不上。
+            steps:
+              - type: narration
+                text: >-
+                  图鉴内页索引表列出 120 条“证据编号”，格式类似“C4-FINAL-0”“C7-ERROR-0”，
+                  与法院实际编号 C4-FINAL、C7-ERROR_REPORT 等对照，发现所有编号都被人为改写，
+                  至少有 17 条对应的是空白页或重复页。
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴把“C4-FINAL”改成“C4-FINAL-0”，把“C7-ERROR_REPORT”改成“C7-ERROR-0”，
+                  就像在编号后面加个“0”就能让它变成“可疑”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 这不是证据图鉴，这是把证据编号全涂成“0”的涂色书。
+              - type: add_evidence
+                evidence: c9_atlas_index
+          - id: original_draft
+            name: 图鉴原稿与修改痕迹
+            desc: 原稿描述麦秆证物为“真实”，终稿改成“可疑”。
+            steps:
+              - type: narration
+                text: >-
+                  图神的原稿 PDF 里，麦秆的发票、台账、母带、配重铁等证物描述为“真实、有效、编号清晰”；
+                  终稿却把这些描述全部改成“可疑、编号不明、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: chenmo
+                text: 原稿写“真实”，终稿写“可疑”。图神先写正确答案，再把正确答案涂掉改成错误答案。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 这不是图鉴，这是把“真实”两个字涂掉改成“可疑”的涂改液练习。
+              - type: add_evidence
+                evidence: c9_atlas_draft
+              - type: add_evidence
+                evidence: c9_atlas_original
+          - id: publish_contract
+            name: 图鉴出版与推广合同
+            desc: 合同约定图鉴销量达标后，图神可获终审庭“证据图鉴认证”授权。
+            steps:
+              - type: narration
+                text: >-
+                  《证据图鉴出版与推广合同》：甲方“回声市终审庭证据认证办公室”，乙方图神；
+                  约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+                  可在图鉴上印“终审认证”印章，并享有全市证据编号解释权。
+                  合同落款日期在图鉴送审前一周。
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴不是独立出版物，是终审庭证据认证办公室的“授权出版物”。
+                  甲方是终审庭，乙方是图神，双方 split 收益。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 所以终审庭先授权图鉴，再用图鉴的销量证明“公信力”，再用公信力解释证据编号。
+                  一个闭环，和托管会的第 9 条一样熟练。
+              - type: add_evidence
+                evidence: c9_atlas_contract
+              - type: add_evidence
+                evidence: c9_atlas_sales_contract
+      - type: mechanism
+        id: m_c9_mental_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把图鉴馆里的散乱情报整理成三个必须追查的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_atlas, q_number, q_contract]
+            hint: 图鉴把真实证据描述成可疑；编号被改写；出版合同与终审庭有关联。
+            targets:
+              - { id: q_atlas, name: 图鉴把真实证据描述成“可疑”, desc: 原稿与终稿对比 }
+              - { id: q_number, name: 证据编号被改写, desc: 索引表与法院编号对照 }
+              - { id: q_contract, name: 图鉴出版合同与终审庭关联, desc: 甲方是终审庭证据认证办公室 }
+              - { id: q_weather, name: 图鉴馆的空调温度, desc: 与调查无关 }
+              - { id: q_coffee, name: 图神喝什么咖啡, desc: 无糖美式，加两块冰 }
+            success:
+              - type: narration
+                text: >-
+                  三条线分别是：图鉴篡改描述、编号被改写、出版合同与终审庭关联。
+                  麦秆合上笔记本：“先去终审证据鉴定室查证物真伪，再去终审庭查审理规则和证人。”
+      - type: topics
+        prompt: 要问陈默或白鹭什么？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c9_atlas
+            name: 关于证据图鉴
+            desc: 图鉴为什么能把真实证据描述成“可疑”？
+            once: true
+            requiresEvidence: c9_atlas_book
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴不是证据，是出版物。出版物可以写任何描述，只要不被当作证据。
+                  但一旦终审庭把图鉴当作证据，描述就成了判决依据。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 所以他们先出版一本“可疑”的图鉴，再让终审庭“认可”它，就能把我的证据编号全部抹掉。
+          - id: tp_c9_number
+            name: 关于证据编号
+            desc: 证据编号能被随便改写吗？
+            once: true
+            requiresEvidence: c9_atlas_index
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 证据编号是法院档案的唯一标识，改写编号等于改写档案。
+                  图鉴把“C4-FINAL”改成“C4-FINAL-0”，就像把身份证号后面加个“0”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 图神的图鉴编号系统，比他的画技还离谱。
+          - id: tp_c9_contract
+            name: 关于出版合同
+            desc: 终审庭为什么和图神签合同？
+            once: true
+            requiresEvidence: c9_atlas_contract
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 合同约定销量达标后图神获得“证据图鉴认证”授权与“证据编号解释权”。
+                  这意味着图神可以用图鉴销量换取解释证据编号的权力。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 所以图鉴不是为了记录证据，是为了用销量换取解释权。
+      - type: ask_evidence
+        prompt: 把证物拿给陈默看。
+        character: chenmo
+        once: true
+        wrongText: 陈默摇摇头：这件证物和图鉴馆的材料对不上。
+        answers:
+          - ref: evidence:c9_atlas_book
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴把真实证据描述成“可疑”，却删掉了所有编号。这不是图鉴，是把证据编号全涂黑的漫画书。
+              - type: set_flag
+                flag: c9_checked_atlas
+          - ref: evidence:c9_atlas_contract
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 甲方是终审庭证据认证办公室，乙方是图神。双方按销量分成，图神可获“证据编号解释权”。
+      - type: gate
+        text: 图鉴馆的关键证物还没集齐，再查一遍。
+        fallback: c9_investigation_atlas
+        requiresEvidence: [c9_atlas_book, c9_atlas_index, c9_atlas_draft, c9_atlas_original, c9_atlas_contract, c9_atlas_sales_contract]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 图鉴馆看完了。接下来去终审证据鉴定室，查证物真伪；再查终审庭，看审理规则和证人。
+      - type: goto
+        scene: c9_investigation_appraisal
+  - id: c9_investigation_appraisal
+    title: 第九章·调查段（二）：终审证据鉴定室
+    background: bg_c9_appraisal_room
+    day: 8
+    location: 回声市·终审证据鉴定室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第九章·调查段（二）】终审证据鉴定室藏在终审法庭地下一层，门口挂着“独立司法鉴定中心”的铜牌。
+          屋里摆着放大镜、紫外灯、装订机和一台老式剪辑台，墙上贴满不同年代的票样。
+          一位戴细框眼镜的中年鉴定师正在台前翻阅文件，抬头看见麦秆，先推了推眼镜。
+      - type: dialogue
+        speaker: tushen
+        emotion: normal
+        text: 麦律师，我是图神，终审庭证据认证办公室主任。你们来鉴定室，是想查证物真伪吗？
+          我们这里可以出具“证据图鉴认证”报告，销量达标后还能印认证章。
+      - type: add_profile
+        profile: tushen
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 图神先生，你不是鉴定师，你是图鉴作者。我们来查的是：我的发票、台账、母带、配重铁，
+          到底是真实证据，还是你图鉴里写的“可疑证据”。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 麦律师，图鉴描述与鉴定结论是两回事。图鉴销量破 10 万，说明公众信任我们的描述。
+          鉴定结论……那只是技术细节。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 技术细节？图鉴把“C4-FINAL”改成“C4-FINAL-0”，把“真实”改成“可疑”，这也是技术细节？
+      - type: dialogue
+        speaker: tushen
+        emotion: sweat
+        text: 那是……那是为了突出图鉴的可读性。编号太长，读者记不住。
+      - type: investigation
+        prompt: 调查终审证据鉴定室。查清证物真伪、图鉴水印与销量分成。
+        required: [appraisal_table, watermark_lab, sales_contract, rule_board]
+        spots:
+          - id: appraisal_table
+            name: 证物真伪鉴定台
+            desc: 台上摆着《证据真伪鉴定书》，对 12 件证物逐一鉴定结论均为“真实”。
+            steps:
+              - type: narration
+                text: >-
+                  鉴定台上摊着《回声法院证据真伪鉴定书》：对 C4-FINAL 发票、C4 旧台账、
+                  C7 母带、C7 配重铁、C8 存根纸张等 12 件证物逐一鉴定，
+                  结论均为“真实、编号清晰、来源可溯”。
+                  鉴定机构为“回声市独立司法鉴定中心”，鉴定日期在图鉴出版前两个月。
+              - type: dialogue
+                speaker: chenmo
+                text: 鉴定书的结论和图鉴描述完全相反。图鉴写“可疑”，鉴定书写“真实”。
+                  两份文件，一份有编号，一份没有。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，你的图鉴销量破 10 万，但鉴定书才是证据。销量不能把“真实”改成“可疑”。
+              - type: add_evidence
+                evidence: c9_evidence_cert
+          - id: watermark_lab
+            name: 图鉴水印鉴定台
+            desc: 紫外灯下，图鉴内页显出“终审认证”水印，但终审庭从未授权。
+            steps:
+              - type: narration
+                text: >-
+                  紫外灯下，图鉴内页显出“终审认证 · ECHO FINAL COURT”的荧光水印；
+                  终审庭审理规则第 9 条明确：“终审庭的认证印章不得授权给任何私人出版物。”
+                  水印图案与终审庭内部文件的骑缝章完全一致，说明图神自行复制了终审庭的印章。
+              - type: dialogue
+                speaker: chenmo
+                text: 水印是图神自己印的，不是终审庭授权的。图鉴封面上的“终审认证”四个字，是自己盖上去的。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了提升图鉴的公信力！读者看到“终审认证”才会买！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 图神先生，你为了销量，把终审庭的印章复制到图鉴上。这不叫公信力，这叫伪造印章。
+              - type: add_evidence
+                evidence: c9_atlas_watermark
+          - id: sales_contract
+            name: 销量分成协议柜
+            desc: 柜里锁着图鉴销量分成协议与收益报告，图鉴销量突破 10 万册。
+            steps:
+              - type: narration
+                text: >-
+                  文件柜里锁着《证据图鉴销量分成协议》与《证据图鉴销量与收益报告》：
+                  约定图鉴销量达到 10 万册后，图神与终审庭证据认证办公室按 60/40 分成收益；
+                  开庭前一周，图鉴销量突破 10 万册，总收益 280 万元。
+                  报告末尾附有分成账户编号，开户行与终审庭财务室相同。
+              - type: dialogue
+                speaker: chenmo
+                text: 销量达标，收益分成，账户相同。图神和终审庭不是“认证关系”，是“合伙人关系”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，你和终审庭 split 280 万元，却在图鉴上印“终审认证”。这不是认证，这是合伙做生意。
+              - type: add_evidence
+                evidence: c9_atlas_sales_contract
+              - type: add_evidence
+                evidence: c9_sales_report
+          - id: rule_board
+            name: 终审庭审理规则板
+            desc: 规则板上写着终审庭不得以图鉴作为证据、不得授权认证章。
+            steps:
+              - type: narration
+                text: >-
+                  规则板上贴着《回声市终审庭审理规则》：
+                  第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定；
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据；
+                  第 9 条：终审庭的认证印章不得授权给任何私人出版物。
+              - type: dialogue
+                speaker: chenmo
+                text: 规则写得清清楚楚，图鉴不能作为证据，认证章不能授权。但图神的图鉴上印着“终审认证”，
+                  封面写着“经终审庭认证”。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 图神先生，你的图鉴违反了终审庭的三条规则。你不是在认证证据，你是在绕过规则。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了提升图鉴的市场竞争力！读者喜欢“认证”两个字！
+              - type: add_evidence
+                evidence: c9_final_court_rules
+              - type: set_flag
+                flag: c9_checked_rules
+      - type: mechanism
+        id: m_c9_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】鉴定图鉴水印、纸张与销量分成协议的真实性。
+        rounds:
+          - prompt: 选择三种工具，分别检查水印、纸张与合同签名。
+            select: 3
+            correct: [t_uv, t_lens, t_meta]
+            hint: 水印要用紫外灯，纸张要用放大镜，合同要用元数据检测。
+            targets:
+              - { id: t_uv, name: 紫外灯箱, desc: 照出“终审认证”荧光水印 }
+              - { id: t_lens, name: 高倍放大镜, desc: 观察纸张纤维与印刷痕迹 }
+              - { id: t_meta, name: 电子文件元数据检测, desc: 检查合同的修改账号与时间 }
+              - { id: t_toxin, name: 毒物检测试剂, desc: 检测图鉴纸张是否有毒 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 检测图鉴上的血迹 }
+            success:
+              - type: narration
+                text: >-
+                  紫外灯照出“终审认证”荧光水印，图案与终审庭内部文件骑缝章一致；
+                  放大镜下纸张含化纤增强丝，属今年新纸；元数据检测显示合同修改账号“TS-01（图神）”，
+                  修改时间在图鉴送审前一周。结论：水印是图神自行复制，合同是图神修改的。
+      - type: topics
+        prompt: 要问图神或陈默什么？
+        character: tushen
+        exitText: 问完了
+        topics:
+          - id: tp_c9_tushen
+            name: 关于图鉴认证
+            desc: 图神为什么要在图鉴上印“终审认证”？
+            once: true
+            requiresEvidence: c9_atlas_watermark
+            steps:
+              - type: dialogue
+                speaker: tushen
+                text: 读者喜欢“认证”两个字。没有“认证”，图鉴销量上不去，认证章就拿不到。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，你为了销量，伪造印章。这不是认证，这是犯罪。
+          - id: tp_c9_sales
+            name: 关于销量分成
+            desc: 图神和终审庭 split 280 万元，却说图鉴是“独立出版物”？
+            once: true
+            requiresEvidence: c9_sales_report
+            steps:
+              - type: dialogue
+                speaker: tushen
+                text: 我们是合作关系，不是“独立出版物”。合同上写得很清楚：销量达标，双方分成。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 图神先生，你终于承认了。图鉴不是独立出版物，是终审庭的“合伙生意”。
+          - id: tp_c9_evidence
+            name: 关于证据真伪
+            desc: 鉴定书说真实，图鉴说可疑，图神选哪一个？
+            once: true
+            requiresEvidence: c9_evidence_cert
+            steps:
+              - type: dialogue
+                speaker: tushen
+                text: 鉴定书是技术细节，图鉴是市场描述。两者不冲突。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，鉴定书说真实，图鉴说可疑。你选哪一个？法庭选鉴定书。
+      - type: ask_evidence
+        prompt: 把证物拿给图神看。
+        character: tushen
+        once: true
+        wrongText: 图神推了推眼镜：这件东西，和图鉴馆的业务有什么关系？
+        answers:
+          - ref: evidence:c9_atlas_watermark
+            steps:
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 水印……水印是……那是为了提升图鉴的公信力！读者喜欢“认证”两个字！
+              - type: set_flag
+                flag: c9_exposed_watermark
+          - ref: evidence:c9_evidence_cert
+            steps:
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 鉴定书……鉴定书是技术细节！图鉴描述的是市场感知，不是技术结论！
+      - type: gate
+        text: 鉴定室的关键证物还没集齐，再查一遍。
+        fallback: c9_investigation_appraisal
+        requiresEvidence: [c9_evidence_cert, c9_atlas_watermark, c9_atlas_sales_contract, c9_sales_report, c9_final_court_rules]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 鉴定书说真实，图鉴说可疑。图神先生，你的图鉴和鉴定书，只能有一个是真的。
+      - type: goto
+        scene: c9_investigation_finalcourt
+  - id: c9_investigation_finalcourt
+    title: 第九章·调查段（三）：终审庭
+    background: bg_c9_final_court
+    day: 9
+    location: 回声市·终审法庭
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第九章·调查段（三）】回声市终审法庭。大厅比回声法院第三法庭更大，旁听席能坐五百人，
+          墙上挂着“终审庭·证据编号解释权”的金色标语。审判席上坐着一位白发主审，表情严肃得像石雕。
+          图神站在审判席旁，手里抱着一本《证据图鉴·麦秆篇》，笑得像刚签完大单。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 我是终审庭主审审判。本次终审庭审理“证据图鉴造假与不当诉讼”案，
+          原告：终审庭证据认证办公室（负责人：图神）；被告：麦秆律师。
+          本庭只审理证据编号、来源与真伪，不审理 popularity 相关因素。
+      - type: add_profile
+        profile: shenpan
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，我方提交《证据图鉴·麦秆篇》作为终审证据，证明麦秆律师的证据编号不明、来源可疑。
+          图鉴销量破 10 万，说明公众信任我们的描述。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 图鉴是出版物，不是证据！审判长，终审庭审理规则第 7 条禁止以未经鉴定的图鉴作为证据，
+          第 9 条禁止终审庭认证印章授权给私人出版物。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 本庭已记录双方意见。请双方在终审庭开庭前完成证据交换。被告方，你方需要传唤哪些证人？
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 我方需要查清：图鉴的出版合同与销量分成、终审庭的审理规则与证人预演、
+          以及图鉴销量与“证据编号解释权”之间的关系。先查终审庭的证据交换记录。
+      - type: investigation
+        prompt: 调查终审庭。查清证人名单、粉丝团、预演与剪辑日志。
+        required: [witness_roster, fan_group, rehearsal_room, edit_station]
+        spots:
+          - id: witness_roster
+            name: 证人名单台
+            desc: 台上放着《终审庭证人名单》，9 名证人里 6 人是图鉴粉丝团成员。
+            steps:
+              - type: narration
+                text: >-
+                  《终审庭证人名单》共 9 人，包括包打听、小票、算盘、甄号、金主、阿播、小录、
+                  安静与图神。其中 6 人的职业栏写着“证据图鉴粉丝团成员”，
+                  备注栏统一写着“图鉴销量达标后可获签名版图鉴”。名单落款：图神。
+              - type: dialogue
+                speaker: chenmo
+                text: 9 名证人里 6 人是图鉴粉丝团成员，备注还写着“可获签名版图鉴”。
+                  这不是证人名单，这是图鉴的粉丝见面会名单。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，你的证人都是你的粉丝？那他们作证，是为图鉴打广告，还是为真相作证？
+              - type: add_evidence
+                evidence: c9_witness_list
+          - id: fan_group
+            name: 粉丝团名册柜
+            desc: 柜里锁着《证据图鉴粉丝团名册》，成员按销量排名可获“证据编号解释权”。
+            steps:
+              - type: narration
+                text: >-
+                  《证据图鉴粉丝团名册》：成员按图鉴销量排名，前 20 名可获“证据编号解释权”，
+                  即有权在图鉴后续版本中决定哪些证据编号被“标疑”。名册末尾有图神签字，
+                  以及一句批注：“麦秆篇销量破 10 万，粉丝团升级为‘认证团’。”
+              - type: dialogue
+                speaker: chenmo
+                text: “证据编号解释权”——图神把证据编号的解释权作为粉丝福利，按销量排名分配。
+                  这不是认证，这是把证据编号当成商品卖。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 图神先生，你的粉丝团升级为“认证团”，就因为销量破 10 万？
+                  那认证的不是证据，是销量。
+              - type: add_evidence
+                evidence: c9_fan_group
+          - id: rehearsal_room
+            name: 终审庭预演室
+            desc: 预演室里散着台本、签到表和剪辑日志。
+            steps:
+              - type: narration
+                text: >-
+                  预演室的桌上散着《终审庭证人统一口播台本》、《终审庭证人预演签到（禁止外传）》
+                  与《终审庭证言剪辑日志》。台本上写着 9 名证人按编号排列，关键句完全一致：
+                  “麦秆的证据编号不明”“图鉴销量破 10 万证明公众信任”“我们自愿作证”。
+                  侧栏标注表演提示：“说到销量时微笑 0.8 秒”“被追问就复读‘图鉴有终审认证’”。
+              - type: dialogue
+                speaker: chenmo
+                text: 9 名证人，同一份台本，同一句“证据编号不明”，连“微笑 0.8 秒”都写在侧栏。
+                  这不是独立证言，是同一份 Word 文档的九个朗读者。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，你的证人和复审官的证人用的是同一套台本？连“微笑 0.8 秒”都一样？
+              - type: add_evidence
+                evidence: c9_fan_testimony
+              - type: add_evidence
+                evidence: c9_rehearsal_signin2
+              - type: add_evidence
+                evidence: c9_edit_log2
+          - id: edit_station
+            name: 剪辑工作站
+            desc: 工作站上放着《终审庭预演母带》，母带里图神说漏嘴。
+            steps:
+              - type: narration
+                text: >-
+                  剪辑工作站的屏幕上还开着工程文件“终审证言_终版_已审核.mov”，
+                  创建时间显示为终审庭前一天 14:00。9 名证人的素材均在“终审庭临时摄影棚”两小时内录完。
+                  麦秆按下播放键，音响里传出图神的声音：
+                  “只要销量破 10 万，认证章就是我们的，麦秆的证据编号谁说了算？”
+                  终审庭主审回答：“销量就是公信力，公信力就是编号解释权。”
+              - type: dialogue
+                speaker: chenmo
+                text: 母带时间戳比终审庭开庭早一天，未经剪辑，能听见现场所有人的笑声。
+                  图神先生，你的“独立证言”是昨天下午在摄影棚里录的。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，你和复审官用的是同一套剧本——预录、台本、补贴、剪辑，
+                  连“微笑 0.8 秒”都一样。你们的“证据编号解释权”，就是把真证据描述成可疑的权力。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了保证证言质量！预演是为了让证人更有信心！
+              - type: add_evidence
+                evidence: c9_master_footage2
+              - type: add_evidence
+                evidence: c9_witness_fee2
+      - type: mechanism
+        id: m_c9_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】重建“出版图鉴→销量达标→获得认证章→解释证据编号”的完整流程。
+        rounds:
+          - prompt: 按顺序选出图神与终审庭的资产转移链条。
+            select: 4
+            correct: [r1, r2, r3, r4]
+            targets:
+              - { id: r1, name: 图神与终审庭证据认证办公室签订出版合同, desc: 甲方终审庭，乙方图神 }
+              - { id: r2, name: 图鉴出版并把麦秆证物描述为“可疑”, desc: 原稿“真实”改成终稿“可疑” }
+              - { id: r3, name: 图鉴销量突破 10 万册，图神获得认证章与编号解释权, desc: 销量分成协议与收益报告 }
+              - { id: r4, name: 终审庭试图认可图鉴为证据，麦秆证据编号被“标疑”, desc: 判决书草稿与图鉴内页水印 }
+              - { id: r5, name: 全市市民投票决定图鉴封面颜色, desc: 与合同不符 }
+              - { id: r6, name: 麦秆主动交回证据编号并申请退休, desc: 与事件记录不符 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：出版合同、篡改描述、销量达标、获得认证章、解释编号。
+                  整条链条只缺最后一颗螺丝——让终审庭“认可”图鉴为证据。
+      - type: topics
+        prompt: 要问主审审判或图神什么？
+        character: shenpan
+        exitText: 问完了
+        topics:
+          - id: tp_c9_rules
+            name: 关于终审庭审理规则
+            desc: 终审庭能否以图鉴作为证据？
+            once: true
+            requiresEvidence: c9_final_court_rules
+            steps:
+              - type: dialogue
+                speaker: shenpan
+                text: 终审庭审理规则第 7 条写明：不得在判决中使用未经鉴定的图鉴作为证据。
+                  图鉴是出版物，不是鉴定报告。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 那图神的图鉴，连终审庭自己都不能用。他却在封面上印“终审认证”。
+          - id: tp_c9_cert
+            name: 关于证据真伪鉴定
+            desc: 鉴定书和图鉴描述矛盾，终审庭选哪一个？
+            once: true
+            requiresEvidence: c9_evidence_cert
+            steps:
+              - type: dialogue
+                speaker: shenpan
+                text: 终审庭只认独立司法鉴定中心的鉴定结论。图鉴描述未经鉴定，不构成证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 所以图神的图鉴，连终审庭自己都不能用作证据。他却在封面上印“终审认证”。
+          - id: tp_c9_judge
+            name: 关于主审批注
+            desc: 主审在审理记录上批注了什么？
+            once: true
+            requiresEvidence: c9_judge_note
+            steps:
+              - type: dialogue
+                speaker: shenpan
+                text: 我在审理记录上批注：“图鉴内容未经鉴定，不得作为证据；不得以图鉴销量作为证据真伪依据。”
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 主审先生，你批注的时候，图鉴销量刚破 10 万。你批注得真及时。
+      - type: ask_evidence
+        prompt: 把证物拿给主审看。
+        character: shenpan
+        once: true
+        wrongText: 主审推了推眼镜：这件东西，和终审庭的审理无关。
+        answers:
+          - ref: evidence:c9_evidence_cert
+            steps:
+              - type: dialogue
+                speaker: shenpan
+                text: 鉴定书结论为“真实、编号清晰、来源可溯”。图鉴描述为“可疑、编号不明”，与鉴定结论矛盾。
+              - type: set_flag
+                flag: c9_exposed_cert
+          - ref: evidence:c9_final_verdict_draft
+            steps:
+              - type: dialogue
+                speaker: shenpan
+                emotion: angry
+                text: 这份判决书草稿要求本庭“认可图鉴为证据”，已被本庭批注“不予认可”。图神，你越权了。
+      - type: add_evidence
+        evidence: c9_final_summons
+      - type: gate
+        text: 终审庭的关键证物还没集齐，再查一遍。
+        fallback: c9_investigation_finalcourt
+        requiresEvidence: [c9_witness_list, c9_fan_group, c9_fan_testimony, c9_rehearsal_signin2, c9_edit_log2, c9_master_footage2, c9_witness_fee2, c9_final_summons]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 终审庭看完了。明天开庭，看图神还怎么用图鉴销量解释证据编号。
+      - type: goto
+        scene: c9_trial_day1
+  - id: c9_trial_day1
+    title: 第九章·终审第 1 天：证据图鉴与编号
+    background: bg_c9_final_court
+    day: 9
+    location: 回声市·终审法庭
+    music: court_open
+    turnabout: C-R41
+    steps:
+      - type: narration
+        text: >-
+          【第九章·终审第 1 天】终审法庭。五百个旁听席坐得满满当当，记者席的闪光灯连成一片。
+          图神站在原告席，手里举着《证据图鉴·麦秆篇》，封面“终审认证”四个字在灯光下闪闪发光。
+          麦秆坐在被告席，面前摆着最终发票、旧台账和证据真伪鉴定书。
+          主审审判敲下法槌，声音在大厅里回荡了三圈。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 现在开庭。终审庭审理“证据图鉴造假与不当诉讼”案。原告：终审庭证据认证办公室（负责人：图神）；
+          被告：麦秆律师。案由：被告在七起案件中使用“编号不明、来源可疑”的证据，图鉴销量破 10 万
+          证明公众不信任被告的证据。先由原告陈述。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，各位旁听。麦秆律师在七起案件中使用的证据，编号不明、来源可疑、真伪待定。
+          我出版的《证据图鉴·麦秆篇》把她的证据画成漫画，配文“可疑”，销量破 10 万，
+          说明公众也不信任她的证据。本庭应认可图鉴为终审证据。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 反对！图鉴是出版物，不是证据！终审庭审理规则第 7 条禁止以未经鉴定的图鉴作为证据，
+          第 9 条禁止终审庭认证印章授权给私人出版物。图神先生，你把“终审认证”印在图鉴封面上，
+          是不是先违反了你自己的规则？
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 反对有效。原告，你的证据图鉴未经鉴定，不能作为终审证据。但本庭允许你用图鉴描述作为陈述依据。
+          先传唤第一位证人——图神本人。
+      - type: narration
+        text: >-
+          图神走上证人席，先向主审点头，再向旁听席挥手，像在参加年度行业峰会。
+          他把《证据图鉴·麦秆篇》放在证人席上，封面“终审认证”四个字正对着记者席。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，我以证据图鉴作者身份作证：麦秆律师的证据编号不明、来源可疑、真伪待定。
+          图鉴销量破 10 万，说明公众信任我们的描述。
+      - type: testimony
+        id: c9_t1
+        title: 图神的证言 · 证据图鉴的权威性
+        speaker: tushen
+        health: 5
+        consult: 图神说图鉴权威、编号有疑问、描述是真实记录。图鉴内页、索引表、原稿都能拆。
+        statements:
+          - id: c9_t1_s1
+            speaker: tushen
+            text: 我出版的《证据图鉴·麦秆篇》是权威证据图鉴，所有描述都经终审庭认证，绝对真实。
+            hint: 图鉴封面上的“终审认证”印章，是终审庭授权的吗？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 当然！封面上印着“终审认证”四个字，读者一看就知道这是官方认证。
+              - type: dialogue
+                speaker: chenmo
+                text: 读者看见“认证”就信，可终审庭审理规则第 9 条写明：认证印章不得授权给私人出版物。
+          - id: c9_t1_s2
+            speaker: tushen
+            text: 图鉴把麦秆的证据编号都标为“不明”，是因为她的证据编号确实模糊、来源可疑。
+            hint: 图鉴内页索引表列出的“证据编号”，与法院实际编号对得上吗？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 图鉴编号系统是我们自己设计的，和法院编号不同，这是为了方便读者理解。
+              - type: dialogue
+                speaker: chenmo
+                text: 方便读者理解，就是把“C4-FINAL”改成“C4-FINAL-0”？
+          - id: c9_t1_s3
+            speaker: tushen
+            text: 图鉴描述是真实记录，不是编造。我作为图鉴作者，有责任把证据画成漫画，让公众理解。
+            hint: 图鉴原稿里，麦秆的证物描述是什么？终稿又是怎么改的？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 漫画只是表现形式，内容都是基于事实。
+              - type: dialogue
+                speaker: chenmo
+                text: 表现形式？把“真实”改成“可疑”，也是表现形式？
+        rules:
+          - statement: c9_t1_s1
+            evidence: c9_atlas_watermark
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: “终审认证”印章是图神自行复制的！紫外灯下，图鉴内页显出“终审认证 · ECHO FINAL COURT”荧光水印，
+                  图案与终审庭内部文件骑缝章一致，但终审庭从未授权！
+              - type: narration
+                text: >-
+                  紫外灯照片投影：水印图案与终审庭内部文件骑缝章完全一致，
+                  但终审庭审理规则第 9 条明确禁止认证印章授权给私人出版物。
+              - type: dialogue
+                speaker: chenmo
+                text: 图神先生，你把终审庭的印章复制到图鉴上，却说“经终审庭认证”。这不是认证，这是伪造印章。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了提升图鉴的公信力！读者喜欢“认证”两个字！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴上的“终审认证”印章未经终审庭授权，系图神自行复制。记入笔录。
+            wrongText: 图神说图鉴“经终审庭认证”，用那张显示“终审认证”水印是图神自行复制的鉴定报告击穿。
+            penalty: 1
+          - statement: c9_t1_s2
+            evidence: c9_atlas_index
+            turnabout: C-R41
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 图鉴编号系统？图鉴把“C4-FINAL”改成“C4-FINAL-0”，把“C7-ERROR_REPORT”改成“C7-ERROR-0”！
+                  至少 17 条对应的是空白页或重复页！这不是“方便读者”，这是把证据编号全涂黑！
+              - type: narration
+                text: >-
+                  索引表投影：图鉴内页索引表列出 120 条“证据编号”，格式类似“C4-FINAL-0”“C7-ERROR-0”，
+                  与法院实际编号对照，所有编号都被人为改写，至少 17 条对应空白页或重复页。
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴把真实编号改成“可疑编号”，就像把身份证号后面加个“0”就能让它变成“可疑”。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了突出图鉴的可读性！编号太长，读者记不住！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴内页编号与法院实际编号不符，至少 17 条对应空白页或重复页。记入笔录。
+            wrongText: 图神说编号“不明”，用那份显示图鉴编号与法院实际编号完全对不上的索引表击穿。
+            penalty: 1
+          - statement: c9_t1_s3
+            evidence: c9_atlas_draft
+            reply:
+              - type: narration
+                text: >-
+                  图鉴原稿 PDF 投影：麦秆的发票、台账、母带、配重铁等证物描述为“真实、有效、编号清晰”；
+                  终稿却全部改成“可疑、编号不明、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，原稿写“真实”，终稿写“可疑”。你先写正确答案，再把正确答案涂掉改成错误答案。
+                  这不是图鉴，这是把“真实”两个字涂掉改成“可疑”的涂改液练习。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那是……那是为了提升图鉴的市场竞争力！读者喜欢“可疑”两个字！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴原稿描述麦秆证物为“真实”，终稿改为“可疑”，修改账号为图神。记入笔录。
+            wrongText: 图神说描述是“真实记录”，用那份显示原稿“真实”被改成终稿“可疑”的修改记录击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: tushen
+            emotion: sweat
+            text: 审判长，我承认图鉴描述有调整，但调整是为了可读性，不是为了造假。
+              图鉴销量破 10 万，说明公众认可我们的描述。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 图神先生，销量认可的是漫画，不是证据。公众喜欢漫画，不代表公众不信任证据。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录原告陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          第二位证人是包打听。他穿着一件印着“证据图鉴粉丝团·荣誉会员”的荧光马甲，
+          手里举着一本签名版图鉴，先向主审鞠躬，又向记者席展示封面。
+      - type: dialogue
+        speaker: baodating
+        emotion: smug
+        text: 审判长！我是证据图鉴的忠实读者，也是麦秆律师证据的见证人！
+          图鉴把她的证据画成漫画，配文“可疑”，销量破 10 万，说明公众也不信任她的证据！
+      - type: testimony
+        id: c9_t2
+        title: 包打听的证言 · 图鉴读者的证言
+        speaker: baodating
+        health: 4
+        consult: 包打听说图鉴描述真实、自己是独立读者、没拿过补贴。图鉴水印、粉丝团名册、补贴签收单都能拆。
+        statements:
+          - id: c9_t2_s1
+            speaker: baodating
+            text: 图鉴描述都是真实记录，我作为读者，完全信任图鉴的描述。图鉴销量破 10 万，说明公众也信任。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第几条禁止以销量作为证据真伪依据？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够证明吗？
+              - type: dialogue
+                speaker: chenmo
+                text: 10 万人买漫画，不等于 10 万人不信任证据。销量证明的是漫画好看，不是证据可疑。
+          - id: c9_t2_s2
+            speaker: baodating
+            text: 我是独立读者，不是图鉴粉丝团成员，更没拿过任何补贴。我作证完全出于公心。
+            hint: 粉丝团名册上有没有包打听的名字？他拿了多少补贴？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我只是普通读者，买图鉴、看图鉴、信图鉴，就这么简单。
+              - type: dialogue
+                speaker: chenmo
+                text: 普通读者会签收 1000 元出庭补贴，还被评“台词熟练度 A+”？
+          - id: c9_t2_s3
+            speaker: baodating
+            text: 图鉴销量破 10 万，说明公众信任图鉴的描述，也说明麦秆的证据不被公众信任。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第 3 条与第 7 条怎么说？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够说明问题吗？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——10 万人买图鉴。10 万人买图鉴。
+        rules:
+          - statement: c9_t2_s1
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：不得在判决中使用未经鉴定的图鉴作为证据。
+                  第 9 条：终审庭的认证印章不得授权给任何私人出版物。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神先生，销量是 popularity，不是证据真伪。终审庭规则写得清清楚楚：不得以 popularity 相关因素裁定。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我只看了图鉴，没看规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。记入笔录。
+            wrongText: 图神说销量证明公众信任，用终审庭审理规则第 3 条“不得因 popularity 相关因素裁定”击穿。
+            penalty: 1
+          - statement: c9_t2_s2
+            evidence: c9_witness_fee2
+            reply:
+              - type: narration
+                text: >-
+                  签收单投影：包打听签收 1000 元，备注“按台本完成全部问答另加 300 元”；
+                  同表还有小票、算盘、甄号、金主、阿播、小录、安静与图神，审批人：图神。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 包打听，你的“公心”按 1000 元起付，按台本完成还有绩效。你这公心，比你马甲上的“荣誉会员”还亮。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 那、那是……那是读者见面会的交通补贴！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 读者见面会补贴 1000 元，按台本完成另加 300。本庭第一次听说读者见面会按台词完成度结算。
+            wrongText: 包打听说没拿补贴，用那张有他名字和 1000 元的签收单击穿。
+            penalty: 1
+          - statement: c9_t2_s3
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 包打听，10 万人买图鉴，证明的是图鉴好看，不是证据可疑。终审庭规则写得清清楚楚。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我只是个读者，不懂规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。证人继续。
+            wrongText: 包打听说销量证明公众信任，用终审庭审理规则第 3 条与第 7 条击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 我……我招了。图神说只要我在法庭上说图鉴描述真实，就送我签名版图鉴，
+              还有 1000 块补贴。我、我只是想收藏签名版……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 包打听，你为了签名版图鉴，把“可疑”两个字说得比真话还顺。法庭会记得你留下的签名版。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录证人陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          第三位证人是小票。她抱着发票夹走上证人席，指节发白，目光不敢离开麦秆。
+          她先看了眼图神，又迅速低下头，声音小得像怕被空调听见。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sad
+        text: 我……我叫小票，在回声法院发票窗口工作。关于麦秆律师的证据，我、我确实不知道……
+      - type: testimony
+        id: c9_t3
+        title: 小票的证言 · 不知道的证据
+        speaker: xiaopiao
+        health: 4
+        consult: 小票说不知道证据、没看过图鉴、没拿补贴。图鉴内页、粉丝团名册、补贴签收单都能拆。
+        statements:
+          - id: c9_t3_s1
+            speaker: xiaopiao
+            text: 我从没见过麦秆律师的证据编号，图鉴上写的“编号不明”，和我看到的一样。
+            hint: 小票在发票窗口工作，真的没见过 C4-FINAL 等编号吗？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 我、我只负责窗口收款，编号都是后台的……
+              - type: dialogue
+                speaker: chenmo
+                text: 你签字的交接条上，C4-FINAL 台账那一栏写的是“已核，收妥，票号一致”。你核的票号，就是编号。
+          - id: c9_t3_s2
+            speaker: xiaopiao
+            text: 我没看过图鉴，也不认识图神。我今天作证，只是因为被传唤，不是因为拿过任何东西。
+            hint: 粉丝团名册上有没有小票的名字？她拿了多少补贴？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 我、我每天在窗口忙，哪有时间看图鉴……
+              - type: dialogue
+                speaker: chenmo
+                text: 忙到前一天下午在终审庭预演室签到？
+          - id: c9_t3_s3
+            speaker: xiaopiao
+            text: 图鉴销量破 10 万，说明公众信任图鉴，也说明麦秆的证据不被信任。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第 3 条与第 7 条怎么说？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够说明问题吗？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——10 万人买图鉴。10 万人买图鉴。
+        rules:
+          - statement: c9_t3_s1
+            evidence: c9_atlas_original
+            reply:
+              - type: narration
+                text: >-
+                  图鉴原稿第 47 页描述 C4-FINAL 发票为“编号清晰、来源可溯、真实有效”；
+                  终稿第 47 页却改为“编号不明、来源可疑、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: chenmo
+                text: 小票，你核过的票号，图鉴原稿里写“编号清晰”。终稿改成“编号不明”，不是因为编号真不明，是因为图神改了描述。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 我、我以为编号真的不明……
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 小票，你核过的编号，比图神画的漫画更真实。别让图鉴替你重新定义你自己的账本。
+            wrongText: 小票说没见过编号，用那份显示原稿“编号清晰”被改成终稿“编号不明”的修改记录击穿。
+            penalty: 1
+          - statement: c9_t3_s2
+            evidence: c9_rehearsal_signin2
+            reply:
+              - type: narration
+                text: >-
+                  预演签到表投影：“终审庭证人预演签到（禁止外传）”，签到时间为终审庭前一天下午，
+                  名单包括包打听、小票、算盘、甄号、金主、阿播、小录、安静与图神。
+                  每人签名旁有一栏“台词熟练度”，小票填“A”，备注“表情自然，说到编号时皱眉”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 小票，你前一天下午在预演室签到，台词熟练度 A，备注“说到编号时皱眉”。
+                  你这“没看过图鉴”的演技，比你的窗口服务还熟练。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 我、我是被通知去开会的！不是预演！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭记录：证人前一天下午在预演室签到，台词熟练度 A。记入笔录。
+            wrongText: 小票说不认识图神、没预演，用那份有她签名和“台词熟练度 A”的预演签到表击穿。
+            penalty: 1
+          - statement: c9_t3_s3
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小票，10 万人买图鉴，证明的是图鉴好看，不是证据可疑。终审庭规则写得清清楚楚。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 我、我只是个窗口员工，不懂规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。证人继续。
+            wrongText: 小票说销量证明公众信任，用终审庭审理规则第 3 条与第 7 条击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaopiao
+            emotion: sad
+            text: 我……我招了。图神说只要我在法庭上说“编号不明”，就送我签名版图鉴，
+              还有 1000 块补贴。我、我只是想收藏签名版……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 小票，你为了签名版图鉴，把“编号不明”说得比真话还顺。法庭会记得你留下的签名版。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录证人陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          第四位证人是算盘。他把一只老式计算器放在证人席上，先按了三下归零，
+          才抬头看向主审，表情像刚做完一笔稳赚不赔的买卖。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，我是受图神委托的财务核验人算盘。经过我专业核算，图鉴销量破 10 万，
+          说明公众信任图鉴的描述，麦秆律师的证据编号确实不明。
+      - type: testimony
+        id: c9_t4
+        title: 算盘的证言 · 销量与编号
+        speaker: suanpan
+        health: 4
+        consult: 算盘说图鉴销量证明编号不明、托管会与图鉴无关、麦秆没有有效凭证。销量分成协议、出版合同、最终发票都能拆。
+        statements:
+          - id: c9_t4_s1
+            speaker: suanpan
+            text: 图鉴销量破 10 万，说明公众信任图鉴的描述，也说明麦秆的证据编号不明。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第 3 条怎么说？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够说明问题吗？
+              - type: dialogue
+                speaker: chenmo
+                text: 10 万人买漫画，不等于 10 万人不信任证据。销量证明的是漫画好看，不是证据可疑。
+          - id: c9_t4_s2
+            speaker: suanpan
+            text: 图鉴出版与终审庭无关，托管会与图鉴没有任何关系。图神只是独立作者。
+            hint: 图鉴出版合同的甲方是谁？销量分成协议的双方是谁？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 图鉴是图神个人出版，和终审庭没有任何关系。
+              - type: dialogue
+                speaker: chenmo
+                text: 合同甲方栏写着“回声市终审庭证据认证办公室”，乙方是图神。这还叫“无关”？
+          - id: c9_t4_s3
+            speaker: suanpan
+            text: 就算合同有瑕疵，麦秆也拿不出一张能证明证据编号有效的凭证。她的证据编号根本不存在。
+            hint: 麦秆手里的最终发票编号是什么？和台账、鉴定书对得上吗？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: smug
+                text: 发票？我核过账，法院账上根本没有这张票的编号。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: angry
+                text: 你核的是被你们改过的电子账！纸质台账和发票原件都在！
+        rules:
+          - statement: c9_t4_s1
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 算盘，销量是 popularity，不是证据真伪。终审庭规则写得清清楚楚。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 我、我只负责算账，不懂规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。证人继续。
+            wrongText: 算盘说销量证明编号不明，用终审庭审理规则第 3 条与第 7 条击穿。
+            penalty: 1
+          - statement: c9_t4_s2
+            evidence: c9_atlas_contract
+            reply:
+              - type: narration
+                text: >-
+                  《证据图鉴出版与推广合同》投影：甲方“回声市终审庭证据认证办公室”，乙方图神；
+                  约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+                  可在图鉴上印“终审认证”印章，并享有全市证据编号解释权。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 算盘，图鉴不是独立出版物，是终审庭证据认证办公室的“授权出版物”。
+                  甲方是终审庭，乙方是图神，双方 split 收益。
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 我、我只负责核对销量数据……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴出版合同甲方为终审庭证据认证办公室。记入笔录。
+            wrongText: 算盘说图鉴与终审庭无关，用那份甲方写着“终审庭证据认证办公室”的出版合同击穿。
+            penalty: 1
+          - statement: c9_t4_s3
+            evidence: c4_final_receipt
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起最终发票原件：编号 C4-FINAL，金额 1 元，日期开庭当日，收款人严丝，
+                  备注“不退不换”，防伪纹理与骑缝章完整。纸质台账第 44 页与扫描底层均与之吻合。
+                  证据真伪鉴定书结论：真实、编号清晰、来源可溯。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 发票编号 C4-FINAL，台账第 44 页，鉴定书结论“真实”。算盘，你说编号不存在，只能说明你核的是别人改过的账。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 我、我只看过图鉴的描述……没看过原件……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：最终发票编号 C4-FINAL，与台账、鉴定书一致。证人继续。
+            wrongText: 最终发票编号一直真实存在；用那张写着 C4-FINAL、编号清晰的最终发票原件击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 我、我承认，图神给了我 2 万元“核验咨询费”，让我在图鉴销量报告上签字。
+              我以为只是做账，没想到他们把整个证据编号系统都算进去了……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 2 万元买一个精算师签字，10 万册销量买一个“证据编号解释权”。
+              算盘，你这辈子算过最亏的一笔，就是替他们算这笔账。
+      - type: narration
+        text: >-
+          第五位证人是甄号。他穿着一件印着“证据图鉴粉丝团·荣誉会员”的背心，
+          手里举着 U 盘，先向主审鞠躬，又向记者席展示封面，动作熟练得像在领奖。
+      - type: dialogue
+        speaker: zhenhao
+        emotion: smug
+        text: 审判长，我是图鉴粉丝团的核验员甄号。我以公证员身份作证：
+          图鉴描述真实，麦秆的证据编号确实不明，图鉴销量破 10 万证明公众信任。
+      - type: testimony
+        id: c9_t5
+        title: 甄号的证言 · 公证员的证言
+        speaker: zhenhao
+        health: 4
+        consult: 甄号说图鉴描述真实、自己没拿补贴、编号不明。图鉴内页、原稿、补贴签收单都能拆。
+        statements:
+          - id: c9_t5_s1
+            speaker: zhenhao
+            text: 图鉴描述都是真实记录，我以公证员身份担保，麦秆的证据编号确实不明。
+            hint: 图鉴原稿里，麦秆的证物描述是什么？终稿又是怎么改的？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 我核验过图鉴描述，和原始证据一致。
+              - type: dialogue
+                speaker: chenmo
+                text: 你核验的图鉴描述，和原始证据一致？原稿写“真实”，终稿写“可疑”，这也叫“一致”？
+          - id: c9_t5_s2
+            speaker: zhenhao
+            text: 我以公证员名誉担保，这场终审与我没有任何利益关系，我只是来帮忙做技术核验。
+            hint: 甄号有没有参加终审庭预演？有没有签收“出庭补贴”？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: smile
+                text: 帮忙嘛，出于公心。我连劳务费都没收，只收了交通补贴。
+              - type: dialogue
+                speaker: chenmo
+                text: 公心 1000 元，按台本完成另加 300。甄号，你的公心真具体。
+          - id: c9_t5_s3
+            speaker: zhenhao
+            text: 图鉴销量破 10 万，说明公众信任图鉴，也说明麦秆的证据不被公众信任。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第 3 条与第 7 条怎么说？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够说明问题吗？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——10 万人买图鉴。10 万人买图鉴。
+        rules:
+          - statement: c9_t5_s1
+            evidence: c9_atlas_original
+            reply:
+              - type: narration
+                text: >-
+                  图鉴原稿与终稿对比投影：原稿第 47 页描述 C4-FINAL 发票为“编号清晰、来源可溯、真实有效”；
+                  终稿第 47 页却改为“编号不明、来源可疑、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 甄号，你核验的图鉴描述，和原始证据完全相反。原稿写“真实”，终稿写“可疑”，你担保哪一个？
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 我、我只核验了终稿……没看过原稿……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴原稿描述为“真实”，终稿改为“可疑”，修改账号为图神。记入笔录。
+            wrongText: 甄号说图鉴描述“真实”，用那份显示原稿“真实”被改成终稿“可疑”的修改记录击穿。
+            penalty: 1
+          - statement: c9_t5_s2
+            evidence: c9_witness_fee2
+            reply:
+              - type: narration
+                text: >-
+                  签收单投影：甄号签收 1000 元，备注“按台本完成全部问答另加 300 元”；
+                  同表还有包打听、小票、算盘、金主、阿播、小录、安静与图神，审批人：图神。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 甄号，你的“公心”按 1000 元起付，按台本完成还有绩效。难怪你的证词说得比台本还顺。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 那、那是交通补贴！我住得远！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭记录：证人签收 1000 元，备注“按台本完成另加 300”。记入笔录。
+            wrongText: 甄号说没有利益关系，用那张有他名字和 1000 元的签收单击穿。
+            penalty: 1
+          - statement: c9_t5_s3
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 甄号，10 万人买图鉴，证明的是图鉴好看，不是证据可疑。终审庭规则写得清清楚楚。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 我、我只是个公证员，不懂规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。证人继续。
+            wrongText: 甄号说销量证明公众信任，用终审庭审理规则第 3 条与第 7 条击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: zhenhao
+            emotion: sweat
+            text: 我……我招了。图神说只要我在法庭上说图鉴描述真实，就帮我恢复公证员资格，
+              还有 1000 块补贴。我、我只是想回去工作……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 甄号，想回去工作不是错。错的是有人拿你的资格当绳子，牵着你念别人的台词。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录证人陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          第六位证人是金主。他没有坐证人席，而是先绕着法庭走了一圈，朝记者席挥手，
+          像在参加年度行业峰会。直到主审第二次敲法槌，他才意犹未尽地站定。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: smile
+        text: 审判长，我是图鉴粉丝团的行业代表金主。我今天来，是为了维护图鉴的公信力，
+          证明图鉴描述真实、销量破 10 万、麦秆的证据编号确实不明。
+      - type: testimony
+        id: c9_t6
+        title: 金主的证言 · 图鉴的公信力
+        speaker: jinzhu
+        health: 4
+        consult: 金主说证人没拿补贴、协议来源干净、自己没参加彩排。签收单、出版合同、彩排签到表都在。
+        statements:
+          - id: c9_t6_s1
+            speaker: jinzhu
+            text: 图鉴粉丝团的十二名证人全是自愿作证，没有任何人拿过一分钱补贴，更不存在什么统一台本。
+            hint: 证人补贴签收单上，每名证人拿了多少？审批人是谁？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 做证人是公民义务，谈钱多俗。我们协会从不拿钱衡量证词。
+          - id: c9_t6_s2
+            speaker: jinzhu
+            text: 那份图鉴出版合同是法院内部线人亲手交给我的，来源绝对干净，跟终审庭没有任何关系。
+            hint: 合同甲方是谁？纸边印着什么英文水印？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 线人是谁我不能说，保护消息来源是行业底线。
+              - type: dialogue
+                speaker: chenmo
+                text: 线人不能说的，合同甲方可以说。
+          - id: c9_t6_s3
+            speaker: jinzhu
+            text: 我以行业代表身份监督终审，从未参加什么彩排，也不认识图神。
+            hint: 终审庭证人预演签到表上，有没有金主的签名和“台词熟练度”？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: smile
+                text: 我每天要参加十几个会，哪记得什么彩排。
+              - type: dialogue
+                speaker: chenmo
+                text: 那这份写着“终审庭证人预演签到（禁止外传）”的表，你应该记得。
+        rules:
+          - statement: c9_t6_s1
+            evidence: c9_witness_fee2
+            reply:
+              - type: narration
+                text: >-
+                  签收单投影：包打听、小票、算盘、甄号、金主、阿播、小录、安静与图神均签收 1000 元，
+                  备注“按台本完成全部问答另加 300 元；如被追问失控，扣发补贴”，审批人：图神。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 金总，你刚才说“我们协会从不拿钱衡量证词”。可签收单上你自己的名字，签得比谁都端正。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: shock
+                text: 我、我那是监督费！监督你们证人有没有乱说话！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 监督费 1000 元，按台本完成另加 300。金总，你的监督工作很具体。记入笔录。
+            wrongText: 证人们不是没拿钱；找那张人人 1000 元、图神审批的签收单。
+            penalty: 1
+          - statement: c9_t6_s2
+            evidence: c9_atlas_contract
+            reply:
+              - type: narration
+                text: >-
+                  合同投影：甲方“回声市终审庭证据认证办公室”，乙方图神；
+                  约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+                  可在图鉴上印“终审认证”印章，并享有全市证据编号解释权。
+              - type: dialogue
+                speaker: chenmo
+                text: 法院旧库的线人，上哪儿去找印着“终审庭证据认证办公室”的合同？这来源不是法院，是终审庭。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 我、我只是负责转交！合同内容我不清楚！
+              - type: dialogue
+                speaker: maigan
+                text: 不清楚内容就拿来当新证据？金总，你的“行业标准”是闭着眼睛签字的标准吗？
+            wrongText: 合同甲方是终审庭证据认证办公室，不是法院线人。用出版合同击穿“来源干净”。
+            penalty: 1
+          - statement: c9_t6_s3
+            evidence: c9_rehearsal_signin2
+            reply:
+              - type: narration
+                text: >-
+                  彩排签到表投影：金主于终审庭前一天下午签到，台词熟练度“A”，
+                  备注“表情自然，说到销量时微笑”。同表还有包打听、小票、算盘、甄号、阿播、小录、安静与图神。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 金总，你的台词熟练度 A，备注还夸你表情自然。这演技，不拿奖可惜了。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 那、那是行业交流会签到！我们交流的是行业标准！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 行业交流会的签到表，为什么要写“台词熟练度”？本庭记下了。
+            wrongText: 金主参加过预演；用那份有他签名和“台词熟练度”的彩排签到表击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jinzhu
+            emotion: sweat
+            text: 好、好！我说！是图神让我提交图鉴的！他说只要麦秆的证据被“标疑”，
+              图鉴销量就能破 10 万，给我留 10% 干股……我也是被预算数字冲昏了头！
+          - type: dialogue
+            speaker: maigan
+            emotion: angry
+            text: 10% 干股，1000 元补贴，2 万元咨询费。整场终审每个人都在算账，
+              只有证据编号和鉴定书不在你们的报表里。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录证人陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          最后一位证人是阿播。他穿着一件印着“证据图鉴粉丝团·荣誉会员”的背心，
+          手里举着话筒形状的笔，先对镜头挥手，才想起这里是证人席。
+      - type: dialogue
+        speaker: abo
+        emotion: smug
+        text: 各位观众，我是阿播。作为九名独立证人之一，我今天要证明：我们互不串供、没有台本、
+          没有补贴，所有证言都是现场发自肺腑的真实感受。图鉴销量破 10 万，说明公众信任图鉴。
+      - type: testimony
+        id: c9_t7
+        title: 阿播的证言 · 九个独立证人
+        speaker: abo
+        health: 4
+        consult: 阿播说没预演、没台本、没预录。彩排签到、统一台本、剪辑日志三样一起打。
+        statements:
+          - id: c9_t7_s1
+            speaker: abo
+            text: 我根本不认识图神，只是今天早上被临时叫来作证的路人。
+            hint: 彩排签到表上有没有阿播？他的台词熟练度是多少？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我路过终审庭门口，他们看我长得上镜，就请我进来讲两句。
+              - type: dialogue
+                speaker: chenmo
+                text: 长得上镜的人，前一天下午还在终审庭预演室签到？
+          - id: c9_t7_s2
+            speaker: abo
+            text: 我们九名证人互不串供，所有证言都是独立自愿说出的，没有台本、没有预演、也没有补贴。
+            hint: 九名证人的“统一口播台本”写了什么？连表情和复读词都标了时间吗？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: smile
+                text: 九个人说得一样，说明我们观察都很客观嘛！这叫共识！
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——这叫共识。这叫共识。
+          - id: c9_t7_s3
+            speaker: abo
+            text: 这些证词都是我今天现场想出来的，绝不可能提前录好。
+            hint: 终审庭证言剪辑日志显示素材是什么时候录的？在哪里录的？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我阿播从来都是直播，不搞录播！现场感，懂吗？
+              - type: dialogue
+                speaker: chenmo
+                text: 直播的工程文件，一般不会在前一天就导出“终版已审核”吧？
+        rules:
+          - statement: c9_t7_s1
+            evidence: c9_rehearsal_signin2
+            reply:
+              - type: narration
+                text: >-
+                  彩排签到表投影：阿播于终审庭前一天下午签到，台词熟练度“A-”，
+                  备注“挥手别挡镜头，被追问时复读‘图鉴有终审认证’”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 阿播，你早上路过终审庭，路过到前一天下午的签到表上去了？你这路绕得挺远啊。
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 我、我那是提前来踩点！媒体人的职业习惯！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 踩点踩到预演签到表上，还评了台词熟练度。本庭记下。
+            wrongText: 阿播不是临时路人；用那份有他签名的预演签到表击穿。
+            penalty: 1
+          - statement: c9_t7_s2
+            evidence: c9_fan_testimony
+            turnabout: C-R44
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 共识？这份《终审庭证人统一口播台本》写着九个人共用的台词，连“说到销量时微笑 0.8 秒”“被追问就复读图鉴有终审认证”都标了表演提示！
+              - type: narration
+                text: >-
+                  大屏投出台本内页：九名证人按编号排列，关键句完全一致：
+                  “麦秆的证据编号不明”“图鉴销量破 10 万证明公众信任”“我们自愿作证”。
+                  侧栏标注：“说到销量时微笑 0.8 秒”“被追问失控就复读‘图鉴有终审认证’”；封底印着“会后回收”。
+              - type: dialogue
+                speaker: chenmo
+                text: 还有补贴签收单，每人 1000 元，按台本完成另加 300。你们不是独立证人，是同一份台本的九个朗读员。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 台、台本怎么会在你们手里？！那不是会后要统一回收的吗！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：九名证人共用台本、统一口径并领取补贴，所谓“独立证言”不成立。继续。
+            wrongText: 证词不是独立说出的；用那份连“微笑 0.8 秒”都写好的统一台本击穿。
+            penalty: 1
+          - statement: c9_t7_s3
+            evidence: c9_edit_log2
+            reply:
+              - type: narration
+                text: >-
+                  剪辑日志投影：工程文件创建于终审庭前一天 14:00，内含九名证人的预录素材，
+                  每段之间以 0.8 秒黑场衔接；导出文件名“终审证言_终版_已审核.mov”。
+                  所有素材均在“终审庭临时摄影棚”两小时内录完。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 阿播，你的“现场”是昨天下午两点，地点在终审庭隔壁的临时摄影棚。现场感确实挺足，就是早了一天。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 不、不可能！我明明让他们把工程文件删了！
+              - type: dialogue
+                speaker: chenmo
+                text: 你删的是桌面快捷方式。原始文件在回收站里躺得挺安稳。
+            wrongText: 证词不是今天现场说的；用那份显示“前一天 14:00 创建”的剪辑日志击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: abo
+            emotion: sweat
+            text: 我、我招了！台词是图神给的，每人 1000，按台本念完再加 300。
+              他们还说被追问就复读“图鉴有终审认证”，可、可我一紧张就全忘了……
+          - type: dialogue
+            speaker: ahui
+            emotion: normal
+            text: ——图鉴有终审认证。图鉴有终审认证。
+          - type: dialogue
+            speaker: maigan
+            emotion: smile
+            text: 阿回，这你不用学。他记得比谁都清楚。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 今天庭审到此结束。图鉴销量不能作为证据真伪的依据，九名证人证言亦不具独立性。
+              明天继续审理图鉴出版合同、销量分成与终审庭审理规则。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            fx: gavel
+            text: 休庭！
+      - type: narration
+        text: >-
+          法槌落下，记者席的闪光灯连成一片。图神合上文件夹，起身时动作仍然很稳，
+          只把一支钢笔留在了桌上。陈默走过去看了一眼：笔帽上刻着“TS-01”。
+          “明天，”麦秆把最终发票、旧台账和证据真伪鉴定书在桌上排成一列，
+          “我们审的不是我的证据编号，是他的图鉴。”
+      - type: goto
+        scene: c9_trial_day2
+  - id: c9_trial_day2
+    title: 第九章·终审第 2 天：图鉴与编号
+    background: bg_c9_final_court
+    day: 10
+    location: 回声市·终审法庭
+    music: trial_tension
+    turnabout: C-R45
+    steps:
+      - type: narration
+        text: >-
+          【第九章·终审第 2 天】终审法庭。今天旁听席坐得满满当当：法院发票窗口的排班表被小票带来了，
+          钟楼的小铃抱着旧闹钟坐在最后一排，连老印刷厂退休的工人们也来了，胸口别着“真纸假纸分得清”的纸徽章。
+          图神站在原告席，手里举着《证据图鉴·麦秆篇》，笑得像刚签完大单。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 继续终审。昨天已经确认，图鉴销量不能作为证据真伪的依据，九名证人亦非独立作证。
+          今天审理两个问题：第一，图鉴出版合同与销量分成；第二，终审庭审理规则与图鉴的关系。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，个别证据瑕疵不影响图鉴的实体目的。今天本办公室将用完整的合同记录和销量数据，
+          证明图鉴的公信力。先传唤图神本人。
+      - type: narration
+        text: >-
+          图神走上证人席，先向主审点头，再向旁听席微微欠身。他把那本《证据图鉴·麦秆篇》
+          放在台面上，封面“终审认证”四个字已经磨得发白，像一块被翻了很多次的招牌。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，我叫图神，受终审庭证据认证办公室委托，担任图鉴作者与办公室主任。
+          我做图鉴工作十几年，只认销量，不认编号。
+      - type: testimony
+        id: c9_t8
+        title: 图神的证言 · 只认销量的图鉴作者
+        speaker: tushen
+        health: 5
+        consult: 图神说与终审庭无关、合同是正常合作、水印是内部标识、销量达标后图神获得认证章、图鉴描述真实。
+        statements:
+          - id: c9_t8_s1
+            speaker: tushen
+            text: 我只是图鉴作者，与终审庭证据认证办公室没有任何关系，更不可能是它的负责人。
+            hint: 图鉴出版合同的甲方是谁？销量分成协议的双方是谁？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 图鉴是我个人出版，和终审庭没有任何关系。
+              - type: dialogue
+                speaker: chenmo
+                text: 合同甲方栏写着“回声市终审庭证据认证办公室”，乙方是图神。这还叫“无关”？
+          - id: c9_t8_s2
+            speaker: tushen
+            text: 图鉴出版合同是正常合作关系，销量分成是市场行为，和证据编号没有任何关系。
+            hint: 销量分成协议约定什么？销量达标后图神获得什么？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 合同就是合同，销量就是销量。和证据编号有什么关系？
+              - type: dialogue
+                speaker: chenmo
+                text: 合同里写着“享有全市证据编号解释权”。这还不叫关系？
+          - id: c9_t8_s3
+            speaker: tushen
+            text: 图鉴内页的“终审认证”水印只是内部标识，不是终审庭的授权印章。
+            hint: 水印图案与终审庭内部文件骑缝章是否一致？终审庭审理规则第 9 条怎么说？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 内部标识嘛，印着好看，读者喜欢。
+              - type: dialogue
+                speaker: chenmo
+                text: 内部标识，图案和终审庭骑缝章完全一致？这也太“内部”了吧。
+          - id: c9_t8_s4
+            speaker: tushen
+            text: 图鉴销量破 10 万，说明公众信任图鉴的描述，也说明麦秆的证据不被公众信任。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第 3 条与第 7 条怎么说？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够说明问题吗？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——10 万人买图鉴。10 万人买图鉴。
+          - id: c9_t8_s5
+            speaker: tushen
+            text: 图鉴描述都是真实记录，不是编造。我作为图鉴作者，有责任把证据画成漫画，让公众理解。
+            hint: 图鉴原稿里，麦秆的证物描述是什么？终稿又是怎么改的？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 漫画只是表现形式，内容都是基于事实。
+              - type: dialogue
+                speaker: chenmo
+                text: 表现形式？把“真实”改成“可疑”，也是表现形式？
+        rules:
+          - statement: c9_t8_s1
+            evidence: c9_atlas_contract
+            turnabout: C-R43
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 《证据图鉴出版与推广合同》写得清清楚楚：甲方“回声市终审庭证据认证办公室”，乙方图神！
+                  约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+                  可在图鉴上印“终审认证”印章，并享有全市证据编号解释权！
+              - type: narration
+                text: >-
+                  合同投影：甲方“回声市终审庭证据认证办公室”，乙方图神；
+                  合同落款日期在图鉴送审前一周。销量分成协议显示双方按 60/40 分成收益。
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴不是独立出版物，是终审庭证据认证办公室的“授权出版物”。
+                  甲方是终审庭，乙方是图神，双方 split 收益。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那只是法人登记挂名！实际经营我没有参与！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴出版合同甲方为终审庭证据认证办公室，图神为乙方。利益冲突重大，记入笔录。
+            wrongText: 图神说与终审庭无关；用那份甲方写着“终审庭证据认证办公室”的出版合同击穿。
+            penalty: 1
+          - statement: c9_t8_s2
+            evidence: c9_atlas_sales_contract
+            reply:
+              - type: narration
+                text: >-
+                  销量分成协议投影：甲方图神，乙方终审庭证据认证办公室；
+                  约定图鉴销量达到 10 万册后，双方按 60/40 分成收益。
+                  报告末尾附有分成账户编号，开户行与终审庭财务室相同。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，销量分成不是市场行为，是利益绑定。你和终审庭 split 280 万元，
+                  却在图鉴上印“终审认证”。这不是认证，这是合伙做生意。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了提升图鉴的市场竞争力！读者喜欢“认证”两个字！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量分成协议显示图神与终审庭利益绑定。记入笔录。
+            wrongText: 图神说合同与证据编号无关；用那份写着“销量达标后图神获得证据编号解释权”的分成协议击穿。
+            penalty: 1
+          - statement: c9_t8_s3
+            evidence: c9_atlas_watermark
+            reply:
+              - type: narration
+                text: >-
+                  紫外灯照片投影：图鉴内页显出“终审认证 · ECHO FINAL COURT”荧光水印，
+                  图案与终审庭内部文件骑缝章完全一致；终审庭审理规则第 9 条明确：
+                  “终审庭的认证印章不得授权给任何私人出版物。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，水印不是内部标识，是伪造印章。你把终审庭的印章复制到图鉴上，
+                  却说“内部标识”。这不是标识，这是犯罪。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那是……那是为了提升图鉴的公信力！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴内页水印系图神自行复制终审庭印章，未经授权。记入笔录。
+            wrongText: 图神说水印是“内部标识”，用那份显示水印与终审庭骑缝章一致、未经授权的鉴定报告击穿。
+            penalty: 1
+          - statement: c9_t8_s4
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 图神，销量是 popularity，不是证据真伪。终审庭规则写得清清楚楚。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 我、我只负责销量，不懂规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。证人继续。
+            wrongText: 图神说销量证明公众信任，用终审庭审理规则第 3 条与第 7 条击穿。
+            penalty: 1
+          - statement: c9_t8_s5
+            evidence: c9_atlas_original
+            reply:
+              - type: narration
+                text: >-
+                  图鉴原稿与终稿对比投影：原稿第 47 页描述 C4-FINAL 发票为“编号清晰、来源可溯、真实有效”；
+                  终稿第 47 页却改为“编号不明、来源可疑、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，原稿写“真实”，终稿写“可疑”。你先写正确答案，再把正确答案涂掉改成错误答案。
+                  这不是图鉴，这是把“真实”两个字涂掉改成“可疑”的涂改液练习。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那是……那是为了提升图鉴的市场竞争力！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴原稿描述为“真实”，终稿改为“可疑”，修改账号为图神。记入笔录。
+            wrongText: 图神说描述是“真实记录”，用那份显示原稿“真实”被改成终稿“可疑”的修改记录击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: tushen
+            emotion: sweat
+            text: 审判长，我承认图鉴描述有调整，但调整是为了可读性，不是为了造假。
+              图鉴销量破 10 万，说明公众认可我们的描述。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 图神，销量认可的是漫画，不是证据。公众喜欢漫画，不代表公众不信任证据。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录原告陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          麦秆起身，没有立刻说话，而是把最终发票、旧台账、证据真伪鉴定书和《证据编号对照表》
+          一一指给法庭看，又指向图鉴内页那行“终审认证”水印。
+          “审判长，被告方请求传唤本次终审庭原告——图神，就图鉴出版合同与销量分成作出说明。”
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许。图神，请就图鉴出版合同与销量分成作出说明。
+          你同时是本次终审的原告，本庭提醒你：如实回答，否则将承担伪证责任。
+      - type: narration
+        text: >-
+          图神走到证人席，先向主审点头，再向旁听席微微欠身。他把那本《证据图鉴·麦秆篇》
+          放在台面上，封面“终审认证”四个字已经磨得发白。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，我愿意配合。我叫图神，受终审庭证据认证办公室委托，担任图鉴作者与办公室主任。
+          我做图鉴工作十几年，只认销量，不认编号。
+      - type: testimony
+        id: c9_t9
+        title: 图神的证言 · 只认销量的图鉴作者
+        speaker: tushen
+        health: 5
+        consult: 图神说与终审庭无关、合同是正常合作、水印是内部标识、销量达标后图神获得认证章、图鉴描述真实。
+        statements:
+          - id: c9_t9_s1
+            speaker: tushen
+            text: 我只是图鉴作者，与终审庭证据认证办公室没有任何关系，更不可能是它的负责人。
+            hint: 图鉴出版合同的甲方是谁？销量分成协议的双方是谁？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 图鉴是我个人出版，和终审庭没有任何关系。
+              - type: dialogue
+                speaker: chenmo
+                text: 合同甲方栏写着“回声市终审庭证据认证办公室”，乙方是图神。这还叫“无关”？
+          - id: c9_t9_s2
+            speaker: tushen
+            text: 图鉴出版合同是正常合作关系，销量分成是市场行为，和证据编号没有任何关系。
+            hint: 销量分成协议约定什么？销量达标后图神获得什么？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 合同就是合同，销量就是销量。和证据编号有什么关系？
+              - type: dialogue
+                speaker: chenmo
+                text: 合同里写着“享有全市证据编号解释权”。这还不叫关系？
+          - id: c9_t9_s3
+            speaker: tushen
+            text: 图鉴内页的“终审认证”水印只是内部标识，不是终审庭的授权印章。
+            hint: 水印图案与终审庭内部文件骑缝章是否一致？终审庭审理规则第 9 条怎么说？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 内部标识嘛，印着好看，读者喜欢。
+              - type: dialogue
+                speaker: chenmo
+                text: 内部标识，图案和终审庭骑缝章完全一致？这也太“内部”了吧。
+          - id: c9_t9_s4
+            speaker: tushen
+            text: 图鉴销量破 10 万，说明公众信任图鉴的描述，也说明麦秆的证据不被公众信任。
+            hint: 图鉴销量能证明证据真伪吗？终审庭审理规则第 3 条与第 7 条怎么说？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 10 万人买图鉴，10 万人信任图鉴，这还不够说明问题吗？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——10 万人买图鉴。10 万人买图鉴。
+          - id: c9_t9_s5
+            speaker: tushen
+            text: 图鉴描述都是真实记录，不是编造。我作为图鉴作者，有责任把证据画成漫画，让公众理解。
+            hint: 图鉴原稿里，麦秆的证物描述是什么？终稿又是怎么改的？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 漫画只是表现形式，内容都是基于事实。
+              - type: dialogue
+                speaker: chenmo
+                text: 表现形式？把“真实”改成“可疑”，也是表现形式？
+        rules:
+          - statement: c9_t9_s1
+            evidence: c9_atlas_contract
+            turnabout: C-R43
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 《证据图鉴出版与推广合同》写得清清楚楚：甲方“回声市终审庭证据认证办公室”，乙方图神！
+                  约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+                  可在图鉴上印“终审认证”印章，并享有全市证据编号解释权！
+              - type: narration
+                text: >-
+                  合同投影：甲方“回声市终审庭证据认证办公室”，乙方图神；
+                  合同落款日期在图鉴送审前一周。销量分成协议显示双方按 60/40 分成收益。
+              - type: dialogue
+                speaker: chenmo
+                text: 图鉴不是独立出版物，是终审庭证据认证办公室的“授权出版物”。
+                  甲方是终审庭，乙方是图神，双方 split 收益。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那只是法人登记挂名！实际经营我没有参与！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴出版合同甲方为终审庭证据认证办公室，图神为乙方。利益冲突重大，记入笔录。
+            wrongText: 图神说与终审庭无关；用那份甲方写着“终审庭证据认证办公室”的出版合同击穿。
+            penalty: 1
+          - statement: c9_t9_s2
+            evidence: c9_atlas_sales_contract
+            reply:
+              - type: narration
+                text: >-
+                  销量分成协议投影：甲方图神，乙方终审庭证据认证办公室；
+                  约定图鉴销量达到 10 万册后，双方按 60/40 分成收益。
+                  报告末尾附有分成账户编号，开户行与终审庭财务室相同。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，销量分成不是市场行为，是利益绑定。你和终审庭 split 280 万元，
+                  却在图鉴上印“终审认证”。这不是认证，这是合伙做生意。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 那、那是……那是为了提升图鉴的市场竞争力！读者喜欢“认证”两个字！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量分成协议显示图神与终审庭利益绑定。记入笔录。
+            wrongText: 图神说合同与证据编号无关；用那份写着“销量达标后图神获得证据编号解释权”的分成协议击穿。
+            penalty: 1
+          - statement: c9_t9_s3
+            evidence: c9_atlas_watermark
+            reply:
+              - type: narration
+                text: >-
+                  紫外灯照片投影：图鉴内页显出“终审认证 · ECHO FINAL COURT”荧光水印，
+                  图案与终审庭内部文件骑缝章完全一致；终审庭审理规则第 9 条明确：
+                  “终审庭的认证印章不得授权给任何私人出版物。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，水印不是内部标识，是伪造印章。你把终审庭的印章复制到图鉴上，
+                  却说“内部标识”。这不是标识，这是犯罪。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那是……那是为了提升图鉴的公信力！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴内页水印系图神自行复制终审庭印章，未经授权。记入笔录。
+            wrongText: 图神说水印是“内部标识”，用那份显示水印与终审庭骑缝章一致、未经授权的鉴定报告击穿。
+            penalty: 1
+          - statement: c9_t9_s4
+            evidence: c9_final_court_rules
+            reply:
+              - type: narration
+                text: >-
+                  终审庭审理规则第 3 条：终审庭只审理证据编号、来源与真伪，不得因 popularity 相关因素裁定。
+                  第 7 条：终审庭不得在判决中使用未经鉴定的图鉴作为证据。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 图神，销量是 popularity，不是证据真伪。终审庭规则写得清清楚楚。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 我、我只负责销量，不懂规则……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量不能作为证据真伪的依据。证人继续。
+            wrongText: 图神说销量证明公众信任，用终审庭审理规则第 3 条与第 7 条击穿。
+            penalty: 1
+          - statement: c9_t9_s5
+            evidence: c9_atlas_original
+            reply:
+              - type: narration
+                text: >-
+                  图鉴原稿与终稿对比投影：原稿第 47 页描述 C4-FINAL 发票为“编号清晰、来源可溯、真实有效”；
+                  终稿第 47 页却改为“编号不明、来源可疑、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，原稿写“真实”，终稿写“可疑”。你先写正确答案，再把正确答案涂掉改成错误答案。
+                  这不是图鉴，这是把“真实”两个字涂掉改成“可疑”的涂改液练习。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那是……那是为了提升图鉴的市场竞争力！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴原稿描述为“真实”，终稿改为“可疑”，修改账号为图神。记入笔录。
+            wrongText: 图神说描述是“真实记录”，用那份显示原稿“真实”被改成终稿“可疑”的修改记录击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: tushen
+            emotion: sweat
+            text: 审判长，我承认图鉴描述有调整，但调整是为了可读性，不是为了造假。
+              图鉴销量破 10 万，说明公众认可我们的描述。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 图神，销量认可的是漫画，不是证据。公众喜欢漫画，不代表公众不信任证据。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录原告陈述。继续传唤下一位证人。
+      - type: narration
+        text: >-
+          麦秆从证物袋里取出一叠文件，在最上面放好《证据真伪鉴定书》，
+          又把《证据编号对照表》压在手边。她没有立刻开口，只把文件推到证人席前。
+          图神的指尖碰到纸边，停住了。
+      - type: testimony
+        id: c9_t10
+        title: 图神的证言 · 只是为了公信力
+        speaker: tushen
+        health: 5
+        consult: 图神说没有资产目的、没有接管预案、邮件是伪造的、申请是律协提的、协议是真的——五份文件逐条拆。
+        statements:
+          - id: c9_t10_s1
+            speaker: tushen
+            text: 就算我与终审庭有登记关系，这次终审也只是为了维护证据图鉴的公信力，没有任何资产目的，
+              更不会把证据编号解释权转给谁。
+            hint: 《证据图鉴出版与推广合同》第几条约定销量达标后图神获得“证据编号解释权”？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: smug
+                text: 图鉴销量达标，图神获得认证章，这是市场行为，和资产转移有什么关系？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: “证据编号解释权”——图神把证据编号的解释权作为粉丝福利，按销量排名分配。
+                  这不是认证，这是把证据编号当成商品卖。
+          - id: c9_t10_s2
+            speaker: tushen
+            text: 图鉴出版与终审庭无关，根本没有什么销量分成，也没有和任何机构谈过交易。
+            hint: 图鉴销量分成协议约定双方按什么比例分成？开户行与谁相同？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 分成协议？那只是内部讨论稿，没有法律效力。
+              - type: dialogue
+                speaker: chenmo
+                text: 内部讨论稿连分成比例和开户行都写好了？
+          - id: c9_t10_s3
+            speaker: tushen
+            text: 那些预算算法余党的邮件是伪造的。预算算法办公室早就撤销了，不可能再指挥终审。
+            hint: 图鉴销量分成协议的双方是谁？开户行与谁相同？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 伪造一封邮件多容易？随便找个技术员就能做出来。
+              - type: dialogue
+                speaker: chenmo
+                text: 邮件服务器日志、发件账号、收件账号 TS-01，还有你桌上那支刻着 TS-01 的钢笔，一起对一下？
+          - id: c9_t10_s4
+            speaker: tushen
+            text: 终审申请是律协主动提出的，不是我为了拿到证据编号解释权才发起的。我只是接受委托，按程序办事。
+            hint: 终审传票的申请人是谁？图神的任命日期与传票日期谁先谁后？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 律协收到举报，责成终审庭申请终审，程序上完全说得通。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 举报信呢？律协的责成文件呢？还是说，又是“模板带错了”？
+          - id: c9_t10_s5
+            speaker: tushen
+            text: 那份图鉴原稿写着麦秆的证据“真实”，这说明图鉴描述都是真实的，麦秆的证据编号确实不明。
+            hint: 图鉴原稿与终稿的描述有什么不同？修改记录显示谁在什么时候改的？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: smug
+                text: 原稿写“真实”，终稿写“可疑”，两者都是真实记录，只是描述不同。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 图神，你把“真实”改成“可疑”，却说两者都是真实记录。你这“真实”，比你的图鉴还可疑。
+        rules:
+          - statement: c9_t10_s1
+            evidence: c9_atlas_contract
+            turnabout: C-R45
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 终审不是为了公信力！《证据图鉴出版与推广合同》写得清清楚楚：销量达到 10 万册后，
+                  图神获得终审庭“证据图鉴认证”授权，并享有全市证据编号解释权！
+                  合同落款日期在图鉴送审前一周！
+              - type: narration
+                text: >-
+                  大屏投出出版合同与销量分成协议：甲方“回声市终审庭证据认证办公室”，乙方图神；
+                  约定图鉴销量达到 10 万册后，图神获得终审庭“证据图鉴认证”授权，
+                  可在图鉴上印“终审认证”印章，并享有全市证据编号解释权；
+                  销量分成协议显示双方按 60/40 分成收益，开户行与终审庭财务室相同。
+              - type: dialogue
+                speaker: chenmo
+                text: 你们先出版图鉴，再用销量证明“公信力”，再用公信力解释证据编号。
+                  整个闭环，和托管会的第 9 条一样熟练。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那只是……那是为了提升图鉴的市场竞争力！
+              - type: dialogue
+                speaker: shenpan
+                emotion: angry
+                fx: gavel
+                text: 本庭确认：图神与终审庭证据认证办公室通过出版合同与销量分成协议，
+                  将“证据编号解释权”与图鉴销量绑定。这不是市场行为，是利益交换。
+            wrongText: 图神说没有资产目的；用出版合同里“销量达标后图神获得证据编号解释权”的条款击穿。
+            penalty: 1
+          - statement: c9_t10_s2
+            evidence: c9_atlas_sales_contract
+            reply:
+              - type: narration
+                text: >-
+                  销量分成协议投影：甲方图神，乙方终审庭证据认证办公室；
+                  约定图鉴销量达到 10 万册后，双方按 60/40 分成收益；
+                  报告末尾附有分成账户编号，开户行与终审庭财务室相同。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 图神，60/40 分成，开户行相同。这不是内部讨论稿，这是合伙做生意的合同。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 60/40……那是……那是为了激励图鉴作者……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴销量分成协议显示图神与终审庭利益绑定。记入笔录。
+            wrongText: 图神说没有销量分成；用那份写着 60/40 分成、开户行与终审庭相同的分成协议击穿。
+            penalty: 1
+          - statement: c9_t10_s3
+            evidence: c9_atlas_sales_contract
+            reply:
+              - type: narration
+                text: >-
+                  销量分成协议鉴定与服务器日志：协议发自终审庭证据认证办公室，收件账号 TS-01，
+                  收件地址为终审法庭地下一层；时间在图鉴送审前一周。
+                  正文写明“图神已就位，九名证人已安排预演，务必让麦秆的证据编号被标疑”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 图神，预算算法的人不能烧纸，但能发邮件。他们撤了办公室，没撤服务器。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 我、我只是按他们的建议推进流程！决定权不在我！
+              - type: dialogue
+                speaker: chenmo
+                text: 决定权不在你，可合同是你签的，钱是你批的，章是你盖的，水印也是你复制的。
+            wrongText: 用那份从终审庭服务器发出、收件人 TS-01、时间在图鉴送审前一周的销量分成协议击穿。
+            penalty: 1
+          - statement: c9_t10_s4
+            evidence: c9_final_summons
+            reply:
+              - type: narration
+                text: >-
+                  终审传票投影：申请人“终审庭证据认证办公室”，负责人（被涂黑处经登记档案比对为图神）；
+                  传票日期在图神任命为办公室主任之后，附件是《证据图鉴·麦秆篇》。
+                  传票右下角盖着终审庭红章，却只写“编号待补”。
+              - type: dialogue
+                speaker: chenmo
+                text: 申请人是终审庭证据认证办公室，负责人是你；传票日期在你任命之后。律协在这份文件里唯一出现的地方，是被盖错了章。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 我、我作为负责人只是签字！传票是集体决定！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 集体决定先成立办公室、先签出版合同、先任命你、再传票我。这个“集体”，开会时只有你一个人吧？
+            wrongText: 申请人是终审庭证据认证办公室，负责人就是图神，传票日期在任命之后。用终审传票击穿“律协主动提出”。
+            penalty: 1
+          - statement: c9_t10_s5
+            evidence: c9_atlas_original
+            reply:
+              - type: narration
+                text: >-
+                  图鉴原稿与终稿对比投影：原稿第 47 页描述 C4-FINAL 发票为“编号清晰、来源可溯、真实有效”；
+                  终稿第 47 页却改为“编号不明、来源可疑、真伪待定”。
+                  修改记录显示，终稿修改时间在终审庭开庭前三天，修改账号“TS-01（图神）”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 图神，原稿写“真实”，终稿写“可疑”。你先写正确答案，再把正确答案涂掉改成错误答案。
+                  这不是图鉴，这是把“真实”两个字涂掉改成“可疑”的涂改液练习。
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 那、那是……那是为了提升图鉴的市场竞争力！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴原稿描述为“真实”，终稿改为“可疑”，修改账号为图神。记入笔录。
+            wrongText: 用原稿“真实”被改成终稿“可疑”的修改记录，击穿“两者都是真实记录”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: tushen
+            emotion: angry
+            fx: gavel
+            text: 你们没有证据证明图鉴销量和证据编号解释权之间存在交易！只要销量达标，认证章就是我们的！
+          - type: dialogue
+            speaker: chenmo
+            text: 转账指令都预填好日期了，这还不叫交易？那叫已经把笔塞进打印机，就等出纸。
+      - type: breakdown
+        speaker: tushen
+        text: 只差 10 万册！只要销量破 10 万，认证章就是我们的，证据编号谁说了算……
+          我做了十几年图鉴，从来没出过这种纰漏！为什么你们非要查一张水印？！
+      - type: narration
+        text: >-
+          图神在证人席上崩溃大喊，《证据图鉴·麦秆篇》从他手里滑落，书页散了一地。
+          旁听席上，墨守慢慢站起来，把一本旧票据台账和一张紫外灯照片举过头顶；
+          小票举起发票夹；钟楼的小铃按响了怀里的旧闹钟，清脆的铃声在法庭里回荡。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 审判长，被告方请求进行最终辩论。听证团中还有人相信“图鉴销量证明证据编号不明”，
+          那就让证据一条一条把这句话拆开。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许。听证团由十一名委员中的三名到场委员与七名市民代表组成，共十票。请被告方开始最终辩论。
+      - type: mechanism
+        id: m_c9_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团仍有十票相信“图鉴销量证明证据编号不明”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：图鉴描述真伪、编号被改写、图神与终审庭关系、证人独立性、图鉴销量与证据编号解释权。
+        rounds:
+          - prompt: 第一组矛盾：图鉴描述能证明麦秆证据编号不明吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 图鉴原稿描述麦秆证物为“真实、编号清晰”，终稿改为“可疑、编号不明”，修改账号 TS-01，水印系自行复制 }
+              - { id: d2, name: 图鉴销量破 10 万，说明公众信任图鉴描述 }
+              - { id: d3, name: 图鉴把证据画成漫画，方便公众理解 }
+            success:
+              - type: narration
+                text: 翻转 2 票：图鉴描述被图神篡改，不能证明证据编号不明。
+          - prompt: 第二组矛盾：麦秆的证据编号真的不明吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 证据真伪鉴定书结论“真实、编号清晰、来源可溯”，编号 C4-FINAL 与台账、鉴定书一致 }
+              - { id: d5, name: 图鉴把 C4-FINAL 改成 C4-FINAL-0，说明编号不明 }
+              - { id: d6, name: 图鉴内页索引表列出 120 条编号，都是可疑编号 }
+            success:
+              - type: narration
+                text: 翻转 2 票：麦秆的证据编号清晰、真实，图鉴改写编号不能改变事实。
+          - prompt: 第三组矛盾：图神只是独立图鉴作者吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 图鉴出版合同甲方为终审庭证据认证办公室，图神为乙方，销量分成 60/40，水印系自行复制 }
+              - { id: d8, name: 图神只是独立作者，图鉴与终审庭无关 }
+              - { id: d9, name: 图鉴销量分成是市场行为，与证据编号无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：图神不是独立作者，是终审庭证据认证办公室负责人。
+          - prompt: 第四组矛盾：九名证人独立自愿作证吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 证词前一天 14:00 在终审庭预演室集中预录，共用写着“微笑 0.8 秒”的台本，每人签收 1000 元补贴 }
+              - { id: d11, name: 九名证人背景不同，所以证言彼此独立 }
+              - { id: d12, name: 0.8 秒黑场只是软件默认转场 }
+            success:
+              - type: narration
+                text: 翻转 2 票：证言是统一台本下的预录朗读，不具独立性。
+          - prompt: 第五组矛盾：这场终审只是为了维护图鉴公信力吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 出版合同约定销量达标后图神获得“证据编号解释权”，销量分成协议显示 60/40 分成，开户行与终审庭相同 }
+              - { id: d14, name: 终审只是例行行业检查，图鉴没有销量分成 }
+              - { id: d15, name: 图鉴原稿写“真实”，说明图鉴描述都是真实的 }
+            success:
+              - type: narration
+                text: 翻转 2 票：终审是用图鉴销量换取“证据编号解释权”的过场。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。市民代表席上，一位白发老人站起来，把手里那本《证据图鉴·麦秆篇》合上：
+              “图鉴是为了记录证据，不是为了把证据涂黑。我们不需要一个连证据编号都能被销量解释的法庭。”
+      - type: verdict
+        result: not_guilty
+        title: 终审驳回，麦秆恢复证据编号，图鉴认证无效
+        text: >-
+          本庭宣判：一、驳回终审庭证据认证办公室对麦秆律师的全部指控，麦秆证据编号恢复原样；
+          二、图神自行复制终审庭认证印章，图鉴上的“终审认证”无效；
+          三、图鉴出版合同与销量分成协议因违反公共利益与程序正当原则，当庭撤销；
+          四、图神伪造证据、指使他人作伪证、预录证人证言等行为，移交司法机关追究责任；
+          五、证据真伪鉴定书结论有效，麦秆七案的证据编号、来源与真伪均无瑕疵。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 证据编号不是可以按销量解释的数字。闭庭。
+      - type: dialogue
+        speaker: suanpan
+        emotion: sweat
+        text: 我、我自愿退还 2 万元咨询费，并协助清查图鉴的账……这次我真把账本看明白了：
+          他们的资产栏里，最值钱的不是图鉴，是没人敢较真的“销量”两个字。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: sweat
+        text: 我的 10% 干股……我就知道，跟图鉴沾边的项目，最后都要按小数点清算。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: smile
+        text: 麦律师！发票窗口不用贴封条了！我、我还能继续回去上班吗？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 当然。而且这次台账要好好收着——你藏台账那一下，可比某些人念台本强多了。
+      - type: goto
+        scene: c9_epilogue
+  - id: c9_epilogue
+    title: 第九章·尾声：不被销量解释的证据编号
+    background: bg_c9_final_court
+    day: 10
+    location: 回声市·终审法庭
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】终审结束后，图鉴馆的灯光终于暗了下来。工作人员撤下“终审认证”海报，
+          把《证据图鉴·麦秆篇》从展柜里搬出来，堆在仓库角落。小票把发票窗口的封条撕下，
+          重新贴上“正常营业；票据不退不换，假票一律不收”的告示。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: smile
+        text: 麦律师，今天第一位来办业务的市民说，他不要图鉴，只想来看看“那个把图神告赢的窗口”长什么样。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 那你告诉他，窗口还是那个窗口，就是证据编号现在有两套：一套纸的，一套电子的。谁想改，先问过小票。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 我查过了，图鉴的销量分成账户在终审中止当天被冻结。金主那 10% 干股成了废纸，
+          算盘主动退账，图神名下的证据认证办公室已经被律协收回。
+      - type: dialogue
+        speaker: chenmo
+        emotion: smile
+        text: 对了，他桌上那本《证据图鉴·麦秆篇》也被收走了。翻开第一页，上面写着：
+          “图鉴的意义，是让每个人都看见证据。”后面被人用红笔加了一句：“除麦秆外。”
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 那我还挺荣幸，能让图神专门为我改一版图鉴。
+      - type: dialogue
+        speaker: tushen
+        emotion: sad
+        text: 麦律师，我、我是来交检讨的。当年我写图鉴，只顾着看销量，没看住在证据里的数字。
+          现在我在社区做法律服务，第一件事就是学会先问证据编号是什么。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 图神，能问出这句话，比写一百本图鉴都难。慢慢来，证据的门还开着。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——证据的门还开着。证据的门还开着。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭记录：终审驳回，图鉴认证无效；另建议律协今后所有图鉴出版合同与销量分成协议，
+          在开庭前一日向全市公开。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 白审判长，你现在越管越像律协的人了。
+      - type: dialogue
+        speaker: bailu
+        emotion: smile
+        text: 我只是不想再看见一本没有编号的图鉴，替十万人投票。
+      - type: narration
+        text: >-
+          午后的阳光穿过终审法庭的玻璃顶，落在证据编号对照表上。工作人员正在撤下旧的
+          “终审认证”牌匾，小票和几位市民代表被请进来，帮忙把新的“公开证据”牌子挂到墙上。
+          麦秆站在门口，把最终发票、律师执照和证据真伪鉴定书放进同一个文件袋。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: normal
+        text: 麦律师，您的证据编号这次不会再被涂黑了吧？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 证据编号不是谁赐的，也不是谁一本图鉴就能抹掉的。它跟那张发票一样——
+          写着 C4-FINAL，编号清晰，想涂黑，得先问问法庭。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——编号清晰。编号清晰。
+      - type: narration
+        text: >-
+          大厅外，钟楼传来整点的钟声，清脆、平稳，一声接一声。麦秆抬头数了数，这一次，
+          钟声后面没有图鉴的销量，只有广场上人们的说话声、脚步声和笑声。
+          她低头看着手里的文件袋，忽然觉得，证据编号上那行小字比平时更像真相。
+      - type: end
+        title: 第九章完成 · 不被销量解释的证据编号
+        ending: true_end
+        text: >-
+          图神与终审庭证据认证办公室被依法调查并撤销，图神因伪造印章、指使作伪证、
+          预录证人证言等被追究责任；《证据图鉴·麦秆篇》认证无效，麦秆七案的证据编号恢复原样。
+          九名预录证人的不实证言被逐一复核，小票等受胁迫者免于处罚，并重新回到工作岗位。
+          麦秆律师恢复执业，回声法院在门口新增一块牌子：“本法院不按图鉴吞人，只按证据说话。”
+          小票把两本台账并排锁进柜子——一本纸的，一本电子的；钥匙由她保管，任何人调阅都要登记。
+          钟楼开放日的整点钟声照常响起，广场上有人举起旧闹钟，有人举起手机，
+          而麦秆在人群里听见有人小声说：“看，那个不被销量解释的律师来了。”

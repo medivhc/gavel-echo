@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 十一章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟十一层反转，55 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40/45/50/55 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 十二章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响十二层反转，60 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45/50/55/60 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至十一章 · 回声钟楼密室
+  subtitle: 第一至十二章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 8
+  version: 9
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -23,7 +23,8 @@ meta:
     第八章伪证链浮出水面，书记员的笔录与证人签名在交叉质证下全部翻供；
     第九章证物保管员死在证物库，陪审员的临终指认与十二票判决，都源于被药物和谎言改写的记忆；
     第十章钟楼重建夜，特派复核官倒在配重井下，二十年前的验收单、定时落锤与十五票复核听证，敲响最后一记回声；
-    第十一章潮汐钟揭幕前夜，遗产审计官溺死在虹吸放水的钟室，倒走的钟针、双层钟铭与九票遗产听证，揭开纪氏代管渔会公产的最后回声。
+    第十一章潮汐钟揭幕前夜，遗产审计官溺死在虹吸放水的钟室，倒走的钟针、双层钟铭与九票遗产听证，揭开纪氏代管渔会公产的最后回声；
+    第十二章百年守夜礼零点，守夜礼总监死在守夜钟室，零点广播的十二响、被拆下的第十二响凸轮与 22:17 彩排带，牵出 300 万钟声版权费与十二票最终辩论。
 
 characters:
   - id: suye
@@ -335,6 +336,95 @@ characters:
       - 纪理事长
       - 纪怀霜
       - 纪理事
+
+  - id: cen_henian
+    name: 守夜礼总监岑鹤年
+    color: '#c9a86a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3b3530'
+      accent: '#c9a86a'
+      skin: '#d9ae86'
+    aliases:
+      - 岑总监
+      - 岑鹤年
+      - 岑馆长
+  - id: ruan_tong
+    name: 校钟学徒阮桐
+    color: '#e0b07a'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#4a5560'
+      accent: '#e0b07a'
+      skin: '#f0c9a8'
+    aliases:
+      - 阮桐
+      - 小阮
+      - 被告阮
+  - id: shu_li
+    name: 守夜礼总务舒篱
+    color: '#c79bb0'
+    side: right
+    art:
+      kind: portrait
+      hair: bun
+      accessory: glasses
+      outfit: '#3a3340'
+      accent: '#c79bb0'
+      skin: '#e6c3a0'
+    aliases:
+      - 舒总务
+      - 舒篱
+      - 舒理事
+  - id: he_ting
+    name: 钟声录音师贺汀
+    color: '#9fb3c8'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#2f3b45'
+      accent: '#9fb3c8'
+      skin: '#e6c3a0'
+    aliases:
+      - 贺录音师
+      - 贺汀
+      - 录音师贺
+  - id: pei_hong
+    name: 电力工程师裴泓
+    color: '#c8a24c'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#33403a'
+      accent: '#c8a24c'
+      skin: '#d9ae86'
+    aliases:
+      - 裴工程师
+      - 裴泓
+      - 裴工
+  - id: luo_qi
+    name: 夜巡保安罗岐
+    color: '#8fa6a0'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3c4038'
+      accent: '#b8b09a'
+      skin: '#d9ae86'
+    aliases:
+      - 罗保安
+      - 罗岐
+      - 夜巡罗
 
 backgrounds:
   - id: courtroom
@@ -1274,6 +1364,119 @@ evidence:
       kind: document
       palette: '#a0784f'
 
+  - id: p105_chime_scene
+    name: 守夜钟室现场照片
+    desc: 岑鹤年倒在钟架后，后脑有圆形凹陷创口；校音锤滚在阮桐脚边，钟锤停在第十一击后，第十二响凸轮座是空的。
+    detail: "现场：守夜钟室北侧钟架后，岑鹤年头朝钟轮倒伏，血泊范围局限，无喷溅到墙壁高处。\n钟体：守夜钟钟锤停在第十一击后的释放位，第十二响凸轮座为空，座面有新拆油痕。\n人物：阮桐跪在尸体旁，双手与袖口沾血，校音锤滚在她脚边而非握在手中；工具袋在门边未打开。\n时间：钟室挂钟停在 23:35，广播扬声器线路在 23:44 被静音。"
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: p106_autopsy_chime
+    name: 岑鹤年尸检补充报告
+    desc: 死亡窗口修正为 23:32—23:46；后枕部圆形凹陷骨折，中心六角棱，与校音锤击面吻合，非零点钟锤造成。
+    detail: "死亡时间：依尸斑固定程度、胃内容排空与血凝块，推定 23:32—23:46，最可能 23:35 左右。\n创口：后枕部圆形凹陷骨折，直径 4 厘米，中心有六角形压痕，伴黄铜锈；系 1.8 公斤黄铜校音锤六角击面垂直打击形成。\n血迹：衣领与鼻腔附深色羊毛纤维，伤口周围有擦拭痕；出血量显示第一次重击即致意识丧失，无二次补击。\n备注：零点广播中岑鹤年“致辞”系录音，尸检死亡时间早于 00:00 至少 14 分钟。"
+    art:
+      kind: document
+      palette: '#74a6a6'
+  - id: p107_tuning_hammer
+    name: 黄铜校音锤
+    desc: 1.8 公斤六角击面校音锤，柄底有阮桐旧指纹，握持处被擦净；击面嵌死者血迹与白手套纤维。
+    detail: "形制：守夜钟室专用黄铜校音锤，长 32 厘米，重 1.8 公斤，六角击面直径 4 厘米。\n指纹：手柄底部保留阮桐日常搬运留下的旧指纹，油垢完整；中段握持处被擦拭干净，无新鲜指纹。\n附着物：击面凹槽嵌岑鹤年血迹、脑组织及白色棉纤维；锤头机油与钟室工具架润滑脂一致。\n位置：滚落在阮桐膝边，地面血迹呈短距离滚动痕，非握持滴落痕。"
+    art:
+      kind: wrench
+      palette: '#c8a24c'
+  - id: p108_mute_felt
+    name: 沾血灭音毡
+    desc: 藏在钟架底部的深色羊毛灭音毡，沾死者血迹与白色手套纤维，用于擦拭凶器与地面血迹。
+    detail: "发现：钟架底部滑轨夹层，边缘有新近塞入的折痕。\n检验：血型与 DNA 均属岑鹤年，血迹呈擦拭状而非喷溅；毡面粘有黄铜锈屑与白色棉纤维。\n用途：守夜钟敲击时垫在钟锤与钟体之间降低音量；正常情况下成对挂在钟架侧面，不会出现在底部夹层。\n关联：白色纤维与守夜礼总务舒篱交回的白手套一致。"
+    art:
+      kind: document
+      palette: '#8b7f6a'
+  - id: p109_tape_deck
+    name: 广播录音机与母带
+    desc: 广播机房卡座内装有“守夜礼彩排 22:17”母带，带盒内圈盖总务办公室签收章，回放键仍处于锁定位置。
+    detail: "设备：广播机房双卡座主机，23:44:30 由总务卡手动切入卡座，00:06:10 切回直播麦克风。\n母带：磁带标签被换成“零点直播”，带盒内圈盖“守夜礼总务办公室”签收章，编号 L-217；磁带头实际录有 22:17 彩排十二响与岑鹤年彩排致辞。\n状态：回放键机械锁定，非定时自动播放；卡座计数器停在 03:12。\n借出：23:38 舒篱以总务签收章借出彩排带，登记归还时间为 00:10。"
+    art:
+      kind: tape
+      palette: '#6d7d8c'
+  - id: p110_chime_spectrum
+    name: 零点钟声频谱报告
+    desc: 零点广播十二响间隔固定 2.4 秒、无现场钟启动的 0.3 秒抖动；第 12 响后附 22:17 彩排底噪与清嗓声。
+    detail: "采样：广场扬声器 00:00 广播钟声与广播机房线路录音。\n波形：十二响间隔固定 2.400 秒，无实体钟锤启动与回弹造成的 0.3 秒自然抖动；包含 22:17 彩排底噪、翻谱声与陆听潮清嗓。\n实体比对：守夜钟缺失第十二响凸轮，物理上最多完成十一次行程；阮桐证词中钟室实体声只有十一下与频谱无关。\n结论：00:00 广播十二响为 22:17 录音回放，不是钟室现场钟声。"
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p111_broadcast_log
+    name: 广播切换日志
+    desc: 23:44:12 总务卡刷开主机柜，23:44:30 手动切入卡座，00:06:10 切回直播；操作人账号 shu_li。
+    detail: "23:44:12 主机柜由总务万能卡刷开，指纹验证为舒篱。\n23:44:30 手动切换：直播麦克风 → 卡座回放，回放灯亮；系统无定时回放任务。\n23:49 钟室广播麦克风静音，00:06:10 由总务卡恢复直播。\n备注：值班表 23:20—23:55 原写总务舒篱，后被手写改为阮桐；门禁记录显示阮桐 23:56 才进入钟室。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p112_twelfth_cam
+    name: 第十二响凸轮
+    desc: 六角心形黄铜凸轮，藏于钟绳柜底层；新拆油痕、舒篱白手套纤维，柜门 23:38 由总务万能卡开启。
+    detail: "形制：守夜钟第十二响专用六角心形凸轮，边缘编号 XII，重 420 克。\n发现：钟绳柜底层，与钟锤行程记录相符；拆下后守夜钟只能完成十一次敲击。\n痕迹：拆口新鲜机油、总务办公室润滑脂、白色棉纤维；无阮桐维修指纹。\n柜门：电子锁记录 23:38:20 刷总务万能卡开启，当时阮桐尚未进入钟室。"
+    art:
+      kind: wrench
+      palette: '#b08a5a'
+  - id: p113_duty_roster
+    name: 守夜礼值班表
+    desc: 23:20—23:55 原排舒篱，后被总务手写改成阮桐；22:50 陆听潮签“十二响正常”，无 22:55 拆轮工单。
+    detail: "原表：档案室备案版写明舒篱负责 23:20—23:55 锁钟室、管钟绳柜与广播延时器；阮桐 23:50 到岗。\n涂改：现场表 23:20—23:55 被改为阮桐，涂改处盖舒篱私章，笔迹与舒篱签到一致。\n钟轮保养栏：22:50 陆听潮签字“十二响齐全正常”，其后无任何拆轮保养工单。\n钥匙：钟绳柜与广播机房备用钥匙由总务保管，阮桐只有钟室正门维修卡。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p114_chime_access_log
+    name: 钟室门禁记录
+    desc: 舒篱 23:26:18 入、23:49:42 出；阮桐 23:56:20 才入；23:38 钟绳柜由总务万能卡开启。
+    detail: "钟室正门：舒篱 23:26:18 刷总务卡进入，23:49:42 离开，无重复刷卡故障记录。\n钟绳柜：23:38:20 总务万能卡开启。\n钟室正门：阮桐 23:56:20 刷维修卡进入，00:05 与罗岐一同离开；此前无进入记录。\n结论：23:32—23:46 死亡窗口内只有舒篱在钟室。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p115_rehearsal_tape
+    name: 22:17 彩排录音
+    desc: 带子完整录下十二响、陆听潮清嗓“再敲一遍”及岑鹤年彩排致辞；与零点广播波形逐帧一致。
+    detail: "录音时间：22:17—22:34，守夜礼彩排。\n内容：陆听潮清嗓并说“再敲一遍”，守夜钟连续十二响；岑鹤年念彩排稿“各位来宾，守夜礼现在开始”，未提审计与终止函。\n比对：与 00:00 广场广播波形逐帧一致，包含同一处清嗓与翻谱声。\n来源：机房母带复制，原件存总务办公室，23:38 由舒篱签收借出。"
+    art:
+      kind: tape
+      palette: '#8b7f6a'
+  - id: p116_sponsor_ledger
+    name: 钟声版权与赞助账
+    desc: “篱声文化”独家代理百年钟声版权三年收 300 万；舒篱另以布置费重复报销 120 万，均待零点审计公布。
+    detail: "版权费：百年钟声广播与纪念唱片由“篱声文化”独家代理，三年累计 300 万元，实际控制人舒篱。\n布置费：守夜礼布置合同 120 万元，发票与签到重复，经手人舒篱。\n审计备注：岑鹤年 23:10 调阅全部凭证，拟在零点守夜礼后公开账目并移交检方。\n关联：舒篱同时保管总务万能卡、钟绳柜钥匙与广播机房备用钥匙。"
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: p117_victim_recorder
+    name: 岑鹤年录音笔
+    desc: 连续录下 23:25 起草终止函自语、23:33 舒篱威胁“第十二响就是你的丧钟”、23:35 圆钝重击后静默。
+    detail: "23:25 岑鹤年自语：“零点宣布终止函，300 万版权费与 120 万虚报全部交检方。”\n23:33 舒篱闯入：“你敢公开账目，第十二响就是你的丧钟！凸轮已经在我手里，没人知道零点放的是带子！”\n23:35 圆钝金属重击声，随后岑鹤年倒地，录音只剩钟室回响与远去的脚步声。\n23:36 录音停止。"
+    art:
+      kind: tape
+      palette: '#8b7f6a'
+  - id: p118_voiceprint_shu
+    name: 舒篱声纹比对报告
+    desc: 录音笔 23:33 女声与舒篱筹备会发言声纹吻合 98.9%，背景中可辨她拆凸轮的金属轻响。
+    detail: "样本：岑鹤年录音笔 23:33—23:35 女声；舒篱守夜礼筹备会公开讲话。\n结果：基频、共振峰与语速吻合度 98.9%，确认系舒篱本人。\n内容复核：“凸轮已经在我手里”“让你听不到第十二响”清晰可辨；23:34 录音中有凸轮落入布袋的轻响。\n关联：23:35 重击时间与尸检死亡窗口、钟室挂钟停摆时间一致。"
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p119_glove_fiber
+    name: 礼仪手套纤维鉴定
+    desc: 凸轮、校音锤击面与灭音毡上的白色棉纤维，均与舒篱交回的礼仪手套一致，且其右手套缺失、袖口沾血。
+    detail: "守夜礼白手套仅发总务与司仪三副，编号登记；舒篱交回的一副右手套缺失，左手套袖口检出洗擦后残留岑鹤年血迹。\n纤维比对：凸轮拆口、校音锤击面、灭音毡与钟绳柜门把上的白色棉纤维，纤维细度与捻向均与舒篱手套一致。\n阮桐配发的是深蓝帆布劳保手套，纤维不符。"
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: p120_contract_audit
+    name: 钟声版权终止函草稿
+    desc: 岑鹤年 23:25 起草的终止函：撤销“篱声文化”版权代理、追缴 300 万版权费与 120 万虚报，零点后交检方。
+    detail: "落款时间：23:25，岑鹤年亲笔。\n内容：一、终止“篱声文化”百年钟声独家代理合同；二、追缴 300 万元版权费及 120 万元重复布置费；三、零点守夜礼后向检方移交全部凭证。\n附注：“若本人零点未能宣布，请档案室林墨将副本交辩护律师苏叶。”\n发现：夹在岑鹤年日程本内，与录音笔 23:25 自语一致。"
+    art:
+      kind: document
+      palette: '#a0784f'
+
 turnabouts:
   - id: A01
     scene: trial1
@@ -1839,6 +2042,109 @@ turnabouts:
       - evidence:p97_victim_recorder
       - evidence:p100_original_contract
       - evidence:p104_inscription_original
+
+  - id: A56
+    scene: trial12_day1
+    type: evidence
+    level: segment
+    title: 被拆下的第十二响凸轮
+    description: 守夜钟缺失第十二响凸轮，实体钟只能敲十一下；00:00 广播里的十二响不是现场钟声，死亡时间被拉回 23:35。
+    mechanism: [B3, B6, A7]
+    hintRefs:
+      - evidence:p105_chime_scene
+      - evidence:p106_autopsy_chime
+      - evidence:p110_chime_spectrum
+      - evidence:p112_twelfth_cam
+      - statement:t77-s3
+      - statement:t80-s2
+    setupRefs:
+      - scene:investigation12
+      - evidence:p112_twelfth_cam
+  - id: A57
+    scene: trial12_day1
+    type: testimony
+    level: segment
+    title: 22:17 彩排带冒充零点直播
+    description: 广播机房 23:44 手动切入卡座，零点十二响与岑鹤年致辞来自 22:17 彩排录音；陆听潮清嗓与无抖动的固定间隔证明是回放。
+    mechanism: [B3, B5, A10]
+    hintRefs:
+      - evidence:p109_tape_deck
+      - evidence:p110_chime_spectrum
+      - evidence:p111_broadcast_log
+      - evidence:p115_rehearsal_tape
+      - statement:t83-s2
+      - statement:t84-s2
+    setupRefs:
+      - scene:investigation12
+      - evidence:p109_tape_deck
+      - evidence:p115_rehearsal_tape
+  - id: A58
+    scene: trial12_day2
+    type: motive
+    level: segment
+    title: 300 万钟声版权与 120 万虚报
+    description: “篱声文化”三年收取百年钟声版权费 300 万并虚报布置费 120 万；岑鹤年 23:25 起草终止函，准备零点后移交检方，舒篱失去全部掩盖空间。
+    mechanism: [B4, A4]
+    hintRefs:
+      - evidence:p116_sponsor_ledger
+      - evidence:p120_contract_audit
+      - evidence:p117_victim_recorder
+      - statement:t86-s3
+      - statement:t92-s4
+    setupRefs:
+      - scene:investigation12
+      - evidence:p116_sponsor_ledger
+      - evidence:p120_contract_audit
+  - id: A59
+    scene: trial12_day2
+    type: identity
+    level: segment
+    title: 白手套纤维锁定的总务
+    description: 凸轮、校音锤击面与灭音毡上的白色纤维均与舒篱交回的礼仪手套一致，其右手套缺失、袖口沾血；23:33 录音声纹吻合 98.9%。
+    mechanism: [B3, B4, B7, A7]
+    hintRefs:
+      - evidence:p107_tuning_hammer
+      - evidence:p108_mute_felt
+      - evidence:p117_victim_recorder
+      - evidence:p118_voiceprint_shu
+      - evidence:p119_glove_fiber
+      - statement:t88-s4
+      - statement:t87-s4
+    setupRefs:
+      - scene:investigation12
+      - evidence:p108_mute_felt
+      - evidence:p119_glove_fiber
+  - id: A60
+    scene: trial12_day2
+    type: cognition
+    level: chapter
+    title: 第十二响归零与十二票
+    description: 舒篱 23:26 入钟室，23:33 以版权账争执威胁岑鹤年，23:35 用校音锤击倒他并藏起灭音毡与第十二响凸轮，23:44 切入 22:17 彩排带伪造零点十二响，23:49 离开；阮桐 23:56 才入室发现尸体，被当成凶手。死者记忆重建与十二票最终辩论翻转全案。
+    mechanism: [A5, A10, B6, B9, B10]
+    hintRefs:
+      - evidence:p105_chime_scene
+      - evidence:p106_autopsy_chime
+      - evidence:p107_tuning_hammer
+      - evidence:p108_mute_felt
+      - evidence:p109_tape_deck
+      - evidence:p110_chime_spectrum
+      - evidence:p111_broadcast_log
+      - evidence:p112_twelfth_cam
+      - evidence:p113_duty_roster
+      - evidence:p114_chime_access_log
+      - evidence:p115_rehearsal_tape
+      - evidence:p116_sponsor_ledger
+      - evidence:p117_victim_recorder
+      - evidence:p118_voiceprint_shu
+      - evidence:p119_glove_fiber
+      - evidence:p120_contract_audit
+      - statement:t92-s4
+    setupRefs:
+      - scene:investigation12
+      - evidence:p112_twelfth_cam
+      - evidence:p115_rehearsal_tape
+      - evidence:p117_victim_recorder
+      - evidence:p120_contract_audit
 
 scenes:
   - id: prologue
@@ -11314,11 +11620,2369 @@ scenes:
       - type: goto
         scene: epilogue
 
+  - id: investigation12
+    title: 调查 · 零点十二响与失声的守夜钟
+    music: investigation
+    background: bellroom
+    day: 26
+    location: 旧法院钟楼顶层 · 守夜钟室
+    steps:
+      - type: narration
+        text: 海雾镇钟楼百年守夜礼零点，广播里传出十二响钟声与岑鹤年总监的守夜致辞；三分钟后，夜巡保安撞开守夜钟室，发现岑鹤年倒在钟架后，校钟学徒阮桐跪在尸体旁，手边滚着染血的校音锤。
+      - type: dialogue
+        speaker: yanduo
+        text: 阮桐 23:56 进入钟室，零点整用校音锤击杀岑鹤年，还拆走第十二响凸轮破坏守夜钟；零点广播里岑总监还在致辞，她行凶的时间铁证如山。
+      - type: dialogue
+        speaker: suye
+        text: 可钟室现场照片里，钟锤只走到第十一击，第十二响凸轮座是空的；如果零点广播真的来自这口钟，第十二响又从哪里来？
+      - type: investigation
+        prompt: 检查守夜钟室现场、尸检、校音锤与灭音毡、广播机房、彩排母带、第十二响凸轮、门禁值班表与版权账，拆穿零点十二响。
+        required:
+          - scene
+          - autopsy
+          - hammer
+          - broadcast
+          - tape
+          - cam
+          - access
+          - fund
+        spots:
+          - id: scene
+            name: 守夜钟室现场
+            desc: 岑鹤年倒在钟架后，钟锤停在第十一击；阮桐跪在尸体旁，校音锤滚在脚边，工具袋未打开。
+            steps:
+              - type: dialogue
+                speaker: luo_qi
+                text: 我是夜巡保安罗岐。零点广场广播里明明响了十二下，00:03 我撞开钟室，钟锤却停在第十一击后，第十二响凸轮座空着；阮桐跪在岑总监旁边，校音锤滚在她脚边。
+              - type: add_profile
+                profile: cen_henian
+              - type: add_profile
+                profile: ruan_tong
+              - type: add_profile
+                profile: luo_qi
+              - type: add_evidence
+                evidence: p105_chime_scene
+              - type: dialogue
+                speaker: suye
+                text: 照片里血泊只集中在钟架后，没有喷到高墙；阮桐的工具袋还在门边没打开，校音锤是滚在地上的。她更像是进钟室后才发现尸体。
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。零点广播响起时全镇都听见十二响，随后还播了岑总监的守夜致辞，大家都以为他那时还活着。
+          - id: autopsy
+            name: 法医检验台
+            desc: 死亡窗口 23:32—23:46；后枕圆形凹陷骨折中心六角棱，与 1.8 公斤校音锤击面吻合。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我是法医韩青。岑鹤年的死亡窗口不是零点，而是 23:32 到 23:46；后枕部圆形凹陷骨折中心有六角压痕，是 1.8 公斤黄铜校音锤垂直打击形成。
+              - type: add_evidence
+                evidence: p106_autopsy_chime
+              - type: dialogue
+                speaker: medical
+                text: 衣领和鼻腔粘着深色羊毛纤维，伤口周围有擦拭痕；第一次重击就让他失去意识，没有二次补击。零点广播里那个致辞的人，绝不可能是他本人。
+          - id: hammer
+            name: 校音锤与灭音毡
+            desc: 校音锤柄底有阮桐旧指纹，握持处擦净；击面嵌血与白色手套纤维，钟架底藏沾血灭音毡。
+            steps:
+              - type: dialogue
+                speaker: qi_ke
+                text: 我是校钟员祁刻。校音锤的六角击面正好 4 厘米，和伤口完全吻合；手柄底部是阮桐平时搬运留下的旧指纹，但握持的中段被擦得发亮，没有新指纹。
+              - type: add_evidence
+                evidence: p107_tuning_hammer
+              - type: dialogue
+                speaker: qi_ke
+                text: 击面凹槽里嵌着死者的血、脑组织和白色棉纤维；钟架底部夹层还有一块沾血的灭音毡，上面粘着黄铜锈屑和同款白纤维。
+              - type: add_evidence
+                evidence: p108_mute_felt
+              - type: dialogue
+                speaker: suye
+                text: 灭音毡是擦拭凶器和血迹时用过的。守夜礼白手套只发给总务和司仪，我需要核对那副手套的下落。
+              - type: add_evidence
+                evidence: p119_glove_fiber
+          - id: broadcast
+            name: 广播机房
+            desc: 23:44:12 总务卡刷开主机柜，23:44:30 手动切入卡座，00:06:10 切回直播；卡座里是 22:17 彩排带。
+            steps:
+              - type: dialogue
+                speaker: he_ting
+                text: 我是录音师贺汀。零点广播从机房送往全镇，可主机柜日志显示 23:44:12 有人刷总务卡开柜，23:44:30 从直播手动切入卡座，00:06 才切回直播。
+              - type: add_profile
+                profile: he_ting
+              - type: add_evidence
+                evidence: p111_broadcast_log
+              - type: dialogue
+                speaker: pei_hong
+                text: 我是电力工程师裴泓。系统没有零点定时回放任务，手动切换必须用总务钥匙；卡座里那卷带子标签写着零点直播，内圈却盖着总务办公室签收章，实际是 22:17 彩排带。
+              - type: add_profile
+                profile: pei_hong
+              - type: add_evidence
+                evidence: p109_tape_deck
+              - type: dialogue
+                speaker: suye
+                text: 23:44 时钟室麦克风被静音，零点从扬声器传出的十二响和致辞，其实是 22:17 彩排录音。
+          - id: tape
+            name: 彩排母带与频谱
+            desc: 彩排带录有陆听潮清嗓与完整十二响；零点广播每响间隔固定 2.4 秒，无现场钟 0.3 秒抖动。
+            steps:
+              - type: dialogue
+                speaker: he_ting
+                text: 我把零点广场录音和机房母带逐帧比对，十二响间隔固定 2.4 秒，没有现场钟锤启动的 0.3 秒抖动；第十二响前还有陆师傅清嗓和翻谱声。
+              - type: add_evidence
+                evidence: p110_chime_spectrum
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 我是老钟匠陆听潮。22:17 彩排时我确实清过嗓，还让徒弟再敲一遍；那卷彩排带完整录了十二响，还有岑总监的彩排致辞，只有机房和总务办公室各一份。
+              - type: add_evidence
+                evidence: p115_rehearsal_tape
+              - type: dialogue
+                speaker: suye
+                text: 岑总监正式致辞要宣布审计结果，彩排稿却只说“守夜礼现在开始”；零点听到的致辞，正好是彩排稿。
+          - id: cam
+            name: 第十二响凸轮与钟绳柜
+            desc: 凸轮藏在钟绳柜底层，带新鲜拆痕与白色纤维；23:38 由总务万能卡开柜，阮桐仅持正门维修卡。
+            steps:
+              - type: dialogue
+                speaker: shu_li
+                text: 我是守夜礼总务舒篱。钟绳柜和广播机房都由总务管理，但我 23:20 就离开钟室去广场指挥蜡烛了；阮桐有校音锤和维修卡，凸轮一定是她拆的。
+              - type: add_profile
+                profile: shu_li
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。第十二响凸轮在钟绳柜底层找到，拆口有新鲜机油和白色棉纤维；柜门电子锁 23:38:20 刷的是总务万能卡，不是阮桐的维修卡。
+              - type: add_evidence
+                evidence: p112_twelfth_cam
+              - type: dialogue
+                speaker: suye
+                text: 少了第十二响凸轮，实体守夜钟最多只能敲十一下；零点广播里的十二响只能来自那卷彩排带。
+          - id: access
+            name: 值班表与门禁记录
+            desc: 舒篱 23:26:18 入钟室、23:49:42 出；阮桐 23:56:20 才入；值班表 23:20—23:55 被舒篱手写改成阮桐。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。值班表现场写着 23:20 到 23:55 是阮桐负责锁钟室，可档案室备案的原表写的是舒篱，涂改处还盖着舒篱的私章。
+              - type: add_evidence
+                evidence: p113_duty_roster
+              - type: dialogue
+                speaker: luo_qi
+                text: 钟室门禁记录更直接：舒篱 23:26:18 进入、23:49:42 离开，中间没有重复刷卡故障；阮桐 23:56:20 才刷维修卡进门。
+              - type: add_evidence
+                evidence: p114_chime_access_log
+              - type: dialogue
+                speaker: suye
+                text: 死亡窗口 23:32 到 23:46 之间，钟室里只有舒篱一个人；阮桐进门前十七分钟，岑鹤年已经遇害。
+          - id: fund
+            name: 版权账与岑鹤年录音笔
+            desc: “篱声文化”收 300 万版权费、虚报 120 万；“篱声文化”实控人舒篱。录音笔录下 23:33 舒篱威胁、23:35 重击。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是财政监理方知微。账目显示百年钟声版权由“篱声文化”独家代理，三年收了 300 万，实际控制人是舒篱；她还用重复发票报销了 120 万布置费。
+              - type: add_evidence
+                evidence: p116_sponsor_ledger
+              - type: dialogue
+                speaker: archivist
+                text: 岑总监 23:25 起草了终止函，要撤销版权代理、追缴 300 万和 120 万，零点后把全部凭证交检方；他说若自己零点没能宣布，就把副本交给苏律师。
+              - type: add_evidence
+                evidence: p120_contract_audit
+              - type: dialogue
+                speaker: he_ting
+                text: 岑总监随身的录音笔完整录到 23:36：23:25 他自语终止函；23:33 舒篱闯进来说“你敢公开账目，第十二响就是你的丧钟！凸轮已经在我手里”；23:35 一声圆钝重击后只剩回响。
+              - type: add_evidence
+                evidence: p117_victim_recorder
+              - type: dialogue
+                speaker: he_ting
+                text: 我把录音里的女声与舒篱筹备会发言比对，声纹吻合 98.9%；23:34 还有凸轮落进布袋的轻响。她交回的白手套缺了右手，袖口检出死者血迹。
+              - type: add_evidence
+                evidence: p118_voiceprint_shu
+      - type: dialogue
+        speaker: suye
+        text: 舒篱 23:26 进钟室，23:33 因版权账与岑鹤年争执，23:35 用校音锤击倒他，23:38 把拆下的第十二响凸轮藏进钟绳柜，23:44 切入 22:17 彩排带伪造零点十二响，23:49 离开；阮桐 23:56 才进门，却被当成了凶手。
+      - type: gate
+        text: 两日终审前还缺关键证物。请把现场、尸检、校音锤与灭音毡、广播机房、彩排带、第十二响凸轮、值班门禁与版权账再查一遍。
+        fallback: investigation12
+        requiresEvidence:
+          - p105_chime_scene
+          - p106_autopsy_chime
+          - p107_tuning_hammer
+          - p108_mute_felt
+          - p109_tape_deck
+          - p110_chime_spectrum
+          - p111_broadcast_log
+          - p112_twelfth_cam
+          - p113_duty_roster
+          - p114_chime_access_log
+          - p115_rehearsal_tape
+          - p116_sponsor_ledger
+          - p117_victim_recorder
+          - p118_voiceprint_shu
+          - p119_glove_fiber
+          - p120_contract_audit
+        requiresProfiles:
+          - cen_henian
+          - ruan_tong
+          - shu_li
+          - he_ting
+          - pei_hong
+          - luo_qi
+      - type: goto
+        scene: trial12_day1
+
+  - id: trial12_day1
+    title: 终审第一日 · 零点十二响的来历
+    music: turnabout
+    background: courtroom
+    day: 27
+    location: 海雾镇旧法院 · 百年守夜礼特别法庭
+    turnabout: A57
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。百年守夜礼零点，守夜礼总监岑鹤年死在守夜钟室，校钟学徒阮桐被控故意杀人并破坏守夜钟。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 阮桐 23:56 进入钟室，零点整因转正争执用校音锤击杀岑鹤年，并拆走第十二响凸轮破坏守夜礼；零点广播里岑总监还在致辞，她行凶的时间铁证如山。
+      - type: dialogue
+        speaker: suye
+        text: 检方的时间线建立在一段零点广播上。可岑鹤年 23:35 已经遇害，实体守夜钟少了一个凸轮，零点广播里的十二响只能来自别处。请允许重建死者最后的记忆。
+      - type: dialogue
+        speaker: judge
+        text: 准许。先进行死者记忆重建，再传召第一日证人。
+      - type: mechanism
+        id: m_c12_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用守夜钟室照片、尸检报告、校音锤、灭音毡、门禁记录与录音笔，修正岑鹤年最后的视觉、听觉、触觉与嗅觉，锁定 23:35 的校音锤与白手套。
+        rounds:
+          - prompt: 视觉：岑鹤年最后看见的是谁，手里拿着什么？
+            sense: 视觉
+            correct:
+              - v_cam12
+            hint: 门禁显示舒篱 23:26 入室、23:49 离开；凸轮拆口有白色手套纤维，录像笔 23:33 录到她闯进钟室。
+            targets:
+              - id: v_cam12
+                name: 戴着白手套拆下第十二响凸轮的舒篱
+                desc: 23:26—23:49 在钟室，凸轮与灭音毡均沾白纤维
+              - id: v_ruan12
+                name: 举着校音锤冲进来的阮桐
+                desc: 阮桐 23:56 才刷正门维修卡入室，岑鹤年已死亡
+              - id: v_bell12
+                name: 零点落下的第十二响钟锤
+                desc: 00:00 尚未到来，且第十二响凸轮已被拆走
+            success:
+              - type: narration
+                text: 视觉修正：岑鹤年最后看见的是戴着守夜礼白手套的舒篱拆下第十二响凸轮。阮桐 23:56 才入室，那时岑鹤年已倒在钟架后。
+          - prompt: 听觉：23:33 岑鹤年在钟室听见的威胁来自谁？
+            sense: 听觉
+            correct:
+              - a_shu12
+            hint: 录音笔 23:33 女声“第十二响就是你的丧钟！凸轮已经在我手里”，与舒篱声纹吻合 98.9%。
+            targets:
+              - id: a_shu12
+                name: 舒篱“你敢公开账目，第十二响就是你的丧钟”
+                desc: 声纹吻合 98.9%，23:34 有凸轮落入布袋声
+              - id: a_he12
+                name: 广播里准时响起的零点十二响
+                desc: 来自 23:44 切入的 22:17 彩排带，晚于重击
+              - id: a_ruan12
+                name: 阮桐喊“凸轮卡住了”
+                desc: 阮桐 23:56 才入室，录音中没有她的声音
+            success:
+              - type: narration
+                text: 听觉修正：23:33 与岑鹤年争执的是舒篱；她威胁“第十二响就是你的丧钟”，23:35 圆钝重击后录音笔只剩回响。
+          - prompt: 触觉：击倒岑鹤年的凶器是什么质地？
+            sense: 触觉
+            correct:
+              - h_hammer12
+            hint: 后枕圆形凹陷中心有六角压痕；1.8 公斤校音锤六角击面正好 4 厘米，击面嵌血与白纤维。
+            targets:
+              - id: h_hammer12
+                name: 校音锤的六角黄铜击面
+                desc: 1.8 公斤黄铜，击面嵌死者血迹、脑组织与白色棉纤维
+              - id: h_rope12
+                name: 钟绳与钟锤
+                desc: 岑鹤年无勒痕，钟锤停在第十一击后，创口与钟锤平面不符
+              - id: h_bell12
+                name: 第十二响凸轮的尖角
+                desc: 凸轮重 420 克，齿边无法形成 4 厘米圆形凹陷
+            success:
+              - type: narration
+                text: 触觉修正：岑鹤年感到后枕被圆钝黄铜重物击中，那是校音锤的六角击面；凶手擦净握持处，却把阮桐搬运留下的旧指纹留在柄底。
+          - prompt: 嗅觉：凶器与现场残留的气味指向什么？
+            sense: 嗅觉
+            correct:
+              - s_felt12
+            hint: 钟架底部夹层藏着沾血灭音毡，粘有黄铜锈屑、羊毛纤维、机油与白色棉纤维。
+            targets:
+              - id: s_felt12
+                name: 黄铜机油、羊毛灭音毡与白手套皂香
+                desc: 灭音毡擦拭凶器与血迹，白色棉纤维与舒篱手套一致
+              - id: s_candle12
+                name: 广场祭台的蜡烛烟味
+                desc: 广场在钟楼外，无法沾到钟架底夹层的血迹
+              - id: s_chalk12
+                name: 钟室墙面的石灰粉
+                desc: 现场无扬尘，伤口附着的深色纤维是灭音毡
+            success:
+              - type: narration
+                text: 嗅觉修正：凶器与地面血迹被羊毛灭音毡擦拭过，毡布沾着舒篱白手套的棉纤维与黄铜机油。五感重建锁定 23:26 舒篱入室、23:33 争执、23:35 重击、23:44 换带、23:49 离开。
+      - type: testimony
+        id: t77
+        title: 夜巡保安罗岐与门卫老赵 · 零点十二响
+        speaker: luo_qi
+        health: 5
+        consult: 零点广播的十二响、00:03 钟室发现、钟锤行程与门禁时间。
+        witnesses:
+          - id: luo_qi
+            name: 夜巡保安罗岐
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 罗岐与老赵一同走上证人席。两人一个守着广场钟声，一个撞开钟室门，都坚持零点广播里岑鹤年还活着。
+        statements:
+          - id: t77-s1
+            speaker: luo_qi
+            witness: luo_qi
+            text: 零点整，我在钟楼广场值守，广播里清清楚楚传来十二响钟声，全镇都听见了。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 我也听见了，十二下一下不少。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 十二响是从钟室麦克风现场传来的，还是从广播扬声器里听见的？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: think
+                text: 是从广场扬声器听见的；钟楼本体的机械声我没细数。
+          - id: t77-s2
+            speaker: guard
+            witness: guard
+            text: 钟室门 00:01 前只由我看守，没人进出；零点广播里岑总监还念了守夜致辞，他那时一定活着。
+            reactions:
+              - speaker: luo_qi
+                emotion: normal
+                text: 致辞我也听见了，跟彩排时差不多。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 彩排时的致辞已经录在母带上，正式稿却要宣布审计结果；你听见的到底是哪一版？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 他……他只说了“各位来宾，守夜礼现在开始”，没提审计。
+          - id: t77-s3
+            speaker: luo_qi
+            witness: luo_qi
+            text: 00:03 我和老赵撞开钟室，阮桐跪在岑总监旁边，校音锤滚在她脚边，钟架上只少了一个凸轮。
+            reactions:
+              - speaker: guard
+                emotion: sad
+                text: 门锁没有被撬，阮桐手里有维修卡。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 校音锤是握在她手里，还是滚在地上？凸轮是在她工具袋里找到的吗？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: think
+                text: 锤子滚在她膝边，工具袋还在门边没打开；凸轮后来是在钟绳柜底层找到的。
+          - id: t77-s4
+            speaker: guard
+            witness: guard
+            text: 零点后只有阮桐在钟室，门禁也只记录她 23:56 进门，凶手只能是她。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:56 到 00:00 只有四分钟，而岑总监在零点前已经死了；门禁真的只记录了她吗？
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 门禁……我只看了她的维修卡记录。
+        rules:
+          - statement: t77-s1
+            evidence: p110_chime_spectrum
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 频谱报告写明零点广播十二响间隔固定 2.4 秒，没有现场钟锤启动的 0.3 秒抖动，还带有 22:17 彩排底噪和清嗓声；那是录音回放。
+              - type: dialogue
+                speaker: luo_qi
+                emotion: shock
+                text: 我听见的十二响……是带子放的？
+          - statement: t77-s2
+            evidence: p106_autopsy_chime
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告把死亡时间修正为 23:32 至 23:46，最可能 23:35；零点致辞是 22:17 彩排录音，岑鹤年不可能活到零点。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 他零点前就……我守门时根本没看见另一个人进去。
+          - statement: t77-s3
+            evidence: p112_twelfth_cam
+            turnabout: A56
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！第十二响凸轮是在钟绳柜底层找到的，拆口有新鲜机油和白色棉手套纤维，柜门 23:38 由总务万能卡开启；阮桐的工具袋在门边未打开，她只是发现尸体后碰了校音锤。
+              - type: dialogue
+                speaker: luo_qi
+                emotion: shock
+                text: 凸轮不是从她工具袋里掉出来的……是总务的万能卡开的柜？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 那钟室 23:26 到 23:49 还有谁进去过？
+          - statement: t77-s4
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟室门禁记录显示舒篱 23:26:18 进入、23:49:42 离开，阮桐 23:56:20 才刷维修卡进门；死亡窗口内只有舒篱在钟室。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 舒总务……她说 23:20 就去广场了。
+      - type: testimony
+        id: t78
+        title: 录音师贺汀与电力工程师裴泓 · 广播里的“直播”
+        speaker: he_ting
+        health: 5
+        consult: 零点广播是否直播、谁有权限切换卡座、母带标签为何写着零点直播。
+        witnesses:
+          - id: he_ting
+            name: 钟声录音师贺汀
+          - id: pei_hong
+            name: 电力工程师裴泓
+        intro:
+          - type: narration
+            text: 贺汀抱着电平记录本，裴泓拿着广播系统权限表；两人都曾签过“零点直播正常”的机房记录。
+        statements:
+          - id: t78-s1
+            speaker: he_ting
+            witness: he_ting
+            text: 零点守夜钟声由钟室麦克风实时送入广播，我全程盯着电平表，没有切换过录音带。
+            reactions:
+              - speaker: pei_hong
+                emotion: normal
+                text: 系统设定的是零点自动直播，我也没动过主机柜。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你盯的是哪一块电平表？主机柜日志显示 23:44 有一次手动切入。
+              - type: dialogue
+                speaker: he_ting
+                emotion: sweat
+                text: 我盯的是总输出表，卡座回放也会亮同样的电平灯……
+          - id: t78-s2
+            speaker: pei_hong
+            witness: pei_hong
+            text: 手动切换必须总务舒篱的钥匙和我签字的检修单，不可能有人偷偷换带。
+            reactions:
+              - speaker: he_ting
+                emotion: think
+                text: 23:40 舒总务说要去机房检查延时器，我没跟她一起进去。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你签过 23:44 的检修单吗？还是她拿着你的权限卡？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: sweat
+                text: 我没签过……但总务有一张备用卡，可以刷开主机柜。
+          - id: t78-s3
+            speaker: he_ting
+            witness: he_ting
+            text: 零点广播里的十二响音色饱满、没有钟室广播啸叫，所以一定是现场真钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果带子是在钟室用线路直接录的彩排，也不会出现现场广播啸叫，对不对？
+              - type: dialogue
+                speaker: he_ting
+                emotion: think
+                text: 对……线路直录的十二响反而更干净，我刚才忽略了。
+          - id: t78-s4
+            speaker: pei_hong
+            witness: pei_hong
+            text: 23:50 后我一直在配电间，只看见舒篱说去机房检查；但我没见她动过任何开关。
+            reactions:
+              - speaker: he_ting
+                emotion: sweat
+                text: 我也以为她只是例行检查……
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 机房主机柜的电子日志会留下刷卡人和切换时刻，要当庭核对吗？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: sweat
+                text: 如果日志有记录……那她确实进去过。
+        rules:
+          - statement: t78-s1
+            evidence: p111_broadcast_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 广播日志写明 23:44:12 总务卡刷开主机柜，23:44:30 手动从直播切入卡座，00:06:10 切回；操作账号是 shu_li，不是自动直播。
+              - type: dialogue
+                speaker: he_ting
+                emotion: shock
+                text: 手动切入……我的电平表只看见回放灯亮，以为是直播。
+          - statement: t78-s2
+            evidence: p113_duty_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 值班表备案写明 23:20 至 23:55 本由舒篱负责锁钟室、管理广播延时器；她能拿备用卡开主机柜，不需要你的签字。
+              - type: dialogue
+                speaker: pei_hong
+                emotion: shock
+                text: 她有总务万能卡……我签的权限表根本管不住她。
+          - statement: t78-s3
+            evidence: p115_rehearsal_tape
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 22:17 彩排带同样录下饱满的十二响，还在第十二响前留下陆听潮清嗓和“再敲一遍”；零点广播的波形与它逐帧一致。
+              - type: dialogue
+                speaker: he_ting
+                emotion: shock
+                text: 逐帧一致……零点播的是彩排带，不是现场。
+          - statement: t78-s4
+            evidence: p109_tape_deck
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卡座里装着“守夜礼彩排 22:17”母带，带盒内圈盖总务办公室签收章；回放键机械锁定，不是定时自动播放。
+              - type: dialogue
+                speaker: pei_hong
+                emotion: sweat
+                text: 她借出过彩排带……还把它留在了机器里。
+      - type: testimony
+        id: t79
+        title: 总务舒篱初审 · 23:20 后的不在场
+        speaker: shu_li
+        health: 5
+        consult: 舒篱 23:20 后的行踪、值班表是谁改的、钟声版权账目。
+        witnesses:
+          - id: shu_li
+            name: 守夜礼总务舒篱
+          - id: luo_qi
+            name: 夜巡保安罗岐
+        intro:
+          - type: narration
+            text: 舒篱整理着白色礼服的袖口走上证人席，礼貌地向审判长点头，声音平稳。
+        statements:
+          - id: t79-s1
+            speaker: shu_li
+            witness: shu_li
+            text: 23:20 我检查完钟室就离开，去广场舞台确认守夜流程，之后再没回过钟楼。
+            reactions:
+              - speaker: luo_qi
+                emotion: normal
+                text: 我 23:25 左右在广场看见舒总务在指挥摆蜡烛。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 从钟室到广场要几分钟？你离开钟室时门禁刷的是哪张卡？
+              - type: dialogue
+                speaker: shu_li
+                emotion: normal
+                text: 五分钟足够；我刷的是总务卡，门禁应该有记录。
+          - id: t79-s2
+            speaker: shu_li
+            witness: shu_li
+            text: 值班表上 23:20 到 23:55 是阮桐独自锁钟室，她有钥匙和校音锤，只有她能拆凸轮。
+            reactions:
+              - speaker: luo_qi
+                emotion: think
+                text: 值班表上确实是阮桐的名字，不过涂改处盖着总务章。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 档案室备案的原表写的是谁？为什么现场表上的字迹和你的签到一样？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我……只是按临时调整改了一下班次。
+          - id: t79-s3
+            speaker: luo_qi
+            witness: luo_qi
+            text: 我 23:25 看见舒总务在广场指挥蜡烛，23:40 她还在台上，所以她没有作案时间。
+            reactions:
+              - speaker: shu_li
+                emotion: smile
+                text: 罗保安记得很清楚，广场不少人都能作证。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:25 到 23:40 之间，你一直看着她本人，没有离开过视线吗？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: think
+                text: 23:27 我去巡钟楼二层，23:40 回广场时才又看见她。
+          - id: t79-s4
+            speaker: shu_li
+            witness: shu_li
+            text: 钟声版权和赞助账都是岑总监亲自管的，我从没经手过一分钱，也没理由害他。
+            reactions:
+              - speaker: luo_qi
+                emotion: shock
+                text: 可钟楼机房的钥匙和钟绳柜都是总务在管……
+            press:
+              - type: dialogue
+                speaker: suye
+                text: “篱声文化”的银行授权人是谁？120 万布置费的经手人又是谁？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 那是……总监授权我代办的日常账目。
+        rules:
+          - statement: t79-s1
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录显示你 23:26:18 刷总务卡进入钟室、23:49:42 才离开，期间没有重复刷卡故障；你根本没有 23:20 离开。
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我只是回去拿蜡烛……门禁时间可能不准。
+              - type: dialogue
+                speaker: luo_qi
+                emotion: shock
+                text: 舒总务 23:26 还在钟室？我 23:25 看见的难道是……
+          - statement: t79-s2
+            evidence: p113_duty_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 档案室备案原表写明 23:20 至 23:55 由你负责锁钟室、管钟绳柜与广播延时器；现场表上的“阮桐”是你手写涂改并盖了私章。
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 临时换班而已，我有权调整。
+              - type: dialogue
+                speaker: luo_qi
+                emotion: think
+                text: 可档案原表不是这样写的……
+          - statement: t79-s3
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 你 23:26 到 23:49 在钟室，正好覆盖 23:35 的死亡时间；罗保安 23:27 离开广场去巡楼，他 23:40 再看见的只是广场上的背影或旁人。
+              - type: dialogue
+                speaker: luo_qi
+                emotion: shock
+                text: 23:27 到 23:40 我确实不在广场……我没看清台上是谁。
+              - type: dialogue
+                speaker: shu_li
+                emotion: angry
+                text: 罗岐，你别乱说！
+          - statement: t79-s4
+            evidence: p116_sponsor_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 赞助账写明“篱声文化”三年收取百年钟声版权费 300 万，实际控制人是你舒篱；你还用重复发票报销了 120 万布置费。
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 那是公司正常营业收入，不是我的钱。
+              - type: dialogue
+                speaker: luo_qi
+                emotion: shock
+                text: 120 万布置费……广场蜡烛和花架根本用不了那么多。
+      - type: testimony
+        id: t80
+        title: 校钟学徒阮桐初审 · 钟室里的十一声
+        speaker: ruan_tong
+        health: 5
+        consult: 阮桐入室时间、实体钟只敲十一下、校音锤指纹与凸轮去向。
+        witnesses:
+          - id: ruan_tong
+            name: 校钟学徒阮桐
+          - id: lu_tingchao
+            name: 老钟匠陆听潮
+        intro:
+          - type: narration
+            text: 阮桐的眼眶还红着，坐上证人席时下意识摸了摸空着的工具袋；陆听潮站在她身侧。
+        statements:
+          - id: t80-s1
+            speaker: ruan_tong
+            witness: ruan_tong
+            text: 我 23:56 进钟室准备零点守夜，岑总监让我先检查钟绳；我进去时他已经倒在钟架后，地上有血。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: sad
+                text: 她 23:50 才从我工坊上楼，我在楼下锁门时还看见她拿着工具袋。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你进门时门锁着吗？有没有看见其他人从钟室离开？
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: sad
+                text: 门没锁，里面只有岑总监；我喊他不动，才蹲下去看他后脑的伤。
+          - id: t80-s2
+            speaker: ruan_tong
+            witness: ruan_tong
+            text: 零点整我亲耳听见钟架只敲了十一声，第十二下没有落下；我伸手去摸才发现第十二响凸轮不见了。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: think
+                text: 守夜钟少一个凸轮，钟锤就只能走十一次行程。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 广播里响的是十二声，钟室里却只有十一声，你当时不觉得奇怪吗？
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: shock
+                text: 我以为广播线路有延迟，直到看见外面的人都说听见十二响才害怕。
+          - id: t80-s3
+            speaker: ruan_tong
+            witness: ruan_tong
+            text: 校音锤是总监让我拿的，我碰过手柄，但我没有打他；我听到广播里传来十二响，可钟室里真的只有十一声。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: normal
+                text: 她的左手旧指纹一直留在工具柄底，搬锤子时就会沾上。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你碰过校音锤以后擦过手柄吗？为什么握持处干干净净？
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: sweat
+                text: 我没有擦……我碰到的都是血，手抖得拿不住。
+          - id: t80-s4
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 第十二响凸轮是我 22:50 亲手校过的，当时十二响齐全；有人在我离开后拆走了它。
+            reactions:
+              - speaker: ruan_tong
+                emotion: normal
+                text: 陆师傅校完钟还签了保养表。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 22:50 以后谁还能接近钟轮？拆凸轮需要什么工具和钥匙？
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: think
+                text: 钟室和钟绳柜总务都能进，拆凸轮只要一把小扳手，不需要专业工具。
+        rules:
+          - statement: t80-s1
+            evidence: p106_autopsy_chime
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检证明岑鹤年死于 23:32 至 23:46，最可能 23:35；阮桐 23:56 才进钟室，她进门时岑鹤年已经遇害。
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: sad
+                text: 我进去时他身体已经凉了……我真的以为他只是晕倒。
+          - statement: t80-s2
+            evidence: p110_chime_spectrum
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 频谱报告证实实体守夜钟缺少第十二响凸轮，只能敲十一下；零点广播的十二响每响间隔固定 2.4 秒，是 22:17 录音回放。
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: shock
+                text: 钟室里真的只有十一声……广播里多出来的一声是带子放的！
+          - statement: t80-s3
+            evidence: p107_tuning_hammer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 校音锤柄底只有阮桐搬运留下的旧指纹，握持处被擦拭干净，击面嵌着死者的血和白色棉纤维；她没有擦手的动作，也没戴白手套。
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: sad
+                text: 我碰的都是锤柄底部……握持处我从没擦过。
+          - statement: t80-s4
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟室门禁显示陆听潮 22:50 校完离开后，只有舒篱 23:26:18 进入、23:49:42 离开；她在 23:38 还用万能卡打开钟绳柜藏了凸轮。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: angry
+                text: 是舒篱拆了我校好的凸轮？她根本不懂钟轮！
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: shock
+                text: 可她说 23:20 就离开钟楼了……
+      - type: testimony
+        id: t81
+        title: 法医韩青与校音员祁刻复审 · 圆槽创口
+        speaker: medical
+        health: 5
+        consult: 死亡时间修正、伤口与校音锤是否吻合、握持处为何没有新指纹。
+        witnesses:
+          - id: medical
+            name: 法医韩青
+          - id: qi_ke
+            name: 校钟员祁刻
+        intro:
+          - type: narration
+            text: 韩青把修正后的尸检报告放在台前，祁刻搬来校音锤的图纸；两人都确认先前“零点钟锤致死”的判断有误。
+        statements:
+          - id: t81-s1
+            speaker: medical
+            witness: medical
+            text: 我起初以为岑总监是零点后被钟锤撞击，但复查尸斑和血凝块后，我当庭修正死亡时间为 23:32 至 23:46。
+            reactions:
+              - speaker: qi_ke
+                emotion: normal
+                text: 那 00:00 广播里岑总监的致辞，就只能是录音了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你先前为什么把死亡时间写成零点以后？
+              - type: dialogue
+                speaker: medical
+                emotion: sad
+                text: 现场挂钟停在 23:35，我误把它当成受撞停摆，又受零点钟声先入为主影响，是我疏漏。
+          - id: t81-s2
+            speaker: medical
+            witness: medical
+            text: 伤口是直径 4 厘米的圆形凹陷伴中心六角棱，不是钟锤的平面，而是校音器的六角敲击面。
+            reactions:
+              - speaker: qi_ke
+                emotion: normal
+                text: 守夜钟钟锤是平面圆盘，直径 12 厘米，根本打不出 4 厘米创口。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 黄铜校音锤的击面尺寸能对上吗？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 完全吻合，击面锈屑与伤口黄铜成分一致。
+          - id: t81-s3
+            speaker: qi_ke
+            witness: qi_ke
+            text: 校音锤 1.8 公斤，六角击面正好 4 厘米；阮桐的左手旧指纹在手柄底部，握持处却擦净了。
+            reactions:
+              - speaker: medical
+                emotion: think
+                text: 握持处擦拭需要戴手套，否则会留下新的指印或掌纹。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 擦净握持处的人会不会留下别的痕迹？
+              - type: dialogue
+                speaker: qi_ke
+                emotion: think
+                text: 击面凹槽里卡着白色棉纤维，不是阮桐的深蓝劳保手套。
+          - id: t81-s4
+            speaker: medical
+            witness: medical
+            text: 死者鼻腔与衣领粘着灭音毡的羊毛纤维和擦拭血痕；那需要熟悉钟室工具架的人。
+            reactions:
+              - speaker: qi_ke
+                emotion: normal
+                text: 灭音毡平时成对挂在钟架侧面，外人不会知道夹层。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 毡布上除了羊毛，还检出什么？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 白色棉纤维、黄铜机油和死者的血，与校音锤击面一致。
+        rules:
+          - statement: t81-s1
+            evidence: p106_autopsy_chime
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告确认死亡窗口 23:32—23:46，第一次重击即致意识丧失；零点致辞时岑鹤年已经死亡至少十四分钟。
+              - type: dialogue
+                speaker: medical
+                text: 我确认修正后的死亡时间。
+          - statement: t81-s2
+            evidence: p107_tuning_hammer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 校音锤六角击面直径 4 厘米，与创口圆形凹陷及中心六角压痕完全吻合，击面还嵌有死者血迹与脑组织。
+              - type: dialogue
+                speaker: medical
+                text: 凶器就是这把校音锤，不是守夜钟锤。
+          - statement: t81-s3
+            evidence: p119_glove_fiber
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 手套鉴定显示校音锤击面与握持处擦拭痕沾有白色棉纤维，与舒篱交回的礼仪手套一致；阮桐配发的是深蓝帆布手套。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: shock
+                text: 是白手套擦的锤柄……总务和司仪才发白手套。
+          - statement: t81-s4
+            evidence: p108_mute_felt
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟架底夹层找到的灭音毡沾满死者血迹、黄铜锈屑与白色手套纤维，是用来擦拭凶器和地面血迹的。
+              - type: dialogue
+                speaker: medical
+                text: 血迹呈擦拭状，与毡布上的痕迹一致。
+      - type: testimony
+        id: t82
+        title: 档案员林墨与校音员祁刻复审 · 被拆下的第十二响凸轮
+        speaker: archivist
+        health: 5
+        consult: 第十二响凸轮的作用、藏在哪里、谁有钟绳柜钥匙、00:00 广播为什么不是现场声。
+        witnesses:
+          - id: archivist
+            name: 档案员林墨
+          - id: qi_ke
+            name: 校钟员祁刻
+        intro:
+          - type: narration
+            text: 林墨摊开守夜钟百年图谱，祁刻把装在证物袋里的六角心形凸轮举到灯下，拆口机油还清晰可见。
+        statements:
+          - id: t82-s1
+            speaker: archivist
+            witness: archivist
+            text: 守夜钟百年图谱标明第十二响凸轮是一枚六角心形黄铜件，拆下后钟锤只能完成十一次行程，不可能敲出第十二响。
+            reactions:
+              - speaker: qi_ke
+                emotion: normal
+                text: 图谱和我 22:50 校钟的记录一致。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果硬要敲第十二响，会是什么结果？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 钟锤到第十一击后没有凸轮抬起，会空转停住，不会发出第十二声。
+          - id: t82-s2
+            speaker: qi_ke
+            witness: qi_ke
+            text: 我在钟绳柜底层找到第十二响凸轮，上面有新拆机油痕和白色纤维；柜门要总务万能钥匙才能开。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 钟绳柜的备用钥匙一直由总务保管，阮桐只有钟室正门维修卡。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 柜门电子锁有没有记录开锁时间？
+              - type: dialogue
+                speaker: qi_ke
+                emotion: think
+                text: 有，23:38:20 刷的是总务万能卡。
+          - id: t82-s3
+            speaker: archivist
+            witness: archivist
+            text: 阮桐的维修工具箱里只有校音锤和备用指针，没有凸轮；工具清单也写明她无权拆钟轮。
+            reactions:
+              - speaker: qi_ke
+                emotion: normal
+                text: 我检查过她的工具袋，拉链都没拉开。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 拆第十二响凸轮需要专用工具吗？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 只要一把小扳手，总务办公室的工具箱里就有。
+          - id: t82-s4
+            speaker: qi_ke
+            witness: qi_ke
+            text: 钟室广播麦克风在 23:44 后被静音，现场只剩钟锤空敲声；零点从扬声器传出的十二响不是这口钟。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 广播日志也记录了静音与恢复时间。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:44 到 00:06 之间，钟室里的声音还能传到广场吗？
+              - type: dialogue
+                speaker: qi_ke
+                emotion: normal
+                text: 传不出去，麦克风被切断，只有机房卡座在放音。
+        rules:
+          - statement: t82-s1
+            evidence: p112_twelfth_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 证物台这枚六角心形凸轮就是被拆下的第十二响凸轮，拆口有新鲜机油和白手套纤维；少了它，守夜钟只能敲十一下。
+              - type: dialogue
+                speaker: archivist
+                text: 图谱、实物与行程记录三者一致。
+          - statement: t82-s2
+            evidence: p119_glove_fiber
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 凸轮拆口和钟绳柜门把上的白色棉纤维，与舒篱交回的礼仪手套一致；她的右手套缺失，袖口还检出死者血迹。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: shock
+                text: 是舒总务的万能卡开柜，也是她的白手套拆的凸轮。
+          - statement: t82-s3
+            evidence: p113_duty_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 值班表与备案原表写明钟绳柜和广播备用钥匙由总务保管，阮桐只有正门维修卡，她的工具清单里也没有拆轮权限。
+              - type: dialogue
+                speaker: archivist
+                text: 工具清单和钥匙登记完全对得上。
+          - statement: t82-s4
+            evidence: p111_broadcast_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 广播日志记录 23:44:30 手动切入卡座并静音钟室麦克风，00:06:10 才恢复直播；零点广播根本不是钟室现场声。
+              - type: dialogue
+                speaker: qi_ke
+                text: 钟室里的真钟只响了十一声。
+      - type: testimony
+        id: t83
+        title: 录音师贺汀与老匠陆听潮复审 · 22:17 彩排带
+        speaker: he_ting
+        health: 5
+        consult: 母带为何是彩排带、零点广播里的清嗓声、回放波形为何没有现场抖动。
+        witnesses:
+          - id: he_ting
+            name: 钟声录音师贺汀
+          - id: lu_tingchao
+            name: 老钟匠陆听潮
+        intro:
+          - type: narration
+            text: 贺汀把母带盒翻过来，露出内圈的总务签收章；陆听潮听完零点录音，眉头越皱越紧。
+        statements:
+          - id: t83-s1
+            speaker: he_ting
+            witness: he_ting
+            text: 我先前坚持零点广播是现场直播，现在我当庭翻供：母带盒里装的是 22:17 彩排带，标签被换过，我却在电平表上漏看了回放灯。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: shock
+                text: 你当庭改口，是因为发现了带子上的什么？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么现在能确定是彩排带，而不是现场母带？
+              - type: dialogue
+                speaker: he_ting
+                emotion: sweat
+                text: 内圈编号 L-217 是彩排带，而且带子里有陆师傅清嗓的声音。
+          - id: t83-s2
+            speaker: he_ting
+            witness: he_ting
+            text: 彩排带录下了完整十二响，还在第十二响前留下陆师傅清嗓和一句“再敲一遍”；零点广播里也有同样的清嗓。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: sweat
+                text: 我彩排时确实清过嗓，还让徒弟再敲一遍。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 零点正式守夜时，陆师傅也在钟室清嗓了吗？
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: normal
+                text: 没有，零点我一直在楼下，钟室只有阮桐。
+          - id: t83-s3
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 22:17 彩排时我确实清过嗓，还让徒弟再敲一遍；那卷带子只有机房和总务办公室各存一份。
+            reactions:
+              - speaker: he_ting
+                emotion: normal
+                text: 机房原带 23:30 还在架上，总务办公室那份 23:38 被签收借出。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 总务办公室的彩排带是谁保管、谁签收的？
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: think
+                text: 是舒总务，她说零点要留档纪念。
+          - id: t83-s4
+            speaker: he_ting
+            witness: he_ting
+            text: 频谱显示广播十二响每响间隔固定 2.4 秒、没有零点真钟启动时的 0.3 秒抖动，是带速稳定的录音回放。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: normal
+                text: 真钟每一下都有钟锤回弹，间隔不会一模一样。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场钟声和回放最大的区别在哪里？
+              - type: dialogue
+                speaker: he_ting
+                emotion: normal
+                text: 现场有 0.3 秒自然抖动与启动底噪，回放带速稳定，还带着彩排翻谱声。
+        rules:
+          - statement: t83-s1
+            evidence: p109_tape_deck
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卡座里这卷母带内圈盖总务办公室签收章、编号 L-217，实际录音是 22:17 彩排；标签是后来换成“零点直播”的。
+              - type: dialogue
+                speaker: he_ting
+                emotion: sweat
+                text: 我确认当庭更正，零点播的是这卷彩排带。
+          - statement: t83-s2
+            evidence: p115_rehearsal_tape
+            turnabout: A57
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！22:17 彩排带完整录下十二响、陆听潮清嗓与“再敲一遍”，零点广播的波形逐帧一致；零点真钟少一个凸轮，只能响十一下。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 那声清嗓……是我 22:17 彩排时留下的！
+              - type: dialogue
+                speaker: he_ting
+                emotion: shock
+                text: 零点播的是彩排带，岑总监的致辞也是彩排稿。
+          - statement: t83-s3
+            evidence: p111_broadcast_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 广播日志记录 23:38 舒篱以总务签收章借出彩排带，23:44:30 用总务卡切入卡座，00:06 才恢复直播。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: angry
+                text: 是舒篱借走了我的彩排带！
+          - statement: t83-s4
+            evidence: p110_chime_spectrum
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 频谱报告证实零点十二响间隔固定 2.4 秒、无现场 0.3 秒抖动，并检出彩排底噪与清嗓声，是带速稳定的录音回放。
+              - type: dialogue
+                speaker: he_ting
+                text: 我确认频谱结论，零点广播是回放而非直播。
+      - type: testimony
+        id: t84
+        title: 电力工程师裴泓与保安罗岐复审 · 广播机房的两分钟
+        speaker: pei_hong
+        health: 5
+        consult: 谁在 23:44 切换了广播、23:47 谁从机房出来、零点致辞为何不是正式稿。
+        witnesses:
+          - id: pei_hong
+            name: 电力工程师裴泓
+          - id: luo_qi
+            name: 夜巡保安罗岐
+        intro:
+          - type: narration
+            text: 裴泓带着广播机房主机日志，罗岐拿着夜巡路线图；两人在庭上重新核对 23:44 到 23:47 的每一分钟。
+        statements:
+          - id: t84-s1
+            speaker: pei_hong
+            witness: pei_hong
+            text: 我 23:50 在配电间做测试，广播机房当时没有门禁记录，我一直以为是系统自动回放，不是人为切换。
+            reactions:
+              - speaker: luo_qi
+                emotion: think
+                text: 机房正门那晚确实没有刷开记录，但侧门能直接到钟楼二层。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 主机柜日志和机房正门门禁是两套系统吗？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: think
+                text: 是两套，主机柜刷卡会单独留痕。
+          - id: t84-s2
+            speaker: pei_hong
+            witness: pei_hong
+            text: 可主机日志显示 23:44:12 有总务卡刷开主机柜，23:44:30 手动切入卡座，00:06 才切回直播；那只能是舒篱。
+            reactions:
+              - speaker: luo_qi
+                emotion: shock
+                text: 23:47 我正好看见舒总务从机房侧门出来。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 手动切入是按下播放键，还是系统定时任务？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: normal
+                text: 是机械回放键锁定，系统里根本没有定时回放任务。
+          - id: t84-s3
+            speaker: luo_qi
+            witness: luo_qi
+            text: 我 23:47 巡到钟楼二层，看见总务舒篱从机房侧门出来，袖口沾着黄铜机油，她说只是检查蜡烛。
+            reactions:
+              - speaker: pei_hong
+                emotion: shock
+                text: 机房侧门通向主机柜后方，检查蜡烛不用走那里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你看见她手里拿着什么吗？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: think
+                text: 她抱着一个带总务签收章的磁带盒，右手戴着白手套。
+          - id: t84-s4
+            speaker: pei_hong
+            witness: pei_hong
+            text: 零点广播里岑总监的致辞是 22:17 彩排时录的“各位来宾，守夜礼现在开始”，正式稿里他会宣布审计结果。
+            reactions:
+              - speaker: luo_qi
+                emotion: normal
+                text: 难怪致辞那么短，跟彩排时一模一样。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 正式稿现在在哪里？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: normal
+                text: 岑总监的日程本里有终止函草稿，写着零点后交给检方。
+        rules:
+          - statement: t84-s1
+            evidence: p111_broadcast_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 广播主机日志记录 23:44:12 总务卡刷开主机柜、23:44:30 手动切入卡座、00:06:10 切回直播，操作人账号 shu_li，不是自动回放。
+              - type: dialogue
+                speaker: pei_hong
+                emotion: sweat
+                text: 我当庭更正，不是系统自动任务，是舒篱手动切换。
+          - statement: t84-s2
+            evidence: p109_tape_deck
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卡座回放键机械锁定在按下位置，没有定时任务；机器里装的正是内圈盖总务办公室签收章的 22:17 彩排带。
+              - type: dialogue
+                speaker: pei_hong
+                text: 她亲手按下播放键，把彩排带当成零点直播放了出去。
+          - statement: t84-s3
+            evidence: p112_twelfth_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 舒篱袖口的黄铜机油和凸轮拆口一致；她 23:38 把凸轮藏进钟绳柜，23:44 再到机房切换广播。
+              - type: dialogue
+                speaker: luo_qi
+                text: 我 23:47 看见的确实是她，手里还抱着磁带盒。
+          - statement: t84-s4
+            evidence: p115_rehearsal_tape
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 22:17 彩排带里岑鹤年只念了彩排稿“各位来宾，守夜礼现在开始”，从未提审计；零点广播就是这段录音。
+              - type: dialogue
+                speaker: pei_hong
+                text: 所以检方说“零点岑总监还活着”完全不成立。
+      - type: dialogue
+        speaker: judge
+        text: 第一日庭审到此结束。零点广播的十二响已确认来自 22:17 彩排带，明日继续审理版权账目与凶手身份。
+      - type: goto
+        scene: trial12_day2
+
+  - id: trial12_day2
+    title: 终审第二日 · 第十二响归零与十二票
+    music: turnabout
+    background: courtroom
+    day: 28
+    location: 海雾镇旧法院 · 百年守夜礼特别法庭
+    turnabout: A60
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 继续开庭。第一日已确认零点广播的十二响来自 22:17 彩排带，岑鹤年死于 23:32 至 23:46。检方仍坚持阮桐行凶，请双方继续举证。
+      - type: dialogue
+        speaker: yanduo
+        text: 即使死亡时间提前，23:32 至 23:46 之间钟室门禁显示舒篱曾进入，但她只是核对版权账；真正持校音锤、被岑鹤年召见的仍是阮桐。
+      - type: dialogue
+        speaker: suye
+        text: 那请检方解释：为什么凶器击面和擦拭用的灭音毡上都有白色手套纤维，而阮桐只有深蓝劳保手套？为什么钟绳柜 23:38 刷的是总务万能卡？
+      - type: dialogue
+        speaker: judge
+        text: 传召第二日证人。先由总务舒篱复审。
+      - type: testimony
+        id: t85
+        title: 总务舒篱复审 · 白手套与万能钥匙
+        speaker: shu_li
+        health: 5
+        consult: 舒篱进出钟室时间、白手套去向、万能钥匙保管、23:30 走廊里的争吵声。
+        witnesses:
+          - id: shu_li
+            name: 守夜礼总务舒篱
+          - id: he_ting
+            name: 钟声录音师贺汀
+        intro:
+          - type: narration
+            text: 舒篱第二次走上证人席，白礼服袖口已经换过，但右手一直藏在袖中；贺汀被传召旁证走廊里听见的争吵。
+        statements:
+          - id: t85-s1
+            speaker: shu_li
+            witness: shu_li
+            text: 我承认 23:26 回钟室拿过蜡烛，但只待了两分钟；23:29 就离开，门禁 23:49 是重复刷卡故障。
+            reactions:
+              - speaker: he_ting
+                emotion: think
+                text: 我 23:30 经过钟室走廊时，里面明明还有人在争吵。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁系统有“重复刷卡故障”记录吗？23:29 到 23:49 的二十分钟你在哪里？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我在楼梯间整理手套……故障记录要问工程部。
+          - id: t85-s2
+            speaker: shu_li
+            witness: shu_li
+            text: 我的白手套在整理祭台时弄丢了，谁捡到都可能戴；纤维不能证明我在钟室。
+            reactions:
+              - speaker: he_ting
+                emotion: normal
+                text: 白手套是总务统一发的，哪一副有编号登记。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你交回的那副手套，左右手都在吗？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 右手……右手可能在广场弄丢了。
+          - id: t85-s3
+            speaker: shu_li
+            witness: shu_li
+            text: 钟绳柜的万能钥匙一直挂在我办公室，谁都能拿；凸轮沾到我的手套纤维也不奇怪。
+            reactions:
+              - speaker: he_ting
+                emotion: think
+                text: 万能卡有刷卡记录，钥匙可以放回，卡却会留下时间。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:38 钟绳柜是谁的卡刷开的？你的办公室有谁能拿到万能卡？
+              - type: dialogue
+                speaker: shu_li
+                emotion: angry
+                text: 办公室人来人往，我不能替所有人保管卡。
+          - id: t85-s4
+            speaker: he_ting
+            witness: he_ting
+            text: 我 23:30 经过钟室走廊，听见里面有人争吵，女声说“账目公开，第十二响就是你的丧钟”；我当时没敢停。
+            reactions:
+              - speaker: shu_li
+                emotion: shock
+                text: 你听错了！那是……那是排练台词！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你听见那个女声还说了什么？
+              - type: dialogue
+                speaker: he_ting
+                emotion: sweat
+                text: 她还说“凸轮已经在我手里，没人知道零点放的是带子”。
+        rules:
+          - statement: t85-s1
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录显示你 23:26:18 进入、23:49:42 才离开，系统没有任何重复刷卡故障；23:30 贺汀还听见你在钟室争吵。
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我……我在楼梯间，门禁可能把经过也算进去了。
+              - type: dialogue
+                speaker: he_ting
+                text: 门禁只记录进入和离开钟室，不会记录走廊经过。
+          - statement: t85-s2
+            evidence: p108_mute_felt
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟架底夹层找到的沾血灭音毡上有你的白色手套纤维和死者血迹；毡布是 23:35 行凶后用来擦血迹的，不可能在祭台弄丢。
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 我的手套纤维……怎么会跑到钟架底下？
+          - statement: t85-s3
+            evidence: p112_twelfth_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 第十二响凸轮藏在钟绳柜底层，拆口有新鲜机油与你的白手套纤维；柜门 23:38:20 刷的是总务万能卡。
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 万能卡……也许是我之前开柜忘了记录。
+          - statement: t85-s4
+            evidence: p117_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 岑鹤年录音笔 23:33 录下同一句话“你敢公开账目，第十二响就是你的丧钟！凸轮已经在我手里”，23:35 一声重击后静默。
+              - type: dialogue
+                speaker: he_ting
+                emotion: shock
+                text: 我在走廊听见的就是这段！
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 录音笔……他居然一直开着录音笔？
+      - type: testimony
+        id: t86
+        title: 财政监理方知微与档案员林墨复审 · 钟声版权账
+        speaker: fang_zhiwei
+        health: 5
+        consult: “篱声文化”版权费、120 万布置费、续约附加条款与岑鹤年终止函草稿。
+        witnesses:
+          - id: fang_zhiwei
+            name: 财政监理方知微
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 方知微把版权与赞助账册摊开，林墨取出岑鹤年锁在档案柜里的日程本副本；账页上的“篱声文化”被红笔圈了三次。
+        statements:
+          - id: t86-s1
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 守夜礼赞助与钟声版权账显示，百年钟声的广播版权和纪念唱片由“篱声文化”独家代理，三年收了 300 万。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 档案室保存的正式代理合同签名是岑总监，但附加条款把续约权交给了总务舒篱。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: “篱声文化”的实际控制人是谁？这笔钱最终进了谁的口袋？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: normal
+                text: 工商登记实际控制人是舒篱，账户授权也是她本人。
+          - id: t86-s2
+            speaker: archivist
+            witness: archivist
+            text: 正式代理合同附加条款把续约权交给总务舒篱；岑总监 23:10 查档后非常生气。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: normal
+                text: 他 23:25 还让我准备终止函。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 岑总监查档时说了什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: sad
+                text: 他说“百年钟声不能变成一个人的私产，零点必须把账目公开”。
+          - id: t86-s3
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 岑总监 23:25 让我起草终止函：零点守夜礼后公开审计“篱声文化”的 120 万布置费与重复报销。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 录音笔 23:25 也录到他自语要交检方。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 终止函一旦公开，舒篱会失去什么？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: normal
+                text: 版权代理被撤销，300 万要追缴，120 万虚报还要刑责。
+          - id: t86-s4
+            speaker: archivist
+            witness: archivist
+            text: 终止函草稿夹在岑总监日程本里，落款 23:25，写明“若本人零点未能宣布，请将审计材料交检方”。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: shock
+                text: 他写这句话时，是不是已经预感到有人会阻止他？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 副本为什么指定交给辩护律师？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 岑总监说，若他出事，最可能被嫁祸的是当晚进钟室的学徒。
+        rules:
+          - statement: t86-s1
+            evidence: p116_sponsor_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 账册写明“篱声文化”三年收取百年钟声版权费 300 万，实际控制人舒篱；另有 120 万布置费重复报销。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 每一笔都有舒篱签字或授权。
+          - statement: t86-s2
+            evidence: p120_contract_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 终止函草稿逐条撤销“篱声文化”版权代理、追缴 300 万与 120 万，并写明零点后向检方移交凭证；岑鹤年 23:10 查的正是这份合同。
+              - type: dialogue
+                speaker: archivist
+                text: 合同、账册与终止函三份完全对得上。
+          - statement: t86-s3
+            evidence: p117_victim_recorder
+            turnabout: A58
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 录音笔 23:25 清楚录下岑鹤年自语：“零点宣布终止函，300 万版权费与 120 万虚报全部交检方。”这足以让舒篱失去代理权、名誉与自由。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 时间、金额和终止函一字不差。
+              - type: dialogue
+                speaker: shu_li
+                emotion: angry
+                text: 那只是岑鹤年单方面要毁约！
+          - statement: t86-s4
+            evidence: p120_contract_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 终止函落款 23:25，附注“若本人零点未能宣布，请档案室林墨将副本交苏叶”；这表明岑鹤年已预料自己会被灭口。
+              - type: dialogue
+                speaker: archivist
+                text: 我按他的交代一直保存副本，直到今天开庭。
+      - type: testimony
+        id: t87
+        title: 录音师贺汀与法医韩青复审 · 录音笔里的 23:33
+        speaker: he_ting
+        health: 5
+        consult: 录音笔连续内容、23:33 威胁、23:35 重击声与死亡窗口、声纹比对结果。
+        witnesses:
+          - id: he_ting
+            name: 钟声录音师贺汀
+          - id: medical
+            name: 法医韩青
+        intro:
+          - type: narration
+            text: 贺汀把录音笔的播放设备接入法庭扩音器，韩青拿着尸检时间表站在一旁；扩音器里先传出翻纸声。
+        statements:
+          - id: t87-s1
+            speaker: he_ting
+            witness: he_ting
+            text: 岑总监随身的录音笔有 23:25 到 23:36 的连续录音，23:25 他自言自语确认终止函，23:33 舒篱闯进来。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 23:36 停止录音的时间也符合他当场失去意识。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 录音有没有剪辑或停顿的痕迹？
+              - type: dialogue
+                speaker: he_ting
+                emotion: normal
+                text: 文件连续无剪辑，钟室回响和翻纸声一直在同一底噪上。
+          - id: t87-s2
+            speaker: he_ting
+            witness: he_ting
+            text: 录音里女声说“你拆我台，我就让你听不到第十二响”，23:35 一声圆钝金属重击后只剩钟室回声。
+            reactions:
+              - speaker: medical
+                emotion: shock
+                text: 那声重击的钝响，与我推定的第一次致命伤吻合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 重击之前，录音里还有别的声响吗？
+              - type: dialogue
+                speaker: he_ting
+                emotion: think
+                text: 23:34 有一声金属件落进布袋的轻响，像是什么东西被拆下来。
+          - id: t87-s3
+            speaker: medical
+            witness: medical
+            text: 23:35 的重击声与我推定的死亡时间吻合；伤口出血量和血凝块也显示他当场失去意识，不可能再受二次击打。
+            reactions:
+              - speaker: he_ting
+                emotion: normal
+                text: 录音 23:35 后确实再没有岑总监的声音。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 从重击到录音停止，大约多久？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 不到一分钟，人会迅速失去意识；之后只有钟室回响。
+          - id: t87-s4
+            speaker: he_ting
+            witness: he_ting
+            text: 我把录音里的女声与舒篱在守夜礼筹备会的发言比对，声纹吻合度 98.9%，且录音中她还说出“凸轮在我手里”。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 声纹与死亡时间、凶器创口都指向同一个人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 声纹报告有没有排除剪辑拼接的可能？
+              - type: dialogue
+                speaker: he_ting
+                emotion: normal
+                text: 没有，共振峰与背景底噪连续一致，确认是舒篱本人现场说话。
+        rules:
+          - statement: t87-s1
+            evidence: p117_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 录音笔文件从 23:25 连续录到 23:36：23:25 岑鹤年自语终止函，23:33 舒篱闯进钟室，中间没有剪辑断点。
+              - type: dialogue
+                speaker: he_ting
+                text: 我确认录音连续完整。
+          - statement: t87-s2
+            evidence: p117_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 录音中舒篱明确说“你敢公开账目，第十二响就是你的丧钟！凸轮已经在我手里”，23:35 圆钝重击后岑鹤年倒地；她不是来核对账目，而是来灭口。
+              - type: dialogue
+                speaker: he_ting
+                emotion: sweat
+                text: 那声金属轻响，就是凸轮被拆下装袋的声音。
+          - statement: t87-s3
+            evidence: p106_autopsy_chime
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告确认死亡窗口 23:32—23:46，第一次重击即造成不可逆颅骨骨折，23:35 后岑鹤年不可能再存活或呼救。
+              - type: dialogue
+                speaker: medical
+                text: 录音 23:35 的重击声与尸检完全吻合。
+          - statement: t87-s4
+            evidence: p118_voiceprint_shu
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 声纹报告确认录音笔 23:33 女声与舒篱筹备会发言吻合 98.9%，并记录“凸轮已经在我手里”与“让你听不到第十二响”。
+              - type: dialogue
+                speaker: he_ting
+                text: 声纹就是舒总务本人。
+      - type: testimony
+        id: t88
+        title: 总务舒篱当庭翻供 · 白手套与灭音毡
+        speaker: shu_li
+        health: 5
+        consult: 舒篱翻供后的时间线、钟室门缝里的白手套、灭音毡与手套纤维证据。
+        witnesses:
+          - id: shu_li
+            name: 守夜礼总务舒篱
+          - id: luo_qi
+            name: 夜巡保安罗岐
+          - id: he_ting
+            name: 钟声录音师贺汀
+        intro:
+          - type: narration
+            text: 舒篱深吸一口气，终于改口；罗岐被传召补充 23:38 巡逻所见，贺汀旁证录音时间。法庭里的旁听席安静下来。
+        statements:
+          - id: t88-s1
+            speaker: shu_li
+            witness: shu_li
+            text: 我改口：我 23:26 确实进了钟室，但只是和岑总监争执版权账，我离开时他还活着。
+            reactions:
+              - speaker: he_ting
+                emotion: shock
+                text: 可录音笔 23:35 重击后，岑总监再没有声音。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你“离开”时是几点？录音笔录到 23:33 你还在威胁他拆了凸轮。
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我……我 23:35 就走了，他当时坐在钟架旁喘气。
+          - id: t88-s2
+            speaker: shu_li
+            witness: shu_li
+            text: 23:33 我走时他坐在钟架旁，校音锤还在阮桐的工具箱里，灭音毡也只是垫钟锤用的。
+            reactions:
+              - speaker: luo_qi
+                emotion: think
+                text: 我 23:38 看见钟室门缝里有人在擦钟架，地上有一块深色毡布。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 阮桐的工具袋在门边没打开，灭音毡为什么会在钟架底部夹层沾满血？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 那是……那是钟室平时收纳的位置。
+          - id: t88-s3
+            speaker: luo_qi
+            witness: luo_qi
+            text: 我 23:38 巡逻时，从钟室门缝看见一双白手套在擦钟架，地上有一块深色毡布；00:00 前没人再进出。
+            reactions:
+              - speaker: shu_li
+                emotion: shock
+                text: 门缝？钟室门关着，你怎么看得见！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你确定看见的是白手套，不是深蓝劳保手套？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: normal
+                text: 是白色礼仪手套，袖口还有一道暗红滚边，和舒总务礼服一样。
+          - id: t88-s4
+            speaker: shu_li
+            witness: shu_li
+            text: 白手套是守夜礼统一发的，人人都有；灭音毡上有我的纤维也不能说明我杀人。
+            reactions:
+              - speaker: he_ting
+                emotion: think
+                text: 白手套确实统一发，但编号和交回记录只有总务办公室有。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你交回的那副白手套，为什么只剩左手？袖口检出的是谁的血？
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 右手……右手洗的时候弄丢了。
+        rules:
+          - statement: t88-s1
+            evidence: p117_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 录音笔 23:33 录到你威胁“第十二响就是你的丧钟”，23:35 重击后岑鹤年立即失去意识，根本没有“还活着喘气”的片段。
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 录音……录音里连我后面的话也录到了？
+          - statement: t88-s2
+            evidence: p106_autopsy_chime
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检证明死亡窗口 23:32—23:46，第一次重击即致命；你 23:33 离开的说法与 23:35 重击录音、23:38 罗岐所见完全矛盾。
+              - type: dialogue
+                speaker: luo_qi
+                text: 23:38 在钟室里擦钟架的就是她。
+          - statement: t88-s3
+            evidence: p108_mute_felt
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟架底夹层找到的灭音毡沾满死者血迹、黄铜锈屑和白色棉纤维，正是罗岐 23:38 看见的那块深色毡布。
+              - type: dialogue
+                speaker: luo_qi
+                text: 我没看错，那块毡布后来就在证物台上。
+          - statement: t88-s4
+            evidence: p119_glove_fiber
+            turnabout: A59
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！你交回的白手套右手缺失，左手袖口检出洗擦后残留的岑鹤年血迹；凸轮、校音锤击面、灭音毡和钟绳柜门把上的白纤维，全部与你这副手套一致。
+              - type: dialogue
+                speaker: he_ting
+                emotion: shock
+                text: 纤维、血迹和编号都对上了。
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 不……我只是丢了手套……
+      - type: testimony
+        id: t89
+        title: 总务舒篱与电力工程师裴泓复审 · 第十二响凸轮
+        speaker: shu_li
+        health: 5
+        consult: 凸轮何时被拆、22:55 有没有保养工单、钟绳柜由谁在 23:38 打开。
+        witnesses:
+          - id: shu_li
+            name: 守夜礼总务舒篱
+          - id: pei_hong
+            name: 电力工程师裴泓
+        intro:
+          - type: narration
+            text: 舒篱把拆凸轮改口成“保养”，裴泓拿着钟轮保养表与柜门日志，准备逐条核对时间。
+        statements:
+          - id: t89-s1
+            speaker: shu_li
+            witness: shu_li
+            text: 第十二响凸轮是我 22:55 拆下来保养的，不是杀人后藏起来的；我忘了装回去。
+            reactions:
+              - speaker: pei_hong
+                emotion: think
+                text: 保养记录上没有 22:55 的工单。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 保养凸轮为什么不登记？为什么把它藏在钟绳柜底层而不是工具台？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我……我想着零点前装回去，怕别人乱动。
+          - id: t89-s2
+            speaker: pei_hong
+            witness: pei_hong
+            text: 钟轮保养记录 22:50 由陆师傅签完“十二响正常”，之后没有新的保养登记；22:55 拆轮没有工单。
+            reactions:
+              - speaker: shu_li
+                emotion: angry
+                text: 总务做事不用每件都写工单！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果 22:55 就拆了凸轮，22:17 彩排带为什么还有十二响？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: normal
+                text: 彩排带是 22:17 录的，当然有十二响；22:50 陆师傅校钟也证明当时凸轮还在。
+          - id: t89-s3
+            speaker: shu_li
+            witness: shu_li
+            text: 我拆下凸轮后放在钟绳柜，锁没锁好；阮桐也有机会拿走。
+            reactions:
+              - speaker: pei_hong
+                emotion: normal
+                text: 钟绳柜要总务万能卡，阮桐只有正门维修卡。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟绳柜 23:38 被打开，阮桐 23:56 才进钟室；她怎么可能在 23:38 拿走？ 
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 她……她也许提前进来了。
+          - id: t89-s4
+            speaker: pei_hong
+            witness: pei_hong
+            text: 钟绳柜 23:38 的电子锁记录刷的是总务万能卡，而阮桐 23:56 才进钟室；她根本不可能在 23:38 开柜。
+            reactions:
+              - speaker: shu_li
+                emotion: sweat
+                text: 万能卡也可能被人借走……
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 万能卡刷卡时还有指纹验证吗？
+              - type: dialogue
+                speaker: pei_hong
+                emotion: normal
+                text: 有，23:38 那次验证的是舒篱本人指纹。
+        rules:
+          - statement: t89-s1
+            evidence: p112_twelfth_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 凸轮拆口是新鲜机油痕，边缘沾着你的白手套纤维，藏在钟绳柜底层；这不是正常保养拆除，而是 23:35 行凶后藏匿。
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 拆口……可能是我保养时留下的。
+          - statement: t89-s2
+            evidence: p113_duty_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟轮保养栏 22:50 由陆听潮签字“十二响齐全正常”，之后无任何拆轮保养工单；22:55 拆轮的说法是编造的。
+              - type: dialogue
+                speaker: pei_hong
+                text: 保养表与陆师傅证词一致。
+          - statement: t89-s3
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录显示钟绳柜 23:38:20 由总务万能卡开启，阮桐 23:56:20 才进入钟室；她不可能提前拿走凸轮。
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 23:38……那时候我确实在钟楼。
+          - statement: t89-s4
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟绳柜记录与钟室门禁一致：23:38 刷总务万能卡并验证你本人指纹，阮桐尚未进入钟室，持有并藏匿凸轮的人只能是你。
+              - type: dialogue
+                speaker: pei_hong
+                text: 系统记录没有矛盾。
+      - type: testimony
+        id: t90
+        title: 门卫老赵与夜巡罗岐复审 · 零点到底响了几声
+        speaker: guard
+        health: 5
+        consult: 广播十二响与钟室实体十一声的区别、现场钟锤位置、广播何时恢复直播。
+        witnesses:
+          - id: guard
+            name: 门卫老赵
+          - id: luo_qi
+            name: 夜巡保安罗岐
+        intro:
+          - type: narration
+            text: 老赵挠着头重新站上证人席，罗岐把现场照片和广播日志并排摆好；两人都改了口供里的“十二响”。
+        statements:
+          - id: t90-s1
+            speaker: guard
+            witness: guard
+            text: 我当庭更正：零点广播里是十二响，但钟楼楼板传来的机械声只有十一下，我先前把广播和真钟混在一起了。
+            reactions:
+              - speaker: luo_qi
+                emotion: normal
+                text: 我在广场也听见广播十二响，可钟室内部确实只有十一声。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你在钟楼门口怎么能分清广播声和楼板机械声？
+              - type: dialogue
+                speaker: guard
+                emotion: think
+                text: 零点我在楼梯口，真钟的震动只有十一下，第十二下只有扬声器响。
+          - id: t90-s2
+            speaker: luo_qi
+            witness: luo_qi
+            text: 我打开钟室时钟锤停在第十一击后，第十二响凸轮槽是空的；阮桐跪在地上发抖，校音锤滚在她脚边。
+            reactions:
+              - speaker: guard
+                emotion: sad
+                text: 门没撬，维修卡只有阮桐有。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她当时有没有握锤行凶的姿势？身上有没有喷溅血迹？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: think
+                text: 她双手都是血，但袖口很干净，像是后来摸到尸体沾上的。
+          - id: t90-s3
+            speaker: guard
+            witness: guard
+            text: 00:00 广场上所有人都说是十二响，所以我也签了“十二响”的记录；其实广播还放了岑总监的彩排致辞。
+            reactions:
+              - speaker: luo_qi
+                emotion: sad
+                text: 我听见“守夜礼现在开始”就以为他活着，没细想正式稿会不一样。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 正式稿本应宣布什么？
+              - type: dialogue
+                speaker: guard
+                emotion: normal
+                text: 上午彩排时岑总监说过，零点要公开百年钟声的账目。
+          - id: t90-s4
+            speaker: luo_qi
+            witness: luo_qi
+            text: 广播在 00:06 才切回直播，那时钟室里的麦克风只传来我们的喊声；之前那一整套钟声和致辞都是带子。
+            reactions:
+              - speaker: guard
+                emotion: shock
+                text: 难怪我们撞门后广播里突然安静了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 00:06 切回直播的操作人是谁？
+              - type: dialogue
+                speaker: luo_qi
+                emotion: normal
+                text: 广播日志写着总务卡，账号是 shu_li。
+        rules:
+          - statement: t90-s1
+            evidence: p112_twelfth_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 第十二响凸轮被拆走后，实体守夜钟最多只能完成十一次行程；你在楼板听见的十一下才是真钟，广播的十二响是彩排带。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 真钟只响了十一下……我先前签错了。
+          - statement: t90-s2
+            evidence: p105_chime_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片清楚拍到钟锤停在第十一击、凸轮座为空；阮桐双手沾血但袖口没有喷溅，校音锤滚在膝边而非握在手中，符合发现尸体后的反应。
+              - type: dialogue
+                speaker: luo_qi
+                text: 我确认现场照片，校音锤确实滚在地上。
+          - statement: t90-s3
+            evidence: p115_rehearsal_tape
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 22:17 彩排带完整录下十二响与岑鹤年彩排致辞“各位来宾，守夜礼现在开始”，零点广播就是这段带子。
+              - type: dialogue
+                speaker: guard
+                text: 难怪正式稿没提审计，是彩排录音。
+          - statement: t90-s4
+            evidence: p111_broadcast_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 广播日志记录 00:06:10 总务卡切回直播、恢复钟室麦克风；此前 23:44:30 至 00:06:10 全是卡座回放。
+              - type: dialogue
+                speaker: luo_qi
+                text: 零点到我们撞门后的广播，全是带子。
+      - type: testimony
+        id: t91
+        title: 被告阮桐终审 · 十一声钟室与救人经过
+        speaker: ruan_tong
+        health: 5
+        consult: 阮桐 23:56 入室经过、与陆听潮相处时间、为何触碰校音锤、实体钟只响十一声。
+        witnesses:
+          - id: ruan_tong
+            name: 校钟学徒阮桐
+          - id: lu_tingchao
+            name: 老钟匠陆听潮
+        intro:
+          - type: narration
+            text: 阮桐换上干净的校钟工装走上被告席，陆听潮在她身后坐下；她终于不再发抖。
+        statements:
+          - id: t91-s1
+            speaker: ruan_tong
+            witness: ruan_tong
+            text: 我 23:56 进钟室时门没锁，岑总监已经倒在钟架后，我喊他不动，摸到他手上全是血，才拿起校音锤想看伤口。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: sad
+                text: 她要是想行凶，不会把工具袋留在门边。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么碰校音锤？有没有擦过手柄？
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: sad
+                text: 我想看锤头有没有血，碰了一下就吓得松手，锤子滚到地上，我没擦过。
+          - id: t91-s2
+            speaker: ruan_tong
+            witness: ruan_tong
+            text: 我 23:56 前一直在工坊收拾工具，陆师傅可以作证；我进钟室时广播还没到零点，钟架也没有响过。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: normal
+                text: 她 23:20 到 23:52 一直和我清点音槌。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 值班表写你 23:20 就该去锁钟室，你为什么在工坊？
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: normal
+                text: 陆师傅说我的班被舒总务改成 23:50 到岗，我就没提前上去。
+          - id: t91-s3
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 阮桐 23:20 到 23:52 一直和我在一起清点音槌，23:56 才上楼；她不可能在 23:35 杀人。
+            reactions:
+              - speaker: ruan_tong
+                emotion: normal
+                text: 工坊的门卫也看见我们搬音槌。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果值班表写她 23:20 到岗，不就是有人改了班吗？
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: angry
+                text: 备案原表写的是舒篱 23:20 到 23:55，现场表是后来涂改的！
+          - id: t91-s4
+            speaker: ruan_tong
+            witness: ruan_tong
+            text: 零点整钟室里的真钟只敲了十一声，我数得很清楚；第十二响是从外面广播传进来的，我才知道有人动了广播。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: normal
+                text: 少一个凸轮就不可能敲出第十二声。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你在钟室听到的广播声和真钟声有什么不同？
+              - type: dialogue
+                speaker: ruan_tong
+                emotion: normal
+                text: 真钟震得地板发抖，只响了十一下；第十二声只有外面扬声器响，地板没有震。
+        rules:
+          - statement: t91-s1
+            evidence: p105_chime_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片显示钟锤停在第十一击、凸轮座为空；阮桐双手和袖口只有触摸尸体留下的血迹，没有挥击喷溅，校音锤滚在膝边。
+              - type: dialogue
+                speaker: ruan_tong
+                text: 我真的只是想看他伤在哪里。
+          - statement: t91-s2
+            evidence: p114_chime_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录显示阮桐 23:56:20 才刷维修卡进入钟室，00:05 与罗岐一同离开；23:32 至 23:46 死亡窗口内她根本不在钟室。
+              - type: dialogue
+                speaker: ruan_tong
+                text: 我 23:56 才上去，进去时他已经没气了。
+          - statement: t91-s3
+            evidence: p113_duty_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 档案备案原表写明 23:20 至 23:55 由舒篱负责，阮桐 23:50 到岗；现场表上的涂改盖着舒篱私章，不能作为阮桐提前到岗的依据。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 原表和工坊清点记录都证明她一直和我在一起。
+          - statement: t91-s4
+            evidence: p110_chime_spectrum
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 频谱报告证实钟室实体钟缺少第十二响凸轮只能响十一下，零点广播十二响间隔固定 2.4 秒，是 22:17 彩排录音回放。
+              - type: dialogue
+                speaker: ruan_tong
+                text: 我听见的十一下才是真的，第十二声来自带子。
+      - type: testimony
+        id: t92
+        title: 总务舒篱终审对质 · 零点十二响的归零
+        speaker: shu_li
+        health: 5
+        consult: 舒篱最后的抗辩、母带签收章、23:38 借出记录与 23:35 录音声纹。
+        witnesses:
+          - id: shu_li
+            name: 守夜礼总务舒篱
+          - id: he_ting
+            name: 钟声录音师贺汀
+        intro:
+          - type: narration
+            text: 舒篱第三次站上证人席，她盯着证物台上的第十二响凸轮与录音笔，指尖微微发白；贺汀把母带盒内圈朝上放在台前。
+        statements:
+          - id: t92-s1
+            speaker: shu_li
+            witness: shu_li
+            text: 就算录音笔里有我的声音，也只是版权争执；我离开钟室时他还在呼吸，是阮桐后来补了致命一击。
+            reactions:
+              - speaker: he_ting
+                emotion: shock
+                text: 23:35 之后录音里再没有岑总监的呼吸声。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你 23:49 才离开钟室，而 23:35 重击已致当场失去意识；中间十四分钟你为什么不叫人？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 我……我以为他只是晕倒，想先处理账目。
+          - id: t92-s2
+            speaker: shu_li
+            witness: shu_li
+            text: 灭音毡和凸轮上的纤维是有人栽赃，我的白手套早丢了；广播带也可能是贺汀换的。
+            reactions:
+              - speaker: he_ting
+                emotion: angry
+                text: 我整晚在机房外，卡座切换刷的是总务卡，不是我的卡！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你的左手套袖口为什么检出洗擦后的死者血迹？谁能在深夜栽赃到你的手套上？
+              - type: dialogue
+                speaker: shu_li
+                emotion: sweat
+                text: 那……那是我整理遗体时沾到的。
+          - id: t92-s3
+            speaker: he_ting
+            witness: he_ting
+            text: 机房母带盒内圈有总务办公室签收章，23:38 舒篱借出彩排带时签了名；我没有办公室钥匙，也进不了她的柜子。
+            reactions:
+              - speaker: shu_li
+                emotion: shock
+                text: 签收章……可能是别人拿去盖的！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 借出登记上的签名是谁的笔迹？
+              - type: dialogue
+                speaker: he_ting
+                emotion: normal
+                text: 是舒篱本人，和值班表涂改处的笔迹一致。
+          - id: t92-s4
+            speaker: shu_li
+            witness: shu_li
+            text: 我认了……岑鹤年要在零点宣布终止函，还要把 300 万版权费和 120 万虚报全部交给检方；我拆掉第十二响凸轮、换上彩排带，本来只想让他身败名裂！
+            reactions:
+              - speaker: he_ting
+                emotion: shock
+                text: 你拆了凸轮、换了带子，还用校音锤杀了他！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你只是想让他身败名裂，为什么用 1.8 公斤的校音锤击打他的后脑？
+              - type: dialogue
+                speaker: shu_li
+                emotion: angry
+                text: 他看见我拆凸轮，说要把账目和钟声一起公开……我顺手抓起校音锤，只想让他闭嘴！
+        rules:
+          - statement: t92-s1
+            evidence: p106_autopsy_chime
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检证明 23:35 第一次重击就让岑鹤年失去意识、无二次补击；你 23:49 才离开，死亡发生在你在场期间，阮桐 23:56 才入室。
+              - type: dialogue
+                speaker: shu_li
+                emotion: shock
+                text: 我离开时……他已经没有呼吸了？
+          - statement: t92-s2
+            evidence: p119_glove_fiber
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 凸轮、校音锤击面、灭音毡与钟绳柜门把上的白纤维都与你交回的礼仪手套一致；你缺失的右手套与袖口血迹不可能由别人栽赃。
+              - type: dialogue
+                speaker: he_ting
+                text: 纤维和血迹都指向她本人。
+          - statement: t92-s3
+            evidence: p109_tape_deck
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卡座里的彩排母带内圈盖总务办公室签收章，23:38 由舒篱签收借出，回放键机械锁定；贺汀没有办公室钥匙，无法换带。
+              - type: dialogue
+                speaker: he_ting
+                text: 母带从头到尾都没离开过总务办公室的签收链。
+          - statement: t92-s4
+            evidence: p118_voiceprint_shu
+            turnabout: A60
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！录音笔 23:33 女声经声纹比对确认是你，吻合 98.9%；23:35 圆钝重击后岑鹤年当场失去意识，钟室门禁与凸轮、毛毡、白手套纤维构成完整闭环。
+              - type: dialogue
+                speaker: suye
+                text: 你为保住 300 万版权费与 120 万虚报，拆下第十二响凸轮、释放 22:17 彩排带伪造零点十二响，再用校音锤击杀岑鹤年，把 23:56 才进门的阮桐推成替罪羊。
+              - type: breakdown
+                speaker: shu_li
+                text: 我守着百年钟声的账本，最后却连一记真正的钟声都没留下……那十二响全是我自己放的带子……
+              - type: dialogue
+                speaker: judge
+                text: 声纹、录音笔、门禁、凶器纤维与尸体死亡时间完全吻合，记录在案。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行最终辩论。十二人守夜评议会仍被“零点十二响证明岑鹤年活着、阮桐持锤杀人、凸轮是阮桐所拆”的检方摘要误导，请让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。本次百年守夜礼评议会共十二票，请辩护方开始最终辩论。
+      - type: mechanism
+        id: m_c12_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】十二名守夜评议员仍相信“岑鹤年零点还活着、阮桐用校音锤杀人、第十二响凸轮是阮桐拆的”。指出三组矛盾，翻转全部 12 票。
+        votes: 12
+        consult: 三组矛盾：死亡时间与零点致辞、实体钟十一声与广播十二响、白手套纤维与版权账动机。
+        rounds:
+          - prompt: 第一组矛盾：岑鹤年真的在零点守夜致辞时还活着吗？
+            correct:
+              - c12_d1
+            votes: 4
+            targets:
+              - id: c12_d1
+                name: 尸检死亡 23:32—23:46，23:35 录音笔重击后静默；零点致辞是 22:17 彩排录音
+              - id: c12_d2
+                name: 岑鹤年 00:00 致辞后被阮桐用校音锤击杀
+              - id: c12_d3
+                name: 岑鹤年 23:56 进入钟室后与阮桐争执遇害
+            success:
+              - type: narration
+                text: 翻转 4 票：岑鹤年 23:35 已遭重击死亡，零点广播里的致辞与十二响全是 22:17 彩排录音。
+          - prompt: 第二组矛盾：零点广播的十二响，是实体守夜钟敲的吗？
+            correct:
+              - c12_d4
+            votes: 4
+            targets:
+              - id: c12_d4
+                name: 第十二响凸轮被拆，实体钟只能敲十一下；23:44 总务卡切入 22:17 彩排带，频谱间隔固定 2.4 秒并带陆听潮清嗓
+              - id: c12_d5
+                name: 实体守夜钟在零点完整敲出十二响，广播只是扩音
+              - id: c12_d6
+                name: 阮桐拆掉凸轮后自己用广播补放第十二响
+            success:
+              - type: narration
+                text: 翻转 4 票：实体钟只敲十一下；零点广播十二响来自 23:44 被手动切入的 22:17 彩排带，第十二响凸轮藏在钟绳柜。
+          - prompt: 第三组矛盾：谁在 23:35 持有校音锤、白手套与版权账动机？
+            correct:
+              - c12_d7
+            votes: 4
+            targets:
+              - id: c12_d7
+                name: 舒篱 23:26—23:49 在钟室；凸轮、校音锤、灭音毡沾其白手套纤维，袖口有死者血迹；录音笔 23:33 威胁并因 300 万版权费与 120 万虚报拟被终止
+              - id: c12_d8
+                name: 阮桐 23:20 提前进钟室，戴白手套拆凸轮杀人
+              - id: c12_d9
+                name: 岑鹤年因版权账争执失足撞上校音锤，舒篱只是事后藏凸轮
+            success:
+              - type: narration
+                text: 翻转 4 票：门禁、白手套纤维、23:33 威胁录音与终止函动机全部锁定舒篱；阮桐 23:56 才入室发现尸体。
+        success:
+          - type: narration
+            text: 十二票全部翻转。守夜评议席上，十二份删去死亡时间、彩排带与白手套鉴定的检方摘要被依次合上；零点十二响的真相归零重写。
+      - type: verdict
+        result: not_guilty
+        title: 阮桐无罪，舒篱故意杀人、诈骗钟声版权费与伪造广播记录并案追诉
+        text: 本庭宣判：一、被告阮桐无罪，当庭释放；二、舒篱犯故意杀人罪、诈骗罪、职务侵占罪与伪造广播记录罪，移交检察机关并案追诉，撤销其守夜礼总务职务；三、追缴“篱声文化”收取的 300 万元版权费及 120 万元虚报布置费，终止函即刻生效，百年钟声版权归还钟楼档案馆；四、岑鹤年录音笔、第十二响凸轮与彩排母带作为关键证物永久存档。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 钟声可以被录下来，时间可以被伪造，但每一声真钟都会在钟架上留下行程，每一根纤维都会记住碰过它的人。闭庭。
+      - type: dialogue
+        speaker: shu_li
+        emotion: shock
+        text: 我替钟楼管了十年账，最后却把十二响换成一卷带子……原来我才是最怕听见真钟声的人。
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对阮桐的起诉。零点广播不是时间证明，是我们漏看了十一声里的真相……这次是我输了。
+      - type: dialogue
+        speaker: ruan_tong
+        emotion: sad
+        text: 我只想守住零点的钟声，却在钟架后看见岑总监最后的血……谢谢你，苏律师。
+      - type: dialogue
+        speaker: suye
+        text: 你没有拆凸轮，也没有逃避；你只是第一个走进去、想救他的人。钟声的归来，不该由你替别人背罪。
+      - type: goto
+        scene: investigation12
+
   - id: epilogue
-    title: 尾声 · 归还的钟铭
+    title: 尾声 · 归零后的钟声
     music: victory
     background: bellroom
-    day: 25
+    day: 29
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -11328,34 +13992,43 @@ scenes:
         text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。现在连倒走的钟针，也终于只走自己的时间了。
       - type: dialogue
         speaker: suye
-        text: 旧案、假钟、机芯、伪证链、十二票、第十钟和倒走的潮汐钟，每一记回声都找到了源头。
+        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟和零点被偷换的十二响，每一记回声都找到了源头。
       - type: dialogue
         speaker: archivist
-        text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；九份被删节的摘要也附在卷宗最后。
+        text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；岑鹤年总监的录音笔、第十二响凸轮和 22:17 彩排带也会归零归档。
       - type: dialogue
         speaker: lu_tingchao
-        text: 退潮轮修好了。潮汐钟以后只按潮水走，不再替任何人预设钟声。
+        text: 退潮轮修好了。守夜钟的第十二响凸轮也装回去了，以后每一记钟声都只按钟锤的行程响，不再替任何人播放带子。
       - type: dialogue
         speaker: gu_nanxing
         text: 我也会把暗渠封成展厅。以后每一个进入钟室的人，都能从正门看见原铭，而不是从暗渠看见被磨掉的字。
       - type: dialogue
         speaker: judge
-        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案、钟楼配重井案与潮汐钟原铭案都已宣判。下一次钟响，会是真正的铜声。
+        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案、钟楼配重井案、潮汐钟原铭案与零点十二响案都已宣判。下一次钟响，会是真正的铜声。
       - type: dialogue
         speaker: ling_xiaoman
         text: 新钟会重新开炉，钟楼地宫的虹吸池会按新标准封存；梁师傅教我的配比，我一克都不会改。
       - type: dialogue
         speaker: qi_ke
-        text: 古钟和潮汐钟的机芯都校准了。从今天起，报时由我亲手核对，不再借给任何人，也不再被任何账号预设。
+        text: 古钟、潮汐钟和守夜钟的机芯都校准了。从今天起，报时由我亲手核对，不再借给任何人，也不再被任何账号预设或录音替代。
       - type: dialogue
         speaker: jiang_tinglan
-        text: 陪审团、复核听证团和遗产听证团都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪、裴审计官的防水记录器，都会有人替他们保存。
+        text: 陪审团、复核听证团、遗产听证团和十二人守夜评议会都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪、裴审计官的防水记录器和岑总监的录音笔，都会有人替他们保存。
       - type: dialogue
         speaker: archivist
-        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希、裴审计官的钟铭拓片，都会一起保存。被改写和被磨掉的记忆，也终于有了原件。
+        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希、裴审计官的钟铭拓片与岑总监录音笔里的 23:33 争执，都会一起保存。被改写、被磨掉和被回放的记忆，也终于有了原件。
+      - type: dialogue
+        speaker: ruan_tong
+        text: 苏律师，我把守夜钟的十二枚凸轮重新编号了。以后零点响起十二声，没有人能再拿一卷带子把第十二声偷走。
+      - type: dialogue
+        speaker: he_ting
+        text: 我把彩排带和零点直播的波形贴在同一面墙上，每一声间隔都标了出来；以后机房每一次切换，都要两个人签字。
+      - type: dialogue
+        speaker: luo_qi
+        text: 夜巡路线也改了，钟室、机房和钟绳柜每半小时核对一次门禁；十一声就是十一声，不会再让广播里的十二声骗过记录。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至十一章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至十二章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
-        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。剧情线 A《钟塔回声》第一至十一章 完。
+        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。剧情线 A《钟塔回声》第一至十二章 完。

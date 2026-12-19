@@ -1,5 +1,5 @@
-/* gavel-echo · Q版立绘生成器（W-06 Round 6）
- * 跨线角色 × 12 种演出表情（Round 5 新增 doubt 质疑 / determined 坚定）。
+/* gavel-echo · Q版立绘生成器（W-06 Round 7）
+ * 跨线角色 × 12 种演出表情（含 doubt 质疑 / determined 坚定；Round 7 强化常态/紧张/崩坏三档结构差异）。
  * 全部由路径/渐变绘制，无位图、无外部字体依赖。
  */
 import { INK, shade, svgOpen, linear, radial } from "./palette.mjs";

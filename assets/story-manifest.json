@@ -60,8 +60,8 @@
         "evidence": 53,
         "characters": 24,
         "backgrounds": 5,
-        "investigations": 7,
-        "portraitFiles": 288
+        "investigations": 6,
+        "portraitFiles": 252
       },
       "evidence": [
         {
@@ -2923,8 +2923,8 @@
         "evidence": 49,
         "characters": 23,
         "backgrounds": 11,
-        "investigations": 7,
-        "portraitFiles": 276
+        "investigations": 6,
+        "portraitFiles": 228
       },
       "evidence": [
         {
@@ -5688,11 +5688,11 @@
       "label": "C 线 · 荒诞喜剧",
       "source": "stories/line-c/story.yaml",
       "counts": {
-        "evidence": 123,
-        "characters": 27,
-        "backgrounds": 25,
-        "investigations": 15,
-        "portraitFiles": 324
+        "evidence": 101,
+        "characters": 25,
+        "backgrounds": 22,
+        "investigations": 12,
+        "portraitFiles": 300
       },
       "evidence": [
         {

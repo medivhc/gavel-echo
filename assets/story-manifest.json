@@ -1,6 +1,6 @@
 {
   "generator": "tools/gen-story-assets.mjs",
-  "version": 6,
+  "version": 7,
   "criteria": {
     "evidencePerLineMin": 25,
     "charactersPerLineMin": 12,
@@ -29,6 +29,9 @@
       "breakdown"
     ],
     "poseVariants": "4 court roles × 12 moods",
+    "poseMicroDetail": "pose-micro-r7 (14 gesture micro paths + court-specific micro pose)",
+    "tierDifferentiationMin": 0.83,
+    "backgroundDepthDetail": "depth-r7",
     "costumeLayers": [
       "robe",
       "coat",
@@ -46,7 +49,7 @@
       "depth-fore"
     ],
     "investigationFocus": true,
-    "investigationFocusDepth": 6,
+    "investigationFocusDepth": 7,
     "investigationBackgrounds": "every investigation scene must map to a declared background"
   },
   "lines": [

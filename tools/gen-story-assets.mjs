@@ -4,8 +4,8 @@
  * 输入：stories/line-{a,b,c}/story.yaml
  * 输出：assets/evidence/line-a|b|c/、assets/portraits/line-a|b|c/、assets/backgrounds/line-a|b|c/、
  *       assets/story-manifest.json、assets/preview-story.html
- * 说明：证物 id 与 story.yaml 一一对应；立绘复用 W-05 高精度 rig（Round 6：12 表情 / 288+ path）；
- *       背景含五级景深层，调查段追加深层证物聚焦。
+ * 说明：证物 id 与 story.yaml 一一对应；立绘复用 W-05 高精度 rig（Round 7：12 表情 / 288+ path / 三档差异 ≥0.83 / 姿态微差分）；
+ *       背景含五级景深层与纵深层次增强，调查段追加第 7 级深层证物聚焦。
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -34,7 +34,7 @@ for (const cat of ["evidence", "portraits", "backgrounds"]) {
 
 const manifest = {
   generator: "tools/gen-story-assets.mjs",
-  version: 6,
+  version: 7,
   criteria: {
     evidencePerLineMin: 25,
     charactersPerLineMin: 12,
@@ -46,11 +46,14 @@ const manifest = {
     tierDifferentiation: ["normal", "tense", "breakdown"],
     expressionVariants: ["normal", "smile", "angry", "shock", "sweat", "sad", "smug", "think", "doubt", "determined", "tense", "breakdown"],
     poseVariants: "4 court roles × 12 moods",
+    poseMicroDetail: "pose-micro-r7 (14 gesture micro paths + court-specific micro pose)",
+    tierDifferentiationMin: 0.83,
+    backgroundDepthDetail: "depth-r7",
     costumeLayers: ["robe", "coat", "apron", "skirt", "suit"],
     backgroundDepth: 5,
     backgroundLayers: ["depth-atmo", "depth-sky", "depth-far", "depth-mid", "depth-near", "depth-fore"],
     investigationFocus: true,
-    investigationFocusDepth: 6,
+    investigationFocusDepth: 7,
     investigationBackgrounds: "every investigation scene must map to a declared background"
   },
   lines: []
@@ -149,11 +152,11 @@ function previewHtml(data) {
     '.moods{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;background:#0a0807;border-radius:6px;overflow:hidden}.moods img{width:100%;height:auto;display:block}' +
     '.char h4{margin:8px 0 2px;font-size:13px;color:#f0e6d2}.char p{margin:0;font-size:11px;color:#a89d88}' +
     'nav a{color:#e8c878;margin-right:14px;text-decoration:none}a:hover{text-decoration:underline}</style></head><body>' +
-    '<header><h1>gavel-echo · 剧情线素材包（W-06 assets v6 · Round 6 高精度立绘与五级景深）</h1>' +
+    '<header><h1>gavel-echo · 剧情线素材包（W-06 assets v7 · Round 7 高精度立绘、三档差异强化与深层证物聚焦）</h1>' +
     '<p>生成入口 <code>node tools/gen-story-assets.mjs</code> · 自检 <code>node tools/check-story-assets.mjs</code> · 全部 SVG 代码绘制、无外部位图/字体。</p>' +
     '<p><nav><a href="#summary">覆盖率总览</a><a href="#line-a">A 线</a><a href="#line-b">B 线</a><a href="#line-c">C 线</a></nav></p></header><main>' +
     '<section id="summary"><h2>覆盖率总览</h2><table><thead><tr><th>线</th><th>标题</th><th>证物</th><th>人物</th><th>立绘文件</th><th>背景</th><th>调查段</th></tr></thead><tbody>' +
-    rows + '</tbody></table><p class="meta">立绘：960×1280，单角色 12 表情（normal / tense / breakdown 三档核心 + smile / angry / shock / sweat / sad / smug / think / doubt / determined），每份 ≥288 path、31 渐变、9 滤镜；4 类法庭身份 × 12 种姿态变体、5 种服装 build Round 6 服装细节与法庭表情微差分升级，三档核心各有专属表情光效层。背景：1280×720，data-depth=5 五级景深（大气透视/天光远景剪影/体积光束/浮尘散景/地面光池倒影/双层虚化前景，六层容器），调查段追加 investigation-focus Round 6 深层证物聚焦（多层放大镜/现场标尺/物证卡/线索连线/扫描网格/测距与注记）。证物：480×360，id 与 story.yaml 一一对应。</p></section>' +
+    rows + '</tbody></table><p class="meta">立绘：960×1280，单角色 12 表情（normal / tense / breakdown 三档核心 + smile / angry / shock / sweat / sad / smug / think / doubt / determined），每份 ≥288 path、31 渐变、9 滤镜；4 类法庭身份 × 12 种姿态变体、5 种服装 build Round 7 服装细节与法庭表情微差分升级，新增 `pose-micro-r7` 法庭姿态微差分，三档核心各有专属表情光效层与结构微差分（Jaccard 差异 ≥0.83）。背景：1280×720，data-depth=5 五级景深（大气透视/天光远景剪影/体积光束/浮尘散景/地面光池倒影/双层虚化前景，六层容器）+ `depth-r7` 纵深层次增强，调查段追加 investigation-focus Round 7 第 7 级深层证物聚焦（多层放大镜/现场标尺/物证卡/线索连线/扫描网格/指纹弧线/条码标签/对焦框/测距与注记）。证物：480×360，id 与 story.yaml 一一对应。</p></section>' +
     sections + '</main></body></html>\n'
   );
 }

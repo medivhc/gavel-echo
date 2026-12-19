@@ -579,6 +579,19 @@ function accessory(ch, mood) {
       '<path d="M-9-2h18M0-9v14M-6 7l6 8 6-8" fill="none" stroke="' + (ch.rosette ? "#f4e6c8" : "#2a2418") + '" stroke-width="3" stroke-linecap="round"/>' +
       "</g>";
   }
+  if (ch.accessory === "ribbon") {
+    out +=
+      '<g transform="translate(348 118) rotate(16)">' +
+      '<path d="M0 0q-34-22-44 2 12 22 44 8zM0 0q34-22 44 2-12 22-44 8z" fill="' + ch.accent + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+      '<circle cx="0" cy="5" r="11" fill="' + shade(ch.accent, -0.1) + '" stroke="' + INK + '" stroke-width="4"/>' +
+      '<path d="M-28 2q22 2 26 10" fill="none" stroke="#ffffff" stroke-opacity=".3" stroke-width="4" stroke-linecap="round"/>' +
+      "</g>";
+  }
+  if (ch.accessory === "beard") {
+    out +=
+      '<path d="M174 300q10 74 66 86 56-12 66-86-18 30-42 36-24 16-48 0-24-6-42-36z" fill="' + shade(ch.hair, 0.18) + '" stroke="' + INK + '" stroke-width="5" stroke-linejoin="round"/>' +
+      '<path d="M202 330q20 16 38 16 18 0 38-16M216 352q12 12 24 12 12 0 24-12" fill="none" stroke="' + shade(ch.hair, -0.2) + '" stroke-width="3" stroke-linecap="round" opacity=".7"/>';
+  }
   if (ch.earring) {
     out += '<circle cx="374" cy="260" r="7" fill="none" stroke="' + ch.accent + '" stroke-width="4"/><path d="M374 267v12" stroke="' + ch.accent + '" stroke-width="3"/>';
   }

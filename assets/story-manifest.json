@@ -65,7 +65,7 @@
         "evidence": 153,
         "characters": 57,
         "backgrounds": 5,
-        "investigations": 13,
+        "investigations": 14,
         "portraitFiles": 684
       },
       "evidence": [
@@ -6922,6 +6922,11 @@
               "chapter": 9,
               "scene": "investigation9",
               "title": "调查 · 被改写的临终记忆"
+            },
+            {
+              "chapter": 14,
+              "scene": "investigation14",
+              "title": "调查 · 百年第一声与 40°C 修复室"
             }
           ]
         },
@@ -7056,6 +7061,14 @@
           "location": "旧法院钟楼地下 · 天历钟室",
           "background": "bellroom",
           "file": "backgrounds/line-a/bellroom.svg"
+        },
+        {
+          "chapter": 14,
+          "scene": "investigation14",
+          "title": "调查 · 百年第一声与 40°C 修复室",
+          "location": "钟楼三层 · 百年钟声档案馆",
+          "background": "archive",
+          "file": "backgrounds/line-a/archive.svg"
         }
       ]
     },

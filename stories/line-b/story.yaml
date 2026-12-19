@@ -1,7 +1,7 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 十一章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码
-# 90 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 十二章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码 → 模板的继承人
+# 105 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90/95/100/105 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
@@ -11,6 +11,7 @@
 # 第九章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B9 死者记忆重建 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
 # 第十章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
 # 第十一章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审。
+# 第十二章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审，算法继承模板不能免责。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -19,7 +20,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 8
+  version: 9
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -49,6 +50,10 @@ meta:
     焊缝原始不合格报告被改写、80 万元善后协议以死亡证明和遗体相逼、2027 年指引由罗守成起草签发；
     法庭通过 1998 年改制预案、考核表、买断协议与 2027 年指引逐项对照，确认“先定性、限制取证、专项代偿、统一口径”
     是跨越三十年的模板源代码，判决岑晓无罪，顾承安、邵文远、罗守成责任链罪名成立，2027 年指引与冷链善后协议废止。
+    第十二章追查 2028 年 3 月 17 日东港海洋牧场“潮汐之眼”观景平台坍塌事故：夜班安全员温晓雨上报锚栓异常却被
+    “善后通 3.0”自动降级静音并写成“违规关闭报警”，系统在调查组成立前自动生成事故报告、保密协议与统一通稿；
+    法庭通过训练数据集、规则锁定日志、2027 年原始检测记录与经开区推荐考核表，确认 1998—2027 四步模板源代码
+    已被封装进算法四模块，判决温晓雨无罪，马国强、秦少华、舒妍责任链罪名成立，善后通 3.0 停用，算法继承模板不能免责。
 
 characters:
   - id: linche
@@ -352,6 +357,87 @@ characters:
     aliases:
       - 邵副主任
       - 经开区安委办主任
+  - id: wen_xiaoyu
+    name: 温晓雨
+    color: '#cfe3f0'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#3f5a6e'
+      accent: '#cfe3f0'
+      skin: '#f0c9a8'
+    aliases:
+      - 温值班员
+      - 夜班安全员
+  - id: ma_guoqiang
+    name: 马国强
+    color: '#a8b59a'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#2f3e32'
+      accent: '#a8b59a'
+      skin: '#d9ae86'
+    aliases:
+      - 马总
+      - 蓝汐文旅总经理
+  - id: qin_shaohua
+    name: 秦少华
+    color: '#c9a227'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#2b3340'
+      accent: '#c9a227'
+      skin: '#e6c3a0'
+    aliases:
+      - 秦院长
+      - 安澜数智创始人
+  - id: jiang_he
+    name: 江禾
+    color: '#9fc3d8'
+    side: left
+    art:
+      kind: portrait
+      hair: long
+      accessory: glasses
+      outfit: '#3a4a55'
+      accent: '#9fc3d8'
+      skin: '#f0c9a8'
+    aliases:
+      - 江工程师
+      - 算法工程师
+  - id: shu_yan
+    name: 舒妍
+    color: '#d8b45a'
+    side: center
+    art:
+      kind: portrait
+      hair: bun
+      outfit: '#4a3f4f'
+      accent: '#d8b45a'
+      skin: '#e6c3a0'
+    aliases:
+      - 舒副主任
+      - 数字应急办主任
+  - id: zheng_defu
+    name: 郑德福
+    color: '#c5cfbf'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3d4438'
+      accent: '#c5cfbf'
+      skin: '#d9ae86'
+    aliases:
+      - 郑师傅
+      - 老维护工
 backgrounds:
   - id: north_dike
     name: 北堤 · 退潮
@@ -397,6 +483,16 @@ backgrounds:
     art:
       kind: archive
       seed: 213
+  - id: bg_c12_platform
+    name: 东港海洋牧场 · 潮汐之眼平台
+    art:
+      kind: tower
+      seed: 214
+  - id: bg_c12_lab
+    name: 安澜数智 · 善后通机房
+    art:
+      kind: workshop
+      seed: 215
 evidence:
   - id: e01_flashlight
     name: 手电筒
@@ -1351,6 +1447,212 @@ evidence:
     art:
       kind: document
       palette: '#b5a88a'
+  - id: e101_platform_collapse_scene
+    name: 潮汐之眼平台坍塌现场勘查
+    desc: 东侧平台 23:38 倾覆；3 号、7 号锚栓断口有应力腐蚀裂纹与旧锈，护栏早松动；控制台广播面板停在“风暴静音”，无超载痕迹。
+    detail: |-
+      东港海洋牧场“潮汐之眼”观景平台坍塌现场勘查（2028-03-18）：
+      平台东侧 23:38 整体倾覆坠海，断裂集中在 3 号与 7 号锚栓基座。
+      3 号锚栓断口呈应力腐蚀裂纹，裂纹深约 2.4 毫米，表面有旧锈与海盐结晶，非当晚风浪瞬时拉断。
+      平台护栏在 23:20 前已有松动，夜班维护工曾用铁丝临时捆扎；控制台广播面板处于“风暴静音”，无超载或游客集中攀爬痕迹。
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: e102_platform_autopsy
+    name: 六名遇难者尸检与死亡时间报告
+    desc: 郑海、吴阿明、沈小舟、许冬生、何悦、孙小禾死亡窗口 23:32—23:42；死因为溺水、低温与坠落伤，无违规攀爬伤。
+    detail: |-
+      六名遇难者：夜班维护工郑海、吴阿明、沈小舟、许冬生；夜班讲解员何悦、孙小禾。
+      死亡窗口均为 23:32—23:42；死因为溺水、低温与坠落伤，体表无徒手攀爬护栏擦伤。
+      平台 23:38 倾覆，但 23:20 起平台已剧烈晃动；若 22:10 预警广播响起，六人可在 22:30 前撤离。
+      尸检未检出酒精或违规夜游行为。
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: e103_shanhoutong_alert_log
+    name: 善后通预警与自动降级日志
+    desc: 22:10 温晓雨上报 3 号锚栓异常并申请停平台；22:20 系统以“重复工单/误报率 92%”自动降级静音；23:41 温晓雨手动拉响警报；05:40 自动生成“温晓雨违规关闭报警”。
+    detail: |-
+      蓝汐文旅“善后通 3.0”报警日志（2028-03-17）：
+      22:10:06 工号 WXY-03（温晓雨）提交“3 号锚栓异常晃动，申请停止平台运营”工单，风险等级“高”。
+      22:20:18 系统规则 TEMPLATE-04 自动将工单降级为“一般巡检建议”，并同步静音平台广播与监控告警，理由“夜班维护工误报率 92%”。
+      23:41:52 温晓雨在控制台手动拉响应急广播；23:44 拨打 110。
+      次日 05:40:12 系统自动生成事故报告草稿：“夜班安全员温晓雨违规关闭报警，导致六名人员未撤离。”
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e104_broadcast_mute_log
+    name: 平台广播、监控与风暴模式日志
+    desc: 22:05 蓝汐文旅管理员账号开启“风暴模式”，广播静音、监控停录；22:30 安澜数智远程停录；23:41 手动拉杆留下温晓雨指纹。
+    detail: |-
+      平台广播与监控控制日志：
+      22:05:20 管理员账号 LX-ADMIN（马国强）开启“风暴模式”，广播静音、监控通道停录，备注“按安澜流程，避免误播”。
+      22:30:10 安澜数智远程账号 AL-REMOTE 再次延长监控停录至次日 06:00。
+      23:41:52 应急广播手动拉杆被拉下，拉杆表面检出温晓雨右手拇指指纹；此前拉杆无当日操作记录。
+      23:42 广播录音留存温晓雨声音：“平台要塌了，所有人往西侧码头撤！”
+    art:
+      kind: register
+      palette: '#7d8fa0'
+  - id: e105_anchor_bolt_photo
+    name: 3 号锚栓断口与旧锈照片
+    desc: 3 号锚栓断口应力腐蚀裂纹深 2.4 毫米、旧锈与海盐结晶；2027 年检测油漆标记完整，排除当晚瞬时过载。
+    detail: |-
+      现场勘查照片：3 号锚栓基座断口呈脆性断裂，裂纹由内向外扩展，深约 2.4 毫米，裂缝内有旧锈与海盐结晶。
+      锚栓外侧 2027 年 9 月检测时留下的红色油漆标记仍完整，说明检测后未更换。
+      7 号锚栓同样存在裂纹与锈蚀。平台设计荷载与当晚风浪均未超限，断裂主因为长期应力腐蚀。
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: e106_2027_inspection_original
+    name: 2027 年锚栓检测原始记录
+    desc: 2027-09-12 原始记录：3 号、7 号锚栓裂纹 2.4mm，结论“立即停用更换”；检测人郑德福签名，背面写“马总要求改合格才发工资”。
+    detail: |-
+      《潮汐之眼平台锚栓专项检测记录》（原始件，郑德福保存）：
+      检测日期 2027-09-12；3 号、7 号锚栓应力腐蚀裂纹深 2.4 毫米，7 号锚栓锈蚀等级 C。
+      结论：“立即停用平台东侧，更换 3 号、7 号锚栓。”检测人签名：郑德福。
+      背面铅笔字：“马总要求改成合格，否则本月工资不发、班组全换。原件带回家。”
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e107_2027_inspection_archive
+    name: 2027 年锚栓检测存档“合格”报告
+    desc: 存档报告结论“合格，可继续使用”；编号、日期相同但签名笔迹不符，页脚二次打印，裂纹数据改成“漆面划痕”。
+    detail: |-
+      《潮汐之眼平台锚栓专项检测报告》（存档版）：
+      检测日期 2027-09-12；报告编号 LX-2027-0912；结论“合格，可继续使用”；检测人栏“郑德福”，签名笔迹与郑德福其他文件不符。
+      裂纹 2.4 毫米被改为“漆面划痕约 0.2 毫米”；页脚有二次打印与日期覆盖痕迹。
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: e108_shanhoutong_training_manual
+    name: 《善后通 3.0 操作手册》
+    desc: 四模块：风险定性、现场管控、补偿代偿、统一口径；内置 1998/2010/2026/2027 文本，一键生成事故结论、保密协议与通稿。
+    detail: |-
+      《善后通 3.0 应急善后辅助系统操作手册》（安澜数智，2027-10）：
+      模块一 风险定性：按人员岗位与历史标签自动生成事故初判，优先标注“违规操作/自动离职/夜间误报”。
+      模块二 现场管控：自动锁定工单、检测报告与监控片段，标记“内部资料不得复制拍照”。
+      模块三 补偿代偿：按责任险与历史协议自动生成一次性补偿及保密协议，内置“放弃复议诉讼、不得受访”条款。
+      模块四 统一口径：一键生成事故通报、媒体通稿与通气会纪要。
+      附录列明：内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引。
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e109_shanhoutong_training_dataset
+    name: 善后通训练数据集与标签清单
+    desc: 训练集含 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引与历次协议；标签“违规操作/自动离职/风浪失踪”。
+    detail: |-
+      “善后通 3.0”训练数据集清单（版本 3.0.7）：
+      文本语料：1998《东港渔业公司改制职工安置及息访工作预案》、2010《应急善后示范文本（试行）》、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引及历次善后补助/息访/保密协议。
+      标注标签：“自动离职”“风浪失踪”“违规攀爬”“违规下井”“夜班违规操作”“误报”。
+      规则集：TEMPLATE-01 先定性；TEMPLATE-02 限制取证；TEMPLATE-03 一次补偿；TEMPLATE-04 夜间值班员优先归责；TEMPLATE-05 统一口径。
+      训练日志显示 2027-10 由秦少华确认入库，江禾标注。
+    art:
+      kind: register
+      palette: '#a8b6a0'
+  - id: e110_shanhoutong_model_audit
+    name: 善后通模型决策审计记录
+    desc: 22:20 规则 TEMPLATE-04 自动降级并静音温晓雨预警；2028-01-08 秦少华手动锁定“夜班值班员优先归责”；05:40 自动生成报告与保密协议。
+    detail: |-
+      善后通模型审计日志（不可修改只读副本）：
+      22:20:18 规则 TEMPLATE-04 触发：“夜班维护工误报率 92%，将 WXY-03 工单降级为一般建议，静音广播及监控告警。”
+      2028-01-08 14:32 秦少华账号 QSH-ADMIN 手动锁定 TEMPLATE-04 为“强制生效，不允许值班员覆盖”。
+      次日 05:40:12 自动生成事故报告草稿；05:42 自动生成补偿保密协议；06:10 自动上传经开区应急平台，署名为“shanhoutong_auto”。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e111_platform_service_contract
+    name: 蓝汐文旅与安澜数智数字应急服务合同
+    desc: 服务费 180 万、年度 36 万；经开区作为试点见证方并补贴 60 万；约定事故结论与补偿方案由善后通辅助生成。
+    detail: |-
+      《蓝汐文旅“善后通 3.0”数字应急善后服务合同》（LX-AL-2027-11）：
+      甲方：蓝汐文旅；乙方：安澜数智；见证方：鹭港经开区管委会（舒妍签字）。
+      合同金额 180 万元，年度服务费 36 万元；经开区数字应急试点补贴 60 万元。
+      第 4 条：乙方负责部署风险定性、现场管控、补偿代偿、统一口径四模块，事故结论与补偿方案由系统辅助生成，甲方确认后使用。
+      第 7 条：系统生成的事故报告、保密协议与统一通稿，甲方不得自行修改核心定性。
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e112_anlan_client_ledger
+    name: 安澜数智客户台账与收费明细
+    desc: 17 家单位、合同额 2680 万元；9 起事故结论均由系统预生成，6 起写成“违规操作”；蓝汐文旅 180+36 万元。
+    detail: |-
+      安澜数智“善后通”客户台账（2027-2028）：
+      签约单位 17 家，合同总额 2680 万元；其中 9 家单位事故后使用“一键善后”，9 起事故初判结论均在系统内预生成，6 起写成“违规操作”，2 起写成“自动离职”，1 起写成“风浪失踪”。
+      蓝汐文旅合同 180 万元、年度服务费 36 万元；经开区补贴 60 万元。
+      台账备注：“客户只需确认系统结论，平均 3 小时完成定性、封存、补偿与通稿。”
+    art:
+      kind: register
+      palette: '#a8b6a0'
+  - id: e113_2028_prefilled_report
+    name: 善后通自动生成的 2028 事故调查报告草稿
+    desc: 2028-03-18 05:40 自动生成：预填“温晓雨违规关闭报警”，六名死者写成“违规夜游/未巡检”，附补偿保密协议与通稿；早于调查组成立 3 小时。
+    detail: |-
+      《蓝汐文旅“3·17”平台坍塌事故调查报告（草稿）》，创建时间 2028-03-18 05:40:12，作者 shanhoutong_auto：
+      事故原因：“夜班安全员温晓雨违规关闭报警，六名维护工与讲解员违规夜游、未按规定巡检。”
+      处理建议：“对温晓雨追究刑事责任；对六名死者按违规操作处理；家属签署一次性补偿及保密协议。”
+      附件已自动生成《善后补助及保密协议》与《统一发布通稿》；06:10 自动上传经开区应急平台；06:35 马国强电子签名确认，06:50 秦少华账号确认。
+      调查组 2028-03-18 09:00 才成立。
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e114_wen_xiaoyu_phone
+    name: 温晓雨通话录音与手动报警记录
+    desc: 22:10 报告 3 号锚栓异常申请停平台，马国强答“风暴模式已报备，先别响广播”；23:41 手动拉响警报、23:44 拨打 110。
+    detail: |-
+      温晓雨手机通话录音（2028-03-17 22:10:12）：
+      温晓雨：“马总，3 号锚栓晃得厉害，平台东侧护栏都松了，我申请马上停平台、响广播疏散。”
+      马国强：“风暴模式已经报备了，别响广播，等明天检查组来了再说。系统会处理，你别乱按。”
+      23:41:52 应急广播手动拉杆被拉下，检出温晓雨指纹；23:44:05 拨打 110 报警。
+    art:
+      kind: tape
+      palette: '#7d8fa0'
+  - id: e115_jiang_he_audit_log
+    name: 江禾保存的模型训练与手工标注日志
+    desc: 秦少华 2028-01-08 锁定 TEMPLATE-04“夜班值班员优先归责”；22:20 自动压制预警；05:40 自动生成结论；时间戳与签名完整。
+    detail: |-
+      江禾备份的善后通管理后台日志：
+      2027-10-22 秦少华确认训练集入库，标签“夜班违规操作”权重提高至 0.91。
+      2028-01-08 14:32 秦少华手动锁定 TEMPLATE-04：“夜班值班员优先归责，禁止值班员覆盖系统静音。”
+      2028-03-17 22:20:18 规则触发，自动降级温晓雨预警并静音。
+      2028-03-18 05:40:12 自动生成报告；05:42 自动生成保密协议；操作者签名完整。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e116_zheng_defu_letter
+    name: 郑德福保存的联名报告与原始照片
+    desc: 2027 年十二名维护工联名报告锚栓裂纹、锈水与 3 号位油漆记号；附 2028-03-10 马国强纸条“先别报，等检查”。
+    detail: |-
+      十二名平台维护工联名报告（2027-09-15，郑德福保存）：
+      “3 号、7 号锚栓裂纹、渗锈水，平台东侧晃动，我们要求停用更换；马总要求改合格才发工资。”
+      附原始照片 12 张：裂纹、锈水、3 号锚栓 2027 年检测红色油漆标记；背面有郑海、吴阿明等签名。
+      另附 2028-03-10 马国强纸条：“3 号锚栓先别报，等区里检查完再说，平台继续开。”
+    art:
+      kind: document
+      palette: '#c1b291'
+  - id: e117_shu_yan_recommendation
+    name: 经开区推荐“善后通”平台函与 2028 考核表
+    desc: 推荐 17 家企业采购“善后通”；2028 考核表将零上访、零诉讼、零舆情列入加分；签发人舒妍。
+    detail: |-
+      《关于推荐“善后通”数字应急善后平台的通知》（经开区管委〔2027〕63 号）：
+      “经研究，推荐全区国企、文旅及重点企业采购安澜数智‘善后通’平台，纳入数字应急试点；平台服务情况与年度考核挂钩。”签发人：舒妍。
+      附件《2028 经开区安全稳定考核评分表》：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分；“因事故引发负面报道的，一票否决”。制表：经开区数字应急办。
+      页脚手写：“蓝汐平台按平台模板处置，先定性再补偿。”
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e118_anlan_training_audio
+    name: 安澜数智“善后通 3.0”闭门培训录音
+    desc: 2028-01 秦少华原声：“四步不用记，系统替你定；AI 不会累也不会翻供；1998 源代码只差回车”；江禾提醒标签会把夜班归责。
+    detail: |-
+      2028-01-12 安澜数智闭门培训录音（叶蓁从参训干部处取得）：
+      秦少华：“1998 年那套四步不用你们记，系统会替你定：先定性，再锁证，再补偿，再统一口径。
+      AI 不会累，也不会翻供；1998 年的源代码现在只差一个回车。蓝汐那边锚栓有隐患，先报一般工单，等出了事系统会生成结论。”
+      江禾：“秦院长，TEMPLATE-04 把夜班值班员优先归责，标签会不会太偏？”
+      秦少华：“偏才稳。事故总要有人负责，系统只是把负责的人提前写好。”
+      声纹比对：讲课人声纹与秦少华吻合度 98.8%。
+    art:
+      kind: tape
+      palette: '#707a80'
 turnabouts:
   - id: B-R01
     scene: trial1
@@ -2357,6 +2659,335 @@ turnabouts:
       - evidence:e90_1998_restructure_plan
       - scene:investigation11
       - evidence:e100_2027_signoff_notice
+  - id: B-R91
+    scene: trial12_day1
+    type: evidence
+    level: segment
+    title: 报警不是温晓雨关的，是善后通按 TEMPLATE-04 自动降级静音
+    description: 22:10 温晓雨上报锚栓异常并申请停平台；22:20 系统自动降级静音；23:41 温晓雨手动拉响广播。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e103_shanhoutong_alert_log
+      - evidence:e110_shanhoutong_model_audit
+      - evidence:e114_wen_xiaoyu_phone
+      - statement:t12_wen1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e103_shanhoutong_alert_log
+      - scene:investigation12
+      - evidence:e114_wen_xiaoyu_phone
+  - id: B-R92
+    scene: trial12_day1
+    type: evidence
+    level: segment
+    title: 2027 检测报告不是合格，原始记录裂纹 2.4mm 立即停用，存档件被改写
+    description: 原始记录 3 号、7 号锚栓裂纹 2.4mm，结论立即停用更换；存档合格报告签名不符、二次打印。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e107_2027_inspection_archive
+      - evidence:e106_2027_inspection_original
+      - evidence:e105_anchor_bolt_photo
+      - statement:t12_ma1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e107_2027_inspection_archive
+      - scene:investigation12
+      - evidence:e106_2027_inspection_original
+  - id: B-R93
+    scene: trial12_day1
+    type: evidence
+    level: segment
+    title: 善后通不是被动记录，22:20 自动压制预警，05:40 自动生成事故结论与保密协议
+    description: 审计日志显示规则 TEMPLATE-04 自动降级静音，次日 05:40 自动生成事故草稿、补偿保密协议并上传监管平台。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e110_shanhoutong_model_audit
+      - evidence:e103_shanhoutong_alert_log
+      - evidence:e108_shanhoutong_training_manual
+      - statement:t12_qin1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e110_shanhoutong_model_audit
+      - scene:investigation12
+      - evidence:e108_shanhoutong_training_manual
+  - id: B-R94
+    scene: trial12_day1
+    type: motive
+    level: segment
+    title: 经开区不是只转发通知，而是推荐 17 家企业采购并把零上访零舆情纳入考核
+    description: 推荐函要求全区重点企业采购善后通并纳入年度考核；2028 考核表将零上访、零诉讼、零舆情加分，事故负面报道一票否决。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e117_shu_yan_recommendation
+      - evidence:e111_platform_service_contract
+      - evidence:e112_anlan_client_ledger
+      - statement:t12_shu1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e117_shu_yan_recommendation
+      - scene:investigation12
+      - evidence:e111_platform_service_contract
+  - id: B-R95
+    scene: trial12_day1
+    type: cognition
+    level: chapter
+    title: 模板源代码被封装进善后通训练数据与规则，1998—2027 四步进入算法自动执行
+    description: 训练集收录 1998 预案、2010 示范文本、2011 模板、2024 手册、2026/2027 指引与历次协议；标签为违规操作/自动离职/风浪失踪，规则 TEMPLATE-01 至 05 对应四步。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e109_shanhoutong_training_dataset
+      - evidence:e108_shanhoutong_training_manual
+      - evidence:e90_1998_restructure_plan
+      - evidence:e61_donggang_demo_text
+      - evidence:e85_guideline_2027_draft
+      - statement:t12_jiang1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e109_shanhoutong_training_dataset
+      - scene:investigation12
+      - evidence:e108_shanhoutong_training_manual
+  - id: B-R96
+    scene: trial12_day1
+    type: evidence
+    level: segment
+    title: 2027 锚栓裂纹不是没人上报，是十二名维护工联名报告被逼改成合格
+    description: 郑德福保存原始检测记录与十二人联名报告，裂纹 2.4mm 要求停用；马国强要求改合格才发工资。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e106_2027_inspection_original
+      - evidence:e116_zheng_defu_letter
+      - evidence:e105_anchor_bolt_photo
+      - statement:t12_zheng1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e106_2027_inspection_original
+      - scene:investigation12
+      - evidence:e116_zheng_defu_letter
+  - id: B-R97
+    scene: trial12_day1
+    type: cognition
+    level: segment
+    title: 善后通不是年轻人的新软件，手册四模块与 1998 四步逐项对应
+    description: 风险定性=先定性；现场管控=限制取证；补偿代偿=专项代偿；统一口径=统一口径，内置 1998—2027 全部文本。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e108_shanhoutong_training_manual
+      - evidence:e90_1998_restructure_plan
+      - evidence:e94_1998_meeting_minutes
+      - statement:t12_luo1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e108_shanhoutong_training_manual
+      - scene:investigation12
+      - evidence:e90_1998_restructure_plan
+  - id: B-R98
+    scene: trial12_day2
+    type: evidence
+    level: segment
+    title: 风暴模式不是温晓雨操作，是马国强按秦少华要求开启并远程停录监控
+    description: 22:05 马国强账号开启风暴模式；22:30 安澜远程延长停录；23:41 广播手动拉杆检出温晓雨指纹。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e104_broadcast_mute_log
+      - evidence:e114_wen_xiaoyu_phone
+      - evidence:e103_shanhoutong_alert_log
+      - statement:t12_ma2_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e104_broadcast_mute_log
+      - scene:investigation12
+      - evidence:e114_wen_xiaoyu_phone
+  - id: B-R99
+    scene: trial12_day2
+    type: identity
+    level: segment
+    title: 江禾当庭翻供：秦少华手动锁定夜班优先归责规则，模型自动生成结论与封口协议
+    description: 2028-01-08 秦少华手动锁定 TEMPLATE-04 禁止值班员覆盖静音；22:20 压制预警；05:40 自动生成报告与保密协议。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e115_jiang_he_audit_log
+      - evidence:e110_shanhoutong_model_audit
+      - evidence:e113_2028_prefilled_report
+      - statement:t12_jiang2_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e115_jiang_he_audit_log
+      - scene:investigation12
+      - evidence:e110_shanhoutong_model_audit
+  - id: B-R100
+    scene: trial12_day2
+    type: cognition
+    level: chapter
+    title: 善后通不是单一定制工具，而是把四步模板做成可复制销售的产品，17 家单位 9 起事故预填结论
+    description: 客户台账 17 家、合同额 2680 万元；9 起事故结论均由系统预生成，6 起写成违规操作；平均 3 小时完成定性封存补偿通稿。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e112_anlan_client_ledger
+      - evidence:e111_platform_service_contract
+      - evidence:e108_shanhoutong_training_manual
+      - evidence:e117_shu_yan_recommendation
+      - statement:t12_qin2_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e112_anlan_client_ledger
+      - scene:investigation12
+      - evidence:e111_platform_service_contract
+  - id: B-R101
+    scene: trial12_day2
+    type: motive
+    level: segment
+    title: 经开区不是见证方而是共同采购与补贴方，60 万财政补贴买的是算法自动定性
+    description: 合同列经开区为见证方、财政补贴 60 万；推荐函纳入数字应急试点；舒妍签字并要求事故按平台模板处置。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e111_platform_service_contract
+      - evidence:e117_shu_yan_recommendation
+      - evidence:e112_anlan_client_ledger
+      - statement:t12_shu2_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e111_platform_service_contract
+      - scene:investigation12
+      - evidence:e117_shu_yan_recommendation
+  - id: B-R102
+    scene: trial12_day2
+    type: evidence
+    level: segment
+    title: 平台垮塌不是寒潮巨浪冲垮，是 3 号锚栓应力腐蚀裂纹 2.4mm 与旧锈断裂
+    description: 断口呈应力腐蚀裂纹、旧锈与海盐结晶，2027 年检测油漆标记完整；当晚风浪与荷载未超限。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e105_anchor_bolt_photo
+      - evidence:e101_platform_collapse_scene
+      - evidence:e106_2027_inspection_original
+      - statement:t12_zheng2_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e105_anchor_bolt_photo
+      - scene:investigation12
+      - evidence:e101_platform_collapse_scene
+  - id: B-R103
+    scene: trial12_day2
+    type: evidence
+    level: segment
+    title: 六名遇难者不是违规夜游，死亡窗口 23:32—23:42，22:10 预警被压制延误撤离
+    description: 尸检死因为溺水、低温与坠落伤，无违规攀爬伤；23:20 平台已剧烈晃动，22:10 预警若广播可在 22:30 前撤离。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B9
+    hintRefs:
+      - evidence:e102_platform_autopsy
+      - evidence:e103_shanhoutong_alert_log
+      - evidence:e104_broadcast_mute_log
+      - statement:t12_du1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e102_platform_autopsy
+      - scene:investigation12
+      - evidence:e103_shanhoutong_alert_log
+  - id: B-R104
+    scene: trial12_day2
+    type: identity
+    level: segment
+    title: 秦少华不是只卖辅助软件，他在培训录音里承认让系统执行四步并生成统一口径
+    description: 录音原声：“四步不用记，系统替你定……AI 不会累也不会翻供；1998 源代码只差回车”；并承认事先知道锚栓隐患。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e118_anlan_training_audio
+      - evidence:e113_2028_prefilled_report
+      - evidence:e117_shu_yan_recommendation
+      - statement:t12_ye1_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e118_anlan_training_audio
+      - scene:investigation12
+      - evidence:e113_2028_prefilled_report
+  - id: B-R105
+    scene: trial12_day2
+    type: cognition
+    level: chapter
+    title: 2028 报告不是调查后人工写的，是事故后数小时善后通自动预填温晓雨违规与六名死者违规夜游；算法继承模板不能免责
+    description: 报告创建于 03-18 05:40，早于调查组成立 3 小时；预填温晓雨违规关闭报警、六名死者违规夜游/未巡检，附自动生成的保密协议与通稿。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B9
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e113_2028_prefilled_report
+      - evidence:e110_shanhoutong_model_audit
+      - evidence:e112_anlan_client_ledger
+      - evidence:e118_anlan_training_audio
+      - evidence:e108_shanhoutong_training_manual
+      - evidence:e90_1998_restructure_plan
+      - statement:t12_final_s1
+    setupRefs:
+      - scene:investigation12
+      - evidence:e113_2028_prefilled_report
+      - scene:investigation12
+      - evidence:e110_shanhoutong_model_audit
+      - scene:investigation12
+      - evidence:e112_anlan_client_ledger
 scenes:
   - id: prologue
     title: 序章 · 北堤浮尸
@@ -14365,13 +14996,2367 @@ scenes:
         speaker: lin_xiaoman
         text: 周海，十二户的复审恢复了，1998 年那十二户的工龄社保也开始核查了。你写的“桶有渗漏”，以后不会再被改成“风浪”。
       - type: goto
+        scene: investigation12
+
+  - id: investigation12
+    title: 第十二章·调查 · 模板的继承人
+    music: investigation
+    background: bg_c12_platform
+    day: 33
+    location: 东港海洋牧场 · 潮汐之眼平台 / 市医院法医检验室 / 蓝汐文旅中控室 / 安全档案室 / 安澜数智机房 / 经开区数字应急办 / 潮声工作室 / 遇难家属安置点
+    steps:
+      - type: narration
+        text: 【第十二章·调查】第十一章判决生效十四个月后，2028 年 3 月 17 日 23:38，东港海洋牧场“潮汐之眼”观景平台东侧在寒潮夜风中整体倾覆。六名夜班人员——维护工郑海、吴阿明、沈小舟、许冬生与讲解员何悦、孙小禾——坠海身亡。
+      - type: narration
+        text: 事故后不到六小时，蓝汐文旅使用的“善后通 3.0”系统自动生成调查报告：夜班安全员温晓雨“违规关闭报警”，六名死者“违规夜游、未按规定巡检”；系统同时生成一次性补偿保密协议与统一通稿。温晓雨一审被以重大责任事故罪判处有期徒刑六年，案卷移送省高院再审复审。
+      - type: dialogue
+        speaker: ji
+        text: 省检察院监督意见：温晓雨的工单在 22:10 已上报锚栓异常，22:20 被系统自动降级静音；凌晨 05:40 系统自动生成结论，调查组 09:00 才成立。原审没有审查“善后通”的规则与训练数据。
+      - type: dialogue
+        speaker: linche
+        text: 第十一章我们切断了 1998 年传下来的纸面模板，它换了一身皮，住进了服务器。这一次，被告不是操作员，是替算法背锅的人。
+      - type: dialogue
+        speaker: ye
+        text: 我拿到安澜数智 2028 年 1 月闭门培训录音，秦少华在里面说“AI 不会累，也不会翻供；1998 年的源代码只差一个回车”。
+      - type: dialogue
+        speaker: laoya
+        text: 平台现场、法医室、蓝汐中控、档案室、安澜机房、经开区数字应急办、潮声工作室、家属安置点——八处都要查。把算法背后的源代码翻出来。
+      - type: investigation
+        prompt: 调查潮汐之眼平台、尸检、蓝汐中控、安全档案、安澜数智机房、经开区数字应急办、潮声工作室与遇难家属安置点，查清 3·17 事故与善后通自动定性链。
+        required:
+          - platform_scene
+          - autopsy
+          - command_center
+          - inspection_file
+          - anlan_lab
+          - regulator
+          - media_room
+          - family
+        spots:
+          - id: platform_scene
+            name: 潮汐之眼平台 · 坍塌现场
+            desc: 3 号、7 号锚栓断口应力腐蚀裂纹深 2.4mm、旧锈完整；广播面板停在风暴静音；无游客攀爬或超载痕迹。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 我是老鸦。平台东侧整个翻下去了，3 号、7 号锚栓断口全是老裂纹和锈，外面 2027 年检测的红漆还在。护栏 23:20 就松了，工人用铁丝捆过。
+              - type: narration
+                text: 现场勘查：3 号锚栓环向裂纹深约 2.4 毫米，断口有海盐结晶；7 号锚栓同样锈蚀。平台当晚荷载与风浪均未超限，广播控制面板停在“风暴静音”。
+              - type: add_evidence
+                evidence: e101_platform_collapse_scene
+              - type: add_evidence
+                evidence: e105_anchor_bolt_photo
+              - type: add_profile
+                profile: wen_xiaoyu
+              - type: add_profile
+                profile: ma_guoqiang
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 我 22:10 发现 3 号锚栓晃得厉害，电话报告马总申请停平台、响广播。他说风暴模式报备了，先别响，等明天检查组来。
+                emotion: sad
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 平台是按 2027 年检测合格报告投用的，当晚是极端寒潮，属于不可抗力。温晓雨自己慌了，操作失误。
+                emotion: normal
+              - type: dialogue
+                speaker: linche
+                text: 断口是旧裂纹，红漆标记还在，说明 2027 年检测后没有换过锚栓。这不是寒潮，是有人把不合格写成了合格。
+          - id: autopsy
+            name: 市医院 · 法医检验室
+            desc: 六名遇难者死亡窗口 23:32—23:42；溺水、低温与坠落伤，无违规攀爬伤；23:20 平台已剧烈晃动。
+            steps:
+              - type: dialogue
+                speaker: du
+                text: 我是杜衡。六名遇难者死亡时间集中在 23:32 到 23:42，死因是溺水、低温和坠落伤，体表没有徒手攀爬护栏的擦伤。
+              - type: dialogue
+                speaker: du
+                text: 平台 23:38 倾覆，但 23:20 已经开始剧烈晃动。如果 22:10 的预警广播响了，他们完全可以在 22:30 前撤到西侧码头。那六个人不是违规夜游，是被静音困在平台上。
+                emotion: sad
+              - type: add_evidence
+                evidence: e102_platform_autopsy
+              - type: dialogue
+                speaker: linche
+                text: 死亡窗口、晃动时间、静音时刻，三组时间咬在一起。现在只差系统日志证明是谁按下了静音。
+          - id: command_center
+            name: 蓝汐文旅 · 中控室善后通终端
+            desc: 22:10 温晓雨上报警示；22:20 系统按 TEMPLATE-04 自动降级并静音；23:41 温晓雨手动拉响广播；05:40 自动生成事故报告。
+            steps:
+              - type: narration
+                text: 中控室“善后通 3.0”只读备份：22:05 管理员账号 LX-ADMIN（马国强）开启风暴模式，广播静音、监控停录；22:10 温晓雨提交高风险工单；22:20 系统自动降级静音；22:30 安澜远程账号 AL-REMOTE 延长停录；23:41 温晓雨手动拉响广播；23:44 拨打 110。
+              - type: dialogue
+                speaker: ye
+                text: 广播拉杆上只有温晓雨的指纹，录音里她喊的是“平台要塌了，所有人往西侧码头撤”。她不是关报警的人，她是唯一试图拉响报警的人。
+              - type: add_evidence
+                evidence: e103_shanhoutong_alert_log
+              - type: add_evidence
+                evidence: e104_broadcast_mute_log
+              - type: add_evidence
+                evidence: e114_wen_xiaoyu_phone
+              - type: dialogue
+                speaker: linche
+                text: 22:10 她报了，22:20 系统把她的预警降成误报，23:41 她手动拉响警报。系统日志把她说成“违规关闭报警”，这是让被害人替算法写认罪书。
+          - id: inspection_file
+            name: 蓝汐文旅 · 安全档案室
+            desc: 存档“合格”报告与原始记录编号、日期相同，裂纹 2.4mm 被改成漆面划痕 0.2mm，签名笔迹不符。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 档案盒里两份报告编号都是 LX-2027-0912。存档版写“合格可继续使用”，原始记录写“裂纹 2.4 毫米，立即停用更换”。
+              - type: narration
+                text: 原始检测记录由郑德福签名，背面铅笔字：“马总要求改成合格，否则本月工资不发、班组全换。原件带回家。”存档版签名笔迹不符，页脚有二次打印与日期覆盖痕迹。
+              - type: add_evidence
+                evidence: e106_2027_inspection_original
+              - type: add_evidence
+                evidence: e107_2027_inspection_archive
+              - type: dialogue
+                speaker: linche
+                text: 把“立即停用”改成“合格可继续使用”，只需要重打一页纸；六条命就压在这页纸上，直到寒潮把他们推下平台。
+          - id: anlan_lab
+            name: 安澜数智 · 善后通机房
+            desc: 操作手册四模块对应 1998 四步；训练集收录 1998—2027 文本与“夜班违规”标签；秦少华 2028-01-08 手动锁定 TEMPLATE-04。
+            steps:
+              - type: dialogue
+                speaker: jiang_he
+                text: 我是江禾，善后通算法工程师。手册写了四模块：风险定性、现场管控、补偿代偿、统一口径。训练集里放着 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引，还有历次息访和保密协议。
+              - type: narration
+                text: 训练标签：“自动离职”“风浪失踪”“违规攀爬”“违规下井”“夜班违规操作”。规则 TEMPLATE-01 先定性、02 限制取证、03 一次补偿、04 夜间值班员优先归责、05 统一口径。管理后台：2028-01-08 秦少华账号 QSH-ADMIN 锁定 TEMPLATE-04“禁止值班员覆盖系统静音”。
+              - type: add_evidence
+                evidence: e108_shanhoutong_training_manual
+              - type: add_evidence
+                evidence: e109_shanhoutong_training_dataset
+              - type: add_evidence
+                evidence: e110_shanhoutong_model_audit
+              - type: add_evidence
+                evidence: e115_jiang_he_audit_log
+              - type: add_profile
+                profile: qin_shaohua
+              - type: add_profile
+                profile: jiang_he
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 善后通只是辅助建议系统。模型输出供客户参考，最终结论由企业自己确认，安澜不承担事故责任。
+                emotion: normal
+              - type: dialogue
+                speaker: jiang_he
+                text: 可 TEMPLATE-04 锁定后，值班员根本覆盖不了静音。22:20 系统自动降级，05:40 自动生成报告和保密协议。我把日志备份了三份，怕它被远程清掉。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这不是辅助建议。它把 1998 年四步写成了规则：先定性，再锁证，再补偿，再统一口径。算法只是把纸上的模板跑得更快。
+          - id: regulator
+            name: 经开区管委会 · 数字应急办公室
+            desc: 推荐 17 家企业采购善后通；财政补贴 60 万；2028 考核表将零上访、零诉讼、零舆情加分，事故负面报道一票否决。
+            steps:
+              - type: dialogue
+                speaker: shu_yan
+                text: 我是舒妍，经开区管委会副主任、数字应急办主任。经开区只是推荐安澜数智参与试点、见证蓝汐签订合同，不干预企业经营。
+              - type: narration
+                text: 《蓝汐文旅数字应急善后服务合同》：服务费 180 万元、年度 36 万元；经开区作为见证方并补贴 60 万元；第 4 条约定事故结论与补偿方案由善后通辅助生成、甲方不得修改核心定性。
+              - type: narration
+                text: 经开区管委〔2027〕63 号推荐函要求全区重点企业采购“善后通”，附 2028 考核表：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决。安澜客户台账：17 家单位、合同额 2680 万元、9 起事故结论均由系统预生成。
+              - type: add_evidence
+                evidence: e111_platform_service_contract
+              - type: add_evidence
+                evidence: e112_anlan_client_ledger
+              - type: add_evidence
+                evidence: e117_shu_yan_recommendation
+              - type: add_profile
+                profile: shu_yan
+              - type: dialogue
+                speaker: linche
+                text: 推荐函是你们发的，补贴是你们出的，考核表把零上访零舆情写进加分。经开区不是旁观者，是善后通的第一个大客户和保人。
+          - id: media_room
+            name: 潮声工作室 · 报道与录音比对
+            desc: 系统在调查组成立前 3 小时自动生成报告；闭门培训录音秦少华承认“四步让系统替你定，AI 不会翻供”。
+            steps:
+              - type: dialogue
+                speaker: bai
+                text: 我是白晓。3 月 18 日早上我们收到的通稿写着“夜班安全员温晓雨违规关闭报警，六名人员违规夜游”，来源标注经开区数字应急办。
+              - type: dialogue
+                speaker: ye
+                text: 我拿到的系统备份显示，这份报告 05:40 就由 shanhoutong_auto 自动生成，06:35 马国强电子签名，06:50 秦少华确认；调查组 09:00 才成立。报告后面还自动附了保密协议和统一通稿。
+              - type: narration
+                text: 闭门培训录音：秦少华原声“1998 年那套四步不用你们记，系统会替你定……AI 不会累，也不会翻供；1998 年的源代码现在只差一个回车”；江禾提醒 TEMPLATE-04 标签会把夜班归责，秦答“偏才稳，系统只是把负责的人提前写好”。声纹吻合 98.8%。
+              - type: add_evidence
+                evidence: e113_2028_prefilled_report
+              - type: add_evidence
+                evidence: e118_anlan_training_audio
+              - type: dialogue
+                speaker: linche
+                text: 模板不再需要连夜开会、盖章、找家属按手印。事故发生后两小时，系统就把定性、锁证、赔偿、通稿全部写完了。
+          - id: family
+            name: 遇难家属临时安置点
+            desc: 郑德福保存十二名维护工联名报告与原始照片；儿子郑海在事故中遇难；马国强曾纸条要求先别上报。
+            steps:
+              - type: add_evidence
+                evidence: e116_zheng_defu_letter
+              - type: add_profile
+                profile: zheng_defu
+              - type: dialogue
+                speaker: zheng_defu
+                text: 我是郑德福，在潮汐之眼干了十九年维护。2027 年 9 月我们就发现 3 号、7 号锚栓裂纹，十二个人联名写报告要求停用更换。马总说改合格才发工资，不然班组全换。
+                emotion: sad
+              - type: dialogue
+                speaker: zheng_defu
+                text: 今年 3 月 10 日他又塞纸条，说 3 号锚栓先别报，等区里检查完再说。我儿子郑海那晚值班，我明明知道锚栓会断，却没拦住他上平台……
+                emotion: sad
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 郑师傅，您把原始检测记录、照片、联名信都留下来了。不是您没拦住，是他们把您的声音一层层改成了“合格”“误报”“违规夜游”。
+              - type: dialogue
+                speaker: sumu
+                text: 我爸当年也是被写成“违规”的人。现在他们用一套系统，把下一个替罪羊提前写好名字。
+      - type: mechanism
+        id: m_c12_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】用金属探伤与指纹比对，核验 3 号锚栓断口裂纹，并确认 23:41 手动拉响应急广播的人。
+        consult: 金属探伤查锚栓应力腐蚀裂纹与旧锈；指纹比对查应急广播手动拉杆上的温晓雨指纹。
+        rounds:
+          - prompt: 选择两种工具，核对锚栓断口与广播手动拉杆。
+            select: 2
+            correct:
+              - t_metal
+              - t_fingerprint
+            hint: 金属探伤查 2.4mm 应力腐蚀裂纹；广播拉杆检出温晓雨右手拇指指纹。
+            targets:
+              - id: t_metal
+                name: 金属探伤
+                tool: metal
+                desc: 3 号、7 号锚栓应力腐蚀裂纹深 2.4mm，旧锈与海盐结晶完整，非当晚瞬时过载
+              - id: t_fingerprint
+                name: 指纹比对
+                tool: fingerprint
+                desc: 23:41 应急广播手动拉杆检出温晓雨右手拇指指纹，证明她手动拉响而非关闭
+              - id: t_luminol
+                name: 鲁米诺试剂
+                tool: luminol
+                desc: 平台现场无血迹反应
+              - id: t_toxin
+                name: 毒物检测
+                tool: toxin
+                desc: 六名死者未检出酒精或药物
+            success:
+              - type: narration
+                text: 检验成立：3 号、7 号锚栓存在 2.4mm 应力腐蚀裂纹与旧锈，断裂不是风浪瞬时过载；广播手动拉杆指纹属于温晓雨，她 23:41 拉响警报。
+      - type: mechanism
+        id: m_c12_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把 1998 改制预案—2010 示范文本—2026/2027 指引—善后通操作手册与训练数据集连成算法继承链。
+        consult: 善后通四模块与 1998 四步逐项对应；训练集收录 1998—2027 文本并标签化为违规操作/自动离职/风浪失踪。
+        rounds:
+          - prompt: 选择两条事实，连成 1998—2028 模板源代码进入算法的继承链。
+            select: 2
+            correct:
+              - f_1998
+              - f_2028
+            hint: 1998 四步与善后通四模块逐项对应；训练集含 1998—2027 文本与 TEMPLATE-01 至 05 规则。
+            targets:
+              - id: f_1998
+                name: 1998 预案四步：先定性、限制取证、专项代偿、统一口径
+              - id: f_2028
+                name: 善后通手册四模块与训练集 TEMPLATE-01—05，自动定性/锁证/补偿/统一口径
+              - id: f_weather
+                name: 2028 年 3 月 17 日东港寒潮风力 8 级
+              - id: f_new
+                name: 善后通已删除全部历史语料，只使用 2028 年新数据训练
+            success:
+              - type: narration
+                text: 继承链成立：1998 改制预案四步经 2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引，被写入善后通四模块与训练标签，模板源代码进入自动执行。
+      - type: mechanism
+        id: m_c12_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用检测记录、联名信、善后通日志与培训录音，重建 3·17 平台坍塌从隐患到自动定性的完整时间线。
+        rounds:
+          - prompt: 第一步：2027-09 至 2028-03-10，锚栓隐患如何被层层压下？
+            select: 2
+            correct:
+              - r_report
+              - r_rule
+            hint: 原始检测裂纹 2.4mm 要求停用，马国强逼改合格；秦少华锁定 TEMPLATE-04；3 月 10 日纸条要求先别报。
+            targets:
+              - id: r_report
+                name: 2027-09 郑德福检测裂纹 2.4mm 要求停用，马国强要求改合格才发工资；十二名维护工联名报告被压下
+              - id: r_rule
+                name: 2028-01 秦少华锁定 TEMPLATE-04 夜间值班员优先归责；3 月 10 日马国强纸条要求 3 号锚栓先别报
+              - id: r_stop
+                name: 蓝汐文旅立即停用平台并更换 3 号、7 号锚栓，检测原始记录公开
+              - id: r_weather
+                name: 2027 年 9 月锚栓检测合格，裂纹是 2028 年 3 月寒潮当天才产生
+            success:
+              - type: narration
+                text: 第一步成立：不合格检测被改成合格，十二名维护工联名报告被压下，系统规则提前锁定“夜间值班员优先归责”。
+          - prompt: 第二步：2028-03-17 22:05—23:44，平台与系统发生了什么？
+            select: 2
+            correct:
+              - r_mute
+              - r_manual
+            hint: 22:05 马国强开启风暴模式；22:10 温晓雨上报；22:20 系统自动降级静音；23:41 温晓雨手动拉响警报。
+            targets:
+              - id: r_mute
+                name: 22:05 马国强开启风暴模式静音广播；22:10 温晓雨上报锚栓异常；22:20 善后通 TEMPLATE-04 自动降级静音
+              - id: r_manual
+                name: 23:20 平台剧烈晃动；23:38 平台倾覆；23:41 温晓雨手动拉响广播；23:44 拨打 110
+              - id: r_wen_off
+                name: 22:10 温晓雨擅自关闭报警并离岗，系统多次提醒被她忽略
+              - id: r_auto_help
+                name: 22:20 系统自动升级预警并广播疏散，但六名工人拒绝撤离
+            success:
+              - type: narration
+                text: 重建完成：22:05 风暴模式静音—22:10 温晓雨上报—22:20 系统自动压制—23:38 平台倾覆—23:41 温晓雨手动拉响警报—次日 05:40 系统自动生成“温晓雨违规关闭报警”报告。
+      - type: topics
+        prompt: 开庭前，还有什么要问温晓雨的？
+        character: wen_xiaoyu
+        exitText: 问完了
+        topics:
+          - id: tp_c12_wen
+            name: 关于 22:10 那通电话
+            desc: 你为什么不直接拉广播？
+            once: true
+            requiresEvidence: e114_wen_xiaoyu_phone
+            steps:
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 马总说风暴模式已经报备，我要是擅自响广播，就算违规操作，公司会开除我。可后来我还是拉了，已经晚了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 他们用“违规”两个字让你犹豫了 91 分钟；最后系统把“违规”两个字写成了你的罪名。
+      - type: topics
+        prompt: 郑师傅还有什么要交给法庭的？
+        character: zheng_defu
+        exitText: 问完了
+        topics:
+          - id: tp_c12_zheng
+            name: 关于联名报告
+            desc: 为什么把原件藏到现在？
+            once: true
+            requiresEvidence: e116_zheng_defu_letter
+            steps:
+              - type: dialogue
+                speaker: zheng_defu
+                text: 马总说谁把裂纹照片交出去，整个班组都别干了。我把原件藏在工具箱夹层，想着总有一天能拿出来。可郑海没等到。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 您保存的不是一份报告，是六个人本来可以不上平台的证据。
+      - type: gate
+        text: 第十二章的关键证物或人物档案还不齐，先把平台现场、法医室、中控室、档案室、安澜机房、经开区数字应急办、潮声工作室与家属安置点再查一遍。
+        fallback: investigation12
+        requiresEvidence:
+          - e101_platform_collapse_scene
+          - e102_platform_autopsy
+          - e103_shanhoutong_alert_log
+          - e104_broadcast_mute_log
+          - e105_anchor_bolt_photo
+          - e106_2027_inspection_original
+          - e107_2027_inspection_archive
+          - e108_shanhoutong_training_manual
+          - e109_shanhoutong_training_dataset
+          - e110_shanhoutong_model_audit
+          - e111_platform_service_contract
+          - e112_anlan_client_ledger
+          - e113_2028_prefilled_report
+          - e114_wen_xiaoyu_phone
+          - e115_jiang_he_audit_log
+          - e116_zheng_defu_letter
+          - e117_shu_yan_recommendation
+          - e118_anlan_training_audio
+        requiresProfiles:
+          - wen_xiaoyu
+          - ma_guoqiang
+          - qin_shaohua
+          - jiang_he
+          - shu_yan
+          - zheng_defu
+      - type: dialogue
+        speaker: linche
+        text: 1998 年他们用红头文件传四步，2027 年用指引传四步，2028 年把四步写进了算法。模板的继承人不是某一个人，是每一个按下“确认”的人。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，你留下的最后一封信上写“按老办法办——不再合法”。他们现在把老办法改成了“系统自动生成”。
+      - type: goto
+        scene: trial12_day1
+  - id: trial12_day1
+    title: 第十二章·庭审第 1 天 · 模板的继承人
+    music: turnabout
+    background: court
+    day: 34
+    location: 省高院 · 再审复审庭
+    turnabout: B-R91
+    steps:
+      - type: narration
+        text: 【第十二章·庭审第 1 天】再审复审庭把潮汐之眼平台锚栓断口、善后通服务器只读备份与 2028 考核表并排摆在证据台上。旁听席第一排坐着郑德福、温晓雨的父母与东港十二户代表；温晓雨被法警带上被告席时，郑德福站起来向她鞠了一躬。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在开庭。本庭审理蓝汐文旅“3·17”潮汐之眼平台坍塌事故再审案，以及安澜数智“善后通”平台责任链一案。传温晓雨、马国强。
+      - type: dialogue
+        speaker: ji
+        text: 检方原审意见：温晓雨作为夜班安全员违规关闭平台报警，导致六名人员未撤离坠海，构成重大责任事故罪；蓝汐文旅与安澜数智均称系统仅提供辅助建议。
+      - type: dialogue
+        speaker: linche
+        text: 温晓雨在 22:10 上报锚栓异常并申请停平台，22:20 被善后通自动降级静音，23:41 她手动拉响广播。真正写下“温晓雨违规关闭报警”的，是次日 05:40 自动生成的算法报告。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 辩护人，请依序询问证人。
+      - type: testimony
+        id: t12_wen1
+        title: 温晓雨、马国强的证言 · 报警是值班员自己关的
+        speaker: ma_guoqiang
+        health: 5
+        consult: 22:10 温晓雨提交高风险工单，22:20 善后通 TEMPLATE-04 自动降级静音，23:41 手动拉杆检出温晓雨指纹。
+        witnesses:
+          - id: wen_xiaoyu
+            name: 温晓雨
+          - id: ma_guoqiang
+            name: 马国强
+        intro:
+          - type: narration
+            text: 温晓雨穿着灰色值班服站上被告席，马国强坐在证人席。书记员把平台中控日志与广播手动拉杆照片放上投影台。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 先由蓝汐文旅总经理马国强陈述 3·17 事故当晚情况。
+        statements:
+          - id: t12_wen1_s1
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 22:10 平台报警是温晓雨用自己账号关的，公司从没要求任何人静音；善后通只记录工单，不会自己操作。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 中控日志里 22:20 执行降级静音的是哪条规则？23:41 广播手动拉杆上又是谁的指纹？
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 那……可能是系统故障，指纹是她平时巡检留下的。
+                emotion: sweat
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 我 23:41 才去拉的广播，之前拉杆根本没有当日操作记录。
+                emotion: angry
+          - id: t12_wen1_s2
+            witness: wen_xiaoyu
+            speaker: wen_xiaoyu
+            text: 我 22:10 发现 3 号锚栓晃得厉害，电话报告马总申请停平台；马总说风暴模式已经报备，让我先别响广播。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 通话录音 22:10:12 里，马总说的是‘风暴模式已经报备了，别响广播，等明天检查组来了再说’。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 我 23:41 还是拉了警报，可那时候平台已经晃得站不住人了。
+                emotion: sad
+            reactions:
+              - speaker: ma_guoqiang
+                text: 她电话里只说服了会巡检，没说要停平台。
+                emotion: angry
+          - id: t12_wen1_s3
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 平台是寒潮巨浪冲垮的，锚栓断口是当晚拉断的，跟报警有没有静音没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 3 号、7 号锚栓断口有应力腐蚀裂纹和旧锈，2027 年检测红漆还在；当晚风浪与荷载都没超限。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 海风腐蚀……很正常。
+                emotion: sweat
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 3 号锚栓 2027 年就晃过，不是当晚才坏的。
+                emotion: sad
+        rules:
+          - statement: t12_wen1_s1
+            evidence: e103_shanhoutong_alert_log
+            turnabout: B-R91
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！22:10:06 是温晓雨提交高风险工单申请停平台；22:20:18 是善后通规则 TEMPLATE-04 自动把工单降级为一般建议并静音广播与监控告警，理由‘夜班维护工误报率 92%’；23:41:52 是温晓雨手动拉响应急广播，拉杆上只有她的指纹！她不是关报警的人，她是唯一试图拉响报警的人！
+                fx: objection
+              - type: narration
+                text: 投影展开中控日志与广播拉杆指纹照片：22:10 温晓雨上报；22:20 系统自动降级静音；23:41 温晓雨手动拉响；23:44 拨打 110。与手机通话录音 22:10:12 同步播放。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我……只是让系统按流程处理，没想到它会静音广播。
+                emotion: shock
+              - type: dialogue
+                speaker: linche
+                text: 你没想到的不是静音，是这一次系统把三名维护工、两名讲解员和一个父亲的孩子，一起写进了“误报”里。
+            wrongText: 马国强说报警是温晓雨关闭、善后通不会操作；日志显示 22:20 系统自动降级静音，23:41 温晓雨手动拉响广播。
+            penalty: 1
+          - statement: t12_wen1_s2
+            evidence: e114_wen_xiaoyu_phone
+            reply:
+              - type: narration
+                text: 通话录音 22:10:12：温晓雨‘3 号锚栓晃得厉害，平台东侧护栏都松了，我申请马上停平台、响广播疏散。’马国强‘风暴模式已经报备了，别响广播，等明天检查组来了再说。系统会处理，你别乱按。’
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 我按规程报了，也去拉了警报。你说等明天，可他们没等到明天。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这段录音不是温晓雨操作失误的证据，是公司压住预警的直接指令。
+            wrongText: 马国强说温晓雨只说会巡检；录音里温晓雨 22:10 申请停平台响广播，马国强要求别响广播。
+            penalty: 1
+          - statement: t12_wen1_s3
+            evidence: e101_platform_collapse_scene
+            reply:
+              - type: narration
+                text: 现场勘查：3 号、7 号锚栓断口呈应力腐蚀裂纹并带旧锈与海盐结晶；2027 年红色检测油漆标记完整；平台护栏 23:20 已松动，当晚无超载或游客攀爬痕迹。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 裂纹……可能是海风常年吹的。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 海风不会把旧裂纹藏到 2027 年检测之后，也不会在 23:38 自己把整座平台推下海。
+            wrongText: 马国强说平台被寒潮巨浪冲垮；现场断口有旧裂纹与海盐结晶、2027 检测漆记完整，当晚无超载。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传马国强、舒妍，核对 2027 年锚栓检测报告。
+      - type: testimony
+        id: t12_ma1
+        title: 马国强、舒妍的证言 · 2027 年检测已经合格
+        speaker: shu_yan
+        health: 5
+        consult: 存档报告“合格”，原始记录 3 号、7 号锚栓裂纹 2.4mm 立即停用更换；合同列经开区见证并补贴 60 万。
+        witnesses:
+          - id: ma_guoqiang
+            name: 马国强
+          - id: shu_yan
+            name: 舒妍
+        intro:
+          - type: narration
+            text: 舒妍把 2027 年检测报告存档件放在证人席正中，马国强低头翻着工资发放表。
+        statements:
+          - id: t12_ma1_s1
+            witness: shu_yan
+            speaker: shu_yan
+            text: 2027 年 9 月第三方检测报告结论合格，经开区安委办也抽查过，平台锚栓没有问题。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 郑德福保存的原始记录编号完全相同，结论却是‘3 号、7 号锚栓裂纹 2.4 毫米，立即停用更换’。
+              - type: dialogue
+                speaker: shu_yan
+                text: 可能……检测机构后来复检改了结论。
+                emotion: sweat
+            reactions:
+              - speaker: ma_guoqiang
+                text: 存档报告是合格的，我们按报告投用。
+                emotion: normal
+          - id: t12_ma1_s2
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 锚栓锈蚀只是海风正常氧化，断口是寒潮当晚瞬时拉断，不是长期裂纹。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 断口裂纹深 2.4 毫米，内部有旧锈与海盐结晶；2027 年检测红漆标记完整，说明检测后从未更换。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我……没看过断口照片。
+                emotion: sweat
+            reactions:
+              - speaker: shu_yan
+                text: 区里抽查只看存档报告。
+                emotion: normal
+          - id: t12_ma1_s3
+            witness: shu_yan
+            speaker: shu_yan
+            text: 经开区只是见证蓝汐与安澜的商业合同，没有推荐也没有财政补贴。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同见证方栏是你舒妍的签名，附件写明经开区数字应急试点补贴 60 万元。
+              - type: dialogue
+                speaker: shu_yan
+                text: 那是……试点配套支持。
+                emotion: sweat
+            reactions:
+              - speaker: ma_guoqiang
+                text: 区里补贴到账后我们才付了安澜首款。
+                emotion: normal
+        rules:
+          - statement: t12_ma1_s1
+            evidence: e107_2027_inspection_archive
+            turnabout: B-R92
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！存档报告写‘合格’，可郑德福保存的 2027-09-12 原始检测记录白纸黑字：3 号、7 号锚栓应力腐蚀裂纹深 2.4 毫米，结论‘立即停用平台东侧，更换锚栓’。原始记录由郑德福签名，背面写‘马总要求改合格才发工资’；存档报告签名笔迹不符，页脚有二次打印和日期覆盖痕迹！
+                fx: objection
+              - type: narration
+                text: 投影对比两份报告：编号均为 LX-2027-0912；原始结论‘裂纹 2.4mm，立即停用更换’；存档版将裂纹改成‘漆面划痕 0.2mm’，结论‘合格可继续使用’。旁边是十二名维护工联名报告与裂纹照片。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我让检测方重出了一份……只是把措辞改轻一点。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 把‘立即停用’改成‘合格可继续使用’，不是改措辞，是把六名夜班人员的死亡通知提前写在了 2027 年 9 月。
+            wrongText: 舒妍说 2027 检测合格；原始记录裂纹 2.4mm 要求立即停用，存档报告系改写，签名笔迹不符。
+            penalty: 1
+          - statement: t12_ma1_s2
+            evidence: e105_anchor_bolt_photo
+            reply:
+              - type: narration
+                text: 断口照片与金相检验：3 号、7 号锚栓裂纹由内向外扩展，深 2.4 毫米，裂纹内旧锈与海盐结晶完整；2027 年红色检测油漆标记仍在。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我确实没让人换过锚栓……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 旧锈长在裂纹里面，说明它裂了很久。你省下的不是维护费，是六条命。
+            wrongText: 马国强说锚栓是寒潮瞬时拉断；断口有 2.4mm 旧裂纹、旧锈与完整 2027 检测漆记，非当晚拉断。
+            penalty: 1
+          - statement: t12_ma1_s3
+            evidence: e111_platform_service_contract
+            reply:
+              - type: narration
+                text: 服务合同 LX-AL-2027-11：甲方蓝汐文旅、乙方安澜数智、见证方经开区管委会（舒妍签字）；合同金额 180 万元、年度服务费 36 万元；经开区数字应急试点补贴 60 万元。
+              - type: dialogue
+                speaker: shu_yan
+                text: 签字只是流程，补贴是扶持企业数字化。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 流程签在见证方，补贴打进企业账户，推荐函发到全区。这不是见证，是共同采购。
+            wrongText: 舒妍说经开区未推荐无补贴；合同列经开区为见证方并补贴 60 万，舒妍签名。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传秦少华、江禾，核对善后通系统是否只提供辅助建议。
+      - type: testimony
+        id: t12_qin1
+        title: 秦少华、江禾的证言 · 善后通只提供辅助建议
+        speaker: qin_shaohua
+        health: 5
+        consult: 模型审计：22:20 TEMPLATE-04 自动降级静音，22:30 远程延长停录，05:40 自动生成报告与保密协议；秦少华 2028-01-08 锁定规则。
+        witnesses:
+          - id: qin_shaohua
+            name: 秦少华
+          - id: jiang_he
+            name: 江禾
+        intro:
+          - type: narration
+            text: 秦少华西装笔挺地坐在证人席，江禾坐在他左侧，手里紧攥一只 U 盘。法庭大屏亮出“善后通 3.0”界面。
+        statements:
+          - id: t12_qin1_s1
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 善后通只负责记录工单和生成巡检建议，22:20 没有自动压制报警，更不可能自动生成事故结论和保密协议。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审计日志显示 22:20 规则 TEMPLATE-04 自动降级并静音温晓雨工单；05:40 自动生成事故报告草稿，05:42 自动生成补偿保密协议。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 那……是系统自动摘要，不是结论。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_he
+                text: 系统生成的报告标题写的是《事故调查报告（草稿）》。
+                emotion: sad
+          - id: t12_qin1_s2
+            witness: jiang_he
+            speaker: jiang_he
+            text: 我只负责写通用风险评分模块，模型训练数据不含 1998 或 2010 年的历史文件，跟四步模板无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 操作手册附录列明内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引。
+              - type: dialogue
+                speaker: jiang_he
+                text: 手册是秦院长让人事统一发的……
+                emotion: sweat
+            reactions:
+              - speaker: qin_shaohua
+                text: 历史文本只是公开资料附件，不参与模型。
+                emotion: normal
+          - id: t12_qin1_s3
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 善后通输出只是辅助建议，事故结论都是企业人工确认，安澜不替客户做决定。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 7 条写明‘甲方不得自行修改核心定性’；05:40 报告生成时，调查组还没有成立。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 合同是技术条款，不代表强制。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_he
+                text: 客户后台根本没有修改定性的按钮。
+                emotion: angry
+        rules:
+          - statement: t12_qin1_s1
+            evidence: e110_shanhoutong_model_audit
+            turnabout: B-R93
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！只读审计日志记录得清清楚楚：22:20:18 规则 TEMPLATE-04 触发，将温晓雨的高风险工单降级为一般建议并同步静音广播与监控告警；2028-01-08 秦少华账号 QSH-ADMIN 手动锁定该规则‘强制生效、不允许值班员覆盖’；次日 05:40:12 自动生成事故报告草稿，05:42 自动生成补偿保密协议，06:10 自动上传监管平台！这不是记录工单，这是自动定性、自动封口！
+                fx: objection
+              - type: narration
+                text: 投影展开善后通审计日志与自动生成的报告、保密协议：规则编号 TEMPLATE-04，创建者/锁定者签名均为秦少华；报告作者 shanhoutong_auto，创建时间 05:40:12。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 我锁定规则，是为了减少夜班误报……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你减少的不是误报，是夜班人员最后一次被听见的机会。
+            wrongText: 秦少华说善后通只记录建议、不会压制报警或生成结论；审计日志显示 TEMPLATE-04 自动降级静音并自动生成报告与保密协议。
+            penalty: 1
+          - statement: t12_qin1_s2
+            evidence: e108_shanhoutong_training_manual
+            reply:
+              - type: narration
+                text: 《善后通 3.0 操作手册》附录：‘内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引’；四模块为风险定性、现场管控、补偿代偿、统一口径。
+              - type: dialogue
+                speaker: jiang_he
+                text: 手册确实列了这些文本，可我只写评分模块……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 模块名字换了，四步顺序一字没改。你说只写评分，可评分标准就是从 1998 年那四步抄下来的。
+            wrongText: 江禾说训练数据不含历史文件；手册附录列明内置 1998—2027 全部文本与四模块。
+            penalty: 1
+          - statement: t12_qin1_s3
+            evidence: e111_platform_service_contract
+            reply:
+              - type: narration
+                text: 服务合同第 7 条：‘系统生成的事故报告、保密协议与统一通稿，甲方不得自行修改核心定性。’第 4 条：‘事故结论与补偿方案由系统辅助生成，甲方确认后使用。’
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 不得修改核心定性，是保证服务质量……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 保证的不是质量，是无论谁死、怎么死，系统都能稳定生成同一个结论。
+            wrongText: 秦少华说企业人工确认结论；合同第 7 条禁止甲方修改核心定性，第 4 条约定系统生成结论与补偿方案。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传舒妍、马国强，核对经开区推荐函与 2028 年考核表。
+      - type: testimony
+        id: t12_shu1
+        title: 舒妍、马国强的证言 · 经开区只是转发通知
+        speaker: shu_yan
+        health: 5
+        consult: 经开区管委〔2027〕63 号推荐 17 家企业采购善后通；2028 考核表零上访、零诉讼、零舆情加分，事故负面报道一票否决。
+        witnesses:
+          - id: shu_yan
+            name: 舒妍
+          - id: ma_guoqiang
+            name: 马国强
+        intro:
+          - type: narration
+            text: 舒妍把经开区推荐函与 2028 考核表放在桌上，马国强坐在旁边，面前是 60 万元补贴到账凭证。
+        statements:
+          - id: t12_shu1_s1
+            witness: shu_yan
+            speaker: shu_yan
+            text: 经开区只是转发培训通知，没有推荐安澜数智，也没有把零上访、零舆情纳入考核。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 经开区管委〔2027〕63 号《关于推荐“善后通”数字应急善后平台的通知》要求全区重点企业采购，签发人是你舒妍；附件 2028 考核表零上访加 5 分、零诉讼加 5 分、零舆情加 5 分。
+              - type: dialogue
+                speaker: shu_yan
+                text: 那是……区里统一印发的工作文件。
+                emotion: sweat
+            reactions:
+              - speaker: ma_guoqiang
+                text: 我们就是看到区里推荐函才签的安澜。
+                emotion: normal
+          - id: t12_shu1_s2
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 采购善后通是蓝汐自主商业选择，180 万服务费全是公司自付，跟经开区无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同见证方是经开区管委会，舒妍签字；附件列明数字应急试点补贴 60 万元。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 补贴是试点支持，合同还是我们签的。
+                emotion: sweat
+            reactions:
+              - speaker: shu_yan
+                text: 区里只是见证，不参与经营。
+                emotion: normal
+          - id: t12_shu1_s3
+            witness: shu_yan
+            speaker: shu_yan
+            text: 2028 年经开区考核只看安全生产指标，不看信访和舆情。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 考核表第 4、9、12 项：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分；因事故引发负面报道的一票否决。
+              - type: dialogue
+                speaker: shu_yan
+                text: 考核表是……综合稳定指标。
+                emotion: sweat
+            reactions:
+              - speaker: ma_guoqiang
+                text: 事故后区里要求我们按平台模板尽快出通稿。
+                emotion: normal
+        rules:
+          - statement: t12_shu1_s1
+            evidence: e117_shu_yan_recommendation
+            turnabout: B-R94
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！经开区管委〔2027〕63 号通知白纸黑字要求全区国企、文旅及重点企业采购安澜数智“善后通”，纳入数字应急试点并与年度考核挂钩，签发人是你舒妍！附件 2028 考核表把零上访、零诉讼、零舆情各加 5 分，事故引发负面报道一票否决；推荐函发出后安澜签约 17 家单位、合同额 2680 万元！这不是转发通知，是拿考核指挥棒替善后通开路！
+                fx: objection
+              - type: narration
+                text: 投影展开推荐函、2028 考核表与安澜客户台账：17 家签约单位分布图亮起，9 起事故结论均由系统预生成，6 起写成“违规操作”；经开区补贴 60 万元到账凭证与蓝汐合同并列。
+              - type: dialogue
+                speaker: shu_yan
+                text: 区里是想推广数字化治理经验……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 数字化的是 1998 年的四步，治理的是敢追问的家属。你们把考核表换成了算法，把零上访写成了模型目标。
+            wrongText: 舒妍说经开区未推荐善后通、未将零上访零舆情纳入考核；推荐函要求重点企业采购，考核表三项加分，客户达 17 家。
+            penalty: 1
+          - statement: t12_shu1_s2
+            evidence: e111_platform_service_contract
+            reply:
+              - type: narration
+                text: 服务合同：经开区作为见证方并补贴 60 万元，舒妍签字；合同金额 180 万元、年度服务费 36 万元；第 4 条约定系统生成事故结论与补偿方案。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 没有区里推荐和补贴，我们不会花 180 万买这套系统。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 企业出钱，财政补贴，政府见证，最后系统替所有人写出同一份结论。
+            wrongText: 马国强说采购与经开区无关；合同列经开区为见证方并补贴 60 万，舒妍签字。
+            penalty: 1
+          - statement: t12_shu1_s3
+            evidence: e117_shu_yan_recommendation
+            reply:
+              - type: narration
+                text: 2028 经开区安全稳定考核评分表：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分；因事故引发负面报道的一票否决；制表：经开区数字应急办。
+              - type: dialogue
+                speaker: shu_yan
+                text: 考核指标只是导向……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 导向已经写得很清楚：事故可以死人，但不能有上访、诉讼和负面报道。
+            wrongText: 舒妍说考核不看信访舆情；考核表对零上访、零诉讼、零舆情各加 5 分，负面报道一票否决。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传江禾、秦少华，核对善后通训练数据与规则来源。
+      - type: testimony
+        id: t12_jiang1
+        title: 江禾、秦少华的证言 · 模型只做通用风险评分
+        speaker: jiang_he
+        health: 5
+        consult: 训练集收录 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引与历次协议；规则 TEMPLATE-01—05 对应四步。
+        witnesses:
+          - id: jiang_he
+            name: 江禾
+          - id: qin_shaohua
+            name: 秦少华
+        intro:
+          - type: narration
+            text: 江禾把训练数据清单投到大屏上，秦少华靠在椅背，手指轻敲桌面。
+        statements:
+          - id: t12_jiang1_s1
+            witness: jiang_he
+            speaker: jiang_he
+            text: 善后通模型只做通用风险评分，训练数据是公开气象和巡检语料，不含 1998 年改制预案或 2010 年示范文本，不会自动写事故结论。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 训练数据集版本 3.0.7 列明收录 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引与历次善后协议；标签是‘自动离职、风浪失踪、违规攀爬、夜班违规操作’。
+              - type: dialogue
+                speaker: jiang_he
+                text: 那是……模板库，训练时只做参考。
+                emotion: sweat
+            reactions:
+              - speaker: qin_shaohua
+                text: 历史文本只是语料，模型自己学习。
+                emotion: normal
+          - id: t12_jiang1_s2
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 模型参数和标签都是技术中立，历史文件只是普通文本，不能说明系统在执行什么模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 操作手册附录列明内置 1998—2027 全部文本；规则 TEMPLATE-01 先定性、02 限制取证、03 一次补偿、04 夜间值班员优先归责、05 统一口径。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 规则编号只是内部命名。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_he
+                text: 规则编号和 1998 年四步顺序一模一样。
+                emotion: sad
+          - id: t12_jiang1_s3
+            witness: jiang_he
+            speaker: jiang_he
+            text: 系统只会给建议，不会自动生成保密协议、统一通稿或事故结论报告。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 操作手册模块三、模块四明确写‘按责任险与历史协议自动生成一次性补偿及保密协议’‘一键生成事故通报、媒体通稿与通气会纪要’。
+              - type: dialogue
+                speaker: jiang_he
+                text: 我……只负责评分，模块三、四不是我写的。
+                emotion: sad
+            reactions:
+              - speaker: qin_shaohua
+                text: 模块是产品功能，客户可以选择不用。
+                emotion: normal
+        rules:
+          - statement: t12_jiang1_s1
+            evidence: e109_shanhoutong_training_dataset
+            turnabout: B-R95
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！训练数据集清单写得清清楚楚：文本语料收录 1998《东港渔业公司改制职工安置及息访工作预案》、2010《应急善后示范文本（试行）》、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引与历次善后补助、息访、保密协议；标注标签是‘自动离职、风浪失踪、违规攀爬、违规下井、夜班违规操作’；规则 TEMPLATE-01 先定性、02 限制取证、03 一次补偿、04 夜间值班员优先归责、05 统一口径！这不是中立模型，这是把 1998—2027 模板源代码编译成了算法！
+                fx: objection
+              - type: narration
+                text: 投影展开训练数据集、标签词云与规则表：1998—2027 文本逐项出现，标签“夜班违规操作”权重 0.91；规则表与 1998 四步、2010 示范文本、2027 指引四栏逐行对应。
+              - type: dialogue
+                speaker: jiang_he
+                text: 秦院长说，历史案例能让模型更懂事故……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 它懂的不是事故，是怎么把责任写给别人。1998 年靠笔，2010 年靠培训，2027 年靠红头文件，2028 年靠训练数据——模板的源代码从来没有变。
+            wrongText: 江禾说训练数据不含 1998/2010 历史文件；数据集明确收录 1998—2027 全部文本与标签，规则 TEMPLATE-01—05 对应四步。
+            penalty: 1
+          - statement: t12_jiang1_s2
+            evidence: e108_shanhoutong_training_manual
+            reply:
+              - type: narration
+                text: 操作手册附录：内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引、2027 指引；四模块为风险定性、现场管控、补偿代偿、统一口径。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 规则命名只是沿用行业术语。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 行业术语不会刚好从 1998 排到 2027，也不会刚好叫先定性、限取证、专项代偿、统一口径。
+            wrongText: 秦少华说标签和规则技术中立；手册列明内置历史文本，四模块与 1998 四步逐项对应。
+            penalty: 1
+          - statement: t12_jiang1_s3
+            evidence: e108_shanhoutong_training_manual
+            reply:
+              - type: narration
+                text: 手册模块三：按责任险与历史协议自动生成一次性补偿及保密协议，内置放弃复议诉讼、不得受访条款。模块四：一键生成事故通报、媒体通稿与通气会纪要。
+              - type: dialogue
+                speaker: jiang_he
+                text: 模块三、四确实会自动生成文件……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 一个系统同时写出事故结论、封口协议和统一通稿，它不是工具，是善后流水线。
+            wrongText: 江禾说系统不会自动生成协议通稿；手册模块三、四明确自动生成保密协议与统一通稿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传郑德福、温晓雨，核对 2027 年锚栓裂纹是否有人上报。
+      - type: testimony
+        id: t12_zheng1
+        title: 郑德福、温晓雨的证言 · 从未有人发现锚栓裂纹
+        speaker: zheng_defu
+        health: 5
+        consult: 2027-09-12 原始检测记录裂纹 2.4mm 立即停用；十二名维护工联名报告；2028-03-10 马国强纸条要求先别报。
+        witnesses:
+          - id: zheng_defu
+            name: 郑德福
+          - id: wen_xiaoyu
+            name: 温晓雨
+        intro:
+          - type: narration
+            text: 郑德福穿着旧工装坐在证人席，手里攥着一只掉漆的工具盒。温晓雨坐在他右侧，眼睛一直看着地面。
+        statements:
+          - id: t12_zheng1_s1
+            witness: zheng_defu
+            speaker: zheng_defu
+            text: 我们维护班一直按规程巡检，2027 年检测全部合格，从来没人发现锚栓裂纹，也没人向公司反映过。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 郑师傅，原始检测记录上你的签名下面写着‘3 号、7 号锚栓裂纹 2.4 毫米，立即停用更换’，背面还有马总要求改合格才发工资的字。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 我……我怕说了，郑海他们班组全被开除。
+                emotion: sad
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 郑师傅 2027 年就告诉我锚栓有裂纹，让我们巡检时留意。
+                emotion: sad
+          - id: t12_zheng1_s2
+            witness: wen_xiaoyu
+            speaker: wen_xiaoyu
+            text: 3 号锚栓 2027 年 12 月就晃过，我向郑师傅报告过，他说已经上报公司。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 十二名维护工 2027-09-15 联名报告要求停用更换，附 12 张裂纹、锈水与检测漆记照片；马国强 2028-03-10 还写纸条‘3 号锚栓先别报，等区里检查完’。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 如果那时候停平台，六个人都不会死。
+                emotion: sad
+            reactions:
+              - speaker: zheng_defu
+                text: 我报了，可报告被改成合格了。
+                emotion: sad
+          - id: t12_zheng1_s3
+            witness: zheng_defu
+            speaker: zheng_defu
+            text: 联名报告和照片是我藏的，公司不知道；如果我上报了，马总不可能让人继续开平台。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2028 年 3 月 10 日马国强纸条写‘3 号锚栓先别报，等区里检查完再说，平台继续开’，说明公司早就知道。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 他知道……他一直都知道。
+                emotion: sad
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 3 月 17 日晚上平台东侧已经晃得站不住人。
+                emotion: sad
+        rules:
+          - statement: t12_zheng1_s1
+            evidence: e106_2027_inspection_original
+            turnabout: B-R96
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！郑德福保存的原始检测记录白纸黑字：2027-09-12 检测 3 号、7 号锚栓应力腐蚀裂纹深 2.4 毫米，7 号锚栓锈蚀等级 C，结论‘立即停用平台东侧，更换 3 号、7 号锚栓’，检测人郑德福签名；背面写‘马总要求改成合格，否则本月工资不发、班组全换。原件带回家’。十二名维护工 2027-09-15 联名报告要求停用更换！不是没人发现裂纹，是发现了却被逼改成合格！
+                fx: objection
+              - type: narration
+                text: 投影展开原始检测记录、十二人联名报告、裂纹照片与 2028-03-10 马国强纸条；签名笔迹与郑德福其他记录一致，存档“合格”报告二次打印痕迹明显。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 我改了合格，可我把原件留下了。郑海说等过了年就去举报，可没等到过年……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你留下的不是一张纸，是六个人本来可以不上平台的证据。
+            wrongText: 郑德福说 2027 检测合格、无人上报裂纹；原始记录裂纹 2.4mm 要求立即停用，十二人联名报告被逼改合格。
+            penalty: 1
+          - statement: t12_zheng1_s2
+            evidence: e116_zheng_defu_letter
+            reply:
+              - type: narration
+                text: 十二名维护工联名报告（2027-09-15）：‘3 号、7 号锚栓裂纹、渗锈水，平台东侧晃动，我们要求停用更换；马总要求改合格才发工资。’附原始照片 12 张。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 原来我们不是第一批发现的人，只是最后一批被压在下面的人。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 报告在工具箱里藏了半年，平台在寒潮里晃了三个月。公司和经开区都看过存档合格报告，只有你们知道哪份是真的。
+            wrongText: 温晓雨说已向郑德福报告；联名报告与照片证明十二名维护工 2027 年就要求停用更换。
+            penalty: 1
+          - statement: t12_zheng1_s3
+            evidence: e116_zheng_defu_letter
+            reply:
+              - type: narration
+                text: 2028-03-10 马国强纸条：‘3 号锚栓先别报，等区里检查完再说，平台继续开。’纸条笔迹与马国强其他签批一致，由郑德福保存。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 他让我别报，我没想到他真的敢继续开。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 他把隐患写成“先别报”，系统把预警写成“误报”。同一条链条，从纸条换成了算法。
+            wrongText: 郑德福说公司不知道联名报告；2028-03-10 马国强纸条要求先别报并继续开平台。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传罗守成、乔振邦，核对善后通与 1998 四步模板的关系。
+      - type: testimony
+        id: t12_luo1
+        title: 罗守成、乔振邦的证言 · 善后通与 1998 四步无关
+        speaker: luo_shoucheng
+        health: 5
+        consult: 善后通手册四模块与 1998 四步逐项对应；训练集收录 1998 预案、1998 会议记录与罗守成讲话文本。
+        witnesses:
+          - id: luo_shoucheng
+            name: 罗守成
+          - id: qiao_zhenbang
+            name: 乔振邦
+        intro:
+          - type: narration
+            text: 罗守成穿着囚服坐在左侧，乔振邦坐在右侧。书记员把《善后通 3.0 操作手册》与 1998 年改制预案并排放在两人面前。
+        statements:
+          - id: t12_luo1_s1
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 善后通是年轻人写的软件，跟 1998 年四步没有关系；AI 自动定性是技术进步，不是模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 手册四模块：风险定性、现场管控、补偿代偿、统一口径，与 1998 预案的先定性、限制取证、专项代偿、统一口径逐项对应。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 名字相似……只是行业习惯。
+                emotion: sweat
+            reactions:
+              - speaker: qiao_zhenbang
+                text: 四步是我 1998 年讲的，顺序一字没变。
+                emotion: sad
+          - id: t12_luo1_s2
+            witness: qiao_zhenbang
+            speaker: qiao_zhenbang
+            text: 我服刑后没接触安澜数智，善后通与我无关，也没人再用我的四步。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 训练集收录 1998 年改制预案与 1998-04-14 会议记录，里面有你主讲四步的原文；操作手册内置 2010 示范文本。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 我的名字……还在训练数据里？
+                emotion: shock
+            reactions:
+              - speaker: luo_shoucheng
+                text: 乔老师，那只是历史语料。
+                emotion: normal
+          - id: t12_luo1_s3
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 我 2027 年已经被判刑，不可能再指导任何系统或培训。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 训练集里收录你 2026 年培训班讲课录音文本与 1998 会议记录，规则命名和四步一一对应；安澜的秦少华在 2028 培训录音里说‘1998 年那套四步不用你们记，系统会替你定’。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我已经进来了……他们还在用我的字。
+                emotion: sad
+            reactions:
+              - speaker: qiao_zhenbang
+                text: 我的四步，罗守成的记录，现在变成了秦少华的代码。
+                emotion: sad
+        rules:
+          - statement: t12_luo1_s1
+            evidence: e108_shanhoutong_training_manual
+            turnabout: B-R97
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这怎么是年轻人的新软件？《善后通 3.0 操作手册》四模块写得明明白白：风险定性对应 1998 先定性，现场管控对应限制取证，补偿代偿对应专项代偿，统一口径对应统一口径；附录内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引！纸面模板只是换成了服务器里的规则，四步一步没变！
+                fx: objection
+              - type: narration
+                text: 投影并列 1998 预案四步、2027 指引四步与善后通四模块：先定性/风险定性、限制取证/现场管控、专项代偿/补偿代偿、统一口径/统一口径逐列高亮；手册附录页清清楚楚列着 1998—2027 文件名。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我 2027 年把四步写进指引，秦少华 2027 年把它写进代码……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你写的是上一版，他写的是下一版。模板从来不靠一个人活，它靠每一代人换一种载体。
+            wrongText: 罗守成说善后通与 1998 四步无关；手册四模块与 1998 四步逐项对应，附录内置 1998—2027 全部文本。
+            penalty: 1
+          - statement: t12_luo1_s2
+            evidence: e109_shanhoutong_training_dataset
+            reply:
+              - type: narration
+                text: 训练数据集清单：收录 1998《东港渔业公司改制职工安置及息访工作预案》、2010《应急善后示范文本（试行）》、1998-04-14 会议记录（乔振邦主讲四步、罗守成记录）。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 我以为判了刑就到此为止。原来他们把我讲过的话喂给了机器。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 判决可以关住一个人，关不住被复制出去的源代码；所以这次要审的是代码和写代码的人。
+            wrongText: 乔振邦说服刑后与善后通无关；训练集收录 1998 预案、会议记录与 2010 示范文本，规则对应四步。
+            penalty: 1
+          - statement: t12_luo1_s3
+            evidence: e109_shanhoutong_training_dataset
+            reply:
+              - type: narration
+                text: 训练集元数据：1998 会议讲话文本、2026 培训班录音文本（罗守成）经秦少华确认入库；规则 TEMPLATE-01—05 标注来源“历史语料”。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 他们没问我，就把我讲过的每句话拆成标签。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 模板的继承人不需要你点头，只需要你留下的文本。
+            wrongText: 罗守成说判刑后未指导系统；训练集收录其 1998 记录、2026 讲话文本并确认入库。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 今天庭审到此。明天上午继续核对暴风模式、模型锁定与自动生成的 2028 报告。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在休庭。
+        fx: gavel
+      - type: goto
+        scene: trial12_day2
+  - id: trial12_day2
+    title: 第十二章·庭审第 2 天 · 模板的继承人
+    music: turnabout
+    background: court
+    day: 35
+    location: 省高院 · 再审复审庭
+    turnabout: B-R98
+    steps:
+      - type: narration
+        text: 【第十二章·庭审第 2 天】再审复审庭外的台阶上，郑德福把儿子的工牌擦了一遍，温晓雨的父母第一次坐在旁听席第一排。法庭内，“善后通 3.0”只读服务器被推上证据台，屏幕停在 22:20:18 的 TEMPLATE-04 记录。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 继续开庭。传马国强、温晓雨，核对风暴模式与温晓雨手动报警经过。
+      - type: testimony
+        id: t12_ma2
+        title: 马国强、温晓雨的证言 · 马国强当庭翻供：风暴模式由安澜设定
+        speaker: ma_guoqiang
+        health: 5
+        consult: 22:05 马国强开启风暴模式；22:30 安澜远程延长停录；23:41 广播拉杆有温晓雨指纹；06:35 马国强、06:50 秦少华确认自动报告。
+        witnesses:
+          - id: ma_guoqiang
+            name: 马国强
+          - id: wen_xiaoyu
+            name: 温晓雨
+        intro:
+          - type: narration
+            text: 马国强没有等审判长发问，先站起来把一份纸质说明交给法警。温晓雨坐在他右侧，双手交握放在膝上。
+        statements:
+          - id: t12_ma2_s1
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 我当庭翻供。22:05 是我按秦少华要求在善后通开启风暴模式，22:30 安澜远程延长停录监控；不是温晓雨关的报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 广播日志显示 22:05 管理员账号 LX-ADMIN 开启风暴模式；22:30 安澜账号 AL-REMOTE 延长停录；23:41 手动拉杆检出温晓雨右手拇指指纹。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 是我点的风暴模式，也是我签收了安澜的远程维护授权。
+                emotion: sad
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 我 23:41 才去拉手动拉杆。
+                emotion: sad
+          - id: t12_ma2_s2
+            witness: wen_xiaoyu
+            speaker: wen_xiaoyu
+            text: 马总 22:10 接我电话说风暴模式已报备，让我别按广播；我 23:41 手动拉响警报，23:44 打了 110。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 通话录音 22:10:12 与广播拉杆指纹、110 接警记录完全一致；23:42 广播录音里你喊的是‘所有人往西侧码头撤’。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 我报了，也拉了警报。可他们还是在报告里写我违规关报警。
+                emotion: sad
+            reactions:
+              - speaker: ma_guoqiang
+                text: 是我让你别按的……
+                emotion: sad
+          - id: t12_ma2_s3
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 事故后秦少华让我在系统里确认温晓雨操作失误，否则不给尾款；舒妍也要求按平台模板尽快出通稿。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善后通自动报告 05:40 生成，06:35 是你的电子签名，06:50 是秦少华账号确认；调查组 09:00 才成立。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我签的时候，报告里已经写好了温晓雨违规、六名死者违规夜游。
+                emotion: sad
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 你们签字的时候，我还在派出所做笔录。
+                emotion: angry
+        rules:
+          - statement: t12_ma2_s1
+            evidence: e104_broadcast_mute_log
+            turnabout: B-R98
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！广播与监控日志完整记录：22:05:20 蓝汐管理员账号 LX-ADMIN（马国强）开启‘风暴模式’，广播静音、监控停录；22:30:10 安澜数智远程账号 AL-REMOTE 再次延长监控停录；23:41:52 应急广播手动拉杆被拉下，拉杆表面检出温晓雨右手拇指指纹，此前当日没有操作记录！风暴模式不是温晓雨开的，她才是最后拉响警报的人！
+                fx: objection
+              - type: narration
+                text: 投影展开广播控制日志、拉杆指纹照片与 23:42 广播录音：温晓雨声音‘平台要塌了，所有人往西侧码头撤！’；22:05 风暴模式开启记录与马国强账号绑定，22:30 安澜远程记录同步亮起。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我按秦少华说的开启风暴模式，想着等检查组走了再恢复……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你等的是检查组，他们等的是警报。那 91 分钟，系统帮你们一起按住了。
+            wrongText: 马国强原称报警是温晓雨关闭；翻供与日志证明 22:05 马国强开启风暴模式、22:30 安澜远程停录，23:41 温晓雨手动拉响广播。
+            penalty: 1
+          - statement: t12_ma2_s2
+            evidence: e114_wen_xiaoyu_phone
+            reply:
+              - type: narration
+                text: 通话录音 22:10:12：温晓雨申请停平台、响广播；马国强答‘风暴模式已经报备了，别响广播，等明天检查组来了再说’。23:41:52 温晓雨拉响手动广播；23:44:05 拨打 110。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 我没有违规关报警。我只是没有权力在 22:10 直接停平台。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你已经做了值班员能做的全部：上报、申请、手动拉响、报警。剩下的是系统与权力扣住的部分。
+            wrongText: 马国强说温晓雨只说会巡检；录音与记录证明她 22:10 报告、23:41 手动拉响、23:44 拨打 110。
+            penalty: 1
+          - statement: t12_ma2_s3
+            evidence: e113_2028_prefilled_report
+            reply:
+              - type: narration
+                text: 2028-03-18 05:40:12 善后通自动生成事故调查报告草稿，作者 shanhoutong_auto；预填‘温晓雨违规关闭报警，六名维护工与讲解员违规夜游、未按规定巡检’；06:10 自动上传，06:35 马国强电子签名确认，06:50 秦少华账号确认；调查组 09:00 成立。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我签的时候没细看，只看到结论已经写好了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 事故还没调查，报告已经写完，签名只要点两下。你们签的不是确认书，是提前替系统背书的收据。
+            wrongText: 马国强说事故后才确认；自动报告 05:40 生成，06:35 马国强、06:50 秦少华已签名确认，早于调查组成立 3 小时。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传江禾、秦少华，核对善后通模型规则与手工锁定记录。
+      - type: testimony
+        id: t12_jiang2
+        title: 江禾、秦少华的证言 · 江禾当庭翻供：秦少华手动锁定归责规则
+        speaker: jiang_he
+        health: 5
+        consult: 秦少华 2028-01-08 锁定 TEMPLATE-04；22:20 自动压制温晓雨预警；05:40 自动生成报告；05:42 自动生成保密协议。
+        witnesses:
+          - id: jiang_he
+            name: 江禾
+          - id: qin_shaohua
+            name: 秦少华
+        intro:
+          - type: narration
+            text: 江禾把 U 盘递给书记员，又举起一份盖着时间戳的纸质日志。秦少华第一次没有靠椅背，身体前倾盯着屏幕。
+        statements:
+          - id: t12_jiang2_s1
+            witness: jiang_he
+            speaker: jiang_he
+            text: 我当庭翻供。模型不是只做辅助，是秦少华 2028-01-08 手动锁定 TEMPLATE-04：夜班值班员优先归责；22:20 系统自动压制温晓雨预警，05:40 自动生成报告和保密协议。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审计日志显示 2028-01-08 14:32 秦少华账号 QSH-ADMIN 锁定 TEMPLATE-04‘强制生效，不允许值班员覆盖’；22:20:18 规则触发降级静音；05:40:12 自动生成报告。
+              - type: dialogue
+                speaker: jiang_he
+                text: 我备份了三份日志，怕被远程清掉。
+                emotion: sad
+            reactions:
+              - speaker: qin_shaohua
+                text: 江禾，你知道作伪证要负法律责任！
+                emotion: angry
+          - id: t12_jiang2_s2
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 江禾只是外包程序员，无权接触核心规则，她说的锁定日志是伪造的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你的账号 QSH-ADMIN 在 2028-01-08 14:32 锁定规则，操作签名、IP、设备指纹都在；江禾的账号只负责训练数据标注。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 可能……是别人用了我的账号。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_he
+                text: 锁定操作必须管理员账号加手机动态码，你的动态码只有你自己有。
+                emotion: angry
+          - id: t12_jiang2_s3
+            witness: jiang_he
+            speaker: jiang_he
+            text: 我保存了 U 盘备份和后台导出，每次生成结论都会记录操作者签名与时间戳。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 03-18 05:40 报告自动生成，06:35 马国强电子签名，06:50 秦少华账号确认；05:42 自动生成补偿保密协议。
+              - type: dialogue
+                speaker: jiang_he
+                text: 日志里还有 2027-10-22 秦院长确认训练集入库，夜班违规操作权重提高到 0.91。
+                emotion: sad
+            reactions:
+              - speaker: qin_shaohua
+                text: 权重只是技术参数……
+                emotion: sad
+        rules:
+          - statement: t12_jiang2_s1
+            evidence: e115_jiang_he_audit_log
+            turnabout: B-R99
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！管理后台日志逐条记录：2027-10-22 秦少华确认训练集入库，把‘夜班违规操作’标签权重提高到 0.91；2028-01-08 14:32 秦少华手动锁定 TEMPLATE-04‘夜班值班员优先归责，禁止值班员覆盖系统静音’；2028-03-17 22:20:18 规则触发自动降级温晓雨预警并静音；03-18 05:40:12 自动生成事故报告，05:42 自动生成保密协议！这不是辅助工具，这是秦少华提前写好的归责剧本！
+                fx: objection
+              - type: narration
+                text: 投影展开江禾保存的模型训练日志、规则锁定记录与自动报告生成日志，操作者签名、时间戳、设备指纹完整；旁边是秦少华账号 2028-01-08 锁定 TEMPLATE-04 的系统截图。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 我锁定规则，是为了让系统在夜班误报多的时候更稳定……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你稳定的不是系统，是替罪羊的名字。谁值班、谁年轻、谁没有背景，你的代码都已经提前写好了。
+            wrongText: 江禾当庭翻供：秦少华手动锁定 TEMPLATE-04 夜班优先归责，系统自动压制预警并生成报告与保密协议。
+            penalty: 1
+          - statement: t12_jiang2_s2
+            evidence: e110_shanhoutong_model_audit
+            reply:
+              - type: narration
+                text: 只读审计日志：2028-01-08 14:32 秦少华账号 QSH-ADMIN 手动锁定 TEMPLATE-04；22:20:18 规则触发降级静音；次日 05:40:12 自动生成报告，05:42 自动生成保密协议。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 我……确实用管理员账号看过系统。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 看过系统不需要手机动态码锁定规则。日志证明这不是外包程序员的个人行为，是安澜实际控制人的决定。
+            wrongText: 秦少华说江禾只是外包、日志伪造；审计日志显示秦少华账号手动锁定规则并生成报告。
+            penalty: 1
+          - statement: t12_jiang2_s3
+            evidence: e113_2028_prefilled_report
+            reply:
+              - type: narration
+                text: 自动报告创建时间 2028-03-18 05:40:12，作者 shanhoutong_auto；06:35 马国强电子签名；06:50 秦少华账号确认；报告附自动生成的补偿保密协议与统一通稿。
+              - type: dialogue
+                speaker: jiang_he
+                text: 每一次自动生成结论，系统都会留操作者签名和时间戳，客户改不了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这套系统最诚实的地方，是它把你们不敢承认的时间线全都记了下来。
+            wrongText: 江禾说系统记录操作签名与时间戳；自动报告 05:40 生成、06:35 马国强签名、06:50 秦少华确认。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传秦少华、舒妍，核对善后通客户台账与收费情况。
+      - type: testimony
+        id: t12_qin2
+        title: 秦少华、舒妍的证言 · 善后通只是蓝汐定制工具
+        speaker: qin_shaohua
+        health: 5
+        consult: 安澜客户台账 17 家单位、合同额 2680 万；9 起事故结论均由系统预生成；善后通手册模块自动生成协议与通稿。
+        witnesses:
+          - id: qin_shaohua
+            name: 秦少华
+          - id: shu_yan
+            name: 舒妍
+        intro:
+          - type: narration
+            text: 秦少华把蓝汐合同单独抽出来放在最上面，试图遮住下面一沓客户回执。舒妍坐在旁边，手里捏着经开区试点总结材料。
+        statements:
+          - id: t12_qin2_s1
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 善后通只服务蓝汐一家，是定制工具，没有复制销售；不存在什么产品化模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 安澜客户台账显示签约 17 家单位、合同额 2680 万元；其中 9 起事故结论均由系统预生成，6 起写成违规操作、2 起自动离职、1 起风浪失踪。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 那是……客户自己参考系统模板写的。
+                emotion: sweat
+            reactions:
+              - speaker: shu_yan
+                text: 区里当时也只以为是个别试点。
+                emotion: shock
+          - id: t12_qin2_s2
+            witness: shu_yan
+            speaker: shu_yan
+            text: 安澜只是市场服务商，经开区没有入股、没有分成、也没有参与经营。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 服务合同见证方是经开区管委会，附 60 万元财政补贴到账凭证；推荐函要求全区重点企业采购，纳入年度考核。
+              - type: dialogue
+                speaker: shu_yan
+                text: 那是产业扶持和试点推荐，不是分成。
+                emotion: sweat
+            reactions:
+              - speaker: qin_shaohua
+                text: 经开区确实没拿分成，他们拿的是试点成果和考核加分。
+                emotion: normal
+          - id: t12_qin2_s3
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 客户事故结论都是客户自己确认，安澜没有替任何客户写报告。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善后通操作手册模块三自动生成补偿保密协议，模块四一键生成事故通报、媒体通稿与通气会纪要；客户后台没有修改核心定性的按钮。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 产品只是帮客户提高效率。
+                emotion: sweat
+            reactions:
+              - speaker: shu_yan
+                text: 安澜培训时说过，系统生成后照确认就行。
+                emotion: sad
+        rules:
+          - statement: t12_qin2_s1
+            evidence: e112_anlan_client_ledger
+            turnabout: B-R100
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！安澜客户台账白纸黑字：签约单位 17 家、合同总额 2680 万元；其中 9 家单位事故后使用‘一键善后’，9 起事故初判结论均在系统内预生成，6 起写成违规操作、2 起自动离职、1 起风浪失踪；备注写着‘客户只需确认系统结论，平均 3 小时完成定性、封存、补偿与通稿’！这不是蓝汐一家定制工具，这是把 1998 年四步模板做成可复制销售的产品！
+                fx: objection
+              - type: narration
+                text: 投影展开安澜客户台账、17 家单位分布、9 起事故结论预生成记录与收费明细；旁边并列善后通手册四模块、1998 预案四步与 2028 考核表。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 我只是把经验做成软件，客户自己愿意买……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你卖的不是软件，是让每一起事故在三小时内找到替罪羊、封住家属嘴的流水线。17 家单位买的都是同一套遗忘技术。
+            wrongText: 秦少华说善后通只服务蓝汐一家；客户台账显示 17 家单位、2680 万元、9 起事故结论由系统预生成。
+            penalty: 1
+          - statement: t12_qin2_s2
+            evidence: e111_platform_service_contract
+            reply:
+              - type: narration
+                text: 服务合同：见证方经开区管委会（舒妍签字），财政补贴 60 万元；推荐函要求全区重点企业采购，纳入年度考核。
+              - type: dialogue
+                speaker: shu_yan
+                text: 我们只是支持本地科技企业……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 财政补贴、政府见证、全区推荐、考核挂钩——这四条加在一起，就是政府替产品背书。
+            wrongText: 舒妍说经开区未入股未参与经营；合同列经开区为见证方并补贴 60 万，推荐函要求全区采购。
+            penalty: 1
+          - statement: t12_qin2_s3
+            evidence: e108_shanhoutong_training_manual
+            reply:
+              - type: narration
+                text: 手册模块三：按责任险与历史协议自动生成一次性补偿及保密协议；模块四：一键生成事故通报、媒体通稿与通气会纪要；合同第 7 条禁止甲方修改核心定性。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 模块只是自动生成草稿……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 草稿提前 3 小时写成结论、协议和通稿，还禁止修改核心定性。这不是草稿，是判决书草稿。
+            wrongText: 秦少华说客户自己写报告；手册模块三、四自动生成协议与通稿，合同禁止修改核心定性。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传舒妍、马国强，核对经开区共同采购与补贴事实。
+      - type: testimony
+        id: t12_shu2
+        title: 舒妍、马国强的证言 · 经开区没有共同采购
+        speaker: shu_yan
+        health: 5
+        consult: 合同列经开区为见证方并补贴 60 万；推荐函要求全区采购并纳入考核；舒妍要求事故按平台模板处置。
+        witnesses:
+          - id: shu_yan
+            name: 舒妍
+          - id: ma_guoqiang
+            name: 马国强
+        intro:
+          - type: narration
+            text: 舒妍把补贴凭证推到桌角，马国强坐在旁边，手里拿着经开区推荐函原件。
+        statements:
+          - id: t12_shu2_s1
+            witness: shu_yan
+            speaker: shu_yan
+            text: 经开区没有购买善后通服务，只是见证合同；180 万服务费是蓝汐企业自付，区里没有掏一分钱。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同附件列明经开区数字应急试点补贴 60 万元，财政直接拨付蓝汐用于支付安澜首款；见证方栏是你舒妍的签名。
+              - type: dialogue
+                speaker: shu_yan
+                text: 补贴是给企业的数字化扶持，不是采购款。
+                emotion: sweat
+            reactions:
+              - speaker: ma_guoqiang
+                text: 没有 60 万补贴，我们不会签 180 万的合同。
+                emotion: normal
+          - id: t12_shu2_s2
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 舒主任没有要求我们压报警，只是让我们按区里推荐和系统流程走。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函要求重点企业采购善后通并纳入年度考核；考核表零上访、零诉讼、零舆情各加 5 分，事故负面报道一票否决。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 她说按平台模板处置，先定性再补偿，不要出负面报道。
+                emotion: sad
+            reactions:
+              - speaker: shu_yan
+                text: 那是要求企业做好舆情管理。
+                emotion: normal
+          - id: t12_shu2_s3
+            witness: shu_yan
+            speaker: shu_yan
+            text: 事故后经开区没有要求蓝汐统一口径，也没有让安澜改报告。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函页脚手写‘蓝汐平台按平台模板处置，先定性再补偿’，笔迹与你的签批一致；03-18 早上通稿来源标注经开区数字应急办。
+              - type: dialogue
+                speaker: shu_yan
+                text: 手写批注……是工作提醒。
+                emotion: sweat
+            reactions:
+              - speaker: ma_guoqiang
+                text: 03-18 区里打电话让我们照系统通稿发，不要接受采访。
+                emotion: sad
+        rules:
+          - statement: t12_shu2_s1
+            evidence: e111_platform_service_contract
+            turnabout: B-R101
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！服务合同见证方栏签着你舒妍的名字，附件列明‘经开区数字应急试点补贴 60 万元’，财政直接拨付蓝汐用于支付安澜首款；推荐函要求全区国企、文旅及重点企业采购善后通，纳入年度考核！经开区不是旁观见证，是出钱、发文、考核三管齐下的共同采购方！
+                fx: objection
+              - type: narration
+                text: 投影展开合同见证方签字页、60 万财政补贴到账凭证、推荐函与 2028 考核表；补贴到账日期与蓝汐支付安澜首款日期仅隔三天。
+              - type: dialogue
+                speaker: shu_yan
+                text: 区里是想用财政资金扶持数字应急产业……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你们扶持的产业，第一单生意就是替事故提前写结论。60 万买的不是软件，是让系统替你们说出不敢写的话。
+            wrongText: 舒妍说经开区未采购未出钱；合同列经开区为见证方并补贴 60 万，推荐函要求全区采购并纳入考核。
+            penalty: 1
+          - statement: t12_shu2_s2
+            evidence: e117_shu_yan_recommendation
+            reply:
+              - type: narration
+                text: 推荐函要求重点企业采购善后通并与年度考核挂钩；2028 考核表零上访、零诉讼、零舆情各加 5 分，事故负面报道一票否决。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 区里考核压下来，我们只能按推荐函办。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 推荐函不是建议，是把企业的采购、报警、通稿和考核绑在同一根绳子上。
+            wrongText: 马国强说舒妍未要求压报警；推荐函与考核表把采购、零上访零舆情和年度考核绑定。
+            penalty: 1
+          - statement: t12_shu2_s3
+            evidence: e117_shu_yan_recommendation
+            reply:
+              - type: narration
+                text: 推荐函页脚手写批注‘蓝汐平台按平台模板处置，先定性再补偿’，笔迹与舒妍签批一致；03-18 通稿来源标注经开区数字应急办。
+              - type: dialogue
+                speaker: shu_yan
+                text: 我只是要求按流程处置……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 流程的第一步已经写好了：先定性。定的是温晓雨，补偿的是沉默。
+            wrongText: 舒妍说事故后未要求统一口径；推荐函批注要求按平台模板先定性再补偿，通稿由经开区数字应急办发出。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传郑德福、温晓雨，核对平台锚栓断裂原因。
+      - type: testimony
+        id: t12_zheng2
+        title: 郑德福、温晓雨的证言 · 平台是被寒潮巨浪冲垮的
+        speaker: zheng_defu
+        health: 5
+        consult: 3 号、7 号锚栓断口应力腐蚀裂纹 2.4mm、旧锈；2027 检测漆记完整；原始检测记录要求立即停用更换。
+        witnesses:
+          - id: zheng_defu
+            name: 郑德福
+          - id: wen_xiaoyu
+            name: 温晓雨
+        intro:
+          - type: narration
+            text: 郑德福把一只锈蚀的锚栓残件放在证物台上，旁边是 2027 年检测红漆照片。温晓雨站在他右侧，手里拿着巡检记录本。
+        statements:
+          - id: t12_zheng2_s1
+            witness: zheng_defu
+            speaker: zheng_defu
+            text: 平台是寒潮巨浪冲垮的，锚栓锈蚀只是表面漆皮，不是断裂主因。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 3 号、7 号锚栓断口有应力腐蚀裂纹深 2.4 毫米，裂纹内有旧锈与海盐结晶；2027 年红色检测油漆标记完整，当晚风浪与荷载均未超限。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 我……替公司说了假话。裂纹在里面，不是漆皮。
+                emotion: sad
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 3 号锚栓 2027 年 9 月检测时就拍了裂纹照片。
+                emotion: sad
+          - id: t12_zheng2_s2
+            witness: wen_xiaoyu
+            speaker: wen_xiaoyu
+            text: 3 号锚栓 2027 年 9 月检测时我就在场，检测员拍了裂纹照片，郑师傅还签了原始记录。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始记录编号 LX-2027-0912，结论立即停用更换；十二名维护工联名报告与 12 张照片都在。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 可存档报告写合格，平台就一直开着。
+                emotion: sad
+            reactions:
+              - speaker: zheng_defu
+                text: 照片是我藏的，我怕被他们删了。
+                emotion: sad
+          - id: t12_zheng2_s3
+            witness: zheng_defu
+            speaker: zheng_defu
+            text: 如果早知道锚栓会断，我死活不会让工人上平台；可公司说检测合格，我们只能开。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始检测记录写的是‘立即停用平台东侧，更换 3 号、7 号锚栓’；马国强要求改成合格才发工资。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 我签了改合格的字，郑海就死在我签过字的平台上。
+                emotion: sad
+            reactions:
+              - speaker: wen_xiaoyu
+                text: 郑师傅，不是您让平台开的，是合格报告让他们开的。
+                emotion: sad
+        rules:
+          - statement: t12_zheng2_s1
+            evidence: e105_anchor_bolt_photo
+            turnabout: B-R102
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！3 号锚栓断口照片和金相检验写得清清楚楚：裂纹由内向外扩展，深约 2.4 毫米，裂纹内旧锈与海盐结晶完整；锚栓外侧 2027 年 9 月检测留下的红色油漆标记仍完整，说明检测后从未更换；当晚风浪与平台荷载均未超限！平台不是寒潮巨浪冲垮的，是 2.4 毫米旧裂纹在寒潮里终于断了！
+                fx: objection
+              - type: narration
+                text: 投影展开锚栓断口显微照片、旧锈与海盐结晶、2027 年红色检测漆记与平台设计荷载记录；旁边并列郑德福保存的原始检测记录与十二人联名报告。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 锈是在裂纹里面长出来的，我干维护十九年，一眼就知道它撑不过这个冬天。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 旧锈不会说谎。它证明平台不是 3 月 17 日才坏的，是从 2027 年 9 月被改成“合格”的那天起，就在等一个寒潮。
+            wrongText: 郑德福说平台被寒潮巨浪冲垮、锈蚀只是漆皮；断口有 2.4mm 应力腐蚀裂纹与旧锈，2027 涂漆完整，当晚未超载。
+            penalty: 1
+          - statement: t12_zheng2_s2
+            evidence: e116_zheng_defu_letter
+            reply:
+              - type: narration
+                text: 郑德福保存的十二名维护工联名报告（2027-09-15）与 12 张裂纹照片：3 号、7 号锚栓裂纹、渗锈水，要求停用更换；照片背面有郑海、吴阿明等签名。
+              - type: dialogue
+                speaker: wen_xiaoyu
+                text: 原来郑师傅一直把照片藏着，就是怕被改成从来没有裂纹。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这十二张照片和一份联名报告，是六名死者最后能替自己说话的证词。
+            wrongText: 温晓雨说 2027 年检测时拍照并签原始记录；联名报告与 12 张照片证明锚栓裂纹早已上报。
+            penalty: 1
+          - statement: t12_zheng2_s3
+            evidence: e106_2027_inspection_original
+            reply:
+              - type: narration
+                text: 原始检测记录：3 号、7 号锚栓裂纹 2.4 毫米，结论‘立即停用平台东侧，更换锚栓’；背面‘马总要求改合格才发工资’；存档合格报告二次打印改写。
+              - type: dialogue
+                speaker: zheng_defu
+                text: 我签了改合格的字，可我把原件留下了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你留下原件，就是留下了证明平台本不该开的那一页。
+            wrongText: 郑德福说公司说检测合格只能开；原始检测记录要求立即停用更换，被马国强逼改合格。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传杜衡、白晓，核对六名遇难者死因与媒体报道来源。
+      - type: testimony
+        id: t12_du1
+        title: 杜衡、白晓的证言 · 六名死者死于坍塌瞬间溺亡
+        speaker: du
+        health: 5
+        consult: 尸检死亡窗口 23:32—23:42；溺水、低温、坠落伤，无违规攀爬伤；23:20 平台已剧烈晃动；22:10 预警若响可撤离。
+        witnesses:
+          - id: du
+            name: 杜衡
+          - id: bai
+            name: 白晓
+        intro:
+          - type: narration
+            text: 杜衡把六份尸检报告并排放在证物台，白晓坐在右侧，面前是 3 月 18 日《蓝汐平台六人坠海：夜班安全员违规关报警》的剪报。
+        statements:
+          - id: t12_du1_s1
+            witness: du
+            speaker: du
+            text: 六名死者是平台坍塌瞬间落水溺亡，死亡时间在 23:40 以后；之前平台没有异常，延误报警与死亡无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 六份尸检死亡窗口均为 23:32—23:42；23:20 平台已剧烈晃动，护栏松动；若 22:10 预警广播响起，六人可在 22:30 前撤到西侧码头。
+              - type: dialogue
+                speaker: du
+                text: 我……只看了坍塌时间，没对照晃动时间。
+                emotion: sweat
+            reactions:
+              - speaker: bai
+                text: 尸检报告第一页写的是死亡窗口 23:32—23:42。
+                emotion: shock
+          - id: t12_du1_s2
+            witness: bai
+            speaker: bai
+            text: 3 月 18 日报道写游客违规夜游，是独立采访，没有拿通稿。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善后通 05:40 自动生成的报告草稿预填‘温晓雨违规关闭报警，六名维护工与讲解员违规夜游、未按规定巡检’；报道措辞与该草稿逐句一致。
+              - type: dialogue
+                speaker: bai
+                text: 我……只看到经开区发来的摘要。
+                emotion: sweat
+            reactions:
+              - speaker: du
+                text: 摘要连尸检时间线都没有。
+                emotion: sad
+          - id: t12_du1_s3
+            witness: du
+            speaker: du
+            text: 尸检只写溺水，没有提平台锚栓断裂或延误报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 完整尸检记录了死亡窗口、23:20 晃动、22:10 预警被压制；给媒体的简报删去时间线与撤离可能，只留‘溺水’二字。
+              - type: dialogue
+                speaker: du
+                text: 是我签的摘录，他们说不必写时间线。
+                emotion: sad
+            reactions:
+              - speaker: bai
+                text: 所以读者只看到六个人‘违规夜游’淹死。
+                emotion: sad
+        rules:
+          - statement: t12_du1_s1
+            evidence: e102_platform_autopsy
+            turnabout: B-R103
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！六份尸检报告写得清清楚楚：郑海、吴阿明、沈小舟、许冬生、何悦、孙小禾死亡窗口均为 23:32—23:42，死因为溺水、低温与坠落伤，体表无徒手攀爬护栏擦伤；平台 23:20 已剧烈晃动，若 22:10 预警广播响起，六人可在 22:30 前撤到西侧码头！他们不是违规夜游，是被系统静音困在平台上的人！
+                fx: objection
+              - type: narration
+                text: 投影展开六份尸检报告时间轴、23:20 护栏松动照片与 22:10—23:44 系统日志：报警被自动压制 91 分钟，六名遇难者死亡窗口全部落在 23:32 之后。
+              - type: dialogue
+                speaker: du
+                text: 我确认：死亡窗口 23:32—23:42，撤离窗口在 22:10—22:30。如果警报响了，他们本可以活着。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 22:10 的预警被压到 23:41 才由温晓雨手动拉响。那 91 分钟，就是六条命和码头之间的距离。
+            wrongText: 杜衡说六人死于坍塌瞬间、延误报警无关；尸检死亡窗口 23:32—23:42，23:20 已晃动，22:10 预警若响可撤离。
+            penalty: 1
+          - statement: t12_du1_s2
+            evidence: e113_2028_prefilled_report
+            reply:
+              - type: narration
+                text: 善后通 05:40:12 自动生成报告草稿，预填‘夜班安全员温晓雨违规关闭报警，六名维护工与讲解员违规夜游、未按规定巡检’；06:10 自动上传经开区应急平台，通稿随报告一并发布。
+              - type: dialogue
+                speaker: bai
+                text: 我确实拿到了通稿，报道几乎照抄了系统摘要。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 不是记者独立采访，是系统在调查前就替媒体写好了标题。
+            wrongText: 白晓说报道是独立采访；善后通 05:40 自动报告已预填同样表述，并自动生成通稿上传。
+            penalty: 1
+          - statement: t12_du1_s3
+            evidence: e102_platform_autopsy
+            reply:
+              - type: narration
+                text: 完整尸检：死亡窗口 23:32—23:42；溺水、低温、坠落伤，无违规攀爬伤；媒体简报删去 23:20 晃动、22:10 预警与撤离窗口，只留‘溺水’。
+              - type: dialogue
+                speaker: du
+                text: 简报是我签的摘录。他们说不必写时间线，只写死因。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 删掉时间线，死亡就变成了“违规夜游”的后果；留下时间线，死亡就是 91 分钟静音的后果。
+            wrongText: 杜衡说尸检只写溺水；完整尸检有死亡窗口与撤离可能，媒体简报删去时间线和预警静音。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传叶蓁、白晓，核对安澜培训录音与统一通稿来源。
+      - type: testimony
+        id: t12_ye1
+        title: 叶蓁、白晓的证言 · 报道独立，秦少华只卖辅助软件
+        speaker: ye
+        health: 5
+        consult: 2028-01 闭门培训录音秦少华原声“四步系统替你定，AI 不会翻供，1998 源代码只差回车”；自动报告 05:40 生成。
+        witnesses:
+          - id: ye
+            name: 叶蓁
+          - id: bai
+            name: 白晓
+        intro:
+          - type: narration
+            text: 叶蓁把一段录音波形投上大屏，白晓坐在她右侧，手里拿着经开区数字应急办发出的通稿传真。
+        statements:
+          - id: t12_ye1_s1
+            witness: bai
+            speaker: bai
+            text: 我们的报道是独立采访，没有拿安澜通稿，也没签通气会纪要；秦少华只卖辅助软件，没说过系统会自动定性。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2028-01-12 安澜闭门培训录音里，秦少华原声说‘1998 年那套四步不用你们记，系统会替你定……AI 不会累，也不会翻供；1998 年的源代码现在只差一个回车’。
+              - type: dialogue
+                speaker: bai
+                text: 我……收到的是经开区数字应急办转来的通稿，不是自己采访的。
+                emotion: sweat
+            reactions:
+              - speaker: ye
+                text: 录音里秦少华还承认事先知道蓝汐锚栓有隐患。
+                emotion: angry
+          - id: t12_ye1_s2
+            witness: ye
+            speaker: ye
+            text: 我拿到 2028-01-12 闭门培训录音，秦少华原声说蓝汐锚栓有隐患，先报一般工单，出了事系统会生成结论。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 声纹比对与秦少华吻合度 98.8%；录音里江禾提醒 TEMPLATE-04 把夜班归责，秦少华答‘偏才稳，系统只是把负责的人提前写好’。
+              - type: dialogue
+                speaker: ye
+                text: 这不是技术培训，是教企业怎么等事故发生后让系统写结论。
+                emotion: sad
+            reactions:
+              - speaker: bai
+                text: 所以系统早就知道蓝汐会出事。
+                emotion: shock
+          - id: t12_ye1_s3
+            witness: bai
+            speaker: bai
+            text: 报道只写游客违规夜游和温晓雨违规关报警，因为经开区只给了这段摘要。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善后通自动报告预填的就是‘温晓雨违规关闭报警、六名死者违规夜游’，通稿由系统模块四一键生成，来源标注经开区数字应急办。
+              - type: dialogue
+                speaker: bai
+                text: 我们只是照发了通稿。
+                emotion: sad
+            reactions:
+              - speaker: ye
+                text: 知微姐当年也是被一篇通稿压住了真相。
+                emotion: sad
+        rules:
+          - statement: t12_ye1_s1
+            evidence: e118_anlan_training_audio
+            turnabout: B-R104
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！2028-01-12 闭门培训录音里，秦少华原声：‘1998 年那套四步不用你们记，系统会替你定：先定性，再锁证，再补偿，再统一口径。AI 不会累，也不会翻供；1998 年的源代码现在只差一个回车。蓝汐那边锚栓有隐患，先报一般工单，等出了事系统会生成结论。’声纹与秦少华吻合度 98.8%！他不是只卖辅助软件，他在培训企业如何使用自动定性系统，并且事先知道锚栓隐患！
+                fx: objection
+              - type: narration
+                text: 投影展开培训录音波形、声纹比对报告与文字整理稿；录音中江禾提醒 TEMPLATE-04 标签会把夜班归责，秦少华答‘偏才稳，系统只是把负责的人提前写好’。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 那只是培训中的举例……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 举例会精确到蓝汐的锚栓、夜班和一般工单？你不是在举例，你是在事故前教他们怎么让系统替人写认罪书。
+            wrongText: 白晓说报道独立、秦少华只卖辅助软件；培训录音中秦少华承认系统自动执行四步并事先知道锚栓隐患。
+            penalty: 1
+          - statement: t12_ye1_s2
+            evidence: e118_anlan_training_audio
+            reply:
+              - type: narration
+                text: 培训录音：秦少华‘蓝汐那边锚栓有隐患，先报一般工单，等出了事系统会生成结论’；江禾提醒 TEMPLATE-04 夜班归责；秦少华‘偏才稳’；声纹吻合 98.8%。
+              - type: dialogue
+                speaker: ye
+                text: 他连“出了事系统会生成结论”都说出来了，这不是过失，是预谋。
+                emotion: angry
+              - type: dialogue
+                speaker: linche
+                text: 不是 AI 自己决定归责，是秦少华在 1 月就把归责规则和蓝汐的隐患一起锁进了系统。
+            wrongText: 叶蓁说录音证明秦少华事先知道锚栓隐患并要求先报一般工单；录音原声与声纹吻合。
+            penalty: 1
+          - statement: t12_ye1_s3
+            evidence: e113_2028_prefilled_report
+            reply:
+              - type: narration
+                text: 自动报告 05:40:12 生成，预填‘温晓雨违规关闭报警，六名维护工与讲解员违规夜游、未按规定巡检’；06:10 自动上传经开区应急平台并生成统一通稿，来源标注经开区数字应急办。
+              - type: dialogue
+                speaker: bai
+                text: 我们收到的通稿和系统报告几乎一字不差。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这就是模板第四步“统一口径”：以前是开会打招呼，现在是系统一键发给媒体。
+            wrongText: 白晓说报道只写违规夜游因经开区给摘要；自动报告与通稿预填同样结论，来源经开区数字应急办。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传秦少华、舒妍、马国强、罗守成，进行最后核对。
+      - type: testimony
+        id: t12_final
+        title: 秦少华、舒妍、马国强、罗守成的证言 · 2028 报告是调查后人工写的
+        speaker: qin_shaohua
+        health: 6
+        consult: 善后通 05:40 自动生成报告，早于调查组 09:00 成立；预填温晓雨违规、六名死者违规夜游；附自动保密协议与通稿。
+        witnesses:
+          - id: qin_shaohua
+            name: 秦少华
+          - id: shu_yan
+            name: 舒妍
+          - id: ma_guoqiang
+            name: 马国强
+          - id: luo_shoucheng
+            name: 罗守成
+        intro:
+          - type: narration
+            text: 秦少华、舒妍、马国强、罗守成四人同席。旁听席上，郑德福举起儿子的工牌，温晓雨的父母把一摞原始检测记录抱在胸前。法庭安静得能听见服务器风扇声。
+        statements:
+          - id: t12_final_s1
+            witness: qin_shaohua
+            speaker: qin_shaohua
+            text: 善后通只做建议，2028-03-18 报告是调查后人工写的，不是系统提前生成；模板已随 2027 判决结束。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 报告创建时间 2028-03-18 05:40:12，作者 shanhoutong_auto，预填温晓雨违规关闭报警、六名死者违规夜游；调查组 09:00 才成立。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 那……是系统自动摘要，后来人工完善。
+                emotion: sad
+            reactions:
+              - speaker: shu_yan
+                text: 调查组还没成立，报告已经上传区里了。
+                emotion: sweat
+          - id: t12_final_s2
+            witness: shu_yan
+            speaker: shu_yan
+            text: 经开区只是推荐试点，没有参与事故善后，也没有要求按系统模板定性。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函页脚写‘蓝汐平台按平台模板处置，先定性再补偿’，笔迹是你的；06:10 报告自动上传经开区应急平台，通稿来源标注区数字应急办。
+              - type: dialogue
+                speaker: shu_yan
+                text: 我只是要求按流程处置……
+                emotion: sad
+            reactions: []
+          - id: t12_final_s3
+            witness: ma_guoqiang
+            speaker: ma_guoqiang
+            text: 我确认报告是事故后按调查情况签的，06:35 签名时报告内容是空的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 系统日志显示 05:40 报告已生成并预填全部结论，06:35 你电子签名确认，06:50 秦少华账号确认；内容从未为空。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我点确认时，报告里已经写好了温晓雨和六名死者。
+                emotion: sad
+            reactions: []
+          - id: t12_final_s4
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 我已经服刑，2027 年判决后模板早已结束；善后通是安澜自己的产品，与我无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 训练集收录你 1998 年会议记录、2026 年培训班讲话文本；善后通四模块和规则 TEMPLATE-01 至 05 与你的四步逐项对应。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我人进来了，字还在替他们运行。
+                emotion: sad
+            reactions:
+              - speaker: qin_shaohua
+                text: 历史语料只是公开资料……
+                emotion: sweat
+        rules:
+          - statement: t12_final_s1
+            evidence: e113_2028_prefilled_report
+            turnabout: B-R105
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是调查后人工写的报告：文件创建时间 2028-03-18 05:40:12，作者 shanhoutong_auto，事故原因栏预填‘夜班安全员温晓雨违规关闭报警，六名维护工与讲解员违规夜游、未按规定巡检’，处理建议预填‘追究温晓雨刑责、六名死者按违规操作处理、家属签一次性补偿及保密协议’，附件已自动生成保密协议与统一通稿！06:35 马国强电子签名，06:50 秦少华账号确认，而调查组 09:00 才成立！2027 年判决没有让模板结束，它只是从纸面搬进算法，从人工四步变成自动四步！
+                fx: objection
+              - type: narration
+                text: 投影展开 2028-03-18 自动报告、时间戳、电子签名与自动生成的保密协议、通稿；并列 1998 改制预案、2010 示范文本、2026/2027 指引、善后通操作手册与训练数据集，四步关键词从 1998 一直亮到 2028。
+              - type: dialogue
+                speaker: qin_shaohua
+                text: 我以为把四步写进系统，就不会再有人追到文件上……
+                emotion: sad
+              - type: dialogue
+                speaker: shu_yan
+                text: 区里只看了系统报告和通稿，没想到报告是凌晨自动生成的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 算法不会背锅，写算法的人、买算法的人、用算法签字的人，一个都跑不掉。
+            wrongText: 秦少华说 2028 报告是调查后人工写的、模板已结束；报告 05:40 由善后通自动生成并预填结论，早于调查组成立，四步与 1998—2027 模板一脉相承。
+            penalty: 1
+          - statement: t12_final_s2
+            evidence: e117_shu_yan_recommendation
+            reply:
+              - type: narration
+                text: 推荐函页脚手写‘蓝汐平台按平台模板处置，先定性再补偿’，笔迹与舒妍签批一致；06:10 自动报告上传经开区应急平台，通稿来源标注经开区数字应急办。
+              - type: dialogue
+                speaker: shu_yan
+                text: 我只是按考核要求处置舆情……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 考核要求零上访零舆情，系统就替你把事故写成违规操作；这不是舆情管理，是拿六条命换考核分。
+            wrongText: 舒妍说经开区未参与善后；推荐函批注要求按平台模板先定性再补偿，报告与通稿由区数字应急办接收。
+            penalty: 1
+          - statement: t12_final_s3
+            evidence: e113_2028_prefilled_report
+            reply:
+              - type: narration
+                text: 报告 05:40:12 已生成并预填全部结论；06:35 马国强电子签名，06:50 秦少华确认；06:10 自动上传经开区应急平台。
+              - type: dialogue
+                speaker: ma_guoqiang
+                text: 我点签名时没看内容，只看到结论已经写好了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你签的不是调查报告，是算法提前写好的认罪书；你替它按了确认键。
+            wrongText: 马国强说 06:35 签名时报告为空；日志显示 05:40 报告已自动生成并预填结论，签名前已完成上传。
+            penalty: 1
+          - statement: t12_final_s4
+            evidence: e109_shanhoutong_training_dataset
+            reply:
+              - type: narration
+                text: 训练数据集清单：收录 1998 改制预案、1998-04-14 会议记录、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引、罗守成 2026 培训班讲话文本；规则 TEMPLATE-01—05。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我人已经判了，四步还在训练集里跑。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 纸会烧掉，人会判刑，但复制出去的源代码会自己找下一台电脑。所以这次法庭要连代码一起判。
+            wrongText: 罗守成说模板随判决结束、善后通与其无关；训练集收录其 1998 记录、2026 讲话文本，规则对应四步。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证据调查结束。现在进行死者记忆重建与法庭最终辩论。
+      - type: mechanism
+        id: m_c12_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用锚栓断口照片、尸检报告、广播日志与平台现场，还原维护工郑海最后 91 分钟看见、听见与感到的一切。
+        consult: 郑海死亡窗口 23:32—23:42；平台 23:20 剧烈晃动；广播 22:05 风暴静音，23:41 温晓雨手动拉响；22:10 预警被系统压制。
+        rounds:
+          - prompt: 视觉：3 月 17 日 23:20，郑海在平台东侧最后看见的是什么？
+            sense: 视觉
+            correct:
+              - v_c12_anchor
+            hint: 3 号锚栓断口有 2.4mm 应力腐蚀裂纹与旧锈；控制台广播面板停在风暴静音。
+            targets:
+              - id: v_c12_anchor
+                name: 3 号锚栓基座裂开、锈水渗出，控制台广播面板黑着“风暴静音”，栏杆用铁丝捆着
+                desc: 断口旧裂纹与锈水；广播 22:05 被风暴模式静音
+              - id: v_c12_wave
+                name: 十米高的寒潮巨浪越过护栏，把平台整体推离基座
+                desc: 当晚风浪与荷载均未超限，断口为旧裂纹
+              - id: v_c12_wen
+                name: 温晓雨关闭广播后离开中控室
+                desc: 温晓雨 23:41 手动拉响广播；关闭风暴模式的是马国强账号
+            success:
+              - type: narration
+                text: 视觉修正：郑海最后看见的是 3 号锚栓渗出的锈水、捆着铁丝的护栏和停在“风暴静音”的广播面板。
+          - prompt: 听觉：郑海最后听见的声音是什么？
+            sense: 听觉
+            correct:
+              - a_c12_broadcast
+            hint: 23:41 温晓雨手动拉响广播喊“平台要塌了，所有人往西侧码头撤”；此前 91 分钟广播静音。
+            targets:
+              - id: a_c12_broadcast
+                name: 23:41 温晓雨手动拉响的广播声：“平台要塌了，所有人往西侧码头撤！”
+                desc: 手动拉杆检出温晓雨指纹；此时平台已剧烈晃动
+              - id: a_c12_alarm
+                name: 22:10 起持续响亮的自动预警广播和警报
+                desc: 22:05 风暴模式静音；22:20 系统自动降级，广播未响
+              - id: a_c12_quiet
+                name: 整晚没有任何警报，也没有任何人喊撤离
+                desc: 23:41 温晓雨手动广播，23:42 广播录音留存其声音
+            success:
+              - type: narration
+                text: 听觉修正：郑海最后听见的是迟到了 91 分钟的手动广播。那声音本来可以在 22:10 响起。
+          - prompt: 触觉与嗅觉：郑海最后感到的是什么？
+            sense: 触觉
+            correct:
+              - t_c12_cold
+            hint: 六名遇难者死因为溺水、低温与坠落伤，死亡窗口 23:32—23:42。
+            targets:
+              - id: t_c12_cold
+                name: 平台甲板剧烈倾斜、冰冷海水灌进口鼻，身体失重坠海，寒冷与窒息
+                desc: 溺水、低温、坠落伤，死亡窗口 23:32—23:42
+              - id: t_c12_blast
+                name: 爆炸冲击波将身体抛起，瞬间失去意识
+                desc: 现场无爆炸痕迹，死因为溺水、低温与坠落伤
+              - id: t_c12_climb
+                name: 徒手攀爬湿滑护栏时擦伤坠落
+                desc: 尸检无徒手攀爬护栏擦伤
+            success:
+              - type: narration
+                text: 记忆重建完成：22:10 温晓雨上报—22:20 善后通自动静音—23:20 平台剧烈晃动—23:41 温晓雨手动广播—23:38 平台倾覆—23:32 至 23:42 六人溺水、低温、坠落死亡—05:40 系统自动生成“温晓雨违规关闭报警”报告。
+      - type: mechanism
+        id: m_c12_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】复审听证团仍有人相信“温晓雨关报警、2027 检测合格、善后通只是辅助工具、经开区未参与、2028 报告是调查后人工写的”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：报警静音与手动拉响、2027 锚栓原始记录、善后通规则与训练集、17 家客户与经开区补贴考核、05:40 自动报告与秦少华培训录音。
+        rounds:
+          - prompt: 第一组：3 月 17 日的报警到底是谁关的？
+            votes: 2
+            correct:
+              - d1
+            targets:
+              - id: d1
+                name: 22:05 马国强账号开启风暴模式静音；22:20 善后通 TEMPLATE-04 自动降级温晓雨预警；23:41 温晓雨手动拉响广播，拉杆有她指纹
+              - id: d2
+                name: 温晓雨 22:10 用自己账号关闭报警并离岗，马国强从未接触中控系统
+              - id: d3
+                name: 平台广播因寒潮断电自动静音，与任何人和系统规则无关
+            success:
+              - type: narration
+                text: 翻转 2 票：风暴模式由马国强账号开启，预警由善后通自动压制，温晓雨是唯一手动拉响广播并报警的人。
+          - prompt: 第二组：2027 年 9 月锚栓检测真的合格吗？
+            votes: 2
+            correct:
+              - d4
+            targets:
+              - id: d4
+                name: 原始检测记录裂纹 2.4mm，结论立即停用更换；存档合格报告二次打印改写、签名笔迹不符；断口有旧锈与完整 2027 涂漆
+              - id: d5
+                name: 2027 年检测合格，锚栓裂纹是 2028 年 3 月寒潮当晚瞬时产生
+              - id: d6
+                name: 郑德福保存的原始记录是事后伪造，存档合格报告才是唯一真实结论
+            success:
+              - type: narration
+                text: 翻转 2 票：锚栓裂纹 2.4mm 在 2027 年 9 月已被检出并要求立即停用，存档合格报告是被逼改写的版本。
+          - prompt: 第三组：善后通真的只是辅助建议工具吗？
+            votes: 2
+            correct:
+              - d7
+            targets:
+              - id: d7
+                name: 训练集收录 1998—2027 全部模板文本与违规标签；规则 TEMPLATE-01—05 对应四步；秦少华 2028-01-08 手动锁定 TEMPLATE-04；22:20 自动降级静音，05:40 自动生成报告与保密协议
+              - id: d8
+                name: 善后通只做通用风险评分，训练数据不含历史文件，所有结论由企业人工撰写
+              - id: d9
+                name: 善后通系统在 3 月 17 日当晚发生故障，主动帮助温晓雨拉响警报
+            success:
+              - type: narration
+                text: 翻转 2 票：善后通把 1998—2027 四步模板写入训练集与规则，自动定性、自动封口、自动生成结论，不是辅助工具而是模板执行器。
+          - prompt: 第四组：经开区与安澜数智真的只是市场见证关系吗？
+            votes: 2
+            correct:
+              - d10
+            targets:
+              - id: d10
+                name: 经开区发推荐函要求 17 家重点企业采购善后通，合同为见证方并补贴 60 万，2028 考核表零上访零诉讼零舆情加分、负面报道一票否决；客户台账 9 起事故结论均由系统预生成
+              - id: d11
+                name: 经开区未推荐、未补贴、未参与采购，善后通只服务蓝汐一家，不存在产品化销售
+              - id: d12
+                name: 2028 考核表只考核安全生产，不把上访、诉讼和媒体报道纳入评分
+            success:
+              - type: narration
+                text: 翻转 2 票：经开区出钱、发文、考核三管齐下，把善后通做成 17 家单位、2680 万元的产品化模板；蓝汐只是第一起公开事故。
+          - prompt: 第五组：2028 年 3 月 18 日的报告是调查后人工写的吗？模板是否已随 2027 判决结束？
+            votes: 2
+            correct:
+              - d13
+            targets:
+              - id: d13
+                name: 报告 05:40:12 由善后通自动生成并预填温晓雨违规、六名死者违规夜游，06:35 马国强、06:50 秦少华签名确认，调查组 09:00 才成立；秦少华录音承认“1998 源代码只差回车”；训练集收录 1998 预案与罗守成讲话，模板进入算法继承
+              - id: d14
+                name: 2028 报告是调查组 09:00 成立后人工调查撰写，系统只提供空白模板
+              - id: d15
+                name: 2027 年判决后模板已彻底消失，善后通只是安澜数智与此无关的技术产品
+            success:
+              - type: narration
+                text: 翻转 2 票：报告在调查前 3 小时已自动生成并预填全部结论；2027 判决没有终结模板，而是逼它从纸面源代码变成可复制、可自动执行的算法继承链。
+        success:
+          - type: narration
+            text: 十票全部翻转。旁听席上，郑德福把儿子郑海的工牌放在判决书复印件前，温晓雨的父母把原始检测记录与十二人联名报告举到胸前；梁素琴让书记员把 1998—2028 模板源代码与善后通自动定性链完整写入再审复审笔录。
+      - type: verdict
+        result: guilty
+        title: 温晓雨无罪；马国强、秦少华、舒妍责任链罪名成立，善后通停用、2028 自动报告与保密协议无效
+        text: 本庭再审复审宣判：一、被告人温晓雨无罪，当庭释放；二、被告人马国强犯重大责任事故罪、不报谎报安全事故罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十八年；三、被告人秦少华犯重大责任事故罪、帮助毁灭证据罪、提供虚假证明文件罪，数罪并罚，判处有期徒刑二十年，并处罚金；四、被告人舒妍犯滥用职权罪、玩忽职守罪，数罪并罚，判处有期徒刑十四年；五、罗守成、乔振邦在善后通训练语料与模板规则中的行为并入前罪数罪并罚。本庭确认：善后通 3.0 系统及其 TEMPLATE-01 至 05 规则、自动事故结论、自动补偿保密协议与统一通稿模块立即停用；安澜数智违法所得 2680 万元依法追缴；2028 年 3 月 18 日 05:40 自动生成的“3·17”事故调查报告、补偿保密协议与统一通稿无效；经开区推荐函、2028 考核表相关条款及 60 万元补贴决定撤销。郑海、吴阿明、沈小舟、许冬生、何悦、孙小禾系平台锚栓应力腐蚀断裂导致坍塌溺水、低温与坠落死亡，并非“违规夜游、未巡检”；温晓雨在 22:10 已上报并申请停平台，23:41 手动拉响广播，不构成重大责任事故罪。六名遇难者家属与温晓雨的复议、诉讼、追责、国家赔偿与受访权利不受任何协议或系统报告限制。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 闭庭。模板换了纸、换了服务器、换了算法，但法庭只看一件事：谁按下了静音，谁写下了结论，谁在事故还没调查前就签了字。退庭。
+        fx: gavel
+      - type: dialogue
+        speaker: linche
+        text: 1998 年他们用红头文件传四步，2027 年用指引传四步，2028 年用训练数据把四步变成了会自动运行的源代码。今天法庭判的不是一台机器，是每一个把机器当成免责借口的人。
+      - type: dialogue
+        speaker: wen_xiaoyu
+        text: 我以为没人会信一个夜班安全员。谢谢你们把 22:10 的工单和 23:41 的拉杆听完。
+        emotion: sad
+      - type: dialogue
+        speaker: zheng_defu
+        text: 郑海，原始检测记录和十二个人的联名报告，今天都读进判决书了。你不是违规夜游，你是被爸爸没拦住的那场事故带走的。
+        emotion: sad
+      - type: dialogue
+        speaker: jiang_he
+        text: TEMPLATE-04 停了。以后夜班值班员上报异常，系统不会再替他们写“误报”。
+        emotion: sad
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，你说如果他们改了封面，就把内页翻出来。现在他们连封面都不要了，把模板写进了代码；我们还是把它翻出来了。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，望潮、东港、冷链、潮汐之眼，都不再被写成“老办法”“违规操作”“误报”了。
+      - type: dialogue
+        speaker: lin_xiaoman
+        text: 周海，1998 年那十二户的工龄社保在核查，东港十二户的复审恢复了，潮汐之眼六名死者的家属也收到再审判决书了。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 32
+    day: 36
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -14419,6 +17404,25 @@ scenes:
       - type: dialogue
         speaker: linche
         text: 模板的源代码写在 1998 年，编译过 2010、2016、2024、2026、2027。今天法庭把它逐行写进判决，下一代人再想照抄，就得先越过一份生效判决。
+      - type: dialogue
+        speaker: linche
+        text: 潮汐之眼案也判了。温晓雨无罪，马国强、秦少华、舒妍责任链罪名成立；善后通停用，2028 自动报告与保密协议无效，郑海、吴阿明、沈小舟、许冬生、何悦、孙小禾不再被写成“违规夜游”。
+      - type: dialogue
+        speaker: zheng_defu
+        emotion: sad
+        text: 郑海，原始检测记录和十二个人的联名报告，今天都读进判决书了。你不是违规夜游，你是被爸爸没拦住的那场事故带走的。
+      - type: dialogue
+        speaker: wen_xiaoyu
+        text: 22:10 的工单和 23:41 的拉杆，法庭都听完了。以后夜班值班员上报异常，不会再被系统写成“误报”。
+      - type: dialogue
+        speaker: linche
+        text: 1998 年写在纸上，2010 年印成示范文本，2027 年写进指引，2028 年编译进模型。模板换了四代载体，今天法庭判的是每一个按确认键的人。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，他们说 AI 不会翻供，可训练集里还留着 1998 年的源代码。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，潮汐之眼的人也不用再被写成“误报”了。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”
       - type: end
@@ -14436,5 +17440,8 @@ scenes:
           冷链事故再审：岑晓无罪，顾承安、邵文远、罗守成责任链罪名成立；
           陈港、周水生、林阿福系急性氨中毒并冻伤死亡，2027 年指引与东港冷链善后协议废止；
           1998 年改制预案、考核表、买断协议与 2027 年指引被确认共享同一四步模板源代码。
+          潮汐之眼事故再审：温晓雨无罪，马国强、秦少华、舒妍责任链罪名成立，善后通 3.0 停用；
+          郑海、吴阿明、沈小舟、许冬生、何悦、孙小禾系锚栓应力腐蚀断裂导致平台坍塌死亡，2028 自动报告、保密协议与统一通稿无效；
+          1998—2028 四步模板被确认封装进善后通训练数据与规则，算法继承模板不能免责。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至十一章 完。
+          剧情线 B《潮退之后》第一至十二章 完。

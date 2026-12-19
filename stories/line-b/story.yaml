@@ -1,12 +1,13 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 七章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声
-# 35 段反转全部登记；第 5/10/15/20/25/30/35 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 八章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判
+# 47 段反转全部登记；第 5/10/15/20/25/30/35/40/45 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
 # 第六章补入 A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B8 心理分析 / B10 最终辩论；
 # 第七章补入 A5 心灵枷锁 / A7 科学勘查 / A9 逻辑整合 / B6 多证人同席 / B7 看穿 / B10 最终辩论 / B13 法官提问。
+# 第八章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十二组新证言含多证人同席与当庭翻供。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -15,7 +16,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 4
+  version: 5
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -29,6 +30,9 @@ meta:
     第七章再查 2024 年北堤泵站事故：安泰把《善后处置模板》改造成付费的
     “应急善后服务手册 v2.0”，复位毒气报警、调包尸检报告、用 60 万元
     补助换取家属放弃取样；模板从一个人的批示变成了一门可复制的事故改写生意。
+    第八章追查模板服务背后的推荐名单与四起事故：2022 临港仓储“违规攀爬”、
+    2023 东湾渔船“电路起火”、2024 泵站“违规下井”与 2026 暗管封管，
+    305 万元服务费、91.5 万元三成分成，把名单入口、代持股权与安泰连成一条共犯链。
 
 characters:
   - id: linche
@@ -169,6 +173,37 @@ characters:
     side: right
     art: { kind: portrait, hair: short, outfit: "#3f3a30", accent: "#cfc5ad", skin: "#e6c3a0" }
     aliases: [孟川弟弟, 孟师傅]
+
+  - id: zhao_guodong
+    name: 赵国栋
+    color: "#9b8c7a"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#4a4036", accent: "#c9b8a0", skin: "#e6c3a0" }
+    aliases: [赵总, 临港仓储负责人]
+  - id: sun_mei
+    name: 孙梅
+    color: "#b0a7c8"
+    side: right
+    art: { kind: portrait, hair: bob, outfit: "#3f3b52", accent: "#c9c1df", skin: "#f0c9a8" }
+    aliases: [孙安全员]
+  - id: lin_xiuqin
+    name: 林秀琴
+    color: "#c9a9a0"
+    side: right
+    art: { kind: portrait, hair: bun, outfit: "#4a3f3a", accent: "#d8c0b0", skin: "#e6c3a0" }
+    aliases: [周海家属, 林女士]
+  - id: qian_youliang
+    name: 钱有良
+    color: "#a7b49f"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#364038", accent: "#b7c9b2", skin: "#e6c3a0" }
+    aliases: [钱业务员, 安泰旧业务员]
+  - id: lin_defu
+    name: 林德福
+    color: "#b89a85"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#463b32", accent: "#d0b8a0", skin: "#e6c3a0" }
+    aliases: [林船东, 东湾渔船船东]
 
 backgrounds:
   - id: north_dike
@@ -609,6 +644,113 @@ evidence:
       同日安泰开具“应急演练服务费”60 万元发票，两笔金额互相冲平。
     art: { kind: document, palette: "#c9b27a" }
 
+  - id: e50_lingang_fall_report
+    name: 临港仓储 11·03 坠落事故调查报告
+    desc: 结论“孙强违规攀爬 4 号货架，意外坠落”；照片里护栏固定螺栓孔却是空的。
+    detail: |
+      《临港仓储 11·03 坠落事故调查报告》：
+      2022 年 11 月 3 日晚，装卸工孙强从 4 号货架坠落死亡。
+      结论：“孙强违反安全操作规程，擅自攀爬货架，意外坠落。”
+      附监控截图从 19:10 开始，前 15 分钟记为“设备故障”；
+      现场照片里 4 号货架护栏缺失，固定螺栓孔空置，报告未记录护栏何时被拆走。
+    art: { kind: document, palette: "#c1aa8d" }
+  - id: e51_lingang_cctv_gap
+    name: 临港监控硬盘操作日志
+    desc: 2022-11-03 18:55 账号 ZG-ADMIN 手动停止录像，19:10 恢复。
+    detail: |
+      临港仓储监控硬盘操作日志：
+      2022-11-03 18:55:07，账号 ZG-ADMIN 执行“手动停止录像”；
+      19:10:02，同账号执行“恢复录像”。
+      该 15 分钟正是孙强坠落前的关键时段；账号归属负责人赵国栋。
+      日志另显示事故当日 19:42，赵国栋向钱有良转账 20 万元，备注“应急服务首款”。
+    art: { kind: tape, palette: "#74828d" }
+  - id: e52_lingang_service_receipt
+    name: 安泰临港服务确认单
+    desc: 服务编号 AT-YJ-2022-11，服务费 45 万元，结论栏预先写“违规攀爬”。
+    detail: |
+      安泰应急服务公司《服务确认单》：
+      服务编号 AT-YJ-2022-11；服务项目“临港仓储 11·03 坠落善后”；
+      服务费 45 万元，其中 15 万元备注“报告编制”。
+      四步流程与《应急善后服务手册 v2.0》一致：
+      先定性为个人违规，先封后报，补助走专项，统一口径“注意影响”。
+      结论栏预先打印“违规攀爬”，签收人赵国栋。
+    art: { kind: document, palette: "#b8ab8c" }
+  - id: e53_dongwan_fire_report
+    name: 东湾渔船 5·17 火灾调查报告
+    desc: 结论“线路老化短路”，现场照片起火点却在柴油桶旁；末页批注“电路起火、船东无责”。
+    detail: |
+      《东湾渔船 5·17 火灾调查报告》：
+      2023 年 5 月 17 日 03:20，东湾渔船船舱起火，轮机长周海、船员陈阿水死亡。
+      结论：“机舱线路老化短路引发火灾。”
+      现场照片显示起火点在柴油桶旁，但报告未记载油桶；
+      询问笔录最后一页打印批注：“统一口径：电路起火、船东无责、家属已安抚。”
+    art: { kind: document, palette: "#c5a58d" }
+  - id: e54_dongwan_insurance_file
+    name: 东湾渔船保险批单
+    desc: 事故前一周新增“电路火灾附加险”，保额 480 万，受益人东湾渔业联合社。
+    detail: |
+      东湾渔船保险批单：
+      2023-05-10 新增“电路火灾附加险”；事故发生于 2023-05-17 03:20。
+      保额 480 万元；受益人栏手写“东湾渔业联合社”。
+      理赔材料夹着安泰服务确认单，服务编号 AT-YJ-2023-05，
+      服务费 80 万元，签订日期 2023-05-09，先于火灾发生。
+    art: { kind: document, palette: "#b6a394" }
+  - id: e55_qian_template_ledger
+    name: 模板服务项目台账
+    desc: 四单服务费 45/80/60/120 万，合计 305 万；每页写“陆董三成，周办名单保底”。
+    detail: |
+      钱有良私记《模板服务项目台账》：
+      2022 临港仓储 45 万，结论“违规攀爬”；
+      2023 东湾渔船 80 万，结论“电路起火”；
+      2024 北堤泵站 60 万，结论“违规下井”；
+      2026 北堤暗管 120 万，结论“应急封管”。
+      合计服务费 305 万元；每页右侧均手写“陆董三成，周办名单保底”。
+      三成合计 91.5 万元，经东湾咨询顾问费转出。
+    art: { kind: document, palette: "#b9ad83" }
+  - id: e56_antai_training_audio
+    name: 安泰内部培训录音
+    desc: 贺明川讲四步模板；末尾问答“陆董那边按老规矩，三成走东湾咨询”。
+    detail: |
+      安泰应急服务公司内部培训录音，第 12 分钟：
+      “记住四步：先定性为个人违规或意外；先封后报，不得取样拍照；
+      补助走企业‘安全整改专项’；统一口径‘注意影响’。”
+      末尾有人问：“陆董那边怎么报？”
+      贺明川答：“按老规矩，三成走东湾咨询。”
+    art: { kind: tape, palette: "#65727d" }
+  - id: e57_zhou_recommended_list
+    name: 应急服务商推荐名单
+    desc: 审核栏为周办账号 Z-01；附注“建议各镇街、国企优先选用安泰”。
+    detail: |
+      《鹭港市应急服务商推荐名单（2019—2026）》：
+      安泰应急服务公司列为“应急善后服务”推荐单位；
+      审核栏为周秉坤办公室账号 Z-01；附注：“建议各镇街、国企优先选用。”
+      2022 临港、2023 东湾、2024 泵站三起项目经办人均为罗启明，
+      采购方式均为“名单直接委托”，未经招标。
+      电子日志另载：2019-03-12 23:40 许静个人密钥登录 Z-01 添加安泰；
+      23:45 周办回复“安泰懂事，名单加上”。
+    art: { kind: document, palette: "#bfb18f" }
+  - id: e58_lu_trust_agreement
+    name: 安泰股权代持与顾问协议
+    desc: 林德福代陆鸿年持安泰 60%；每单服务费 30% 支付东湾咨询。
+    detail: |
+      市场监管局股权档案与《顾问服务协议》：
+      安泰应急服务公司 60% 股权由林德福代陆鸿年持有，
+      实际出资 600 万元来自东湾渔业；2022—2026 年分红 182 万元转入陆鸿年账户。
+      顾问协议约定：安泰每单模板服务费的 30% 支付给东湾咨询，
+      四单合计 91.5 万元，收款账户与陆鸿年控制的东湾渔业分红账户一致。
+    art: { kind: document, palette: "#aeb0a0" }
+  - id: e59_template_victims_roster
+    name: 模板服务事故名单
+    desc: 四起事故 4 名死者：孙强、周海、陈阿水、孟川；结论均被四步模板改写。
+    detail: |
+      《模板服务事故名单》：
+      2022 临港仓储：孙强 1 人死亡，结论“违规攀爬”；
+      2023 东湾渔船：周海、陈阿水 2 人死亡，结论“电路起火”；
+      2024 北堤泵站：孟川 1 人死亡，结论“违规下井”；
+      2026 北堤暗管：无死亡，结论“应急封管”。
+      四起事故结论均被同一套四步模板改写为“个人违规”“意外”或“电路起火”。
+    art: { kind: document, palette: "#c2b49a" }
+
 turnabouts:
   - id: B-R01
     scene: trial1
@@ -925,6 +1067,115 @@ turnabouts:
     mechanism: [A9, B3, B6, B10, B16]
     hintRefs: [evidence:e45_antai_client_list, evidence:e40_template_v2_manual, evidence:e44_antai_invoice_chain, statement:t7_fang2_s3]
     setupRefs: [scene:investigation7, evidence:e45_antai_client_list, scene:trial7_day1, statement:t7_he1_s2]
+
+  - id: B-R36
+    scene: trial8_day1
+    type: evidence
+    level: segment
+    title: 四单善后不是普通业务，是 305 万模板服务台账
+    description: 钱有良台账把四起事故列为四单收费服务，合计 305 万元，四步结论与 v2.0 手册一致。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e55_qian_template_ledger, evidence:e56_antai_training_audio, statement:t8_qian1_s1]
+    setupRefs: [scene:investigation8, evidence:e55_qian_template_ledger]
+  - id: B-R37
+    scene: trial8_day1
+    type: evidence
+    level: segment
+    title: 临港监控不是故障，是赵国栋手动停录
+    description: 监控日志 18:55 由 ZG-ADMIN 手动停录 15 分钟；报告照片显示护栏早被拆走，孙强并非违规攀爬。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e50_lingang_fall_report, evidence:e51_lingang_cctv_gap, evidence:e52_lingang_service_receipt, statement:t8_zhao1_s1]
+    setupRefs: [scene:investigation8, evidence:e51_lingang_cctv_gap]
+  - id: B-R38
+    scene: trial8_day1
+    type: evidence
+    level: segment
+    title: 电路起火前一周才加保，安泰确认单先于事故签好
+    description: 东湾保险批单新增电路火灾险，受益人东湾渔业联合社；安泰 80 万服务确认单在火灾前一周已签。
+    mechanism: [A7, B3, B4]
+    hintRefs: [evidence:e53_dongwan_fire_report, evidence:e54_dongwan_insurance_file, statement:t8_lin1_s1]
+    setupRefs: [scene:investigation8, evidence:e54_dongwan_insurance_file]
+  - id: B-R39
+    scene: trial8_day1
+    type: identity
+    level: segment
+    title: 陆鸿年不是安泰的陌生人，是 60% 代持控制人
+    description: 林德福代陆鸿年持安泰 60%，实际出资与分红归陆鸿年；每单再抽三成顾问费。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e58_lu_trust_agreement, evidence:e55_qian_template_ledger, statement:t8_lu1_s1]
+    setupRefs: [scene:investigation8, evidence:e58_lu_trust_agreement]
+  - id: B-R40
+    scene: trial8_day1
+    type: cognition
+    level: chapter
+    title: 推荐名单不是程序，是模板生意的入口
+    description: 周办 Z-01 审核名单并附注“优先选用安泰”，三起事故均按名单直接委托，未招标。
+    mechanism: [A9, B3, B6, B10, B16]
+    hintRefs: [evidence:e57_zhou_recommended_list, evidence:e55_qian_template_ledger, evidence:e59_template_victims_roster, statement:t8_zhou1_s1]
+    setupRefs: [scene:investigation8, evidence:e57_zhou_recommended_list]
+  - id: B-R41
+    scene: trial8_day1
+    type: testimony
+    level: segment
+    title: 许静不是只打字，她按周秉坤口述把安泰写进名单
+    description: 2019-03-12 23:40 许静个人密钥登录 Z-01 添加安泰；23:45 周办回复“安泰懂事，名单加上”。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e57_zhou_recommended_list, statement:t8_xu1_s1]
+    setupRefs: [scene:investigation8, evidence:e57_zhou_recommended_list]
+  - id: B-R42
+    scene: trial8_day2
+    type: testimony
+    level: segment
+    title: 孙梅当庭翻供：孙强不是违规攀爬
+    description: 护栏前一晚被拆走；报告照片固定螺栓孔空置，孙梅按赵国栋口述写成“意外坠落”。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e50_lingang_fall_report, evidence:e51_lingang_cctv_gap, statement:t8_sun2_s1]
+    setupRefs: [scene:investigation8, evidence:e50_lingang_fall_report]
+  - id: B-R43
+    scene: trial8_day2
+    type: testimony
+    level: segment
+    title: 林德福当庭翻供：保险和口径都在火灾前办完
+    description: 事故前一周加电路火灾险、事故前一周签安泰火灾善后确认单，所谓“电路起火”是预写结论。
+    mechanism: [A7, B3, B4, B6]
+    hintRefs: [evidence:e53_dongwan_fire_report, evidence:e54_dongwan_insurance_file, statement:t8_lin2_s1]
+    setupRefs: [scene:investigation8, evidence:e54_dongwan_insurance_file]
+  - id: B-R44
+    scene: trial8_day2
+    type: motive
+    level: segment
+    title: 305 万服务费不是市场价，是 91.5 万三成分成
+    description: 四单服务费 305 万，每单三成经东湾咨询支付共 91.5 万，收款账户归陆鸿年控制。
+    mechanism: [A9, B3, B4, B6]
+    hintRefs: [evidence:e55_qian_template_ledger, evidence:e58_lu_trust_agreement, evidence:e44_antai_invoice_chain, statement:t8_qian2_s2]
+    setupRefs: [scene:investigation7, evidence:e44_antai_invoice_chain, scene:investigation8, evidence:e55_qian_template_ledger]
+  - id: B-R45
+    scene: trial8_day2
+    type: cognition
+    level: chapter
+    title: 陆鸿年把模板做成生意，把推荐名单变成牌照
+    description: 周办名单给入口，陆鸿年代持控制安泰，安泰用四步模板改写四起事故并按单分成。
+    mechanism: [A9, B3, B4, B10, B16]
+    hintRefs: [evidence:e56_antai_training_audio, evidence:e57_zhou_recommended_list, evidence:e58_lu_trust_agreement, statement:t8_he2_s1]
+    setupRefs: [scene:investigation8, evidence:e58_lu_trust_agreement, evidence:e56_antai_training_audio]
+  - id: B-R46
+    scene: trial8_day2
+    type: testimony
+    level: segment
+    title: 罗启明承认名单上的每一道门都是他签开的
+    description: 三起事故均按名单直接委托未经招标；罗启明收安泰 13 万“名单服务费”。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e57_zhou_recommended_list, evidence:e44_antai_invoice_chain, statement:t8_luo2_s1]
+    setupRefs: [scene:investigation8, evidence:e57_zhou_recommended_list]
+  - id: B-R47
+    scene: trial8_day2
+    type: identity
+    level: segment
+    title: 四起事故的死者不是违规者，是模板共犯链的产品
+    description: 孙强、周海、陈阿水、孟川的死因均被四步模板改写；305 万服务费对应四个被抹掉的责任。
+    mechanism: [B3, B6, B10, B16]
+    hintRefs: [evidence:e59_template_victims_roster, evidence:e50_lingang_fall_report, evidence:e53_dongwan_fire_report, statement:t8_victims_s2]
+    setupRefs: [scene:investigation8, evidence:e59_template_victims_roster]
 
 scenes:
   - id: prologue
@@ -4935,13 +5186,1712 @@ scenes:
         emotion: sad
         text: 孟川，你不用再被写成“违规下井”了。今天判决书里，终于写的是井里的毒气。
       - type: goto
+        scene: investigation8
+
+  - id: investigation8
+    title: 第八章·调查 · 模板的审判
+    music: investigation
+    background: bg_c5_archive
+    day: 17
+    location: 临港仓储旧址 / 东湾渔港 / 安泰旧业务部 / 市府办档案室
+    steps:
+      - type: narration
+        text: >-
+          【第八章·调查】安泰案判决生效后，钱有良把一只牛皮纸袋放在法援中心前台，转身就走。
+          袋里是一张“模板服务”收费台账和一段内部培训录音；同一天，东湾渔船事故的家属林秀琴寄来一封退件信。
+          林澈翻开七年前临港仓储的旧事故报告，发现“意外坠落”的结论与今天法庭上的模板一字不差。
+      - type: dialogue
+        speaker: linche
+        text: 前四章我们追到模板的作者，第六章追到改模板的人，第七章追到卖模板的公司。这一章还要再往上问一句：谁给这门生意发了牌照？
+      - type: dialogue
+        speaker: laoya
+        text: 临港仓储的旧监控硬盘还在赵国栋手里，东湾渔港的保险档案没销，安泰旧业务部也留着钱有良的工位。市府办那份推荐名单，叶蓁已经申请了政府信息公开。
+      - type: dialogue
+        speaker: ji
+        text: 检察院已对陆鸿年追加起诉，并案审理安泰模板服务的四起事故。明天开庭，你们查到的每一份材料都必须对得上时间、金额和签字。
+      - type: investigation
+        prompt: 调查临港仓储、东湾渔港、安泰旧业务部与市府办档案室，查清四起“模板服务”的买家和真正受益人。
+        required: [lingang, dongwan, antai_trace, chain]
+        spots:
+          - id: lingang
+            name: 临港仓储 · 旧安全办公室
+            desc: 2022 年孙强坠落前 15 分钟监控被手动停录；事故报告写“违规攀爬”，安泰收了 45 万服务费。
+            steps:
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: sweat
+                text: 2022 年那件事早就结了。孙强自己违规攀爬货架，公司给了他妹妹 35 万补助，她当时签了字。
+              - type: narration
+                text: >-
+                  《临港仓储 11·03 坠落事故调查报告》结论：“孙强违反安全操作规程，擅自攀爬 4 号货架，意外坠落。”
+                  报告附的监控截图从 19:10 开始，前 15 分钟记为“设备故障”；赔偿协议金额 35 万元。
+                  报告封底夹着安泰服务确认单：服务编号 AT-YJ-2022-11，服务费 45 万元，四步流程与手册 v2.0 完全一致。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 我那天是安全员。货架护栏被人提前拆走，孙强是去够掉在下面的安全绳……可公司让我在记录上写“他自己翻过去”。
+              - type: narration
+                text: >-
+                  监控硬盘操作日志：2022-11-03 18:55 手动停止录像，19:10 恢复；操作账号 ZG-ADMIN。
+                  赵国栋在事故当日 19:42 给安泰项目经理钱有良转账“应急服务首款”20 万元。
+              - type: add_evidence
+                evidence: e50_lingang_fall_report
+              - type: add_evidence
+                evidence: e51_lingang_cctv_gap
+              - type: add_evidence
+                evidence: e52_lingang_service_receipt
+              - type: add_profile
+                profile: zhao_guodong
+              - type: add_profile
+                profile: sun_mei
+          - id: dongwan
+            name: 东湾渔港 · 船东旧屋与保险档案
+            desc: 2023 年东湾渔船“电路起火”前一周新增电路火灾险，480 万赔付流向陆鸿年关联方。
+            steps:
+              - type: narration
+                text: >-
+                  《东湾渔船 5·17 火灾调查报告》：2023 年 5 月 17 日 03:20 船舱起火，轮机长周海与船员陈阿水死亡；
+                  结论“线路老化短路”，船体烧毁，保险赔付 480 万元。
+                  保险批单显示：事故前一周，船东林德福新增“电路火灾附加险”，受益人栏手写“东湾渔业联合社”。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 周海出海前说过，船上有人半夜搬柴油桶。可调查组只问了一句“电路用了几年”，就写了电路老化。
+              - type: narration
+                text: >-
+                  理赔材料里夹着安泰服务确认单，服务编号 AT-YJ-2023-05，服务费 80 万元；
+                  “善后完成”签收人林德福，与陆鸿年妻弟同名。
+                  调查询问笔录最后一页有“统一口径：电路起火、船东无责、家属已安抚”的打印批注。
+              - type: add_evidence
+                evidence: e53_dongwan_fire_report
+              - type: add_evidence
+                evidence: e54_dongwan_insurance_file
+              - type: add_profile
+                profile: lin_xiuqin
+          - id: antai_trace
+            name: 安泰旧业务部 · 钱有良出租屋
+            desc: 钱有良私记的模板服务台账与内部培训录音：四起事故都是按“四步”收费的订单。
+            steps:
+              - type: narration
+                text: >-
+                  牛皮纸袋里的《模板服务项目台账》按年份列了四单：
+                  2022 临港仓储 45 万，结论“违规攀爬”；2023 东湾渔船 80 万，结论“电路起火”；
+                  2024 北堤泵站 60 万，结论“违规下井”；2026 北堤暗管 120 万，结论“应急封管”。
+                  每单右侧手写“陆董三成，周办名单保底”，合计服务费 305 万元。
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sweat
+                text: 我只是跑单的业务员，模板是贺总编的，钱是方岚付的。台账……台账是我怕背锅才记的。
+              - type: narration
+                text: >-
+                  内部培训录音第 12 分钟，贺明川的声音很清楚：
+                  “记住四步——先定性为个人违规或意外；先封后报，不得取样拍照；补助走企业‘安全整改专项’；统一口径‘注意影响’。”
+                  录音末尾有人问：“陆董那边怎么报？”贺明川答：“按老规矩，三成走东湾咨询。”
+              - type: add_evidence
+                evidence: e55_qian_template_ledger
+              - type: add_evidence
+                evidence: e56_antai_training_audio
+              - type: add_profile
+                profile: qian_youliang
+          - id: chain
+            name: 市府办档案室 · 推荐名单与股权档案
+            desc: 安泰 2019 年起列入市应急服务商推荐名单；陆鸿年通过林德福代持 60% 股权，每单抽三成。
+            steps:
+              - type: narration
+                text: >-
+                  《鹭港市应急服务商推荐名单（2019—2026）》中，安泰应急服务公司被列为“应急善后服务”推荐单位，
+                  审核栏为周秉坤办公室账号 Z-01；2022 临港、2023 东湾两单的经办人栏分别有罗启明、方岚签名。
+                  名单附注：“建议各镇街、国企优先选用。”
+              - type: narration
+                text: >-
+                  市场监管局股权档案：安泰 60% 股权由林德福代持，实际出资与分红账户均指向陆鸿年控制的东湾渔业；
+                  另一份《顾问服务协议》约定安泰每单模板服务向“东湾咨询”支付三成顾问费。
+              - type: dialogue
+                speaker: laoya
+                text: 这就对上了。周办给名单，陆董控公司，安泰跑单，镇街企业签收。四步模板不是安泰发明的，是这条链上每个人都能分钱的清算程序。
+              - type: narration
+                text: >-
+                  《模板服务事故名单》汇总四起事故：2022 临港孙强 1 人、2023 东湾周海与陈阿水 2 人、
+                  2024 北堤泵站孟川 1 人、2026 北堤暗管无死亡；每案结论均被写成“个人违规”“意外”或“电路起火”。
+              - type: add_evidence
+                evidence: e57_zhou_recommended_list
+              - type: add_evidence
+                evidence: e58_lu_trust_agreement
+              - type: add_evidence
+                evidence: e59_template_victims_roster
+      - type: mechanism
+        id: m_c8_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】检查临港监控硬盘与东湾保险批单，确认两起事故的“意外”结论是如何做出来的。
+        rounds:
+          - prompt: 选择两种工具，核对监控缺失时段与保险批单签署时间。
+            select: 2
+            correct: [t_metal, t_xray]
+            hint: 金属探测器找硬盘磁头异常；X 光看保险批单的增补日期与压痕。
+            targets:
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 扫描临港监控硬盘，发现 18:55 手动停录的磁头痕迹 }
+              - { id: t_xray, name: X 光透视, tool: xray, desc: 看穿东湾保险批单“电路火灾附加险”的增补日期与复写压痕 }
+              - { id: t_toxin, name: 毒物检测, tool: toxin, desc: 与电子证据、保险批单无关 }
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 现场早被清理，无法检出 }
+            success:
+              - type: narration
+                text: >-
+                  硬盘磁头痕迹确认 18:55 有人手动停录 15 分钟；保险批单 X 光显示“电路火灾附加险”是在事故前一周才加上的。
+                  两起事故都不是意外，而是先算好赔付、再补一份“意外”结论。
+      - type: mechanism
+        id: m_c8_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把“推荐名单”“代持协议”和“四步台账”连成一条责任链。
+        consult: 名单给入口，代持控公司，台账记分成；三样东西指向同一条链。
+        rounds:
+          - prompt: 选择两条事实，连成模板服务的利益链。
+            select: 2
+            correct: [f_list, f_trust]
+            hint: 周办推荐名单让安泰被优先选用；陆鸿年代持安泰 60% 并抽三成。
+            targets:
+              - { id: f_list, name: 周秉坤办公室 Z-01 把关的应急服务商推荐名单把安泰列为“善后服务”单位 }
+              - { id: f_trust, name: 陆鸿年通过林德福代持安泰 60%，每单模板服务抽三成顾问费 }
+              - { id: f_weather, name: 东湾渔船事故当晚有海雾 }
+              - { id: f_he, name: 贺明川自行决定给公司取名“安泰” }
+            success:
+              - type: narration
+                text: >-
+                  逻辑链闭合：周办名单给安泰打开镇街与国企的门，陆鸿年通过代持控制安泰并抽成，
+                  安泰再用四步模板把事故写成“个人违规”或“意外”。权力给入口，资本分利润，模板负责把责任抹掉。
+      - type: mechanism
+        id: m_c8_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用四步模板重建四起事故的同一套处置流程。
+        rounds:
+          - prompt: 第一步：事故发生后先做什么？
+            select: 2
+            correct: [r_define, r_seal]
+            hint: 模板第一步“先定性”，第二步“先封后报、不得取样拍照”。
+            targets:
+              - { id: r_define, name: 先定性为个人违规、意外或电路老化 }
+              - { id: r_seal, name: 先封现场，不得取样拍照 }
+              - { id: r_autopsy, name: 先公开全部检材与监控 }
+              - { id: r_report, name: 先报警并通知媒体 }
+            success:
+              - type: narration
+                text: 重建第一步成立：临港先写“违规攀爬”，东湾先写“电路起火”，泵站先写“违规下井”。
+          - prompt: 第二步：善后与对外口径如何收尾？
+            select: 2
+            correct: [r_fund, r_line]
+            hint: 模板第三步“专项代缴”，第四步“统一口径注意影响”。
+            targets:
+              - { id: r_fund, name: 家属补助从企业“安全整改专项”或服务费中代缴 }
+              - { id: r_line, name: 统一口径“注意影响”，把事故写成个人或线路问题 }
+              - { id: r_trial, name: 把全部责任人移送司法机关 }
+              - { id: r_sample, name: 保留全部样本并公开检测 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：临港 35 万补助换“违规攀爬”，东湾 480 万保险加 80 万服务费换“电路起火”，
+                  泵站 60 万补助换“违规下井”，暗管 120 万封管换“应急封管”。
+                  四起事故、同一条流水线。
+      - type: topics
+        prompt: 开庭前，还有什么要问钱有良的？
+        character: qian_youliang
+        exitText: 问完了
+        topics:
+          - id: tp_c8_qian
+            name: 关于台账
+            desc: 你为什么把每一单都记下来？
+            once: true
+            requiresEvidence: e55_qian_template_ledger
+            steps:
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sad
+                text: 贺总说公司是独立法人，出事有公司顶着。可我知道，公司上面还有陆董，名单上面还有周办。我总得给自己留一张纸。
+              - type: dialogue
+                speaker: linche
+                text: 你留的不是保命纸，是这条链上每一个人的名字。
+          - id: tp_c8_lin
+            name: 关于东湾渔船
+            desc: 周海他们真的是死于电路老化吗？
+            once: true
+            requiresEvidence: e53_dongwan_fire_report
+            steps:
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 周海出事前给我打电话，说船上有人半夜搬油桶，救生筏也被锁了。第二天调查组只问电路用了几年。
+              - type: dialogue
+                speaker: linche
+                text: 船东先加保险，再让安泰写“电路起火”，最后拿 480 万。你丈夫的名字被他们写进了一张收益表。
+      - type: gate
+        text: 第八章的关键证物或人物档案还不齐，先把临港仓库、东湾渔港、安泰旧业务部和市府办档案室再查一遍。
+        fallback: investigation8
+        requiresEvidence: [e50_lingang_fall_report, e51_lingang_cctv_gap, e52_lingang_service_receipt, e53_dongwan_fire_report, e54_dongwan_insurance_file, e55_qian_template_ledger, e56_antai_training_audio, e57_zhou_recommended_list, e58_lu_trust_agreement, e59_template_victims_roster]
+        requiresProfiles: [zhao_guodong, sun_mei, lin_xiuqin, qian_youliang]
+      - type: dialogue
+        speaker: linche
+        text: 四起事故、四条被改写的死因、305 万服务费都在同一张表上。明天开庭，我们让这张表自己说话。
+      - type: goto
+        scene: trial8_day1
+
+  - id: trial8_day1
+    title: 第八章·庭审第 1 天 · 名单上的四单命案
+    music: turnabout
+    background: court
+    day: 18
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R36
+    steps:
+      - type: narration
+        text: >-
+          【第八章·庭审第 1 天】安泰案判决生效后第十天，刑一庭再次开庭。
+          旁听席上除了唐丽、林秀琴和孙梅，还坐着几名临港仓储与东湾渔港的旧工人。
+          顾清敲下法槌，书记员把四份事故报告并排立在证据台上。
+      - type: dialogue
+        speaker: guqing
+        text: 继续开庭。今天审理陆鸿年、周秉坤涉嫌利用应急服务商推荐名单，组织安泰以四步模板改写四起事故的事实。传钱有良、贺明川。
+      - type: testimony
+        id: t8_qian1
+        title: 钱有良、贺明川的证言 · 四单只是普通善后业务
+        speaker: qian_youliang
+        health: 5
+        consult: 钱有良说台账只是流水；看台账每一页右侧的手写字，以及培训录音的最后一分钟。
+        witnesses:
+          - { id: qian_youliang, name: 钱有良 }
+          - { id: he_mingchuan, name: 贺明川 }
+        intro:
+          - type: narration
+            text: 钱有良抱着牛皮纸袋站上证人席，贺明川被法警带到同席。钱有良始终没有看贺明川。
+        statements:
+          - id: t8_qian1_s1
+            witness: qian_youliang
+            speaker: qian_youliang
+            text: 我在安泰只是跑业务的。客户名单上那四起事故都是正常善后，不存在什么模板服务。
+            reactions:
+              - speaker: he_mingchuan
+                emotion: normal
+                text: 对，都是客户自愿委托，公司只提供咨询服务。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 正常善后为什么每单都对应同一套四步流程，连“不得取样、不得拍照”都一字不差？
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sweat
+                text: 那、那是公司统一印的流程说明。
+          - id: t8_qian1_s2
+            witness: qian_youliang
+            speaker: qian_youliang
+            text: 台账是我怕背锅随手记的流水，上面的“陆董三成”只是我猜的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 四单服务费 45 万、80 万、60 万、120 万，合计 305 万；你猜的三成为什么刚好每单都写在同一栏？
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sweat
+                text: 是……是公司一直这么分的。
+          - id: t8_qian1_s3
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 培训录音是断章取义，我讲的只是安全培训，不是教员工怎么改事故结论。
+            reactions:
+              - speaker: qian_youliang
+                emotion: shock
+                text: 贺总，录音里你明明说“先定性、先封后报、专项代缴、统一口径”……
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 录音最后有人问“陆董那边怎么报”，你回答“按老规矩，三成走东湾咨询”。这也是安全培训？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: angry
+                text: 那是……那是业务上的玩笑！
+        rules:
+          - statement: t8_qian1_s1
+            evidence: e55_qian_template_ledger
+            turnabout: B-R36
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这不是四单普通善后，是一张按事故收费的订单表：临港 45 万、东湾 80 万、泵站 60 万、暗管 120 万！
+              - type: narration
+                text: >-
+                  投影展开《模板服务项目台账》：每一单右侧都写着“陆董三成，周办名单保底”；
+                  四单结论依次是“违规攀爬”“电路起火”“违规下井”“应急封管”，四步流程与 v2.0 手册完全一致。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: shock
+                text: 台账……钱有良，你竟然把每一单都记下来了！
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sad
+                text: 我记的不是业绩，是我怕哪天你们都说是业务员自己干的。
+            wrongText: 钱有良说台账只是随手流水；台账四单合计 305 万，每单都写“陆董三成，周办名单保底”。
+            penalty: 1
+          - statement: t8_qian1_s3
+            evidence: e56_antai_training_audio
+            reply:
+              - type: narration
+                text: >-
+                  培训录音第 12 分钟：“先定性为个人违规或意外；先封后报，不得取样拍照；
+                  补助走企业安全整改专项；统一口径注意影响。”末尾问答：“陆董那边按老规矩，三成走东湾咨询。”
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sweat
+                text: 我……我只是照着周办给的模板讲，定价和分成不是我一个人能定的。
+            wrongText: 贺明川说录音是断章取义；录音完整念出了四步模板和三成顾问费。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：安泰四单服务费合计 305 万元。传临港仓储赵国栋、孙梅。
+      - type: testimony
+        id: t8_zhao1
+        title: 赵国栋、孙梅的证言 · 孙强自己违规攀爬
+        speaker: zhao_guodong
+        health: 5
+        consult: 事故报告说“设备故障”前 15 分钟，可监控日志显示是手动停录。
+        witnesses:
+          - { id: zhao_guodong, name: 赵国栋 }
+          - { id: sun_mei, name: 孙梅 }
+        intro:
+          - type: narration
+            text: 赵国栋把临港仓储的蓝色文件夹放在台前，孙梅低头跟在他身后。她一直攥着安全员袖章。
+        statements:
+          - id: t8_zhao1_s1
+            witness: zhao_guodong
+            speaker: zhao_guodong
+            text: 2022 年 11 月 3 日，孙强自己违规攀爬货架，意外坠落。公司给了家属 35 万补助，已经妥善处理。
+            reactions:
+              - speaker: sun_mei
+                emotion: sad
+                text: 是……流程上，是这么写的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 事故报告附图从 19:10 开始，前面 15 分钟为什么写着“设备故障”？
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: sweat
+                text: 设备老化，监控自己断了一下。
+          - id: t8_zhao1_s2
+            witness: sun_mei
+            speaker: sun_mei
+            text: 我当时是安全员，我亲眼看见孙强没系安全绳，自己翻过护栏。
+            reactions:
+              - speaker: zhao_guodong
+                emotion: normal
+                text: 孙梅最清楚现场，她说的是实话。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 监控硬盘操作日志写的是 18:55 手动停止录像，19:10 才恢复。设备自己会按“停止录像”吗？
+              - type: dialogue
+                speaker: sun_mei
+                emotion: shock
+                text: 不……那是赵总让我说的。他让我先回家，说公司会处理。
+          - id: t8_zhao1_s3
+            witness: zhao_guodong
+            speaker: zhao_guodong
+            text: 安泰收的 45 万是善后咨询服务费，和孙强怎么摔下去没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 服务确认单编号 AT-YJ-2022-11，第四栏写着“统一口径：违规攀爬”。咨询服务为什么替公司写事故原因？
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: angry
+                text: 那是安泰自己加的！我只管付钱！
+        rules:
+          - statement: t8_zhao1_s1
+            evidence: e51_lingang_cctv_gap
+            turnabout: B-R37
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！监控不是自动故障：2022-11-03 18:55 有人用账号 ZG-ADMIN 手动停录，19:10 才恢复，正好遮住孙强坠落前 15 分钟！
+              - type: narration
+                text: >-
+                  投影上，硬盘日志的操作时间与事故报告附图缺口完全重合；
+                  报告封底夹着安泰服务确认单 AT-YJ-2022-11，服务费 45 万元，结论栏预先打印“违规攀爬”。
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: shock
+                text: 日志……日志你们也调出来了？
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 那天 18:55，赵总把我叫到办公室，让我在 19:10 以后再回仓库。我回去时孙强已经躺在货架下面。
+            wrongText: 赵国栋说监控是设备老化自动断开；原始日志显示 18:55 被账号 ZG-ADMIN 手动停录。
+            penalty: 1
+          - statement: t8_zhao1_s2
+            evidence: e50_lingang_fall_report
+            reply:
+              - type: narration
+                text: >-
+                  报告正文结论“孙强违反安全操作规程，擅自攀爬 4 号货架，意外坠落”；
+                  现场照片里 4 号货架护栏的固定螺栓孔却是空的，报告没有记录护栏何时被拆走。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: shock
+                text: 护栏……前一晚就被人拆去修了，赵总说先不要写进报告，等保险赔完再装回去。
+            wrongText: 孙梅说亲眼看见孙强自己翻越护栏；报告照片上护栏固定孔是空的，护栏事先已被拆走。
+            penalty: 1
+          - statement: t8_zhao1_s3
+            evidence: e52_lingang_service_receipt
+            reply:
+              - type: narration
+                text: >-
+                  安泰服务确认单载明：服务项目“临港仓储 11·03 坠落善后”，服务费 45 万元，
+                  四步流程与《应急善后服务手册 v2.0》一致，签收人赵国栋。
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: sweat
+                text: 我……我以为只要让安泰写一份报告，保险和工人都会安静。
+            wrongText: 赵国栋说 45 万只是咨询费；确认单写的是 11·03 坠落善后，并预先定了“违规攀爬”口径。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传东湾渔船事故船东林德福、遇难轮机长周海之妻林秀琴。
+      - type: testimony
+        id: t8_lin1
+        title: 林德福、林秀琴的证言 · 东湾渔船是电路老化起火
+        speaker: lin_defu
+        health: 5
+        consult: 保险批单在事故前一周新增了“电路火灾附加险”，受益人却写着东湾渔业联合社。
+        witnesses:
+          - { id: lin_defu, name: 林德福 }
+          - { id: lin_xiuqin, name: 林秀琴 }
+        intro:
+          - type: narration
+            text: 林德福穿着新外套，林秀琴手里拿着丈夫周海的旧海员证。两人隔着证人席的木栏，谁也没有先开口。
+        statements:
+          - id: t8_lin1_s1
+            witness: lin_defu
+            speaker: lin_defu
+            text: 2023 年 5 月 17 日东湾渔船是线路老化短路起火，调查组已经结案，保险也按火灾赔了。
+            reactions:
+              - speaker: lin_xiuqin
+                emotion: sad
+                text: 周海出海前说过，船上有人半夜搬柴油桶……
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 保险批单为什么在事故前一周才新增“电路火灾附加险”？
+              - type: dialogue
+                speaker: lin_defu
+                emotion: sweat
+                text: 渔民临时加保很正常，谁家不是这样。
+          - id: t8_lin1_s2
+            witness: lin_xiuqin
+            speaker: lin_xiuqin
+            text: 我丈夫只是轮机长，平时只管机器。他出发前没说过什么柴油桶，是我听错了。
+            reactions:
+              - speaker: lin_defu
+                emotion: normal
+                text: 家属太伤心，记混了也正常。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你在退件信里写：“周海说有人半夜搬油桶，救生筏被锁了，船东让他们别出舱。”这是你听错了吗？
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 我没有听错……是林船东昨天让人带话，说我再乱说，周海的抚恤金就没了。
+          - id: t8_lin1_s3
+            witness: lin_defu
+            speaker: lin_defu
+            text: 安泰收的 80 万是帮我做船只清洗和家属安抚，不是什么善后模板费。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 服务确认单编号 AT-YJ-2023-05，服务项目“火灾善后”，第四栏为什么写着“统一口径：电路起火”？
+              - type: dialogue
+                speaker: lin_defu
+                emotion: angry
+                text: 那是安泰的人自己填的！我只负责签字！
+        rules:
+          - statement: t8_lin1_s1
+            evidence: e54_dongwan_insurance_file
+            turnabout: B-R38
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！保险批单显示，事故前一周林德福新增“电路火灾附加险”，受益人栏手写“东湾渔业联合社”；这不是渔民临时加保，是先把火灾写成一场可理赔的意外！
+              - type: narration
+                text: >-
+                  批单签署时间：2023-05-10；事故时间：2023-05-17 03:20；
+                  保额 480 万元，受益人东湾渔业联合社；理赔材料夹着安泰服务确认单 AT-YJ-2023-05，服务费 80 万元。
+              - type: dialogue
+                speaker: lin_defu
+                emotion: shock
+                text: 那……那保险是陆鸿年让我加的！他说船烧了保险赔，安泰会处理结论，没人会查到船上！
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 周海不是死于电路老化。他是因为看见了油桶，才被锁在舱里的。
+            wrongText: 林德福说东湾渔船是线路老化起火；保险在事故前一周才新增电路火灾险，受益人是东湾渔业联合社。
+            penalty: 1
+          - statement: t8_lin1_s2
+            evidence: e53_dongwan_fire_report
+            reply:
+              - type: narration
+                text: >-
+                  调查报告结论“机舱线路老化短路引发火灾，轮机长周海、船员陈阿水死亡”；
+                  询问笔录最后一页打印批注：“统一口径：电路起火、船东无责、家属已安抚。”
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 他们只问了一句“电路用了几年”，就写完了整份报告。周海和陈阿水的名字，只是报告最后一页的死亡人数。
+            wrongText: 林秀琴说没听过丈夫提柴油桶；调查报告批注写着统一口径“电路起火、船东无责”。
+            penalty: 1
+          - statement: t8_lin1_s3
+            evidence: e53_dongwan_fire_report
+            reply:
+              - type: narration
+                text: >-
+                  安泰服务确认单与调查报告装订在一起：80 万元服务费对应“火灾善后”，
+                  第四步“统一口径注意影响”与手册 v2.0 第 4 条完全一致。
+              - type: dialogue
+                speaker: lin_defu
+                emotion: sweat
+                text: 我只知道陆董说，船上的事交给安泰，保险和家属都不会再闹。
+            wrongText: 林德福说 80 万是清洗和安抚费；确认单服务项目是“火灾善后”，并写着“统一口径：电路起火”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传陆鸿年、钱有良。法庭要查清，安泰到底是谁的公司。
+      - type: testimony
+        id: t8_lu1
+        title: 陆鸿年、钱有良的证言 · 安泰和我没有关系
+        speaker: lu
+        health: 5
+        consult: 股权档案里林德福只是代持人；顾问协议每单抽三成，收款方是陆鸿年控制的东湾渔业。
+        witnesses:
+          - { id: lu, name: 陆鸿年 }
+          - { id: qian_youliang, name: 钱有良 }
+        intro:
+          - type: narration
+            text: 陆鸿年穿着深色西装走上证人席，钱有良被带回同席。陆鸿年坐得很直，双手交叠在膝上。
+        statements:
+          - id: t8_lu1_s1
+            witness: lu
+            speaker: lu
+            text: 安泰是独立法人，我从没参与安泰经营，更没拿过安泰一分钱。
+            reactions:
+              - speaker: qian_youliang
+                emotion: sweat
+                text: 我……我只管跑单，不知道股权的事。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 林德福代持的 60% 股权，实际出资和分红账户是谁的？
+              - type: dialogue
+                speaker: lu
+                emotion: angry
+                text: 代持是林德福个人投资，和我无关。
+          - id: t8_lu1_s2
+            witness: qian_youliang
+            speaker: qian_youliang
+            text: 陆董只是偶尔来公司喝茶，我不知道他和安泰有什么关系。
+            reactions:
+              - speaker: lu
+                emotion: smug
+                text: 业务员见不到董事会，很正常。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 台账每页都写着“陆董三成，周办名单保底”。这四个字是谁写的？
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sweat
+                text: 是……是我写的。每次交完单，陆董的人就来收三成。
+          - id: t8_lu1_s3
+            witness: lu
+            speaker: lu
+            text: 东湾咨询的顾问费是正常咨询，不是每单抽三成。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 为什么四单顾问费恰好都等于服务费的三成，合计 91.5 万，全部打进东湾渔业账户？
+              - type: dialogue
+                speaker: lu
+                emotion: angry
+                text: 那是安泰自愿支付的咨询费，价格合理！
+        rules:
+          - statement: t8_lu1_s1
+            evidence: e58_lu_trust_agreement
+            turnabout: B-R39
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！股权档案和代持协议写明：林德福代陆鸿年持有安泰 60% 股权，实际出资与分红账户均指向你控制的东湾渔业；安泰每单还要向你支付三成顾问费！
+              - type: narration
+                text: >-
+                  投影展开《顾问服务协议》：安泰按每单模板服务费的 30% 向“东湾咨询”支付顾问费，
+                  收款账户与东湾渔业分红账户一致；协议末页有陆鸿年印鉴。
+              - type: dialogue
+                speaker: lu
+                emotion: shock
+                text: 代持协议……怎么会在你们手里？
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sad
+                text: 每单 45 万抽三成、80 万抽三成、60 万抽三成、120 万抽三成，一共 91.5 万。陆董说，这是名单的规矩。
+            wrongText: 陆鸿年说安泰是独立法人；代持协议和股权档案证明他实际控制安泰 60%，每单抽三成。
+            penalty: 1
+          - statement: t8_lu1_s2
+            evidence: e55_qian_template_ledger
+            reply:
+              - type: narration
+                text: >-
+                  台账四页均有同一行手写批注：“陆董三成，周办名单保底。”
+                  2022 年临港、2023 年东湾两单旁还标着对应收款日期与东湾咨询发票号。
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sweat
+                text: 我……我不该记的。可陆董每次都说，公司是公司的，三成是三成的。
+            wrongText: 钱有良说不知道陆鸿年和安泰的关系；台账每页都记着陆董抽三成和名单保底。
+            penalty: 1
+          - statement: t8_lu1_s3
+            evidence: e58_lu_trust_agreement
+            reply:
+              - type: narration
+                text: >-
+                  四单服务费 305 万元，三成正好 91.5 万元；
+                  东湾咨询收款记录与陆鸿年控制的东湾渔业分红账户逐笔对应。
+              - type: dialogue
+                speaker: lu
+                emotion: angry
+                text: 那只是股东回报！企业赚钱，股东分红，有什么问题？
+              - type: dialogue
+                speaker: linche
+                text: 股东回报按出资比例分。你这三成，是按每一起事故的死亡人数和封口难度收的。
+            wrongText: 陆鸿年说顾问费是正常咨询；四单顾问费合计 91.5 万，正好是 305 万服务费的三成。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传周秉坤、罗启明。调查市应急服务商推荐名单是谁把关的。
+      - type: testimony
+        id: t8_zhou1
+        title: 周秉坤、罗启明的证言 · 推荐名单只是按程序审定
+        speaker: zhou_bingkun
+        health: 5
+        consult: 名单审核栏不是应急办账号，而是周办账号 Z-01。
+        witnesses:
+          - { id: zhou_bingkun, name: 周秉坤 }
+          - { id: luo_qiming, name: 罗启明 }
+        intro:
+          - type: narration
+            text: 周秉坤穿着囚服走进法庭，罗启明跟在后面。书记员把 2019 至 2026 年应急服务商推荐名单放上投影台。
+        statements:
+          - id: t8_zhou1_s1
+            witness: zhou_bingkun
+            speaker: zhou_bingkun
+            text: 应急服务商推荐名单是 2019 年按程序集体审定的，我只是签了名。
+            reactions:
+              - speaker: luo_qiming
+                emotion: normal
+                text: 名单是集体研究，周市长没有单独交代过什么。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 名单审核栏为什么是周办账号 Z-01，而不是应急办账号？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 办公室代签是惯例，你们不能把每个账号都算到我头上。
+          - id: t8_zhou1_s2
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 名单没有给安泰特殊照顾，它和其他公司一样公平竞争。
+            reactions:
+              - speaker: zhou_bingkun
+                emotion: normal
+                text: 罗主任最清楚流程。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2022 临港、2023 东湾两单的经办人栏都是你的签名，为什么两单都跳过招标直接给了安泰？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 那、那是镇街自己选的，应急办只是备案。
+          - id: t8_zhou1_s3
+            witness: zhou_bingkun
+            speaker: zhou_bingkun
+            text: 就算安泰出问题，也是企业自己经营，和推荐名单无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 名单附注为什么写着“建议各镇街、国企优先选用安泰应急服务公司”？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 附注是工作人员加的！我不知情！
+        rules:
+          - statement: t8_zhou1_s1
+            evidence: e57_zhou_recommended_list
+            turnabout: B-R40
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！推荐名单审核栏是周办账号 Z-01 的电子签名，附注还写着“建议各镇街、国企优先选用安泰”；这不是集体程序，是你给安泰发的通行证！
+              - type: narration
+                text: >-
+                  投影展开 2019—2026 年《应急服务商推荐名单》：
+                  安泰应急服务公司的审核栏为 Z-01，备注“善后服务优先选用”；
+                  2022 临港、2023 东湾、2024 泵站三起事故的采购方均依名单直接委托安泰。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 名单……名单只是推荐，镇街自己愿意选谁，我怎么能控制？
+              - type: dialogue
+                speaker: linche
+                text: 你在名单上写“优先选用”，下面的人就照着选。四起事故、305 万服务费，不是巧合，是名单替安泰打开了每一道门。
+            wrongText: 周秉坤说推荐名单是集体审定；审核栏是 Z-01，并注明优先选用安泰，三起事故均直接委托安泰。
+            penalty: 1
+          - statement: t8_zhou1_s2
+            evidence: e57_zhou_recommended_list
+            reply:
+              - type: narration
+                text: >-
+                  2022 临港项目经办人罗启明、2023 东湾项目经办人罗启明、2024 泵站项目经办人罗启明；
+                  三笔服务费分别为 45 万、80 万、60 万，均未经过招标。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 名单上写着优先选用……我只是照名单备案。
+            wrongText: 罗启明说安泰是公平竞争；名单上三起项目经办人都是他，全部未经招标。
+            penalty: 1
+          - statement: t8_zhou1_s3
+            evidence: e59_template_victims_roster
+            reply:
+              - type: narration
+                text: >-
+                  《模板服务事故名单》汇总四起事故：临港 1 死、东湾 2 死、泵站 1 死、暗管封管 0 死；
+                  每起事故的结论都被改写成“个人违规”“意外”或“电路起火”。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 我不知道这份名单……是安泰自己做的！
+              - type: dialogue
+                speaker: linche
+                text: 安泰的每单客户确认页都盖着政府项目验收章。推荐名单不是无关的纸，它是这些章的来源。
+            wrongText: 周秉坤说推荐名单和安泰经营无关；四起事故名单上的客户确认页均与推荐名单对应。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传许静。名单的电子签批记录显示，2019 年 3 月 12 日 23:40 有一次深夜修改。
+      - type: testimony
+        id: t8_xu1
+        title: 许静、周秉坤的证言 · 深夜只是补录名单
+        speaker: xu_jing
+        health: 5
+        consult: 电子签名日志记录了登录密钥，2019-03-12 23:40 是许静自己的账号。
+        witnesses:
+          - { id: xu_jing, name: 许静 }
+          - { id: zhou_bingkun, name: 周秉坤 }
+        intro:
+          - type: narration
+            text: 许静走上证人席时，左腕的旧表已经摘掉，手腕上留着一圈浅色印痕。周秉坤被带回同席。
+        statements:
+          - id: t8_xu1_s1
+            witness: xu_jing
+            speaker: xu_jing
+            text: 推荐名单是罗副主任拿来的，我只负责打字，没注意上面写了谁。
+            reactions:
+              - speaker: zhou_bingkun
+                emotion: normal
+                text: 许秘书只是按流程录入，名单内容不是她决定的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 电子签名日志显示，2019-03-12 23:40 是你用个人密钥登录 Z-01，把“安泰应急服务公司”加进推荐名单，并批注“优先选用”。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sweat
+                text: 我……那是第二天早上补录的。
+          - id: t8_xu1_s2
+            witness: zhou_bingkun
+            speaker: zhou_bingkun
+            text: 许静只是秘书，名单内容不是她决定的，更不是我半夜口述的。
+            reactions:
+              - speaker: xu_jing
+                emotion: sad
+                text: 周市长，您当时说……
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 23:40，周办值班室只有你和许静。她在 23:42 发给你一份修改稿，收件箱里还留着你的回复：“安泰懂事，名单加上。”
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 那封邮件……我早删了！
+          - id: t8_xu1_s3
+            witness: xu_jing
+            speaker: xu_jing
+            text: 我真的记不清了，可能是别人用了我的电脑。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 登录密钥在你手腕的旧表里，表盖内侧刻着 2019.03.12。那天晚上，你摘下了表，却把名字留在了名单上。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 是我加进去的。周市长说，安泰懂事，名单能帮它打开镇街的门……
+        rules:
+          - statement: t8_xu1_s1
+            evidence: e57_zhou_recommended_list
+            turnabout: B-R41
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！名单电子日志、登录密钥和邮件时间全部对上：2019-03-12 23:40，许静用自己的账号添加安泰，23:42 发出修改稿，23:45 周办回复“安泰懂事，名单加上”！
+              - type: narration
+                text: >-
+                  投影上，名单修改前后的两版并列：前一版没有安泰，后一版多出“安泰应急服务公司”和“优先选用”；
+                  邮件时间、Z-01 登录日志与许静的密钥记录完全一致。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 我按他的口述加了安泰。他说，名单不是命令，只是让别人知道该找谁。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 许静！你胡说！我什么时候说过！
+              - type: dialogue
+                speaker: linche
+                text: 你说得很轻，轻到可以推给秘书；但名单上留下的不是语气，是账号、时间和你的回复。
+            wrongText: 许静说名单只是她打字录入；日志显示她 23:40 加安泰，23:42 发修改稿，周办 23:45 回复“名单加上”。
+            penalty: 1
+          - statement: t8_xu1_s2
+            evidence: e57_zhou_recommended_list
+            reply:
+              - type: narration
+                text: >-
+                  名单附页的邮件打印件上，周办回复栏写着“安泰懂事，名单加上”，
+                  发件时间 2019-03-12 23:45；同一账号在 2019 至 2026 年多次批注“优先选用”。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 那只是……一句工作评价。推荐名单是集体文件，不能算我口述的命令。
+            wrongText: 周秉坤说自己没有半夜口述名单；邮件打印件显示他 23:45 回复“安泰懂事，名单加上”。
+            penalty: 1
+          - statement: t8_xu1_s3
+            evidence: e57_zhou_recommended_list
+            reply:
+              - type: narration
+                text: >-
+                  登录密钥日志：2019-03-12 23:40:18，账号 xu_j 使用个人密钥登录 Z-01；
+                  名单修改 IP 为周办值班室，操作持续 4 分 12 秒。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 是我加的。那时候我以为，记录员只要手快，不用问名单后面会死多少人。
+            wrongText: 许静说可能别人用了她的电脑；日志显示她的个人密钥在周办值班室登录并修改名单。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 今天庭审到此。明天上午继续审理四起事故的结论如何被逐份改写，以及安泰与陆鸿年的分成。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 现在休庭。
+      - type: goto
+        scene: trial8_day2
+
+  - id: trial8_day2
+    title: 第八章·庭审第 2 天 · 模板的尽头
+    music: turnabout
+    background: court
+    day: 19
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R47
+    steps:
+      - type: narration
+        text: >-
+          【第八章·庭审第 2 天】法庭外潮位很低，北堤暗管的封管水泥已经干透。
+          旁听席上，孙梅、林秀琴、唐丽并排坐着；被告席上，陆鸿年、周秉坤、赵国栋、林德福依次到庭。
+          顾清敲下法槌，书记员把四份事故报告和四张服务确认单分列在证据台两侧。
+      - type: dialogue
+        speaker: guqing
+        text: 继续开庭。今天先传孙梅、赵国栋，核对临港仓储事故的“违规攀爬”结论是如何写成的。传证人孙梅、赵国栋。
+      - type: testimony
+        id: t8_sun2
+        title: 孙梅、赵国栋的证言 · 护栏是孙强自己弄坏的
+        speaker: sun_mei
+        health: 5
+        consult: 孙梅昨天说“亲眼看见”，可事故报告的照片里，护栏固定螺栓孔是空的。
+        witnesses:
+          - { id: sun_mei, name: 孙梅 }
+          - { id: zhao_guodong, name: 赵国栋 }
+        intro:
+          - type: narration
+            text: 孙梅再次走上证人席。她今天没有戴安全员袖章，手里攥着一张被揉皱的排班表。赵国栋被法警带到同席。
+        statements:
+          - id: t8_sun2_s1
+            witness: sun_mei
+            speaker: sun_mei
+            text: 我昨天说孙强自己违规攀爬，是照着公司安全手册背的。其实我亲眼看见，货架护栏前一天晚上就被人拆走了。
+            reactions:
+              - speaker: zhao_guodong
+                emotion: shock
+                text: 孙梅！你昨天不是这么说的！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 谁让你背的？
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 赵总说，只要写成孙强自己违规，35 万补助就能让我继续上班，不然连我一起开除。
+          - id: t8_sun2_s2
+            witness: zhao_guodong
+            speaker: zhao_guodong
+            text: 她胡说！护栏是孙强自己弄坏的，监控也拍到了他翻过去。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 监控 18:55 到 19:10 是空白，你怎么拍到？而且操作日志是你账号 ZG-ADMIN 手动停录。
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: shock
+                text: 我……我只是让监控停一会儿，没想让他死！
+          - id: t8_sun2_s3
+            witness: sun_mei
+            speaker: sun_mei
+            text: 事故报告是赵总口述、我打字写的。安泰的人还改过“意外坠落”四个字。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 安泰谁改的？
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 钱有良，他拿着模板来的。他说先写“违规攀爬”，剩下的交给保险和补助。
+        rules:
+          - statement: t8_sun2_s1
+            evidence: e50_lingang_fall_report
+            turnabout: B-R42
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！孙梅当庭翻供：护栏在事故前一晚已被拆走；报告照片里 4 号货架的固定螺栓孔是空的，报告却刻意不写！
+              - type: narration
+                text: >-
+                  投影对比：事故报告照片的 4 号货架护栏缺失，固定孔空置；
+                  孙梅的排班表显示她当晚被赵国栋调离仓库 15 分钟；报告结论“擅自攀爬”与现场照片矛盾。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 我打了报告，赵总让我删掉“护栏已拆”那段。他说保险只赔意外，不赔管理责任。
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: shock
+                text: 是安泰的人教我这么说的！他们说孙强没有系安全绳，只要写成他自己翻过去，公司就没有责任。
+              - type: dialogue
+                speaker: linche
+                text: 于是护栏被拆的事消失，孙强的名字前面多了“违规”两个字。
+            wrongText: 赵国栋说护栏是孙强自己弄坏的；报告照片显示护栏固定孔空置，孙梅也承认护栏事先被拆走。
+            penalty: 1
+          - statement: t8_sun2_s2
+            evidence: e51_lingang_cctv_gap
+            reply:
+              - type: narration
+                text: >-
+                  硬盘日志：18:55 手动停止录像，19:10 恢复；操作账号 ZG-ADMIN 属于赵国栋。
+                  赵国栋手机在 19:42 向钱有良转账 20 万元，备注“应急服务首款”。
+              - type: dialogue
+                speaker: zhao_guodong
+                emotion: sweat
+                text: 那 20 万是……是预付的善后服务费，不是封口费。
+              - type: dialogue
+                speaker: linche
+                text: 你在孙强坠落 25 分钟后先付钱，再让钱有良把结论写成“违规攀爬”。顺序很清楚。
+            wrongText: 赵国栋说监控拍到孙强自己翻越；日志显示他手动停录，并在事故后 25 分钟向安泰付了首款。
+            penalty: 1
+          - statement: t8_sun2_s3
+            evidence: e52_lingang_service_receipt
+            reply:
+              - type: narration
+                text: >-
+                  安泰服务确认单 AT-YJ-2022-11：服务费 45 万元，其中 15 万元备注“报告编制”，
+                  结论栏打印“违规攀爬”，末尾签收人赵国栋。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 我写的初稿结论是“护栏缺失、管理失责”。钱有良来之后，把那一页换成了“意外坠落”。
+            wrongText: 孙梅说安泰没人改报告；确认单里 15 万元备注的正是“报告编制”，结论栏预先写着“违规攀爬”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传林德福、林秀琴。核对东湾渔船保险批单和安泰的 80 万服务费。
+      - type: testimony
+        id: t8_lin2
+        title: 林德福、林秀琴的证言 · 电路起火不是放火
+        speaker: lin_defu
+        health: 5
+        consult: 保险批单新增日期是 2023-05-10，事故是 2023-05-17；安泰确认单在事故前就已开好。
+        witnesses:
+          - { id: lin_defu, name: 林德福 }
+          - { id: lin_xiuqin, name: 林秀琴 }
+        intro:
+          - type: narration
+            text: 林德福被带回证人席，外套已经皱了。林秀琴坐在他右侧，周海的海员证放在两人中间的台面上。
+        statements:
+          - id: t8_lin2_s1
+            witness: lin_defu
+            speaker: lin_defu
+            text: 保险是我事故前一周加的，但火不是我放的！是陆鸿年让我加的，他说船烧了保险赔，安泰会处理结论。
+            reactions:
+              - speaker: lin_xiuqin
+                emotion: angry
+                text: 你为了保险，把周海和陈阿水关在舱里！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 陆鸿年为什么让你加“电路火灾附加险”，受益人又为什么写成东湾渔业联合社？
+              - type: dialogue
+                speaker: lin_defu
+                emotion: sad
+                text: 他说东湾渔业是陆家的，保险赔下来，大家都有份。
+          - id: t8_lin2_s2
+            witness: lin_xiuqin
+            speaker: lin_xiuqin
+            text: 周海出海前说有人半夜搬油桶，救生筏被锁了。我今天再说明一次，这不是我编的。
+            reactions:
+              - speaker: lin_defu
+                emotion: sad
+                text: 秀琴，对不起……是我让人锁了救生筏。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 周海还说过什么？
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 他说船东让他们半夜别出舱，说“保险会赔，安泰会写电路起火”。
+          - id: t8_lin2_s3
+            witness: lin_defu
+            speaker: lin_defu
+            text: 安泰的 80 万是善后服务费，不是放火钱。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那为什么火灾前一周就签了安泰服务确认单，编号 AT-YJ-2023-05？
+              - type: dialogue
+                speaker: lin_defu
+                emotion: sweat
+                text: 是……是陆董说，先把安泰的单子签好，事故后再补日期。
+        rules:
+          - statement: t8_lin2_s1
+            evidence: e54_dongwan_insurance_file
+            turnabout: B-R43
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！保险批单 2023-05-10 新增“电路火灾附加险”，事故 05-17 发生；安泰服务确认单在火灾前一周就已签好，服务项目写着“火灾善后”！
+              - type: narration
+                text: >-
+                  投影展开保险批单与安泰确认单：批单受益人“东湾渔业联合社”，保额 480 万元；
+                  安泰服务确认单编号 AT-YJ-2023-05，服务费 80 万元，签订日期 2023-05-09。
+                  事故尚未发生，火灾善后的服务和口径已经准备好。
+              - type: dialogue
+                speaker: lin_defu
+                emotion: shock
+                text: 是陆鸿年让我加的保险，也是他让我提前签安泰的单子……他说只是走个形式，船不一定真烧。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 可周海和陈阿水真的死在舱里。你们走形式，他们丢了命。
+            wrongText: 林德福说保险只是临时加保；批单和安泰确认单都在事故前签好，火灾善后与口径已预先安排。
+            penalty: 1
+          - statement: t8_lin2_s2
+            evidence: e53_dongwan_fire_report
+            reply:
+              - type: narration
+                text: >-
+                  调查报告第 2 页写“机舱线路老化短路”，但现场照片显示起火点在柴油桶旁；
+                  询问笔录末页打印批注“统一口径：电路起火、船东无责、家属已安抚”。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 他们只问电路用了几年，没有问油桶，也没有问救生筏为什么锁着。
+            wrongText: 林秀琴说丈夫没提过油桶；报告照片起火点在柴油桶旁，批注却预先写了“电路起火、船东无责”。
+            penalty: 1
+          - statement: t8_lin2_s3
+            evidence: e53_dongwan_fire_report
+            reply:
+              - type: narration
+                text: >-
+                  安泰确认单签订于 2023-05-09，事故发生于 2023-05-17；
+                  确认单第四条“统一口径：电路起火”与调查报告结论逐字一致。
+              - type: dialogue
+                speaker: lin_defu
+                emotion: sweat
+                text: 安泰的人说，只要调查结论写成电路老化，保险就会赔，家属也会签补助协议。
+            wrongText: 林德福说 80 万是事后善后费；确认单在事故前一周签好，口径和报告逐字一致。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传钱有良、方岚。核对 305 万服务费与 91.5 万顾问费的实际流向。
+      - type: testimony
+        id: t8_qian2
+        title: 钱有良、方岚的证言 · 服务费都是市场结算
+        speaker: qian_youliang
+        health: 5
+        consult: 305 万是四单服务费，三成 91.5 万通过东湾咨询走账；方岚在安泰报销单上签过批。
+        witnesses:
+          - { id: qian_youliang, name: 钱有良 }
+          - { id: fang_lan, name: 方岚 }
+        intro:
+          - type: narration
+            text: 钱有良把台账翻到最后一页，方岚被带到同席。她手里还捏着安泰旧财务的蓝色印章。
+        statements:
+          - id: t8_qian2_s1
+            witness: fang_lan
+            speaker: fang_lan
+            text: 安泰的服务费都是按合同支付，财务只看到发票，不知道什么四步台账。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2022 临港 45 万、2023 东湾 80 万、2024 泵站 60 万、2026 暗管 120 万，合计 305 万。为什么每笔金额都能和死亡人数或封管对应？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那、那是业务报价，财务不参与定价。
+          - id: t8_qian2_s2
+            witness: qian_youliang
+            speaker: qian_youliang
+            text: 305 万是四单服务费总额，但公司实际只拿到一部分，剩下的是成本。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 台账上“陆董三成”合计多少？这三成通过什么账户走？
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sad
+                text: 91.5 万……全部走东湾咨询的顾问费，每单到账后三天内转出。
+          - id: t8_qian2_s3
+            witness: fang_lan
+            speaker: fang_lan
+            text: 我不知道陆鸿年抽成，安泰是独立供应商。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2023 年东湾咨询的顾问费付款单，为什么由你在安泰报销单上签批？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 那是……那是贺总说，顾问费是名单的维护费。
+        rules:
+          - statement: t8_qian2_s1
+            evidence: e55_qian_template_ledger
+            reply:
+              - type: narration
+                text: >-
+                  台账四单服务费：2022 临港 45 万、2023 东湾 80 万、2024 泵站 60 万、2026 暗管 120 万，
+                  合计 305 万元；每单金额、服务编号与四起事故一一对应。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 305 万……我以为每笔都是独立项目，没想到它们会写在同一张表上。
+            wrongText: 方岚说服务费都是独立市场合同；台账把四起事故的 305 万服务费列在同一张模板服务表上。
+            penalty: 1
+          - statement: t8_qian2_s2
+            evidence: e58_lu_trust_agreement
+            turnabout: B-R44
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！四单服务费合计 305 万，三成正好 91.5 万；顾问协议约定每单服务费 30% 支付给东湾咨询，收款账户与陆鸿年的东湾渔业分红账户一致！
+              - type: narration
+                text: >-
+                  投影展开银行流水：2022-12-20、2023-06-02、2024-07-25、2026-09-25 四笔顾问费，
+                  金额分别为 13.5 万、24 万、18 万、36 万，合计 91.5 万，收款方东湾咨询。
+              - type: dialogue
+                speaker: qian_youliang
+                emotion: sad
+                text: 每单三天内必须转出三成，晚一天陆董的人就会打电话来问。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 91.5 万……不是市场成本，是每一起事故的固定分成。
+            wrongText: 钱有良说 305 万只是成本；银行流水显示四笔三成顾问费合计 91.5 万，逐单对应。
+            penalty: 1
+          - statement: t8_qian2_s3
+            evidence: e44_antai_invoice_chain
+            reply:
+              - type: narration
+                text: >-
+                  安泰旧报销单：2023 东湾咨询顾问费 24 万元，审批人方岚；
+                  同一批发票中，安泰向鹭港化工开具“应急演练服务费”80 万元，两笔金额相互冲抵。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sad
+                text: 我签过那张付款单。贺明川说，东湾咨询是陆董指定，不付钱名单就会换人。
+            wrongText: 方岚说不知道陆鸿年抽成；她在 2023 年东湾咨询 24 万顾问费报销单上签了批。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传贺明川、陆鸿年。安泰的 v2.0 手册、定价与分成，究竟是谁定的。
+      - type: testimony
+        id: t8_he2
+        title: 贺明川、陆鸿年的证言 · v2.0 是安泰自己的产品
+        speaker: he_mingchuan
+        health: 5
+        consult: 培训录音里贺明川说“陆董那边按老规矩三成”，股权档案又显示陆鸿年实际控制安泰。
+        witnesses:
+          - { id: he_mingchuan, name: 贺明川 }
+          - { id: lu, name: 陆鸿年 }
+        intro:
+          - type: narration
+            text: 贺明川和陆鸿年同席。贺明川坐下后先看陆鸿年，陆鸿年却没有回头。书记员把 v2.0 手册放在两人中间。
+        statements:
+          - id: t8_he2_s1
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 安泰是我创办的，v2.0 手册也是我编的，和陆董没有关系。
+            reactions:
+              - speaker: lu
+                emotion: normal
+                text: 贺总经营企业很有能力，我只是买过他的服务。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 培训录音最后你说“陆董那边按老规矩，三成走东湾咨询”，为什么？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sweat
+                text: 那是……那是口误。
+          - id: t8_he2_s2
+            witness: lu
+            speaker: lu
+            text: 贺明川自己要把模板做成生意，我只是买过他公司的服务。
+            reactions:
+              - speaker: he_mingchuan
+                emotion: shock
+                text: 陆董，定价和分成明明是你……
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 安泰 60% 股权由林德福代持，实际控制人是你；顾问协议每单抽三成，这叫买服务？
+              - type: dialogue
+                speaker: lu
+                emotion: angry
+                text: 那是投资安排，不代表我指挥安泰每一起善后。
+          - id: t8_he2_s3
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 我……我承认，v2.0 的定价和“不得取样”条款都是陆董定的。他说名单他搞定，我们只管跑单。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 名单是谁搞定的？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sad
+                text: 周办。周秉坤的办公室。陆董说，周办名单保底，我们只负责把事故写成模板。
+        rules:
+          - statement: t8_he2_s1
+            evidence: e56_antai_training_audio
+            turnabout: B-R45
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！培训录音里你亲口说“陆董那边按老规矩三成走东湾咨询”；安泰股权 60% 由林德福代持，实际控制人是陆鸿年。这不是口误，是分账规则！
+              - type: narration
+                text: >-
+                  录音、股权档案与顾问协议逐项对上：
+                  陆鸿年通过林德福代持安泰 60%，安泰每单支付东湾咨询三成；
+                  周办推荐名单为安泰打开镇街与国企的门，安泰负责把事故写成“个人违规”或“意外”。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sad
+                text: v2.0 不是我想出来的。陆董说，周秉坤的模板已经能免责，我们只要把它做成按单收费的产品。
+              - type: dialogue
+                speaker: lu
+                emotion: shock
+                text: 贺明川！你乱说什么！安泰是独立法人！
+              - type: dialogue
+                speaker: linche
+                text: 独立法人只是账面上的壳。名单给入口，股权给控制，模板给方法，三成给回报。
+            wrongText: 贺明川说 v2.0 与陆鸿年无关；录音、代持协议和股权档案证明陆鸿年控制安泰并每单抽三成。
+            penalty: 1
+          - statement: t8_he2_s2
+            evidence: e58_lu_trust_agreement
+            reply:
+              - type: narration
+                text: >-
+                  股权档案载明：林德福代陆鸿年持有安泰 60% 股权，实际出资 600 万元来自东湾渔业；
+                  2022—2026 年安泰分红 182 万元，全部转入陆鸿年指定账户。
+              - type: dialogue
+                speaker: lu
+                emotion: sweat
+                text: 我……我只是股东，股东拿分红不犯法。
+              - type: dialogue
+                speaker: linche
+                text: 股东分红不犯法；但你的分红来自四起被改写成“个人违规”或“电路起火”的事故，来自 305 万模板服务费，来自 91.5 万三成抽成。
+            wrongText: 陆鸿年说只买过安泰服务；股权档案证明他实际控制安泰 60%，分红来自模板服务费。
+            penalty: 1
+          - statement: t8_he2_s3
+            evidence: e57_zhou_recommended_list
+            reply:
+              - type: narration
+                text: >-
+                  推荐名单附注“优先选用安泰”，审核栏 Z-01；
+                  陆鸿年与周秉坤在 2019 年名单修改前的通话记录被调出，两人约定“安泰懂事，名单先上，分成按老规矩”。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sad
+                text: 陆董说名单保底，我们只负责跑单。每单收上来，三成给陆董，一成返还周办指定的咨询公司。
+              - type: dialogue
+                speaker: linche
+                text: 所以周秉坤不是不知道。他拿的不是推荐名单上的一行字，而是每一单里的一成。
+            wrongText: 贺明川说名单是周办搞定；通话记录与台账显示陆鸿年、周秉坤约定名单保底、按单分成。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传罗启明、方岚。名单的经办签名与安泰 2022、2023 两单的异常结算，还需要说明。
+      - type: testimony
+        id: t8_luo2
+        title: 罗启明、方岚的证言 · 名单只是备案，安泰公平竞争
+        speaker: luo_qiming
+        health: 5
+        consult: 2022 临港、2023 东湾两单经办人都是罗启明，均未招标，价款由方岚签批。
+        witnesses:
+          - { id: luo_qiming, name: 罗启明 }
+          - { id: fang_lan, name: 方岚 }
+        intro:
+          - type: narration
+            text: 罗启明再次走上证人席，手里拿着应急办的蓝色文件夹。方岚坐在他右侧，双手交握。
+        statements:
+          - id: t8_luo2_s1
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 名单是集体决定，我只是在经办栏签了名字，不知道安泰和陆鸿年的关系。
+            reactions:
+              - speaker: fang_lan
+                emotion: normal
+                text: 罗副主任只是按名单办事，安泰的服务费都是正常结算。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2022 临港事故后你为什么给安泰批了 45 万服务费，而推荐名单上又写“优先选用”？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 那是……镇街报上来的，我们只是备案。
+          - id: t8_luo2_s2
+            witness: fang_lan
+            speaker: fang_lan
+            text: 罗副主任只是按名单办事，安泰的服务费都是正常结算。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2022 临港 45 万和 2023 东湾 80 万，发票抬头都是“应急善后服务”，为什么没有招标？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 名单上写着优先选用，我们就直接签了……这不能算违规吧？
+          - id: t8_luo2_s3
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 我……我承认，名单上安泰那一行是周秉坤让我加的，2022、2023 两单也是他让我优先批给安泰。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 周秉坤给了你什么好处？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sad
+                text: 他说……安泰懂事，以后我的位置他会考虑。2022 年那单，我收了安泰 5 万“咨询费”。
+        rules:
+          - statement: t8_luo2_s1
+            evidence: e57_zhou_recommended_list
+            turnabout: B-R46
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！推荐名单三起项目经办人都是你，全部未经招标；2022 年临港事故后你批给安泰 45 万，2023 年东湾又批 80 万，这不是备案，是执行“优先选用”！
+              - type: narration
+                text: >-
+                  名单经办页与三份采购审批单并列：2022 临港、2023 东湾、2024 泵站，
+                  经办人均为罗启明，采购方式均为“名单直接委托”，服务费合计 185 万元。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: shock
+                text: 我……我以为只要名单上有安泰，直接委托就不算违规。
+              - type: dialogue
+                speaker: linche
+                text: 名单不是法律。你把“优先选用”当成了跳过招标的许可，也把每一起事故交给了会改结论的人。
+            wrongText: 罗启明说名单只是集体决定；三起项目经办人都是他，全部按名单直接委托，未招标。
+            penalty: 1
+          - statement: t8_luo2_s2
+            evidence: e44_antai_invoice_chain
+            reply:
+              - type: narration
+                text: >-
+                  安泰发票链：2022 临港 45 万、2023 东湾 80 万、2024 泵站 60 万、2026 暗管 120 万，
+                  付款科目分别为“应急善后服务”“火灾善后服务”“泵站善后服务”“应急封管服务”。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 我看到发票时也问过，为什么每笔都写“应急善后”。贺总说，名单上的公司只能这么开票。
+            wrongText: 方岚说安泰结算正常；四张发票全部以“应急善后/封管服务”开票，合计 305 万。
+            penalty: 1
+          - statement: t8_luo2_s3
+            evidence: e57_zhou_recommended_list
+            reply:
+              - type: narration
+                text: >-
+                  罗启明手机恢复记录：2022-11-05 收到安泰 5 万元“咨询费”；
+                  2023-05-20 收到 8 万元；备注均为“名单服务费”。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sad
+                text: 周秉坤说安泰懂事，我以为是说它会按名单办事。后来才知道，懂事的是分钱。
+            wrongText: 罗启明说没收好处；手机恢复记录显示他两次收安泰“名单服务费”共 13 万元。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传最后一位证人组：唐丽、林秀琴、孙梅。四起事故的家属与幸存者要说明，模板到底改写了谁的名字。
+      - type: testimony
+        id: t8_victims
+        title: 唐丽、林秀琴、孙梅的证言 · 被改写的名字
+        speaker: tang_li
+        health: 5
+        consult: 四起事故名单上，每起都被写成“个人违规”“意外”或“电路起火”；他们不是数字。
+        witnesses:
+          - { id: tang_li, name: 唐丽 }
+          - { id: lin_xiuqin, name: 林秀琴 }
+          - { id: sun_mei, name: 孙梅 }
+        intro:
+          - type: narration
+            text: 唐丽、林秀琴、孙梅并排走上证人席。唐丽把孟川的工牌放在台面上，林秀琴把周海的海员证放在旁边，孙梅把护栏螺栓孔的照片压在两张证件下。
+        statements:
+          - id: t8_victims_s1
+            witness: tang_li
+            speaker: tang_li
+            text: 孟川的事已经判了。我今天来只是想知道，安泰收的 60 万是不是也算模板服务费。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2024 年泵站服务费 60 万，是谁签收的？
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 邵敏说，是贺总让她走 v2.0。先封井、别取样，再拿补助协议换我们签字。
+          - id: t8_victims_s2
+            witness: sun_mei
+            speaker: sun_mei
+            text: 孙强不是违规攀爬，他是去捡掉下去的安全绳。那天如果护栏还在，他不会掉下去。
+            reactions:
+              - speaker: lin_xiuqin
+                emotion: sad
+                text: 我丈夫周海也是去检查电路，不是去送死。
+              - speaker: tang_li
+                emotion: sad
+                text: 我丈夫孟川也是被人叫去替班的。他们都不是自己违规。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 为什么三个人的结论都写成“个人违规”或“电路起火”？
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 因为只要写成个人违规，公司就没有责任；只要写成电路起火，保险就会赔。
+          - id: t8_victims_s3
+            witness: lin_xiuqin
+            speaker: lin_xiuqin
+            text: 我们不要更多补助，只要判决书写清楚：他们不是自己违规死的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 模板的第四步是“统一口径注意影响”。今天，法庭要把这句话反过来写。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: normal
+                text: 把他们的名字写回去。不是补助名单，是判决书。
+        rules:
+          - statement: t8_victims_s1
+            evidence: e55_qian_template_ledger
+            reply:
+              - type: narration
+                text: >-
+                  台账第四单：2024 北堤泵站，服务费 60 万元，结论“违规下井”；
+                  同日安泰向鹭港化工开具等额“应急演练服务费”发票，与 60 万补助冲平。
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 那 60 万不是补助，是让我们不要再取样的钱。安泰的服务费也是 60 万，刚好冲掉。
+            wrongText: 唐丽说 60 万是普通补助；台账与发票显示同额服务费与补助在当天冲平。
+            penalty: 1
+          - statement: t8_victims_s2
+            evidence: e59_template_victims_roster
+            turnabout: B-R47
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！四起事故、四条被改写的结论：孙强不是违规攀爬，周海和陈阿水不是电路老化，孟川不是违规下井。他们被写进同一张模板服务订单，不是意外，是这条共犯链的产品！
+              - type: narration
+                text: >-
+                  投影展开《模板服务事故名单》：2022 临港孙强、2023 东湾周海与陈阿水、2024 泵站孟川；
+                  每起事故右侧都对应同一套四步结论：先定性、先封后报、专项代缴、统一口径。
+                  旁听席上，唐丽把孟川工牌举到胸前，林秀琴把周海海员证贴在心口，孙梅把护栏螺栓孔照片举过头顶。
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 孟川不是“违规下井”。他是因为井里有硫化氢，才没能上来。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 周海和陈阿水不是“电路老化”。他们是被人锁在舱里，等着保险赔款。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 孙强不是“自己翻护栏”。他是去捡安全绳，护栏早就被拆走了。
+              - type: dialogue
+                speaker: linche
+                text: 模板可以把事故写成个人违规，可以把死者写成支出，可以把责任写成流程。但判决书不能替他们改口。
+            wrongText: 孙梅说孙强是去捡安全绳，三人并非违规；四起事故名单证明同一四步模板改写了每一条死因。
+            penalty: 1
+          - statement: t8_victims_s3
+            evidence: e59_template_victims_roster
+            reply:
+              - type: narration
+                text: >-
+                  四起事故共造成 4 人死亡、1 人受伤：孙强、周海、陈阿水、孟川；
+                  安泰服务费合计 305 万元，陆鸿年抽成 91.5 万元，周秉坤名单保底。
+              - type: dialogue
+                speaker: guqing
+                emotion: sad
+                text: 本庭记录：模板服务的每一单，都对应一条被改写的死因和一个被写进支出表的名字。
+            wrongText: 林秀琴说只要补助；事故名单显示四起事故的每一条死因都被同一模板改写。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 证据调查结束。现在进入法庭辩论。
+      - type: mechanism
+        id: m_c8_final
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团仍有人相信“推荐名单只是推荐，陆鸿年只是股东，安泰只是独立公司”。指出四组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 四组矛盾：四单台账与 305 万服务费、临港监控与护栏、东湾保险与确认单、陆鸿年代持与三成分成。
+        rounds:
+          - prompt: 第一组：305 万服务费只是四单正常善后吗？
+            votes: 2
+            correct: [d1]
+            targets:
+              - { id: d1, name: 四单台账与发票一一对应：305 万服务费，四步结论，三成抽成 }
+              - { id: d2, name: 四单只是互不相关的市场咨询 }
+              - { id: d3, name: 台账是钱有良伪造，事故报告没有任何异常 }
+            success:
+              - type: narration
+                text: 翻转 2 票：305 万不是市场价，是四起事故的模板服务费。
+          - prompt: 第二组：临港仓储的监控为什么恰好缺失 15 分钟？
+            votes: 2
+            correct: [d4]
+            targets:
+              - { id: d4, name: 18:55 赵国栋账号 ZG-ADMIN 手动停录，护栏固定孔空置 }
+              - { id: d5, name: 设备自然老化，监控自动重启 }
+              - { id: d6, name: 孙强自己拆掉护栏并关闭监控 }
+            success:
+              - type: narration
+                text: 翻转 2 票：监控缺口和护栏缺失证明“违规攀爬”是事后写出来的。
+          - prompt: 第三组：东湾渔船的火灾真的只是电路老化吗？
+            votes: 2
+            correct: [d7]
+            targets:
+              - { id: d7, name: 事故前一周新增电路火灾附加险，安泰确认单在事故前已签 }
+              - { id: d8, name: 保险是事后补办，安泰只是事后清洗 }
+              - { id: d9, name: 周海和陈阿水死于线路老化，与船东无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：保险和确认单都在火灾前签好，所谓“电路起火”是提前安排的口径。
+          - prompt: 第四组：安泰是谁的公司，陆鸿年只是普通股东吗？
+            votes: 2
+            correct: [d10, d11]
+            targets:
+              - { id: d10, name: 林德福代陆鸿年持有安泰 60% 股权，实际出资与分红均归陆鸿年 }
+              - { id: d11, name: 每单支付东湾咨询三成顾问费，四单合计 91.5 万 }
+              - { id: d12, name: 陆鸿年只是买过安泰服务，从未参与经营 }
+            success:
+              - type: narration
+                text: 翻转 2 票：陆鸿年不是普通股东，是安泰的实际控制人和三成分成的受益人。
+          - prompt: 第五组：周秉坤的推荐名单与安泰的生意无关吗？
+            votes: 2
+            correct: [d13]
+            targets:
+              - { id: d13, name: 审核栏 Z-01 与“优先选用”附注，三起事故均按名单直接委托 }
+              - { id: d14, name: 名单是集体审定，周秉坤不知情 }
+              - { id: d15, name: 安泰从未进入过政府推荐名单 }
+            success:
+              - type: narration
+                text: 翻转 2 票：推荐名单为安泰打开了镇街与国企的门，周秉坤的账号就是入口。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。旁听席上，孙梅、林秀琴、唐丽把三张照片并排举到胸前；
+              顾清让书记员把“模板共犯链”六个字写进庭审笔录。
+      - type: verdict
+        result: guilty
+        title: 陆鸿年、周秉坤及模板共犯链罪名成立，四起事故恢复原始结论
+        text: >-
+          本庭宣判：被告人陆鸿年犯重大责任事故罪、帮助毁灭证据罪、行贿罪，数罪并罚，决定执行无期徒刑，剥夺政治权利终身，并处罚金；
+          被告人周秉坤犯滥用职权罪、受贿罪，与前罪有期徒刑十五年数罪并罚，决定执行有期徒刑二十年，剥夺政治权利五年，并处罚金；
+          被告人赵国栋犯重大责任事故罪、帮助毁灭证据罪，判处有期徒刑七年；
+          被告人林德福犯保险诈骗罪、帮助毁灭证据罪，判处有期徒刑十年，并处罚金。
+          2022 年临港仓储事故恢复结论：孙强系护栏缺失导致坠落，非违规攀爬；
+          2023 年东湾渔船事故恢复结论：周海、陈阿水系油桶起火后舱门被锁死亡，非电路老化。
+          判决书写明：以应急服务商推荐名单为入口，以代持股权控制安泰，以四步模板改写事故结论并收取 305 万元服务费、91.5 万元分成，构成共同犯罪。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 闭庭。推荐名单不是免责名单，模板不是法律。退庭。
+      - type: dialogue
+        speaker: linche
+        emotion: normal
+        text: 从周秉坤的模板，到陆鸿年的名单，再到安泰的 305 万服务费，这条链上每一环都以为自己只是一份文件、一次签字、一笔咨询费。今天，法庭把它们连成了一条共犯链。
+      - type: dialogue
+        speaker: tang_li
+        emotion: sad
+        text: 孟川，孙强，周海，陈阿水……现在判决书里写的是他们的名字，不是“违规人员”四个字。
+      - type: dialogue
+        speaker: lin_xiuqin
+        emotion: normal
+        text: 潮退了，船和井都露出来了。明天，我们也去北堤看看。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 16
+    day: 20
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -4973,5 +6923,7 @@ scenes:
         text: >-
           再审宣判：苏望山无罪，望潮村九名死者的名字写回判决书正文。
           北堤泵站事故恢复原始结论：孟川系硫化氢中毒死亡，安泰“模板服务”被写入判决。
+          推荐名单与 305 万模板服务费构成四起事故共犯链，陆鸿年、周秉坤及安泰责任人被追责。
+          临港仓储与东湾渔船事故恢复原始结论：孙强、周海、陈阿水并非“违规”或“电路老化”死亡。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至七章 完。
+          剧情线 B《潮退之后》第一至八章 完。

@@ -11592,6 +11592,20 @@ scenes:
                 evidence: c9_master_footage2
               - type: add_evidence
                 evidence: c9_witness_fee2
+              - type: dialogue
+                speaker: chenmo
+                text: 工作站旁还压着主审的卷宗：审理记录上批注“图鉴内容未经鉴定，不得作为证据”，开庭前的判决书草稿也被批注“不予认可”。
+              - type: dialogue
+                speaker: maigan
+                text: 还有我提交的《庭审记忆重建记录》和证据编号对照表，正好还原被图鉴改写的编号。
+              - type: add_evidence
+                evidence: c9_review_record
+              - type: add_evidence
+                evidence: c9_judge_note
+              - type: add_evidence
+                evidence: c9_final_verdict_draft
+              - type: add_evidence
+                evidence: c9_memory_record
       - type: mechanism
         id: m_c9_rebuild
         kind: reconstruction

@@ -1,7 +1,7 @@
 /* gavel-echo · 剧情线场景背景生成器
  * 读取 story.yaml 的 backgrounds[]，为每条线生成 1280×720 背景。
  * 复用 W-05 的 6 张高精度场景，并为三线新增场景提供程序化分镜。
- * 所有场景经 refineBackground 叠加 5 级景深（大气/天光/远景/中景/近景/前景），调查段追加深层证物聚焦。
+ * 所有场景经 refineBackground 叠加 5 级景深（大气/天光/远景/中景/近景/前景），调查段追加 Round 6 深层证物聚焦。
  */
 import { svgOpen, linear, radial, rng, round, shade, esc } from "./palette.mjs";
 import { refineBackground } from "./refine.mjs";

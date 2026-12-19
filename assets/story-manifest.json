@@ -1,6 +1,6 @@
 {
   "generator": "tools/gen-story-assets.mjs",
-  "version": 5,
+  "version": 6,
   "criteria": {
     "evidencePerLineMin": 25,
     "charactersPerLineMin": 12,
@@ -46,7 +46,7 @@
       "depth-fore"
     ],
     "investigationFocus": true,
-    "investigationFocusDepth": 5,
+    "investigationFocusDepth": 6,
     "investigationBackgrounds": "every investigation scene must map to a declared background"
   },
   "lines": [

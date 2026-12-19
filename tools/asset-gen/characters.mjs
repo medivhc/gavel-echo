@@ -1,4 +1,4 @@
-/* gavel-echo · Q版立绘生成器
+/* gavel-echo · Q版立绘生成器（W-06 Round 6）
  * 跨线角色 × 12 种演出表情（Round 5 新增 doubt 质疑 / determined 坚定）。
  * 全部由路径/渐变绘制，无位图、无外部字体依赖。
  */

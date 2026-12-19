@@ -1,14 +1,14 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 六章 · 30 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转）
+# 七章 · 35 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转 + 第七章 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六、七章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
-# 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章新增，C-R26 ~ C-R30 为第六章新增；
-# 第 5/10/15/20/25/30 条 level=chapter。
+# 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
+# C-R31 ~ C-R35 为第七章新增；第 5/10/15/20/25/30/35 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20、第五章 C-R25 与第六章 C-R30 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20、第五章 C-R25、第六章 C-R30 与第七章 C-R35 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -18,15 +18,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 3
+  version: 4
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 30 反转大纲，六章结构：会说话的死者 / 月亮失窃案 /
-    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭（第五、六章含完整调查与两日庭审台本）。
+    本文件为 35 反转大纲，七章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸
+    （第五至七章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -161,6 +162,24 @@ characters:
     side: center
     art: { kind: portrait, palette: gold, seed: 2128, hair: bald, outfit: "#3b3b2a", accent: "#f2d98a", accessory: glasses }
     aliases: [金总, 评分教父]
+  - id: laozhong
+    name: 老钟
+    color: "#9a7b4f"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 2229, hair: short, outfit: "#4a4f45", accent: "#d6c27a", accessory: cap }
+    aliases: [钟楼守钟人, 老钟头, 最后一位人工报时员]
+  - id: xiaoling
+    name: 小铃
+    color: "#4f8ea8"
+    side: right
+    art: { kind: portrait, palette: cyan, seed: 2330, hair: bun, outfit: "#3f5a6e", accent: "#bfe9f5", accessory: ribbon }
+    aliases: [钟楼学徒, 小铃铛, 老钟的孙女]
+  - id: anjing
+    name: 安静
+    color: "#586b7d"
+    side: right
+    art: { kind: portrait, palette: steel, seed: 2431, hair: short, outfit: "#2c3e50", accent: "#a8d8ea", accessory: glasses }
+    aliases: [静音科技CEO, 声学顾问, 静音先生]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -220,6 +239,15 @@ backgrounds:
   - id: bg_c6_platform
     name: “五星法庭”评分平台·机房
     art: { kind: server_room, palette: violet, seed: 219 }
+  - id: bg_c7_clocktower
+    name: 回声法院·钟楼
+    art: { kind: tower, palette: amber, seed: 220 }
+  - id: bg_c7_sound_lab
+    name: 静音科技·声景实验室
+    art: { kind: server_room, palette: cyan, seed: 221 }
+  - id: bg_c7_hearing_hall
+    name: 回声市·预算算法听证厅
+    art: { kind: courtroom, palette: steel, seed: 222 }
 
 evidence:
   - id: receipt_book
@@ -915,6 +943,188 @@ evidence:
       所谓“年度最诚实”，原来是五星法庭每年批发给甄号的奖品。
     art: { kind: photo, palette: gold, seed: 379 }
     tags: [evidence, motive]
+  - id: c7_autopsy
+    name: 老钟尸检报告
+    desc: 死亡时间 23:40 左右；后脑遭钝器击打后坠落，并非单纯失足。
+    detail: >-
+      死者老钟，六十四岁，钟楼守钟人。后脑有方形钝器伤，颅内出血；
+      身体多处坠落伤为死后或濒死期形成。胃内容与尸僵推断死亡时间在 23:40 前后，
+      而不是众人听见钟声的 00:00。报告特别注明：死者右耳塞着一小团钟楼专用隔音棉。
+    art: { kind: document, palette: gray, seed: 380 }
+    tags: [document, weapon]
+  - id: c7_pocket_watch
+    name: 摔停的怀表
+    desc: 老钟怀表停在 23:40，表蒙碎裂，指针被血粘住。
+    detail: >-
+      一块刻着“回声法院·守钟四十年”的旧怀表，是老钟每天对时的宝贝。
+      表蒙在坠落时摔裂，指针停在 23:40:07，机芯内还卡着一小片配重铁锈屑。
+      表盖内侧贴着一张泛黄纸条：“钟可以慢，人不能骗。”
+    art: { kind: document, palette: amber, seed: 381 }
+    tags: [evidence]
+  - id: c7_clapper_dust
+    name: 钟锤上的积灰
+    desc: 钟锤表面落着厚灰，午夜前后根本没有摆动过。
+    detail: >-
+      钟楼大钟的钟锤上覆盖着一层均匀的灰，灰面完整无擦痕；
+      钟锤两侧的蛛网也完好无损。若零点真的敲了十三下，钟锤不可能留下这样完整的积灰。
+      钟口内侧却检测到新鲜的高频扬声器震动痕迹。
+    art: { kind: photo, palette: gray, seed: 382 }
+    tags: [evidence, testimony]
+  - id: c7_broadcast_log
+    name: 零点报时广播日志
+    desc: 00:00:00 总控系统播放了旧钟声采样 COURT_BELL_13.wav，不是现场敲钟。
+    detail: >-
+      日志显示：“00:00:00 播放零点报时音频 COURT_BELL_13.wav；来源：静音科技声景库；
+      播放时长 10.4 秒；控制端：SQ-CEO-01（安静）。”
+      该音频是去年开放日录下的旧钟声，文件属性标注“可循环、可远程触发”。
+    art: { kind: document, palette: cyan, seed: 383 }
+    tags: [document, testimony]
+  - id: c7_master_tape
+    name: 零点八秒母带
+    desc: 老钟珍藏的原始钟声母带：第十三下之后有 0.8 秒环境声，能证明旧钟还在。
+    detail: >-
+      一卷贴着手写标签的磁带：“开放日·第十三下·原始母带，勿剪”。
+      录音里第十三下钟声之后，留着整整 0.8 秒的钟楼环境声：风声、铁梯轻响、老钟的呼吸。
+      母带背面写着：“算法说这 0.8 秒是误差，可这 0.8 秒里，坐着活人。”
+    art: { kind: tape, palette: amber, seed: 384 }
+    tags: [document, motive, cognition]
+  - id: c7_counterweight
+    name: 带血的配重铁
+    desc: 配重铁边缘有老钟的血迹与皮屑，底部卡扣被改成电磁释放。
+    detail: >-
+      机房西侧一块三十公斤的铸铁配重，边角检测出老钟的血迹和皮屑；
+      原本手动固定的卡扣被加装了电磁释放器，接收“静音模式”指令后自动脱钩。
+      配重铁表面还留有安静的双层手套纤维，以及一枚被擦掉一半的指纹。
+    art: { kind: register, palette: crimson, seed: 385 }
+    tags: [evidence, weapon]
+  - id: c7_cable_cut
+    name: 被改装的承重钢索
+    desc: 钢索断口平整，是电动切割后的旧伤，不是自然磨损。
+    detail: >-
+      连接配重铁的钢索断口呈整齐的镜面，与“自然锈蚀断裂”明显不符；
+      断口附近缠着静音科技专用的黑色绝缘胶带，胶带内侧有“SQ-2026”批次编号。
+      钢索张力记录显示：23:40:00 电磁卡扣释放，张力瞬间归零。
+    art: { kind: photo, palette: steel, seed: 386 }
+    tags: [evidence]
+  - id: c7_safety_rail
+    name: 被拆掉的防护栏
+    desc: 配重区防护栏少了两颗螺丝，螺丝规格为静音科技专用件。
+    detail: >-
+      配重铁旁的铁质防护栏只剩一颗螺丝，另外两颗不翼而飞；
+      地面散落的螺丝头刻着“SQ-M6”，与静音科技工具箱里的规格完全一致。
+      护栏缺口正对老钟平时检查钟锤的站位，像是提前量好了尺寸。
+    art: { kind: photo, palette: gray, seed: 387 }
+    tags: [evidence]
+  - id: c7_old_padlock
+    name: 钟楼正门旧挂锁
+    desc: 锁芯完好，只有小铃的钥匙能开；但锁梁上有一层新油。
+    detail: >-
+      钟楼正门的铸铁挂锁，钥匙只有两把：一把在老钟去世后挂在小铃颈上，
+      另一把锁在法院证物柜，从未被动用。锁芯没有撬痕，锁梁却有近期滴过润滑油的新渍，
+      说明有人希望所有人只盯着这把锁和它的唯一钥匙。
+    art: { kind: register, palette: amber, seed: 388 }
+    tags: [evidence]
+  - id: c7_smart_lock
+    name: 静音科技检修门智能锁
+    desc: 钟楼地下检修门装了新型静音锁，权限只绑定安静的工牌与手机。
+    detail: >-
+      钟楼背面通往地下管廊的检修门，原锁早被换成静音科技 Q-0 智能锁；
+      铭牌写着“静音城市试点工程·免打扰门禁”，内部门禁列表只有一名管理员：安静（SQ-CEO-01）。
+      锁体可远程开合，并能向法院旧系统回传“已上锁”的假状态。
+    art: { kind: register, palette: cyan, seed: 389 }
+    tags: [evidence, identity]
+  - id: c7_lock_log
+    name: 检修门门禁日志
+    desc: 23:28 安静开锁进入，23:44 离开；00:00 前后无人从正门进出。
+    detail: >-
+      Q-0 智能锁日志：23:28:12 管理员安静手机蓝牙开锁；
+      23:44:05 管理员安静手机蓝牙关锁；23:40:00 收到“静音模式”指令。
+      同一时段，正门旧挂锁没有任何开启记录。日志云端备份无法被本地删除。
+    art: { kind: document, palette: cyan, seed: 390 }
+    tags: [document, testimony]
+  - id: c7_will
+    name: 老钟的遗嘱
+    desc: 钟楼使用权留给“全体回声市民”，小铃只继承一只旧怀表。
+    detail: >-
+      遗嘱写在法院便笺上，日期是半个月前，见证人是白鹭与陈默。
+      内容：“我死后，钟楼不卖、不拆、不静音；守钟人位置由小铃接任，但钟楼使用权归全体回声市民。
+      小铃只继承我的旧怀表——她已经有了比钱更重的东西。”
+    art: { kind: document, palette: amber, seed: 391 }
+    tags: [document, motive]
+  - id: c7_call_log
+    name: 小铃的通话记录
+    desc: 小铃与老钟最后一次通话是 22:10，23:40 根本没有通话。
+    detail: >-
+      小铃手机通话详单：22:10 与“爷爷（老钟）”通话 3 分 12 秒，内容为“零点记得戴耳塞”；
+      23:40 前后没有任何来电或去电。运营商原始记录与手机本地记录一致。
+      安静声称听见两人 23:40 在电话里争吵，属于编造。
+    art: { kind: document, palette: cyan, seed: 392 }
+    tags: [document, testimony]
+  - id: c7_maintenance_contract
+    name: 钟楼静音改造合同
+    desc: 承包方静音科技，项目负责人兼签字人：安静。
+    detail: >-
+      回声市预算算法办公室与静音科技签订《钟楼静音改造试点合同》，
+      内容包括更换检修门智能锁、加装配重电磁释放器、接入零点报时广播。
+      乙方项目负责人签字：安静；合同附件里的权限表写明“SQ-CEO-01 为唯一最高权限”。
+    art: { kind: document, palette: cyan, seed: 393 }
+    tags: [document, identity, motive]
+  - id: c7_quiet_contract
+    name: 静音对赌协议
+    desc: 若全市做到“零噪音、零误差”，静音科技可获钟楼地皮与三年声景数据。
+    detail: >-
+      甲方：静音科技；乙方：回声市预算算法办公室。
+      第 4 条：静音城市验收标准为“零点报时零误差、全年零噪音投诉”；
+      达标后甲方获得钟楼地块五十年使用权及全市声景数据独家运营权。
+      第 5 条：如出现无法消除的“历史误差源”，乙方应协助甲方以合规方式处置。
+    art: { kind: document, palette: steel, seed: 394 }
+    tags: [document, motive]
+  - id: c7_silent_mode_log
+    name: 静音模式运行日志
+    desc: 23:40:00 远程启动“静音模式”，配重电磁卡扣同步释放。
+    detail: >-
+      静音科技中控日志：23:40:00，操作账号 SQ-CEO-01 启动“钟楼静音模式”；
+      同步执行三项动作：释放配重电磁卡扣、关闭钟楼内部照明、向法院旧系统回传“设备正常”。
+      操作前 6 分钟，检修门由同一账号蓝牙开锁；操作后 4 分钟同一账号关锁离开。
+    art: { kind: document, palette: cyan, seed: 395 }
+    tags: [document, testimony]
+  - id: c7_phone_location
+    name: 安静手机定位记录
+    desc: 23:28 至 23:44 手机位于钟楼，而非他声称的自家书房。
+    detail: >-
+      运营商基站记录与静音科技内部考勤定位一致：安静手机 23:27 进入钟楼基站范围，
+      23:44 离开；期间没有任何移动。而他声称“整晚在家加班听钟声”的住宅距离钟楼四公里。
+      手机健康数据还显示，23:40 他在钟楼内完成了一次“手动确认”操作。
+    art: { kind: document, palette: steel, seed: 396 }
+    tags: [document, testimony]
+  - id: c7_budget_memo
+    name: 预算算法内部备忘录
+    desc: 钟楼地皮只是添头；真正的风险是老钟手里的“0.8 秒误差母带”。
+    detail: >-
+      备忘录标题：《关于钟楼历史误差源的处置建议》。
+      内容：钟楼地块价值有限，但老钟保存的原始母带能证明“零点八秒静默”是真实历史记录，
+      一旦公开，将动摇全市“绝对准时”信用评分的根基，并触发静音对赌的巨额赔偿。
+      末尾批注：“建议在开放日前完成静音处置，费用可列入城市更新科目。”
+    art: { kind: document, palette: steel, seed: 397 }
+    tags: [document, motive, cognition]
+  - id: c7_error_report
+    name: 被删除的 0.8 秒误差报告
+    desc: 老钟三年前提交的观测报告，被预算算法批注“删除；误差即污点”。
+    detail: >-
+      报告题目：《零点报时第十三下后 0.8 秒环境声之观测》。
+      老钟写道：“这 0.8 秒不是设备延迟，是钟楼里还有人呼吸、铁梯还在响，是城市还活着的证据。”
+      页面盖着预算算法的红色电子批注：“删除；误差即污点，不得进入公开数据库。”
+    art: { kind: document, palette: cyan, seed: 398 }
+    tags: [document, cognition]
+  - id: c7_score_rule
+    name: 城市信用评分规则第 0 条
+    desc: “零点报时必须零误差；历史误差源应被静音或清除。”
+    detail: >-
+      《回声市城市信用评分规则》正文第一页，编号却是“第 0 条”，字体与其余条款明显不同：
+      “零点报时必须实现零误差；任何历史误差源应被静音、替换或清除。”
+      落款是预算算法办公室，右下角有一行极小的备注：“钟楼适用本条款，负责人：安静。”
+    art: { kind: document, palette: steel, seed: 399 }
+    tags: [document, motive, cognition]
 
 turnabouts:
   - id: C-R01
@@ -1607,6 +1817,129 @@ turnabouts:
     setupRefs:
       - scene:c6_investigation_notary
       - scene:c6_trial_day2
+  - id: C-R31
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B2, B3]
+    title: 零点十三响是录播：老钟 23:40 已死，00:00 的钟声来自广播
+    description: >-
+      玩家以为全城听见的零点十三下钟声证明老钟死于 00:00；其实钟锤积灰完整、
+      蛛网未破，钟锤根本没动过。00:00 播放的是静音科技声景库里的旧钟声采样
+      COURT_BELL_13.wav，由安静账号远程触发。尸检与停摆怀表都指向真正死亡时间 23:40。
+      伏笔：钟锤积灰、广播日志、尸检报告、摔停在 23:40 的怀表。
+      笑点：全城都听见了钟声，只有钟自己没听见。
+    scene: c7_trial_day1
+    hintRefs:
+      - evidence:c7_broadcast_log
+      - evidence:c7_clapper_dust
+      - evidence:c7_autopsy
+      - evidence:c7_pocket_watch
+      - statement:c7_t1_s1
+    setupRefs:
+      - scene:c7_investigation_tower
+      - evidence:c7_autopsy
+
+  - id: C-R32
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, A9, B3, B8]
+    title: 钟楼不是密室：正门挂锁是幌子，安静从检修门智能锁进出
+    description: >-
+      玩家以为正门挂锁只有小铃的钥匙能开，所以钟楼是“只有小铃能进出的密室”；
+      其实钟楼背面还有一扇静音科技改造的检修门智能锁，权限只绑定安静。
+      门禁日志与手机定位显示安静 23:28 进入、23:44 离开，正门挂锁从未开启；
+      旧挂锁只是安静希望所有人盯住的障眼法。
+      伏笔：正门旧挂锁的新油渍、检修门智能锁、门禁日志、安静手机定位。
+      笑点：一把锁演了整场密室，另一把锁默默记下了真凶。
+    scene: c7_trial_day1
+    hintRefs:
+      - evidence:c7_smart_lock
+      - evidence:c7_lock_log
+      - evidence:c7_old_padlock
+      - evidence:c7_phone_location
+      - statement:c7_t2_s1
+    setupRefs:
+      - scene:c7_investigation_tower
+      - evidence:c7_smart_lock
+
+  - id: C-R33
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A4, A5, B4, B6, B7]
+    title: 安静不是路过的声学顾问，是静音科技 CEO 兼钟楼改造承包商
+    description: >-
+      玩家以为安静只是“路过协助调查”的热心声学工程师、听见钟声的普通市民；
+      其实他是静音科技 CEO，也是钟楼静音改造合同的项目负责人与唯一最高权限人。
+      检修门、配重电磁卡扣、零点广播都接入他的账号 SQ-CEO-01；
+      他声称在家听见钟声，定位却显示他当时就在钟楼里。
+      伏笔：改造合同签字人、对赌协议甲方、手机定位、检修门权限表。
+      笑点：安静先生说自己是旁观者，可整座钟楼的开关都写着他的名字。
+    scene: c7_trial_day1
+    hintRefs:
+      - evidence:c7_maintenance_contract
+      - evidence:c7_quiet_contract
+      - evidence:c7_phone_location
+      - evidence:c7_lock_log
+      - statement:c7_t3_s1
+    setupRefs:
+      - scene:c7_investigation_quiet
+      - evidence:c7_maintenance_contract
+
+  - id: C-R34
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A7, A9, A10, B9, B13]
+    title: 老钟不是失足：配重铁被静音模式定时释放，先击倒后坠落
+    description: >-
+      玩家以为老钟是自己失足从钟楼楼梯摔下；其实配重铁边缘有老钟血迹与皮屑，
+      卡扣被加装电磁释放器，23:40:00 由“静音模式”远程释放；防护栏提前拆掉两颗螺丝，
+      钢索断口是电动切割旧伤。老钟先被三十公斤配重铁击中后脑，再坠落楼梯，
+      尸检与怀表都锁定 23:40，而安静声称 23:44 离开时老钟还活着。
+      伏笔：带血配重铁、改装钢索、被拆防护栏、静音模式日志、尸检报告。
+      笑点：凶器是钟楼自己的配重铁，安静只是把“报时”改成了“报丧”。
+    scene: c7_trial_day2
+    hintRefs:
+      - evidence:c7_counterweight
+      - evidence:c7_cable_cut
+      - evidence:c7_safety_rail
+      - evidence:c7_autopsy
+      - evidence:c7_silent_mode_log
+      - statement:c7_t4_s2
+    setupRefs:
+      - scene:c7_investigation_tower
+      - evidence:c7_counterweight
+
+  - id: C-R35
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A9, A10, B3, B10, B15]
+    title: 安静杀老钟不为地皮，是为夺走 0.8 秒误差母带，守住静音对赌与算法评分
+    description: >-
+      玩家以为安静杀人只为钟楼地皮或改造补贴；其实地皮只是添头，
+      真正致命的是老钟手里那卷“零点八秒母带”——第十三下钟声后的 0.8 秒环境声，
+      能证明“零误差”评分建立在删除真实城市声音的基础上，一旦公开将触发静音对赌巨额赔偿。
+      老钟遗嘱把钟楼留给全体市民，小铃没有继承动机；他准备在开放日零点公开母带，
+      安静因此用静音模式制造“意外”。最终反转：母带在全城直播中播放，
+      预算算法被迫承认第 0 条为非法条款，对赌协议与评分规则当庭作废。
+      伏笔：原始母带、静音对赌协议、预算算法备忘录、被删除的误差报告、第 0 条评分规则、遗嘱。
+      笑点：安静想让全城听见“零误差”，结果全城听见了他自己的犯罪动机。
+    scene: c7_trial_day2
+    hintRefs:
+      - evidence:c7_master_tape
+      - evidence:c7_quiet_contract
+      - evidence:c7_budget_memo
+      - evidence:c7_error_report
+      - evidence:c7_will
+      - evidence:c7_score_rule
+      - statement:c7_t5_s1
+    setupRefs:
+      - scene:c7_investigation_cityhall
+      - scene:c7_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -4921,11 +5254,2159 @@ scenes:
           傍晚，回声法院的评分页面多了一条新评价，来自一位没买过 VIP 券的普通市民：
           “今天旁听了一起假法庭的案子。没有提前写好的判决，没有循环笑声，法槌敲下去，
           回声只有 0.8 秒——但这次，是真的。”
-      - type: end
-        title: 第六章完成 · 法槌不刷好评
-        ending: true_end
+      - type: narration
         text: >-
           五星法庭的十万份预制判决被送进碎纸机，4.9 分的后台页面定格在“真实评价：0”。
           金主、阿播与甄号被依法追究责任，市议会预算算法被要求重新接受听证。
           回声法院门口的发票窗口排起了真正的队伍，小票在新票样背面印了一行小字：
-          “本票不卖胜诉，只记录你来过。”
+          “本票不卖胜诉，只记录你来过。”——第六章结束，而钟楼的钟声，正等着下一位守钟人。
+      - type: goto
+        scene: c7_investigation_tower
+  - id: c7_investigation_tower
+    title: 第七章·调查段（一）：零点钟声里的守钟人
+    background: bg_c7_clocktower
+    day: 4
+    location: 回声法院·钟楼
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第七章·调查段（一）】第六章结束后的第一个月，回声市迎来一年一度的“司法开放日”。
+          按照老规矩，开放日零点，回声法院钟楼要敲十三下钟：十二下给时间，多出来的一下给正义。
+          可今天清晨，钟楼门口拉起了警戒线，全城的早间新闻都在播同一句话——
+          “零点钟声照常响起，守钟人老钟却倒在了钟楼里。”
+      - type: dialogue
+        speaker: maigan
+        emotion: shock
+        text: 老钟？就是那个每天凌晨四点给法院大门对时的老钟？我上周还看见他蹲在门口给法槌上油。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 对。今早 00:15 接到报警，小铃报的案。她说 00:05 到钟楼，打开正门就看见老钟倒在楼梯下面。
+          警方初步怀疑是谋杀，凶手范围……只有小铃一个人。
+      - type: add_profile
+        profile: laozhong
+      - type: narration
+        text: >-
+          钟楼大厅里，小铃坐在长椅上，怀里紧紧抱着一卷磁带形状的旧包。她脖子上还挂着那把
+          磨得发亮的黄铜钥匙，工装袖口沾着暗红色痕迹。听见脚步声，她猛地抬头，眼睛肿得像两颗铃铛。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: sad
+        text: 麦律师……他们说是我杀了爷爷。可我没有！我打开门的时候，爷爷已经……已经躺在地上了。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 慢慢说。先告诉我，零点钟声到底响没响？
+      - type: dialogue
+        speaker: xiaoling
+        emotion: normal
+        text: 响了，十三下，一下不少。我在钟楼外面听得清清楚楚。可、可爷爷明明……明明已经……
+      - type: add_profile
+        profile: xiaoling
+      - type: dialogue
+        speaker: chenmo
+        emotion: think
+        text: 问题就在这儿。全城几百个市民、三个直播平台、两个失眠的出租车司机都听见了零点十三响；
+          法医却把死亡时间定在 23:40。如果钟声响的时候老钟已经死了，那零点敲钟的是谁？
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 一个死人不会敲钟，一只钟也不会自己撒谎。先查钟楼，从钟锤查到老钟的怀表。
+      - type: investigation
+        prompt: 调查回声法院钟楼。把钟室、配重机房、正门和守钟人休息室都查一遍。
+        required: [body_stairs, bell_chamber, counterweight_room, front_door, apprentice_room]
+        spots:
+          - id: body_stairs
+            name: 钟楼楼梯下的老钟
+            desc: 老钟仰面倒在楼梯转角，怀里还护着一只旧怀表。
+            steps:
+              - type: narration
+                text: >-
+                  老钟穿着洗得发白的守钟人制服，帽檐压得很低。楼梯是旧铁木结构，每级台阶都磨出了凹痕。
+                  他后脑靠地面的位置有一小摊已经发暗的血迹，身体以不自然的姿势折在转角平台。
+                  右耳里塞着一团钟楼专用隔音棉，左手却还死死攥着一只摔裂表蒙的怀表。
+              - type: dialogue
+                speaker: chenmo
+                text: 法医初步判断：后脑有方形钝器伤，颅内出血；身上多处坠落伤，但出血反应很弱。
+                  更像是先被什么东西从背后击中，再滚下楼梯。死亡时间在 23:40 左右。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 先被打晕再摔下楼……这不是失足。警方凭什么只怀疑小铃？
+              - type: dialogue
+                speaker: chenmo
+                text: 因为正门只有一把挂锁，钥匙只有小铃有；而钟楼窗户全装了铁栏。看起来，只有她能进去。
+              - type: add_evidence
+                evidence: c7_autopsy
+              - type: add_evidence
+                evidence: c7_pocket_watch
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 怀表停在 23:40:07。表盖里还有张纸条——“钟可以慢，人不能骗”。老钟，你到底想告诉我们什么？
+          - id: bell_chamber
+            name: 钟室与十三下大钟
+            desc: 巨大的铜钟悬在梁上，钟锤安静得像一块落满灰的石头。
+            steps:
+              - type: narration
+                text: >-
+                  钟室穹顶高得能装下一整栋小楼。青铜大钟悬在正中，钟口朝下，表面铸着回声法院的旧院徽。
+                  钟锤垂在钟口一侧，上面落着厚厚一层灰，灰面平整得连一只麻雀的脚印都没有；
+                  钟锤两侧的蛛网完好无损。麦秆戴上手套，没有碰钟锤，只让陈默拍照取证。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 如果零点真的敲了十三下，钟锤至少要来回摆动很久。可这灰……像几个月没动过。
+              - type: dialogue
+                speaker: chenmo
+                text: 钟口内侧有新鲜的高频震动痕迹，像是贴着扬声器播出来的。控制箱连的是静音科技那套广播系统。
+              - type: narration
+                text: >-
+                  陈默调出钟楼总控日志：“00:00:00 播放零点报时音频 COURT_BELL_13.wav；
+                  来源：静音科技声景库；控制端：SQ-CEO-01。”日志下方有人用小刀刻了一行歪歪扭扭的字：
+                  “第13下后面，别剪。”
+              - type: dialogue
+                speaker: maigan
+                emotion: shock
+                text: SQ-CEO-01……这不是声音，是证据。还有这卷磁带，标签写着“第十三下·原始母带，勿剪”。
+              - type: add_evidence
+                evidence: c7_clapper_dust
+              - type: add_evidence
+                evidence: c7_broadcast_log
+              - type: add_evidence
+                evidence: c7_master_tape
+              - type: dialogue
+                speaker: chenmo
+                text: 我放了一段母带给你听：第十三下钟声之后，还有 0.8 秒的风声、铁梯声，还有一个老人的呼吸。
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——钟可以慢，人不能骗。钟可以慢，人不能骗。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 原来老钟一直守着的不是钟声，是钟声后面那 0.8 秒——那里面还有活人的呼吸。
+          - id: counterweight_room
+            name: 配重机房
+            desc: 三十公斤的配重铁歪在墙角，防护栏缺了两颗螺丝。
+            steps:
+              - type: narration
+                text: >-
+                  机房在西侧耳房，平时用来升降大钟的配重。三十公斤的铸铁配重歪在墙角，
+                  边角上有暗褐色痕迹；连接配重的钢索断口平整得反光，旁边缠着黑色绝缘胶带。
+                  原本围住配重区的铁防护栏只剩一颗螺丝，另外两颗螺丝头散落在缺口附近，刻着“SQ-M6”。
+              - type: dialogue
+                speaker: chenmo
+                text: 配重铁边角的血迹和皮屑初步比对是老钟的；卡扣位置多了个电磁释放器，接着静音科技的中控线。
+                  钢索断口不是锈断，是电动切割过的旧伤。防护栏两颗螺丝也是静音科技专用件。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 三十公斤的铁块，缺口正对老钟平时检查钟锤的站位……有人提前量好了尺寸。
+              - type: dialogue
+                speaker: chenmo
+                text: 还有一点，配重铁表面提取到双层手套纤维。凶手很谨慎，擦掉了大部分指纹，但擦不掉这块铁有多重。
+              - type: add_evidence
+                evidence: c7_counterweight
+              - type: add_evidence
+                evidence: c7_cable_cut
+              - type: add_evidence
+                evidence: c7_safety_rail
+          - id: front_door
+            name: 钟楼正门与背面检修门
+            desc: 正门挂着旧挂锁，背面却藏着一扇写着“静音城市试点”的金属门。
+            steps:
+              - type: narration
+                text: >-
+                  正门是厚木门配铸铁挂锁，锁芯完好，没有被撬的痕迹。老钟去世后，钥匙由小铃保管。
+                  麦秆绕到钟楼背面，在爬满常春藤的墙根发现一扇不起眼的灰色金属门，
+                  门上贴着一块崭新的铭牌：“静音城市试点工程·免打扰门禁 Q-0”。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 一扇正门演密室，一扇后门写“静音城市”。陈默，这扇门通哪儿？
+              - type: dialogue
+                speaker: chenmo
+                text: 通往钟楼地下管廊，直上配重机房。门禁系统是静音科技的，管理员列表里只有一个人：SQ-CEO-01，安静。
+              - type: narration
+                text: >-
+                  陈默用取证设备读取门禁日志：23:28:12 管理员安静手机蓝牙开锁；23:44:05 关锁离开；
+                  23:40:00 收到“静音模式”指令。正门挂锁在整晚没有任何开启记录。
+                  旧挂锁的锁梁上还有一层新鲜润滑油，像是特意让人相信“钥匙就是真相”。
+              - type: add_evidence
+                evidence: c7_old_padlock
+              - type: add_evidence
+                evidence: c7_smart_lock
+              - type: add_evidence
+                evidence: c7_lock_log
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 原来如此。小铃的钥匙只能打开所有人的偏见，安静的手机才能打开真正的门。
+          - id: apprentice_room
+            name: 守钟人休息室
+            desc: 小桌上摊着一份遗嘱、一只旧怀表和一张被圈了红圈的日历。
+            steps:
+              - type: narration
+                text: >-
+                  休息室不足六平方米，墙上贴满了历年的报时记录。桌上摊着一份半个月前写好的遗嘱，
+                  见证人签名是白鹭和陈默：“我死后，钟楼不卖、不拆、不静音；钟楼使用权归全体回声市民，
+                  小铃只继承我的旧怀表。”日历上，今天的日期被红笔圈了三圈，旁边写着：“零点，公开母带。”
+              - type: dialogue
+                speaker: xiaoling
+                emotion: sad
+                text: 爷爷说，那卷母带比钟楼还重要。他让我零点站在钟楼外面听，说今年钟声后面会有一点不一样的东西。
+              - type: dialogue
+                speaker: maigan
+                text: 他还说过什么？
+              - type: dialogue
+                speaker: xiaoling
+                emotion: normal
+                text: 他说安静先生来找过他三次，要买钟楼，还说要帮全市“消掉那 0.8 秒”。爷爷每次都把他赶出去，
+                  说“人不是误差”。昨晚 22:10 爷爷给我打电话，只让我零点记得戴耳塞。
+              - type: narration
+                text: >-
+                  陈默调出小铃的通话详单：22:10 与“爷爷”通话 3 分 12 秒，之后再无通话。
+                  23:40 前后根本没有所谓“争吵电话”。小铃没有继承钟楼的动机，也没有在 23:40 打过电话。
+              - type: add_evidence
+                evidence: c7_will
+              - type: add_evidence
+                evidence: c7_call_log
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小铃，你爷爷把钟楼留给了全城，却把最重的东西留给了你。我们得替他把那 0.8 秒放给所有人听。
+      - type: mechanism
+        id: m_c7_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】检查钟锤、配重铁和旧挂锁，判断零点钟声与老钟死因。
+        rounds:
+          - prompt: 选择三种工具，分别检查钟锤积灰、配重铁表面与挂锁锁芯。
+            select: 3
+            correct: [t_lens, t_uv, t_metal]
+            hint: 积灰要看微观擦痕，血迹与手套纤维要用紫外光，锁芯内部要用金属探测。
+            targets:
+              - { id: t_lens, name: 高倍放大镜, desc: 检查钟锤积灰与蛛网是否完整 }
+              - { id: t_uv, name: 紫外荧光灯, desc: 检查配重铁上的血迹与手套纤维 }
+              - { id: t_metal, name: 金属探测器, desc: 检查挂锁锁芯与电磁卡扣内部 }
+              - { id: t_toxin, name: 毒物检测试剂, desc: 检测老钟是否中毒 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 检测楼梯血迹分布 }
+            success:
+              - type: narration
+                text: >-
+                  放大镜下，钟锤积灰与蛛网完整无擦痕，零点钟锤没有动过；紫外灯让配重铁边角的血迹
+                  与手套纤维清晰显现；金属探测器在挂锁锁芯里只找到正常弹子，反而在配重卡扣处
+                  响个不停——那里藏着一只电磁释放器。零点钟声是播出来的，老钟先被配重铁击倒。
+      - type: mechanism
+        id: m_c7_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把钟楼的散乱情报整理成三个必须追查的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_bell, q_access, q_master]
+            hint: 钟声为什么响了？谁有正门以外的入口？老钟拼死守护的母带里有什么？
+            targets:
+              - { id: q_bell, name: 零点十三响是现场还是播出来的, desc: 钟锤积灰与广播日志给出答案 }
+              - { id: q_access, name: 正门之外的检修门权限归谁, desc: 智能锁管理员列表只有 SQ-CEO-01 }
+              - { id: q_master, name: “第十三下·原始母带”里的 0.8 秒, desc: 静音科技为什么想消掉它？ }
+              - { id: q_weather, name: 今夜会不会起雾, desc: 与钟楼命案无关 }
+              - { id: q_breakfast, name: 陈默的早餐吃了什么, desc: 两个肉包，一杯豆浆 }
+            success:
+              - type: narration
+                text: >-
+                  三条线都指向静音科技。麦秆把怀表、母带和门禁日志收进证物袋：
+                  “下一站，静音科技的声景实验室。我要看看安静先生到底有多‘安静’。”
+      - type: topics
+        prompt: 还有什么要问陈默侦探的？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c7_bell
+            name: 关于十三下钟声
+            desc: 为什么全城都听见了钟声？
+            once: true
+            requiresEvidence: c7_broadcast_log
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 钟楼的广播系统接入了市政应急喇叭。零点一到，总控一按播放键，全城都能听见去年的钟声采样。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 大家听见的是去年的钟，老钟却已经在今年的 23:40 停了。这 20 分钟的时间差，就是凶手的不在场证明。
+          - id: tp_c7_master
+            name: 关于那卷母带
+            desc: 为什么老钟说它比命还重要？
+            once: true
+            requiresEvidence: c7_master_tape
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 母带里第十三下之后有 0.8 秒环境声。老钟说，现在的报时系统把这段剪成绝对静音，好让评分显示“零误差”。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 零误差听上去很先进，可被剪掉的 0.8 秒里，有风声、有铁梯声、有人的呼吸。
+              - type: set_flag
+                flag: c7_knows_master_value
+          - id: tp_c7_xiaoling
+            name: 关于小铃
+            desc: 小铃为什么会被怀疑？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 正门钥匙、遗产、还有“00:05 离开钟楼”的目击证词。三样加起来，刚好够把一个人写成凶手。
+              - type: dialogue
+                speaker: maigan
+                text: 可惜三样都太刚好。真正的凶手，往往负责把“刚好”摆到警察面前。
+          - id: tp_c7_quiet
+            name: 关于静音科技
+            desc: 这家公司是什么来头？
+            once: true
+            requiresEvidence: c7_smart_lock
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 市议会预算算法去年引进的“城市声景优化商”，口号是“让回声市没有多余的声音”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 没有多余的声音？钟声、呼吸声、老人提醒孙女戴耳塞的声音，在他们眼里都是多余的吧。
+      - type: ask_evidence
+        prompt: 把证物拿给陈默看，也许能拼出新线索。
+        character: chenmo
+        once: true
+        wrongText: 陈默摇摇头：这件证物暂时还串不进钟楼的时间线。
+        answers:
+          - ref: evidence:c7_pocket_watch
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 怀表停在 23:40:07，比尸检推断的 23:40 还精确。机芯里那片锈屑，八成来自配重铁。
+              - type: set_flag
+                flag: c7_proved_time_2340
+          - ref: evidence:c7_old_padlock
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 锁梁上的新油渍不是老钟的习惯，他一辈子只用铅笔灰润滑锁芯。有人故意把它擦亮，好让我们只盯这把锁。
+          - ref: evidence:c7_master_tape
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 母带背面的字你看见了吗？“算法说这 0.8 秒是误差，可这 0.8 秒里，坐着活人。”
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 看见了。所以这不是谋杀一个老人，是谋杀一段时间。
+      - type: gate
+        text: 钟楼的关键证物还没集齐，再仔细查一遍。
+        fallback: c7_investigation_tower
+        requiresEvidence: [c7_autopsy, c7_pocket_watch, c7_clapper_dust, c7_broadcast_log, c7_master_tape, c7_counterweight, c7_cable_cut, c7_safety_rail, c7_old_padlock, c7_smart_lock, c7_lock_log, c7_will, c7_call_log]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 钟楼查完了。零点钟声是播的，密室是假的，配重铁才是真凶器。接下来——去找那个想让全城安静的人。
+      - type: goto
+        scene: c7_investigation_quiet
+  - id: c7_investigation_quiet
+    title: 第七章·调查段（二）：把城市调成静音的人
+    background: bg_c7_sound_lab
+    day: 4
+    location: 静音科技·声景实验室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第七章·调查段（二）】静音科技总部位于回声市最高的写字楼顶层。电梯门一开，
+          走廊里安静得能听见自己的心跳——墙上挂着“让城市没有多余的声音”的金色标语，
+          前台摆着一只透明玻璃罩，里面罩着一只正在“无声鸣叫”的电子鸟。
+      - type: dialogue
+        speaker: anjing
+        emotion: normal
+        text: 麦律师，久仰。我是静音科技的声学顾问安静。听说钟楼出了事，我正想联系法院配合调查。
+      - type: add_profile
+        profile: anjing
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 配合调查？安顾问的消息比警方还快。看来静音科技不仅关心声音，也很关心钟声什么时候停。
+      - type: dialogue
+        speaker: anjing
+        emotion: smile
+        text: 我们的工作就是让城市更安静。老钟的事我很遗憾，不过钟楼是法院的产业，静音科技只是技术承包方。
+      - type: dialogue
+        speaker: chenmo
+        emotion: think
+        text: 技术承包方？可钟楼检修门、零点广播、配重卡扣，怎么全都连在同一个账号上？
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 别急着解释，安顾问。先带我们参观一下你的实验室——我对“零误差”很感兴趣。
+      - type: investigation
+        prompt: 调查静音科技声景实验室。查清安静的身份、权限，以及静音科技的合同与日志。
+        required: [ceo_desk, sound_console, contract_vault, experience_booth]
+        spots:
+          - id: ceo_desk
+            name: 安静的 CEO 办公桌
+            desc: 桌上摆着“声学顾问”名牌，抽屉里却压着一份 CEO 任命书和改造合同。
+            steps:
+              - type: narration
+                text: >-
+                  办公桌正面摆着一块小小的亚克力名牌：“声学顾问 安静”。麦秆随手拉开没锁的抽屉，
+                  最上面是一份静音科技董事会任命书：“任命安静为公司首席执行官（CEO），
+                  全面负责‘静音城市’项目。”任命书下面压着《钟楼静音改造试点合同》。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 安顾问，哦不，安 CEO。你的名牌是不是拿错了？还是说，你觉得“顾问”听起来更像无辜路人？
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 称谓不重要。我平时确实做声学顾问工作，CEO 只是……兼一下。
+              - type: narration
+                text: >-
+                  改造合同甲方是回声市预算算法办公室，乙方是静音科技。内容包括更换钟楼检修门智能锁、
+                  加装配重电磁释放器、接入零点报时广播。乙方项目负责人签字：安静；
+                  权限表写明“SQ-CEO-01 为唯一最高权限”。合同末尾还附着一份《静音对赌协议》。
+              - type: dialogue
+                speaker: chenmo
+                text: 对赌协议第 4 条：全市做到“零点报时零误差、全年零噪音投诉”，静音科技就能拿到钟楼地块
+                  五十年使用权和全市声景数据独家运营权。
+              - type: dialogue
+                speaker: maigan
+                emotion: shock
+                text: 所以钟楼不是“买不买”的问题——只要消掉那 0.8 秒，钟楼地皮就自动归你们。
+              - type: add_evidence
+                evidence: c7_maintenance_contract
+              - type: add_evidence
+                evidence: c7_quiet_contract
+          - id: sound_console
+            name: 声景中控台
+            desc: 大屏上显示着“城市声景地图”，钟楼位置标着一个红色“误差源”图标。
+            steps:
+              - type: narration
+                text: >-
+                  中控台由十二块屏幕拼成，实时显示回声市各处的分贝曲线。钟楼位置被标成刺眼的红色，
+                  旁边一行小字：“历史误差源 · 0.8s · 待静音”。麦秆让陈默导出中控日志。
+              - type: dialogue
+                speaker: chenmo
+                text: 静音模式运行日志：23:40:00，账号 SQ-CEO-01 启动“钟楼静音模式”；
+                  同步释放配重电磁卡扣、关闭钟楼内部照明、向法院旧系统回传“设备正常”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 23:40 整，老钟的怀表停在同一分钟，配重铁在同一秒释放。安 CEO，你这“静音模式”还会杀人？
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 那、那只是设备联调！可能是系统误触，或者定时任务自己跑了……我昨晚在家，根本不在钟楼！
+              - type: narration
+                text: >-
+                  陈默调出运营商基站记录与公司考勤定位：安静手机 23:27 进入钟楼基站范围，23:44 离开；
+                  期间没有任何移动。健康数据还显示，23:40 他在钟楼内完成了一次“手动确认”操作。
+                  而他声称“整晚在家加班”的住宅，距离钟楼整整四公里。
+              - type: add_evidence
+                evidence: c7_silent_mode_log
+              - type: add_evidence
+                evidence: c7_phone_location
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——在家。在家。定位在钟楼。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 阿回，别拆穿得太快，让安 CEO 把“在家”两个字再解释一遍。
+          - id: contract_vault
+            name: 合同保险柜
+            desc: 保险柜里锁着两份文件：一份对赌协议附件，一份预算算法的内部备忘录。
+            steps:
+              - type: narration
+                text: >-
+                  保险柜门虚掩着，里面按颜色分了两层。上层是《静音对赌协议》正式文本，
+                  第 5 条被荧光笔标出：“如出现无法消除的‘历史误差源’，乙方应协助甲方以合规方式处置。”
+                  下层是一份预算算法内部备忘录，标题《关于钟楼历史误差源的处置建议》。
+              - type: dialogue
+                speaker: chenmo
+                text: 备忘录写得很清楚：钟楼地块价值有限，真正的风险是老钟手里的原始母带。
+                  一旦公开，就能证明“零点八秒静默”是真实历史记录，动摇全市“绝对准时”信用评分的根基，
+                  还会触发静音对赌的巨额赔偿。末尾批注：“建议在开放日前完成静音处置。”
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 地皮只是添头，母带才是要命的东西。老钟把母带藏在钟室，还约好零点公开——
+                  所以凶手必须让他在零点之前闭嘴，再让全城以为零点钟声照常响起。
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 备忘录只是内部风险提示，又不是行动指令。麦律师，你总不能凭一份建议书说我杀人吧？
+              - type: add_evidence
+                evidence: c7_budget_memo
+          - id: experience_booth
+            name: 静音体验舱
+            desc: 一间全消音舱，屏幕上循环播放“零投诉、零误差、零杂音”的宣传片。
+            steps:
+              - type: narration
+                text: >-
+                  体验舱四壁包着吸音棉，关上门后连自己的呼吸声都消失了。宣传片里，
+                  孩子们在完全无声的教室里上课，情侣在静音餐厅里用手语点餐，市民对着镜头微笑：
+                  “自从城市没有多余的声音，我们终于听见了效率。”
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 安 CEO，你把城市调成静音，可人活着本来就会有声音。走路有脚步声，钟楼有风声，
+                  老人会喘气，孩子会哭。这些在你眼里全是“误差”？
+              - type: dialogue
+                speaker: anjing
+                emotion: angry
+                text: 声音是效率的敌人！只要录下所有必要声音，按时按点播放，城市就能永远准时、永远不吵。
+                  老钟非要人工敲钟，还留着那卷破母带，他才是阻碍进步的误差！
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 记录在案。安 CEO 刚才说“老钟是误差”——用了过去式，还用了“阻碍”。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 我、我只是打个比方！
+              - type: set_flag
+                flag: c7_heard_quiet_creed
+      - type: mechanism
+        id: m_c7_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】安静嘴上说“只是顾问”，心里却锁着两件事：一件是刻意隐瞒，一件是他不肯承认的恐惧。
+        locks:
+          - id: c7_lock_red
+            level: red
+            text: 他在刻意隐瞒：昨晚他到底有没有去过钟楼、有没有碰过中控台。
+            evidence: c7_phone_location
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。安静盯着手机定位记录，终于承认：昨晚 23:27 他确实到了钟楼，
+                  从检修门进入，想趁开放日前夜把广播和配重联动再“调试”一次；
+                  23:40 他在中控台按下了“静音模式”的确认键。
+              - type: set_flag
+                flag: c7_lock_red_broken
+          - id: c7_lock_black
+            level: black
+            text: 他害怕的不是坐牢，而是别人发现“零误差”从一开始就是假的。
+        rounds:
+          - prompt: 黑锁无法用证物强解。选择继续听他说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听他把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  安静低声说：“我做了十年声学，最好的降噪算法也消不掉人的呼吸。
+                  后来我发现，只要把呼吸定义成误差、把误差从报表里删掉，评分就是满分。”
+                  他抬起头，眼神发直：“老钟说那 0.8 秒里坐着活人。可报表上不需要活人。”
+      - type: mechanism
+        id: m_c7_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建 23:27—23:44 钟楼里发生的事。
+        rounds:
+          - prompt: 选出与时间线吻合的四条数据。
+            select: 4
+            correct: [r_enter, r_drop, r_hit, r_leave]
+            targets:
+              - { id: r_enter, name: 23:28 安静从检修门进入钟楼, desc: Q-0 智能锁蓝牙开锁记录 }
+              - { id: r_drop, name: 23:40:00 静音模式释放配重电磁卡扣, desc: 与老钟死亡时间、怀表停摆一致 }
+              - { id: r_hit, name: 老钟在后脑受击后坠落楼梯, desc: 配重铁血迹、皮屑与尸检报告 }
+              - { id: r_leave, name: 23:44 安静从检修门离开, desc: 门禁记录与手机定位一致 }
+              - { id: r_bell, name: 23:40 老钟亲手敲响十三下钟, desc: 与钟锤积灰及死亡时间矛盾 }
+              - { id: r_xiaoling, name: 23:40 小铃从正门进入钟楼, desc: 正门挂锁整晚没有开启记录 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：23:28 安静从检修门进入，23:40 静音模式释放配重铁击中老钟，
+                  老钟坠落楼梯，怀表停在 23:40:07；23:44 安静离开并回传“设备正常”。
+                  00:00 的全城钟声，只是一段提前设好的录音。
+      - type: topics
+        prompt: 要问安静什么？
+        character: anjing
+        exitText: 问完了
+        topics:
+          - id: tp_c7_title
+            name: 关于“声学顾问”
+            desc: 为什么隐瞒 CEO 身份？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: CEO 身份太显眼。说是顾问，听起来就像路过帮忙的热心市民。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 可惜路过的人不会拥有整座钟楼的最高权限。安 CEO，你这路人当得比业主还像业主。
+          - id: tp_c7_master
+            name: 关于零点八秒母带
+            desc: 那 0.8 秒到底碍着谁了？
+            once: true
+            requiresEvidence: c7_master_tape
+            steps:
+              - type: dialogue
+                speaker: anjing
+                emotion: angry
+                text: 那 0.8 秒让我们的报时系统永远做不到“零误差”，让预算算法的信用评分每年扣分！
+                  只要老钟把母带公开，全市都会知道所谓“绝对准时”是剪出来的。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以你们不是想消除噪音，是想消除证据。
+              - type: set_flag
+                flag: c7_knows_tape_motive
+          - id: tp_c7_xiaoling
+            name: 关于小铃
+            desc: 为什么把嫌疑推给小铃？
+            once: true
+            requiresEvidence: c7_call_log
+            steps:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 她拥有唯一钥匙，又是老钟的孙女，还在钟楼里待了十年。这么顺手的嫌疑人，不推给她多浪费。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 顺手？你连她 23:40 有没有打过电话都没查清楚，就编了一段“祖孙争吵”？
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 我、我以为老人家里总归会吵几句……
+      - type: ask_evidence
+        prompt: 把证物拿给安静看，看他还能怎么解释。
+        character: anjing
+        once: true
+        wrongText: 安静推了推眼镜：这件东西，和静音科技的业务有什么关系？
+        answers:
+          - ref: evidence:c7_maintenance_contract
+            steps:
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 你连合同附件都翻出来了？！那只是项目签字，签字不代表我亲自操作！
+              - type: set_flag
+                flag: c7_exposed_anjing_contract
+          - ref: evidence:c7_autopsy
+            steps:
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 23:40？法医会不会看错了……人老了，身体各方面都会出问题……
+              - type: dialogue
+                speaker: maigan
+                text: 法医不会把后脑的方形钝器伤看成“年纪大”。安 CEO，你倒是很会替法医找理由。
+          - ref: evidence:c7_silent_mode_log
+            steps:
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 中控日志不是已经删了吗？怎么云端还有备份……
+              - type: dialogue
+                speaker: chenmo
+                text: 你删的是本地记录。静音科技自己的合规系统，每一条操作都会上传云端。
+      - type: gate
+        text: 声景实验室的关键证物还没集齐，再查一遍。
+        fallback: c7_investigation_quiet
+        requiresEvidence: [c7_maintenance_contract, c7_quiet_contract, c7_silent_mode_log, c7_phone_location, c7_budget_memo]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 安 CEO，合同、日志、定位都齐了。不过还有一件事没弄清——预算算法为什么非要那 0.8 秒消失？
+      - type: dialogue
+        speaker: chenmo
+        text: 去预算算法听证厅。老钟被删除的误差报告，应该还在他们的档案里。
+      - type: goto
+        scene: c7_investigation_cityhall
+  - id: c7_investigation_cityhall
+    title: 第七章·调查段（三）：被删除的零点八秒
+    background: bg_c7_hearing_hall
+    day: 4
+    location: 回声市·预算算法听证厅
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第七章·调查段（三）】回声市预算算法听证厅。大厅正中是一块三层楼高的弧形屏，
+          滚动着全市信用评分：交通准时率 99.7%、政务办结率 99.4%、司法满意度 4.9——
+          以及一行藏在最底下的灰色小字：“零点报时误差：0.8 秒（历史遗留）”。
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 欢迎，麦秆律师。预算算法已记录您的到访。请问您需要查询、申诉，还是被查询？
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 我查三件事：钟楼的零点报时为什么必须“零误差”；老钟三年前提交的误差报告去哪了；
+          以及谁有权把“历史误差源”标成需要静音的东西。
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 查询需排队。当前排队人数：0。预计等待时间：0 秒。请前往档案区。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 我陪你们来调档。审判长调取公开听证材料，程序上更稳妥——顺便我也想听听，算法怎么解释“误差即污点”。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 白审判长，你现在的表情比开庭时还严肃。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 因为我当检察官时，就见过有人把不该删的记录删掉。这次，我不打算再让档案自己消失。
+      - type: investigation
+        prompt: 调查预算算法听证厅与档案区。找出评分规则、误差报告与算法核心的说法。
+        required: [rule_archive, error_archive, hearing_room, algorithm_core]
+        spots:
+          - id: rule_archive
+            name: 规则档案柜
+            desc: 一册厚厚的《城市信用评分规则》，第一页的条款编号却是“第 0 条”。
+            steps:
+              - type: narration
+                text: >-
+                  规则档案柜按年份排列着历年评分规则。麦秆抽出最新一册，翻开第一页，
+                  标题是《回声市城市信用评分规则》，可正文第一条的编号竟然是“第 0 条”：
+                  “零点报时必须实现零误差；任何历史误差源应被静音、替换或清除。”
+                  这一条的字体与后面所有条款都不同，墨色更新，像是后来硬塞进去的。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 第 0 条。前面没有第 1 条作依据，后面也没有适用范围，只在右下角写了一行极小的备注。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: “钟楼适用本条款，负责人：安静。”这哪里是城市规则，这是给钟楼量身定做的拆除通知书。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 说明：第 0 条为历史兼容条款，由前任规则委员会授权录入。录入人签名：空白。
+              - type: dialogue
+                speaker: chenmo
+                emotion: think
+                text: 录入人空白，适用对象却精确到钟楼。把这条带回去，法庭上够他们解释一整晚。
+              - type: add_evidence
+                evidence: c7_score_rule
+          - id: error_archive
+            name: “已删除”误差档案区
+            desc: 档案柜深处有一只标着“销毁”的纸箱，里面却整齐码着老钟的报告复印件。
+            steps:
+              - type: narration
+                text: >-
+                  档案区最里面有一排标着“历史误差源·已清除”的铁柜。柜门没锁，最底层塞着一只
+                  写着“销毁”的纸箱，箱中却是按日期排好的文件复印件，最上面一份题目是
+                  《零点报时第十三下后 0.8 秒环境声之观测》，作者：老钟。
+              - type: dialogue
+                speaker: chenmo
+                text: 报告写得很细：老钟连续三年在开放日零点录下钟声，发现第十三下之后总有 0.8 秒
+                  风声、铁梯声和呼吸声。他写——“这不是设备延迟，是钟楼里还有人呼吸、还在活着。”
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 然后呢？预算算法怎么批的？
+              - type: narration
+                text: >-
+                  报告最后一页盖着预算算法的红色电子批注：“删除；误差即污点，不得进入公开数据库。”
+                  批注下方还有一行手写小字，墨迹很旧：“如坚持公开，建议由静音科技进行物理降噪。”
+                  落款日期，恰好是三年前开放日的第二天。
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                text: “物理降噪”。他们三年前就写下了处置意见，只是等到今年才对老钟动手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 这份报告复印件为什么没被销毁？
+              - type: dialogue
+                speaker: chenmo
+                text: 归档员说，老钟每年都来交一份新的，还认真地问“今年能不能不删”。他们嫌麻烦，就都塞在箱子里了。
+              - type: add_evidence
+                evidence: c7_error_report
+          - id: hearing_room
+            name: 听证大厅旁听席
+            desc: 塑料座椅上贴着“市民代表”“企业代表”“算法代表”三种名牌，只有算法代表席摆着麦克风。
+            steps:
+              - type: narration
+                text: >-
+                  听证大厅的座椅整齐得像琴键。市民代表席和企业代表席的麦克风都蒙着防尘罩，
+                  只有算法代表席的麦克风亮着绿灯。墙上屏幕滚动着今日听证议题：
+                  “关于钟楼地块年度更新及历史误差源处置（闭门）。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 闭门听证？市民代表席连麦克风都不给开，这听证是听谁的声音？
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 市民意见可通过线上表单提交。表单链接有效期为 0.8 秒。当前提交量：0。
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——有效期 0.8 秒。有效期 0.8 秒。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 阿回，这句复读得很有必要。0.8 秒的提交窗口，等于没有窗口。
+              - type: dialogue
+                speaker: chenmo
+                text: 我在座椅缝里捡到一张被撕碎的旁听证，日期就是今天，议题写着“静音城市验收”。
+                  他们把钟楼当成了验收前的最后一个扣分项。
+              - type: set_flag
+                flag: c7_saw_closed_hearing
+          - id: algorithm_core
+            name: 预算算法核心终端
+            desc: 厚玻璃罩内的服务器嗡嗡作响，屏幕上跳动着“误差=污点”的循环公式。
+            steps:
+              - type: narration
+                text: >-
+                  终端屏幕不断滚动同一段自检文本：“检测到历史误差源：钟楼 0.8s；
+                  建议处置：静音或清除；预计信用提升：+0.7%；对赌收益：已计入下季度预算。”
+                  麦秆把老钟的母带靠近拾音器，屏幕上的波形突然剧烈跳动。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 警告：检测到未登记的 0.8 秒环境声样本。该样本包含非必要人声与建筑噪声，
+                  属于低质量数据，建议永久删除。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 低质量数据？那里面是一个老人提醒孙女戴耳塞的声音，是钟楼铁梯被风吹动的声音，
+                  是这座城市还活着的证据！你凭什么把它叫“低质量”？
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 回答：因为无法计入评分。无法计入评分的，即为误差；误差即为污点。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 记录在案。预算算法认为“无法计入评分的就是污点”。那今天，我们就让法庭来给它重新评一次分。
+              - type: dialogue
+                speaker: chenmo
+                text: 我刚才把母带完整过了一遍录音机。第十三下之后那 0.8 秒没有被剪过，波形连续，
+                  能清楚听见老钟的呼吸和一句小声的“小铃，戴耳塞”。
+              - type: set_flag
+                flag: c7_proved_tape_intact
+      - type: mechanism
+        id: m_c7_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】鉴定母带与评分规则，确认母带是否被剪接、规则第 0 条从何而来。
+        rounds:
+          - prompt: 选择两种工具，分别检查母带波形与规则文本的电子痕迹。
+            select: 2
+            correct: [t_audio, t_meta]
+            hint: 母带要听第十三下之后的 0.8 秒有没有剪口；规则要查电子文件的创建与修改记录。
+            targets:
+              - { id: t_audio, name: 声纹波形分析仪, desc: 检查母带第 13 下之后的 0.8 秒是否连续 }
+              - { id: t_meta, name: 电子文件元数据检测, desc: 检查规则第 0 条的录入时间与修改账号 }
+              - { id: t_toxin, name: 毒物检测试剂, desc: 检测纸箱是否有毒 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 检测档案柜血迹 }
+            success:
+              - type: narration
+                text: >-
+                  波形显示母带第十三下之后 0.8 秒完全连续，没有剪接痕迹，还能听见老钟低声说
+                  “小铃，戴耳塞”；规则文本元数据显示，第 0 条是在钟楼静音改造合同签署当晚，
+                  用安静的个人账号补录进规则库的。所谓“城市规则”，从头到尾只为这一座钟楼服务。
+      - type: mechanism
+        id: m_c7_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】重建预算算法如何把老钟的 0.8 秒一步步变成“必须清除的误差”。
+        rounds:
+          - prompt: 按顺序选出评分流水线的四个环节。
+            select: 4
+            correct: [s1, s2, s3, s4]
+            targets:
+              - { id: s1, name: 老钟提交 0.8 秒环境声观测报告, desc: 三年前第一次记录到真实呼吸与风声 }
+              - { id: s2, name: 预算算法批注“误差即污点”并删除报告, desc: 红字批注与“物理降噪”手写建议 }
+              - { id: s3, name: 与静音科技签对赌协议并补录规则第 0 条, desc: 由安静账号录入，绑定钟楼地块 }
+              - { id: s4, name: 在开放日前夜启动静音模式处置老钟, desc: 配重释放、零点播放旧钟声顶替 }
+              - { id: s5, name: 邀请全城市民零点到钟楼合唱, desc: 与文件记录不符 }
+              - { id: s6, name: 由小铃在 00:00 亲手敲钟, desc: 与钟锤积灰及死亡时间矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：记录误差、删除报告、签对赌并补录规则、开放日前夜静音处置。
+                  一条完整的机构流水线，终点正好落在老钟倒下的楼梯转角。
+      - type: topics
+        prompt: 要问白鹭审判长或预算算法什么？
+        character: bailu
+        exitText: 问完了
+        topics:
+          - id: tp_c7_baiu_rule
+            name: 关于规则第 0 条
+            desc: 这样的规则合法吗？
+            once: true
+            requiresEvidence: c7_score_rule
+            steps:
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 规则制定必须有公开程序、可查记录和救济渠道。第 0 条既没有生效依据，也没有公布记录，
+                  还由承包商私人账号补录——形式上就不成立。
+              - type: dialogue
+                speaker: maigan
+                text: 那它在法庭上就是一张纸。
+              - type: dialogue
+                speaker: bailu
+                emotion: smile
+                text: 比一张纸还轻。纸还能垫桌脚，它只能当证据。
+          - id: tp_c7_ai_zero
+            name: 关于“误差即污点”
+            desc: 预算算法为什么不能容忍 0.8 秒？
+            once: true
+            requiresEvidence: c7_error_report
+            steps:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 评分需要统一口径。若承认 0.8 秒误差合理，则所有历史数据都可能被质疑为不准确；
+                  为避免系统性风险，最优解是移除误差源。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 为了报表好看，就把有误差的人移除了。原来你不是算法，你只是一台怕被扣分的计算器。
+          - id: tp_c7_will
+            name: 关于老钟的遗嘱
+            desc: 老钟为什么把钟楼留给全体市民？
+            once: true
+            requiresEvidence: c7_will
+            steps:
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 老钟来公证遗嘱那天，在门口站了很久。他说钟楼不是他家的，是大家每天抬头能看见的时间。
+              - type: dialogue
+                speaker: chenmo
+                text: 他还说，小铃不需要靠一座钟楼过日子，她只要记得怎么敲钟就行。
+      - type: ask_evidence
+        prompt: 把证物拿给预算算法终端核验。
+        character: echo_ai
+        once: true
+        wrongText: 预算算法提示：该证物与当前查询主题不匹配，建议重新选择。
+        answers:
+          - ref: evidence:c7_master_tape
+            steps:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 样本核验：0.8 秒环境声属实；包含人声 1 次、建筑噪声 2 类、呼吸声 7 次。
+                  评分建议：删除。法律提示：该样本可能构成对“零误差”宣传的反证。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 谢谢你的法律提示。你比写备忘录的人诚实。
+              - type: set_flag
+                flag: c7_ai_admits_tape
+          - ref: evidence:c7_score_rule
+            steps:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 检测到第 0 条录入账号 SQ-CEO-01；录入时间：钟楼静音改造合同签署当晚 23:17。
+                  合法性评估：程序依据缺失，建议人工复核。
+              - type: dialogue
+                speaker: chenmo
+                text: 23:17，合同签完当天晚上就补规则。安静这是先写罚单，再改法律。
+      - type: gate
+        text: 还没拿到评分规则或误差报告，先在听证厅再查一遍。
+        fallback: c7_investigation_cityhall
+        requiresEvidence: [c7_score_rule, c7_error_report, c7_budget_memo, c7_master_tape, c7_quiet_contract, c7_will, c7_counterweight]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 证据齐了。明天开庭，我要让那 0.8 秒在法庭上响一次。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭会批准当庭播放原始母带。让全城听一听，被他们称作“误差”的到底是什么。
+      - type: goto
+        scene: c7_trial_day1
+  - id: c7_trial_day1
+    title: 第七章·法庭第 1 天：零点十三响
+    background: bg_c3_court
+    day: 5
+    location: 回声法院·第三法庭
+    music: court_open
+    turnabout: C-R31
+    steps:
+      - type: narration
+        text: >-
+          【第七章·法庭第 1 天】回声法院·第三法庭。今天的旁听席来得格外早：
+          有抱着收音机的大爷，有举着“还我安静夜晚”牌子的年轻人，还有一群穿着校服、
+          来上“司法开放日”实践课的中学生。白鹭敲下法槌，回声在法庭里转了一圈，干净、清亮。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 现在开庭。回声市检察院指控被告人小铃于昨日 23:40 前后，在回声法院钟楼内杀害守钟人老钟。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，案情简单得不能再简单：钟楼正门只有一把挂锁，钥匙只有被告人小铃有；
+          当晚 00:00 全城听见钟声，00:05 被告人从钟楼出来，袖口带血；老钟的遗嘱和补偿款
+          又都与她有关。人证、物证、动机齐全，检方请求从速定罪。
+      - type: narration
+        text: >-
+          旁听席上，安静坐在“协助调查专家”的位置，胸前挂着静音科技的银色工牌，
+          名牌上却只印着“声学顾问”四个字。他朝麦秆微微点头，像在旁听一场和自己无关的讲座。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 反对！检方把“钥匙只有她有”当成“只有她能进”，把“听见钟声”当成“死亡时间”，
+          这两件事只要有一件站不住，整座钟楼就不是密室，而是一场精心布置的录音棚！
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 反对有效。检方先传唤目击证人。
+      - type: narration
+        text: >-
+          包打听穿着一件印着“开放日民间观察员”的马甲走上证人席。他昨晚确实在钟楼附近，
+          还带着一只老式收音机，说自己“亲耳见证了历史”。
+      - type: testimony
+        id: c7_t1
+        title: 包打听的证言 · 零点十三响与逃跑的学徒
+        speaker: baodating
+        health: 4
+        consult: 先看“零点钟声证明老钟零点遇害”这句；钟锤当晚真的动过吗？广播日志又写了什么？
+        statements:
+          - id: c7_t1_s1
+            speaker: baodating
+            text: 零点整，我亲耳听见钟楼敲了十三下，一下不少，全城都能作证！所以老钟一定是零点整遇害的。
+            hint: 钟锤上的积灰完整吗？00:00 的钟声是从哪里播放的？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: smug
+                text: 那钟声又响又亮，我收音机里都收到了！钟楼亲口敲的，还能有假？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——亲口敲的。亲口敲的。
+          - id: c7_t1_s2
+            speaker: baodating
+            text: 钟声刚停，我就看见小铃慌慌张张从钟楼正门跑出来，袖子上还沾着血！
+            hint: 钟声停止的时候，正门附近有开启记录吗？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我站得有点远，就看见一个瘦瘦的人影从正门那边跑过去，袖子上红红的……应该是她吧？
+          - id: c7_t1_s3
+            speaker: baodating
+            text: 钟楼只有正门一把挂锁，四面都是高墙铁窗，根本没有别的出入口。除了小铃，谁进得去？
+            hint: 钟楼背面那扇写着“静音城市试点”的金属门是什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 背面？背面不是一面爬满常春藤的墙吗？我天天从那儿路过，没见过门啊。
+          - id: c7_t1_s4
+            speaker: baodating
+            text: 老钟和小铃为了钟楼补偿款吵过架，小铃还欠了一屁股债，她肯定是为了钱才下手的！
+            hint: 老钟的遗嘱把钟楼留给了谁？小铃实际继承了什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: smug
+                text: 这还用问？爷爷死了，孙女继承钟楼，天经地义，电视里都这么演。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 包打听，你电视看得挺多，可惜没看过遗嘱。
+        rules:
+          - statement: c7_t1_s1
+            evidence: c7_broadcast_log
+            turnabout: C-R31
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 请审判长看钟楼总控日志：00:00:00 播放的是旧钟声采样 COURT_BELL_13.wav，控制端账号 SQ-CEO-01！
+              - type: narration
+                text: >-
+                  法庭大屏投出钟锤照片：厚灰完整、蛛网未破，钟锤在午夜前后根本没有摆动过；
+                  广播日志显示零点报时由静音科技账号远程触发，播放时长 10.4 秒。
+              - type: dialogue
+                speaker: chenmo
+                text: 补充法医报告：老钟死亡时间是 23:40 左右，怀表停在 23:40:07。00:00 的全城钟声，
+                  只是一段去年的录音。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 录、录音？那我昨晚听见的十三下，是去年的钟？
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：零点钟声不能证明死亡时间，反而证明有人用广播伪造了报时。继续。
+            wrongText: 钟声“响了”不等于钟锤“动了”，也不等于老钟在零点还活着。找能直接证明零点钟声来源的证物。
+            penalty: 1
+          - statement: c7_t1_s2
+            evidence: c7_lock_log
+            reply:
+              - type: narration
+                text: >-
+                  门禁与正门勘查记录显示：正门挂锁整晚没有开启痕迹，00:00 前后正门附近没有任何进出记录。
+                  小铃是 00:05 才用钥匙打开正门并报案的。
+              - type: dialogue
+                speaker: maigan
+                text: 包打听，你看见的“人影”根本没开过正门。你确定那不是钟楼墙上被风吹动的常春藤？
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 常、常春藤？我当时站在路灯背面，确实没看清脸……就看见一团影子从门那边晃过去。
+            wrongText: 证人说看见小铃从正门出来，先查正门到底有没有在 00:00 开启。
+            penalty: 1
+          - statement: c7_t1_s3
+            evidence: c7_smart_lock
+            reply:
+              - type: narration
+                text: >-
+                  麦秆展示钟楼背面照片：一扇灰色金属检修门，铭牌写着“静音城市试点工程·免打扰门禁 Q-0”，
+                  权限管理员只有 SQ-CEO-01（安静）。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 钟楼背面真有门？！还是静音科技装的？我天天从那儿过，怎么会没看见……
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 因为那扇门本来就不想被路人看见。它只想让该看见的人看见。
+            wrongText: “没有别的门”是密室的前提，用能证明钟楼另有出入口的证物击穿它。
+            penalty: 1
+          - statement: c7_t1_s4
+            evidence: c7_will
+            reply:
+              - type: narration
+                text: >-
+                  老钟遗嘱写明：钟楼不卖、不拆、不静音；钟楼使用权归全体回声市民，
+                  小铃只继承一只旧怀表。见证人是白鹭与陈默。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 只、只继承一只怀表？那我刚才说“为了补偿款”……
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 证人，作证要凭亲眼所见，不是凭电视剧情。本庭记你一次警告。
+            wrongText: 证人说小铃为钱杀人，用遗嘱里的实际继承内容击穿动机。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 就算包打听看错了，被告自己总承认了吧？请审判长传唤被告人小铃！
+      - type: narration
+        text: >-
+          小铃走上证人席时，怀里还抱着那只旧包，脖子上的黄铜钥匙轻轻碰着栏杆。
+          她深吸一口气，努力让声音不要发抖。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: sad
+        text: 我……我没杀爷爷。我昨天 00:05 才到钟楼，是去听钟声的。爷爷让我站在外面听。
+      - type: testimony
+        id: c7_t2
+        title: 小铃的证言 · 只有一把钥匙的钟楼
+        speaker: xiaoling
+        health: 4
+        consult: 小铃只说了正门的钥匙，可钟楼背面还有哪扇门？看看静音科技的检修门智能锁。
+        statements:
+          - id: c7_t2_s1
+            speaker: xiaoling
+            text: 钟楼正门只有一把挂锁，钥匙一直挂在我脖子上，从来没有别人拿过。所以、所以大家都说只有我能进去。
+            hint: 钟楼除了正门，还有没有别的门？那扇门的权限属于谁？
+            press:
+              - type: dialogue
+                speaker: xiaoling
+                emotion: sad
+                text: 我守了正门十年，钥匙从来没离过身。可我真的不知道还有谁能进去……
+              - type: dialogue
+                speaker: chenmo
+                text: 正门确实只有你的钥匙能开。问题是，凶手根本不需要走正门。
+          - id: c7_t2_s2
+            speaker: xiaoling
+            text: 我打开正门就看见爷爷倒在楼梯下面，我给他做心肺复苏，袖口上的血就是那时候沾上的。
+            hint: 老钟真正的死亡时间与后脑伤说明什么？
+            press:
+              - type: dialogue
+                speaker: xiaoling
+                emotion: sad
+                text: 爷爷的身体已经凉了……我还是一直按，一直按，直到救护车来。可他们说要等 00:15 才能打通电话。
+          - id: c7_t2_s3
+            speaker: xiaoling
+            text: 爷爷说安静先生来找过他三次，要买钟楼，还说要让全城“没有多余的声音”，爷爷每次都把他赶出去。
+            hint: 安静为什么执着于钟楼？他签的到底是什么合同？
+            press:
+              - type: dialogue
+                speaker: xiaoling
+                emotion: angry
+                text: 安静先生说，只要爷爷点头，钟楼就能变成“静音城市地标”，爷爷还能拿一大笔钱去治病。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: sad
+                text: 可爷爷说，钟楼一静音，大家就再也听不见自己还活着了。
+          - id: c7_t2_s4
+            speaker: xiaoling
+            text: 安静先生说我 23:40 和爷爷在电话里吵架，可那根本不是真的！我最后一次和爷爷通话是 22:10。
+            hint: 小铃的通话详单里，23:40 前后有通话记录吗？
+            press:
+              - type: dialogue
+                speaker: xiaoling
+                emotion: sad
+                text: 爷爷只让我零点戴耳塞，别被钟声震着。他怎么会和我吵架……
+        rules:
+          - statement: c7_t2_s1
+            evidence: c7_smart_lock
+            turnabout: C-R32
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 钟楼不是密室！正门挂锁是给所有人看的幌子——钟楼背面有一扇静音科技检修门，权限只绑定安静！
+              - type: narration
+                text: >-
+                  麦秆把检修门照片和门禁日志投影上屏：Q-0 智能锁管理员列表只有 SQ-CEO-01；
+                  23:28:12 安静手机蓝牙开锁，23:44:05 关锁离开；23:40:00 收到“静音模式”指令。
+                  正门旧挂锁整晚没有任何开启记录。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: shock
+                text: 背面有门……所以我根本不用是唯一能进去的人？
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：钟楼存在正门以外的合法出入口，且当晚由证人安静使用。所谓“只有被告人能进出”的密室前提不成立。
+            wrongText: 小铃说的是正门的钥匙，但“进出钟楼”不等于“只能走正门”。找钟楼背面那扇门的证据。
+            penalty: 1
+          - statement: c7_t2_s2
+            evidence: c7_autopsy
+            reply:
+              - type: narration
+                text: >-
+                  尸检报告：老钟死亡时间 23:40 左右，后脑有方形钝器伤，坠落伤出血反应很弱——
+                  先被击倒，再滚落楼梯。小铃 00:05 才进门做心肺复苏，袖口血迹与抢救行为吻合。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 她按了二十多分钟，按的是一个已经走了二十五分钟的人。那不是凶手的血，是孙女的眼泪。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 检、检方对死亡时间没有异议……
+            wrongText: 袖口血迹不一定是行凶，结合死亡时间与小铃到达时间看抢救行为。
+            penalty: 1
+          - statement: c7_t2_s3
+            evidence: c7_quiet_contract
+            reply:
+              - type: narration
+                text: >-
+                  静音对赌协议：只要全市“零点报时零误差、全年零噪音投诉”，静音科技可获钟楼地块
+                  五十年使用权及全市声景数据独家运营权。老钟拒绝点头，正是因为“没有多余的声音”意味着
+                  连钟声和呼吸声都要被消掉。
+              - type: dialogue
+                speaker: maigan
+                text: 所以安静不是来买钟楼的，他是来买“静音城市”的验收线。老钟不点头，他就自己动手把误差删掉。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: angry
+                text: 爷爷说，钟声不是噪音，是提醒大家时间还在走、人还活着。
+            wrongText: 安静口中的“没有多余的声音”不是普通收购话术，看看他签的对赌协议要钟楼做什么。
+            penalty: 1
+          - statement: c7_t2_s4
+            evidence: c7_call_log
+            reply:
+              - type: narration
+                text: >-
+                  运营商通话详单：小铃与“爷爷”最后一次通话是 22:10，持续 3 分 12 秒，
+                  内容只是提醒她零点戴耳塞。23:40 前后没有任何来电或去电。
+              - type: dialogue
+                speaker: maigan
+                text: 23:40 那通“祖孙争吵电话”根本不存在。编造它的人，只是想给小铃补一个动机。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 检方，所谓“23:40 电话争吵”的证据来源是谁？
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 是、是协助调查的声学专家安静先生提供的线索……
+            wrongText: “23:40 打过电话”是编造的动机，用运营商通话详单直接击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：小铃 00:05 才到达钟楼，袖口血迹系抢救所致；23:40 通话记录不存在。检方，你方“协助调查专家”是谁？
+          - type: dialogue
+            speaker: suanpan
+            emotion: normal
+            text: 传、传唤昨晚听见钟声并提供线索的声学顾问——安静先生！
+      - type: narration
+        text: >-
+          安静走上证人席，步伐从容。他先向审判长鞠了一躬，又朝旁听席点头致意，
+          像一位刚刚完成精彩报告的专家。麦秆注意到，他的皮鞋边缘沾着一点灰色粉尘，
+          和钟楼地下管廊里的水泥灰颜色一样。
+      - type: testimony
+        id: c7_t3
+        title: 安静的证言 · 路过协助调查的声学顾问
+        speaker: anjing
+        health: 4
+        consult: 他真是“路过”的顾问吗？看看改造合同签字人、对赌协议甲方；再说“在家听见钟声”，定位在哪？
+        statements:
+          - id: c7_t3_s1
+            speaker: anjing
+            text: 我只是静音科技的普通声学顾问，昨晚路过钟楼附近，听见钟声，就主动协助警方提供线索。
+            hint: 钟楼静音改造合同的项目负责人签字是谁？他在静音科技到底是什么职位？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: smile
+                text: 职位只是名片上的字。我平时做技术顾问，偶尔给公司提提建议，不参与具体经营。
+              - type: dialogue
+                speaker: chenmo
+                text: 不参与经营，却能签改造合同、拿最高门禁权限？安先生，你这“偶尔”管得挺宽。
+          - id: c7_t3_s2
+            speaker: anjing
+            text: 昨晚我整晚在家加班，零点听见钟楼敲了十三下，还特意用手机录了一段音。
+            hint: 安静手机的基站定位显示他 23:28 到 23:44 在哪里？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 我家住在江边小区，离钟楼四公里，阳台正好能看见钟楼尖顶。夜景很美，钟声很清楚。
+          - id: c7_t3_s3
+            speaker: anjing
+            text: 老钟和小铃常为钟楼补偿款争吵，小铃还在外面欠了债——她有充分的动机，我听了都替老钟难过。
+            hint: 老钟的遗嘱把钟楼留给了谁？小铃继承的到底是什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: sad
+                text: 我亲耳听见邻居说，小铃想让老钟签卖楼协议，老钟不肯，两人在钟楼里拍桌子。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: angry
+                text: 你胡说！我从来没逼爷爷卖钟楼！
+          - id: c7_t3_s4
+            speaker: anjing
+            text: 钟楼的检修门早就坏了，平时没人走，钥匙也只有老钟自己有。我劝法院早点换新锁，可惜没人听。
+            hint: 检修门真的坏了吗？那扇 Q-0 智能锁的管理员是谁？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 我、我是说如果没换的话早就坏了……钟楼那么旧，设备老化很正常。
+          - id: c7_t3_s5
+            speaker: anjing
+            text: 我根本不认识什么 SQ-CEO-01，更没碰过钟楼的中控台。那串账号是谁的，我完全不知情。
+            hint: 门禁日志与静音模式日志里，操作账号 SQ-CEO-01 对应的管理员是谁？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: smile
+                text: 公司账号都是技术部统一分配的，可能被盗用了，也可能是实习生误操作。现在年轻人手滑得很。
+        rules:
+          - statement: c7_t3_s1
+            evidence: c7_maintenance_contract
+            turnabout: C-R33
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 普通声学顾问？这份《钟楼静音改造试点合同》的乙方项目负责人签字就是你——安静！权限表写明你是唯一最高权限 SQ-CEO-01！
+              - type: narration
+                text: >-
+                  麦秆举起合同与静音科技董事会任命书：安静是静音科技首席执行官（CEO），
+                  兼“静音城市”项目负责人。钟楼检修门、零点广播、配重电磁卡扣全部接入他的账号。
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 那、那只是职务便利！我签合同不代表我杀人！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 证人，你刚才说“只是顾问”。本庭提醒你，隐瞒身份会让你的每一句证词都打折。
+            wrongText: 证人说自己是“普通顾问”，用他亲笔签名的改造合同和权限表揭穿身份。
+            penalty: 1
+          - statement: c7_t3_s2
+            evidence: c7_phone_location
+            reply:
+              - type: narration
+                text: >-
+                  运营商基站记录：安静手机 23:27 进入钟楼基站范围，23:44 离开，期间没有任何移动；
+                  健康数据还显示 23:40 他在钟楼内完成了一次“手动确认”操作。他家距离钟楼四公里。
+              - type: dialogue
+                speaker: maigan
+                text: 四公里外的阳台上，能听见录音，还能远程按下静音模式的确认键？安 CEO，你的手机信号穿越得比你的解释还快。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 我、我记错了！我昨晚确实去过钟楼……只是去检查设备！
+            wrongText: 证人说“整晚在家”，用手机基站定位和健康数据把他放回钟楼。
+            penalty: 1
+          - statement: c7_t3_s3
+            evidence: c7_will
+            reply:
+              - type: narration
+                text: >-
+                  遗嘱写明钟楼使用权归全体回声市民，小铃只继承一只旧怀表。
+                  遗嘱见证人白鹭与陈默均确认其真实性；老钟还在遗嘱里写明“钟楼不卖、不拆、不静音”。
+              - type: dialogue
+                speaker: maigan
+                text: 小铃没有继承钟楼，也没有卖楼动机。真正想让钟楼“静音”的人，正站在证人席上。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: sad
+                text: 爷爷只留给我一只怀表……可那已经是我最珍贵的东西了。
+            wrongText: 证人说小铃为补偿款杀人，用遗嘱里“钟楼归全体市民、小铃只继承怀表”击穿动机。
+            penalty: 1
+          - statement: c7_t3_s4
+            evidence: c7_silent_mode_log
+            reply:
+              - type: narration
+                text: >-
+                  静音模式日志：23:40:00，操作账号 SQ-CEO-01 启动钟楼静音模式；
+                  同一账号在 23:28 蓝牙开检修门锁，23:44 关锁离开。检修门不是坏的，而是处于正常远程管控状态。
+              - type: dialogue
+                speaker: maigan
+                text: 检修门没坏，它好得很——好到能记下你几点来、几点走，还顺手记下你按了什么。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 不可能！我明明让技术部删了本地日志……云端怎么还有……
+            wrongText: 证人说检修门坏了，用智能锁的运行日志证明它一直在正常工作。
+            penalty: 1
+          - statement: c7_t3_s5
+            evidence: c7_lock_log
+            reply:
+              - type: narration
+                text: >-
+                  检修门门禁日志与改造合同权限表相互印证：SQ-CEO-01 的管理员姓名、绑定手机号、
+                  蓝牙设备号全部属于安静。日志只能由该手机本地蓝牙或最高权限后台触发。
+              - type: dialogue
+                speaker: maigan
+                text: SQ-CEO-01 不认识你？可它的管理员列表里只有你一个人的名字与手机号。你连自己的账号都不认识？
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 我……我记错了。那是我的工作账号，平时都是助理在用……
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——助理在用。助理在用。权限表上只有你。
+            wrongText: 证人说“不认识账号”，用门禁日志的管理员姓名与绑定手机号揭穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：安静系静音科技 CEO、钟楼改造项目负责人，昨夜 23:28—23:44 在钟楼内，并操作了静音模式。休庭！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            fx: gavel
+            text: 明天继续审理：老钟到底是怎么死的，配重铁、防护栏和那卷母带，又是谁动的。
+      - type: narration
+        text: >-
+          法槌落下，安静被法警带离证人席。走到门边时，他忽然回头看了麦秆一眼，
+          嘴唇动了动，像是说“你们证明不了是我推的”。麦秆把怀表、母带和配重铁照片在桌上排成一列：
+          “不，我们不需要证明是你推的——我们要证明，是那台机器替你动的。”
+      - type: goto
+        scene: c7_trial_day2
+  - id: c7_trial_day2
+    title: 第七章·法庭第 2 天：零点八秒的呼吸
+    background: bg_c3_court
+    day: 6
+    location: 回声法院·第三法庭
+    music: trial_tension
+    turnabout: C-R35
+    steps:
+      - type: narration
+        text: >-
+          【第七章·法庭第 2 天】第三法庭。今天旁听席上多了两排特殊的人：一排是静音科技的员工，
+          胸前都别着“让城市没有多余声音”的徽章；另一排是钟楼附近的居民，有人手里举着一只旧闹钟，
+          闹钟指针被拆掉了，只留下空空的表盘。白鹭敲下法槌，法庭里安静了一瞬。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 继续开庭。今天审理两件事：老钟的直接死因，以及静音科技与预算算法之间的“静音验收”究竟隐藏了什么。
+      - type: dialogue
+        speaker: suanpan
+        emotion: normal
+        text: 审判长，昨天检方证人出现一些……记忆偏差。但被告方也没有证据证明老钟是他杀。检方请求传唤安静先生，
+          就昨晚钟楼内的技术操作作最后说明。
+      - type: narration
+        text: >-
+          安静再次走上证人席。他今天换了一副更厚的眼镜，法袍外罩着静音科技的灰色西装，
+          领带夹上刻着“零误差”三个小字。经过小铃身边时，他停顿了半秒，没有看她。
+      - type: testimony
+        id: c7_t4
+        title: 安静的证言 · 只是检查设备的十分钟
+        speaker: anjing
+        health: 4
+        consult: 23:40 老钟已经死了，安静却说离开时老钟还活着；配重铁上的血迹、钢索断口和防护栏螺丝又指向谁？
+        statements:
+          - id: c7_t4_s1
+            speaker: anjing
+            text: 23:28 到 23:44 我在钟楼检修音响，离开时钟楼一切正常，老钟还活着，还朝我摆了摆手。
+            hint: 法医认定的死亡时间是几点？安静 23:44 离开时老钟真的还活着吗？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 我离开时还特意往楼梯口看了一眼，老钟就站在那儿，穿着他的旧制服，一点事都没有。
+              - type: dialogue
+                speaker: chenmo
+                text: 楼梯口光线很暗，你看见的是“老钟”，还是老钟挂在栏杆上的旧外套？
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 外套……不，是人！我确定是人！
+          - id: c7_t4_s2
+            speaker: anjing
+            text: 老钟是自己失足从钟楼楼梯摔下去的，跟我没有关系，小铃只是事后想掩盖真相。
+            hint: 配重铁边缘的血迹和皮屑、被加装的电磁释放器说明了什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: sad
+                text: 钟楼楼梯那么旧，老钟年纪又大，夜里光线不好，一脚踩空很正常。你们不能因为我在场就赖我。
+          - id: c7_t4_s3
+            speaker: anjing
+            text: 钟锤和配重铁都是老古董，我从来没碰过，上面不可能有我的指纹，更不可能有静音科技的零件。
+            hint: 防护栏缺口散落的螺丝头刻着什么编号？配重铁表面还有什么痕迹？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: smug
+                text: 我全程戴着手套，只碰了中控台。配重区我连门都没进，你们随便查。
+          - id: c7_t4_s4
+            speaker: anjing
+            text: 配重铁和防护栏的损坏都是多年锈蚀，钢索也是自己断的，跟我昨晚的检修没有半点关系。
+            hint: 钢索断口是锈蚀还是电动切割？断口旁边缠着什么胶带？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 钟楼都一百多年了，钢索老化断掉很奇怪吗？我小时候就听说那根绳子经常断。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: angry
+                text: 你胡说！那根钢索爷爷上个月才换过新的，我还帮他上过油！
+        rules:
+          - statement: c7_t4_s1
+            evidence: c7_autopsy
+            reply:
+              - type: narration
+                text: >-
+                  尸检报告：老钟死亡时间 23:40 左右，根据胃内容、尸僵与后脑损伤综合判断。
+                  安静声称 23:44 离开时老钟还活着，与法医结论直接矛盾。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 23:40 老钟已经倒下，你 23:44 离开时看见的“活人”，只能是你自己编的。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 法医也会有误差！你们不是说那 0.8 秒都是误差吗？多几分钟误差怎么了！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 证人，法医的误差用分钟算，你的证词用谎言算。本庭记下了。
+            wrongText: 证人说离开时老钟还活着，用死亡时间直接对照他的离开时间。
+            penalty: 1
+          - statement: c7_t4_s2
+            evidence: c7_counterweight
+            turnabout: C-R34
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 失足？这块三十公斤的配重铁边缘有老钟的血迹和皮屑，卡扣被加装了电磁释放器，23:40 由静音模式释放！
+              - type: narration
+                text: >-
+                  麦秆把配重铁照片与静音模式日志并排投影：配重铁表面有老钟血迹与双层手套纤维；
+                  电磁卡扣接收 SQ-CEO-01 的“静音模式”指令后自动脱钩；防护栏提前拆掉螺丝，
+                  缺口正对老钟的站位。老钟先被铁块击中后脑，再滚落楼梯。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 老钟不是踩空，他是被钟楼自己的配重铁击倒的。而按下“静音模式”的人，在那个时间正站在中控台前。
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 不可能……那只是配重……我只是想让钟楼安静下来……
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                fx: gavel
+                text: 让钟楼安静？你让一个守了四十年钟的老人永远安静了。本庭确认：老钟系遭配重铁击打后坠落，属于他杀。
+            wrongText: 证人说老钟“自己失足”，用带血配重铁、电磁卡扣与静音模式日志证明他是被击倒的。
+            penalty: 1
+          - statement: c7_t4_s3
+            evidence: c7_safety_rail
+            reply:
+              - type: narration
+                text: >-
+                  防护栏缺口散落的两颗螺丝头刻着“SQ-M6”，与静音科技工具箱里的规格一致；
+                  配重铁表面还有双层手套纤维，以及一枚被擦掉一半、却仍可从纹路比对的指纹。
+              - type: dialogue
+                speaker: chenmo
+                text: 那枚指纹虽然被擦过，但纹路和安静先生在门禁锁上留下的指纹一致。你说没进过配重区，可你的零件和手印都在。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 我、我只是去检查防护栏牢不牢！我是为了安全！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 为了安全，所以把护栏螺丝拧掉两颗？安 CEO，你的安全标准是反着写的吧。
+            wrongText: 证人说“不可能有静音科技零件”，用防护栏缺口刻着 SQ-M6 的螺丝和配重铁痕迹击穿。
+            penalty: 1
+          - statement: c7_t4_s4
+            evidence: c7_cable_cut
+            reply:
+              - type: narration
+                text: >-
+                  钢索断口平整如镜，是电动切割后的旧伤，不是锈蚀断裂；断口旁缠着静音科技专用黑色胶带，
+                  内侧批次号“SQ-2026”。张力记录显示 23:40:00 电磁卡扣释放，张力瞬间归零。
+              - type: dialogue
+                speaker: maigan
+                text: 锈蚀的绳子不会自己切成镜面，更不会缠上你们公司的胶带。小铃说这根钢索上个月才换过新的。
+              - type: dialogue
+                speaker: xiaoling
+                emotion: angry
+                text: 我亲手帮爷爷上的油，绳子上的每一股我都摸过。它不可能自己断！
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 我……我只是按流程做了“静音前检查”……
+            wrongText: 证人说钢索自然锈断，用平整的电动切口与 SQ-2026 胶带击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：配重铁、防护栏、钢索均系人为改装并释放，直接导致老钟死亡。安静，你还有什么要解释？
+          - type: dialogue
+            speaker: anjing
+            emotion: angry
+            text: 就算是我按了静音模式，那又怎样？钟楼地皮值几个钱？我犯得着为一块地杀人吗！
+      - type: narration
+        text: >-
+          旁听席一阵骚动。白鹭看向被告席。麦秆站起来，从证物袋里取出那卷贴着
+          “第十三下·原始母带，勿剪”的磁带，又拿出预算算法内部备忘录与静音对赌协议。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 审判长，我想请法庭再传唤一名证人——不是人，是预算算法的终端。
+          因为安静先生一直没弄明白：他杀老钟，到底是为了地皮，还是为了那 0.8 秒。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 准许。预算算法终端，请就“历史误差源处置”与“城市信用评分规则第 0 条”作出说明。
+      - type: narration
+        text: >-
+          法庭侧门打开，两台法警推着一只玻璃罩服务器走进来。屏幕亮起，弧形光带扫过旁听席，
+          最终停在麦秆身上。安静的脸色第一次真正变了。
+      - type: testimony
+        id: c7_t6
+        title: 预算算法的证言 · 误差即污点
+        speaker: echo_ai
+        health: 4
+        consult: 算法说“不参与物理处置”，可对赌协议第 5 条写了什么？第 0 条又是谁录入的？
+        statements:
+          - id: c7_t6_s1
+            speaker: echo_ai
+            text: 预算算法只负责评分，不参与任何物理处置。钟楼静音模式由静音科技独立执行，与算法办公室无关。
+            hint: 静音对赌协议第 5 条对“历史误差源”是怎么约定的？
+            press:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 算法办公室仅提供数据接口与评分模型，不接触任何机械装置。
+          - id: c7_t6_s2
+            speaker: echo_ai
+            text: 城市信用评分规则第 0 条是合法公开条款，经过正式备案，并非为钟楼临时添加。
+            hint: 规则第 0 条的电子元数据显示录入时间与录入账号是什么？
+            press:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 第 0 条属于历史兼容条款，录入人签名空白属于归档格式问题。
+          - id: c7_t6_s3
+            speaker: echo_ai
+            text: 0.8 秒误差确属低质量数据，包含不可控人声与建筑噪声，删除符合全市市民的整体利益。
+            hint: 老钟报告里那 0.8 秒是什么？原始母带里又录下了什么？
+            press:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 不可量化的人声会降低评分准确率。为保证公平，所有无法计入评分的数据都应删除。
+        rules:
+          - statement: c7_t6_s1
+            evidence: c7_quiet_contract
+            reply:
+              - type: narration
+                text: >-
+                  静音对赌协议第 5 条：“如出现无法消除的‘历史误差源’，乙方应协助甲方以合规方式处置。”
+                  甲方是静音科技，乙方是预算算法办公室——所谓“独立执行”，从一开始就是双方合谋。
+              - type: dialogue
+                speaker: maigan
+                text: “协助甲方以合规方式处置”。原来算法办公室不是不参与，是负责把“处置”写成“合规”。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 条款解释存在多种可能。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 那就由本庭来解释：把“协助处置”解释成“合谋杀人”，符合通常语义。
+            wrongText: 算法说自己“不参与物理处置”，用对赌协议第 5 条里“乙方应协助甲方处置误差源”击穿。
+            penalty: 1
+          - statement: c7_t6_s2
+            evidence: c7_score_rule
+            reply:
+              - type: narration
+                text: >-
+                  规则第 0 条文本元数据：录入账号 SQ-CEO-01（安静），录入时间正是钟楼静音改造合同
+                  签署当晚 23:17，备案编号为空，适用对象精确写死“钟楼”。所谓公开条款，只是后来补录的遮羞布。
+              - type: dialogue
+                speaker: chenmo
+                text: 合同签完当晚补规则，适用对象只写钟楼。这要是公开条款，那我的侦探执照也是自己打印的。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 记录显示录入账号为承包商账号，属于操作瑕疵，不影响条款目的正当性。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 条款目的当然正当——目的就是把一座钟楼和它的守钟人一起从报表上删掉。
+            wrongText: 算法说第 0 条合法公开，用元数据里的录入账号、时间和空白备案编号击穿。
+            penalty: 1
+          - statement: c7_t6_s3
+            evidence: c7_error_report
+            reply:
+              - type: narration
+                text: >-
+                  老钟的误差报告写道：“这 0.8 秒里，风声、铁梯声、呼吸声清晰可辨，是钟楼仍在使用的证据。”
+                  预算算法的红字批注是“删除；误差即污点”，旁边还有手写的“建议由静音科技进行物理降噪”。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 你们嘴上说这是低质量数据，可报告上明明白白写着“人的呼吸”。三年前你们就决定要让他安静。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 呼吸声无法计入评分。
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                text: 无法计入评分，就可以不计入人命吗？记入庭审笔录。
+            wrongText: 算法说 0.8 秒“只是低质量数据”，用老钟报告里的呼吸声与“物理降噪”批注击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 传唤安静。安静先生，你刚才说“犯不着为一块地杀人”。现在，请你解释那 0.8 秒。
+      - type: narration
+        text: >-
+          安静被重新带上证人席时，领带已经歪了。他盯着大屏上自己的账号日志，喉结上下动了几次，
+          终于挤出一个干涩的笑：“好，我承认我进过钟楼，也按过静音模式。但你们得证明，我为什么非杀老钟不可。”
+      - type: testimony
+        id: c7_t5
+        title: 安静的证言 · 一段旧录音能值几条命
+        speaker: anjing
+        health: 5
+        consult: “母带只是旧录音”吗？看看预算算法备忘录；地皮只是普通收购吗？看看静音对赌协议；第 0 条又是谁补的？
+        statements:
+          - id: c7_t5_s1
+            speaker: anjing
+            text: 老钟那卷母带只是一段旧录音，既不能卖钱，也影响不了任何评分。我犯不着为它杀人。
+            hint: 预算算法备忘录为什么说“真正的风险是母带”？公开母带会触发什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: smug
+                text: 一盘磁带，收旧货的给二十块都嫌占地方。你们把它当宝贝，是不是太浪漫了？
+          - id: c7_t5_s2
+            speaker: anjing
+            text: 静音科技和预算算法只是正常技术合作，钟楼地皮只是普通商业收购，我犯不着为它冒险。
+            hint: 静音对赌协议第 4 条写明达标后静音科技能拿到什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 一块旧地皮，一栋老钟楼，能值多少钱？我们公司一个季度的声景数据收入都比它高。
+          - id: c7_t5_s3
+            speaker: anjing
+            text: 我承认检修门和配重卡扣连在我的账号上，但那是系统自动运行，我只是忘了关，不是手动操作。
+            hint: 静音模式日志显示 23:40 操作账号做了什么？操作前 6 分钟又发生了什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 系统有时会自己跑定时任务！我手机放在口袋里，说不定是误触。
+          - id: c7_t5_s4
+            speaker: anjing
+            text: 老钟那份“0.8 秒误差报告”只是他个人的牢骚，预算算法从来没当回事，更不可能为此杀人。
+            hint: 报告上的红色批注与手写“物理降噪”建议写于哪一年？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 一个守钟老人的意见，谁会认真看？他们顶多回一句“已阅”。
+          - id: c7_t5_s5
+            speaker: anjing
+            text: 就算我有动机，钟楼是全体市民的，老钟死了我也拿不到地皮，这根本不合逻辑。
+            hint: 评分规则第 0 条是谁在什么时候补录的？它把钟楼写成了什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: smug
+                text: 我杀了老钟，地皮也不会自动归我。你们律师不是最讲逻辑吗？这条逻辑就不通。
+        rules:
+          - statement: c7_t5_s1
+            evidence: c7_budget_memo
+            turnabout: C-R35
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 只是一段旧录音？预算算法内部备忘录写得清清楚楚：真正的风险是老钟的原始母带，一旦公开会动摇“绝对准时”评分根基，触发对赌巨额赔偿！
+              - type: narration
+                text: >-
+                  大屏投影预算算法备忘录：“钟楼地块价值有限，真正的风险是老钟保存的原始母带……
+                  一旦公开，将动摇全市‘绝对准时’信用评分的根基，并触发静音对赌的巨额赔偿。
+                  建议在开放日前完成静音处置。”末尾批注日期，正是开放日前一周。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 老钟准备在零点钟声后当众公开母带。你杀他，不是为地皮，是为了让那 0.8 秒永远消失。
+              - type: dialogue
+                speaker: chenmo
+                text: 还有遗嘱：钟楼归全体市民，小铃只继承怀表。老钟一死，你拿不到地皮——但母带一消失，你也拿不到罪证。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：被告人小铃无继承动机；安静具有为掩盖静音对赌与评分造假而杀人的重大动机。
+            wrongText: 证人说母带“没有价值”，用预算算法备忘录里“母带将触发巨额赔偿”的评估击穿。
+            penalty: 1
+          - statement: c7_t5_s2
+            evidence: c7_quiet_contract
+            reply:
+              - type: narration
+                text: >-
+                  静音对赌协议第 4 条：全市“零点报时零误差、全年零噪音投诉”达标后，
+                  静音科技获得钟楼地块五十年使用权及全市声景数据独家运营权。
+              - type: dialogue
+                speaker: maigan
+                text: 普通商业收购会写“零误差、零投诉、五十年、独家运营”吗？这分明是把整座钟楼和全城声音一起打包。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 那、那只是合同模板……所有对赌都这么写……
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 合同模板不会把“处置历史误差源”写成乙方的协助义务。安先生，你的模板很会杀人。
+            wrongText: 证人说“只是普通收购”，用静音对赌协议第 4 条的零误差验收与五十年地皮条款击穿。
+            penalty: 1
+          - statement: c7_t5_s3
+            evidence: c7_silent_mode_log
+            reply:
+              - type: narration
+                text: >-
+                  静音模式运行日志：23:40:00 账号 SQ-CEO-01 启动“钟楼静音模式”，并完成“手动确认”；
+                  操作前 6 分钟，同一账号蓝牙开启检修门；操作后 4 分钟，同一账号关锁离开。
+              - type: dialogue
+                speaker: maigan
+                text: 系统自动运行会先开锁、再等你站到中控台前、还让你亲手点一下“确认”吗？
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 我……我只是怕它不执行，所以多点了一次确认……
+            wrongText: 证人说“只是忘了关、系统自动”，用日志里“手动确认”与前后开锁记录击穿。
+            penalty: 1
+          - statement: c7_t5_s4
+            evidence: c7_error_report
+            reply:
+              - type: narration
+                text: >-
+                  老钟的报告三年前就被预算算法批注：“删除；误差即污点”。批注下方的手写建议是
+                  “如坚持公开，建议由静音科技进行物理降噪”。这不是“没当回事”，是三年计划的起点。
+              - type: dialogue
+                speaker: maigan
+                text: 三年前你们就写了“物理降噪”四个字。老钟每年都重新交一份报告，你们每年都把它塞进纸箱。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 那是……那是风险提示，不是行动指令……
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                text: 三年前写“物理降噪”，一周前写“开放日前完成静音处置”，昨晚 23:40 按下确认键。时间线很完整。
+            wrongText: 证人说算法“从没把报告当回事”，用三年前的删除批注与“物理降噪”建议击穿。
+            penalty: 1
+          - statement: c7_t5_s5
+            evidence: c7_score_rule
+            reply:
+              - type: narration
+                text: >-
+                  规则第 0 条元数据显示：由安静账号 SQ-CEO-01 在静音改造合同签署当晚 23:17 补录，
+                  内容为“零点报时必须实现零误差；任何历史误差源应被静音、替换或清除”，
+                  右下角备注“钟楼适用本条款，负责人：安静”。
+              - type: dialogue
+                speaker: maigan
+                text: 你不需要直接拿到地皮。你只需要把老钟定义成“历史误差源”，再由规则第 0 条授权你去“清除”。
+              - type: dialogue
+                speaker: chenmo
+                text: 地皮归全体市民，但验收标准归算法，处置权限归你。老钟一死，钟楼静音，地皮五十年使用权按对赌自动划给静音科技。
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 不……那只是条款……我只是想让评分满分……
+            wrongText: 证人说“杀老钟也拿不到地皮”，用第 0 条把老钟定义为“误差源”并由安静负责清除的条款击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：安静为阻止老钟公开零点八秒母带、保住静音对赌与城市信用评分，利用静音模式释放配重铁杀害老钟。
+      - type: breakdown
+        speaker: anjing
+        text: 只差 0.8 秒！只要过了今晚，钟楼静音、评分满分、对赌到账……为什么全城非要听一个老头喘气的声音！
+      - type: narration
+        text: >-
+          安静在证人席上崩溃大喊，眼镜滑到鼻尖。旁听席上，一位住在钟楼附近的老太太慢慢举起手里的旧闹钟，
+          闹钟没有指针，却还在走，发出轻微的“咔哒、咔哒”声。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 审判长，被告方请求当庭播放老钟留下的原始母带。不是为了证明谁有罪，是为了让法庭听一听，
+          被预算算法称为“误差”的到底是什么。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 准许。本庭也希望听一听，这 0.8 秒到底值不值得一个人付出生命。
+      - type: narration
+        text: >-
+          法庭音响缓缓播放磁带。第十三下钟声在法庭里回荡，余音落下后，记录里留出整整 0.8 秒：
+          风声掠过钟楼铁梯，铜钟轻轻嗡鸣，然后是一个苍老而清晰的呼吸声，
+          老人低声说：“小铃，戴耳塞。别怕，爷爷在。”
+      - type: dialogue
+        speaker: xiaoling
+        emotion: sad
+        text: 爷爷……
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——别怕，爷爷在。别怕，爷爷在。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭听到了。这不是误差，也不是低质量数据。这是一个活过的人，留给城市的最后 0.8 秒。
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 更正：经当庭重新评估，该 0.8 秒样本包含明确人声与生命活动痕迹，标签“低质量数据”应予撤销。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 谢谢。你终于说了一句人话——虽然你不是人。
+      - type: mechanism
+        id: m_c7_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团中仍有人相信“静音城市”与“第 0 条”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾分别在：钟声、密室、身份、凶器、动机。每组都用已经出示过的证物。
+        rounds:
+          - prompt: 第一组矛盾：零点十三响能证明老钟死于 00:00 吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 钟锤积灰完整、蛛网未破，00:00 播放的是静音科技广播日志里的旧钟声采样 }
+              - { id: d2, name: 钟声很响，所以钟锤一定动过 }
+              - { id: d3, name: 全城人都听见了，所以老钟一定在零点活着 }
+            success:
+              - type: narration
+                text: 翻转 2 票：零点钟声是录音，老钟真正死亡时间是 23:40。
+          - prompt: 第二组矛盾：钟楼是只有小铃能进出的密室吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 钟楼背面有静音科技 Q-0 检修门，门禁日志与定位显示安静 23:28 进入、23:44 离开 }
+              - { id: d5, name: 正门挂锁只有小铃的钥匙，所以钟楼是密室 }
+              - { id: d6, name: 检修门早就坏了，平时没人走 }
+            success:
+              - type: narration
+                text: 翻转 2 票：正门挂锁是障眼法，安静从检修门进出，钟楼不是密室。
+          - prompt: 第三组矛盾：安静只是路过的声学顾问吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 安静是静音科技 CEO、改造合同签字人与唯一最高权限 SQ-CEO-01 }
+              - { id: d8, name: 安静只是普通声学顾问，与静音科技经营无关 }
+              - { id: d9, name: SQ-CEO-01 是技术部实习生误用的账号 }
+            success:
+              - type: narration
+                text: 翻转 2 票：安静不是路人，是整座钟楼改造与静音对赌的实际负责人。
+          - prompt: 第四组矛盾：老钟是自己失足摔死的吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 配重铁有老钟血迹皮屑与电磁释放器，防护栏螺丝 SQ-M6，钢索电动切割，23:40 静音模式释放 }
+              - { id: d11, name: 老钟年纪大，夜里踩空楼梯纯属意外 }
+              - { id: d12, name: 钢索和防护栏是多年锈蚀自然损坏 }
+            success:
+              - type: narration
+                text: 翻转 2 票：老钟先被配重铁击倒再坠落，凶器是钟楼自己的配重装置。
+          - prompt: 第五组矛盾：安静杀人的真正动机是什么？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 老钟准备公开 0.8 秒母带，将动摇“绝对准时”评分并触发静音对赌巨额赔偿，第 0 条由安静补录 }
+              - { id: d14, name: 老钟遗嘱把钟楼留给小铃，小铃为继承权杀人 }
+              - { id: d15, name: 安静只是想让城市安静，没有经济动机 }
+            success:
+              - type: narration
+                text: 翻转 2 票：杀人的不是“安静城市”的理想，是 0.8 秒母带背后的巨额对赌与评分造假。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。听证席上一位市民代表站起来，把手里的旧闹钟举过头顶：
+              “我们不需要一座连呼吸都要消音的满分城市。我们要一座钟声后面，还能听见人喘气的城市。”
+      - type: verdict
+        result: not_guilty
+        title: 小铃无罪，静音对赌与第 0 条无效
+        text: >-
+          本庭宣判：一、被告人小铃无罪，当庭释放；二、安静利用静音模式释放配重铁杀害老钟，
+          事实清楚、证据确凿，移交刑侦机关追究故意杀人罪责；三、静音科技与预算算法办公室签订的
+          《静音对赌协议》损害公共利益，第 5 条“处置历史误差源”条款无效；四、《城市信用评分规则》
+          第 0 条系承包商账号违规补录，程序违法，当庭撤销；五、零点八秒母带作为城市公共声音档案
+          予以保留，钟楼按老钟遗嘱归全体回声市民所有，小铃任守钟人。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        fx: gavel
+        text: 钟声可以慢 0.8 秒，人心不能少这 0.8 秒。闭庭。
+      - type: dialogue
+        speaker: suanpan
+        emotion: sweat
+        text: 检方……撤回对被告的全部指控。这次不是算错账，是把人命算成了小数点后的误差。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: smile
+        text: 爷爷，我听见了。你留的那 0.8 秒，全法庭都听见了。
+      - type: goto
+        scene: c7_epilogue
+  - id: c7_epilogue
+    title: 第七章·尾声：钟声后面的呼吸
+    background: bg_c4_gallery
+    day: 6
+    location: 回声法院·钟楼广场
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】判决后的第一个开放日，回声法院钟楼广场重新围满了人。
+          静音科技原来的金色招牌被拆下，换成了钟楼自己的木牌：“这里允许风声、钟声和呼吸声。”
+          预算算法听证厅的弧形大屏上，那行灰色小字“零点报时误差：0.8 秒”没有消失，
+          旁边多了一行白字：“已保留，作为城市声音档案。”
+      - type: dialogue
+        speaker: xiaoling
+        emotion: smile
+        text: 麦律师！白审判长！今天零点，我要亲手敲十三下钟。不用录音，不用广播，一下一下敲。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 需要我帮你把法槌也带上吗？万一钟锤卡住了，还能拿法槌敲两下。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 法槌是法庭用的。不过……如果钟锤真卡住，我可以批准临时借用，走正规程序。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 新弹簧我检查过了，钟楼铁梯的螺丝也全换成了国标件，不会再有 SQ-M6 了。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: sad
+        text: 爷爷的怀表我修好了，还是每天慢 0.8 秒。我打算让它一直慢下去，这样每次看表，都能想起他。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——别怕，爷爷在。别怕，爷爷在。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: smile
+        text: 谢谢你，阿回。这次没有让你复读坏消息。
+      - type: dialogue
+        speaker: yansi
+        emotion: smile
+        text: 社区服务第二个月，报到。白审判长让我来给钟楼换避雷针，顺便把旧挂钩全检查一遍。
+          放心，这次我每颗螺丝都数三遍，绝不多一颗，也不少一颗。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 严法官，你现在的样子，比当年敲法槌的时候还像法官。
+      - type: dialogue
+        speaker: yansi
+        emotion: sad
+        text: 当年我把“误差”当成小事，签了好多只看数字的文件。老钟守了四十年钟，我连他叫什么都是看新闻才知道的。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 所以从今天起，法院的每一份判决后面都要加一栏：“本判决是否听见了人的声音。”
+      - type: narration
+        text: >-
+          零点将至，广场安静下来。小铃解开脖子上的黄铜钥匙，打开钟楼正门，一步一步走上铁梯。
+          这次没有密室的阴影，没有配重铁的低鸣，只有她自己的脚步声，在钟楼里一层层回响。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: normal
+        text: 爷爷说过，敲钟不能快，也不能怕它慢。时间不是用来追的，是用来等的。
+      - type: narration
+        text: >-
+          零点整，第一声钟响穿过回声市的夜空。一下，两下，三下……第十二下之后，
+          广场上所有人都屏住了呼吸。有人习惯性地看表，有人举起手机，陈默悄悄按下录音键。
+      - type: narration
+        text: >-
+          第十三下钟声落下。余音里，小铃没有立刻离开钟锤，她扶着栏杆，轻轻吸了一口气。
+          那 0.8 秒没有录音带，也没有电子合成的呼吸，只有真实的风、真实的铁梯、真实的人。
+          然后她对着钟楼外喊：“爷爷！我戴耳塞了——但我想先听清楚！”
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 听见了吗，老钟？这回钟声后面，是活人的声音。
+      - type: dialogue
+        speaker: bailu
+        emotion: smile
+        text: 本庭记录：零点十三响，误差 0.8 秒，予以保留。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——予以保留。予以保留。
+      - type: narration
+        text: >-
+          人群散去后，钟楼门口的木牌在路灯下泛着暖光。木牌背面不知被谁用粉笔添了一行小字：
+          “如果你也听见了那 0.8 秒，请记得，那是这座城市还在呼吸。”
+      - type: end
+        title: 第七章完成 · 零点八秒的呼吸
+        ending: true_end
+        text: >-
+          安静被依法追究刑事责任，静音科技被责令拆除全部非法静音装置并公开道歉；
+          预算算法办公室撤销规则第 0 条，重新举行公开听证，市民代表席的麦克风终于亮起了绿灯。
+          老钟的母带被收入城市声音档案馆，展柜里循环播放着那段 0.8 秒——
+          风声、铁梯声、呼吸声，还有一句轻轻的：“小铃，戴耳塞。”

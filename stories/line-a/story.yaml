@@ -11924,7 +11924,7 @@ scenes:
         speaker: suye
         text: 你拉住了他，也保住了记录器。钟声不是谁家的私产，真相也不是；原铭上写的每一个字，都该回到它真正的主人手里。
       - type: goto
-        scene: epilogue
+        scene: investigation12
 
   - id: investigation12
     title: 调查 · 零点十二响与失声的守夜钟
@@ -14282,7 +14282,7 @@ scenes:
         speaker: suye
         text: 你没有拆凸轮，也没有逃避；你只是第一个走进去、想救他的人。钟声的归来，不该由你替别人背罪。
       - type: goto
-        scene: investigation12
+        scene: epilogue
 
   - id: investigation13
     title: 调查 · 闰日第十三响与两处伤口

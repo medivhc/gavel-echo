@@ -1,22 +1,23 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 四章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案四层反转，20 段反转全部登记。
-# 第 5/10/15/20 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 五章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审五层反转，25 段反转全部登记。
+# 第 5/10/15/20/25 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至四章 · 回声钟楼密室
+  subtitle: 第一至五章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 1
+  version: 2
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
     检方以“23:00 的十二响钟声”和一把裁纸刀锁定凶手。
     苏叶必须在四章庭审中证明：钟声是录音，密室是升降机，
-    凶器是时针，而真正的杀人命令来自二十年前的纵火者。
+    凶器是时针，而真正的杀人命令来自二十年前的纵火者；
+    第五章旧案重审，再从防火柜夹层里的第五页复写纸追出纵火真凶。
 
 characters:
   - id: suye
@@ -110,6 +111,24 @@ characters:
     side: right
     art: { kind: portrait, hair: spiky, accessory: cap, outfit: "#5a2b22", accent: "#f0c9a8", skin: "#d9ae86" }
     aliases: [罗队长, 老罗]
+  - id: xu_qinglan
+    name: 修复师许青岚
+    color: "#9fb3c8"
+    side: right
+    art: { kind: portrait, hair: bun, accessory: glasses, outfit: "#2f3b4a", accent: "#9fb3c8", skin: "#e6c3a0" }
+    aliases: [许修复师, 青岚, 纸张修复师]
+  - id: fang_zhiwei
+    name: 方知微
+    color: "#c98f6a"
+    side: left
+    art: { kind: portrait, hair: bob, accessory: glasses, outfit: "#4a3a30", accent: "#c98f6a", skin: "#e6c3a0" }
+    aliases: [方监理, 知微, 方启明之女]
+  - id: qin_shouyi
+    name: 夜班门房秦守义
+    color: "#8fa6a0"
+    side: center
+    art: { kind: portrait, hair: short, accessory: cap, outfit: "#33403a", accent: "#c8a24c", skin: "#d9ae86" }
+    aliases: [秦伯, 老秦, 门房]
 
 backgrounds:
   - id: courtroom
@@ -338,6 +357,54 @@ evidence:
       执行人：消防员罗大山；警报器位置：钟楼北侧连廊。
       罗大山备注：演习开始前，院长助理顾承业来确认过钟楼门锁。
     art: { kind: document, palette: "#a8b6a0" }
+  - id: p28_ledger_restore
+    name: 账册修复报告
+    desc: 炭化账册夹层里检出复写纸纤维，第五页不是空白页。
+    detail: |
+      修复结论：账册残页边缘有复写纸压痕，原册应为两联。
+      夹层检出蓝色复写纤维，说明还有一份复写副本。
+      封底内衬残留胶痕，曾被固定在防火柜夹层。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p29_carbon_fifth
+    name: 第五页复写残片
+    desc: 复写页写明“旧翼拆改加急”，签批为白川彻。
+    detail: |
+      复写残片抬头：“旧翼拆改工程追加款——第五页”。
+      金额：八十万；签批：白川彻；日期：火灾前一日。
+      页脚备注：“原件存防火柜，复写件交审计员核对。”
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p30_alarm_controller
+    name: 旧翼火警主机日志
+    desc: 火灾前 17 分钟烟感回路被切到“检修旁路”，手动报警才响。
+    detail: |
+      21:12 二层档案间烟感回路切至“检修旁路”，操作码 02。
+      21:29 手动报警按钮按下；21:31 火势蔓延至档案间。
+      值班室钥匙登记：白川彻 21:05 取走防火柜钥匙。
+    art: { kind: register, palette: "#8b7f6a" }
+  - id: p31_key_register
+    name: 防火柜钥匙领用簿
+    desc: 白川彻 21:05 领走钥匙，21:40 归还时铜牌带烧痕。
+    detail: |
+      领用簿：21:05 白川彻领走“旧翼档案间防火柜”钥匙。
+      归还：21:40，铜牌边缘有新烧痕，签名字迹仓促。
+      备注栏：白川彻批“例行盘点”，未列随行人员。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p32_audit_transfer
+    name: 工程款异常划拨回执
+    desc: 火灾次日八十万追加款转入白川亲属的修缮公司。
+    detail: |
+      划拨回执：火灾次日，法院旧翼追加工程款八十万转出。
+      收款方：川衡修缮公司，法人代表为白川彻妻弟。
+      用途栏：“紧急拆除与重建”。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: p33_fang_notebook
+    name: 方启明的审计手记
+    desc: 手记写着“明晚把第五页给白院长过目”，并留了副本位置。
+    detail: |
+      手记：今日 16:50“白院长约我今晚九点核账，他说会把第五页补齐。”
+      页角画着防火柜夹层：“原件烧了就烧了，副本不能烧。”
+      末页夹着一张钟楼旧照片，背面写着“沈砚保管”。
+    art: { kind: document, palette: "#a0784f" }
 
 turnabouts:
   - id: A01
@@ -520,6 +587,51 @@ turnabouts:
     mechanism: [B3, B16, A12]
     hintRefs: [evidence:p24_watch, evidence:p15_echo_tube, evidence:p16_fire_drill, evidence:p26_voiceprint_report, statement:t9-s1]
     setupRefs: [scene:investigation4, evidence:p24_watch]
+  - id: A21
+    scene: trial5
+    type: evidence
+    level: segment
+    title: 烧不掉的第五页
+    description: 账册是两联，第五页复写件藏在防火柜夹层，签批人白川彻。
+    mechanism: [B7, B12]
+    hintRefs: [evidence:p25_audit_ledger, evidence:p28_ledger_restore, evidence:p29_carbon_fifth, statement:t10-s1]
+    setupRefs: [scene:investigation5, evidence:p28_ledger_restore, evidence:p29_carbon_fifth]
+  - id: A22
+    scene: trial5
+    type: testimony
+    level: segment
+    title: 被切掉的警报
+    description: 火警主机 21:12 被切到检修旁路，21:29 才手动报警，火灾是人为纵火。
+    mechanism: [A7, B3]
+    hintRefs: [evidence:p30_alarm_controller, statement:t12-s1]
+    setupRefs: [scene:investigation5, evidence:p30_alarm_controller]
+  - id: A23
+    scene: trial5
+    type: evidence
+    level: segment
+    title: 21:05 的钥匙
+    description: 白川彻 21:05 领走防火柜钥匙，21:40 归还时铜牌带烧痕，会议记录是伪证。
+    mechanism: [B7, B12]
+    hintRefs: [evidence:p31_key_register, evidence:p30_alarm_controller, statement:t12-s2]
+    setupRefs: [scene:investigation5, evidence:p31_key_register]
+  - id: A24
+    scene: trial5
+    type: motive
+    level: segment
+    title: 八十万的去向
+    description: 火灾次日八十万追加款转入白川妻弟的修缮公司，烧账册是为吞款灭口。
+    mechanism: [B12, B4]
+    hintRefs: [evidence:p25_audit_ledger, evidence:p32_audit_transfer, statement:t11-s2]
+    setupRefs: [scene:investigation5, evidence:p32_audit_transfer]
+  - id: A25
+    scene: trial5
+    type: cognition
+    level: chapter
+    title: 灰烬里的第五页
+    description: 白川彻关警报、领钥匙、锁防火柜，烧死方启明与沈砚；复写页与手记还原旧案真相。
+    mechanism: [B3, B10, B12]
+    hintRefs: [evidence:p29_carbon_fifth, evidence:p30_alarm_controller, evidence:p31_key_register, evidence:p33_fang_notebook, statement:t14-s3]
+    setupRefs: [scene:investigation5, evidence:p33_fang_notebook]
 
 scenes:
   - id: prologue
@@ -1949,13 +2061,602 @@ scenes:
         fx: shock
         text: 检方……撤回起诉。
       - type: goto
+        scene: investigation5
+
+  - id: investigation5
+    title: 调查 · 旧翼灰烬与第五页
+    music: investigation
+    background: workshop
+    day: 6
+    location: 旧翼修复工棚 / 火警值班室
+    steps:
+      - type: narration
+        text: 旧案再审定在明天。旧翼废墟旁搭起临时修复工棚，焦黑的梁木还带着二十年前的火味。
+      - type: dialogue
+        speaker: suye
+        text: 白川把火灾说成线路意外。可账册残页、防火柜和当年的火警主机，都还留着没烧干净的东西。
+      - type: investigation
+        prompt: 检查修复台、防火柜、火警主机与夜班钥匙簿，找出二十年前那场火的真正起点。
+        required: [restorer, carbon, cabinet, alarm, keybook, transfer]
+        spots:
+          - id: restorer
+            name: 账册修复台
+            desc: 修复师许青岚正在拼接烧剩的账册残页。
+            steps:
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 这不是普通账册，纸页内侧有蓝色复写纤维。原本应该有两联，一份正本，一份复写。
+              - type: add_profile
+                profile: xu_qinglan
+              - type: dialogue
+                speaker: suye
+                text: 正本被烧了，那复写件呢？
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我在封底夹层里找到一片还没炭化的复写纸，编号正好是第五页。
+              - type: add_evidence
+                evidence: p28_ledger_restore
+          - id: carbon
+            name: 第五页复写残片
+            desc: 复写纸上的字迹能读出金额、日期与签批人。
+            steps:
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 复写页写着“旧翼拆改工程追加款”，金额八十万，签批是白川彻，日期就在火灾前一天。
+              - type: dialogue
+                speaker: suye
+                text: 追加款签字第二天就起火。这不是意外，是有人要赶在审计前把原件和签批一起抹掉。
+              - type: add_evidence
+                evidence: p29_carbon_fifth
+          - id: cabinet
+            name: 防火柜夹层
+            desc: 柜门内侧有撬痕，夹层里还留着方启明藏东西的油纸。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是方启明的女儿方知微。修复队打开夹层时，里面只有一只油纸包，包着我爸的手记。
+              - type: add_profile
+                profile: fang_zhiwei
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 他写着白院长约他当晚九点核账，还说“原件烧了就烧了，副本不能烧”。
+              - type: dialogue
+                speaker: suye
+                text: 他把复写页藏在防火柜夹层，又把手记留给能打开柜子的人。
+              - type: add_evidence
+                evidence: p33_fang_notebook
+          - id: alarm
+            name: 旧翼火警主机
+            desc: 面板上的检修旁路钥匙孔还插着半截断钥匙。
+            steps:
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 那晚我在值班室听见主机“咔”一声，烟感回路全跳到了检修旁路。
+              - type: dialogue
+                speaker: suye
+                text: 旁路只能从值班室手动切换。切换时间是几点？
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 21:12。直到 21:29 才有人按手动报警，火已经窜上二楼了。
+              - type: add_evidence
+                evidence: p30_alarm_controller
+          - id: keybook
+            name: 防火柜钥匙领用簿
+            desc: 领用与归还时间旁，留着一枚烧黑的铜牌印。
+            steps:
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 我是当年的夜班门房秦守义。白院长那晚 21:05 亲自来领防火柜钥匙，说例行盘点。
+              - type: add_profile
+                profile: qin_shouyi
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: angry
+                text: 他 21:40 才还回来，钥匙铜牌边上烧出一圈黑印。我当时不敢多问。
+              - type: add_evidence
+                evidence: p31_key_register
+          - id: transfer
+            name: 法院财务档案柜
+            desc: 火灾次日有一笔八十万追加款被紧急划走。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我查了法院旧账。火灾第二天，八十万“紧急拆除重建款”转进川衡修缮公司。
+              - type: dialogue
+                speaker: suye
+                text: 川衡修缮的法人，是白川彻的妻弟。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 我爸发现的不是小数目，是整栋旧翼都被他们当成了提款机。
+              - type: add_evidence
+                evidence: p32_audit_transfer
+      - type: dialogue
+        speaker: suye
+        text: 第五页复写件、21:05 的钥匙、21:12 的旁路、次日划走的八十万——火灾不是意外，是白川彻亲手关掉警报后点的火。
+      - type: gate
+        text: 旧案还缺关键证物。再把修复台、防火柜和值班室查一遍。
+        fallback: investigation5
+        requiresEvidence: [p28_ledger_restore, p29_carbon_fifth, p30_alarm_controller, p31_key_register, p32_audit_transfer, p33_fang_notebook]
+        requiresProfiles: [xu_qinglan, fang_zhiwei, qin_shouyi]
+      - type: goto
+        scene: trial5
+
+  - id: trial5
+    title: 重审 · 灰烬里的第五页
+    music: turnabout
+    background: courtroom
+    day: 7
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A25
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭，重审二十年前旧翼纵火案。苏叶律师受被害人沈砚、方启明家属委托出席，检方由严铎检察官出庭。
+      - type: dialogue
+        speaker: suye
+        text: 二十年前那场火烧掉了账册正本，却烧不掉一份藏在防火柜夹层里的复写页。
+      - type: dialogue
+        speaker: baichuan
+        text: 荒唐。旧翼是线路老化失火，我当晚在市里开会，有会议记录为证。
+      - type: dialogue
+        speaker: yanduo
+        text: 辩方声称有新证物。请证人依次陈述，本庭逐项核对。
+      - type: testimony
+        id: t10
+        title: 修复师证言 · 防火柜里的复写页
+        speaker: xu_qinglan
+        health: 5
+        consult: 修复报告和复写残片会说话——先确认账册是不是单联，再看第五页写了什么。
+        intro:
+          - type: narration
+            text: 许青岚把透明证物板放上证人席，炭化纸片下压着一道淡蓝色复写痕。
+        statements:
+          - id: t10-s1
+            speaker: xu_qinglan
+            text: 烧剩的账册只有一份正本，第五页早就烧成灰了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 修复报告里检出的蓝色复写纤维，也是灰吗？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sweat
+                text: 不……账册原本是两联，复写件应该另存过一份。
+          - id: t10-s2
+            speaker: xu_qinglan
+            text: 夹层里那张残片只是普通收据，和白川院长没有关系。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 普通收据上会写着“旧翼拆改追加款”，还签着白川彻的名字？
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 不会……那确实是第五页的复写件。
+          - id: t10-s3
+            speaker: xu_qinglan
+            text: 防火柜二十年来没人打开过，夹层不可能藏东西。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 柜门内侧的油纸和新鲜撬痕，是二十年前自己长出来的？
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 撬痕是修复队打开时留下的，油纸确实是柜里原有的。
+          - id: t10-s4
+            speaker: xu_qinglan
+            text: 复写笔迹保存完整，但没有日期和签批，不能证明与火有关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 火灾前一天签批，火灾次日划款，这个时间线还不够近？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: think
+                text: 从墨迹氧化程度看，确实是火灾前一两天写的。
+        rules:
+          - statement: t10-s1
+            evidence: p28_ledger_restore
+            turnabout: A21
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！修复报告写明：残页夹层检出蓝色复写纤维，账册原本是两联，第五页复写件另存。
+              - type: dialogue
+                speaker: suye
+                text: 第五页复写残片就在防火柜夹层里：旧翼拆改追加款八十万，签批人白川彻，日期是火灾前一天。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 我确认。第五页不是空白页，它记着谁签的字、谁拿的钱。
+              - type: dialogue
+                speaker: judge
+                text: 账册复写页与火灾时间，登记在案。
+          - statement: t10-s2
+            evidence: p29_carbon_fifth
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 残片抬头写着“旧翼拆改工程追加款——第五页”，金额八十万，签批白川彻。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我收回刚才的话。这页和旧案直接相关。
+      - type: testimony
+        id: t11
+        title: 方知微证言 · 审计员的最后一晚
+        speaker: fang_zhiwei
+        health: 5
+        consult: 父亲的笔记本和法院划款回执，会解释他为什么非死不可。
+        intro:
+          - type: narration
+            text: 方知微攥着一本焦边手记走到证人席，封皮上还留着“启明”二字。
+        statements:
+          - id: t11-s1
+            speaker: fang_zhiwei
+            text: 父亲只是例行核对旧翼工程款，从没说过有人要杀他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 手记里“白院长约我今晚九点核账”，也是例行公事？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 他……他那天下午写得很急，还把复写页藏进了防火柜夹层。
+          - id: t11-s2
+            speaker: fang_zhiwei
+            text: 旧翼追加款只有二十万，火灾后早已取消，没人拿到过一分钱。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那火灾次日转出的八十万“紧急拆除重建款”，是法院自己长出来的？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 收款方是川衡修缮公司，白川院长的妻弟开的。
+          - id: t11-s3
+            speaker: fang_zhiwei
+            text: 父亲遇难时，防火柜门是从外面锁住的，他根本打不开。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 谁有钥匙，谁才有机会从外面锁上它？
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 钥匙簿上写着……白川彻领走了防火柜钥匙。
+          - id: t11-s4
+            speaker: fang_zhiwei
+            text: 手记最后一页只写着“沈砚保管”，没有别的了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 沈砚那晚已经下班，为什么又折回旧翼？
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 我在门口撞见他。他说方审计还在楼里核账，他得回去把人叫出来。
+        rules:
+          - statement: t11-s2
+            evidence: p32_audit_transfer
+            turnabout: A24
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！划拨回执写明：火灾次日，八十万追加工程款转入川衡修缮公司，法人是白川彻的妻弟。
+              - type: dialogue
+                speaker: suye
+                text: 只要账册正本还在，审计就能查出这笔钱。白川彻要烧掉的不是旧楼，是八十万赃款的凭证。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 原来父亲查到的，是整栋旧翼都被他们拿去填了私账。
+          - statement: t11-s1
+            evidence: p33_fang_notebook
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 手记写着：白川院长约他当晚九点核账，还注明“副本不能烧”。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 父亲早猜到白川会对账册下手……所以把复写页留在了夹层。
+      - type: testimony
+        id: t12
+        title: 夜班门房证言 · 那晚的值班室
+        speaker: qin_shouyi
+        health: 5
+        consult: 火警主机旁路时间、防火柜钥匙领用簿，和你亲眼看见的人。
+        intro:
+          - type: narration
+            text: 秦守义把一顶旧门房帽放在膝上，帽檐内侧还缝着二十年前的值班编号。
+        statements:
+          - id: t12-s1
+            speaker: qin_shouyi
+            text: 那晚火警主机自己坏了，烟感一直误报，我没动过主机。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 主机日志上 21:12 的“检修旁路”，也是它自己跳的？
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: sweat
+                text: 旁路得用值班室钥匙才能拧开……我、我以为是谁在检修。
+          - id: t12-s2
+            speaker: qin_shouyi
+            text: 白川院长那晚根本没来过旧翼，他在市里开会。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:05 的值班室门口，谁拿走了防火柜钥匙？
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: angry
+                text: 是白院长本人！他 21:05 来的，签了名，我认得他的字。
+          - id: t12-s3
+            speaker: qin_shouyi
+            text: 防火柜钥匙归还时还是崭新的，没有任何烧痕。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 领用簿上的铜牌黑印，是你用炭笔描上去的？
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 不是我……他 21:40 还回来时，铜牌边缘已经烧黑了。
+          - id: t12-s4
+            speaker: qin_shouyi
+            text: 沈砚那晚早就下班了，我没再见过他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 可你在法庭上说过，他折回去找方审计。
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: sad
+                text: 我没拦住他……他说账本还在里面，不能让方审计一个人留下。
+          - id: t12-s5
+            speaker: qin_shouyi
+            text: 手动报警是 21:29 才按的，之前整层楼一点烟都没有。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 烟感被关了 17 分钟，火才有机会烧穿档案间？
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 消防队后来也是这么说的。可我当年不敢作证。
+        rules:
+          - statement: t12-s1
+            evidence: p30_alarm_controller
+            turnabout: A22
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！火警主机日志显示：21:12 烟感回路被切到“检修旁路”，操作码 02 来自值班室；21:29 才有人手动报警。
+              - type: dialogue
+                speaker: suye
+                text: 警报不是坏了，是被人提前关掉，好让火在档案间里烧够时间。
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: sweat
+                text: 是……那晚是有人从值班室切了旁路，我听见钥匙转动的声音。
+          - statement: t12-s2
+            evidence: p31_key_register
+            turnabout: A23
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！防火柜钥匙领用簿写明：21:05 白川彻亲自领走钥匙，21:40 归还时铜牌带烧痕。
+              - type: dialogue
+                speaker: suye
+                text: 会议记录证明不了他不在场。恰恰相反，火灾前 17 分钟，他就在旧翼值班室。
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 我记得清清楚楚，就是他本人签的字。
+      - type: testimony
+        id: t13
+        title: 顾承业证言 · 旧翼的夜
+        speaker: guchengye
+        health: 5
+        consult: 值班记录、钥匙簿与火警旁路——你当年只望风，谁进去点了火？
+        intro:
+          - type: narration
+            text: 顾承业穿着囚服走上证人席，这一次没有再看白川的脸色。
+        statements:
+          - id: t13-s1
+            speaker: guchengye
+            text: 二十年前我只是在院门口望风，旧翼里面的事我什么都不知道。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 值班记录写着白川、顾承业、周鹤鸣三人当值，你只负责望风？
+              - type: dialogue
+                speaker: guchengye
+                emotion: sweat
+                text: 是白川让我守着院门，不让外人进来。他说只是去烧几本账。
+          - id: t13-s2
+            speaker: guchengye
+            text: 白川院长拿的是煤油灯，不是纵火工具，他只是去查账。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 查账为什么要先关烟感、再锁防火柜？
+              - type: dialogue
+                speaker: guchengye
+                text: 我、我不知道，我只管院门。
+          - id: t13-s3
+            speaker: guchengye
+            text: 方启明和沈砚都死在意外里，没人锁他们的门。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 防火柜钥匙 21:40 才带着烧痕还回值班室，门是谁锁的？
+              - type: dialogue
+                speaker: guchengye
+                emotion: sad
+                text: 是白川……他出来时把防火柜钥匙扔给我，让我去还。手都是抖的。
+          - id: t13-s4
+            speaker: guchengye
+            text: 周鹤鸣改了值班记录，所以记录里那一页不能信。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他改的是哪一句？
+              - type: dialogue
+                speaker: guchengye
+                text: 他把“白川下令点火”改成了“线路失火”。可那页原稿，后来被周鹤鸣自己藏进了钟楼。
+        rules:
+          - statement: t13-s1
+            evidence: p19_fire_record
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 值班记录写明白川、顾承业、周鹤鸣三人当值，最后一页缺失处残留“账册已……”字样。
+              - type: dialogue
+                speaker: guchengye
+                emotion: sweat
+                text: 我承认，那晚不是意外。我只是望风，真正进去的是白川。
+          - statement: t13-s3
+            evidence: p31_key_register
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钥匙簿上的归还时间是 21:40，铜牌烧痕与你说的时间完全一致。
+              - type: dialogue
+                speaker: guchengye
+                text: 我没撒谎……真的不是我锁的门。
+      - type: testimony
+        id: t14
+        title: 白川彻证言 · 灰烬里的第五页
+        speaker: baichuan
+        health: 5
+        consult: 复写页、手记、警报旁路、钥匙簿——四样东西能串起完整的作案时间线。
+        intro:
+          - type: narration
+            text: 白川彻再次站上证人席，双手按住栏杆，指节因用力而发白。
+        statements:
+          - id: t14-s1
+            speaker: baichuan
+            text: 二十年前的火灾是线路老化，火警主机故障只是巧合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:12 的手动旁路、21:29 的手动报警，也是巧合？
+              - type: dialogue
+                speaker: baichuan
+                emotion: angry
+                text: 值班室谁都能碰主机，凭什么算到我头上？
+          - id: t14-s2
+            speaker: baichuan
+            text: 我当晚在市里开会，从没去过旧翼，更没领过什么钥匙。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 领用簿上 21:05 的签名，是别人替你练的？
+              - type: dialogue
+                speaker: baichuan
+                emotion: sweat
+                text: 那、那是门房记错了！签名可以模仿。
+          - id: t14-s3
+            speaker: baichuan
+            text: 方启明从没约我核账，所谓手记只是他女儿伪造的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 手记上写着“白院长约我今晚九点核账”，还夹着沈砚保管的钟楼旧照片。
+              - type: dialogue
+                speaker: baichuan
+                emotion: angry
+                text: 一张旧纸说明不了任何事！
+          - id: t14-s4
+            speaker: baichuan
+            text: 第五页复写件就算存在，也早就和正本一起烧掉了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那为什么复写件会在防火柜夹层里，签着你的名字？
+              - type: dialogue
+                speaker: baichuan
+                emotion: shock
+                text: 不可能……我明明看着它烧起来的……
+          - id: t14-s5
+            speaker: baichuan
+            text: 我是法院院长，二十年前的事早已结案，你们无权重审。
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 本庭正是依法重审。证人，请回答问题。
+              - type: dialogue
+                speaker: baichuan
+                emotion: shock
+                text: 我……我要求休庭！
+        rules:
+          - statement: t14-s1
+            evidence: p30_alarm_controller
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 旁路操作码 02 来自值班室，而值班室钥匙登记显示白川彻 21:05 就在旧翼。
+              - type: dialogue
+                speaker: baichuan
+                emotion: sweat
+                text: 我只是去检查防火柜！火不是点的！
+          - statement: t14-s2
+            evidence: p31_key_register
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 领用簿签名、21:40 归还的烧痕铜牌，还有门房秦守义的当场辨认，都指向你。
+              - type: dialogue
+                speaker: baichuan
+                emotion: sweat
+                text: 我、我确实去过旧翼……但我没有杀人！
+          - statement: t14-s3
+            evidence: p33_fang_notebook
+            turnabout: A25
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！方启明的审计手记写明：白川院长约他当晚九点核账，原件烧了副本不能烧。
+              - type: dialogue
+                speaker: suye
+                text: 21:05 你领走防火柜钥匙，21:12 你从值班室切掉烟感旁路，21:29 火起，21:40 你带着烧痕归还钥匙。
+              - type: dialogue
+                speaker: suye
+                text: 你烧掉正本，却不知道方启明早把第五页复写件藏进防火柜夹层；沈砚折回去救人，也被你一起烧死在旧翼。
+              - type: dialogue
+                speaker: baichuan
+                emotion: shock
+                text: 副本……不可能……我明明把整柜账册都烧尽了……
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 爸，你藏的那一页，今天终于有人读到了。
+              - type: dialogue
+                speaker: judge
+                text: 本庭确认：二十年前旧翼火灾系人为纵火，白川彻为毁灭贪腐账册并灭口，关闭警报、锁死防火柜，致方启明、沈砚死亡。白川彻，罪名成立。
+              - type: dialogue
+                speaker: suye
+                text: 钟楼的回声停了，但灰烬里的第五页，替两个死者把话说完。
+              - type: dialogue
+                speaker: baichuan
+                emotion: shock
+                text: 不……我才是院长……我才是……
+      - type: dialogue
+        speaker: judge
+        text: 本庭宣判：白川彻犯贪污罪、纵火罪、故意杀人罪，数罪并罚；顾承业伪证罪成立。旧案至此审结。
+      - type: dialogue
+        speaker: yanduo
+        text: 检方没有异议。二十年前的钟声，今天才算真正停下。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 第十二响
     music: victory
     background: bellroom
-    day: 5
+    day: 8
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -1971,6 +2672,9 @@ scenes:
         text: 档案室会重新清点缺页。那卷蜡筒，也会作为证物保存下去。
       - type: dialogue
         speaker: judge
-        text: 二十年前的旧案，本庭会另行开庭。这一次，不会再让钟声替人说话。
+        text: 二十年前的旧案已经重审宣判。这一次，没有人再让钟声替人说话。
+      - type: dialogue
+        speaker: fang_zhiwei
+        text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至四章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至五章 完 ——

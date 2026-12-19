@@ -1,14 +1,14 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 五章 · 25 反转（20 主反转 + 第五章 5 反转）
+# 六章 · 30 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五章为完整台本：
-# 调查段（退票大厅 + 总编室）、两日法庭、机制交互、证言与反转触发齐备。
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六章为完整台本：
+# 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
-# 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章新增；
-# 第 5/10/15/20/25 条 level=chapter。
+# 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章新增，C-R26 ~ C-R30 为第六章新增；
+# 第 5/10/15/20/25/30 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 与第五章 C-R25 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20、第五章 C-R25 与第六章 C-R30 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -18,15 +18,15 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 2
+  version: 3
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 25 反转大纲，五章结构：会说话的死者 / 月亮失窃案 /
-    十二个陪审员 / 审判荒诞 / 退票大作战（第五章含完整调查与两日庭审台本）。
+    本文件为 30 反转大纲，六章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭（第五、六章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -143,6 +143,24 @@ characters:
     side: right
     art: { kind: portrait, palette: pink, seed: 1825, hair: bob, outfit: "#6a3b5c", accent: "#f0d0df", accessory: glasses }
     aliases: [票务员小票, 代班总编助理]
+  - id: zhenhao
+    name: 甄号
+    color: "#3b8f8a"
+    side: right
+    art: { kind: portrait, palette: teal, seed: 1926, hair: short, outfit: "#2f5d5a", accent: "#d7f3f7", accessory: glasses }
+    aliases: [甄公证, 年度最诚实公证员]
+  - id: abo
+    name: 阿播
+    color: "#d05a8a"
+    side: right
+    art: { kind: portrait, palette: pink, seed: 2027, hair: spiky, outfit: "#5a2a4a", accent: "#ffd0e8", accessory: earring }
+    aliases: [播哥, 假法官]
+  - id: jinzhu
+    name: 金主
+    color: "#c9a227"
+    side: center
+    art: { kind: portrait, palette: gold, seed: 2128, hair: bald, outfit: "#3b3b2a", accent: "#f2d98a", accessory: glasses }
+    aliases: [金总, 评分教父]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -193,6 +211,15 @@ backgrounds:
   - id: bg_c5_vault
     name: 回声法院·退票存根库
     art: { kind: evidence_room, palette: steel, seed: 216 }
+  - id: bg_c6_fake_court
+    name: 回声市旧商场·B1 山寨法庭
+    art: { kind: courtroom, palette: neon, seed: 217 }
+  - id: bg_c6_notary
+    name: 回声市公证处·录像室
+    art: { kind: evidence_room, palette: teal, seed: 218 }
+  - id: bg_c6_platform
+    name: “五星法庭”评分平台·机房
+    art: { kind: server_room, palette: violet, seed: 219 }
 
 evidence:
   - id: receipt_book
@@ -708,6 +735,186 @@ evidence:
       同一秒，总编室账号 TG-EDITOR 登录退票机并启动清算。
     art: { kind: tape, palette: violet, seed: 359 }
     tags: [document, testimony]
+  - id: c6_vip_ticket
+    name: VIP 旁听券
+    desc: 正面“荒诞法庭 VIP 旁听”，背面小字“胜诉险合同”。
+    detail: >-
+      票面售价 99 元，正面印着回声法院外景和“荒诞法庭·第二季”。
+      背面第 3 条：“本券含胜诉险：若判决结果与预期不符，赔付双倍旁听费。”
+      经办方写着“回声法院官方旗舰店”，但票面没有法院票据编号。
+    art: { kind: ticket, palette: neon, seed: 360 }
+    tags: [document, motive]
+  - id: c6_shop_page
+    name: 官方旗舰店页面截图
+    desc: 店铺认证主体不是回声法院，是“五星法庭文化传媒”。
+    detail: >-
+      网店页面盗用回声法院外景照和“最终发票”模板，店名“回声法院官方旗舰店”。
+      平台认证主体：“五星法庭文化传媒有限公司”，法人代表：金主。
+      店铺简介写着：“开庭像点外卖一样快，不满意就退款。”
+    art: { kind: photo, palette: violet, seed: 361 }
+    tags: [document, identity]
+  - id: c6_shop_log
+    name: 旗舰店后台订单
+    desc: 10 万张旁听券进账 990 万元，收款方是五星法庭。
+    detail: >-
+      后台订单 100,000 笔，单价 99 元，合计 990 万元。
+      收款账户：“五星法庭文化传媒有限公司”，与回声法院账户无任何流水往来。
+      退款按钮全部跳转“无罪复议券 199 元”购买页。
+    art: { kind: document, palette: violet, seed: 362 }
+    tags: [document, motive]
+  - id: c6_baodating_receipt
+    name: 包打听的 99 元订单
+    desc: 包打听买了 10 张 VIP 旁听券，期待“包赢”。
+    detail: >-
+      订单备注：“包打听，十场十胜”。支付 990 元，收款方五星法庭文化传媒。
+      包打听只收到一张循环使用的电子截图，连座位号都没有。
+      他坚称：“旗舰店写的‘包赢’，我还以为法院终于开通包月了。”
+    art: { kind: receipt, palette: amber, seed: 363 }
+    tags: [document, evidence]
+  - id: c6_fake_verdict
+    name: 山寨判决书样张
+    desc: 案号“快-001”，从开庭到判决 0.8 秒。
+    detail: >-
+      判决书全篇只有一个模板：被告有罪，罚款 99 元，可购买“无罪复议券”199 元。
+      落款时间 00:00:00；公章边缘隐约有“已退票”三个字的重影。
+      案号连号，被告人姓名栏留空，像一张等着填名字的罚单。
+    art: { kind: document, palette: crimson, seed: 364 }
+    tags: [document, evidence]
+  - id: c6_verdict_batch
+    name: 预写判决书 10 万份
+    desc: 同一模板批量生成，被告人名字留空。
+    detail: >-
+      10 万份判决书除了案号和日期不同，正文完全一致，全部判处“有罪”。
+      后台脚本名为 verdict_batch.py，生成时间 09:00，早于所谓“开庭”十分钟。
+      文件名：“预制判决_v2_final_已审核”。
+    art: { kind: document, palette: crimson, seed: 365 }
+    tags: [document, cognition]
+  - id: c6_livestream_record
+    name: 山寨法庭直播回放
+    desc: “AI 法官”每 0.8 秒重复一次“现在宣判”。
+    detail: >-
+      回放显示法庭背景每 0.8 秒轻微跳帧；法官敲槌动作循环 3 次；
+      旁听席是同一张合成图，连纸牌倒下的方向都一模一样。
+      直播标签：“AI 合成 / 模板直播 / 无人值守”。
+    art: { kind: tape, palette: neon, seed: 366 }
+    tags: [document, cognition]
+  - id: c6_abo_phone
+    name: 阿播的直播提词器
+    desc: 屏幕滚动着“罪名：有罪；刑期：立即付款”。
+    detail: >-
+      提词器连接“五星法庭”后台；直播中阿播只需照着念，
+      屏幕上写着：“不要听被告说话；若被告出示证据，重复‘预制判决已生效’。”
+      设备里缓存着 10 万条预写判决文本和一句“家人们，上链接”。
+    art: { kind: document, palette: pink, seed: 367 }
+    tags: [document, testimony]
+  - id: c6_fake_judge_script
+    name: “AI 法官”脚本
+    desc: 只认识“有罪”和“付费”两个词。
+    detail: >-
+      脚本伪代码：若被告说话，则输出“扰乱法庭”；
+      若被告出示证据，则输出“预制判决已生效”；否则输出“有罪，罚款 99”。
+      脚本注释：“胜诉率永远为零，复购率永远最高。”
+    art: { kind: document, palette: cyan, seed: 368 }
+    tags: [document, cognition]
+  - id: c6_seal
+    name: 假法院公章
+    desc: 公章边缘有“已退票”三个字的重影，柄上提取到阿播的指纹。
+    detail: >-
+      印章编号 M-08，原本是回声法院退票窗口的自动印章；
+      面层贴了一层“荒诞法庭”橡胶字，边缘却露出旧字“已退票”的重影。
+      印章柄上提取到阿播的指纹，没有小票的指纹。
+    art: { kind: register, palette: crimson, seed: 369 }
+    tags: [evidence, identity]
+  - id: c6_ink_analysis
+    name: 印油成分分析
+    desc: 与第五章退票机印油同批次“C5-REFUND”。
+    detail: >-
+      假判决书上的印油成分与第五章退票存根完全一致，批次号 C5-REFUND。
+      印油尚未干透，说明印章在最近两天内被改造并使用。
+      印章底座刻着“回声法院退票窗口·非公章”，证明它从来不是法院公章。
+    art: { kind: document, palette: cyan, seed: 370 }
+    tags: [document, evidence]
+  - id: c6_ticket_template
+    name: 小票的原始票样
+    desc: 小票画的票样只有“发票窗口”四个字，没有店铺链接。
+    detail: >-
+      小票为第五章新窗口设计的票样，公开在法院官网“便民模板”栏。
+      文件创建时间早于旗舰店开业；模板水印“回声法院·非卖品”。
+      旗舰店把水印裁掉，换成了“VIP 旁听券 99 元”。
+    art: { kind: document, palette: amber, seed: 371 }
+    tags: [document, identity]
+  - id: c6_notary_video
+    name: 公证录像
+    desc: 录像时长 72 小时，每一帧都相同。
+    detail: >-
+      甄号提供的“公证录像”显示法院授权“五星法庭”线上庭审。
+      但文件哈希显示整段录像由一张静态图片生成，时长 72 小时；
+      声音循环播放“本人自愿公证”，每隔 0.8 秒重复一次。
+    art: { kind: tape, palette: teal, seed: 372 }
+    tags: [document, testimony]
+  - id: c6_notary_contract
+    name: 公证委托合同
+    desc: 甲方“五星法庭”，乙方“甄号”；公证费：一座“年度最诚实公证员”奖杯。
+    detail: >-
+      合同写着：“由甄号以个人名义出具法院授权书；如被调查，由甄号承担全部责任。”
+      报酬不是钱，而是“年度最诚实公证员”奖杯及奖金，由五星法庭文化传媒颁发。
+      签名处盖着甄号的个人公证章，日期早于法院立案。
+    art: { kind: document, palette: teal, seed: 373 }
+    tags: [document, motive]
+  - id: c6_rating_contract
+    name: “好评返现”评分协议
+    desc: 假法庭每判一单，收集一个五星好评；评分达到 4.9 即可“替代”回声法院。
+    detail: >-
+      甲方：五星法庭文化传媒；乙方：回声市生活服务平台。
+      条款：以用户好评率作为“司法效率”排名；连续三月第一可申请“试点替代”现有法院。
+      协议末尾盖着金主的私章和市议会预算算法的电子章。
+    art: { kind: document, palette: gold, seed: 374 }
+    tags: [document, motive, cognition]
+  - id: c6_investor_memo
+    name: 金主的融资备忘录
+    desc: 估值 = 好评数 × 罚金 × 复购率；预算算法的下一站。
+    detail: >-
+      “五星法庭”投资人金主写给市议会预算算法的备忘录：
+      用 10 万份预制判决制造“结案率 100%”，逼回声法院出局；
+      法院地皮改作“评分主题乐园”，门票收入按好评率分成。
+    art: { kind: document, palette: gold, seed: 375 }
+    tags: [document, motive]
+  - id: c6_platform_log
+    name: 评分平台后台日志
+    desc: 4.9 分由 10 万条脚本好评刷出，真实评价 0 条。
+    detail: >-
+      平台日志显示“五星法庭”好评全部来自同一 IP，内容全是自动生成的“判得真快”。
+      真实用户评价 0 条；后台运行过“刷分任务_v3”脚本。
+      日志最后一行：“评分 4.9，已达到试点替代阈值。”
+    art: { kind: document, palette: violet, seed: 376 }
+    tags: [document, cognition]
+  - id: c6_refund_receipt6
+    name: 五星法庭退款回执
+    desc: 退款按钮是“复议券”购买链接。
+    detail: >-
+      受害者申请退款时，页面自动跳转“无罪复议券 199 元”；
+      购买后仍显示“有罪”，只是多一张电子发票。
+      回执写着：“退款成功 0 元；已为您自动续购复议券 3 张。”
+    art: { kind: receipt, palette: violet, seed: 377 }
+    tags: [document, evidence]
+  - id: c6_notary_auth
+    name: 伪造的法院授权书
+    desc: “回声法院”印章栏空白，落款盖的是甄号的个人公证章。
+    detail: >-
+      授权书原件写着“回声法院授权五星法庭线上庭审”，但法院印章栏完全空白，
+      落款盖的是甄号的个人公证章；真正的法院公章从未出现。
+      后面贴着一张便签：“如被问起，就说是小票拿法院公章来办的。”
+    art: { kind: document, palette: teal, seed: 378 }
+    tags: [document, identity]
+  - id: c6_trophy_photo
+    name: 七座“最诚实”奖杯
+    desc: 七座奖杯底座全刻着“五星法庭文化传媒敬赠”。
+    detail: >-
+      公证处奖杯陈列柜里有七座一模一样的“年度最诚实公证员”奖杯，
+      底座全部刻着“五星法庭文化传媒敬赠”，最底下一座快递单寄件人写着“金主”。
+      所谓“年度最诚实”，原来是五星法庭每年批发给甄号的奖品。
+    art: { kind: photo, palette: gold, seed: 379 }
+    tags: [evidence, motive]
 
 turnabouts:
   - id: C-R01
@@ -1281,6 +1488,125 @@ turnabouts:
     setupRefs:
       - scene:c5_investigation_office
       - scene:c5_trial_day2
+  - id: C-R26
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B2, B3]
+    title: VIP 旁听券不是门票，是一份“胜诉险”；官方旗舰店也不是官方
+    description: >-
+      玩家以为市民买的是回声法院的 VIP 旁听票，钱也进了法院账户；
+      其实旗舰店认证主体是“五星法庭文化传媒”，收款 990 万元全部进入该公司；
+      99 元旁听券背面是一份“胜诉险”合同：判决不符预期就赔双倍旁听费，
+      退款按钮再跳转 199 元“无罪复议券”。所谓旁听，是卖保险；所谓官方，是山寨。
+      伏笔：券背面的小字、旗舰店认证主体、包打听的订单与后台流水。
+      笑点：包打听以为“包赢”是法院终于开通包月服务。
+    scene: c6_trial_day1
+    hintRefs:
+      - evidence:c6_vip_ticket
+      - evidence:c6_shop_page
+      - evidence:c6_shop_log
+      - evidence:c6_baodating_receipt
+      - statement:c6_t1_s2
+    setupRefs:
+      - scene:c6_investigation
+      - evidence:c6_vip_ticket
+
+  - id: C-R27
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, A9, B3, B8]
+    title: 山寨法庭的“AI 法官”是 0.8 秒循环模板，10 万份判决在开庭前就写好了
+    description: >-
+      玩家以为直播间里至少有一场真实庭审；其实“AI 法官”每 0.8 秒循环一次敲槌动作，
+      背景跳帧、旁听席是同一张合成图；后台脚本在“开庭”前十分钟就批量生成
+      10 万份有罪判决，被告人姓名栏留空。阿播只是照着提词器念“家人们，上链接”。
+      伏笔：直播回放跳帧、预写判决批量文件、AI 法官脚本、阿播的提词器。
+      笑点：判决书模板化到连被告名字都不用填，直接按订单号发货。
+    scene: c6_trial_day1
+    hintRefs:
+      - evidence:c6_livestream_record
+      - evidence:c6_verdict_batch
+      - evidence:c6_fake_judge_script
+      - evidence:c6_abo_phone
+      - statement:c6_t2_s3
+    setupRefs:
+      - scene:c6_investigation
+      - evidence:c6_livestream_record
+
+  - id: C-R28
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A5, A7, A9, B3, B4]
+    title: 假公章不是小票伪造的，是第五章退票印章 M-08 贴牌改造
+    description: >-
+      玩家以为小票用职务之便伪造了法院公章；其实假公章是第五章退票窗口的
+      自动印章 M-08，面层贴上“荒诞法庭”橡胶字，边缘露出“已退票”重影；
+      印油批次 C5-REFUND 与第五章退票存根一致，柄上提取到阿播的指纹而不是小票的。
+      小票的票样只是被旗舰店从法院官网盗用，她从头到尾没有开过店。
+      伏笔：退票印章旧字重影、印油批次、柄上指纹、小票票样的“非卖品”水印。
+      笑点：一枚“已退票”的章，盖出了十万份“有罪判决”。
+    scene: c6_trial_day1
+    hintRefs:
+      - evidence:c6_seal
+      - evidence:c6_ink_analysis
+      - evidence:c6_ticket_template
+      - evidence:c5_machine_stamp
+      - statement:c6_t3_s2
+    setupRefs:
+      - scene:c6_investigation
+      - evidence:c6_seal
+
+  - id: C-R29
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A4, A5, A7, B4, B6, B7]
+    title: 公证员甄号不是中立证人，他用一张静态图伪造了 72 小时公证录像
+    description: >-
+      玩家以为甄号是“年度最诚实公证员”，他的录像证明法院授权了五星法庭；
+      其实整段“72 小时公证录像”由一张静态图片生成，声音每 0.8 秒循环
+      “本人自愿公证”；他的报酬不是公证费，而是一座“年度最诚实公证员”奖杯。
+      他拿个人公证章冒充法院授权，把责任推给小票，只为在评选中胜出。
+      伏笔：录像哈希与循环声音、公证委托合同、奖杯报酬、个人公证章。
+      笑点：公证处最诚实的公证员，唯一公证成功的是自己的奖杯。
+    scene: c6_trial_day2
+    hintRefs:
+      - evidence:c6_notary_video
+      - evidence:c6_notary_contract
+      - evidence:c6_notary_auth
+      - statement:c6_t4_s2
+    setupRefs:
+      - scene:c6_investigation_notary
+      - evidence:c6_notary_contract
+
+  - id: C-R30
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A9, A10, B3, B10, B15]
+    title: 山寨法庭不是为了卖票，是“五星好评”评分平台想用预制判决替代回声法院
+    description: >-
+      玩家以为山寨法庭只是骗 99 元旁听券；其实“五星法庭”用 10 万份预制有罪判决
+      刷出 4.9 分好评，真实评价为 0。对赌协议规定连续三月好评第一即可申请
+      “试点替代”现有法院；金主的融资备忘录写明下一步是预算算法与地皮。
+      最终反转：麦秆用平台后台日志证明好评全是脚本刷出，评分 4.9 无效；
+      白鹭据此认定小票无罪，所有山寨判决无效，五星法庭被查封。
+      伏笔：评分协议、融资备忘录、平台后台日志、退款回执、预制判决批量文件。
+      笑点：金主说“用户都说判得真快”，麦秆回答“因为根本没审”。
+    scene: c6_trial_day2
+    hintRefs:
+      - evidence:c6_rating_contract
+      - evidence:c6_investor_memo
+      - evidence:c6_platform_log
+      - evidence:c6_verdict_batch
+      - evidence:c6_refund_receipt6
+      - statement:c6_t5_s1
+    setupRefs:
+      - scene:c6_investigation_notary
+      - scene:c6_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -3061,10 +3387,1533 @@ scenes:
         text: >-
           麦秆站在法院门口，把那句“全剧终”翻了过去。背面还有一行小字：
           “回声法院一座，不退不换；但故事，可以再来一案。”
-      - type: end
-        title: 第五章完成 · 退票无效，门票不退
-        ending: true_end
+      - type: narration
         text: >-
           回声法院保住了。13 万张幽灵票被送进碎纸机，回音市主题公园的预售地契被法院查封。
           老票的守夜钥匙挂在新的发票窗口里，旁边贴着麦秆新写的价目表：
-          “荒诞：免费。真相：请凭发票领取。”
+          “荒诞：免费。真相：请凭发票领取。”——第五章结束，但回声法院的新麻烦才刚开始。
+      - type: goto
+        scene: c6_investigation
+  - id: c6_investigation
+    title: 第六章·调查段（一）：商场 B1 的山寨法庭
+    background: bg_c6_fake_court
+    day: 2
+    location: 回声市旧商场·B1 山寨法庭
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第六章·调查段（一）】退票案结案后的第一个周末，旧商场 B1 层突然冒出一座“回声法院
+          官方直播间”。霓虹灯牌写着“荒诞法庭·第二季”，门口循环播放 0.8 秒一声的法槌音效，
+          排队的人手里都攥着一张 99 元的“VIP 旁听券”。
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 我们的发票窗口才开张三天，什么时候多了个“官方旗舰店”？
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 更麻烦的是，今早经侦转来十份投诉：有人买了 VIP 券，直播里“AI 法官”八秒就判有罪，
+          罚款 99 元；想退款，按钮直接跳去 199 元的“无罪复议券”。
+      - type: add_evidence
+        evidence: c6_vip_ticket
+      - type: narration
+        text: >-
+          屋顶挂着一条红色横幅：“五星法庭，好评 4.9，结案率 100%，
+          连续三月第一即可申请试点替代回声法院。”横幅下方坐着一个穿法袍的年轻人，
+          正对着手机喊：“家人们，今天这场判得真快，上链接！”
+      - type: dialogue
+        speaker: abo
+        emotion: smug
+        text: 欢迎来到五星法庭！我是你们的 AI 法官阿播——刚才那句是合成音，这句是真人的，家人们别举报。
+      - type: add_profile
+        profile: abo
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: AI 法官还要真人喊“家人们”？看来这 AI 是人工智障……先查现场。
+      - type: investigation
+        prompt: 调查旧商场 B1 山寨法庭。把直播、票务、印章和后台线索都查一遍。
+        required: [fake_bench, vip_row, shop_desk, abo_booth, verdict_depot]
+        spots:
+          - id: fake_bench
+            name: 山寨审判台与“AI 法官”
+            desc: 法槌每 0.8 秒自动抬一次，背景屏幕有轻微跳帧。
+            steps:
+              - type: narration
+                text: >-
+                  审判台是一块印着法徽的喷绘布，法槌连在电动马达上，每 0.8 秒抬一下。
+                  背后的直播画面里，旁听席永远坐着同一张合成图，连纸牌倒下的方向都不变。
+              - type: dialogue
+                speaker: chenmo
+                text: 直播回放我看了三遍。背景每 0.8 秒跳一帧，法官敲槌动作循环三次，标签写着“模板直播”。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 也就是说，直播里的“庭审”根本没有真人参与。那判决书呢？
+              - type: add_evidence
+                evidence: c6_fake_verdict
+              - type: add_evidence
+                evidence: c6_livestream_record
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 判、判决书都是系统自动生成的！我只负责念提词器，别的我什么都不知道。
+          - id: vip_row
+            name: VIP 旁听席与包打听
+            desc: 包打听抱着一摞 VIP 旁听券，声称自己是“十场十胜”的资深用户。
+            steps:
+              - type: dialogue
+                speaker: baodating
+                emotion: smug
+                text: 麦律师！你也来买旁听券？我给你算内部价，99 一张，十张包赢！
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 法院旁听什么时候要收费了？券背面这行小字是什么？
+              - type: narration
+                text: >-
+                  麦秆把券翻过来，背面第 3 条印着：“本券含胜诉险：若判决结果与预期不符，
+                  赔付双倍旁听费。”包打听一共买了 10 张，付了 990 元，收款方却不是回声法院。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 旗舰店写的“包赢”，我还以为法院终于开通包月了……结果十场全判我有罪，退款按钮又让我买复议券。
+              - type: add_evidence
+                evidence: c6_baodating_receipt
+          - id: shop_desk
+            name: “回声法院官方旗舰店”运营台
+            desc: 一台电脑开着网店后台，页面盗用了回声法院的外景照。
+            steps:
+              - type: narration
+                text: >-
+                  网店页面写着“回声法院官方旗舰店”，认证主体却是“五星法庭文化传媒有限公司”，
+                  法人代表：金主。店铺简介：“开庭像点外卖一样快，不满意就退款。”
+              - type: dialogue
+                speaker: chenmo
+                text: 后台订单 100,000 笔，单价 99 元，合计 990 万元。收款账户是五星法庭，和法院账户没有任何流水。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 打着法院旗号卖旁听券，钱一分没进法院——这叫“官方”，那山寨两个字都要报警了。
+              - type: dialogue
+                speaker: chenmo
+                text: 对了，小票说法院官网公开过一张“发票窗口”票样当便民模板，上面印着“非卖品”；旗舰店把水印裁了。
+              - type: add_evidence
+                evidence: c6_shop_page
+              - type: add_evidence
+                evidence: c6_shop_log
+              - type: add_evidence
+                evidence: c6_ticket_template
+          - id: abo_booth
+            name: 阿播的直播隔间
+            desc: 提词器滚动的全是“有罪、罚款、上链接”。
+            steps:
+              - type: narration
+                text: >-
+                  隔间里一块提词器连着“五星法庭”后台，屏幕上滚动着：
+                  “不要听被告说话；若被告出示证据，重复‘预制判决已生效’。”
+                  缓存里还有 10 万条预写判决文本和一句“家人们，上链接”。
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 我……我真的只是照着念！脚本说被告说话就喊“扰乱法庭”，被告拿证据就喊“预制判决已生效”。
+              - type: add_evidence
+                evidence: c6_abo_phone
+              - type: add_evidence
+                evidence: c6_fake_judge_script
+          - id: verdict_depot
+            name: 预制判决仓库
+            desc: 货架上码着十箱“预制判决_v2_final_已审核”。
+            steps:
+              - type: narration
+                text: >-
+                  十箱判决书，每箱一万份。除了案号和日期，正文完全一致，全部判处“有罪，罚款 99 元”。
+                  后台脚本 verdict_batch.py 的生成时间是 09:00，早于所谓“开庭”十分钟。
+                  被告姓名栏全部留空，像一张张等着填名字的罚单。
+              - type: dialogue
+                speaker: chenmo
+                text: 开庭前十分钟就写好了十万份有罪判决。这不是审判，是打印发货。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 等等，这印章怎么边缘有“已退票”三个字的重影？把印章和印油样本一起送去化验。
+              - type: add_evidence
+                evidence: c6_verdict_batch
+              - type: add_evidence
+                evidence: c6_seal
+              - type: add_evidence
+                evidence: c6_ink_analysis
+              - type: dialogue
+                speaker: chenmo
+                text: 印章柄上提取到阿播的指纹；印油批次 C5-REFUND，和第五章退票存根同批。底座刻着“退票窗口·非公章”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 原来不是法院公章，是把第五章的退票印章贴了层橡胶字。老票要是看见，又该说“票可以退，章不能假”。
+      - type: mechanism
+        id: m_c6_forensics
+        kind: forensics
+        prompt: 用科学工具检查假判决书的印章与印油，确认假公章的来源。
+        rounds:
+          - prompt: 选择两种工具，分别检查印章表面与印油成分。
+            select: 2
+            correct: [t_lens, t_chem]
+            hint: 印章边缘的重影需要放大镜；印油批次需要化学成分比对。
+            targets:
+              - { id: t_lens, name: 高倍放大镜, desc: 看清“已退票”的旧字重影与贴层 }
+              - { id: t_chem, name: 印油成分分析, desc: 比对第五章退票存根的印油批次 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 检测血迹 }
+              - { id: t_toxin, name: 毒物检测, desc: 检测食物与饮水 }
+            success:
+              - type: narration
+                text: >-
+                  放大镜下，假公章表面贴着一层“荒诞法庭”橡胶字，边缘露出旧字“已退票”；
+                  印油成分与第五章退票存根完全一致，批次号 C5-REFUND。这是退票印章 M-08 的二次利用。
+      - type: mechanism
+        id: m_c6_reorg
+        kind: mental_reorg
+        prompt: 把山寨法庭的散乱情报整理成三个必须追查的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_shop, q_batch, q_rating]
+            hint: 钱进了谁的口袋？判决为什么提前写好？4.9 分是谁刷的？
+            targets:
+              - { id: q_shop, name: 官方旗舰店与 990 万流水, desc: 认证主体是五星法庭，不是回声法院 }
+              - { id: q_batch, name: 提前十分钟生成的十万份有罪判决, desc: 预制判决_v2_final_已审核 }
+              - { id: q_rating, name: “好评 4.9、结案率 100%”的评分, desc: 到底是谁在打分？ }
+              - { id: q_weather, name: 商场空调温度, desc: 与案件无关 }
+              - { id: q_snack, name: 旁听席爆米花口味, desc: 陈默推荐焦糖 }
+            success:
+              - type: narration
+                text: 三个方向指向公证处与评分平台：一份“72 小时公证录像”，一套“好评返现”评分协议。先公证处，再机房。
+      - type: topics
+        prompt: 要问陈默侦探什么？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c6_abo
+            name: 关于阿播
+            desc: 这个“AI 法官”到底是什么人？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 本名阿播，前带货主播。五星法庭给他开月薪，工作内容就是对着提词器念“有罪”。
+              - type: dialogue
+                speaker: maigan
+                text: 从卖货到卖判决，也算专业对口。
+          - id: tp_c6_shop
+            name: 关于“官方旗舰店”
+            desc: 小票知道这家店吗？
+            once: true
+            requiresEvidence: c6_shop_page
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 小票说法院官网确实公开过一张“发票窗口”票样当便民模板，但上面印着“非卖品”水印。
+              - type: dialogue
+                speaker: chenmo
+                text: 旗舰店把水印裁了，改成“VIP 旁听券 99 元”。小票气了一早上，已经来法院作证了。
+              - type: set_flag
+                flag: c6_knows_template_theft
+          - id: tp_c6_seal
+            name: 关于那枚重影公章
+            desc: 为什么印章上有“已退票”？
+            once: true
+            requiresEvidence: c6_seal
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 第五章结案后，退票窗口的自动印章 M-08 被封存，但封存柜的登记表被人改成了“已销毁”。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 连老票的遗物都敢拿去盖假判决……这次绝不能只查封了事。
+      - type: ask_evidence
+        prompt: 把证物拿给陈默看，也许能拼出新线索。
+        character: chenmo
+        once: true
+        wrongText: 陈默摇摇头：这件证物和五星法庭的案子暂时对不上。
+        answers:
+          - ref: evidence:c6_livestream_record
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 背景每 0.8 秒跳一帧，旁听席是同一张合成图。整场“庭审”就是一段循环模板。
+              - type: set_flag
+                flag: c6_proved_fake_stream
+          - ref: evidence:c6_seal
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 印章柄上只有阿播的指纹，没有小票的。别急着怀疑票务员，先看印油去哪儿了。
+      - type: gate
+        text: 山寨法庭的关键证物还没集齐，再查一遍。
+        fallback: c6_investigation
+        requiresEvidence: [c6_vip_ticket, c6_shop_page, c6_shop_log, c6_fake_verdict, c6_livestream_record, c6_verdict_batch, c6_abo_phone, c6_fake_judge_script, c6_seal, c6_ink_analysis]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 现场看完了。那份“72 小时公证录像”是谁出的？去公证处。
+      - type: goto
+        scene: c6_investigation_notary
+  - id: c6_investigation_notary
+    title: 第六章·调查段（二）：公证处的 72 小时录像
+    background: bg_c6_notary
+    day: 2
+    location: 回声市公证处·录像室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第六章·调查段（二）】回声市公证处。走廊里挂满了“年度最诚实公证员”的合影，
+          最中间那位胸前别着奖杯形胸针，正是甄号。录像室的门上贴着“公证进行中，请勿打扰”，
+          门缝里却传出每 0.8 秒重复一次的“本人自愿公证”。
+      - type: dialogue
+        speaker: zhenhao
+        emotion: normal
+        text: 欢迎欢迎，我是甄号。你们是来查五星法庭的授权公证吧？放心，我的录像整整 72 小时，铁证如山。
+      - type: add_profile
+        profile: zhenhao
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 72 小时？可这声音每隔 0.8 秒就循环一次“本人自愿公证”，甄公证员嗓子不累吗？
+      - type: investigation
+        prompt: 调查公证处录像室与甄号的办公区。
+        required: [video_room, notary_desk, trophy_cabinet, filing_shelf]
+        spots:
+          - id: video_room
+            name: 72 小时公证录像主机
+            desc: 屏幕上是一张静止的法院授权书，时间码却跳了 72 小时。
+            steps:
+              - type: narration
+                text: >-
+                  主机里只有一段视频文件，时长 72 小时，文件哈希显示它由一张静态图片生成；
+                  音轨循环播放“本人自愿公证”，间隔 0.8 秒。画面中的“法院授权书”盖的是
+                  甄号的个人公证章，不是法院公章。
+              - type: dialogue
+                speaker: chenmo
+                text: 一张图加一段循环音，拉成 72 小时。这不是公证录像，是电子相框。
+              - type: add_evidence
+                evidence: c6_notary_video
+          - id: notary_desk
+            name: 甄号的办公桌
+            desc: 抽屉里锁着一份公证委托合同，报酬栏写着“奖杯一座”。
+            steps:
+              - type: narration
+                text: >-
+                  合同甲方是“五星法庭文化传媒”，乙方是甄号。条款约定：由甄号以个人名义
+                  出具法院授权书；如被调查，由甄号承担全部责任。报酬不是公证费，
+                  而是一座“年度最诚实公证员”奖杯及奖金，由五星法庭颁发。落款日期早于法院立案。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 甲方给乙方发“最诚实”奖杯，乙方替甲方担责——这合同诚实得只剩下奖杯了。
+              - type: add_evidence
+                evidence: c6_notary_contract
+          - id: trophy_cabinet
+            name: 奖杯陈列柜
+            desc: 柜子里摆着七座一模一样的“年度最诚实公证员”奖杯。
+            steps:
+              - type: narration
+                text: >-
+                  七座奖杯底座刻着同一行字：“五星法庭文化传媒敬赠”。最底下一座还没拆封，
+                  快递单收件人写着“甄号（公证员）”，寄件人“金主”。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 那、那是行业交流纪念品！每年都有的！
+              - type: add_evidence
+                evidence: c6_trophy_photo
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——最诚实。最诚实。最诚实。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 书记员别念了……我、我只是想拿今年的奖杯。
+          - id: filing_shelf
+            name: 公证档案架
+            desc: 一摞授权书原件，编号连续，却找不到对应的公证申请。
+            steps:
+              - type: narration
+                text: >-
+                  档案架上有一份授权书原件，写着“回声法院授权五星法庭线上庭审”，
+                  落款盖的是甄号的个人公证章；真正的法院印章栏是空白。
+                  后面附着一张便签：“如被问起，就说是小票拿法院公章来办的。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 便签想把责任推给小票？可小票的票样还印着“非卖品”，她连店铺都没开过。
+              - type: add_evidence
+                evidence: c6_notary_auth
+              - type: set_flag
+                flag: c6_found_notary_frame
+      - type: topics
+        prompt: 要问甄号什么？
+        character: zhenhao
+        exitText: 问完了
+        topics:
+          - id: tp_c6_notary_video
+            name: 关于 72 小时录像
+            desc: 录像真的拍了 72 小时吗？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 时长是 72 小时！至于画面为什么不动……那是公证为了保证清晰度，选了最清楚的一帧。
+              - type: dialogue
+                speaker: maigan
+                text: 一帧清楚 72 小时，声音还每 0.8 秒循环一次。甄公证员，你这录像比我的人生还静止。
+          - id: tp_c6_trophy
+            name: 关于七座奖杯
+            desc: 为什么每年都是“最诚实”？
+            once: true
+            requiresEvidence: c6_notary_contract
+            steps:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sad
+                text: 五星法庭说，只要我 annually 出授权书，奖杯年年有。公证处的评比，评委也是他们请的。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以她既是运动员，又是颁奖嘉宾，还是唯一候选人。
+          - id: tp_c6_xiaopiao
+            name: 关于小票
+            desc: 便签为什么提到小票？
+            once: true
+            requiresEvidence: c6_ticket_template
+            steps:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 金主说小票最好拿捏——她刚转正，又管票务，出事推给她，法院为了面子也会压下……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 可惜你们算错了。她现在的上司是个连 0.8 秒法槌延迟都要开发票的律师。
+      - type: ask_evidence
+        prompt: 把证物拿给甄号看，击穿他的“最诚实”。
+        character: zhenhao
+        once: true
+        wrongText: 甄号推了推胸针：这个嘛……与公证业务无关吧？
+        answers:
+          - ref: evidence:c6_notary_contract
+            steps:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 你、你怎么找到合同的？！那只是……行业顾问费！
+              - type: set_flag
+                flag: c6_exposed_zhenhao
+          - ref: evidence:c6_seal
+            steps:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 这枚印章我没见过！我的公证章是圆的，这枚是方的……还写着“已退票”？
+      - type: mechanism
+        id: m_c6_lock
+        kind: psyche_lock
+        prompt: 甄号心里有两把锁：一把红锁锁着“谁指使他”，一把黑锁锁着“他为什么不敢承认”。
+        locks:
+          - id: c6_lock_red
+            level: red
+            text: 他在刻意隐瞒：谁让他用个人公证章伪造法院授权。
+            evidence: c6_notary_contract
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。甄号承认：是金主让他以个人名义出具授权书，奖励是一座“最诚实公证员”奖杯；
+                  他明知没有法院公章，仍把录像拉长到 72 小时。
+              - type: set_flag
+                flag: c6_lock_red_broken
+          - id: c6_lock_black
+            level: black
+            text: 他害怕一旦承认，七座奖杯都会变成七份伪证罪证。
+        rounds:
+          - prompt: 黑锁无法用证物强解，选择继续听他说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听他把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  甄号低声说：“我干公证二十年，第一次拿奖杯当报酬。每次看见那七座杯子，
+                  我就告诉自己，至少奖杯是真的……”黑锁没有碎，但松动了。
+      - type: mechanism
+        id: m_c6_rebuild
+        kind: reconstruction
+        prompt: 重建“五星法庭”从授权到判决的流程。
+        rounds:
+          - prompt: 选出与授权流程吻合的三条数据。
+            select: 3
+            correct: [r_notary, r_batch, r_stream]
+            targets:
+              - { id: r_notary, name: 甄号用个人公证章伪造法院授权, desc: 72 小时录像由静态图生成 }
+              - { id: r_batch, name: 09:00 批量生成 10 万份有罪判决, desc: 早于“开庭”十分钟 }
+              - { id: r_stream, name: 直播循环 0.8 秒模板, desc: 无真人庭审、无证人、无被告发言 }
+              - { id: r_real, name: 法院真实授权线上庭审, desc: 授权书法院印章栏为空白，不成立 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：先伪造授权，再预写判决，最后循环模板直播。
+                  整条流程里唯一真实的东西，是 990 万元货款。
+      - type: gate
+        text: 公证处的关键证物还没集齐，再查一遍。
+        fallback: c6_investigation_notary
+        requiresEvidence: [c6_notary_video, c6_notary_contract, c6_seal, c6_shop_log]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 公证录像只是遮羞布。真正的问题是那 4.9 分——去评分平台机房。
+      - type: goto
+        scene: c6_investigation_platform
+  - id: c6_investigation_platform
+    title: 第六章·调查段（三）：4.9 分是怎么刷出来的
+    background: bg_c6_platform
+    day: 2
+    location: “五星法庭”评分平台·机房
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第六章·调查段（三）】“回声市生活服务平台”机房。大屏上滚动着同城法院排名：
+          五星法庭 4.9 分，结案率 100%；回声法院 3.1 分，评价数 12。
+          屏幕下方贴着一张金色名片：金主，五星法庭文化传媒法人代表。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: smug
+        text: 麦律师，久仰。你看这数据：老百姓用脚投票，4.9 分，判得真快。
+      - type: add_profile
+        profile: jinzhu
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 十万条评价全是同一秒、同一个 IP、同一句“判得真快”。金总，你这 4.9 分是批发来的吧？
+      - type: investigation
+        prompt: 调查评分平台机房与金主的办公室。
+        required: [rating_screen, rating_contract_safe, investor_drawer, refund_terminal]
+        spots:
+          - id: rating_screen
+            name: 评分后台大屏
+            desc: 好评曲线是一条完美的直线，发布时间精确到毫秒都相同。
+            steps:
+              - type: narration
+                text: >-
+                  后台日志显示，“五星法庭”的十万条好评全部来自同一 IP，内容为自动生成的“判得真快”；
+                  真实用户评价 0 条。后台运行过“刷分任务_v3”脚本，最后一行日志：
+                  “评分 4.9，已达到试点替代阈值。”
+              - type: dialogue
+                speaker: chenmo
+                text: 十万条好评，零点五秒发一条，连标点都一模一样。真实评价栏是空的。
+              - type: add_evidence
+                evidence: c6_platform_log
+          - id: rating_contract_safe
+            name: 评分协议保险柜
+            desc: 保险柜里锁着《“好评返现”评分协议》。
+            steps:
+              - type: narration
+                text: >-
+                  协议甲方：五星法庭文化传媒；乙方：回声市生活服务平台。
+                  条款约定以用户好评率作为“司法效率”排名，连续三月第一可申请“试点替代”现有法院。
+                  末尾盖着金主的私章和市议会预算算法的电子章。
+              - type: dialogue
+                speaker: maigan
+                emotion: shock
+                text: 连续三月好评第一就能申请“替代法院”？这协议是把司法当外卖店铺排名！
+              - type: add_evidence
+                evidence: c6_rating_contract
+          - id: investor_drawer
+            name: 金主的融资备忘录
+            desc: 抽屉里一份备忘录，标题写着“预算算法的下一站”。
+            steps:
+              - type: narration
+                text: >-
+                  备忘录写着：用十万份预制判决制造“结案率 100%”，逼回声法院出局；
+                  法院地皮改作“评分主题乐园”，门票收入按好评率分成。
+                  估值公式：好评数 × 罚金 × 复购率。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 这、这是商业计划书！商业的事，怎么能叫吞并法院呢？
+              - type: add_evidence
+                evidence: c6_investor_memo
+          - id: refund_terminal
+            name: 退款按钮测试机
+            desc: 按一下“退款”，弹出的是“无罪复议券 199 元”。
+            steps:
+              - type: narration
+                text: >-
+                  测试机屏幕上，“退款”按钮自动跳转“无罪复议券 199 元”购买页；
+                  购买后仍显示“有罪”，只是多一张电子发票。
+                  回执写着：“退款成功 0 元；已为您自动续购复议券 3 张。”
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——退款成功 0 元。退款成功 0 元。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 退款退成 0 元，还倒扣 597 元复议券。金总，你这闭环比退票窗口还黑。
+              - type: add_evidence
+                evidence: c6_refund_receipt6
+      - type: topics
+        prompt: 要问金主什么？
+        character: jinzhu
+        exitText: 问完了
+        topics:
+          - id: tp_c6_rating
+            name: 关于 4.9 分
+            desc: 这些好评是真实的吗？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: smug
+                text: 用户说判得真快，那就是好评。至于是不是真人说的——用户也没要求必须是真人啊。
+              - type: dialogue
+                speaker: maigan
+                text: 十万条好评是一个 IP 刷的。金总，你对“用户”的定义比总编对“观众”的定义还宽。
+          - id: tp_c6_algorithm
+            name: 关于预算算法
+            desc: 市议会为什么参与评分协议？
+            once: true
+            requiresEvidence: c6_rating_contract
+            steps:
+              - type: dialogue
+                speaker: jinzhu
+                text: 预算算法只看数字：结案率、好评率、收入。谁能把数字做大，谁就是更有效率的法院。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以它根本不在乎判决是不是提前打印的。数字漂亮，程序就是累赘。
+              - type: set_flag
+                flag: c6_knows_algorithm_plan
+          - id: tp_c6_xiaopiao
+            name: 关于小票的票样
+            desc: 旗舰店的票样到底从哪来？
+            once: true
+            requiresEvidence: c6_ticket_template
+            steps:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 法院官网公开的便民模板，谁都能下载。我们只是……把“非卖品”三个字裁掉了。
+              - type: dialogue
+                speaker: maigan
+                text: 顺便把法院外景照也裁成了自己的店招。金总，你这裁缝手艺该上法庭。
+      - type: ask_evidence
+        prompt: 把证物拿给金主看，看他怎么解释。
+        character: jinzhu
+        once: true
+        wrongText: 金主笑笑：这件东西，和五星法庭的商业模式无关吧？
+        answers:
+          - ref: evidence:c6_platform_log
+            steps:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: shock
+                text: 你们连后台日志都拿到了？！那只是……冷启动阶段的营销测试！
+              - type: set_flag
+                flag: c6_exposed_jinzhu
+          - ref: evidence:c6_investor_memo
+            steps:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 备忘录是给投资人看的愿景！愿景你懂吗？就是还没做成的事！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 可你的十万份预制判决和主题公园计划，都已经做成了。
+      - type: mechanism
+        id: m_c6_final_prep
+        kind: mental_reorg
+        prompt: 把三处调查串成庭审要击穿的四条线。
+        rounds:
+          - prompt: 选出四条准备在法庭上击穿的主线。
+            select: 4
+            correct: [l_shop, l_stream, l_seal, l_rating]
+            hint: 票、直播、印章、评分——每一条都对应一个“官方”假象。
+            targets:
+              - { id: l_shop, name: “官方旗舰店”收款方是五星法庭, desc: 990 万元未进法院账户 }
+              - { id: l_stream, name: “AI 法官”是 0.8 秒循环模板, desc: 十万份判决开庭前写好 }
+              - { id: l_seal, name: 假公章是退票印章 M-08 贴牌改造, desc: 指纹指向阿播，印油指向第五章 }
+              - { id: l_rating, name: “4.9 分”是十万条脚本好评刷出, desc: 真实评价 0 条，试点替代不成立 }
+              - { id: l_weather, name: 旧商场 B1 湿度过高, desc: 与本案无关 }
+            success:
+              - type: narration
+                text: 四条线准备完毕。麦秆合上笔记：“明天开庭，让‘五星法庭’自己给自己打个差评。”
+      - type: gate
+        text: 评分平台的关键证物还没集齐，再查一遍。
+        fallback: c6_investigation_platform
+        requiresEvidence: [c6_platform_log, c6_rating_contract, c6_investor_memo, c6_refund_receipt6]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 金总，明天回声法院见。记得带上你的 4.9 分——我们会当庭验真。
+      - type: goto
+        scene: c6_trial_day1
+  - id: c6_trial_day1
+    title: 第六章·法庭第 1 天：99 元的“官方旁听”
+    background: bg_c3_court
+    day: 3
+    location: 回声法院·第三法庭
+    music: court_open
+    turnabout: C-R26
+    steps:
+      - type: narration
+        text: >-
+          【第六章·法庭第 1 天】回声法院·第三法庭。今天旁听席格外热闹——一半是买了 VIP 旁听券
+          来讨说法的市民，一半是举着手机等“反转切片”的观众。白鹭敲下法槌，回声清脆，
+          严丝在旁听席最后一排小声嘀咕：“新弹簧，包响。”
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 现在开庭。原告五星法庭文化传媒诉被告麦秆名誉侵权一案——原告称被告公开称其为“山寨法庭”，导致评分下跌。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，原告是合法注册的文化传媒公司，提供“线上快速庭审”服务。被告一句“山寨”，让原告损失了三成订单。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 我只说了句实话：一个用“已退票”印章盖判决书、用罐头模板直播庭审的地方，不叫山寨，叫行为艺术。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 被告注意措辞。原告先举证——旁听券与官方旗舰店的合法性。
+      - type: narration
+        text: >-
+          包打听作为原告方证人走上证人席，西装口袋里还插着十张 VIP 旁听券。
+          他今天特意把券用透明文件袋装着，像展示收藏品。
+      - type: testimony
+        id: c6_t1
+        title: 包打听的证言 · 99 元的官方旁听券
+        speaker: baodating
+        health: 4
+        consult: 先看“官方认证”和“钱进了法院账户”这两句；旗舰店的认证主体是谁？
+        statements:
+          - id: c6_t1_s1
+            speaker: baodating
+            text: 我在“回声法院官方旗舰店”买了 VIP 旁听券，这就是法院官方自己卖的票！
+            hint: 旗舰店页面的认证主体到底是谁？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: smug
+                text: 店名叫“回声法院官方旗舰店”，还挂着法院外景照，不是官方是什么？
+          - id: c6_t1_s2
+            speaker: baodating
+            text: 99 元旁听费当然是打进回声法院的账户，我付款的时候可放心了。
+            hint: 后台订单的收款账户是哪家公司？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 收款方……五星法庭文化传媒？可能是法院外包的售票公司吧？
+          - id: c6_t1_s3
+            speaker: baodating
+            text: 券背面写得清清楚楚：凭券旁听，对判决不满意还可以双倍赔偿。
+            hint: 把券翻过来看第 3 条，写的是“旁听”还是“保险”？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 第 3 条？我没仔细看，反正就是不满意赔双倍……哦，下面还有“胜诉险”三个小字。
+          - id: c6_t1_s4
+            speaker: baodating
+            text: 我一口气买了十张，十场全胜——旗舰店写着“包赢”，法院终于开通包月了！
+            hint: 包打听的订单备注和实际结果是什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sad
+                text: 十场全输了……我去退款，按钮又跳到 199 元的“无罪复议券”，我又买了三张。
+        rules:
+          - statement: c6_t1_s2
+            evidence: c6_shop_log
+            turnabout: C-R26
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 请看旗舰店后台：十万笔订单、990 万元全部进入“五星法庭文化传媒”，回声法院账户一分钱流水都没有！
+              - type: narration
+                text: >-
+                  麦秆把订单流水投影上屏：收款账户“五星法庭文化传媒有限公司”，
+                  与回声法院账户无任何往来。旁听席上买了券的市民齐刷刷低头看手机。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 啊？那我这 990 元……没进法院？我还以为法院终于学会包月了！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 证人，法院不收旁听费，更不包月。本庭提醒原告，冒用法院名义经营，比名誉侵权严重得多。
+            wrongText: 这只能说明票面有问题，还不能直接推翻“钱进了法院账户”的说法。
+            penalty: 1
+          - statement: c6_t1_s1
+            evidence: c6_shop_page
+            reply:
+              - type: narration
+                text: >-
+                  网店页面认证主体写着“五星法庭文化传媒有限公司”，法人代表金主；
+                  店铺简介：“开庭像点外卖一样快，不满意就退款。”
+              - type: dialogue
+                speaker: maigan
+                text: 法院外景是盗用的，店招是仿的，连“官方”两个字也是 P 的。包打听，你买的是山寨会员。
+            wrongText: 店名和认证主体不是一回事，用能证明店铺真实主体的证物。
+            penalty: 1
+          - statement: c6_t1_s3
+            evidence: c6_vip_ticket
+            reply:
+              - type: narration
+                text: >-
+                  券背面第 3 条：“本券含胜诉险：若判决结果与预期不符，赔付双倍旁听费。”
+                  这不是旁听凭证，是一份以判决结果为标的的保险产品。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 法院旁听券里卖胜诉险？本庭长见识了。原告，你们到底卖的是旁听还是保险？
+            wrongText: 证人说“不满意双倍赔偿”，用券背面的原文揭穿它的真实性质。
+            penalty: 1
+          - statement: c6_t1_s4
+            evidence: c6_baodating_receipt
+            reply:
+              - type: narration
+                text: >-
+                  包打听的订单备注：“包打听，十场十胜”，支付 990 元，收款方五星法庭文化传媒；
+                  他只收到一张循环使用的电子截图，连座位号都没有，十场全部被判有罪。
+              - type: dialogue
+                speaker: maigan
+                text: 十张券没有一个座位号，十场判决全部有罪，退款按钮还让他再买三张复议券。
+              - type: dialogue
+                speaker: baodating
+                emotion: angry
+                text: 我包打听走南闯北，头一次被人当成回头客割！
+            wrongText: “包赢”和实际结果矛盾，用包打听自己的订单和判决结果击穿它。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 审、审判长，旗舰店只是渠道合作方！庭审本身绝对是真实的，请传唤五星法庭首席法官阿播！
+      - type: narration
+        text: >-
+          阿播穿着大两号的法袍走上证人席，胸前还别着直播用的领夹麦。
+          他刚想开口，旁听席有人小声说：“这不是带货的阿播吗？”
+      - type: testimony
+        id: c6_t2
+        title: 阿播的证言 · AI 法官从不休息
+        speaker: abo
+        health: 4
+        consult: 直播里每 0.8 秒跳一帧，你确定那是“当庭审理”？再看看判决书的生成时间。
+        statements:
+          - id: c6_t2_s1
+            speaker: abo
+            text: 我是五星法庭的 AI 法官，所有判决都由人工智能当庭作出，绝对公正。
+            hint: “AI 法官”脚本到底能识别几个词？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: smug
+                text: 我的算法很先进：被告说话就喊“扰乱法庭”，出示证据就喊“预制判决已生效”——啊，这是内部术语。
+          - id: c6_t2_s2
+            speaker: abo
+            text: 每一场庭审我都认真听取了被告陈述，绝没有打断过任何人。
+            hint: 阿播的提词器上写着什么？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 提词器上写“不要听被告说话”……可我没听，不代表我没看字幕啊！
+          - id: c6_t2_s3
+            speaker: abo
+            text: 十万份判决书都是当庭宣判后逐份生成的，绝对没有预制。
+            hint: 判决书批量文件的生成时间和被告姓名栏是什么样？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 预制？那、那只是提前把格式准备好！名字栏空着，是因为系统等着自动填单号……
+          - id: c6_t2_s4
+            speaker: abo
+            text: 直播里旁听席坐满了真实观众，每一场都有人夸我判得快。
+            hint: 直播回放里的旁听席，每帧有什么变化？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 旁听席是合成图……但好评是真的！虽然我从来没看清过他们的脸。
+        rules:
+          - statement: c6_t2_s3
+            evidence: c6_verdict_batch
+            turnabout: C-R27
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 判决书批量脚本 verdict_batch.py 生成于 09:00，比你们所谓的“开庭”还早十分钟！
+              - type: narration
+                text: >-
+                  麦秆举起十箱预制判决书：十万份除了案号和日期完全相同，正文一律“有罪，罚款 99 元”，
+                  被告人姓名栏全部留空。后台生成时间清清楚楚：09:00。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 我、我只是照着提词器念！他们说开庭前先把判决准备好，直播时直接念“现在宣判”就行……
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                fx: gavel
+                text: 开庭前十分钟生成十万份有罪判决？原告，你管这叫“庭审”？
+            wrongText: 这能证明直播可疑，但要击穿“当庭逐份生成”，用那十万份预制判决本身。
+            penalty: 1
+          - statement: c6_t2_s1
+            evidence: c6_fake_judge_script
+            reply:
+              - type: narration
+                text: >-
+                  “AI 法官”脚本只有三条逻辑：若被告说话，输出“扰乱法庭”；若被告出示证据，
+                  输出“预制判决已生效”；否则输出“有罪，罚款 99”。注释：“胜诉率永远为零，复购率永远最高。”
+              - type: dialogue
+                speaker: maigan
+                text: 一个只认识“有罪”和“付费”两个词的脚本，也敢叫 AI 法官？
+            wrongText: 问 AI 法官“公正”，就看它实际能识别什么，用脚本代码击穿它。
+            penalty: 1
+          - statement: c6_t2_s2
+            evidence: c6_abo_phone
+            reply:
+              - type: narration
+                text: >-
+                  提词器滚动着：“不要听被告说话；若被告出示证据，重复‘预制判决已生效’。”
+                  缓存里还有十万条预写判决和一句“家人们，上链接”。
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 我承认，被告一开口我就念“扰乱法庭”……可这是台本要求的，不是我针对谁！
+            wrongText: 证人说“认真听取陈述”，用他实际照念的提词器内容揭穿。
+            penalty: 1
+          - statement: c6_t2_s4
+            evidence: c6_livestream_record
+            reply:
+              - type: narration
+                text: >-
+                  直播回放中，法庭背景每 0.8 秒轻微跳帧，法官敲槌动作循环三次，
+                  旁听席是同一张合成图，连纸牌倒下的方向都一模一样。标签：“AI 合成 / 模板直播”。
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——判得真快。判得真快。判得真快。
+              - type: dialogue
+                speaker: bailu
+                emotion: sweat
+                text: 书记员，这个不用复读。
+            wrongText: 旁听席是不是真人，看直播回放里的合成模板。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: normal
+            text: 就算直播是模板，原告的授权和公章总是真的！法院票务员小票，利用职务伪造了公章并开店！请传唤小票！
+      - type: narration
+        text: >-
+          小票被带上证人席时，手里还攥着法院发票窗口的工作牌。
+          旁听席一阵窃窃私语。麦秆注意到，原告席上的阿播下意识摸了摸自己的拇指。
+      - type: testimony
+        id: c6_t3
+        title: 小票的证言 · 我没开过旗舰店
+        speaker: xiaopiao
+        health: 4
+        consult: 小票确实公开过票样，但票样印着“非卖品”。那枚公章到底是谁做的？看印章边缘和指纹。
+        statements:
+          - id: c6_t3_s1
+            speaker: xiaopiao
+            text: 旗舰店不是我开的。我只在法院官网公开过一张“发票窗口”票样，给大家看新窗口长什么样。
+            hint: 小票的原始票样上有什么水印？旗舰店把什么裁掉了？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 那张票样是便民模板，上面印着“回声法院·非卖品”，我怎么可能拿它去卖 99 元？
+          - id: c6_t3_s2
+            speaker: xiaopiao
+            text: 那枚“荒诞法庭”公章……法院里只有我管票务，退票印章也只有我能碰到。
+            hint: 印章柄上的指纹是谁的？印章边缘有什么旧字？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 我真的不知道它怎么跑到五星法庭去的……老票叔以前说，印章是法院的脸，不能乱盖。
+          - id: c6_t3_s3
+            speaker: xiaopiao
+            text: 一定是有人偷了我的票样去卖旁听券，我完全不知情，也从来没收到过一分钱。
+            hint: 旗舰店的法人代表是谁？小票的账户有过进账吗？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 我没收到钱……可原告说印章上有我的指纹，我、我百口莫辩。
+          - id: c6_t3_s4
+            speaker: xiaopiao
+            text: 印章上的指纹可能是之前查封退票窗口时，我搬箱子碰到的。
+            hint: 印章柄上的指纹到底属于谁？印油批次和底座刻字说明了什么？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 封存柜的登记表写着“已销毁”，我根本再没见过那枚印章……
+        rules:
+          - statement: c6_t3_s2
+            evidence: c6_seal
+            turnabout: C-R28
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 这枚根本不是法院公章！它是第五章退回的自动印章 M-08，面层贴了“荒诞法庭”橡胶字，边缘还露着“已退票”！
+              - type: narration
+                text: >-
+                  麦秆举起证物照片：印章柄上只有阿播的指纹，没有小票的；底座刻着
+                  “回声法院退票窗口·非公章”。旁听席上的阿播猛地缩回手。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 我、我只是负责盖章！金主说印章是从旧货市场淘的，贴上橡胶字就能当法院章用……
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 用退票印章伪造法院公章，还盖了十万份判决。原告，你们对“法院”两个字是不是有什么误解？
+            wrongText: 要洗清小票，得先证明那枚印章的真实来历；看印章边缘、底座刻字和柄上指纹。
+            penalty: 1
+          - statement: c6_t3_s1
+            evidence: c6_ticket_template
+            reply:
+              - type: narration
+                text: >-
+                  小票的原始票样创建时间早于旗舰店开业，水印写着“回声法院·非卖品”，
+                  只有“发票窗口”四个字，没有任何店铺链接。旗舰店把水印裁掉，改成了“VIP 旁听券 99 元”。
+              - type: dialogue
+                speaker: maigan
+                text: 原创票样在法院官网挂着，旗舰店拿剪刀一裁就成了自己的商品。小票，你这是被抄袭了。
+            wrongText: 证人说票样是公开模板，用带水印和创建时间的原始票样证明她没说谎。
+            penalty: 1
+          - statement: c6_t3_s3
+            evidence: c6_shop_page
+            reply:
+              - type: narration
+                text: >-
+                  旗舰店认证主体是“五星法庭文化传媒有限公司”，法人代表金主；
+                  后台 990 万元全部进入该公司账户，与回声法院和小票个人账户均无往来。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: normal
+                text: 所以……店是他们开的，章是他们偷的，钱也是他们收的？
+              - type: dialogue
+                speaker: maigan
+                text: 而你，只是被他们准备推出来顶罪的那个“经手票务员”。
+            wrongText: 证人说“完全不知情”，用店铺主体和资金流水证明她与旗舰店无关。
+            penalty: 1
+          - statement: c6_t3_s4
+            evidence: c6_ink_analysis
+            reply:
+              - type: narration
+                text: >-
+                  印油成分与第五章退票存根完全一致，批次号 C5-REFUND，尚未干透；
+                  印章柄上只有阿播的指纹，小票的指纹一枚也没有；印面旧字“已退票”无法完全覆盖。
+              - type: dialogue
+                speaker: chenmo
+                text: 鉴证报告写得很清楚：这枚章最近两天才被改造使用，碰过它的人只有阿播。
+            wrongText: 指纹和时间线对不上，用印油批次与鉴证结果反驳。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：小票未伪造公章、未开设旗舰店；假公章系退票印章 M-08 贴牌改造，指纹指向阿播。原告还有何话可说？
+          - type: dialogue
+            speaker: suanpan
+            emotion: normal
+            text: 审判长，即便票和章有问题，授权是真的！公证员甄号有 72 小时公证录像，证明回声法院授权五星法庭线上庭审！
+      - type: prosecutor
+        speaker: suanpan
+        text: 请审判长当庭播放这份公证录像——72 小时，完整连续，盖着公证处的章！
+        evidence: c6_notary_video
+        reopen: true
+      - type: narration
+        text: >-
+          法庭大屏开始播放：一张静止的授权书画面，时间码飞快跳动，音箱里每 0.8 秒传出
+          “本人自愿公证”。阿回听了两遍，歪头复读：“——本人自愿公证。本人自愿公证。”
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 谢谢原告代理人。这段“72 小时录像”一帧都没动，声音倒是循环了三十多万次。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        fx: gavel
+        text: 本庭宣布休庭。明天传唤公证员甄号与五星法庭投资人金主，审理授权造假与评分操控。
+      - type: goto
+        scene: c6_trial_day2
+  - id: c6_trial_day2
+    title: 第六章·法庭第 2 天：4.9 分的真相
+    background: bg_c3_court
+    day: 4
+    location: 回声法院·第三法庭
+    music: trial_tension
+    turnabout: C-R30
+    steps:
+      - type: narration
+        text: >-
+          【第六章·法庭第 2 天】第三法庭。旁听席上除了市民，还坐着市议会预算算法的代表——
+          一个抱着计算器的年轻人。白鹭敲下法槌，回声干净利落；严丝在最后一排比了个“新弹簧”的口型。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 继续开庭。今天审理两项：公证员甄号出具的“法院授权”是否真实，以及五星法庭的评分是否合法有效。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，原告申请先由公证员甄号作证。他的 72 小时录像，足以证明授权真实无误。
+      - type: narration
+        text: >-
+          甄号走上证人席，胸前的奖杯形胸针擦得发亮。旁听席有人小声说：“这不是去年
+          ‘最诚实公证员’吗？”甄号挺直腰板，仿佛那七个字能替他挡住一切。
+      - type: testimony
+        id: c6_t4
+        title: 甄号的证言 · 72 小时最诚实公证
+        speaker: zhenhao
+        health: 4
+        consult: 录像是一张静态图拉的 72 小时；奖杯是五星法庭送的；“授权书”上盖的又是谁的章？
+        statements:
+          - id: c6_t4_s1
+            speaker: zhenhao
+            text: 我是年度最诚实公证员，公证处年年把最高荣誉颁给我，我的录像绝对真实、完整、连续。
+            hint: 那些“年度最诚实公证员”奖杯到底是谁颁发、谁送的？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: smug
+                text: 奖杯是行业对我的认可！至于颁奖单位……是行业里有影响力的企业，名字不重要。
+          - id: c6_t4_s2
+            speaker: zhenhao
+            text: 录像连续拍摄 72 小时，完整记录了回声法院正式授权五星法庭线上庭审的全过程。
+            hint: 录像文件哈希和声音循环说明了什么？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 画面不动是为了清晰度！声音循环……那是公证用语需要反复确认！72 小时一秒都没剪！
+          - id: c6_t4_s3
+            speaker: zhenhao
+            text: 授权书上盖的是回声法院正式公章，公证处只是如实见证，没有参与授权。
+            hint: 授权书原件的法院印章栏是什么样子？盖的究竟是谁的章？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 我、我只是见证人……章是……是法院那边送来的……应该、大概、可能是吧。
+          - id: c6_t4_s4
+            speaker: zhenhao
+            text: 我不认识金主，更没收过任何报酬——公证员只收取法定公证费。
+            hint: 公证委托合同的甲方是谁？报酬栏写的是什么？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 奖杯不算报酬！那只是……行业交流纪念品！每年都有的！
+        rules:
+          - statement: c6_t4_s2
+            evidence: c6_notary_video
+            turnabout: C-R29
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 这份“72 小时录像”的文件哈希显示，它从头到尾只由一张静态图片生成！声音每 0.8 秒循环一次“本人自愿公证”！
+              - type: narration
+                text: >-
+                  麦秆把鉴定报告投影上屏：录像只有一帧有效画面，时长被拉伸到 72 小时；
+                  音轨是同一段 0.8 秒音频的循环。所谓“完整记录”，不过是一只电子相框。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 我……我只是想拿今年的“最诚实”奖杯！金主说只要录像够 72 小时，没人会真的看完！
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                fx: gavel
+                text: 公证员用一张静态图“公证”了 72 小时？本庭宣布：该公证录像不具有任何证明力。
+            wrongText: 记录“连续 72 小时”的公证录像，用录像文件本身的鉴定结果击穿它。
+            penalty: 1
+          - statement: c6_t4_s1
+            evidence: c6_trophy_photo
+            reply:
+              - type: narration
+                text: >-
+                  奖杯陈列柜照片显示：七座一模一样的“年度最诚实公证员”奖杯，底座全部刻着
+                  “五星法庭文化传媒敬赠”；最底下一座快递单寄件人写着“金主”。
+              - type: dialogue
+                speaker: maigan
+                text: 颁奖单位是五星法庭，赞助人也是五星法庭，连快递都是金主寄的。甄公证员，你这“最诚实”是批发来的。
+            wrongText: “年度最诚实”的来源有问题，用奖杯底座刻字和快递单证明。
+            penalty: 1
+          - statement: c6_t4_s3
+            evidence: c6_notary_auth
+            reply:
+              - type: narration
+                text: >-
+                  授权书原件上，“回声法院”印章栏完全空白；落款盖的是甄号的个人公证章。
+                  后面还贴着一张便签：“如被问起，就说是小票拿法院公章来办的。”
+              - type: dialogue
+                speaker: maigan
+                text: 法院印章栏是空的，盖的是你甄号的个人公证章。公证员什么时候有权代表法院授权了？
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: angry
+                text: 便签上还想推给我？我连旗舰店账号都没有！
+            wrongText: 授权书到底盖了谁的章，看原件上的印章栏与落款。
+            penalty: 1
+          - statement: c6_t4_s4
+            evidence: c6_notary_contract
+            reply:
+              - type: narration
+                text: >-
+                  公证委托合同：甲方“五星法庭文化传媒”，乙方“甄号”；
+                  约定由甄号以个人名义出具法院授权书，如被调查由甄号承担全部责任；
+                  报酬是一座“年度最诚实公证员”奖杯及奖金，签名处盖着甄号个人公证章，日期早于法院立案。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sad
+                text: 合同写着出了事由我担责……我以为拿个奖杯没事的。公证处二十年，第一次有人给我颁奖。
+            wrongText: 证人说没收报酬，用委托合同的甲方、责任条款和奖杯报酬击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: zhenhao
+            emotion: sad
+            text: 我承认……授权书是我用个人公证章出的，录像是一张图拉的。七座奖杯，七份伪证。
+      - type: breakdown
+        speaker: zhenhao
+        text: 我只是想拿奖杯！金主说法院不会在意一张公证录像，反正没人看满 72 小时！
+      - type: narration
+        text: >-
+          法警把甄号带下证人席。旁听席的预算算法代表低头按了几下计算器，屏幕上的
+          “司法效率排名”闪了闪：五星法庭 4.9，回声法院 3.1。
+      - type: dialogue
+        speaker: suanpan
+        emotion: normal
+        text: 即便授权有瑕疵，五星法庭 4.9 分的好评是真实的，连续三月第一，依协议有权申请试点替代回声法院。请传唤投资人金主。
+      - type: narration
+        text: >-
+          金主走上证人席，手里拿着一部显示评分后台的手机。他微笑着向旁听席点头，
+          像一位来参加颁奖礼的企业家。
+      - type: testimony
+        id: c6_t5
+        title: 金主的证言 · 4.9 分就是民意
+        speaker: jinzhu
+        health: 5
+        consult: 十万条好评来自同一个 IP；“试点替代”的前提是真实评分。先击穿“真实用户评价”。
+        statements:
+          - id: c6_t5_s1
+            speaker: jinzhu
+            text: 五星法庭好评率 4.9，十万条真实用户评价，连续三月第一，完全符合试点替代条件。
+            hint: 后台日志里的十万条好评是谁发的？真实评价有几条？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: smug
+                text: 用户说“判得真快”，这就是真实评价。至于是不是真人说的——用户也没要求必须是真人啊。
+          - id: c6_t5_s2
+            speaker: jinzhu
+            text: 评分协议是市议会预算算法自愿签的，与五星法庭的经营活动无关。
+            hint: 协议甲方是谁？末尾盖着谁的私章和电子章？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 我们只是按协议办事。协议写着好评率排名，可没写不能刷分……这算合同漏洞，不算我违法吧？
+          - id: c6_t5_s3
+            speaker: jinzhu
+            text: 我们只想给市民提供更快的司法服务，从来没想过吞并法院地皮。
+            hint: 融资备忘录里“预算算法的下一站”写的是什么？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 地皮……地皮只是商业计划书里的远期愿景！投资人爱看这个。
+          - id: c6_t5_s4
+            speaker: jinzhu
+            text: 退款按钮跳转“无罪复议券”，只是平台技术故障，我们已经修复了。
+            hint: 退款回执上实际退了多少？又自动续购了几张复议券？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 修复了！现在点退款会跳“终极申诉券 299 元”——啊，这个也还在测试。
+          - id: c6_t5_s5
+            speaker: jinzhu
+            text: 即便有预制判决，也只是提高效率，不影响法院地皮归属和评分结果。
+            hint: 十万份预制判决的生成时间与被告人姓名栏说明了什么？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 快就是正义。市民要的是结果，不是过程。我们十分钟能判十万件，回声法院做得到吗？
+        rules:
+          - statement: c6_t5_s1
+            evidence: c6_platform_log
+            turnabout: C-R30
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 后台日志显示：十万条好评全部来自同一 IP，内容全是脚本生成的“判得真快”，真实用户评价是 0 条！
+              - type: narration
+                text: >-
+                  大屏切到评分后台：十万条好评在同一秒区间内以固定间隔刷出，
+                  真实评价栏空白。日志最后一行：“评分 4.9，已达到试点替代阈值。”
+              - type: dialogue
+                speaker: jinzhu
+                emotion: shock
+                text: 零点五秒一条……那又怎样？只要数字到了 4.9，协议就自动生效！
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 系统复核：真实评价 0 条，好评率无有效样本；4.9 分撤销。“试点替代”申请不成立。
+            wrongText: 4.9 分是不是“真实用户评价”，用评分后台日志击穿它。
+            penalty: 1
+          - statement: c6_t5_s2
+            evidence: c6_rating_contract
+            reply:
+              - type: narration
+                text: >-
+                  评分协议甲方是五星法庭文化传媒，末尾盖着金主私章与市议会预算算法电子章。
+                  条款以用户好评率作为“司法效率”排名，连续三月第一可申请“试点替代”现有法院。
+              - type: dialogue
+                speaker: maigan
+                text: 协议不是“与你无关”，它就是为你量身定做的。只不过它写的是“用户好评”，不是“脚本好评”。
+            wrongText: 协议到底约束谁、以什么为排名依据，看协议原文。
+            penalty: 1
+          - statement: c6_t5_s3
+            evidence: c6_investor_memo
+            reply:
+              - type: narration
+                text: >-
+                  融资备忘录标题“预算算法的下一站”：用十万份预制判决制造“结案率 100%”，
+                  逼回声法院出局；法院地皮改作“评分主题乐园”，门票收入按好评率分成。
+                  估值公式：好评数 × 罚金 × 复购率。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sad
+                text: 那只是给投资人看的愿景……
+              - type: dialogue
+                speaker: maigan
+                text: 愿景里的十万份判决你印好了，主题公园地皮你写好了，连“逼回声法院出局”都做了一半。
+            wrongText: 证人说“没想过吞并法院”，用融资备忘录里的地皮与分成计划击穿。
+            penalty: 1
+          - statement: c6_t5_s4
+            evidence: c6_refund_receipt6
+            reply:
+              - type: narration
+                text: >-
+                  退款回执：“退款成功 0 元；已为您自动续购复议券 3 张。”
+                  测试机按下退款按钮直接跳转“无罪复议券 199 元”，购买后仍显示有罪，只多一张电子发票。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 这……这是用户自愿购买！按钮跳得快，说明我们转化率高！
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                text: 退款按钮变成购买链接，转化率当然高。本庭会把这台测试机一并移交市场监管。
+            wrongText: “技术故障”与实际扣款结果矛盾，用退款回执和测试机记录击穿。
+            penalty: 1
+          - statement: c6_t5_s5
+            evidence: c6_verdict_batch
+            reply:
+              - type: narration
+                text: >-
+                  十万份预制判决批量生成于开庭前十分钟，全部判处有罪、罚款 99 元，
+                  被告人姓名栏留空。所谓“提高效率”，是在没有任何审理的情况下直接发货。
+              - type: dialogue
+                speaker: maigan
+                text: 十分钟判十万件不叫效率，叫印刷。没有审理、没有被告、没有证据，判决书上的名字都是空的！
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——有罪，罚款 99。有罪，罚款 99。
+            wrongText: 用预制判决的生成时间、空白姓名栏和统一结论击穿“提高效率”的辩解。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jinzhu
+            emotion: angry
+            text: 你们懂什么！预算算法只看数字！只要数字漂亮，法院早晚都得变成评分平台——这只是时间问题！
+      - type: narration
+        text: >-
+          法庭安静下来。旁听席上的预算算法代表合上计算器，却没有离开。
+          白鹭看向麦秆：原告的最后主张，仍是“评分第一即可替代法院”。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 被告，原告主张评分协议已经生效。你能证明“五星法庭”的评分与替代申请均不成立吗？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 能。请允许我把这十万条好评、十万份预制判决和一枚假公章，逐条放进听证团的评分表。
+      - type: mechanism
+        id: m_c6_final_debate
+        kind: final_debate
+        prompt: 听证团中仍有人相信“4.9 分代表民意”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 每组矛盾都在证词与证物之间：假官方、假直播、假印章、假公证、假评分。
+        rounds:
+          - prompt: 第一组矛盾：旗舰店是谁的？钱进了谁的口袋？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 旗舰店认证主体是五星法庭，990 万元进入其账户，与回声法院无往来 }
+              - { id: d2, name: 旗舰店是回声法院官方直营，收款方为法院 }
+              - { id: d3, name: VIP 旁听券是法院正规门票，含座位号 }
+            success:
+              - type: narration
+                text: 翻转 2 票：所谓“官方旗舰店”，是冒用法院外景与票样的山寨店。
+          - prompt: 第二组矛盾：直播里的庭审是真的吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: AI 法官是 0.8 秒循环模板，十万份有罪判决在开庭前十分钟已生成 }
+              - { id: d5, name: 阿播当庭听取了每位被告的陈述 }
+              - { id: d6, name: 旁听席坐满真实观众，每场都有真人好评 }
+            success:
+              - type: narration
+                text: 翻转 2 票：没有庭审，只有循环模板和提前打印好的判决书。
+          - prompt: 第三组矛盾：假公章是谁的？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 假公章是第五章退票印章 M-08 贴牌改造，柄上只有阿播指纹，印油批次 C5-REFUND }
+              - { id: d8, name: 假公章是小票利用职务伪造，印章上有小票指纹 }
+              - { id: d9, name: 小票开设旗舰店并盗用法院票样 }
+            success:
+              - type: narration
+                text: 翻转 2 票：小票没有伪造公章，盗用票样的是旗舰店；假章来自退票窗口旧印章。
+          - prompt: 第四组矛盾：公证录像有效吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 72 小时录像由一张静态图生成，授权书盖的是甄号个人公证章，奖杯由五星法庭赠送 }
+              - { id: d11, name: 甄号连续拍摄 72 小时，完整记录法院授权过程 }
+              - { id: d12, name: 授权书盖有回声法院正式公章 }
+            success:
+              - type: narration
+                text: 翻转 2 票：公证是假、授权是假，连“最诚实公证员”的奖杯都是五星法庭送的。
+          - prompt: 第五组矛盾：4.9 分与替代申请成立吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 十万条好评由同一 IP 脚本刷出，真实评价 0 条，评分无效，替代申请不成立 }
+              - { id: d14, name: 4.9 分是十万名真实用户的共同评价 }
+              - { id: d15, name: 退款按钮只是无伤大雅的技术故障 }
+            success:
+              - type: narration
+                text: 翻转 2 票：评分是刷的，替代是买的，退款是套娃的。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。旁听席上一位买了 VIP 券的大妈站起来：“我不管你们什么算法、什么估值，
+              我就问一句——判得真快，是因为根本没审。这种法院，谁爱要谁要！”
+      - type: verdict
+        result: not_guilty
+        title: 五星法庭评分无效，山寨判决全部作废
+        text: >-
+          本庭宣判：一、五星法庭文化传媒冒用回声法院名义经营，其“VIP 旁听券”及“胜诉险”无效，
+          责令全额退还并接受市场监管调查；二、“五星法庭”4.9 分系脚本刷分，真实评价为 0，
+          试点替代申请不成立；三、十万份预制判决全部作废，甄号公证录像不具有证明力；
+          四、被告麦秆关于“山寨法庭”的言论属实，不构成名誉侵权；五、假公章、预制判决及评分后台
+          相关证据移交刑侦机关，追究阿播、甄号、金主及预算算法相关责任人责任。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        fx: gavel
+        text: 法槌不是用来刷好评的。闭庭。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: sad
+        text: 我的估值……我的 A 轮……全没了……
+      - type: dialogue
+        speaker: suanpan
+        emotion: sweat
+        text: 这场官司……我连律师费都收不到，原告账户已经被冻结了。
+      - type: goto
+        scene: c6_epilogue
+  - id: c6_epilogue
+    title: 第六章·尾声：法槌不刷好评
+    background: bg_c4_gallery
+    day: 4
+    location: 回声法院·大门口
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】山寨法庭被查封的第二天，旧商场 B1 层的霓虹灯牌被拆了下来，
+          露出一块原本的消防指示牌：“安全出口 →”。回声法院门口则新挂了一块木牌：
+          “本庭不参与好评返现，不销售胜诉险，不回复‘家人们’。”
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: smile
+        text: 麦律师，我的票样被平台恢复成“非卖品”水印了！还有，我把 logo 改成了会发光的——这次谁也裁不掉。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 好。下次谁再说我们是“山寨法院”，我们就拿真发票和真判决给他看。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 包打听的 990 元已经追回了，他刚把退款全买了真正免费的回声法院旁听预约——还问有没有包月。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 我让技术室把法院官网的“便民模板”全加了数字水印。被抄一次是荒诞，被抄两次就是工作失误。
+      - type: dialogue
+        speaker: zhenhao
+        emotion: sad
+        text: 甄号……不，前公证员甄号。社区服务第一天，负责给法院仓库清点奖杯。七座都上交了，心里反而轻了。
+      - type: dialogue
+        speaker: abo
+        emotion: sweat
+        text: 我……我现在在法院门口发旁听须知，不喊家人们了。阿回书记员说我再喊就复读我一整天。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——家人们，上链接。家人们，上链接。
+      - type: dialogue
+        speaker: abo
+        emotion: shock
+        text: 别念了别念了！我改，我现在就改！
+      - type: narration
+        text: >-
+          傍晚，回声法院的评分页面多了一条新评价，来自一位没买过 VIP 券的普通市民：
+          “今天旁听了一起假法庭的案子。没有提前写好的判决，没有循环笑声，法槌敲下去，
+          回声只有 0.8 秒——但这次，是真的。”
+      - type: end
+        title: 第六章完成 · 法槌不刷好评
+        ending: true_end
+        text: >-
+          五星法庭的十万份预制判决被送进碎纸机，4.9 分的后台页面定格在“真实评价：0”。
+          金主、阿播与甄号被依法追究责任，市议会预算算法被要求重新接受听证。
+          回声法院门口的发票窗口排起了真正的队伍，小票在新票样背面印了一行小字：
+          “本票不卖胜诉，只记录你来过。”

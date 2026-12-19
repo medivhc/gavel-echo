@@ -1,20 +1,34 @@
 {
   "generator": "tools/gen-story-assets.mjs",
-  "version": 3,
+  "version": 4,
   "criteria": {
     "evidencePerLineMin": 25,
     "charactersPerLineMin": 12,
-    "emotionsPerCharacter": 8,
+    "emotionsPerCharacter": 10,
     "portraitViewBox": "960x1280",
-    "portraitMinPaths": 156,
-    "portraitMinGradients": 12,
-    "portraitMinFilters": 5,
+    "portraitMinPaths": 224,
+    "portraitMinGradients": 23,
+    "portraitMinFilters": 7,
     "tierDifferentiation": [
       "normal",
       "tense",
       "breakdown"
     ],
-    "backgroundDepth": 3,
+    "expressionVariants": [
+      "normal",
+      "smile",
+      "angry",
+      "shock",
+      "sweat",
+      "sad",
+      "smug",
+      "think",
+      "tense",
+      "breakdown"
+    ],
+    "poseVariants": "4 court roles × 10 moods",
+    "backgroundDepth": 4,
+    "investigationFocus": true,
     "investigationBackgrounds": "every investigation scene must map to a declared background"
   },
   "lines": [
@@ -29,7 +43,7 @@
         "characters": 18,
         "backgrounds": 5,
         "investigations": 5,
-        "portraitFiles": 144
+        "portraitFiles": 180
       },
       "evidence": [
         {
@@ -496,6 +510,16 @@
               "file": "portraits/line-a/suye/suye-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/suye/suye-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/suye/suye-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/suye/suye-tense.svg"
@@ -561,6 +585,16 @@
               "file": "portraits/line-a/shenqing/shenqing-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/shenqing/shenqing-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/shenqing/shenqing-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/shenqing/shenqing-tense.svg"
@@ -623,6 +657,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/yanduo/yanduo-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/yanduo/yanduo-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/yanduo/yanduo-think.svg"
             },
             {
               "id": "tense",
@@ -690,6 +734,16 @@
               "file": "portraits/line-a/baichuan/baichuan-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/baichuan/baichuan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/baichuan/baichuan-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/baichuan/baichuan-tense.svg"
@@ -755,6 +809,16 @@
               "file": "portraits/line-a/guchengye/guchengye-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/guchengye/guchengye-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/guchengye/guchengye-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/guchengye/guchengye-tense.svg"
@@ -818,6 +882,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/judge/judge-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/judge/judge-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/judge/judge-think.svg"
             },
             {
               "id": "tense",
@@ -886,6 +960,16 @@
               "file": "portraits/line-a/guard/guard-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/guard/guard-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/guard/guard-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/guard/guard-tense.svg"
@@ -948,6 +1032,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/medical/medical-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/medical/medical-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/medical/medical-think.svg"
             },
             {
               "id": "tense",
@@ -1015,6 +1109,16 @@
               "file": "portraits/line-a/secretary/secretary-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/secretary/secretary-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/secretary/secretary-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/secretary/secretary-tense.svg"
@@ -1080,6 +1184,16 @@
               "file": "portraits/line-a/zhou_heming/zhou_heming-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/zhou_heming/zhou_heming-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/zhou_heming/zhou_heming-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/zhou_heming/zhou_heming-tense.svg"
@@ -1143,6 +1257,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/shen_yan/shen_yan-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/shen_yan/shen_yan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/shen_yan/shen_yan-think.svg"
             },
             {
               "id": "tense",
@@ -1211,6 +1335,16 @@
               "file": "portraits/line-a/fang_qiming/fang_qiming-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/fang_qiming/fang_qiming-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/fang_qiming/fang_qiming-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/fang_qiming/fang_qiming-tense.svg"
@@ -1275,6 +1409,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/archivist/archivist-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/archivist/archivist-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/archivist/archivist-think.svg"
             },
             {
               "id": "tense",
@@ -1343,6 +1487,16 @@
               "file": "portraits/line-a/watchmaker/watchmaker-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/watchmaker/watchmaker-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/watchmaker/watchmaker-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/watchmaker/watchmaker-tense.svg"
@@ -1407,6 +1561,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/fireman/fireman-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/fireman/fireman-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/fireman/fireman-think.svg"
             },
             {
               "id": "tense",
@@ -1476,6 +1640,16 @@
               "file": "portraits/line-a/xu_qinglan/xu_qinglan-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/xu_qinglan/xu_qinglan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/xu_qinglan/xu_qinglan-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/xu_qinglan/xu_qinglan-tense.svg"
@@ -1543,6 +1717,16 @@
               "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-tense.svg"
@@ -1608,6 +1792,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-a/qin_shouyi/qin_shouyi-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/qin_shouyi/qin_shouyi-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/qin_shouyi/qin_shouyi-think.svg"
             },
             {
               "id": "tense",
@@ -1756,7 +1950,7 @@
         "characters": 16,
         "backgrounds": 11,
         "investigations": 5,
-        "portraitFiles": 128
+        "portraitFiles": 160
       },
       "evidence": [
         {
@@ -2211,6 +2405,16 @@
               "file": "portraits/line-b/linche/linche-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/linche/linche-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/linche/linche-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/linche/linche-tense.svg"
@@ -2274,6 +2478,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/sumu/sumu-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/sumu/sumu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/sumu/sumu-think.svg"
             },
             {
               "id": "tense",
@@ -2342,6 +2556,16 @@
               "file": "portraits/line-b/shenzhiwei/shenzhiwei-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/shenzhiwei/shenzhiwei-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/shenzhiwei/shenzhiwei-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/shenzhiwei/shenzhiwei-tense.svg"
@@ -2407,6 +2631,16 @@
               "file": "portraits/line-b/lu/lu-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/lu/lu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/lu/lu-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/lu/lu-tense.svg"
@@ -2469,6 +2703,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/han/han-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/han/han-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/han/han-think.svg"
             },
             {
               "id": "tense",
@@ -2536,6 +2780,16 @@
               "file": "portraits/line-b/zheng/zheng-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/zheng/zheng-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/zheng/zheng-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/zheng/zheng-tense.svg"
@@ -2598,6 +2852,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/ji/ji-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/ji/ji-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/ji/ji-think.svg"
             },
             {
               "id": "tense",
@@ -2664,6 +2928,16 @@
               "file": "portraits/line-b/ye/ye-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/ye/ye-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/ye/ye-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/ye/ye-tense.svg"
@@ -2726,6 +3000,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/bai/bai-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/bai/bai-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/bai/bai-think.svg"
             },
             {
               "id": "tense",
@@ -2792,6 +3076,16 @@
               "file": "portraits/line-b/he/he-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/he/he-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/he/he-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/he/he-tense.svg"
@@ -2854,6 +3148,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/du/du-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/du/du-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/du/du-think.svg"
             },
             {
               "id": "tense",
@@ -2919,6 +3223,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/laoya/laoya-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/laoya/laoya-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/laoya/laoya-think.svg"
             },
             {
               "id": "tense",
@@ -2987,6 +3301,16 @@
               "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-tense.svg"
@@ -3051,6 +3375,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/chenbo/chenbo-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/chenbo/chenbo-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/chenbo/chenbo-think.svg"
             },
             {
               "id": "tense",
@@ -3118,6 +3452,16 @@
               "file": "portraits/line-b/shen_yulan/shen_yulan-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/shen_yulan/shen_yulan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/shen_yulan/shen_yulan-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/shen_yulan/shen_yulan-tense.svg"
@@ -3182,6 +3526,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-b/guqing/guqing-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/guqing/guqing-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/guqing/guqing-think.svg"
             },
             {
               "id": "tense",
@@ -3392,7 +3746,7 @@
         "characters": 22,
         "backgrounds": 19,
         "investigations": 9,
-        "portraitFiles": 176
+        "portraitFiles": 220
       },
       "evidence": [
         {
@@ -4506,6 +4860,16 @@
               "file": "portraits/line-c/maigan/maigan-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/maigan/maigan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/maigan/maigan-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/maigan/maigan-tense.svg"
@@ -4571,6 +4935,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/ahui/ahui-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/ahui/ahui-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/ahui/ahui-think.svg"
             },
             {
               "id": "tense",
@@ -4640,6 +5014,16 @@
               "file": "portraits/line-c/bailu/bailu-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/bailu/bailu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/bailu/bailu-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/bailu/bailu-tense.svg"
@@ -4705,6 +5089,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/yansi/yansi-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/yansi/yansi-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/yansi/yansi-think.svg"
             },
             {
               "id": "tense",
@@ -4774,6 +5168,16 @@
               "file": "portraits/line-c/chenmo/chenmo-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/chenmo/chenmo-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/chenmo/chenmo-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/chenmo/chenmo-tense.svg"
@@ -4839,6 +5243,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/xiaoke/xiaoke-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/xiaoke/xiaoke-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/xiaoke/xiaoke-think.svg"
             },
             {
               "id": "tense",
@@ -4908,6 +5322,16 @@
               "file": "portraits/line-c/ageng/ageng-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/ageng/ageng-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/ageng/ageng-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/ageng/ageng-tense.svg"
@@ -4972,6 +5396,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/baodating/baodating-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/baodating/baodating-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/baodating/baodating-think.svg"
             },
             {
               "id": "tense",
@@ -5041,6 +5475,16 @@
               "file": "portraits/line-c/aman/aman-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/aman/aman-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/aman/aman-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/aman/aman-tense.svg"
@@ -5106,6 +5550,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/suanpan/suanpan-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/suanpan/suanpan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/suanpan/suanpan-think.svg"
             },
             {
               "id": "tense",
@@ -5175,6 +5629,16 @@
               "file": "portraits/line-c/wanglaoban/wanglaoban-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/wanglaoban/wanglaoban-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/wanglaoban/wanglaoban-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/wanglaoban/wanglaoban-tense.svg"
@@ -5240,6 +5704,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/laoqian/laoqian-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/laoqian/laoqian-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/laoqian/laoqian-think.svg"
             },
             {
               "id": "tense",
@@ -5309,6 +5783,16 @@
               "file": "portraits/line-c/xiaolu/xiaolu-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/xiaolu/xiaolu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/xiaolu/xiaolu-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/xiaolu/xiaolu-tense.svg"
@@ -5374,6 +5858,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/tiemian/tiemian-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/tiemian/tiemian-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/tiemian/tiemian-think.svg"
             },
             {
               "id": "tense",
@@ -5443,6 +5937,16 @@
               "file": "portraits/line-c/laotong/laotong-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/laotong/laotong-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/laotong/laotong-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/laotong/laotong-tense.svg"
@@ -5508,6 +6012,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/echo_ai/echo_ai-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/echo_ai/echo_ai-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/echo_ai/echo_ai-think.svg"
             },
             {
               "id": "tense",
@@ -5577,6 +6091,16 @@
               "file": "portraits/line-c/editor/editor-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/editor/editor-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/editor/editor-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/editor/editor-tense.svg"
@@ -5642,6 +6166,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/laopiao/laopiao-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/laopiao/laopiao-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/laopiao/laopiao-think.svg"
             },
             {
               "id": "tense",
@@ -5711,6 +6245,16 @@
               "file": "portraits/line-c/xiaopiao/xiaopiao-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/xiaopiao/xiaopiao-tense.svg"
@@ -5776,6 +6320,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/zhenhao/zhenhao-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/zhenhao/zhenhao-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/zhenhao/zhenhao-think.svg"
             },
             {
               "id": "tense",
@@ -5845,6 +6399,16 @@
               "file": "portraits/line-c/abo/abo-sad.svg"
             },
             {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/abo/abo-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/abo/abo-think.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/abo/abo-tense.svg"
@@ -5910,6 +6474,16 @@
               "id": "sad",
               "label": "低落",
               "file": "portraits/line-c/jinzhu/jinzhu-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/jinzhu/jinzhu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/jinzhu/jinzhu-think.svg"
             },
             {
               "id": "tense",

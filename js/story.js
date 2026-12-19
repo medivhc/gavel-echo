@@ -15,6 +15,11 @@
     "judge_question"
   ];
 
+  const MUSIC_TRACKS = [
+    "title", "court_open", "trial_tension", "investigation", "suspense",
+    "interrogation", "turnabout", "victory", "sad"
+  ];
+
   class StoryError extends Error {
     constructor(message, path) {
       super((path ? "[" + path + "] " : "") + message);
@@ -294,6 +299,7 @@
       if (!s.steps || !Array.isArray(s.steps)) err("场景缺少 steps", "scenes." + s.id);
       if (s.background && !bgs.has(s.background)) err("场景引用了不存在的背景 " + s.background, "scenes." + s.id);
       if (s.turnabout && !turnabouts.has(s.turnabout)) err("场景引用了不存在的反转 " + s.turnabout, "scenes." + s.id);
+      if (s.music && MUSIC_TRACKS.indexOf(s.music) < 0) err("场景引用了未知 BGM 曲目 " + s.music, "scenes." + s.id);
       (s.steps || []).forEach((st, i) => checkStep(st, "scenes." + s.id + ".steps[" + i + "]"));
     });
 

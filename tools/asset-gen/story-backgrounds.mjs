@@ -1,7 +1,7 @@
 /* gavel-echo · 剧情线场景背景生成器
  * 读取 story.yaml 的 backgrounds[]，为每条线生成 1280×720 背景。
  * 复用 W-05 的 6 张高精度场景，并为三线新增场景提供程序化分镜。
- * 所有场景经 refineBackground 叠加 5 级景深（大气/天光/远景/中景/近景/前景）与 Round 7 纵深层次增强，调查段追加 Round 7 深层证物聚焦。
+ * 所有场景经 refineBackground 叠加 5 级景深（大气/天光/远景/中景/近景/前景）与 Round 7/8 纵深层次增强，调查段追加 Round 8 第 8 级深层证物聚焦。
  */
 import { svgOpen, linear, radial, rng, round, shade, esc } from "./palette.mjs";
 import { refineBackground } from "./refine.mjs";
@@ -523,7 +523,7 @@ function customScene(bg, lineInfo, source, themeOverride) {
   const p = "bg-" + lineInfo.key + "-" + bg.id;
   const seed = (bg.art && bg.art.seed) || 101;
   const title = bg.name || bg.id;
-  const desc = "《" + source.title + "》调查/庭审场景：" + title + "；类 " + kind + "，1280×720 程序化 SVG，含五级景深、透视引导线、地面反射、纵深层次与前景压暗，调查段含 Round 7 深层证物聚焦。";
+  const desc = "《" + source.title + "》调查/庭审场景：" + title + "；类 " + kind + "，1280×720 程序化 SVG，含五级景深、透视引导线、地面反射、纵深层次与前景压暗，调查段含 Round 8 第 8 级深层证物聚焦。";
   const defs = shellDefs(p, c, kind === "workshop" || kind === "bakery" || kind === "village" ? "brick" : (kind === "morgue" || kind === "hospital" || kind === "detention" || kind === "server_room" || kind === "ai_courtroom" ? "tile" : "panel"));
   const body = customBody(kind, p, c, seed, title);
   return wrapBg(p, title, desc, defs, body);
@@ -583,7 +583,7 @@ export function renderStoryBackgrounds(source) {
   for (const bg of source.backgrounds) {
     const id = "bg-" + source.line + "-" + bg.id;
     const title = bg.name || bg.id;
-    const desc = "《" + source.title + "》场景：" + title + "；1280×720 程序化 SVG，含五级景深（大气透视/天光远景/体积光束/浮尘散景/地面倒影/前景虚化）与 Round 7 纵深层次增强，调查段追加第 7 级深层证物聚焦。";
+    const desc = "《" + source.title + "》场景：" + title + "；1280×720 程序化 SVG，含五级景深（大气透视/天光远景/体积光束/浮尘散景/地面倒影/前景虚化）与 Round 7/8 纵深层次增强，调查段追加第 8 级深层证物聚焦。";
     let raw = legacyRender(bg, { key: source.line, dir: source.dir }, source);
     if (raw) {
       raw = retitleLegacy(raw, id, title, desc);

@@ -1,13 +1,13 @@
 {
   "generator": "tools/gen-story-assets.mjs",
-  "version": 9,
+  "version": 10,
   "criteria": {
     "evidencePerLineMin": 25,
     "charactersPerLineMin": 12,
     "emotionsPerCharacter": 12,
     "portraitViewBox": "960x1280",
-    "portraitMinPaths": 352,
-    "portraitMinGradients": 38,
+    "portraitMinPaths": 384,
+    "portraitMinGradients": 42,
     "portraitMinFilters": 9,
     "tierDifferentiation": [
       "normal",
@@ -29,10 +29,10 @@
       "breakdown"
     ],
     "poseVariants": "4 court roles × 12 moods",
-    "poseMicroDetail": "pose-micro-r7 + pose-micro-r8 + pose-micro-r9 (18 gesture micro paths + court-specific joint/cloth micro trails + mood motion trail)",
-    "tierDifferentiationMin": 0.87,
-    "tierSignatureDetail": "tier-signature-r8 + tier-signature-r9",
-    "backgroundDepthDetail": "depth-r7 + depth-r8 + depth-r9",
+    "poseMicroDetail": "pose-micro-r7 + pose-micro-r8 + pose-micro-r9 + pose-micro-r10 (20 gesture micro paths + court-specific cuff/knuckle/weight trails + mood motion trail)",
+    "tierDifferentiationMin": 0.88,
+    "tierSignatureDetail": "tier-signature-r8 + tier-signature-r9 + tier-signature-r10",
+    "backgroundDepthDetail": "depth-r7 + depth-r8 + depth-r9 + depth-r10",
     "costumeLayers": [
       "robe",
       "coat",
@@ -50,8 +50,8 @@
       "depth-fore"
     ],
     "investigationFocus": true,
-    "investigationFocusDepth": 9,
-    "investigationClueDetail": "clue-r7 + clue-r8 + clue-r9",
+    "investigationFocusDepth": 10,
+    "investigationClueDetail": "clue-r7 + clue-r8 + clue-r9 + clue-r10",
     "investigationBackgrounds": "every investigation scene must map to a declared background"
   },
   "lines": [

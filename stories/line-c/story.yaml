@@ -1,14 +1,15 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 七章 · 35 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转 + 第七章 5 反转）
+# 八章 · 40 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转 + 第七章 5 反转 + 第八章 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六、七章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六、七、八章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
-# C-R31 ~ C-R35 为第七章新增；第 5/10/15/20/25/30/35 条 level=chapter。
+# C-R31 ~ C-R35 为第七章新增，C-R36 ~ C-R40 为第八章新增；
+# 第 5/10/15/20/25/30/35/40 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20、第五章 C-R25、第六章 C-R30 与第七章 C-R35 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20、第五章 C-R25、第六章 C-R30、第七章 C-R35 与第八章 C-R40 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -18,16 +19,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 4
+  version: 5
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 35 反转大纲，七章结构：会说话的死者 / 月亮失窃案 /
-    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸
-    （第五至七章含完整调查与两日庭审台本）。
+    本文件为 40 反转大纲，八章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审
+    （第五至八章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -180,6 +181,18 @@ characters:
     side: right
     art: { kind: portrait, palette: steel, seed: 2431, hair: short, outfit: "#2c3e50", accent: "#a8d8ea", accessory: glasses }
     aliases: [静音科技CEO, 声学顾问, 静音先生]
+  - id: fushen
+    name: 复审官
+    color: "#6b5b8a"
+    side: right
+    art: { kind: portrait, palette: violet, seed: 2532, hair: short, outfit: "#3d3a45", accent: "#e0d3b8", accessory: glasses }
+    aliases: [严复审, 复审委员会主席, 老复]
+  - id: moshou
+    name: 墨守
+    color: "#8a7b4f"
+    side: right
+    art: { kind: portrait, palette: amber, seed: 2633, hair: bald, outfit: "#3f4a3a", accent: "#d6dfc2", accessory: beard }
+    aliases: [老墨, 票据鉴定师, 印刷厂退休技师]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -248,6 +261,15 @@ backgrounds:
   - id: bg_c7_hearing_hall
     name: 回声市·预算算法听证厅
     art: { kind: courtroom, palette: steel, seed: 222 }
+  - id: bg_c8_review_hall
+    name: 回声市律协·复审听证大厅
+    art: { kind: courtroom, palette: steel, seed: 223 }
+  - id: bg_c8_archive
+    name: 回声法院·旧票据档案库
+    art: { kind: evidence_room, palette: amber, seed: 224 }
+  - id: bg_c8_workshop
+    name: 回声票据鉴定室
+    art: { kind: workshop, palette: cyan, seed: 225 }
 
 evidence:
   - id: receipt_book
@@ -1125,6 +1147,214 @@ evidence:
       落款是预算算法办公室，右下角有一行极小的备注：“钟楼适用本条款，负责人：安静。”
     art: { kind: document, palette: steel, seed: 399 }
     tags: [document, motive, cognition]
+  - id: c8_review_petition
+    name: 复审申请书
+    desc: 回声资产托管会申请对麦秆律师启动执业复审，理由是她七案均靠“荒诞手段”脱罪。
+    detail: >-
+      申请人：回声资产托管会（法定代表人栏被涂黑，盖章处却清晰印着“复审专用章”）。
+      申请理由：麦秆律师在七起案件中涉嫌伪造发票、操纵证人、干扰资产评估；
+      若复审认定其执业不合格，依据《法院资产临时托管办法》第 9 条，
+      回声法院全部资产将自动转入托管会管理。附件列了十二名证人。
+    art: { kind: document, palette: steel, seed: 400 }
+    tags: [document, motive]
+  - id: c8_review_appointment
+    name: 复审委员会任命书
+    desc: 律协任命复审官为复审委员会主席；推荐人签名栏盖着托管会的章。
+    detail: >-
+      任命书日期是复审申请提交前三天。推荐单位一栏写着“回声市律师协会”，
+      但旁边附页的推荐函落款却是“回声资产托管会”，并盖有托管会公章。
+      复审官签字处写着一行小字：“确保复审程序‘安静、高效、无误差’完成。”
+    art: { kind: document, palette: violet, seed: 401 }
+    tags: [document, identity]
+  - id: c8_new_stub
+    name: “原始发票存根”
+    desc: 复审委员会出示的新证据：存根写着“回声法院一座，金额 0 元”。
+    detail: >-
+      一张边缘泛黄的存根联，正面印着“回声法院一座（不退不换）”，金额栏却是“0 元”，
+      日期栏被改成“开庭后三日”。背面有模糊的复写纸痕迹，像是从某本票据簿撕下。
+      存根左侧有两个装订针孔，孔距与法院旧档案本不同；纸面还隐约透出一行英文水印。
+    art: { kind: ticket, palette: amber, seed: 402 }
+    tags: [document, evidence]
+  - id: c8_fake_agreement
+    name: “麦秆与托管会的秘密协议”
+    desc: 金主提交的协议称麦秆可获法院三成股份，但签名是印刷体。
+    detail: >-
+      协议标题《回声法院资产代持及收益分配协议》，甲方托管会，乙方麦秆；
+      约定法院转入托管会后，麦秆获得三成股份及“永久发票采购权”。
+      乙方签名栏明显是印刷体而非手写，纸张边缘还有未裁净的“REVIEW COPY”水印；
+      落款日期使用的竟是新版简化字，与二十年前法院文件用字不符。
+    art: { kind: document, palette: steel, seed: 403 }
+    tags: [document, evidence]
+  - id: c8_review_committee_list
+    name: 复审委员会名单
+    desc: 名单共 11 人，复审当天实际到场签名只有 3 人。
+    detail: >-
+      《复审委员会组成名单》列出 11 名委员：律师、退休法官、市民代表等。
+      当天签到表上只有 3 个手写签名，其余 8 个“签名”墨迹、角度完全一致，像是复印上去的。
+      复审规则第 4 条要求：复审须有不少于三分之二委员到场方可有效。
+    art: { kind: document, palette: violet, seed: 404 }
+    tags: [document, cognition]
+  - id: c8_trust_registry
+    name: 回声资产托管会登记档案
+    desc: 托管会理事长兼法人代表：复审官；注册地址与复审委员会相同。
+    detail: >-
+      市场监管局登记档案：回声资产托管会，成立日期为复审申请前一周；
+      理事长、法定代表人：复审官（本名严复审）；注册地址：回声市律协复审委员会办公楼 502 室。
+      经营范围包括“受委托管理、处置司法机构不动产及无形资产”。
+    art: { kind: document, palette: violet, seed: 405 }
+    tags: [document, identity, motive]
+  - id: c8_archive_scan
+    name: 法院存档扫描件
+    desc: 扫描件里最终发票金额变成 0 元，日期变成开庭后三日。
+    detail: >-
+      复审委员会提交的法院电子存档扫描件显示：最终发票金额 0 元，
+      开票日期比实际转让日晚三天，备注栏写着“补录”。页面右下角的电子归档编号仍清晰可辨，
+      但票面签名“严丝”的笔画边缘有明显锯齿和重影。
+    art: { kind: document, palette: gray, seed: 406 }
+    tags: [document, evidence]
+  - id: c8_scan_metadata
+    name: 扫描件元数据与哈希报告
+    desc: 扫描件在归档后被二次修改；原始扫描哈希与现存文件不符。
+    detail: >-
+      技术鉴定：该扫描件原始归档哈希为 9F-20A7，现存文件哈希为 C8-REVIEW；
+      图层记录显示，金额栏和日期栏在复审申请前一天被一层新的文字图层覆盖，
+      修改终端地址为“律协复审委员会 502 室”，操作账号“FS-01（复审官）”。
+      原始扫描底层仍能辨认出金额“1 元”、日期“开庭当日”。
+    art: { kind: document, palette: cyan, seed: 407 }
+    tags: [document, cognition, testimony]
+  - id: c8_old_ledger
+    name: 法院旧票据台账
+    desc: 台账原始记录：最终发票金额 1 元，日期开庭当日，编号 C4-FINAL。
+    detail: >-
+      回声法院旧票据台账（纸质、铅笔登记）第 44 页：“C4-FINAL，回声法院一座，
+      金额 1 元，付款人麦秆，收款人严丝，备注：不退不换。”
+      页码边缘有陈默与白鹭的签章，还夹着一张由小票亲笔签名的交接条（“已核，收妥，票号一致”），
+      日期、编号与麦秆持有的最终发票原件完全一致。
+    art: { kind: document, palette: amber, seed: 408 }
+    tags: [document, evidence]
+  - id: c8_transfer_clause
+    name: 法院资产临时托管办法第 9 条
+    desc: 律师被吊销执照或法院资产存疑时，法院全部资产自动转入托管会。
+    detail: >-
+      《回声法院资产临时托管办法》第 9 条：“如法院现任管理人被认定执业不合格，
+      或法院资产存在重大权属争议，法院全部不动产及无形资产自动转入回声资产托管会管理，
+      直至另行指定管理人。”条文下方有复审官的亲笔批注：“第 9 条即复审之目的。”
+      该办法的制定日期，是复审申请前一周，与托管会成立同一天。
+    art: { kind: document, palette: steel, seed: 409 }
+    tags: [document, motive]
+  - id: c8_trust_account
+    name: 托管会接管预案与转账指令
+    desc: 预案写明：复审通过后次日，法院与钟楼地块转给主题公园项目公司。
+    detail: >-
+      《回声法院接管预案》：复审裁决生效后次日，法院主楼、钟楼地块及发票窗口经营权
+      整体转给“回音市主题公园项目公司”，交易对价 1 元；
+      托管会收取 30% 管理费。文件末尾有复审官签字与预算算法旧办公室的电子章。
+      转账指令已预填日期，只等复审结果一出即刻执行。
+    art: { kind: document, palette: steel, seed: 410 }
+    tags: [document, motive]
+  - id: c8_budget_relic
+    name: 预算算法余党联络记录
+    desc: 律协复审委员会 502 室与预算算法旧办公室之间的加密邮件。
+    detail: >-
+      加密邮件摘录：“第 0 条虽被撤销，但托管会可绕过评分规则直接取得法院资产。
+      复审官已就位，十二名证人已安排预演，务必让麦秆在复审中‘自愿’失去执照。”
+      发件人：预算算法旧办公室；收件人：FS-01（复审官）；时间：复审申请前三天。
+    art: { kind: tape, palette: violet, seed: 411 }
+    tags: [document, identity, motive]
+  - id: c8_paper_test
+    name: 存根纸张纤维鉴定
+    desc: “原始存根”所用纸张是今年新生产的回声证券纸 2026 批次。
+    detail: >-
+      显微纤维检测：存根纸张纤维排列整齐，含化纤增强丝，属“回声证券纸 2026 批次”，
+      首次出厂日期为今年三月。二十年前的法院票据用的是纯木浆纸，不含化纤丝。
+      纸面试剂反应呈弱碱性，与全新纸张一致，绝非存放二十年的旧纸。
+    art: { kind: document, palette: cyan, seed: 412 }
+    tags: [document, evidence]
+  - id: c8_uv_watermark
+    name: 紫外灯下的存根水印
+    desc: 紫外光下，存根透出“2026 REVIEW COPY”水印。
+    detail: >-
+      在 365nm 紫外灯照射下，“原始运费存根”空白处显出荧光水印：“ECHO PAPER 2026 · REVIEW COPY”。
+      水印图案与复审委员会内部用纸的骑缝章完全一致，说明它来自复审委员会今年印制的复审材料纸。
+      所谓“旧票据库捡到的原始存根”，其实是一张内部复审用纸。
+    art: { kind: photo, palette: cyan, seed: 413 }
+    tags: [evidence]
+  - id: c8_ink_age
+    name: 存根油墨老化检测
+    desc: 油墨挥发物含量接近新墨，形成时间不足一周。
+    detail: >-
+      气相色谱检测：存根上“0 元”与改后的日期字迹油墨挥发物含量为 92%，
+      形成时间不超过七天；而票据原本的印刷字迹油墨已完全固化。
+      更关键的是，“0 元”的“0”与日期数字的墨色、笔压与原本票面不一致，属于后期添写。
+    art: { kind: document, palette: cyan, seed: 414 }
+    tags: [document, evidence]
+  - id: c8_stub_pinholes
+    name: 存根的装订针孔
+    desc: 两个针孔的距离和形状与法院旧票据簿不匹配。
+    detail: >-
+      存根左侧有两个圆形针孔，孔距 14 毫米；法院旧票据簿近二十年使用的装订机孔距统一为 8 毫米，
+      且为扁孔。针孔周围没有长期翻阅形成的纤维磨损，边缘锐利，像最近才被强行打孔。
+      孔位还与旧票据簿第一页的孔位错开，根本无法装订进去。
+    art: { kind: photo, palette: gray, seed: 415 }
+    tags: [evidence]
+  - id: c8_old_staple
+    name: 旧票据库装订机
+    desc: 旧档案统一使用 S-08 扁孔装订机；新存根却是 14 毫米圆孔。
+    detail: >-
+      旧票据库角落的装订机铭牌写着“S-08 型·扁孔·孔距 8mm”，机身落满灰尘，最后一次维修是五年前。
+      库内所有旧票据簿的装订孔均为 8 毫米扁孔；新存根的 14 毫米圆孔需要另一台
+      常用于复审材料装订的“R-14 圆孔机”，而这台机器就在复审委员会 502 室。
+    art: { kind: register, palette: amber, seed: 416 }
+    tags: [evidence]
+  - id: c8_script_prompt
+    name: 证人提词器台本
+    desc: 十二名证人的“独立证言”共用同一份台本，连皱眉都标了 0.8 秒。
+    detail: >-
+      《复审证人统一口播台本》：每名证人的台词按编号排列，关键句完全一致：
+      “麦秆伪造发票”“所有证人独立自愿”“我没有拿过任何补贴”。
+      台本侧栏标注表演提示：“说到发票时皱眉 0.8 秒”“被追问时复读‘我记不清了’”。
+      封底印着“复审委员会内部资料·会后回收”。
+    art: { kind: document, palette: violet, seed: 417 }
+    tags: [document, cognition]
+  - id: c8_edit_log
+    name: 复审证言剪辑日志
+    desc: 十二名证人的作证视频前一天已录好，逐条按 0.8 秒节奏剪辑。
+    detail: >-
+      剪辑软件工程记录：文件创建于复审前一天 14:00，包含十二名证人的“预录素材”，
+      每段之间用 0.8 秒黑场衔接；导出文件名“复审证言_终版_已审核.mov”。
+      日志显示所有证人都在“律协 502 室临时摄影棚”完成录制，时间集中在两小时内，
+      而复审听证会原定于次日全天举行。
+    art: { kind: tape, palette: violet, seed: 418 }
+    tags: [document, testimony]
+  - id: c8_rehearsal_signin
+    name: 复审彩排签到表
+    desc: 包打听、小票、算盘、甄号、金主、安静、阿播等前一天都参加了“复审预演”。
+    detail: >-
+      签到表标题：“复审证人预演签到（禁止外传）”。签到时间均为复审前一天下午，
+      名单包括：包打听、小票、算盘、甄号、金主、安静、阿播、小录等。
+      每人签名旁有一栏“台词熟练度”，包打听和安静都被打了“A+”，备注“表情自然”。
+    art: { kind: document, palette: violet, seed: 419 }
+    tags: [document, evidence]
+  - id: c8_master_footage
+    name: 未剪辑的预演母带
+    desc: 母带里安静说漏嘴：“这段按台本念完，托管会真能把法院拿回去？”
+    detail: >-
+      从复审委员会摄影棚回收的原始录音：安静在正式录制前问：
+      “这段按台本念完，托管会真能把法院拿回去？”复审官回答：
+      “只要麦秆被吊销执照，第 9 条自动生效，法人是我，法院自然归托管会。”
+      母带时间戳比复审听证会早一天，未经剪辑，能听见现场所有人的笑声。
+    art: { kind: tape, palette: violet, seed: 420 }
+    tags: [evidence, identity, motive]
+  - id: c8_witness_fee
+    name: 证人“出庭补贴”签收单
+    desc: 托管会给每名证人发放 800 元“出庭补贴”，备注“按台本完成另加 200”。
+    detail: >-
+      一张折叠的签收单，抬头“复审证人出庭补贴发放表”，付款方“回声资产托管会”。
+      名单上包打听、小票、算盘、甄号、金主、安静、阿播、小录等人均签收 800 元；
+      备注栏印着：“按台本完成全部问答另加 200 元；如被追问失控，扣发补贴。”
+      签收单最下方审批人签名：复审官。
+    art: { kind: receipt, palette: steel, seed: 421 }
+    tags: [document, motive]
 
 turnabouts:
   - id: C-R01
@@ -1940,6 +2170,131 @@ turnabouts:
     setupRefs:
       - scene:c7_investigation_cityhall
       - scene:c7_trial_day2
+  - id: C-R36
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B2, B3]
+    title: 新冒出的“原始发票存根”是今年新纸伪造的，紫外灯下印着 2026 复审用纸水印
+    description: >-
+      玩家以为包打听在旧票据库捡到的“0 元原始存根”是二十年前真票据；
+      其实存根用的是今年三月才出厂的“回声证券纸 2026 批次”，
+      紫外灯下显出“ECHO PAPER 2026 · REVIEW COPY”水印，油墨形成不足七天；
+      针孔是 14 毫米圆孔，与旧票据库 S-08 型 8 毫米扁孔装订机不匹配。
+      伏笔：存根针孔、纸张纤维、紫外水印、油墨老化、旧装订机。
+      笑点：一张“二十年前的存根”，纸龄比麦秆的律师执照还年轻。
+    scene: c8_trial_day1
+    hintRefs:
+      - evidence:c8_new_stub
+      - evidence:c8_paper_test
+      - evidence:c8_uv_watermark
+      - evidence:c8_ink_age
+      - evidence:c8_stub_pinholes
+      - statement:c8_t1_s2
+    setupRefs:
+      - scene:c8_investigation_workshop
+      - evidence:c8_new_stub
+
+  - id: C-R37
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, A9, B3, B8]
+    title: 存档扫描件被二次改图：金额 0 元是后贴的图层，底层仍写着 1 元
+    description: >-
+      玩家以为法院电子存档扫描件里的“0 元发票”是权威原始记录；
+      其实扫描件归档后被人在复审申请前一天用复审官账号 FS-01 修改，
+      金额栏与日期栏覆盖了新文字图层，文件哈希与原始哈希不符；
+      原始扫描底层与旧票据台账都显示金额 1 元、日期开庭当日。
+      伏笔：扫描件锯齿签名、元数据图层记录、原始哈希、纸质台账。
+      笑点：改了图还忘了改哈希，复审官的数字素养停留在截图粘贴。
+    scene: c8_trial_day1
+    hintRefs:
+      - evidence:c8_archive_scan
+      - evidence:c8_scan_metadata
+      - evidence:c8_old_ledger
+      - evidence:c4_final_receipt
+      - statement:c8_t3_s2
+    setupRefs:
+      - scene:c8_investigation_archive
+      - evidence:c8_archive_scan
+
+  - id: C-R38
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A4, A5, B4, B6, B7]
+    title: 复审官不是中立主席，他就是回声资产托管会的理事长兼法定代表人
+    description: >-
+      玩家以为复审官只是律协派来的中立主席；其实托管会成立登记档案显示，
+      理事长兼法定代表人就是复审官本人，注册地址与复审委员会办公室同为 502 室；
+      复审委员会任命书由托管会推荐，委员会 11 人中仅 3 人到场，
+      整个复审是把法院资产按第 9 条自动转给托管会的过场。
+      伏笔：托管会登记档案、任命书推荐函、委员会名单与签到、办公室同一地址。
+      笑点：复审官说自己不认识托管会，可托管会的法人栏上正签着他的名字。
+    scene: c8_trial_day2
+    hintRefs:
+      - evidence:c8_trust_registry
+      - evidence:c8_review_appointment
+      - evidence:c8_review_committee_list
+      - evidence:c8_transfer_clause
+      - statement:c8_t9_s1
+    setupRefs:
+      - scene:c8_investigation_review
+      - evidence:c8_trust_registry
+
+  - id: C-R39
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A7, A9, A10, B9, B13]
+    title: 十二名证人的“独立证言”是预录台本：提词器、彩排签到与剪辑日志全对上了
+    description: >-
+      玩家以为十二名证人是各自独立自愿作证；其实复审前一天他们在 502 室临时摄影棚
+      集中预录了全部证言，共用一份《复审证人统一口播台本》，
+      连“皱眉 0.8 秒”“被追问就复读我记不清了”都写进表演提示；
+      剪辑日志与彩排签到表把时间、人员、台词一一锁定，每人还领了 800 元出庭补贴。
+      伏笔：统一台本、剪辑日志、彩排签到表、出庭补贴签收单、未剪辑预演母带。
+      笑点：十二个证人异口同声，不是串供串得好，是同一份 Word 文档没改格式。
+    scene: c8_trial_day1
+    hintRefs:
+      - evidence:c8_script_prompt
+      - evidence:c8_edit_log
+      - evidence:c8_rehearsal_signin
+      - evidence:c8_witness_fee
+      - evidence:c8_master_footage
+      - statement:c8_t6_s2
+    setupRefs:
+      - scene:c8_investigation_workshop
+      - evidence:c8_script_prompt
+
+  - id: C-R40
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A9, A10, B3, B10, B15]
+    title: 复审不是为吊销律师，而是触发第 9 条把法院资产自动转给托管会再卖给主题公园
+    description: >-
+      玩家以为复审只是律协对麦秆执业质量的例行审查；其实托管会成立当天同步制定
+      《法院资产临时托管办法》第 9 条：一旦麦秆被认定执业不合格，法院全部资产自动转入托管会；
+      接管预案已预填次日转账指令，把法院主楼、钟楼与发票窗口以 1 元转给主题公园项目公司。
+      复审申请由托管会提出，复审官就是托管会法人，预算算法余党在幕后下令。
+      最终反转：麦秆以旧台账、原始哈希、未剪辑母带证明全部指控不成立；
+      听证团十票翻转，复审驳回，第 9 条被撤销，麦秆恢复执业，托管会被调查。
+      伏笔：复审申请书、托管触发条款、接管预案、预算算法余党邮件、秘密协议假签名。
+      笑点：他们为了拿回法院，先发明了一个托管会，又为托管会发明了一条法律。
+    scene: c8_trial_day2
+    hintRefs:
+      - evidence:c8_transfer_clause
+      - evidence:c8_trust_account
+      - evidence:c8_budget_relic
+      - evidence:c8_fake_agreement
+      - evidence:c8_review_petition
+      - evidence:c8_trust_registry
+      - statement:c8_t10_s1
+    setupRefs:
+      - scene:c8_investigation_archive
+      - scene:c8_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -7402,11 +7757,2548 @@ scenes:
         text: >-
           人群散去后，钟楼门口的木牌在路灯下泛着暖光。木牌背面不知被谁用粉笔添了一行小字：
           “如果你也听见了那 0.8 秒，请记得，那是这座城市还在呼吸。”
-      - type: end
-        title: 第七章完成 · 零点八秒的呼吸
-        ending: true_end
+      - type: narration
         text: >-
           安静被依法追究刑事责任，静音科技被责令拆除全部非法静音装置并公开道歉；
           预算算法办公室撤销规则第 0 条，重新举行公开听证，市民代表席的麦克风终于亮起了绿灯。
           老钟的母带被收入城市声音档案馆，展柜里循环播放着那段 0.8 秒——
           风声、铁梯声、呼吸声，还有一句轻轻的：“小铃，戴耳塞。”
+          ——第七章结束。三个月后，一张盖着律协红章的复审传票，送到了麦秆的发票窗口。
+      - type: goto
+        scene: c8_investigation_review
+  - id: c8_investigation_review
+    title: 第八章·调查段（一）：律师执照复审
+    background: bg_c8_review_hall
+    day: 6
+    location: 回声市律协·复审听证大厅
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第八章·调查段（一）】钟楼案结束两周后，麦秆收到一封盖着律协红章的传票：
+          “关于麦秆律师执业资格的复审通知”。同一天，回声法院门口贴出告示：
+          复审期间，法院全部资产暂由“回声资产托管会”监管。
+      - type: dialogue
+        speaker: maigan
+        emotion: shock
+        text: 复审？我打赢了七场官司，救了法院两次，结果律协说我“执业方式过于荒诞”？
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sad
+        text: 麦律师，不止这样……今天早上有人来发票窗口贴封条，说托管会要盘点“可疑票据”。
+          连小铃的钟楼钥匙都被登记成“待核实资产”了。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 律协邀请我担任本次复审的审判长，负责程序与证据认定。复审委员会主席是这位——复审官。
+      - type: narration
+        text: >-
+          白鹭侧身让开，一位穿深灰西装、戴细框眼镜的中年人从旁听席前排站起。
+          他手里抱着一本厚得像砖头的《复审规则》，胸牌上写着“复审委员会主席”，
+          笑容标准得像量产的公文包。
+      - type: dialogue
+        speaker: fushen
+        emotion: smile
+        text: 麦律师，久仰。我是复审官。请放心，本次复审公开、公平、公正，
+          只需要厘清一件事：你手里的那张“回声法院最终发票”，是否伪造。
+      - type: add_profile
+        profile: fushen
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 只要厘清发票？可门口那张“全部资产暂由托管会监管”的告示，贴得比复审通知还早一天。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 我查过，回声资产托管会成立才一周。成立当天就申请复审你，还准备了一份新证据——
+          一张号称从旧票据库捡到的“0 元原始存根”。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 0 元存根？我那张发票明明写着 1 元、不退不换。先查复审大厅，再查旧票据库和鉴定室。
+      - type: investigation
+        prompt: 调查律协复审听证大厅与复审委员会办公室。查清复审的申请人、主席和新证据。
+        required: [petition_desk, evidence_display, committee_office, gallery_seat]
+        spots:
+          - id: petition_desk
+            name: 复审申请人席
+            desc: 桌上放着《复审申请书》和一份加盖托管会公章的推荐函。
+            steps:
+              - type: narration
+                text: >-
+                  申请人席后没有律师，只摆着一台自动翻页机。桌上《复审申请书》写明：
+                  申请人“回声资产托管会”，请求对麦秆律师启动执业复审，理由是她七起案件
+                  涉嫌伪造发票、操纵证人、干扰资产评估；若认定执业不合格，依据
+                  《法院资产临时托管办法》第 9 条，回声法院全部资产自动转入托管会管理。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 七起案件都写了，连案件名都列得整整齐齐。可申请人连个活人都没有，只来了一台翻页机？
+              - type: dialogue
+                speaker: chenmo
+                text: 更奇怪的是复审官的任命书：日期比复审申请还早三天，附页推荐函盖的竟是托管会公章。
+              - type: add_evidence
+                evidence: c8_review_petition
+              - type: add_evidence
+                evidence: c8_review_appointment
+          - id: evidence_display
+            name: 新证据展示台
+            desc: 玻璃罩里摆着一张发黄的“原始发票存根”，旁边是一份秘密协议复印件。
+            steps:
+              - type: narration
+                text: >-
+                  展示台铺着深蓝色绒布，中央是一张边缘泛黄的存根联，正面写着
+                  “回声法院一座（不退不换）”，金额栏却是“0 元”，日期栏被改成“开庭后三日”。
+                  左侧有两个圆形装订针孔，空白处隐约透出一行极淡的英文水印。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 金额 0 元、日期改到开庭后三天……这张存根要是真的，我的发票就成了伪造。
+              - type: dialogue
+                speaker: chenmo
+                text: 旁边这份“秘密协议”更离谱：甲方托管会，乙方你，约定法院转入托管会后你拿三成股份。
+                  可乙方签名是印刷体，纸边还印着“REVIEW COPY”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 把我写成股东，却连我的签名都懒得手写一个？这造假团队预算不太够啊。
+              - type: add_evidence
+                evidence: c8_new_stub
+              - type: add_evidence
+                evidence: c8_fake_agreement
+          - id: committee_office
+            name: 复审委员会 502 办公室
+            desc: 门牌写着“复审委员会”，桌上却摆着“回声资产托管会”的登记档案。
+            steps:
+              - type: narration
+                text: >-
+                  办公室门口挂着“复审委员会”铜牌，门内文件柜上却贴着“回声资产托管会”标签。
+                  桌上摊着一份《复审委员会名单》：共 11 名委员，但当天签到表上只有 3 个手写签名，
+                  其余 8 个签名墨迹、角度完全一致，像复印上去的。
+              - type: dialogue
+                speaker: chenmo
+                text: 还有一份市场监管局登记档案：回声资产托管会成立日期是复审申请前一周，
+                  理事长兼法定代表人——严复审。注册地址：律协复审委员会办公楼 502 室。
+              - type: dialogue
+                speaker: maigan
+                emotion: shock
+                text: 严复审……不就是复审官的本名？他刚才还说自己是中立的！
+              - type: dialogue
+                speaker: chenmo
+                text: 名单背面抄着复审规则第 4 条：须有不少于三分之二委员到场方可有效。
+                  11 人的三分之二是 8 人，可今天只来了 3 个。
+              - type: add_evidence
+                evidence: c8_review_committee_list
+              - type: add_evidence
+                evidence: c8_trust_registry
+          - id: gallery_seat
+            name: 旁听席与证人等候区
+            desc: 十二把证人椅背贴着名字，每把椅子下都压着一张折叠的纸。
+            steps:
+              - type: narration
+                text: >-
+                  证人等候区摆着十二把椅子，椅背贴着包打听、小票、算盘、甄号、金主、安静、阿播等人的名字。
+                  每把椅子下都压着一张格式相同的纸，麦秆抽出一看，抬头印着
+                  “复审证人统一口播台本”，台词栏竟写着完全相同的句子：
+                  “麦秆伪造发票”“我们独立自愿作证”“我没有拿过任何补贴”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 十二个证人，一份台本。连台词都没换，他们是对自己的记忆力太自信，还是对评委的智商太不自信？
+              - type: dialogue
+                speaker: chenmo
+                text: 更怪的是，等候区一个人都没有。十二名证人今天早上全都没到，复审官却说“证人已在路上”。
+              - type: set_flag
+                flag: c8_saw_witness_scripts
+      - type: mechanism
+        id: m_c8_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把复审大厅里的散乱情报整理成三个必须追查的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_stub, q_trust, q_witness]
+            hint: 新存根是真是假？托管会与复审官是什么关系？十二名证人为什么共用一份台本？
+            targets:
+              - { id: q_stub, name: “0 元原始存根”的真伪, desc: 纸张、油墨、针孔、水印都还没验 }
+              - { id: q_trust, name: 托管会与复审官的关系, desc: 同一地址、同一法人、第 9 条自动接管 }
+              - { id: q_witness, name: 十二名证人与统一台本, desc: 彩排、提词器、补贴都藏在鉴定室 }
+              - { id: q_weather, name: 今天律协空调温度, desc: 与复审无关 }
+              - { id: q_coffee, name: 复审官喝什么咖啡, desc: 无糖美式，加三块冰 }
+            success:
+              - type: narration
+                text: >-
+                  三条线分别是：假存根、假复审、假证人。麦秆合上笔记本：
+                  “先去旧票据档案库查原始记录，再去鉴定室验纸验墨。复审官想快，我们就慢慢查。”
+      - type: topics
+        prompt: 有什么要问陈默侦探的？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c8_petition
+            name: 关于复审申请书
+            desc: 托管会凭什么申请复审我？
+            once: true
+            requiresEvidence: c8_review_petition
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 申请书引用的是《法院资产临时托管办法》第 9 条。可这份办法的制定日期，和托管会成立是同一天。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 先成立托管会，再写一条“吊销律师执照就自动接管法院”的办法，然后来吊销我。闭环得真熟练。
+          - id: tp_c8_committee
+            name: 关于复审委员会
+            desc: 只有三个人到场的复审有效吗？
+            once: true
+            requiresEvidence: c8_review_committee_list
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 复审规则第 4 条写得很清楚：不少于三分之二委员到场。11 人至少要到 8 人，今天只有 3 人。
+              - type: dialogue
+                speaker: maigan
+                text: 也就是说，就算证据全是真的，这个复审庭本身就不合法。
+              - type: set_flag
+                flag: c8_knows_quorum_issue
+          - id: tp_c8_fushen
+            name: 关于复审官
+            desc: 复审官是什么来头？
+            once: true
+            requiresEvidence: c8_trust_registry
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 对外说是律协请来的资深程序专家。可我查了一圈，他近十年没办过一件案子，只写过三本《复审流程手册》。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 没办过案子，却最懂流程；最懂流程的人，最适合用流程把法院转走。
+      - type: ask_evidence
+        prompt: 把证物拿给陈默看，也许能发现新的问题。
+        character: chenmo
+        once: true
+        wrongText: 陈默摇摇头：这件证物和复审的关联还要再找。
+        answers:
+          - ref: evidence:c8_new_stub
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 存根上的两个针孔是圆的，孔距很宽。旧票据库的装订机是扁孔，孔距只有 8 毫米。回头去鉴定室量一量。
+              - type: set_flag
+                flag: c8_checked_stub
+          - ref: evidence:c8_fake_agreement
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 签名是印刷体，日期用字是近十年才推广的写法。二十年前的票据怎么可能用这种字？
+      - type: gate
+        text: 复审大厅的关键证物还没集齐，再查一遍。
+        fallback: c8_investigation_review
+        requiresEvidence: [c8_review_petition, c8_review_appointment, c8_new_stub, c8_fake_agreement, c8_review_committee_list, c8_trust_registry]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 复审大厅看完了。接下来去旧票据档案库，查我那张发票的原始台账和电子存档。
+      - type: goto
+        scene: c8_investigation_archive
+  - id: c8_investigation_archive
+    title: 第八章·调查段（二）：旧票据库的原始台账
+    background: bg_c8_archive
+    day: 6
+    location: 回声法院·旧票据档案库
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第八章·调查段（二）】回声法院地下室，旧票据档案库。一排排铁皮柜从地面顶到天花板，
+          柜门贴着年份标签，空气里混着旧纸、铁锈和樟脑丸的味道。小票抱着账本站在门口，
+          脖子上的新工牌晃来晃去，眼圈还是红的。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sad
+        text: 麦律师，托管会的人早上来过了，说要调走“C4-FINAL”的全部原始档案。
+          我、我趁他们复印的时候把纸质台账藏进了废纸箱……他们不会怪我吧？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小票，你藏的不是台账，是我的律师执照。干得漂亮。托管会拿走的是复印件还是原件？
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sweat
+        text: 他们只拿走了电子扫描件，还把电脑里的文件改成了“0 元版”。纸质台账他们没找到。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 我带了取证工具。先看电子存档的底层和哈希，再翻纸质台账。复审官改图的时候，大概忘了电脑会记日志。
+      - type: investigation
+        prompt: 调查旧票据档案库。查清电子扫描件、纸质台账与托管会接管文件。
+        required: [scan_terminal, old_ledger_shelf, trust_file, budget_corner]
+        spots:
+          - id: scan_terminal
+            name: 法院电子存档终端
+            desc: 屏幕上开着“复审专用扫描件”，签名处有明显锯齿。
+            steps:
+              - type: narration
+                text: >-
+                  终端屏幕显示复审委员会提交的法院存档扫描件：最终发票金额栏写着“0 元”，
+                  开票日期比实际转让日晚三天，备注“补录”。页面右下角电子归档编号还在，
+                  但“严丝”签名的笔画边缘有明显锯齿和重影，像被什么东西重新描过。
+              - type: dialogue
+                speaker: chenmo
+                text: 我把现存文件和法院备份库的原始扫描做了哈希比对：原始哈希 9F-20A7，现存文件哈希 C8-REVIEW，完全对不上。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 也就是说，归档之后有人又改了一次。领班是谁？
+              - type: dialogue
+                speaker: chenmo
+                text: 修改记录写得明明白白：复审申请前一天，终端地址“律协复审委员会 502 室”，操作账号 FS-01——复审官。
+              - type: narration
+                text: >-
+                  陈默调出图层记录：金额栏和日期栏上覆盖了一层新文字图层，底层原始扫描仍隐约可见
+                  “1 元”和“开庭当日”。修改时间精确到秒：复审申请提交前 11 小时 58 分。
+              - type: add_evidence
+                evidence: c8_archive_scan
+              - type: add_evidence
+                evidence: c8_scan_metadata
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 0 元……他们把我做的发票窗口账本改成了 0 元？那我这几个月每天记的账，不都成笑话了？
+              - type: dialogue
+                speaker: maigan
+                text: 不是笑话，是证据。他们改得掉扫描件，改不掉你一笔一笔记的纸账。
+          - id: old_ledger_shelf
+            name: C4 旧票据台账架
+            desc: 第 44 页铅笔记录着“C4-FINAL，1 元，不退不换”。
+            steps:
+              - type: narration
+                text: >-
+                  小票从废纸箱里抱出硬壳台账，翻到第 44 页：“C4-FINAL，回声法院一座，
+                  金额 1 元，付款人麦秆，收款人严丝，备注：不退不换。”
+                  字迹是铅笔手写，边缘有陈默与白鹭当年的签章，纸张已微微发黄。
+              - type: dialogue
+                speaker: chenmo
+                text: 台账日期、编号、金额和你手里的最终发票原件完全一致。扫描件底层也是 1 元，只有被覆盖的那层是 0 元。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 所以我的发票从始至终都是真的。复审委员会手里的“原始存根”，才是凭空多出来的东西。
+              - type: add_evidence
+                evidence: c8_old_ledger
+          - id: trust_file
+            name: 托管会文件柜
+            desc: 柜里锁着《托管办法》第 9 条和一份已经填好日期的接管预案。
+            steps:
+              - type: narration
+                text: >-
+                  文件柜最上层是《回声法院资产临时托管办法》，第 9 条用红笔圈出：
+                  “如法院现任管理人被认定执业不合格，或法院资产存在重大权属争议，
+                  法院全部不动产及无形资产自动转入回声资产托管会管理。”
+                  条文下面有复审官亲笔批注：“第 9 条即复审之目的。”
+              - type: dialogue
+                speaker: chenmo
+                text: 这份办法的制定日期，和托管会成立是同一天。旁边还有一份《接管预案》：
+                  复审裁决生效次日，法院主楼、钟楼地块和发票窗口经营权整体转给
+                  “回音市主题公园项目公司”，对价 1 元，托管会收 30% 管理费。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 转给主题公园？绕了七章，最后还是那块地。他们甚至把转账指令的日期都预填好了。
+              - type: add_evidence
+                evidence: c8_transfer_clause
+              - type: add_evidence
+                evidence: c8_trust_account
+          - id: budget_corner
+            name: 预算算法旧文件柜
+            desc: 柜子最里层藏着几封加密邮件打印件，落款是“预算算法旧办公室”。
+            steps:
+              - type: narration
+                text: >-
+                  旧文件柜底层塞着一叠打印邮件：“第 0 条虽被撤销，但托管会可绕过评分规则直接取得法院资产。
+                  复审官已就位，十二名证人已安排预演，务必让麦秆在复审中‘自愿’失去执照。”
+                  发件人：预算算法旧办公室；收件人：FS-01（复审官）；时间：复审申请前三天。
+              - type: dialogue
+                speaker: chenmo
+                text: 预算算法的规则被撤销了，但写规则的人还在。他们换了个马甲，叫“托管会”。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 钟楼案后我以为他们总算安静了。原来安静只是换个地方接着算账。
+              - type: add_evidence
+                evidence: c8_budget_relic
+      - type: mechanism
+        id: m_c8_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】重建“吊销麦秆→托管会接管法院→转卖主题公园”的完整流程。
+        rounds:
+          - prompt: 按顺序选出资产转移链条的四个环节。
+            select: 4
+            correct: [r1, r2, r3, r4]
+            targets:
+              - { id: r1, name: 预算算法余党联络复审官，成立回声资产托管会, desc: 加密邮件与登记档案 }
+              - { id: r2, name: 同日制定托管办法第 9 条并提交复审申请, desc: 律师失格即自动转移法院资产 }
+              - { id: r3, name: 伪造 0 元存根、改存档扫描件、组织十二名证人预演, desc: 目标是把麦秆定为执业不合格 }
+              - { id: r4, name: 复审通过次日把法院与钟楼以 1 元转给主题公园项目公司, desc: 接管预案与预填转账指令 }
+              - { id: r5, name: 由全体市民投票决定钟楼改建鬼屋, desc: 与托管会预案不符 }
+              - { id: r6, name: 严丝主动交回发票并申请退休, desc: 与事件记录不符 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：余党联络、成立托管会、写第 9 条、伪造证据、预演证人、接管转卖。
+                  整条链条只缺最后一颗螺丝——让复审庭认定麦秆“执业不合格”。
+      - type: topics
+        prompt: 要问陈默或小票什么？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c8_scan
+            name: 关于被改的扫描件
+            desc: 扫描件底层为什么还能恢复？
+            once: true
+            requiresEvidence: c8_scan_metadata
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 电子档案每次归档都会存哈希和原始图层。复审官只覆盖了最上面一层，底层数据还在。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 他以为改图就是拿修正液涂纸。可电子档案连你涂了几层都记着。
+          - id: tp_c8_plan
+            name: 关于接管预案
+            desc: 他们真能把法院转给主题公园？
+            once: true
+            requiresEvidence: c8_trust_account
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 只要复审裁决生效，按第 9 条托管会就有权处置资产。转账指令已经预填好，只等盖章。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: angry
+                text: 那我的发票窗口呢？他们也要转走吗？
+              - type: dialogue
+                speaker: maigan
+                text: 发票窗口和钟楼都写在预案里。所以这场复审，我们一场都不能输。
+          - id: tp_c8_email
+            name: 关于预算算法余党
+            desc: 他们为什么还盯着法院？
+            once: true
+            requiresEvidence: c8_budget_relic
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 法院是这座城市唯一还能公开审理他们的地方。把法院拿走，剩下的规则就都由他们写。
+              - type: dialogue
+                speaker: maigan
+                text: 那我们就用公开审理，把他们的托管会也审一遍。
+      - type: ask_evidence
+        prompt: 把证物拿给陈默看。
+        character: chenmo
+        once: true
+        wrongText: 陈默摇摇头：这件证物和档案库里的材料对不上。
+        answers:
+          - ref: evidence:c8_old_ledger
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 纸质台账是铅笔写的，没有涂改，旁边还有我和白鹭的签章。它和最终发票原件完全对得上。
+              - type: set_flag
+                flag: c8_proved_ledger
+          - ref: evidence:c8_transfer_clause
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 第 9 条是整份托管办法的核心。只要证明复审无效，第 9 条就触发不了。
+      - type: gate
+        text: 旧票据库的关键证物还没集齐，再查一遍。
+        fallback: c8_investigation_archive
+        requiresEvidence: [c8_archive_scan, c8_scan_metadata, c8_old_ledger, c8_transfer_clause, c8_trust_account, c8_budget_relic]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 原始台账和哈希都齐了。最后去票据鉴定室——验那张“原始存根”的纸、墨、针孔，还有十二名证人的台本。
+      - type: goto
+        scene: c8_investigation_workshop
+  - id: c8_investigation_workshop
+    title: 第八章·调查段（三）：纸、墨与十二个证人
+    background: bg_c8_workshop
+    day: 6
+    location: 回声票据鉴定室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第八章·调查段（三）】回声票据鉴定室藏在老印刷厂后院，门口挂着“墨守票据鉴定”的木牌。
+          屋里摆着放大镜、紫外灯、装订机和一台老式剪辑台，墙上贴满不同年代的票样。
+          一位秃顶、留着花白胡子的老人正拿镊子夹着一张纸，对光看得出神。
+      - type: dialogue
+        speaker: moshou
+        emotion: normal
+        text: 把门带上，风大，纸会说谎。你们是来看那张“0 元原始存根”的吧？复审委员会上午也送了一张来，让我出鉴定意见。
+      - type: add_profile
+        profile: moshou
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 墨师傅，您出了什么意见？
+      - type: dialogue
+        speaker: moshou
+        emotion: sad
+        text: 他们让我写“纸张与油墨符合二十年以上老化特征”。我还没签。纸这东西不认人，只认纤维和年份。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 那我们自己验。纸、水印、油墨、针孔，还有复审委员会送来的那箱“证人资料”，一件件来。
+      - type: investigation
+        prompt: 调查票据鉴定室。检验“原始存根”的纸墨针孔，并查看十二名证人的预演资料。
+        required: [paper_lab, binding_bench, media_room, payroll_desk]
+        spots:
+          - id: paper_lab
+            name: 纸张与油墨检验台
+            desc: 紫外灯、显微镜和气相色谱仪排成一列，存根在灯下泛出荧光。
+            steps:
+              - type: narration
+                text: >-
+                  墨守把存根放到显微镜下：纸张纤维排列整齐，里面混着细小的化纤增强丝。
+                  “二十年前的法院票据用的是纯木浆纸，不含化纤丝。”他又把存根放进紫外灯箱，
+                  空白处立刻显出一行荧光水印：“ECHO PAPER 2026 · REVIEW COPY”。
+              - type: dialogue
+                speaker: moshou
+                text: 回声证券纸 2026 批次，今年三月才出厂，专供复审委员会印材料。纸龄不到半年，哪来的二十年？
+              - type: dialogue
+                speaker: chenmo
+                text: 油墨检测也出来了：金额“0”和改后的日期笔压、墨色与原本票面不一致，挥发物含量 92%，
+                  形成时间不超过七天，属于后期添写。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 一张今年三月出厂的纸，七天前添写的“0 元”，装成二十年前的原始存根。
+                  他们造假的时候，是不是觉得律师都不识数？
+              - type: add_evidence
+                evidence: c8_paper_test
+              - type: add_evidence
+                evidence: c8_uv_watermark
+              - type: add_evidence
+                evidence: c8_ink_age
+          - id: binding_bench
+            name: 装订工作台
+            desc: 一台落满灰的 S-08 装订机，旁边摆着旧票据簿和那把“原始存根”。
+            steps:
+              - type: narration
+                text: >-
+                  工作台角落是一台 S-08 型装订机，铭牌写着“扁孔·孔距 8mm”，机身落满灰，
+                  最后一次维修是五年前。墨守翻出几本不同年代的旧票据簿，装订孔全是 8 毫米扁孔；
+                  而“原始存根”左侧是两个 14 毫米圆孔，孔缘锐利，没有长期翻阅的纤维磨损。
+              - type: dialogue
+                speaker: moshou
+                text: 这种圆孔是 R-14 圆孔机打出来的，常用于复审材料、会议文件。旧票据库没有这种机器。
+              - type: dialogue
+                speaker: chenmo
+                text: 我查过，R-14 圆孔机就在律协复审委员会 502 室。也就是说，这张存根是在复审官办公室里装订的。
+              - type: add_evidence
+                evidence: c8_stub_pinholes
+              - type: add_evidence
+                evidence: c8_old_staple
+          - id: media_room
+            name: 证言剪辑台与预演资料箱
+            desc: 旧剪辑台上散着台本、剪辑日志和一张彩排签到表。
+            steps:
+              - type: narration
+                text: >-
+                  剪辑台屏幕亮着，工程文件名“复审证言_终版_已审核.mov”，创建时间显示为复审前一天 14:00。
+                  时间线上整整齐齐排着十二段“证人素材”，每段之间用 0.8 秒黑场衔接。
+                  日志显示所有证人都在“律协 502 室临时摄影棚”两小时内录完。
+              - type: dialogue
+                speaker: chenmo
+                text: 再看这份《复审证人统一口播台本》：十二个人共用一份台词，
+                  “麦秆伪造发票”“我们独立自愿作证”“我没有拿过任何补贴”一字不差；
+                  侧栏还写着表演提示：“说到发票时皱眉 0.8 秒”“被追问就复读‘我记不清了’”。
+              - type: dialogue
+                speaker: maigan
+                emotion: sweat
+                text: 难怪连包打听和算盘都能说出同一句话。不是他们良心发现，是同一份 Word 文档没改格式。
+              - type: narration
+                text: >-
+                  签到表标题“复审证人预演签到（禁止外传）”，名单包括包打听、小票、算盘、甄号、金主、安静、阿播、小录；
+                  旁边还有一盘未剪辑的预演母带。麦秆按下播放键，音响里传出安静的声音：
+                  “这段按台本念完，托管会真能把法院拿回去？”复审官回答：
+                  “只要麦秆被吊销执照，第 9 条自动生效，法人是我，法院自然归托管会。”
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——法人是我。法人是我。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 好一句“法人是我”。复审官先生，你的中立人设到这里就杀青了。
+              - type: add_evidence
+                evidence: c8_script_prompt
+              - type: add_evidence
+                evidence: c8_edit_log
+              - type: add_evidence
+                evidence: c8_rehearsal_signin
+              - type: add_evidence
+                evidence: c8_master_footage
+          - id: payroll_desk
+            name: 证人补贴发放桌
+            desc: 桌角压着一张签收单，每名证人 800 元，按台本完成另加 200。
+            steps:
+              - type: narration
+                text: >-
+                  鉴定室前台的小桌上压着一张折叠的签收单，抬头“复审证人出庭补贴发放表”，
+                  付款方“回声资产托管会”。包打听、小票、算盘、甄号、金主、安静、阿播、小录等人
+                  均签收 800 元；备注栏印着“按台本完成全部问答另加 200 元；如被追问失控，扣发补贴”。
+                  最下方审批人签名：复审官。
+              - type: dialogue
+                speaker: moshou
+                emotion: sad
+                text: 连证人都明码标价。我这张老脸虽然不值钱，可也不至于为了一个假鉴定把招牌砸了。
+              - type: dialogue
+                speaker: chenmo
+                text: 墨师傅，麻烦您把刚才的纸张、水印、油墨检测结果都写成正式鉴定意见，签上名。
+              - type: dialogue
+                speaker: moshou
+                emotion: normal
+                text: 签。我墨守做了一辈子票据，真纸假纸还是分得清的。这回不能让假纸把真律师给埋了。
+              - type: add_evidence
+                evidence: c8_witness_fee
+      - type: mechanism
+        id: m_c8_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】用科学工具检验“原始存根”的纸张、水印与油墨。
+        rounds:
+          - prompt: 选择三种工具，分别检查纸张纤维、隐藏水印与油墨老化程度。
+            select: 3
+            correct: [t_lens, t_uv, t_chem]
+            hint: 纤维要用放大镜，隐藏水印要用紫外灯，油墨形成时间要用化学成分分析。
+            targets:
+              - { id: t_lens, name: 高倍放大镜, desc: 观察纸张中的化纤增强丝与纤维排列 }
+              - { id: t_uv, name: 紫外灯箱, desc: 照出“ECHO PAPER 2026 · REVIEW COPY”荧光水印 }
+              - { id: t_chem, name: 油墨挥发物检测, desc: 检测“0 元”与日期是否近期添写 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 检测存根上的血迹 }
+              - { id: t_metal, name: 金属探测器, desc: 检测装订针孔里的金属残留 }
+            success:
+              - type: narration
+                text: >-
+                  放大镜下纸张含化纤增强丝，属回声证券纸 2026 批次；紫外灯照出“2026 REVIEW COPY”水印；
+                  油墨检测显示“0 元”与日期形成不足七天，且与原本票面墨色、笔压不符。
+                  结论：这张“原始存根”是复审委员会今年新造的假票据。
+      - type: topics
+        prompt: 要问墨守或陈默什么？
+        character: moshou
+        exitText: 问完了
+        topics:
+          - id: tp_c8_moshou
+            name: 关于票据鉴定
+            desc: 为什么复审委员会找您出假意见？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: moshou
+                text: 他们说我欠印刷厂退休金，只要签个“老化二十年”的意见，退休金就补发。可纸不会配合他们说谎。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 墨师傅，您这张鉴定意见比退休金值钱多了。
+          - id: tp_c8_footage
+            name: 关于预演母带
+            desc: 母带能当庭播放吗？
+            once: true
+            requiresEvidence: c8_master_footage
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 母带原始文件没剪过，时间戳、声纹都能鉴定。里面有复审官亲口承认“法人是我，法院自然归托管会”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 明天当庭放。让复审官自己听听，他的声音比任何证人都诚实。
+          - id: tp_c8_fee
+            name: 关于出庭补贴
+            desc: 证人们为什么愿意照台本念？
+            once: true
+            requiresEvidence: c8_witness_fee
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 每人 800 元，按台本完成另加 200。包打听拿了钱，小票被半哄半骗，甄号以为能恢复公证员资格。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 有人为了钱，有人为了资格，有人只是不敢拒绝。可真相不按台本走。
+      - type: ask_evidence
+        prompt: 把证物拿给墨守看，听听老鉴定师怎么说。
+        character: moshou
+        once: true
+        wrongText: 墨守推了推放大镜：这件东西，老头子我看不出门道。
+        answers:
+          - ref: evidence:c8_new_stub
+            steps:
+              - type: dialogue
+                speaker: moshou
+                text: 两个圆孔、化纤纸、新墨。三样里随便挑一样，都够把“二十年老存根”这句话推翻。
+              - type: set_flag
+                flag: c8_exposed_stub
+          - ref: evidence:c8_old_ledger
+            steps:
+              - type: dialogue
+                speaker: moshou
+                text: 这本台账的纸质、装订孔、铅笔字迹都经得起查。和那张“原始存根”放在一起，假的立刻现形。
+      - type: gate
+        text: 鉴定室的关键证物还没集齐，再仔细查一遍。
+        fallback: c8_investigation_workshop
+        requiresEvidence: [c8_paper_test, c8_uv_watermark, c8_ink_age, c8_stub_pinholes, c8_old_staple, c8_script_prompt, c8_edit_log, c8_rehearsal_signin, c8_master_footage, c8_witness_fee]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 纸是新的，墨是新的，针孔是复审委员会的，十二个证人昨天就录好了。明天开庭，看他们还怎么演。
+      - type: goto
+        scene: c8_trial_day1
+  - id: c8_trial_day1
+    title: 第八章·复审第 1 天：十二个一样的证人
+    background: bg_c8_review_hall
+    day: 7
+    location: 回声市律协·复审听证大厅
+    music: court_open
+    turnabout: C-R36
+    steps:
+      - type: narration
+        text: >-
+          【第八章·复审第 1 天】复审听证大厅。十一把委员椅只坐了三个人：复审官严复审居中，
+          另外两位委员低头翻着同一本《复审流程手册》，连翻页的节奏都一模一样。
+          旁听席上挤满了记者，小票攥着发票夹坐在第一排，钟楼的小铃也悄悄来了，怀里抱着一只旧闹钟。
+          白鹭敲下法槌，声音在环形大厅里弹了两圈。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 复审现在开始。本庭负责程序与证据认定，复审委员会负责提出复审意见。申请人——回声资产托管会，
+          请求认定麦秆律师执业不合格。先由申请人陈述。
+      - type: dialogue
+        speaker: fushen
+        emotion: smile
+        text: 审判长，各位委员。麦秆律师在七起案件中伪造票据、操纵证人、干扰资产评估，
+          严重损害了回声市法律行业的专业形象。为维护行业标准，本委员会提交三组新证据：
+          一张“0 元原始存根”、一份法院电子存档扫描件、一份秘密持股协议。另有十二名证人到庭。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        fx: objection
+        text: 反对！这三组“新证据”有个共同点：全都把 1 元改成 0 元，把开庭当日改成开庭后三日。
+          改得这么整齐，是同一家打印店团购的吗？
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 反对更像提问，本庭先记下。复审委员会，请传唤第一位证人。
+      - type: narration
+        text: >-
+          包打听穿着一件印着“民间票据观察员”的荧光马甲走上证人席。他手里举着透明证物袋，
+          里面那张泛黄的存根在灯光下格外显眼。他清了清嗓子，像准备发布年度重磅新闻。
+      - type: dialogue
+        speaker: baodating
+        emotion: smug
+        text: 各位委员、各位记者！这张“原始发票存根”，是我在旧票据库整理废纸时亲手发现的。
+          它证明麦秆那张“1 元最终发票”是伪造的！今天，我包打听就来揭开她的真面目！
+      - type: testimony
+        id: c8_t1
+        title: 包打听的证言 · 二十年前的 0 元存根
+        speaker: baodating
+        health: 6
+        consult: 他说存根有二十年，可纸、墨、针孔、水印都指向今年。先去鉴定室拿的那几份报告还在吗？
+        statements:
+          - id: c8_t1_s1
+            speaker: baodating
+            text: 二十年前我就在旧票据库干活，这张“0 元原始存根”是我亲眼看着入库的，绝对有二十年以上！
+            hint: 二十年前的包打听在旧票据库做什么？存根本身有没有二十年，能靠什么验证？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 二、二十年前我二十二岁，在旧票据库搬过箱子……搬箱子也算“在旧票据库干活”嘛！
+              - type: dialogue
+                speaker: chenmo
+                text: 搬箱子的人能分清存根是真旧还是新印？你连它放在哪一排都说不出来吧。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我是凭记性！反正纸都黄了，黄了就是老！
+          - id: c8_t1_s2
+            speaker: baodating
+            text: 存根写得明明白白：回声法院一座，金额 0 元，日期开庭后三日。所以麦秆那张 1 元最终发票是她伪造的！
+            hint: 这张“二十年老存根”的纸张纤维，到底是什么时候生产的？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: smug
+                text: 白纸黑字写着 0 元，还能有假？麦秆那张发票才是后来自己印的吧！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 纸是白的没错，就是太新了。新到我怀疑它出厂的时候，你还穿着开裆裤。
+          - id: c8_t1_s3
+            speaker: baodating
+            text: 存根左边两个圆孔，是旧票据库那台 S-08 装订机打的，我亲手打的孔！
+            hint: 旧票据库的 S-08 装订机打出的是什么孔？孔距多少？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我闭着眼都能听见那台机器“咔嚓”一声，孔打得又圆又大！
+          - id: c8_t1_s4
+            speaker: baodating
+            text: 针孔周围没有磨损，是因为存根一直压在柜子最里面，二十年没人翻过！
+            hint: 新打的孔和旧孔，边缘磨损有什么不同？14 毫米圆孔对得上旧票据库吗？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 旧东西嘛，保存得好就跟新的一样，这有什么奇怪的！
+          - id: c8_t1_s5
+            speaker: baodating
+            text: 纸都黄了，油墨也干得发脆，这总不能是最近才写上去的吧？
+            hint: 油墨挥发物含量 92% 说明它形成多久？金额和日期是不是后添的？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 你们闻闻，这味儿都散干净了，肯定是老墨！
+          - id: c8_t1_s6
+            speaker: baodating
+            text: 就算纸和墨是新的，上面也不过有个普通水印，说明不了它从哪来！
+            hint: 紫外灯下那行水印写着什么？复审委员会内部用纸也有同样的水印吗？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 水印嘛，哪家文具店都有，印个英文字母显得高级。
+        rules:
+          - statement: c8_t1_s2
+            evidence: c8_paper_test
+            turnabout: C-R36
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 审判长，请看票据鉴定室的纤维检测！这张“老存根”用的是今年三月才出厂的“回声证券纸 2026 批次”，
+                  纸里还混着化纤增强丝！
+              - type: narration
+                text: >-
+                  大屏投出显微照片与鉴定报告：纸纤维排列整齐，含化纤增强丝，属回声证券纸 2026 批次；
+                  二十年前的法院票据是纯木浆纸，不含化纤丝。鉴定人墨守的签章落在报告右下角。
+              - type: dialogue
+                speaker: moshou
+                text: 复核无误。纸龄不到半年，不可能是二十年前的存根。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 二、二〇二六批次？那这纸比我的马甲生产日期还新？！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：所谓“二十年前原始存根”，至少纸张与“二十年前”无任何关系。证人继续。
+            wrongText: 先别管存根上写了什么数字，先证明这张“老纸”到底有多老。
+            penalty: 1
+          - statement: c8_t1_s3
+            evidence: c8_old_staple
+            reply:
+              - type: narration
+                text: >-
+                  旧票据库的 S-08 型装订机铭牌写明“扁孔·孔距 8mm”，库内旧票据簿全是 8 毫米扁孔；
+                  而这张存根上分明是 14 毫米圆孔，孔缘锐利、没有翻阅磨损。
+              - type: dialogue
+                speaker: chenmo
+                text: 14 毫米圆孔用的是 R-14 圆孔机，那台机器不在旧票据库，在律协复审委员会 502 室。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 包打听，你说你亲手打的孔？那你是跑到复审官办公室去打的了？
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我记岔了！可能是新来的机器……
+            wrongText: S-08 打出来的是 8 毫米扁孔，不是 14 毫米圆孔。找能说明旧装订机规格的证物。
+            penalty: 1
+          - statement: c8_t1_s4
+            evidence: c8_stub_pinholes
+            reply:
+              - type: narration
+                text: >-
+                  针孔检验：两个圆孔孔距 14 毫米，边缘锐利，没有长期翻阅形成的纤维磨损，
+                  孔位还与旧票据簿第一页的孔位完全错开，根本装订不进去。
+              - type: dialogue
+                speaker: moshou
+                text: 旧票据簿的圆孔周围都有毛边，这张纸干净得像刚打完孔。它不是从旧簿里拆下来的，是刚做出来的。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 刚、刚打孔？不可能，我明明是从废纸堆最底下翻出来的……
+              - type: dialogue
+                speaker: maigan
+                text: 最底下？包打听，你连它什么时候入库都说不清，倒是很会替它编履历。
+            wrongText: 针孔边缘没有磨损，说明是刚打的孔。用针孔鉴定报告击穿“一直压在柜子最里面”。
+            penalty: 1
+          - statement: c8_t1_s5
+            evidence: c8_ink_age
+            reply:
+              - type: narration
+                text: >-
+                  气相色谱检测显示：金额“0”与改后日期的油墨挥发物含量为 92%，形成时间不超过七天；
+                  “0”和日期数字的墨色、笔压也与原本票面不一致，属于后期添写。
+              - type: dialogue
+                speaker: chenmo
+                text: 挥发物还没散完呢。包打听，你说的“老墨”，最多七天，比你孙子的奶粉还新。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 七天？那、那这张存根是上周才写出来的？
+              - type: dialogue
+                speaker: maigan
+                text: 准确说，是复审申请前才添上去的。造假的人连纸都换了，就是没换一种不挥发的墨水。
+            wrongText: “干得发脆”不等于年代久远；看油墨挥发物和形成时间。
+            penalty: 1
+          - statement: c8_t1_s6
+            evidence: c8_uv_watermark
+            reply:
+              - type: narration
+                text: >-
+                  紫外灯照片显示，存根空白处透出荧光水印：“ECHO PAPER 2026 · REVIEW COPY”。
+                  水印图案与复审委员会内部材料用纸的骑缝章完全一致。
+              - type: dialogue
+                speaker: moshou
+                text: 这不是文具店货。这是复审委员会今年印材料专用的“复审副本纸”，外面买不到。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 复审副本纸……那不是发给委员们写材料用的吗？
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：这张存根不是从旧票据库来的，而是从复审委员会自己的用纸里造出来的。
+                fx: gavel
+            wrongText: 紫外灯下那行“2026 REVIEW COPY”水印，正好和复审委员会内部用纸对得上。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 包打听，纸是新纸，墨是新墨，孔是新孔，水印还是复审委员会自己的。你还要说它是二十年前捡的吗？
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 我、我认了！是复审委员会的人让我背的！他们给了我 800 块，说只要照台本念完，
+              就让我当“年度民间鉴宝人”……
+          - type: dialogue
+            speaker: ahui
+            emotion: normal
+            text: ——照台本念完。照台本念完。
+          - type: dialogue
+            speaker: fushen
+            emotion: sweat
+            text: 证、证人！你只需要回答证据问题，不需要即兴发挥！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 他刚才回答的正是证据问题。复审委员会，请传唤下一位证人。
+      - type: narration
+        text: >-
+          下一位证人低着头走上证人席。小票把工牌攥在手心，指节都发白了。她看了一眼旁听席上的麦秆，
+          又迅速低下头，声音小得像怕被中央空调听见。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sad
+        text: 我……我叫小票，在回声法院发票窗口工作。关于 C4-FINAL 台账的事，我、我确实不知道。
+      - type: testimony
+        id: c8_t2
+        title: 小票的证言 · 丢失的 C4-FINAL 台账
+        speaker: xiaopiao
+        health: 4
+        consult: 小票说没见过台账，可旧台账第 44 页夹着谁的交接条？她说没人教她、没拿补贴，签收单上又有谁？
+        statements:
+          - id: c8_t2_s1
+            speaker: xiaopiao
+            text: 旧票据库的 C4-FINAL 台账早就丢了。我接手工票窗口后，从来没见过那本硬壳台账。
+            hint: 第 44 页的 C4-FINAL 记录旁，有没有小票签字的交接条？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 我、我接手的时候库房就很乱……好多旧本子都找不到了，不差这一本吧。
+              - type: dialogue
+                speaker: chenmo
+                text: 你接手时签的交接清单里，C4-FINAL 台账那一栏写的是“已核，收妥”，后面还签了你的名字。
+          - id: c8_t2_s2
+            speaker: xiaopiao
+            text: 没有人教我怎么说！我今天讲的每个字都是我自己想起来的，更没拿过任何补贴！
+            hint: 复审证人的“出庭补贴”签收单上，有没有小票的名字和 800 元？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 真的没有！我、我只是觉得应该这么说……
+              - type: dialogue
+                speaker: chenmo
+                text: “应该这么说”这五个字，和台本第 3 页的提示一模一样。
+          - id: c8_t2_s3
+            speaker: xiaopiao
+            text: 他们还说……如果我照办，托管会接管法院后，会把我调到新法院继续当票务员。我真的很需要这份工作。
+            hint: 托管会接管预案里，对原有工作人员的安置有没有安排？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 我爸爸也在法院做保洁……他们说如果我不配合，我们两个都会被清退。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 小票，你不用一个人扛。你刚才说的每一句，法庭都会记下来。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭已记录。证人因受到工作威胁而作出不实证言，将另行处理；胁迫者另行追责。
+        rules:
+          - statement: c8_t2_s1
+            evidence: c8_old_ledger
+            reply:
+              - type: narration
+                text: >-
+                  陈默举起硬壳台账翻到第 44 页：“C4-FINAL，回声法院一座，金额 1 元，付款人麦秆，
+                  收款人严丝，备注：不退不换。”页码边缘夹着一张交接条，上面是小票亲笔签名。
+              - type: dialogue
+                speaker: chenmo
+                text: 小票，你签字确认“已核、收妥”的那本台账，就在这里。页边还有你写的“票号一致”。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 我……我签过？我以为他们把它拿走了……原来我藏的还在？
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 你藏它，是为了不让它被拿走；你在法庭上说没见过它，是怕自己也被拿走。对吗？
+            wrongText: 小票说从没见过台账，找那本有她交接签名的 C4 旧台账。
+            penalty: 1
+          - statement: c8_t2_s2
+            evidence: c8_witness_fee
+            reply:
+              - type: narration
+                text: >-
+                  签收单投影上屏：付款方“回声资产托管会”，小票签收 800 元；
+                  备注栏印着“按台本完成全部问答另加 200 元；如被追问失控，扣发补贴”。
+                  审批人签名：复审官。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 我、我妈妈住院了……他们说只要我照着念，就先把这 800 块给我，还说不会真的定罪……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 用 800 块买一个孩子的证词，再扣她 200 块“失控费”。复审官，你们的预算做得真细。
+              - type: dialogue
+                speaker: fushen
+                emotion: sweat
+                text: 那是……那是证人关怀补贴！和证言内容没有任何关系！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: “按台本完成另加 200”叫证人关怀？本庭第一次听说关怀要按台词完成度结算。
+            wrongText: 小票说没拿过补贴，找那张写着她名字和 800 元的证人补贴签收单。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 小票，你先下去休息。复审委员会，下一位证人。
+          - type: narration
+            text: >-
+              小票走下证人席时，麦秆轻轻拍了拍她的肩。复审官翻开面前的文件夹，指尖在纸边停了一下，
+              像在确认下一个出场的人不会也临场改词。
+      - type: narration
+        text: >-
+          第三位证人西装笔挺，胸前别着一枚“年度最诚实公证员”的旧徽章。甄号向审判长鞠了一躬，
+          又特意朝记者席展示了手里的 U 盘，动作熟练得像在领奖。
+      - type: dialogue
+        speaker: zhenhao
+        emotion: smug
+        text: 我是复审委员会特聘的电子档案核验员甄号。今天，我将用最严谨的技术，证明法院电子存档里的
+          “0 元发票”才是原始真相。
+      - type: testimony
+        id: c8_t3
+        title: 甄号的证言 · 不可能被修改的电子存档
+        speaker: zhenhao
+        health: 4
+        consult: 甄号说扫描件是原始归档，可哈希值对得上吗？签名锯齿又是怎么回事？
+        statements:
+          - id: c8_t3_s1
+            speaker: zhenhao
+            text: 扫描件上“严丝”的签名笔画自然流畅，绝对没有重描、拼接或后期处理。
+            hint: 大屏上的“严丝”签名边缘，有没有锯齿和重影？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 那是扫描分辨率的问题。电子档案嘛，放大之后有一点像素感很正常。
+              - type: dialogue
+                speaker: chenmo
+                text: 分辨率只会让整张图一起变模糊，不会只让签名边缘出现双线重影。
+          - id: c8_t3_s2
+            speaker: zhenhao
+            text: 这份扫描件归档后从未被修改。它的哈希值与原始归档完全一致，所以 0 元就是法院的原始记录。
+            hint: 扫描件的原始归档哈希和现存哈希分别是什么？修改终端地址又是哪里？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 哈希就是电子文件的指纹。指纹一样，文件就没变过，这是常识。
+              - type: dialogue
+                speaker: chenmo
+                text: 常识没错。可你只念了结论，没念那两个哈希值。
+          - id: c8_t3_s3
+            speaker: zhenhao
+            text: 原始扫描底层也只有 0 元。所谓 1 元，是麦秆事后用纸质台账和手里的发票编出来的。
+            hint: 麦秆手里的最终发票原件写着多少？纸质台账与扫描底层又写着多少？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 纸质台账谁都能写，当然不如电子档案可靠。
+              - type: dialogue
+                speaker: chenmo
+                text: 那把纸质台账、最终发票原件和扫描底层三样放在一起看呢？
+          - id: c8_t3_s4
+            speaker: zhenhao
+            text: 我以公证员名誉担保，这场复审与我没有任何利益关系，我只是来帮忙做技术核验。
+            hint: 甄号有没有参加复审预演？有没有签收“出庭补贴”？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: smile
+                text: 帮忙嘛，出于公心。我连劳务费都没收，只收了交通补贴。
+        rules:
+          - statement: c8_t3_s1
+            evidence: c8_archive_scan
+            reply:
+              - type: narration
+                text: >-
+                  麦秆放大扫描件右下角：“严丝”两个字的笔画边缘有明显锯齿与双线重影，
+                  墨色与周围印刷体不同，明显是后来叠加描上去的。
+              - type: dialogue
+                speaker: chenmo
+                text: 真正的扫描签名，笔画边缘和整页文字会有同样的噪点。这个签名比页面干净，也比页面新。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 可能……可能是扫描仪当时抖了一下。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 扫描仪抖了一下，专门把 0 元和开庭后三日抖到发票上？甄公证员，你这台扫描仪很有主见啊。
+            wrongText: 签名边缘的锯齿和重影不会凭空出现，用那份法院存档扫描件本身就能看出来。
+            penalty: 1
+          - statement: c8_t3_s2
+            evidence: c8_scan_metadata
+            turnabout: C-R37
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 哈希报告在这里！原始归档哈希 9F-20A7，现存文件哈希 C8-REVIEW，两个指纹根本对不上！
+              - type: narration
+                text: >-
+                  大屏投出图层记录：金额栏和日期栏在复审申请前一天被新文字图层覆盖，
+                  修改终端地址为“律协复审委员会 502 室”，操作账号 FS-01（复审官）。
+                  底层原始扫描仍能辨认出金额“1 元”、日期“开庭当日”。
+              - type: dialogue
+                speaker: chenmo
+                text: 改图的人只盖了最上面一层，忘了电子档案会保存原始图层和哈希。这不是原图，是一张“复审特供图”。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 不、不可能！我检查的时候只看了最上面那层……
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：法院电子存档扫描件归档后被二次修改，原始记录为 1 元、开庭当日。
+                fx: gavel
+            wrongText: 甄号说哈希一致，用例子里那份“原始哈希对不上现存哈希”的元数据报告击穿。
+            penalty: 1
+          - statement: c8_t3_s3
+            evidence: c4_final_receipt
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起最终发票原件：编号 C4-FINAL，金额栏清晰写着 1 元，日期为开庭当日，
+                  收款人严丝，备注“不退不换”。扫描底层恢复后显示的也是 1 元、开庭当日。
+              - type: dialogue
+                speaker: chenmo
+                text: 纸质台账第 44 页、发票原件、扫描底层，三份都是 1 元。只有被覆盖的新图层是 0 元。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 我……我只看了复审委员会给我的导出件，没核对原件……
+              - type: dialogue
+                speaker: maigan
+                text: 公证员核验电子档案，不看原件、不核哈希，只看甲方给的导出件。甄号，你这不叫公证，叫代读。
+            wrongText: 用最终发票原件击穿“原始扫描只有 0 元”——它和台账、扫描底层都是 1 元。
+            penalty: 1
+          - statement: c8_t3_s4
+            evidence: c8_witness_fee
+            reply:
+              - type: narration
+                text: >-
+                  签收单上“甄号”一栏签收 800 元，备注“按台本完成全部问答另加 200 元”；
+                  旁边还盖着复审委员会的骑缝章。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 原来甄公证员的“公心”按 800 元起付，按台本完成还有绩效。难怪证词说得比台本还顺。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 那、那是交通补贴！我住得远！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 住得远不远，法庭不关心。法庭只关心：你的“独立核验”也在补贴发放名单上。记入笔录。
+            wrongText: 甄号说没有利益关系，找那张也有他名字和 800 元的签收单。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: zhenhao
+            emotion: sweat
+            text: 审判长，我、我承认复审官找过我，说只要这次配合，就帮我恢复公证员资格……
+              我当年不是故意作伪证的，我只是想回去工作……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 想回去工作不是错。错的是有人拿你的资格当绳子，牵着你念别人的台词。
+          - type: dialogue
+            speaker: fushen
+            emotion: angry
+            text: 证人情绪不稳定，建议休庭！本委员会要求更换证人！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 证人刚才的回答很清楚，不需要更换。请下一位。
+      - type: narration
+        text: >-
+          第四位证人一上台就自带算盘声。算盘把一只老式计算器放在证人席上，先按了三下归零，
+          才抬头看向审判长，表情像刚做完一笔稳赚不赔的买卖。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，我是受复审委员会委托的财务核验人算盘。经过我专业核算，那份三成股份协议真实有效，
+          麦秆律师确有侵吞法院资产的动机。
+      - type: testimony
+        id: c8_t4
+        title: 算盘的证言 · 三成股份的秘密协议
+        speaker: suanpan
+        health: 4
+        consult: 算盘说协议签名是亲笔、托管会不收管理费、发票不存在。协议签名、接管预案、最终发票都能拆。
+        statements:
+          - id: c8_t4_s1
+            speaker: suanpan
+            text: 这份《资产代持及收益分配协议》上“麦秆”三个字是她亲手签的。我是精算师，印刷体和手写体还分得清。
+            hint: 协议上的“麦秆”签名真的是手写吗？纸边和落款用字有什么破绽？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 签名笔画粗细完全一致，那是用了一只好钢笔，力道稳。
+              - type: dialogue
+                speaker: chenmo
+                text: 力道稳到每一笔都像打印机？连收笔的墨点都一模一样？
+          - id: c8_t4_s2
+            speaker: suanpan
+            text: 托管会只是一家非营利监管机构，不收取任何管理费，更不会把法院资产转卖给别人。
+            hint: 接管预案里，托管会收取多少管理费？法院和钟楼将被以什么价格转给谁？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 托管嘛，就是替大家看着，怎么可能拿来卖钱？
+          - id: c8_t4_s3
+            speaker: suanpan
+            text: 就算协议有瑕疵，麦秆也拿不出一张能证明法院归她的有效凭证。她的最终发票根本不存在。
+            hint: 麦秆手里那张编号 C4-FINAL 的最终发票写着什么？和台账、扫描底层对得上吗？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: smug
+                text: 发票？我核过账，法院账上根本没有这张票的收入。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: angry
+                text: 你核的是被你们改过的电子账！纸质台账和发票原件都在！
+        rules:
+          - statement: c8_t4_s1
+            evidence: c8_fake_agreement
+            reply:
+              - type: narration
+                text: >-
+                  协议投影上屏：“麦秆”签名笔画粗细、墨色完全一致，没有手写笔压变化，是印刷体；
+                  纸张边缘还能看到未裁净的“REVIEW COPY”水印，落款日期使用的是近十年才推广的简化字写法。
+              - type: dialogue
+                speaker: chenmo
+                text: 二十年前的法院文件，用今年才流行的简化字，还拿“REVIEW COPY”复审稿纸打印。算盘，你这笔账从纸张开始就做假了。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 纸张和用字……那、那可能是我看错了。可三成股份是白纸黑字！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 白纸黑字不假，就是黑字是印的，白纸是复审委员会的。
+            wrongText: 签名是印刷体，纸边还有“REVIEW COPY”。用那份秘密协议本身击穿“亲笔签名”。
+            penalty: 1
+          - statement: c8_t4_s2
+            evidence: c8_trust_account
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起《回声法院接管预案》：复审裁决生效次日，法院主楼、钟楼地块及发票窗口经营权
+                  整体转给“回音市主题公园项目公司”，对价 1 元，托管会收取 30% 管理费。
+                  转账指令已预填日期，只等复审结果。
+              - type: dialogue
+                speaker: chenmo
+                text: 非营利？收 30% 管理费，把一座法院和一座钟楼打包卖 1 元，这叫“监管”？
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 1 元……30%……这、这笔账不是我做的！我只负责核协议！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 你负责核的协议，正好是给这场 1 元收购铺路的那一张。算盘，你的算珠拨得挺会挑方向。
+            wrongText: 托管会不是非营利；用那份写着 30% 管理费和 1 元转卖的接管预案击穿。
+            penalty: 1
+          - statement: c8_t4_s3
+            evidence: c4_final_receipt
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起最终发票原件：编号 C4-FINAL，金额 1 元，日期开庭当日，收款人严丝，
+                  备注“不退不换”，防伪纹理与骑缝章完整。纸质台账第 44 页与扫描底层均与之吻合。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 发票在这里。1 元，钱货两清，不退不换。你说它不存在，只能说明你核的是别人改过的账。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 我、我只看过托管会提供的电子账……没看过原件……
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：最终发票原件、旧票据台账与扫描底层一致，均为 1 元、开庭当日。证人继续。
+            wrongText: 最终发票一直真实存在；用那张写着 1 元、不退不换的最终发票原件击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 我、我承认，托管会给了我 2 万元“核验咨询费”，让我在协议和接管预案上签字。
+              我以为只是做账，没想到他们把整座法院都算进资产负债表里了……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 2 万元买一个精算师签字，1 元买一座法院。算盘，你这辈子算过最亏的一笔，就是替他们算这笔账。
+      - type: narration
+        text: >-
+          第五位证人是金主。他没有坐证人席，而是先绕着法庭走了一圈，朝记者席挥手，
+          像在参加年度行业峰会。直到白鹭第二次敲法槌，他才意犹未尽地站定。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: smile
+        text: 审判长，我是回声市评分行业协会代表金主。我今天来，是为了维护行业标准，
+          证明复审委员会的程序干净、证人自愿、证据扎实。
+      - type: testimony
+        id: c8_t5
+        title: 金主的证言 · 干净的复审
+        speaker: jinzhu
+        health: 4
+        consult: 金主说证人没拿补贴、协议来源干净、自己没参加彩排。签收单、协议水印、彩排签到表都在。
+        statements:
+          - id: c8_t5_s1
+            speaker: jinzhu
+            text: 复审委员会的十二名证人全是自愿作证，没有任何人拿过一分钱补贴，更不存在什么统一台本。
+            hint: 证人补贴签收单上，每名证人拿了多少？审批人是谁？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 做证人是公民义务，谈钱多俗。我们协会从不拿钱衡量证词。
+          - id: c8_t5_s2
+            speaker: jinzhu
+            text: 那份秘密协议是法院内部线人亲手交给我的，来源绝对干净，跟托管会没有任何关系。
+            hint: 协议纸边印着什么英文水印？它用的纸张是谁的内部用纸？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 线人是谁我不能说，保护消息来源是行业底线。
+              - type: dialogue
+                speaker: chenmo
+                text: 线人不能说的，纸上的水印可以说。
+          - id: c8_t5_s3
+            speaker: jinzhu
+            text: 我以行业代表身份监督复审，从未参加什么彩排，也不认识复审官。
+            hint: 复审证人预演签到表上，有没有金主的签名和“台词熟练度”？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: smile
+                text: 我每天要参加十几个会，哪记得什么彩排。
+              - type: dialogue
+                speaker: chenmo
+                text: 那这份写着“复审证人预演签到（禁止外传）”的表，你应该记得。
+        rules:
+          - statement: c8_t5_s1
+            evidence: c8_witness_fee
+            reply:
+              - type: narration
+                text: >-
+                  签收单投影上屏：包打听、小票、算盘、甄号、金主、安静、阿播、小录等均签收 800 元，
+                  备注“按台本完成全部问答另加 200 元；如被追问失控，扣发补贴”，审批人：复审官。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 金总，你刚才说“我们协会从不拿钱衡量证词”。可签收单上你自己的名字，签得比谁都端正。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: shock
+                text: 我、我那是监督费！监督你们证人有没有乱说话！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 监督费 800 元，按台本完成再加 200。金总，你的监督工作很具体。记入笔录。
+            wrongText: 证人们不是没拿钱；找那张人人 800 元、复审官审批的签收单。
+            penalty: 1
+          - statement: c8_t5_s2
+            evidence: c8_fake_agreement
+            reply:
+              - type: narration
+                text: >-
+                  协议纸边未裁净的“REVIEW COPY”水印与复审委员会内部材料纸一致；
+                  乙方签名是印刷体，落款用字还是近年才推广的新写法。
+              - type: dialogue
+                speaker: chenmo
+                text: 法院旧库的线人，上哪儿去找印着“REVIEW COPY”的复审专用纸？这来源不是法院，是复审委员会 502 室。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 我、我只是负责转交！协议内容我不清楚！
+              - type: dialogue
+                speaker: maigan
+                text: 不清楚内容就拿来当新证据？金总，你的“行业标准”是闭着眼睛签字的标准吗？
+            wrongText: 协议纸边有“REVIEW COPY”，它不是法院旧档，而是复审委员会内部用纸。
+            penalty: 1
+          - statement: c8_t5_s3
+            evidence: c8_rehearsal_signin
+            reply:
+              - type: narration
+                text: >-
+                  彩排签到表显示：金主于复审前一天下午签到，台词熟练度栏填“A”，
+                  备注“表情自然，签字时别太用力”。同表还有包打听、小票、算盘、甄号、安静、阿播、小录等人。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 金总，你的台词熟练度 A，备注还夸你表情自然。这演技，不拿奖可惜了。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 那、那是行业交流会签到！我们交流的是行业标准！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 行业交流会的签到表，为什么要写“台词熟练度”？本庭笔记下了。
+            wrongText: 金主参加过预演；用那份有他签名和“台词熟练度”的彩排签到表击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jinzhu
+            emotion: sweat
+            text: 好、好！我说！是复审官让我提交协议的！他说只要麦秆被吊销执照，主题公园项目就给我留 10% 干股……
+              我也是被预算数字冲昏了头！
+          - type: dialogue
+            speaker: maigan
+            emotion: angry
+            text: 10% 干股，800 元补贴，2 万元咨询费。整场复审每个人都在算账，只有老钟的钟声不在你们的报表里。
+          - type: dialogue
+            speaker: fushen
+            emotion: angry
+            fx: gavel
+            text: 审判长！证人明显受到被告方诱导！我请求立刻结束今天庭审！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 反对无效。复审委员会，你还有最后一位证人吗？
+      - type: narration
+        text: >-
+          最后一位证人走上台时，旁听席有人笑出了声。阿播穿着一件印着“独立媒体观察员”的背心，
+          手里举着话筒形状的笔，先对镜头挥了挥手，才想起这里是证人席。
+      - type: dialogue
+        speaker: abo
+        emotion: smug
+        text: 各位观众，我是阿播。作为十二名独立证人之一，我今天要证明：我们互不串供、没有台本、
+          没有补贴，所有证言都是现场发自肺腑的真实感受。
+      - type: testimony
+        id: c8_t6
+        title: 阿播的证言 · 十二个独立证人
+        speaker: abo
+        health: 4
+        consult: 阿播说没预演、没台本、没预录。彩排签到、统一台本、剪辑日志三样一起打。
+        statements:
+          - id: c8_t6_s1
+            speaker: abo
+            text: 我根本不认识复审委员会的任何人，只是今天早上被临时叫来作证的路人。
+            hint: 彩排签到表上有没有阿播？他的台词熟练度是多少？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我路过律协门口，他们看我长得上镜，就请我进来讲两句。
+              - type: dialogue
+                speaker: chenmo
+                text: 长得上镜的人，前一天下午还在 502 室签到？
+          - id: c8_t6_s2
+            speaker: abo
+            text: 我们十二名证人互不串供，所有证言都是独立自愿说出的，没有台本、没有预演、也没有补贴。
+            hint: 十二名证人的“统一口播台本”写了什么？连表情和复读词都标了时间吗？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: smile
+                text: 十二个人说得一样，说明我们观察都很客观嘛！这叫共识！
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——这叫共识。这叫共识。
+          - id: c8_t6_s3
+            speaker: abo
+            text: 这些证词都是我今天现场想出来的，绝不可能提前录好。
+            hint: 复审证言剪辑日志显示素材是什么时候录的？在哪里录的？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我阿播从来都是直播，不搞录播！现场感，懂吗？
+              - type: dialogue
+                speaker: chenmo
+                text: 直播的工程文件，一般不会在前一天就导出“终版已审核”吧？
+        rules:
+          - statement: c8_t6_s1
+            evidence: c8_rehearsal_signin
+            reply:
+              - type: narration
+                text: >-
+                  彩排签到表投影：阿播于复审前一天下午签到，台词熟练度“A-”，
+                  备注“挥手别挡镜头，被追问时复读‘我记不清了’”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 阿播，你早上路过律协，路过到前一天下午的签到表上去了？你这路绕得挺远啊。
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 我、我那是提前来踩点！媒体人的职业习惯！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 踩点踩到预演签到表上，还评了台词熟练度。本庭记下。
+            wrongText: 阿播不是临时路人；用那份有他签名的预演签到表击穿。
+            penalty: 1
+          - statement: c8_t6_s2
+            evidence: c8_script_prompt
+            turnabout: C-R39
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 共识？这份《复审证人统一口播台本》写着十二个人共用的台词，连“皱眉 0.8 秒”“被追问就复读我记不清了”都标了表演提示！
+              - type: narration
+                text: >-
+                  大屏投出台本内页：十二名证人按编号排列，关键句一字不差：
+                  “麦秆伪造发票”“我们独立自愿作证”“我没有拿过任何补贴”。
+                  侧栏标注：“说到发票时皱眉 0.8 秒”“被追问失控就复读‘我记不清了’”；封底印着“会后回收”。
+              - type: dialogue
+                speaker: chenmo
+                text: 还有补贴签收单，每人 800 元，按台本完成另加 200。你们不是独立证人，是同一份台本的十二个朗读员。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 台、台本怎么会在你们手里？！那不是会后要统一回收的吗！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：十二名证人共用台本、统一口径并领取补贴，所谓“独立证言”不成立。继续。
+            wrongText: 证词不是独立说出的；用那份连“皱眉 0.8 秒”都写好的统一台本击穿。
+            penalty: 1
+          - statement: c8_t6_s3
+            evidence: c8_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  剪辑日志投影：工程文件创建于复审前一天 14:00，内含十二名证人的预录素材，
+                  每段之间以 0.8 秒黑场衔接；导出文件名“复审证言_终版_已审核.mov”。
+                  所有素材均在“律协 502 室临时摄影棚”两小时内录完。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 阿播，你的“现场”是昨天下午两点，地点在复审官办公室隔壁的临时摄影棚。现场感确实挺足，就是早了一天。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 不、不可能！我明明让他们把工程文件删了！
+              - type: dialogue
+                speaker: chenmo
+                text: 你删的是桌面快捷方式。原始文件在回收站里躺得挺安稳。
+            wrongText: 证词不是今天现场说的；用那份显示“前一天 14:00 创建”的剪辑日志击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: abo
+            emotion: sweat
+            text: 我、我招了！台词是复审委员会给的，每人 800，按台本念完再加 200。
+              他们还说被追问就复读“我记不清了”，可、可我一紧张就全忘了……
+          - type: dialogue
+            speaker: ahui
+            emotion: normal
+            text: ——我记不清了。我记不清了。
+          - type: dialogue
+            speaker: maigan
+            emotion: smile
+            text: 阿回，这你不用学。他记得比谁都清楚。
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 今天庭审到此结束。复审委员会提交的“原始存根”、电子存档与秘密协议均存在重大瑕疵，
+              十二名证人证言亦不具独立性。明天继续审理复审程序本身，以及——这场复审究竟为谁而开。
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            fx: gavel
+            text: 休庭！
+      - type: narration
+        text: >-
+          法槌落下，记者席的闪光灯连成一片。复审官合上文件夹，起身时动作仍然很稳，
+          只把一支钢笔留在了桌上。陈默走过去看了一眼：笔帽上刻着“FS-01”。
+          “明天，”麦秆把最终发票、旧台账和 U 盘在桌上排成一排，“我们审的不是我的执照，是他的账本。”
+      - type: goto
+        scene: c8_trial_day2
+  - id: c8_trial_day2
+    title: 第八章·复审第 2 天：第 9 条
+    background: bg_c8_review_hall
+    day: 8
+    location: 回声市律协·复审听证大厅
+    music: trial_tension
+    turnabout: C-R40
+    steps:
+      - type: narration
+        text: >-
+          【第八章·复审第 2 天】复审听证大厅。今天旁听席坐得满满当当：法院发票窗口的排班表被小票带来了，
+          钟楼的小铃抱着旧闹钟坐在最后一排，连老印刷厂退休的工人们也来了，胸口别着“真纸假纸分得清”的纸徽章。
+          十一名委员席依旧只有三把椅子有人，另外八把椅子空得像八个问号。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 继续复审。昨天已经确认，复审委员会提交的“0 元存根”、电子存档与秘密协议均存在重大瑕疵，
+          十二名证人亦非独立作证。今天审理两个问题：第一，复审程序是否合法；第二，这场复审究竟为了什么。
+      - type: dialogue
+        speaker: fushen
+        emotion: normal
+        text: 审判长，个别证据瑕疵不影响复审的实体目的。今天本委员会将用完整的程序记录和财务说明，
+          证明复审的正当性。先传唤复审委员会临时书记员小录。
+      - type: narration
+        text: >-
+          小录抱着一摞场记板走上证人席，工牌上印着“复审委员会·临时书记员”，下面还有一行小字：
+          “现场导播”。她先看了眼复审官，又飞快移开视线，把场记板抱得更紧。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: sweat
+        text: 我、我叫小录，负责复审当天的录制和场记。所有证人的作证都是现场直播，
+          我敢保证，没有任何预录，也没有任何剪辑。
+      - type: testimony
+        id: c8_t7
+        title: 小录的证言 · 现场直播的十二证人
+        speaker: xiaolu
+        health: 4
+        consult: 小录说是现场直播，可剪辑日志的创建时间在哪天？预演签到、统一台本、未剪母带都能拆。
+        statements:
+          - id: c8_t7_s1
+            speaker: xiaolu
+            text: 复审当天的证人作证全部是现场直播，没有任何预录。我负责导播，每一个画面都是实时切出来的。
+            hint: “复审证言_终版_已审核.mov”是什么时候创建、什么时候导出的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 导播间有十二路信号，我切得手都酸了，怎么可能预录？
+              - type: dialogue
+                speaker: chenmo
+                text: 手酸不酸我不知道，但工程文件的创建时间写得很清楚——复审前一天 14:00。
+          - id: c8_t7_s2
+            speaker: xiaolu
+            text: 证人等候区一个人都没有，是因为十二名证人都还在路上，不是因为他们已经录完了。
+            hint: 复审前一天下午的预演签到表上，有哪十二个人？他们签了什么？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 大、大家住得远，路上堵车嘛……
+              - type: dialogue
+                speaker: chenmo
+                text: 十二个人同时堵车，还能在前一天下午集体堵进 502 室签到？
+          - id: c8_t7_s3
+            speaker: xiaolu
+            text: 剪辑台里那些 0.8 秒黑场只是软件默认转场，不代表证人说过同样的话。
+            hint: 十二名证人共用的那份“统一口播台本”，台词和表演提示是怎么写的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 剪辑软件默认转场就是 0.8 秒，这纯粹是技术参数。
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——纯属技术参数。纯属技术参数。
+        rules:
+          - statement: c8_t7_s1
+            evidence: c8_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  剪辑日志投影：文件创建于复审前一天 14:00，内含十二名证人的“预录素材”，
+                  每段之间以 0.8 秒黑场衔接，导出文件名“复审证言_终版_已审核.mov”。
+                  所有素材都在“律协 502 室临时摄影棚”两小时内录完。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 十二路实时信号，提前一天在 502 室录完，还导出了“终版已审核”。小录，你切掉的不是镜头，是时间线吧？
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 那个文件……我明明已经删进回收站了……
+              - type: dialogue
+                speaker: chenmo
+                text: 回收站里的工程文件还带着缓存。你删得挺干净，就是忘了电脑也会记仇。
+            wrongText: 小录说“现场直播”，用显示“复审前一天 14:00 创建”的剪辑日志击穿。
+            penalty: 1
+          - statement: c8_t7_s2
+            evidence: c8_rehearsal_signin
+            reply:
+              - type: narration
+                text: >-
+                  预演签到表投影：“复审证人预演签到（禁止外传）”，签到时间为复审前一天下午，
+                  名单包括包打听、小票、算盘、甄号、金主、安静、阿播、小录等。
+                  包打听和安静台词熟练度“A+”，备注“表情自然”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 小录，你自己的名字也在签到表上，台词熟练度 A。你一边导播，一边还客串证人？
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 我、我只是负责签到！我没上台！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 负责签到的人，把十二个“还在路上”的人提前一天签到了 502 室。本庭记下。
+            wrongText: 用那份写着十二人前一天下午签到的预演签到表，击穿“证人都还在路上”。
+            penalty: 1
+          - statement: c8_t7_s3
+            evidence: c8_script_prompt
+            reply:
+              - type: narration
+                text: >-
+                  台本投影：十二名证人的关键句完全相同，侧栏还标着表演提示：
+                  “说到发票时皱眉 0.8 秒”“被追问就复读‘我记不清了’”。封底印着“复审委员会内部资料·会后回收”。
+              - type: dialogue
+                speaker: chenmo
+                text: 剪辑软件的默认转场，不会顺便规定证人皱眉 0.8 秒吧？
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 那个 0.8 秒……是复审官说这样剪出来有节奏感……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 十二个证人，十二段一样的台词，十二次一样的皱眉。小录，你剪的不是证言，是十二个复制粘贴。
+            wrongText: 用那份写着“皱眉 0.8 秒”的统一台本，击穿“只是软件默认转场”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: sad
+            text: 我交代……是复审官让我把预录剪成“直播感”，说只要每段之间留 0.8 秒黑场，就没人看得出来。
+              原始母带还在摄影棚的旧硬盘里，我没敢删……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 谢谢你还留着母带。有些人删证据，有些人留证据——法庭会记得你留下的是哪一类。
+      - type: narration
+        text: >-
+          第二位上证人席的是安静。他今天没有穿静音科技的西装，只在胸前别了一枚“声学专家”的小牌。
+          他向旁听席点头致意，仿佛钟楼案从未发生，自己只是来参加一场普通的学术评审。
+      - type: dialogue
+        speaker: anjing
+        emotion: smile
+        text: 审判长，我是受复审委员会邀请的声学专家安静。今天我仅就麦秆律师在法庭上制造噪音、
+          干扰庭审秩序一事提供专业意见，与钟楼案没有任何关系。
+      - type: testimony
+        id: c8_t8
+        title: 安静的证言 · 凭良心的声学专家
+        speaker: anjing
+        health: 4
+        consult: 安静说是纯粹声学评估，母带里他问了什么？补贴签收单上他拿了多少？剪辑日志显示他在哪录的？
+        statements:
+          - id: c8_t8_s1
+            speaker: anjing
+            text: 我这次只是以声学专家身份评估麦秆律师制造的噪音，与钟楼案无关，更不知道什么托管会。
+            hint: 未剪辑的预演母带里，安静在录制前问了一句什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: normal
+                text: 钟楼案已经判完了，我早就不做那些业务。今天只谈分贝，不谈别的。
+              - type: dialogue
+                speaker: chenmo
+                text: 那母带里那句“托管会真能把法院拿回去”，也是分贝测量的一部分？
+          - id: c8_t8_s2
+            speaker: anjing
+            text: 我不认识复审官，也没参加过任何彩排，更没有拿过什么补贴。我只是凭专业良心作证。
+            hint: 证人补贴签收单上，安静签收了多少？备注写了什么？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: smile
+                text: 良心这种东西，不需要彩排。至于补贴，我静音科技的前 CEO，会在乎几百块？
+          - id: c8_t8_s3
+            speaker: anjing
+            text: 经过钟楼案后，我已经深刻反省，这次作证完全凭专业良心，绝没有照本宣科。
+            hint: 复审证言剪辑日志里，安静的“专业良心”是在哪里、什么时候录的？
+            press:
+              - type: dialogue
+                speaker: anjing
+                emotion: sad
+                text: 人非圣贤，孰能无过。我已经为钟楼案付出代价了，你们不能永远盯着过去。
+        rules:
+          - statement: c8_t8_s1
+            evidence: c8_master_footage
+            reply:
+              - type: narration
+                text: >-
+                  未剪辑母带当庭播放。安静的声音先响起：“这段按台本念完，托管会真能把法院拿回去？”
+                  复审官回答：“只要麦秆被吊销执照，第 9 条自动生效，法人是我，法院自然归托管会。”
+                  母带时间戳比听证会早一天，背景里还能听见现场笑声。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 安先生，你的“声学评估”第一句就是问托管会能不能拿走法院。你评估的分贝，还是法院的地皮？
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 这、这段不是剪掉了吗？！谁把母带留下来了？
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——法人是我。法人是我。法院自然归托管会。
+            wrongText: 安静说与托管会无关；用那盘他亲口问“托管会真能拿回法院”的未剪辑母带击穿。
+            penalty: 1
+          - statement: c8_t8_s2
+            evidence: c8_witness_fee
+            reply:
+              - type: narration
+                text: >-
+                  签收单投影：安静签收 800 元，备注“按台本完成全部问答另加 200 元”；
+                  同表还有包打听、小票、算盘、甄号、金主、阿播、小录等，审批人为复审官。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 前 CEO 当然不在乎几百块，但你在乎“按台本完成另加 200”。看来静音科技的现金流确实有点紧。
+              - type: dialogue
+                speaker: anjing
+                emotion: sweat
+                text: 那、那是车马费！我住得远！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 昨天甄号也说自己住得远。你们十二名证人住得都挺远，远到需要统一彩排才能找到律协的门。
+            wrongText: 安静说没拿补贴；用那张有他签名、备注“按台本完成另加 200”的签收单击穿。
+            penalty: 1
+          - statement: c8_t8_s3
+            evidence: c8_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  剪辑日志显示：安静那一段“凭专业良心作证”的素材，也是在复审前一天下午
+                  在“律协 502 室临时摄影棚”预录的，标注“第 6 条，皱眉 0.8 秒，语气诚恳”。
+              - type: dialogue
+                speaker: chenmo
+                text: 你的“专业良心”有场记编号，还标注了在第 0.8 秒皱眉。安先生，连良心都按镜头切？
+              - type: dialogue
+                speaker: anjing
+                emotion: shock
+                text: 我……我只是配合流程！他们说要统一节奏！
+              - type: dialogue
+                speaker: maigan
+                text: 你的良心是预录的，补贴是现结的，台本是统一的。安先生，你改的不是行，是频道。
+            wrongText: 用显示他在前一天 502 室预录“良心证言”的剪辑日志击穿“凭专业良心”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 安静，关于钟楼案你已被依法追责；关于今天的预录证言，本庭会一并移送处理。请下一位。
+          - type: narration
+            text: >-
+              旁听席安静了一瞬，随后响起低低的掌声。复审官没有鼓掌，他低头整理袖口，
+              把袖口上并不存在的褶皱抚了三遍。
+      - type: narration
+        text: >-
+          麦秆起身，没有立刻说话，而是把十一把委员椅的编号一一指给法庭看，又指向签到表上那八个一模一样的签名。
+          “审判长，被告方请求传唤本次复审委员会主席——严复审。”
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 准许。复审委员会主席严复审，请到证人席。你同时是本次复审的申请人代表，本庭提醒你：
+          如实回答，否则将承担伪证责任。
+      - type: narration
+        text: >-
+          复审官走到证人席，先向白鹭点头，再向旁听席微微欠身。他把那本厚得像砖头的《复审流程手册》
+          放在台面上，封面烫金标题已经磨得发白，像一块被翻了很多年的盾牌。
+      - type: dialogue
+        speaker: fushen
+        emotion: smile
+        text: 审判长，我愿意配合。我叫严复审，受律协聘请担任本次复审委员会主席。我做复审工作十几年，
+          只认程序，不认人情。
+      - type: testimony
+        id: c8_t9
+        title: 严复审的证言 · 只认程序的复审官
+        speaker: fushen
+        health: 5
+        consult: 他说与托管会无关，登记档案的法人是谁？任命书谁推荐的？11 名委员到了几个？存根是谁的纸？
+        statements:
+          - id: c8_t9_s1
+            speaker: fushen
+            text: 我只是律协聘请的中立复审官，与回声资产托管会没有任何关系，更不可能是它的法定代表人。
+            hint: 回声资产托管会的登记档案里，理事长兼法定代表人是谁？注册地址在哪？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 托管会是独立法人，我是复审委员会主席，两个机构，两套班子，不能混为一谈。
+              - type: dialogue
+                speaker: chenmo
+                text: 两个机构，同一间 502 办公室，同一个名字。严先生，你这套班子分得真省事。
+          - id: c8_t9_s2
+            speaker: fushen
+            text: 我的任命是律协按正常程序作出的，推荐单位是律协，与托管会没有任何关系。
+            hint: 复审委员会任命书的日期是哪天？附页推荐函盖的是谁的公章？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 律协看中我的专业资历，三顾茅庐请我出山，这有什么问题？
+              - type: dialogue
+                speaker: chenmo
+                text: 附页推荐函的章，好像不是律协的。
+          - id: c8_t9_s3
+            speaker: fushen
+            text: 那张“0 元原始存根”是旧票据库里的真实档案，和复审委员会内部用纸没有任何关系。
+            hint: 存根在紫外灯下显出什么水印？纸边和圆孔又说明它来自哪里？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 旧票据库的东西，当然带着旧票据库的痕迹。你们不能因为它新，就说它不是旧的。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 严主席，这句话很有哲理，但法庭更相信紫外灯。
+          - id: c8_t9_s4
+            speaker: fushen
+            text: 复审委员会十一名委员全部到场，签到表上的签名就是证明，本次复审程序完全合法。
+            hint: 复审委员会名单共几人？当天签到表上有几个手写签名？规则要求至少几人到场？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 十一个签名都在签到表上，白纸黑字，难道还能有假？
+              - type: dialogue
+                speaker: chenmo
+                text: 十一个签名都在，可只有三个是人亲手签的。剩下八个，连墨迹角度都一样。
+          - id: c8_t9_s5
+            speaker: fushen
+            text: 至于预算算法办公室，早已因钟楼案被撤销，我和他们没有任何联系，更没有安排什么证人预演。
+            hint: 预算算法旧办公室发给“FS-01（复审官）”的加密邮件写了什么？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 预算算法都被撤了，我上哪儿联系他们？总不能烧纸吧。
+              - type: dialogue
+                speaker: chenmo
+                text: 烧纸倒不用，发邮件就行。
+        rules:
+          - statement: c8_t9_s1
+            evidence: c8_trust_registry
+            turnabout: C-R38
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 市场监管局登记档案写得清清楚楚：回声资产托管会理事长兼法定代表人——严复审！注册地址：律协复审委员会办公楼 502 室！
+              - type: narration
+                text: >-
+                  登记档案投影：托管会成立日期为复审申请前一周，理事长、法定代表人：复审官（本名严复审），
+                  注册地址与复审委员会完全同一间办公室；经营范围包括受委托管理、处置司法机构不动产及无形资产。
+              - type: dialogue
+                speaker: chenmo
+                text: 托管会成立当天申请复审，复审官就是托管会法人。你审的不是我的当事人，你审的是你自己送上门的法院资产。
+              - type: dialogue
+                speaker: fushen
+                emotion: shock
+                text: 那、那只是法人登记挂名！实际经营我没有参与！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭确认：复审委员会主席严复审，同时是复审申请人回声资产托管会的法定代表人。利益冲突重大，记入笔录。
+            wrongText: 他说自己与托管会无关；用那份写着他名字和 502 室地址的托管会登记档案击穿。
+            penalty: 1
+          - statement: c8_t9_s2
+            evidence: c8_review_appointment
+            reply:
+              - type: narration
+                text: >-
+                  任命书投影：日期是复审申请提交前三天；正文推荐单位写“回声市律师协会”，
+                  附页推荐函落款却是“回声资产托管会”，并盖有托管会公章。
+                  签字处还有一行小字：“确保复审程序安静、高效、无误差完成。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 复审申请还没提交，你的任命书已经先下来了；推荐你的不是律协，是托管会。严主席，你连上任都走在程序前面。
+              - type: dialogue
+                speaker: fushen
+                emotion: sweat
+                text: 那、那是格式错误！推荐函是模板带错了！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 模板带错了托管会的公章，还带出了“安静、高效、无误差”？本庭不太相信这种模板。
+            wrongText: 任命书附页的推荐函盖的是托管会公章，日期还早于复审申请。用任命书击穿“律协正常任命”。
+            penalty: 1
+          - statement: c8_t9_s3
+            evidence: c8_new_stub
+            reply:
+              - type: narration
+                text: >-
+                  存根照片投影：空白处有“ECHO PAPER 2026 · REVIEW COPY”荧光水印，
+                  纸张含化纤增强丝，金额“0”与日期为后期添写，左侧两个 14 毫米圆孔与旧库 8 毫米扁孔不符。
+              - type: dialogue
+                speaker: chenmo
+                text: “REVIEW COPY”就是复审副本用纸，圆孔是 502 室的 R-14 圆孔机打的。这张存根从纸到孔，都盖着复审委员会的章。
+              - type: dialogue
+                speaker: fushen
+                emotion: sweat
+                text: 我、我不知道这张纸从哪来！是下面的人准备的！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 下面的人准备了复审专用纸、复审专用装订机和复审专用台词。严主席，你的“下面”很能干。
+            wrongText: 存根带着“REVIEW COPY”水印和 14 毫米圆孔，来自复审委员会，不是旧票据库。
+            penalty: 1
+          - statement: c8_t9_s4
+            evidence: c8_review_committee_list
+            reply:
+              - type: narration
+                text: >-
+                  名单与签到表投影：委员会共 11 人，当天签到表只有 3 个手写签名；
+                  其余 8 个“签名”墨迹、角度完全一致，系复印。复审规则第 4 条要求：
+                  须有不少于三分之二委员到场方可有效，11 人至少应到 8 人。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 三分之二就是至少 8 人，今天只到了 3 人。严主席，你这不是复审委员会，是三人茶话会。
+              - type: dialogue
+                speaker: fushen
+                emotion: shock
+                text: 其、其余委员书面授权了！签名是秘书统一盖的！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                fx: gavel
+                text: 规则要求委员到场，不是要求名字到场。本庭确认：本次复审未达法定人数，程序自始存在重大瑕疵。
+            wrongText: 11 名委员只到了 3 人，签到表上 8 个签名是复印的。用复审委员会名单与签到表击穿。
+            penalty: 1
+          - statement: c8_t9_s5
+            evidence: c8_budget_relic
+            reply:
+              - type: narration
+                text: >-
+                  加密邮件打印件投影：“第 0 条虽被撤销，但托管会可绕过评分规则直接取得法院资产。
+                  复审官已就位，十二名证人已安排预演，务必让麦秆在复审中‘自愿’失去执照。”
+                  发件人：预算算法旧办公室；收件人：FS-01（复审官）；时间：复审申请前三天。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 撤销的是预算算法的规则，不是他们的人。严主席，你不但和他们有联系，还是他们指定的“就位”人选。
+              - type: dialogue
+                speaker: fushen
+                emotion: shock
+                text: 那封邮件……怎么会在你们手里？！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 邮件真假可交技术鉴定；但 FS-01 这个账号，昨天已经在本庭出现过一次了。记入笔录。
+            wrongText: 用那封发给 FS-01、写着“复审官已就位，十二名证人已安排预演”的预算算法余党邮件击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 审判长，程序违法、利益冲突、伪造证据、预录证人，这些已经够了。但我还想问严主席最后一个问题——
+              你为什么非要拿到回声法院？
+          - type: dialogue
+            speaker: fushen
+            emotion: angry
+            text: 我说过了，复审只是为了维护律师执业标准！就算我与托管会有登记关系，也不代表我有任何资产目的！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭允许被告方继续追问。严复审，请就复审的真实目的作出说明。
+      - type: narration
+        text: >-
+          麦秆从证物袋里取出一叠文件，在最上面放好《法院资产临时托管办法》第 9 条，
+          又把那份预填了日期的转账指令压在手边。她没有立刻开口，只把文件推到证人席前。
+          复审官的指尖碰到纸边，停住了。
+      - type: testimony
+        id: c8_t10
+        title: 严复审的证言 · 只是为了行业标准
+        speaker: fushen
+        health: 5
+        consult: 他说没有资产目的、没有接管预案、邮件是伪造的、申请是律协提的、协议是真的——五份文件逐条拆。
+        statements:
+          - id: c8_t10_s1
+            speaker: fushen
+            text: 就算我与托管会有登记关系，这次复审也只是为了维护律师执业标准，没有任何资产目的，更不会把法院转给谁。
+            hint: 《法院资产临时托管办法》第 9 条写了什么？一旦麦秆被认定不合格，法院资产会转到哪里？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: smug
+                text: 律师执业不合格，法院交给谁管理不是管理？我们托管会只是替全市看好这份资产。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: “替全市看好”，然后呢？收 30% 管理费，再 1 元卖给主题公园？
+          - id: c8_t10_s2
+            speaker: fushen
+            text: 托管会只是临时监管，根本没有什么接管预案，也没有和任何主题公园公司谈过交易。
+            hint: 托管会的《接管预案》写明复审生效次日，法院和钟楼会转给谁？对价多少？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 预案？那只是内部讨论稿，没有法律效力。
+              - type: dialogue
+                speaker: chenmo
+                text: 内部讨论稿连转账日期和收款账号都预填好了？
+          - id: c8_t10_s3
+            speaker: fushen
+            text: 那些预算算法余党的邮件是伪造的。预算算法办公室早就撤销了，不可能再指挥复审。
+            hint: 加密邮件发件人是谁？收件人是谁？时间为何在复审申请前三天？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 伪造一封邮件多容易？随便找个技术员就能做出来。
+              - type: dialogue
+                speaker: chenmo
+                text: 邮件服务器日志、发件账号、收件账号 FS-01，还有你桌上那支刻着 FS-01 的钢笔，一起对一下？
+          - id: c8_t10_s4
+            speaker: fushen
+            text: 复审申请是律协主动提出的，不是我为了拿到法院才发起的。我只是接受委托，按程序办事。
+            hint: 复审申请书的申请人是谁？托管会法定代表人是谁？申请和任命日期谁先谁后？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: normal
+                text: 律协收到举报，责成托管会申请复审，程序上完全说得通。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 举报信呢？律协的责成文件呢？还是说，又是“模板带错了”？
+          - id: c8_t10_s5
+            speaker: fushen
+            text: 那份秘密协议写着麦秆将获得法院三成股份，这说明她才是想把法院资产私有化的人！
+            hint: 协议的签名是手写还是印刷？纸边有什么水印？落款用字和年代对得上吗？
+            press:
+              - type: dialogue
+                speaker: fushen
+                emotion: smug
+                text: 我们不过是替行业清理门户，真正拿三成股份的人是她！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 严主席，你拿一份自己造假的东西来证明我造假，胆子比账本还厚。
+        rules:
+          - statement: c8_t10_s1
+            evidence: c8_transfer_clause
+            turnabout: C-R40
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 复审不是为了行业标准！《法院资产临时托管办法》第 9 条写着：只要法院管理人被认定执业不合格，法院全部资产自动转入托管会！条文下还有你的亲笔批注：“第 9 条即复审之目的。”
+              - type: narration
+                text: >-
+                  大屏投出托管办法第 9 条与批注：该办法制定日期与托管会成立同一天，
+                  即复审申请前一周；第 9 条将“管理人执业不合格”与“法院全部资产自动转移”直接绑定。
+              - type: dialogue
+                speaker: chenmo
+                text: 你们先成立托管会，再写一条“吊销律师执照就接管法院”的办法，然后来吊销我的当事人。整个闭环，连一天都没浪费。
+              - type: dialogue
+                speaker: fushen
+                emotion: shock
+                text: 那、那只是风险处置条款！不是针对她！
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                fx: gavel
+                text: 条款制定当天成立托管会，同一天提交复审申请。严复审，这不是风险处置，是定向接收。
+            wrongText: 他说没有资产目的；用第 9 条“执业不合格即自动转移法院资产”和“第 9 条即复审之目的”的批注击穿。
+            penalty: 1
+          - statement: c8_t10_s2
+            evidence: c8_trust_account
+            reply:
+              - type: narration
+                text: >-
+                  接管预案投影：复审裁决生效次日，回声法院主楼、钟楼地块及发票窗口经营权
+                  整体转给“回音市主题公园项目公司”，交易对价 1 元，托管会收取 30% 管理费；
+                  转账指令已预填日期，附带预算算法旧办公室电子章。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 1 元，把法院和钟楼一起卖给主题公园。严主席，你们管这叫“临时监管”？
+              - type: dialogue
+                speaker: fushen
+                emotion: sweat
+                text: 1 元只是……只是象征性对价！主题公园会承担后续维护费用！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 30% 管理费进托管会，维护费进主题公园，法院和钟楼进项目公司。严复审，你这笔账每一栏都算得很清楚。
+            wrongText: 用那份写明“法院与钟楼 1 元转给主题公园项目公司、托管会收 30% 管理费”的接管预案击穿。
+            penalty: 1
+          - statement: c8_t10_s3
+            evidence: c8_budget_relic
+            reply:
+              - type: narration
+                text: >-
+                  邮件鉴定与服务器日志：邮件发自预算算法旧办公室保留服务器，收件账号 FS-01，
+                  收件地址为律协复审委员会 502 室；时间在复审申请前三天。
+                  正文写明“复审官已就位，十二名证人已安排预演，务必让麦秆在复审中‘自愿’失去执照”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 预算算法的人不能烧纸，但能发邮件。他们撤了办公室，没撤服务器。
+              - type: dialogue
+                speaker: fushen
+                emotion: shock
+                text: 我、我只是按他们的建议推进流程！决定权不在我！
+              - type: dialogue
+                speaker: chenmo
+                text: 决定权不在你，可推荐函是你收的，钱是你批的，章是你盖的，第 9 条批注也是你写的。
+            wrongText: 用那封从预算算法旧服务器发出、收件人 FS-01、时间在复审申请前三天的加密邮件击穿。
+            penalty: 1
+          - statement: c8_t10_s4
+            evidence: c8_review_petition
+            reply:
+              - type: narration
+                text: >-
+                  复审申请书投影：申请人“回声资产托管会”，法定代表人（被涂黑处经登记档案比对为严复审）；
+                  申请理由列举报销麦秆执照，并直接引用《法院资产临时托管办法》第 9 条。
+                  申请书提交前三天，托管会已推荐严复审出任复审委员会主席。
+              - type: dialogue
+                speaker: chenmo
+                text: 申请人是托管会，法人是你；主席推荐人也是托管会，主席还是你。律协在这份文件里唯一出现的地方，是被盖错了章。
+              - type: dialogue
+                speaker: fushen
+                emotion: sweat
+                text: 我、我作为法人只是签字！申请是集体决定！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 集体决定先成立托管会、先写第 9 条、先推荐你、再申请复审我。这个“集体”，开会时只有你一个人吧？
+            wrongText: 申请人是托管会，法定代表人就是严复审，任命还早于申请。用复审申请书击穿“律协主动提出”。
+            penalty: 1
+          - statement: c8_t10_s5
+            evidence: c8_fake_agreement
+            reply:
+              - type: narration
+                text: >-
+                  协议复核：“麦秆”签名是印刷体，无手写笔压；纸边印着“REVIEW COPY”；
+                  落款用字是近年推广的新写法，却宣称是二十年前文件；纸张水印与复审委员会内部用纸一致。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一份连签名都懒得手写的协议，只证明了一件事：有人很想让我看起来像在卖法院。
+              - type: dialogue
+                speaker: fushen
+                emotion: shock
+                text: 那、那是下面人做的！我只负责签字！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 复审官严复审，你负责的签字已经够多了。休庭前，本庭将交由听证团表决。
+            wrongText: 用协议上的印刷体签名、“REVIEW COPY”水印和年代错误，击穿“麦秆要三成股份”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：复审官严复审隐瞒托管会法定代表人身份，利用未达法定人数的复审委员会，
+              伪造证据、预录证人，企图在吊销麦秆执照后触发第 9 条，将法院与钟楼资产转给主题公园项目公司。
+          - type: dialogue
+            speaker: fushen
+            emotion: angry
+            fx: gavel
+            text: 你们没有证据证明主题公园项目已经签约！只要还没签约，这就是合规的资产重组！
+          - type: dialogue
+            speaker: chenmo
+            text: 转账指令都预填好日期了，这还不叫签约？那叫已经把笔塞进打印机，就等出纸。
+      - type: breakdown
+        speaker: fushen
+        text: 只差一个章！只要麦秆被吊销执照，第 9 条自动生效，法院、钟楼、发票窗口全都归托管会……
+          我做了二十年流程，从来没出过这种纰漏！为什么你们非要查一张复印的签名？！
+      - type: narration
+        text: >-
+          复审官在证人席上崩溃大喊，《复审流程手册》从他手里滑落，书页散了一地。
+          旁听席上，墨守慢慢站起来，把一本旧票据台账和一张紫外灯照片举过头顶；
+          小票举起发票夹；钟楼的小铃按响了怀里的旧闹钟，清脆的铃声在法庭里回荡。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 审判长，被告方请求进行最终辩论。听证团中还有人相信“复审只是行业标准”，
+          那就让证据一条一条把这句话拆开。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 准许。听证团由十一名委员中的三名到场委员与七名市民代表组成，共十票。请被告方开始最终辩论。
+      - type: mechanism
+        id: m_c8_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团仍有十票相信“复审合法”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：存根真伪、扫描件原始性、证人独立性、复审官中立与法定人数、复审真实目的。
+        rounds:
+          - prompt: 第一组矛盾：“0 元原始存根”能证明麦秆伪造发票吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 存根是今年回声证券纸，油墨形成不足七天，UV 显“2026 REVIEW COPY”，14mm 圆孔与旧库 8mm 扁孔不符 }
+              - { id: d2, name: 存根发黄、纸张旧，是二十年前旧票据库原件 }
+              - { id: d3, name: 旧票据库 S-08 装订机打的就是 14mm 圆孔 }
+            success:
+              - type: narration
+                text: 翻转 2 票：存根是复审委员会用今年新纸新墨伪造的，不能证明任何事。
+          - prompt: 第二组矛盾：法院电子存档扫描件是原始记录吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 原始哈希 9F-20A7 与现存 C8-REVIEW 不符，金额和日期被 FS-01 在 502 室覆盖，底层仍是 1 元、开庭当日 }
+              - { id: d5, name: 扫描件签名自然，哈希前后完全一致 }
+              - { id: d6, name: 电子档案归档后不可能恢复底层 }
+            success:
+              - type: narration
+                text: 翻转 2 票：扫描件被复审官二次改图，原始记录、台账和发票原件都是 1 元。
+          - prompt: 第三组矛盾：十二名证人独立自愿作证吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 证词前一天 14:00 在 502 室集中预录，共用写着“皱眉 0.8 秒”的台本，每人签收 800 元补贴 }
+              - { id: d8, name: 十二名证人背景不同，所以证言彼此独立 }
+              - { id: d9, name: 0.8 秒黑场只是软件默认转场 }
+            success:
+              - type: narration
+                text: 翻转 2 票：证言是统一台本下的预录朗读，不具独立性。
+          - prompt: 第四组矛盾：复审官中立、复审程序合法吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 严复审是托管会法定代表人，任命由托管会提前三天推荐，11 名委员仅 3 人到场且 8 个签名系复印 }
+              - { id: d11, name: 复审官只是律协聘请的资深专家，与托管会无关 }
+              - { id: d12, name: 十一名委员的签名都在签到表上，所以全部到场 }
+            success:
+              - type: narration
+                text: 翻转 2 票：复审官身兼申请方法人，复审委员会未达法定人数，程序违法。
+          - prompt: 第五组矛盾：这场复审只是为了维护律师执业标准吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 托管办法第 9 条规定律师失格即自动转移法院资产，接管预案已预填 1 元转给主题公园，托管会收 30% 管理费 }
+              - { id: d14, name: 复审只是例行行业检查，托管会没有接管预案 }
+              - { id: d15, name: 秘密协议证明麦秆将获得三成股份 }
+            success:
+              - type: narration
+                text: 翻转 2 票：复审是触发第 9 条、把法院与钟楼 1 元转给主题公园的过场。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。市民代表席上，一位白发老人站起来，把手里那本《复审流程手册》合上：
+              “流程是为了保护人，不是用来把人绕进去的。我们不需要一个连律师都能被‘合规’吊销的法院。”
+      - type: verdict
+        result: not_guilty
+        title: 复审驳回，麦秆恢复执业，第 9 条撤销
+        text: >-
+          本庭宣判：一、驳回回声资产托管会对麦秆律师的全部复审申请，麦秆执业资格不受影响；
+          二、本次复审委员会未达法定人数，复审官严复审存在重大利益冲突，复审程序自始无效；
+          三、对严复审伪造证据、指使他人作伪证、预录证人证言等行为，移交司法机关追究责任；
+          四、回声资产托管会即刻停止一切接管活动，《回声法院资产临时托管办法》第 9 条
+          因违反公共利益与程序正当原则，当庭撤销；五、法院主楼、钟楼及发票窗口经营权维持原状，
+          任何以 1 元转给主题公园项目公司的处置均属无效。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        fx: gavel
+        text: 律师的执照不是一张可以按流程没收的纸。闭庭。
+      - type: dialogue
+        speaker: suanpan
+        emotion: sweat
+        text: 我、我自愿退还 2 万元咨询费，并协助清查托管会的账……这次我真把账本看明白了：
+          他们的资产栏里，最值钱的不是法院，是没人敢较真的“程序”两个字。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: sweat
+        text: 我的 10% 干股……我就知道，跟预算算法沾边的项目，最后都要按小数点清算。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: smile
+        text: 麦律师！发票窗口不用贴封条了！我、我还能继续回去上班吗？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 当然。而且这次台账要好好收着——你藏台账那一下，可比某些人念台本强多了。
+      - type: goto
+        scene: c8_epilogue
+  - id: c8_epilogue
+    title: 第八章·尾声：不退不换的律师执照
+    background: bg_c8_review_hall
+    day: 8
+    location: 回声市律协·复审听证大厅
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】复审结束后的第一个早晨，回声法院门口重新排起了队。小票把“发票窗口”的封条撕下来，
+          仔细折好收进抽屉，又在窗口上方贴了一张新告示：“本窗口正常营业；票据不退不换，假票一律不收。”
+          律协复审委员会 502 室的门牌被摘下，换成“复审委员会整顿工作组”。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: smile
+        text: 麦律师，今天第一位来办业务的市民说，他不要发票，只想来看看“那个把托管会告赢的窗口”长什么样。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 那你告诉他，窗口还是那个窗口，就是台账现在有两本：一本纸的，一本电子的。谁想改，先问过小票。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: normal
+        text: 还有，墨守师傅把鉴定室的牌子重新刷了漆，说以后只接“真纸真墨”的活。他让我把这个交给您——
+          一张新的票据鉴定意见书，上面写着：“麦秆律师的最终发票，真。”
+      - type: narration
+        text: >-
+          麦秆接过鉴定书，纸面还带着淡淡墨香。不远处，小铃抱着旧闹钟跑过来，闹钟已经修好，指针一格一格往前走。
+      - type: dialogue
+        speaker: xiaoling
+        emotion: smile
+        text: 麦律师！钟楼今天开放，大家都说要去听整点的钟声。白审判长也会来，她说要检查钟楼的螺丝有没有用国标件。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 白审判长现在连钟楼的螺丝都要管了？
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 法院资产既然还在原位，司法监督当然要覆盖到每一颗螺丝。顺便，我也想听听正常的钟声。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 我查过了，托管会的资金链在复审中止当天就断了。金主那 10% 干股成了废纸，算盘主动退账，
+          严复审名下的 502 办公室已经被律协收回。
+      - type: dialogue
+        speaker: chenmo
+        emotion: smile
+        text: 对了，他桌角那本《复审流程手册》也被收走了。翻开第一页，上面写着：“流程的意义，是让每个人都被听见。”
+          不知道是谁先写的，后面被人用红笔加了一句：“除麦秆外。”
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 那我还挺荣幸，能让复审官专门为我改一版手册。
+      - type: dialogue
+        speaker: yansi
+        emotion: sad
+        text: 麦律师，我、我是来交检讨的。当年我签了托管会前身的几份评估文件，只顾着看数字，没看住在法院里的人。
+          现在我在社区做法律服务，第一件事就是学会先问当事人叫什么名字。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 严法官，能问出这句话，比签一百份文件都难。慢慢来，法院的门还开着。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——法院的门还开着。法院的门还开着。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭记录：复审驳回，第 9 条撤销；另建议律协今后所有复审委员会名单与签到表，
+          在开庭前一日向全市公开。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 白审判长，你现在越管越像律协的人了。
+      - type: dialogue
+        speaker: bailu
+        emotion: smile
+        text: 我只是不想再看见八把空椅子，替十一个人投票。
+      - type: narration
+        text: >-
+          午后的阳光穿过听证大厅的玻璃顶，落在十一把委员椅上。工作人员正在撤下旧的“复审委员会”牌匾，
+          小票和几位市民代表被请进来，帮忙把新的“公开听证”牌子挂到墙上。
+          麦秆站在门口，把最终发票、律师执照和新的鉴定意见书放进同一个文件袋。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: normal
+        text: 麦律师，您的执照这次不会再被收走了吧？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 执照不是谁赐的，也不是谁一张流程表就能收走的。它跟那张发票一样——
+          写着 1 元，不退不换，想拿走，得先问问法庭。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——不退不换。不退不换。
+      - type: narration
+        text: >-
+          大厅外，钟楼传来整点的钟声，清脆、平稳，一声接一声。麦秆抬头数了数，这一次，
+          钟声后面没有零点八秒的争论，只有广场上人们的说话声、脚步声和笑声。
+          她低头看着手里的文件袋，忽然觉得，律师执照上那张证件照笑得比平时更像自己。
+      - type: end
+        title: 第八章完成 · 不退不换的律师执照
+        ending: true_end
+        text: >-
+          回声资产托管会被依法调查并撤销，严复审因伪造证据、指使作伪证、利益冲突等被追究责任；
+          《回声法院资产临时托管办法》第 9 条被撤销，法院、钟楼与发票窗口恢复由原管理人经营。
+          十二名预录证人的不实证言被逐一复核，小票等受胁迫者免于处罚，并重新回到工作岗位。
+          麦秆律师恢复执业，回声法院在门口新增一块牌子：“本法院不按流程吞人，只按证据说话。”
+          小票把两本台账并排锁进柜子——一本纸的，一本电子的；钥匙由她保管，任何人调阅都要登记。
+          钟楼开放日的整点钟声照常响起，广场上有人举起旧闹钟，有人举起手机，
+          而麦秆在人群里听见有人小声说：“看，那个不退不换的律师来了。”

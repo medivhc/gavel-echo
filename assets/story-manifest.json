@@ -15,11 +15,11 @@
       "label": "A 线 · 本格推理",
       "source": "stories/line-a/story.yaml",
       "counts": {
-        "evidence": 25,
-        "characters": 12,
+        "evidence": 28,
+        "characters": 15,
         "backgrounds": 5,
-        "investigations": 3,
-        "portraitFiles": 96
+        "investigations": 4,
+        "portraitFiles": 120
       },
       "evidence": [
         {
@@ -321,6 +321,42 @@
             "palette": "#b0a08c"
           },
           "file": "evidence/line-a/p25_audit_ledger.svg"
+        },
+        {
+          "id": "p25_archive_seal",
+          "name": "档案室封条与借阅登记",
+          "desc": "火灾档案最后一次借出签名是白川彻，封条却写着“从未启封”。",
+          "kind": "register",
+          "palette": "#b9a98c",
+          "art": {
+            "kind": "register",
+            "palette": "#b9a98c"
+          },
+          "file": "evidence/line-a/p25_archive_seal.svg"
+        },
+        {
+          "id": "p26_voiceprint_report",
+          "name": "声纹鉴定报告",
+          "desc": "蜡筒里的男声与白川彻的庭审录音高度吻合。",
+          "kind": "document",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "document",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-a/p26_voiceprint_report.svg"
+        },
+        {
+          "id": "p27_fire_drill_order",
+          "name": "消防演习调度令",
+          "desc": "20:40—20:55 旧翼演习，警报由罗大山亲手拉响。",
+          "kind": "document",
+          "palette": "#a8b6a0",
+          "art": {
+            "kind": "document",
+            "palette": "#a8b6a0"
+          },
+          "file": "evidence/line-a/p27_fire_drill_order.svg"
         }
       ],
       "characters": [
@@ -1103,6 +1139,204 @@
               "file": "portraits/line-a/fang_qiming/fang_qiming-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "archivist",
+          "name": "档案员林墨",
+          "role": "证人 · 林档案员 / 林墨",
+          "line": "A",
+          "aliases": [
+            "林档案员",
+            "林墨"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#334455",
+            "accent": "#9fb3c8",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#393028",
+            "outfit": "#334455",
+            "accent": "#9fb3c8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/archivist/archivist-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/archivist/archivist-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/archivist/archivist-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/archivist/archivist-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/archivist/archivist-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/archivist/archivist-sad.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/archivist/archivist-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/archivist/archivist-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "watchmaker",
+          "name": "钟表店韩师傅",
+          "role": "证人 · 韩师傅 / 钟表匠",
+          "line": "A",
+          "aliases": [
+            "韩师傅",
+            "钟表匠"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bald",
+            "accessory": "beard",
+            "outfit": "#4a3b2f",
+            "accent": "#c9a27a",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#cdc7bd",
+            "outfit": "#4a3b2f",
+            "accent": "#c9a27a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/watchmaker/watchmaker-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/watchmaker/watchmaker-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/watchmaker/watchmaker-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/watchmaker/watchmaker-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/watchmaker/watchmaker-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/watchmaker/watchmaker-sad.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/watchmaker/watchmaker-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/watchmaker/watchmaker-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "fireman",
+          "name": "消防员罗大山",
+          "role": "证人 · 罗队长 / 老罗",
+          "line": "A",
+          "aliases": [
+            "罗队长",
+            "老罗"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "spiky",
+            "accessory": "cap",
+            "outfit": "#5a2b22",
+            "accent": "#f0c9a8",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#303542",
+            "outfit": "#5a2b22",
+            "accent": "#f0c9a8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/fireman/fireman-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/fireman/fireman-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/fireman/fireman-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/fireman/fireman-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/fireman/fireman-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/fireman/fireman-sad.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/fireman/fireman-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/fireman/fireman-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -1161,6 +1395,11 @@
               "chapter": 3,
               "scene": "investigation3",
               "title": "调查 · 旧案与真凶"
+            },
+            {
+              "chapter": 4,
+              "scene": "investigation4",
+              "title": "调查 · 封存档案与回声管"
             }
           ]
         },
@@ -1197,6 +1436,14 @@
           "scene": "investigation3",
           "title": "调查 · 旧案与真凶",
           "location": "旧法院档案室 · 钟室",
+          "background": "archive",
+          "file": "backgrounds/line-a/archive.svg"
+        },
+        {
+          "chapter": 4,
+          "scene": "investigation4",
+          "title": "调查 · 封存档案与回声管",
+          "location": "旧法院档案室 / 钟楼检修口",
           "background": "archive",
           "file": "backgrounds/line-a/archive.svg"
         }
@@ -2452,11 +2699,11 @@
       "label": "C 线 · 荒诞喜剧",
       "source": "stories/line-c/story.yaml",
       "counts": {
-        "evidence": 43,
-        "characters": 17,
-        "backgrounds": 13,
-        "investigations": 4,
-        "portraitFiles": 136
+        "evidence": 61,
+        "characters": 19,
+        "backgrounds": 16,
+        "investigations": 6,
+        "portraitFiles": 152
       },
       "evidence": [
         {
@@ -3017,6 +3264,240 @@
             "seed": 341
           },
           "file": "evidence/line-c/c4_final_receipt.svg"
+        },
+        {
+          "id": "c5_refund_claim",
+          "name": "退票索赔书",
+          "desc": "回声娱乐索赔 13 万张门票退款，标的：回声法院整栋楼。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "magenta",
+            "seed": 342
+          },
+          "file": "evidence/line-c/c5_refund_claim.svg"
+        },
+        {
+          "id": "c5_claim_list",
+          "name": "13 万退票名单",
+          "desc": "131,400 个“观众”姓名，全都叫“回声观众”。",
+          "kind": "document",
+          "palette": "#9aa6b2",
+          "art": {
+            "kind": "document",
+            "palette": "gray",
+            "seed": 343
+          },
+          "file": "evidence/line-c/c5_claim_list.svg"
+        },
+        {
+          "id": "c5_box_office_log",
+          "name": "售票系统日志",
+          "desc": "过去四年实际出票 0 张，退票 131,400 张。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 344
+          },
+          "file": "evidence/line-c/c5_box_office_log.svg"
+        },
+        {
+          "id": "c5_ticket_serial",
+          "name": "退票存根联号",
+          "desc": "131,400 张票号连号，从 100001 到 231400。",
+          "kind": "ticket",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "ticket",
+            "palette": "amber",
+            "seed": 345
+          },
+          "file": "evidence/line-c/c5_ticket_serial.svg"
+        },
+        {
+          "id": "c5_refund_machine",
+          "name": "“退票窗口”机型铭牌",
+          "desc": "型号：打赏兑换机 R-0.8。",
+          "kind": "register",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "register",
+            "palette": "pink",
+            "seed": 346
+          },
+          "file": "evidence/line-c/c5_refund_machine.svg"
+        },
+        {
+          "id": "c5_laugh_ids",
+          "name": "罐头笑声观众 ID 表",
+          "desc": "退票名单里的“观众 ID”全是罐头笑声的音轨编号。",
+          "kind": "tape",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "tape",
+            "palette": "violet",
+            "seed": 347
+          },
+          "file": "evidence/line-c/c5_laugh_ids.svg"
+        },
+        {
+          "id": "c5_vault_photo",
+          "name": "退票存根库现场照片",
+          "desc": "保险库被 13 万张票纸埋住，门从外面反锁。",
+          "kind": "photo",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "photo",
+            "palette": "steel",
+            "seed": 348
+          },
+          "file": "evidence/line-c/c5_vault_photo.svg"
+        },
+        {
+          "id": "c5_autopsy",
+          "name": "老票尸检报告",
+          "desc": "死因：被退票存根埋压导致窒息；死亡时间 00:08。",
+          "kind": "document",
+          "palette": "#9aa6b2",
+          "art": {
+            "kind": "document",
+            "palette": "gray",
+            "seed": 349
+          },
+          "file": "evidence/line-c/c5_autopsy.svg"
+        },
+        {
+          "id": "c5_machine_log",
+          "name": "退票机运行日志",
+          "desc": "00:00:00 自动批量打印 131,400 张，00:08:00 卡纸停机。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 350
+          },
+          "file": "evidence/line-c/c5_machine_log.svg"
+        },
+        {
+          "id": "c5_voice_log",
+          "name": "变声器值班表",
+          "desc": "总编的声音每天由三个人轮班扮演。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "magenta",
+            "seed": 351
+          },
+          "file": "evidence/line-c/c5_voice_log.svg"
+        },
+        {
+          "id": "c5_editor_contract",
+          "name": "总编聘用合同",
+          "desc": "岗位：总编（声音出演）；聘用方：收视率之神项目组。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "magenta",
+            "seed": 352
+          },
+          "file": "evidence/line-c/c5_editor_contract.svg"
+        },
+        {
+          "id": "c5_machine_stamp",
+          "name": "“已退票”自动印章",
+          "desc": "印章编号 M-08，连接退票机，盖在每一张退票上。",
+          "kind": "register",
+          "palette": "#b23a48",
+          "art": {
+            "kind": "register",
+            "palette": "crimson",
+            "seed": 353
+          },
+          "file": "evidence/line-c/c5_machine_stamp.svg"
+        },
+        {
+          "id": "c5_bet_contract",
+          "name": "收视率对赌协议",
+          "desc": "退票率≥60%，回声娱乐可 1 元回购法院。",
+          "kind": "document",
+          "palette": "#8a3b48",
+          "art": {
+            "kind": "document",
+            "palette": "burgundy",
+            "seed": 354
+          },
+          "file": "evidence/line-c/c5_bet_contract.svg"
+        },
+        {
+          "id": "c5_theme_park_deed",
+          "name": "主题公园预售地契",
+          "desc": "地块：回声法院原址；预售日期：开庭前三天。",
+          "kind": "document",
+          "palette": "#4f9a6a",
+          "art": {
+            "kind": "document",
+            "palette": "green",
+            "seed": 355
+          },
+          "file": "evidence/line-c/c5_theme_park_deed.svg"
+        },
+        {
+          "id": "c5_old_contract",
+          "name": "二十年前的退票条款",
+          "desc": "严丝当年为保住法院签下的第 13 条：观众退票由法院自担。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 356
+          },
+          "file": "evidence/line-c/c5_old_contract.svg"
+        },
+        {
+          "id": "c5_refund_receipt",
+          "name": "0 元退票回执",
+          "desc": "实际退票成功：0 张；退票率：0/0。",
+          "kind": "receipt",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "receipt",
+            "palette": "amber",
+            "seed": 357
+          },
+          "file": "evidence/line-c/c5_refund_receipt.svg"
+        },
+        {
+          "id": "c5_memory_ticket",
+          "name": "老票的守夜钥匙",
+          "desc": "一把刻着“退票窗口 01”的旧钥匙，被老票攥在掌心。",
+          "kind": "wrench",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "wrench",
+            "palette": "amber",
+            "seed": 358
+          },
+          "file": "evidence/line-c/c5_memory_ticket.svg"
+        },
+        {
+          "id": "c5_live_stream_log",
+          "name": "总编直播打卡记录",
+          "desc": "00:00 总编正在直播，但总编室账号在同一秒发出退票指令。",
+          "kind": "tape",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "tape",
+            "palette": "violet",
+            "seed": 359
+          },
+          "file": "evidence/line-c/c5_live_stream_log.svg"
         }
       ],
       "characters": [
@@ -4157,6 +4638,140 @@
               "file": "portraits/line-c/editor/editor-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "laopiao",
+          "name": "老票",
+          "role": "证人 · 退票窗口守夜人 / 老票",
+          "line": "C",
+          "aliases": [
+            "退票窗口守夜人",
+            "老票"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "amber",
+            "seed": 1724,
+            "hair": "short",
+            "outfit": "#4b4b55",
+            "accent": "#d8b45a",
+            "accessory": "cap"
+          },
+          "palette": {
+            "skin": "#f2cbaa",
+            "hair": "#4e463e",
+            "outfit": "#4b4b55",
+            "accent": "#d8b45a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/laopiao/laopiao-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/laopiao/laopiao-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/laopiao/laopiao-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/laopiao/laopiao-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/laopiao/laopiao-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/laopiao/laopiao-sad.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/laopiao/laopiao-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/laopiao/laopiao-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "xiaopiao",
+          "name": "小票",
+          "role": "证人 · 票务员小票 / 代班总编助理",
+          "line": "C",
+          "aliases": [
+            "票务员小票",
+            "代班总编助理"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "pink",
+            "seed": 1825,
+            "hair": "bob",
+            "outfit": "#6a3b5c",
+            "accent": "#f0d0df",
+            "accessory": "glasses"
+          },
+          "palette": {
+            "skin": "#e4b78f",
+            "hair": "#2b2726",
+            "outfit": "#6a3b5c",
+            "accent": "#f0d0df"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-sad.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -4326,6 +4941,51 @@
           },
           "file": "backgrounds/line-c/bg_c4_server.svg",
           "investigationScenes": []
+        },
+        {
+          "id": "bg_c5_refund_hall",
+          "name": "回声法院·退票大厅",
+          "art": {
+            "kind": "evidence_room",
+            "palette": "amber",
+            "seed": 214
+          },
+          "file": "backgrounds/line-c/bg_c5_refund_hall.svg",
+          "investigationScenes": [
+            {
+              "chapter": 5,
+              "scene": "c5_investigation",
+              "title": "第五章·调查段（一）：退票大厅的 13 万张票"
+            }
+          ]
+        },
+        {
+          "id": "bg_c5_editor_office",
+          "name": "回声娱乐·总编室",
+          "art": {
+            "kind": "server_room",
+            "palette": "magenta",
+            "seed": 215
+          },
+          "file": "backgrounds/line-c/bg_c5_editor_office.svg",
+          "investigationScenes": [
+            {
+              "chapter": 6,
+              "scene": "c5_investigation_office",
+              "title": "第五章·调查段（二）：总编室的三把声音"
+            }
+          ]
+        },
+        {
+          "id": "bg_c5_vault",
+          "name": "回声法院·退票存根库",
+          "art": {
+            "kind": "evidence_room",
+            "palette": "steel",
+            "seed": 216
+          },
+          "file": "backgrounds/line-c/bg_c5_vault.svg",
+          "investigationScenes": []
         }
       ],
       "investigations": [
@@ -4360,6 +5020,22 @@
           "location": "第四章·调查段：审判荒诞",
           "background": "bg_c4_ai_court",
           "file": "backgrounds/line-c/bg_c4_ai_court.svg"
+        },
+        {
+          "chapter": 5,
+          "scene": "c5_investigation",
+          "title": "第五章·调查段（一）：退票大厅的 13 万张票",
+          "location": "回声法院·退票大厅",
+          "background": "bg_c5_refund_hall",
+          "file": "backgrounds/line-c/bg_c5_refund_hall.svg"
+        },
+        {
+          "chapter": 6,
+          "scene": "c5_investigation_office",
+          "title": "第五章·调查段（二）：总编室的三把声音",
+          "location": "回声娱乐·总编室",
+          "background": "bg_c5_editor_office",
+          "file": "backgrounds/line-c/bg_c5_editor_office.svg"
         }
       ]
     }

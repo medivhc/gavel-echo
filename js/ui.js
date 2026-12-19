@@ -38,6 +38,7 @@
       this.unseen = {};
       this.gestureHinted = false;
       this.lastSlot = null;
+      this.lastHealth = null;
 
       this.el = {
         stage: $("#stage"),
@@ -411,6 +412,10 @@
 
     setHealth(n, max) {
       max = max || 5;
+      const prevHealth = this.lastHealth;
+      this.lastHealth = n;
+      if (prevHealth != null && n > prevHealth) this.sound.play("heal");
+      else if (prevHealth != null && n < prevHealth && n <= 1) this.sound.play("heartbeat");
       const P = global.Gavel.Presentation;
       if (P && P.health) {
         P.health.set(this.el.health, n, max, { stage: this.el.stage });
@@ -692,7 +697,7 @@
             b.textContent = ch ? ch.name : id;
             b.addEventListener("click", () => {
               if (!this.pendingCross) return;
-              this.sound.play("click");
+              this.sound.play("testimony_switch");
               const resolve = this.pendingCross;
               this.pendingCross = null;
               resolve({ type: "witness", id: id });
@@ -728,10 +733,12 @@
 
     /* ---------------------------------------------------------------- modal */
     closeModal() {
+      const wasOpen = !this.el.modal.classList.contains("hidden");
       this.el.modal.classList.add("hidden");
       this.el.modal.innerHTML = "";
       this.modalClose = null;
       this.mode = this.mode === "modal" ? (this.prevMode || "idle") : this.mode;
+      if (wasOpen) this.sound.play("ui_close");
     }
 
     openModalShell(title) {
@@ -1063,6 +1070,9 @@
     mechanism(step, round, state) {
       const self = this;
       const kind = step.kind;
+      if (this.music && this.music.stinger) {
+        this.music.stinger("interrogation", 7000, this.sceneMusic || "trial_tension");
+      }
       return new Promise(function (resolve) {
         const body = self.openModalShell(mechanismLabel(kind) + " · " + (state.roundIndex + 1) + " / " + state.total);
         body.dataset.mech = step.id;
@@ -1444,6 +1454,7 @@
         function doSave(id) {
           const snap = game.snapshot();
           if (!S.saveSlot(id, snap)) {
+            self.sound.play("error");
             self.toast("存档失败：浏览器存储空间不足。");
             return;
           }
@@ -1953,8 +1964,9 @@
         return Promise.resolve();
       }
       if (!word) return Promise.resolve();
-      if (word === "objection" || word === "hold_it" || word === "gavel") this.sound.play("objection");
-      else if (word === "take_that") this.sound.play("select");
+      if (word === "objection" || word === "gavel") this.sound.play("objection");
+      else if (word === "hold_it") this.sound.play("hold_it");
+      else if (word === "take_that") this.sound.play("take_that");
       else if (word === "shock") this.sound.play("damage");
       if (word === "shock") this.shake();
       return P.shout(el, word, { text: text || "", voice: voice || "" });
@@ -1963,6 +1975,7 @@
     async turnabout(tb, no) {
       if (!tb) return;
       this.sound.play("point");
+      if (tb.level === "chapter") this.sound.play("cutin");
       if (this.music && tb.level === "chapter") this.music.play("turnabout");
       else if (this.music) this.music.stinger("turnabout", 9000, this.sceneMusic || "trial_tension");
       this.sound.play("turnabout");
@@ -2077,7 +2090,7 @@
         "<div><b>" + stats.health + " / " + stats.maxHealth + "</b>剩余惩罚值</div>";
       this.el.ending.classList.remove("hidden");
       if (this.music) this.music.play(step.ending === "lose" ? "sad" : "victory");
-      this.sound.play("turnabout");
+      this.sound.play(step.ending === "lose" ? "wrong" : "victory");
       if (global.Gavel.pwa && global.Gavel.pwa.flush) global.Gavel.pwa.flush();
     }
 
@@ -2096,7 +2109,7 @@
       this.showHud(false);
       this.closeModal();
       this.el.title.classList.remove("hidden");
-      if (this.music) this.music.stop(0.8);
+      if (this.music) this.music.play("title");
       const any = global.Gavel.Save.hasAny();
       if (global.Gavel.pwa && global.Gavel.pwa.flush) global.Gavel.pwa.flush();
       this.el.btnContinue.disabled = !save;

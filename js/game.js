@@ -374,6 +374,7 @@
       const cost = step.penalty || 1;
       this.health = Math.max(0, this.health - cost);
       this.ui.setHealth(this.health, this.maxHealth);
+      this.sound.play("wrong");
       this.sound.play("damage");
       this.ui.flash("red");
       this.ui.shake();

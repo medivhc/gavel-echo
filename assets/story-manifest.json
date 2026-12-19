@@ -8185,11 +8185,11 @@
       "label": "C 线 · 荒诞喜剧",
       "source": "stories/line-c/story.yaml",
       "counts": {
-        "evidence": 167,
-        "characters": 34,
-        "backgrounds": 32,
-        "investigations": 21,
-        "portraitFiles": 408
+        "evidence": 190,
+        "characters": 36,
+        "backgrounds": 36,
+        "investigations": 24,
+        "portraitFiles": 432
       },
       "evidence": [
         {
@@ -10362,6 +10362,305 @@
             "seed": 465
           },
           "file": "evidence/line-c/c10_final_curtain.svg"
+        },
+        {
+          "id": "c11_case_petition",
+          "name": "计秒死亡案调查申请书",
+          "desc": "小柯与麦秆提交的申请书，称计时员计秒在《最后一播》压力测试夜“下播”后死亡。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 501
+          },
+          "file": "evidence/line-c/c11_case_petition.svg"
+        },
+        {
+          "id": "c11_shift_schedule",
+          "name": "最后一播值班排班表",
+          "desc": "计秒从 08:00 连续值班到 24:00；小录值班至 23:00；备注“金主验收”。",
+          "kind": "document",
+          "palette": "#6b7a8f",
+          "art": {
+            "kind": "document",
+            "palette": "slate",
+            "seed": 502
+          },
+          "file": "evidence/line-c/c11_shift_schedule.svg"
+        },
+        {
+          "id": "c11_hearing_chip",
+          "name": "计秒的耳返记忆芯片",
+          "desc": "耳返式回声记忆卡，卡面印着“ECHO LIVE · JI”，记录计秒最后 0.8 秒五感数据。",
+          "kind": "tape",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "tape",
+            "palette": "cyan",
+            "seed": 503
+          },
+          "file": "evidence/line-c/c11_hearing_chip.svg"
+        },
+        {
+          "id": "c11_earpiece_line",
+          "name": "被改装的耳返线与接地线",
+          "desc": "耳返绝缘层被整齐割开，接地线与漏保被短接；铜芯外露，一戴就会带电。",
+          "kind": "photo",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "photo",
+            "palette": "steel",
+            "seed": 504
+          },
+          "file": "evidence/line-c/c11_earpiece_line.svg"
+        },
+        {
+          "id": "c11_control_photo",
+          "name": "导播台现场照片",
+          "desc": "漏保旁路开关被胶带固定，耳返增益旋钮拧到 +18dB，控制台处于总导播远程接管。",
+          "kind": "photo",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "photo",
+            "palette": "cyan",
+            "seed": 505
+          },
+          "file": "evidence/line-c/c11_control_photo.svg"
+        },
+        {
+          "id": "c11_air_log",
+          "name": "隔音回放舱门锁与新风日志",
+          "desc": "22:57:10 总导播台 ZB-01 远程锁门，22:58 新风停止，23:00 才恢复。",
+          "kind": "register",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "register",
+            "palette": "cyan",
+            "seed": 506
+          },
+          "file": "evidence/line-c/c11_air_log.svg"
+        },
+        {
+          "id": "c11_medical_report",
+          "name": "计秒尸检与死亡时间报告",
+          "desc": "死因是电击致心室颤动，手掌有电流斑，死亡时间 23:00:08；初检却写成 23:30 心梗。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 507
+          },
+          "file": "evidence/line-c/c11_medical_report.svg"
+        },
+        {
+          "id": "c11_jimiao_note",
+          "name": "计秒的便签",
+          "desc": "“母带已备份，若我下播，请听最后 0.8 秒。”落款时间 22:35。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 508
+          },
+          "file": "evidence/line-c/c11_jimiao_note.svg"
+        },
+        {
+          "id": "c11_final_master",
+          "name": "《最后一播》母带",
+          "desc": "23:00 的“计秒确认下播”是 0.8 秒预录循环；老K记忆重建等翻供片段被全部删除。",
+          "kind": "tape",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "tape",
+            "palette": "violet",
+            "seed": 509
+          },
+          "file": "evidence/line-c/c11_final_master.svg"
+        },
+        {
+          "id": "c11_edit_log",
+          "name": "审片剪辑日志",
+          "desc": "删除清单包含老K记忆重建、小柯翻供与董座宣判；操作账号 EB-01 与 ZB-01。",
+          "kind": "document",
+          "palette": "#6b7a8f",
+          "art": {
+            "kind": "document",
+            "palette": "slate",
+            "seed": 510
+          },
+          "file": "evidence/line-c/c11_edit_log.svg"
+        },
+        {
+          "id": "c11_prompt_script",
+          "name": "阿播的提词器台本",
+          "desc": "23:00:00 台词写着“导播计秒确认下播”，备注“若计秒未回应，循环预录确认”。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 511
+          },
+          "file": "evidence/line-c/c11_prompt_script.svg"
+        },
+        {
+          "id": "c11_broadcast_contract",
+          "name": "《最后一播·零点八秒》广告合同",
+          "desc": "广告主预付 800 万，交付物是“关停前最后一场直播”，要求触达 1 亿人次。",
+          "kind": "receipt",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "receipt",
+            "palette": "amber",
+            "seed": 512
+          },
+          "file": "evidence/line-c/c11_broadcast_contract.svg"
+        },
+        {
+          "id": "c11_rating_bet",
+          "name": "收视率对赌协议",
+          "desc": "最后一播收视破 12% 则平台自动续约一年；金主分 60%，郑播分 20%。",
+          "kind": "document",
+          "palette": "#b23a48",
+          "art": {
+            "kind": "document",
+            "palette": "crimson",
+            "seed": 513
+          },
+          "file": "evidence/line-c/c11_rating_bet.svg"
+        },
+        {
+          "id": "c11_auto_renewal",
+          "name": "庭审直播关停条例第 0.8 条",
+          "desc": "原定 12 月 31 日 24:00 关停，但最后一场直播触达 1 亿人次则自动续约一年。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 514
+          },
+          "file": "evidence/line-c/c11_auto_renewal.svg"
+        },
+        {
+          "id": "c11_tushan_album",
+          "name": "《最后一播高光图鉴》样书",
+          "desc": "回声直播出版，预售 20 万册；图神拿 20% 版税，内容把翻供剪成“0.8 秒真相”。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 515
+          },
+          "file": "evidence/line-c/c11_tushan_album.svg"
+        },
+        {
+          "id": "c11_forged_license",
+          "name": "伪造的老K剧场授权书",
+          "desc": "授权“最后一播”使用老K片段；小柯签名系描摹，公章启用日期早于刻制日期。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 516
+          },
+          "file": "evidence/line-c/c11_forged_license.svg"
+        },
+        {
+          "id": "c11_access_log",
+          "name": "直播中心门禁记录",
+          "desc": "22:57:10 郑播卡 ZB-01 进导播间，22:58:02 出；22:40 小柯访客卡；22:55 阿梗被拦在门口。",
+          "kind": "register",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "register",
+            "palette": "cyan",
+            "seed": 517
+          },
+          "file": "evidence/line-c/c11_access_log.svg"
+        },
+        {
+          "id": "c11_maintenance_order",
+          "name": "耳返设备检修单",
+          "desc": "22:30 郑播签“更换耳返线、旁路漏保”，备注“压力测试”，领用短接线与绝缘胶带。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 518
+          },
+          "file": "evidence/line-c/c11_maintenance_order.svg"
+        },
+        {
+          "id": "c11_call_record",
+          "name": "计秒与阿梗的通话录音",
+          "desc": "22:52 计秒说“如果我的耳返断线，就是有人不想让我下播”，请阿梗把信封交给麦秆。",
+          "kind": "tape",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "tape",
+            "palette": "cyan",
+            "seed": 519
+          },
+          "file": "evidence/line-c/c11_call_record.svg"
+        },
+        {
+          "id": "c11_signal_log",
+          "name": "耳返与直播信号日志",
+          "desc": "22:58:30 耳返增益被推到 +18dB、切入 20kHz 啸叫，操作端为总导播台。",
+          "kind": "register",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "register",
+            "palette": "cyan",
+            "seed": 520
+          },
+          "file": "evidence/line-c/c11_signal_log.svg"
+        },
+        {
+          "id": "c11_memory_backup",
+          "name": "计秒耳返原始备份",
+          "desc": "原始备份里计秒说“郑导，新风怎么停了……你答应过只是测试”，随后是“准时下播”。",
+          "kind": "tape",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "tape",
+            "palette": "violet",
+            "seed": 521
+          },
+          "file": "evidence/line-c/c11_memory_backup.svg"
+        },
+        {
+          "id": "c11_zb_toolbox",
+          "name": "郑播的检修工具箱",
+          "desc": "工具箱印 ZB-01，内有短接线、绝缘胶带、剪线钳和总导播遥控卡。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 522
+          },
+          "file": "evidence/line-c/c11_zb_toolbox.svg"
+        },
+        {
+          "id": "c11_city_hearing_notice",
+          "name": "庭审直播关停听证会通知",
+          "desc": "12 月 31 日 24:00 关停，例外条款第 0.8 条将在听证会当庭核验触达数据。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 523
+          },
+          "file": "evidence/line-c/c11_city_hearing_notice.svg"
         }
       ],
       "characters": [
@@ -13329,6 +13628,181 @@
               "file": "portraits/line-c/haomi/haomi-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "jimiao",
+          "name": "计秒",
+          "role": "证人 · 0.8 秒计时员 / 导播间守钟人 / 死者计秒",
+          "line": "C",
+          "aliases": [
+            "0.8 秒计时员",
+            "导播间守钟人",
+            "死者计秒"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "steel",
+            "seed": 3041,
+            "hair": "short",
+            "outfit": "#2f4a5c",
+            "accent": "#c9e3f2",
+            "accessory": "glasses"
+          },
+          "palette": {
+            "skin": "#f2cbaa",
+            "hair": "#443b34",
+            "outfit": "#2f4a5c",
+            "accent": "#c9e3f2"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/jimiao/jimiao-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/jimiao/jimiao-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/jimiao/jimiao-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/jimiao/jimiao-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/jimiao/jimiao-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/jimiao/jimiao-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/jimiao/jimiao-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/jimiao/jimiao-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/jimiao/jimiao-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/jimiao/jimiao-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/jimiao/jimiao-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/jimiao/jimiao-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "zhengbo",
+          "name": "郑播",
+          "role": "证人 · 总导播 / 最后一播总导演",
+          "line": "C",
+          "aliases": [
+            "总导播",
+            "最后一播总导演"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "crimson",
+            "seed": 3042,
+            "hair": "short",
+            "outfit": "#4a1f1a",
+            "accent": "#e9c46a",
+            "accessory": "glasses"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#443b34",
+            "outfit": "#4a1f1a",
+            "accent": "#e9c46a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/zhengbo/zhengbo-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/zhengbo/zhengbo-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/zhengbo/zhengbo-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/zhengbo/zhengbo-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/zhengbo/zhengbo-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/zhengbo/zhengbo-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/zhengbo/zhengbo-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/zhengbo/zhengbo-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/zhengbo/zhengbo-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/zhengbo/zhengbo-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/zhengbo/zhengbo-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/zhengbo/zhengbo-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -13809,6 +14283,68 @@
           },
           "file": "backgrounds/line-c/bg_c10_supreme_court.svg",
           "investigationScenes": []
+        },
+        {
+          "id": "bg_c11_control_room",
+          "name": "回声直播中心·导播间",
+          "art": {
+            "kind": "server_room",
+            "palette": "dark_cyan",
+            "seed": 233
+          },
+          "file": "backgrounds/line-c/bg_c11_control_room.svg",
+          "investigationScenes": [
+            {
+              "chapter": 22,
+              "scene": "c11_investigation_control",
+              "title": "第十一章·调查段（一）：零点八秒导播间"
+            }
+          ]
+        },
+        {
+          "id": "bg_c11_review_room",
+          "name": "回声直播中心·审片室",
+          "art": {
+            "kind": "workshop",
+            "palette": "violet",
+            "seed": 234
+          },
+          "file": "backgrounds/line-c/bg_c11_review_room.svg",
+          "investigationScenes": [
+            {
+              "chapter": 23,
+              "scene": "c11_investigation_review",
+              "title": "第十一章·调查段（二）：高光零点八秒"
+            }
+          ]
+        },
+        {
+          "id": "bg_c11_master_vault",
+          "name": "回声直播中心·总控与母带库",
+          "art": {
+            "kind": "evidence_room",
+            "palette": "steel",
+            "seed": 235
+          },
+          "file": "backgrounds/line-c/bg_c11_master_vault.svg",
+          "investigationScenes": [
+            {
+              "chapter": 24,
+              "scene": "c11_investigation_master",
+              "title": "第十一章·调查段（三）：总控与母带库"
+            }
+          ]
+        },
+        {
+          "id": "bg_c11_hearing_hall",
+          "name": "回声市·直播关停听证庭",
+          "art": {
+            "kind": "courtroom",
+            "palette": "oak",
+            "seed": 236
+          },
+          "file": "backgrounds/line-c/bg_c11_hearing_hall.svg",
+          "investigationScenes": []
         }
       ],
       "investigations": [
@@ -13979,6 +14515,30 @@
           "location": "回声娱乐集团·董事会档案室",
           "background": "bg_c10_board_archive",
           "file": "backgrounds/line-c/bg_c10_board_archive.svg"
+        },
+        {
+          "chapter": 22,
+          "scene": "c11_investigation_control",
+          "title": "第十一章·调查段（一）：零点八秒导播间",
+          "location": "回声直播中心·导播间",
+          "background": "bg_c11_control_room",
+          "file": "backgrounds/line-c/bg_c11_control_room.svg"
+        },
+        {
+          "chapter": 23,
+          "scene": "c11_investigation_review",
+          "title": "第十一章·调查段（二）：高光零点八秒",
+          "location": "回声直播中心·审片室",
+          "background": "bg_c11_review_room",
+          "file": "backgrounds/line-c/bg_c11_review_room.svg"
+        },
+        {
+          "chapter": 24,
+          "scene": "c11_investigation_master",
+          "title": "第十一章·调查段（三）：总控与母带库",
+          "location": "回声直播中心·总控与母带库",
+          "background": "bg_c11_master_vault",
+          "file": "backgrounds/line-c/bg_c11_master_vault.svg"
         }
       ]
     }

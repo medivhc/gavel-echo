@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 十三章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响 / 闰日十三响十三层反转，65 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40/45/50/55/60/65 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 十四章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响 / 闰日十三响十三层反转 / 40°C 修复室与百年第一声赝品，70 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至十三章 · 回声钟楼密室
+  subtitle: 第一至十四章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 10
+  version: 11
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -26,6 +26,7 @@ meta:
     第十一章潮汐钟揭幕前夜，遗产审计官溺死在虹吸放水的钟室，倒走的钟针、双层钟铭与九票遗产听证，揭开纪氏代管渔会公产的最后回声；
     第十二章百年守夜礼零点，守夜礼总监死在守夜钟室，零点广播的十二响、被拆下的第十二响凸轮与 22:17 彩排带，牵出 300 万钟声版权费与十二票最终辩论；
     第十三章闰日零点，历钟馆长死在报时锤下，两处后脑伤、停摆怀表与仿铸第 366 齿凸轮，牵出 400 万修复基金、私铸纪念章与十三票最终辩论。
+    第十四章封存礼前夜，钟声档案馆总编纂死在 40°C 修复室，音叉指纹、不变形的“百年第一声”与理事长离台的 43 分钟，揭开树脂赝品、600 万基金、1926 套预售与十四票终局辩论。
 
 characters:
   - id: suye
@@ -515,6 +516,95 @@ characters:
       - 姚铃
       - 小姚
       - 司钟生
+  - id: zhong_xubai
+    name: 钟楼百年志总编纂钟叙白
+    color: '#c8b06a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3b382f'
+      accent: '#c8b06a'
+      skin: '#d9ae86'
+    aliases:
+      - 钟馆长
+      - 钟叙白
+      - 钟总编纂
+  - id: ye_qinghe
+    name: 钟声档案馆见习编目员叶清禾
+    color: '#8fc0c8'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#3c4a52'
+      accent: '#8fc0c8'
+      skin: '#f0c9a8'
+    aliases:
+      - 叶清禾
+      - 小禾
+      - 被告叶
+  - id: shao_wenyuan
+    name: 钟楼文化基金会理事长邵文渊
+    color: '#b696c8'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#383242'
+      accent: '#b696c8'
+      skin: '#e6c3a0'
+    aliases:
+      - 邵理事长
+      - 邵文渊
+      - 邵理事
+  - id: lu_shengyao
+    name: 声学工程师陆声遥
+    color: '#9fb8d0'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#2f3c4a'
+      accent: '#9fb8d0'
+      skin: '#e6c3a0'
+    aliases:
+      - 陆工程师
+      - 陆声遥
+      - 陆声学
+  - id: zhu_qinghe
+    name: 百年钟声封存礼策展人祝清和
+    color: '#c49a6c'
+    side: left
+    art:
+      kind: portrait
+      hair: bun
+      outfit: '#423a32'
+      accent: '#c49a6c'
+      skin: '#d9ae86'
+    aliases:
+      - 祝策展
+      - 祝清和
+      - 祝策划
+  - id: yin_zhibai
+    name: 钟楼文保科夜巡员尹知白
+    color: '#d0b08a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#45404a'
+      accent: '#d0b08a'
+      skin: '#f0c9a8'
+    aliases:
+      - 尹知白
+      - 小尹
+      - 文保夜巡员
+
 backgrounds:
   - id: courtroom
     name: 海雾镇旧法院 · 第三法庭
@@ -1678,6 +1768,119 @@ evidence:
     art:
       kind: ticket
       palette: '#c9a227'
+  - id: p137_archive_scene
+    name: 钟声档案馆修复室现场照片
+    desc: 钟叙白倒在蜡筒恒温修复台旁，后脑有圆形凹陷伤；黄铜音叉滚在脚边，百年第一声蜡筒开盒放在台上，室内温度计停在 38°C。
+    detail: "位置：钟楼三层钟声档案馆·蜡筒修复室，钟叙白头朝恒温修复台倒伏，右手旁有一只打开的蜡筒锦盒。\n伤痕：后脑偏右有一处直径约 3.2 厘米的圆形凹陷骨折，边缘整齐，周围有大片生活性出血。\n凶器：黄铜标准音叉滚在死者左脚旁，握柄底端沾有血迹与毛发，叉身与叉颈有叶清禾指纹；握柄中段被溶剂擦净。\n蜡筒：锦盒内“百年第一声”蜡筒外壁完好，在 38°C 室温下没有软化、没有变形，边缘有模具合缝线。\n门禁：修复室正门 22:42:10 由叶清禾见习卡刷开，此前整晚无正门记录；室内货梯通道通向三层走廊。"
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: p138_autopsy_temp
+    name: 钟叙白尸检与尸温报告
+    desc: 初检按常温推定死亡 22:00—22:40；按修复室实际 40°C 修正后死亡窗口 21:20—21:50，最可能 21:40，头部仅一次圆形重击。
+    detail: "初检：22:47 现场测得尸体温度偏高，按修复室通常 18°C 估算死亡时间 22:00—22:40。\n修正：修复室 21:44—22:36 实际维持 40°C，尸冷速度显著减慢；按 40°C 环境重算，死亡窗口为 21:20—21:50，最可能 21:40。\n致命伤：后枕偏右直径 3.2 厘米圆形凹陷骨折，颅骨粉碎、脑组织挫伤并大量出血，系 1.6 公斤黄铜音叉握柄底端一次重击形成。\n生活反应：伤口周围大片出血与血凝块均为生活反应；伤后迅速失去意识，无第二次击打，21:40 后不可能说话或活动。"
+    art:
+      kind: document
+      palette: '#74a6a6'
+  - id: p139_repair_room_temp_log
+    name: 蜡筒修复室温湿度日志
+    desc: 修复室日常维持 18°C；21:44:10 被远程设为 40°C，22:36:20 才切回 18°C，期间正门无任何人进入。
+    detail: "日常设定：钟声档案馆蜡筒修复室保存蜡筒须维持 18°C、45% 湿度。\n记录：21:44:10 设定温度由 18°C 改为 40°C，操作来源为基金会远程运维后台；22:36:20 改回 18°C。\n现场：22:46 夜巡员进门时温度计显示 38°C，修复台显示 40°C，热风出风口仍有热气。\n意义：40°C 室温会显著减缓尸体冷却，使初检误判死亡时间；同时真正 1926 年蜡筒在 40°C 会软化变形，而现场“百年第一声”完好无损。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p140_tuning_fork
+    name: 黄铜标准音叉
+    desc: 1.6 公斤 A=440 黄铜音叉，握柄底端沾死者血迹、毛发与脑组织，形成圆形凹陷伤；握柄中段被擦净，叉颈有叶清禾指纹。
+    detail: "形制：钟声档案馆标准音校准音叉，A=440Hz，全长 42 厘米，重 1.6 公斤；握柄为直径 3.2 厘米黄铜圆柱，底端平齐。\n伤痕比对：握柄底端印痕直径、弧度与钟叙白后枕圆形凹陷骨折完全咬合，底端嵌有死者血迹、毛发与脑组织。\n指纹：握柄中段被溶剂擦拭，无任何指纹；叉身、叉颈与叉叉连接处有叶清禾指纹。\n来源：音叉柄尾刻“钟声档案馆·声学校准 03”，为馆内公有设备，并非叶清禾个人工具。"
+    art:
+      kind: wrench
+      palette: '#c8a24c'
+  - id: p141_fork_blood_pattern
+    name: 音叉血迹与握痕鉴定
+    desc: 血迹集中在握柄底端单侧，叉身无挥击喷溅，握柄有溶剂擦拭痕；叶清禾指纹仅在叉颈，符合事后触碰，不符合握柄挥击。
+    detail: "血迹分布：全部血迹集中在握柄底端及底端接缝，叉身、叉臂无放射状喷溅与甩溅血点；若握柄连续挥击，叉臂应出现甩溅血迹。\n擦拭痕：握柄中段有均匀溶剂擦拭纹，检出与档案馆无尘布一致的纤维，未检出死者血迹。\n指纹：叶清禾指纹只在叉颈与叉身下部，握柄擦净区无指纹；她供称蹲下时手碰到滚到脚边的音叉，看到血才松手。\n结论：音叉确为致命凶器，但叶清禾没有握柄挥击；凶手擦净握柄后把音叉留在现场，叶清禾的指纹是事后触碰形成。"
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p142_first_cylinder
+    name: “百年第一声”蜡筒
+    desc: 标注 1926 年开楼第一声的展陈蜡筒，在 40°C 修复室中完好无损，无蜡质软化；内圈有模具合缝与 HSM-2024 微刻。
+    detail: "外观：深褐色圆柱形蜡筒，长 12 厘米，表面刻有螺旋声槽，锦盒标签写“1926 年开楼第一声·原件”。\n耐热：在 38—40°C 修复室放置近一小时，外壁无软化、无下垂、无声槽塌陷；真正石蜡或蜂蜡蜡筒在 40°C 会明显变软。\n内圈：筒芯内圈可见注塑模具合缝线，并微刻“HSM-2024”，不符合 1926 年蜡筒制作工艺。\n意义：它被长期当作百年原件展陈，却具备现代高分子材料特征；钟叙白原定在封存礼上公开鉴定。"
+    art:
+      kind: tape
+      palette: '#9c7b54'
+  - id: p143_cylinder_material_report
+    name: 蜡筒材料与频谱鉴定
+    desc: “百年第一声”实为环氧树脂镀金属粉仿品；音频含 50Hz 市电哼声与现代量化噪声，1926 年钟楼尚未通电，机械录音不可能有此类底噪。
+    detail: "材质：红外光谱检出环氧树脂与铝粉涂层，无石蜡、蜂蜡或天然树脂老化产物；声槽为模具压印而非刻纹刀录制。\n模具：内圈微刻 HSM-2024 与海雾声学模型厂 2024 年第 3 号模具一致。\n频谱：所谓第一声背景有稳定 50Hz 交流哼声及 16kHz 采样镜像，属于现代电气录音与数字回放特征。\n历史：钟楼 1958 年才接入市电，1926 年开楼时人力敲钟、机械号筒录音，不可能出现 50Hz 市电哼声。\n结论：展出的“百年第一声”是现代仿品，不是 1926 年原版蜡筒。"
+    art:
+      kind: document
+      palette: '#74a6a6'
+  - id: p144_collection_writeoff
+    name: 1926 年原版蜡筒注销单
+    desc: 1978 年库房漏水，1926 年原版蜡筒霉损注销，仅存空盒；2005 年邵文渊任理事后，馆藏目录又被改回“原件展出”。
+    detail: "1978 年 8 月登记：钟楼三层库房漏水，“1926 年开楼第一声蜡筒”霉变、声槽脱落，经鉴定无法修复，注销馆藏，仅留锦盒与标签。\n2005 年变更：钟楼文化基金会接手馆藏数字化，理事长邵文渊签字将目录状态改为“原件在展·状态良好”。\n2019 年：基金会上报“百年第一声全息复原工程”，称已找到原版蜡筒。\n意义：原版 1978 年已毁，之后展出的“原件”必为赝品；改回原件展出的签字人正是邵文渊。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p145_replica_order
+    name: 树脂仿古蜡筒订单与模具单
+    desc: 海雾声学模型厂承制 3 枚树脂仿古蜡筒，要求做旧、刻 HSM-2024；联系人邵文渊，费用由文渊文化支付。
+    detail: "订单：树脂仿古蜡筒 3 枚，要求“外壁仿 1926 年蜡筒纹路、深褐做旧、内圈刻 HSM-2024”，交期两年前。\n联系人：邵文渊，送货地址为钟楼文化基金会办公室。\n付款：模具费与制作费共 18 万，由“文渊文化发展有限公司”账户支付。\n模具：海雾声学模型厂 2024 年第 3 号模具，与展出的“百年第一声”内圈微刻一致。\n备注：订单附言写“用于百年钟声封存礼核心展品，须通过 40°C 展柜检查，不得软化”。"
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: p146_fund_ledger
+    name: 600 万钟声数字修复基金流水
+    desc: 600 万专项基金拨入邵文渊实控的“文渊文化”，无修复成果；其中 18 万支付仿古蜡筒订单，其余转入关联账户及咨询费。
+    detail: "拨款：市文化专项 600 万元分三笔拨给“文渊文化发展有限公司”，合同写明用于“百年第一声原版修复与全息复原”。\n实际控制人：公司法定代表人挂名，银行授权、网银 U 盾与财务章均由邵文渊保管。\n流向：18 万支付海雾声学模型厂仿古蜡筒模具；其余以“声学咨询”“史料数字化”名义转入邵文渊关联账户及无实际服务公司。\n成果：所谓“全息复原”演示文件全部基于伪造蜡筒音频，无任何 1926 年原件修复记录。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p147_presale_ledger
+    name: 1926 套限量复刻预售账
+    desc: 基金会以“百年第一声原版灌录”宣传，预售 1926 套复刻蜡筒，每套 6000 元，共 1155.6 万，货款进入文渊文化账户。
+    detail: "宣传：百年钟声封存礼限定“百年第一声·1926 复刻蜡筒”，每套附编号证书与钟叙白签名鉴定卡，售价 6000 元。\n预售：1926 套全部售罄，货款合计 1155.6 万元，支付二维码与收款账户均为“文渊文化发展有限公司”。\n发货：定于封存礼后统一发货，宣传册称“由 1926 年原版蜡筒直接转录，钟声档案馆监制”。\n关联：钟叙白 21:06 拟发的鉴定通告要求立即停止预售并全额退款；一旦公开，预售与基金同时崩盘。"
+    art:
+      kind: ticket
+      palette: '#c9a227'
+  - id: p148_sealing_event_script
+    name: 百年钟声封存礼流程与钟叙白讲稿
+    desc: 钟叙白原定次晨 09:00 在封存礼播放“第一声”并宣布鉴定：展品是树脂赝品、1978 年原件已注销，600 万基金与 1926 套预售须立即冻结。
+    detail: "流程：次日 09:00 百年钟声封存礼，钟叙白先播放“百年第一声”，再宣读《百年第一声鉴定通告》。\n讲稿手写修改：一、展出蜡筒经材料检测为环氧树脂，不是 1926 年原版；二、原版 1978 年已霉损注销；三、600 万修复基金与 1926 套预售款存在虚假宣传，09:15 前移交检方。\n附注：“若我未能到场，由档案员林墨将副本交苏叶律师。”\n发现：讲稿副本在钟叙白办公室电脑与档案馆备份中各存一份。"
+    art:
+      kind: document
+      palette: '#a0784f'
+  - id: p149_freight_elevator_log
+    name: 藏品货梯与消防通道门禁
+    desc: 邵文渊理事长卡 21:20:15 刷开货梯至三层修复室走廊，21:56:40 离开；叶清禾见习卡 22:42:10 才从正门进入，期间无其他记录。
+    detail: "货梯：仅供藏品调拨，三层直达蜡筒修复室走廊，不经过正门门卫室。\n记录：邵文渊理事长卡 21:20:15 自一层刷入货梯，三层出梯；21:56:40 自三层刷入货梯返回一层。\n正门：叶清禾见习卡 22:42:10 首次刷入修复室，22:47 与夜巡员一同离开；此前整晚无正门记录。\n结论：21:20—21:56 邵文渊在三层修复室区域；叶清禾 22:42 前没有进入。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p150_remote_heating_log
+    name: 恒温系统远程指令与手机令牌日志
+    desc: 21:44:10 邵文渊手机令牌绑定的运维账号把修复室设为 40°C，22:36:20 切回 18°C；改温时叶清禾尚未进入，账号无异地登录。
+    detail: "运维后台：21:44:10 账号 shao_wenyuan 将蜡筒修复室设定温度由 18°C 改为 40°C；22:36:20 改回 18°C。\n认证：两次操作均通过邵文渊本人手机令牌动态码二次验证，登录设备为邵文渊办公室配发手机，无异地登录或异常提醒。\n本地面板：现场控制面板被溶剂擦拭，无指纹；本地无法覆盖远程指令。\n时间关系：21:44 改温发生在尸检推定死亡 21:40 之后四分钟，22:36 切回时叶清禾尚未进入（22:42 才刷卡）。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p151_stage_departure_record
+    name: 封存礼彩排舞台记录
+    desc: 邵文渊原定 21:00—22:40 主持彩排，但 21:15 称去检查第一声蜡筒离台，21:58 才返回，期间由祝清和代主持。
+    detail: "彩排流程：21:00—22:40 钟楼广场封存礼彩排，邵文渊名义主持，祝清和负责展品解讲。\n舞台监督手写记录：21:15 邵理事长说“去馆里检查第一声蜡筒备份”，离开舞台；21:58 回到后台，袖口有灰尘；期间由祝清和代念主持词。\n对讲机记录：21:16—21:57 邵文渊的耳麦频道静默，无舞台指令；21:58 才重新试音。\n对照：广场到三层修复室货梯往返约 8 分钟，21:15 离台足以在 21:20 进入修复室。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p152_victim_drafts
+    name: 钟叙白未发出的短信草稿
+    desc: 21:18“邵理事长已到修复室，先谈第一声鉴定”；21:36“他动怒了，他要抢鉴定报告，快通知……”草稿未发出。
+    detail: "手机：钟叙白工作手机草稿箱，编辑中未发送。\n21:18 草稿：“邵理事长已到修复室，先谈第一声鉴定。”\n21:36 草稿：“他动怒了，他要抢鉴定报告，快通知林墨把副本交苏……”\n手机状态：屏幕停在草稿界面，手机电量 43%，机身无外力损毁，未拨出任何电话。\n意义：21:18 邵文渊已进入修复室；21:36 双方争执升级，4 分钟后钟叙白遇害。"
+    art:
+      kind: document
+      palette: '#a0784f'
+
 turnabouts:
   - id: A01
     scene: trial1
@@ -2452,6 +2655,111 @@ turnabouts:
       - evidence:p126_clock_cycle_log
       - evidence:p128_original_leap_cam
       - evidence:p132_audit_notice
+  - id: A66
+    scene: trial14_day1
+    type: evidence
+    level: segment
+    title: 40°C 修复室改写的死亡时间
+    description: 钟叙白并非 22:00—22:40 遇害；修复室被远程升到 40°C，尸冷变慢使初检误判，按实际室温修正死亡窗口为 21:20—21:50、最可能 21:40，叶清禾 22:42 才入室。
+    mechanism: [A7, B3, B12]
+    hintRefs:
+      - evidence:p138_autopsy_temp
+      - evidence:p139_repair_room_temp_log
+      - evidence:p150_remote_heating_log
+      - evidence:p152_victim_drafts
+      - statement:t110-s4
+      - statement:t109-s2
+    setupRefs:
+      - scene:investigation14
+      - evidence:p138_autopsy_temp
+      - evidence:p139_repair_room_temp_log
+  - id: A67
+    scene: trial14_day1
+    type: evidence
+    level: segment
+    title: 音叉上的指纹不是挥击指纹
+    description: 黄铜音叉握柄被溶剂擦净，血迹只在握柄底端单侧，叉臂无甩溅血迹；叶清禾指纹只在叉颈，符合发现尸体后碰到滚落脚边的音叉，而不是握柄连续击打。
+    mechanism: [B3, B6, A7]
+    hintRefs:
+      - evidence:p140_tuning_fork
+      - evidence:p141_fork_blood_pattern
+      - evidence:p137_archive_scene
+      - statement:t112-s4
+      - statement:t109-s2
+    setupRefs:
+      - scene:investigation14
+      - evidence:p140_tuning_fork
+      - evidence:p141_fork_blood_pattern
+  - id: A68
+    scene: trial14_day1
+    type: evidence
+    level: segment
+    title: 百年第一声是树脂赝品
+    description: 展出的“百年第一声”在 40°C 下不变形，材质为环氧树脂与铝粉涂层，内圈带 HSM-2024 模具号，音频含 1926 年不可能出现的 50Hz 市电哼声；原版 1978 年已注销，仿制订单与付款都指向邵文渊。
+    mechanism: [B4, A4, B12]
+    hintRefs:
+      - evidence:p142_first_cylinder
+      - evidence:p143_cylinder_material_report
+      - evidence:p144_collection_writeoff
+      - evidence:p145_replica_order
+      - evidence:p148_sealing_event_script
+      - statement:t116-s4
+      - statement:t111-s4
+    setupRefs:
+      - scene:investigation14
+      - evidence:p142_first_cylinder
+      - evidence:p143_cylinder_material_report
+      - evidence:p144_collection_writeoff
+  - id: A69
+    scene: trial14_day2
+    type: identity
+    level: segment
+    title: 理事长离开舞台的 43 分钟
+    description: 邵文渊声称全程在彩排舞台，但 21:15 离台、21:58 才回；理事长卡 21:20—21:56 刷开藏品货梯直达三层修复室，21:44 又用本人手机令牌把修复室设为 40°C，自称卡被借走或未进修复室不成立。
+    mechanism: [B3, B5, B12]
+    hintRefs:
+      - evidence:p149_freight_elevator_log
+      - evidence:p150_remote_heating_log
+      - evidence:p151_stage_departure_record
+      - evidence:p152_victim_drafts
+      - statement:t118-s4
+      - statement:t117-s3
+    setupRefs:
+      - scene:investigation14
+      - evidence:p149_freight_elevator_log
+      - evidence:p151_stage_departure_record
+  - id: A70
+    scene: trial14_day2
+    type: cognition
+    level: chapter
+    title: 百年第一声的终局归真
+    description: 邵文渊为掩盖“百年第一声”树脂赝品、600 万修复基金与 1155.6 万复刻预售，21:20 从货梯进入修复室，21:40 用音叉击杀钟叙白，21:44 远程把房间升到 40°C 伪造死亡时间并企图让赝品在“高温验真”中蒙混，21:56 离馆，把 22:42 入室的叶清禾推成替罪羊。案件重建与十四票终局辩论还原全程。
+    mechanism: [A10, B10, B6, B12]
+    hintRefs:
+      - evidence:p137_archive_scene
+      - evidence:p138_autopsy_temp
+      - evidence:p139_repair_room_temp_log
+      - evidence:p140_tuning_fork
+      - evidence:p141_fork_blood_pattern
+      - evidence:p142_first_cylinder
+      - evidence:p143_cylinder_material_report
+      - evidence:p144_collection_writeoff
+      - evidence:p145_replica_order
+      - evidence:p146_fund_ledger
+      - evidence:p147_presale_ledger
+      - evidence:p148_sealing_event_script
+      - evidence:p149_freight_elevator_log
+      - evidence:p150_remote_heating_log
+      - evidence:p151_stage_departure_record
+      - evidence:p152_victim_drafts
+      - statement:t124-s4
+    setupRefs:
+      - scene:investigation14
+      - evidence:p138_autopsy_temp
+      - evidence:p143_cylinder_material_report
+      - evidence:p149_freight_elevator_log
+      - evidence:p150_remote_heating_log
+
 scenes:
   - id: prologue
     title: 序章 · 停摆的钟
@@ -16643,13 +16951,2402 @@ scenes:
         speaker: suye
         text: 你没有拆凸轮，也没有拔保险销；你只是听见闷响后第一个跑上楼的人。闰日的钟声归天历钟，真相归每一个受伤的人。
       - type: goto
-        scene: investigation13
+        scene: investigation14
+
+  - id: investigation14
+    title: 调查 · 百年第一声与 40°C 修复室
+    music: investigation
+    background: archive
+    day: 34
+    location: 钟楼三层 · 百年钟声档案馆
+    steps:
+      - type: narration
+        text: 百年钟楼封存礼前夜，钟声档案馆总编纂钟叙白死在蜡筒修复室。22:45 见习编目员叶清禾报警，现场黄铜音叉滚在她脚边，展柜里的“百年第一声”蜡筒开盒放在恒温修复台上，室内热得像蒸笼。
+      - type: dialogue
+        speaker: yanduo
+        text: 叶清禾 22:42 刷卡进入修复室，22:45 报警；现场只有她，音叉上有她的指纹与死者血迹。检方起诉她为偷换“百年第一声”蜡筒、掩盖倒卖文物，用音叉击杀钟叙白。
+      - type: dialogue
+        speaker: suye
+        text: 可钟叙白后脑只有一处 3.2 厘米圆形凹陷，法医初检说死亡在 22:00 到 22:40；如果修复室其实被加热到 40°C，尸冷会变慢，死亡时间可能早得多。先查现场、尸温、恒温日志、音叉、蜡筒与基金。
+      - type: investigation
+        prompt: 检查修复室现场与手机草稿、尸温报告、恒温系统远程日志、黄铜音叉与血迹、百年第一声蜡筒与材料、馆藏注销单与仿制订单、600 万基金与预售账、彩排舞台与货梯门禁。
+        required:
+          - scene
+          - autopsy
+          - temperature
+          - weapon
+          - cylinder
+          - archive
+          - fund
+          - schedule
+        spots:
+          - id: scene
+            name: 修复室现场与发现经过
+            desc: 钟叙白倒在恒温修复台旁，后脑圆形凹陷；音叉滚在脚边，蜡筒完好，室温 38°C，手机停在未发草稿。
+            steps:
+              - type: dialogue
+                speaker: yin_zhibai
+                text: 我是文保科夜巡员尹知白。22:45 接到叶清禾电话赶来，进门一股热浪，温度计显示 38°C。钟馆长倒在修复台边，后脑有血，音叉滚在他左脚旁。
+              - type: add_profile
+                profile: zhong_xubai
+              - type: add_profile
+                profile: ye_qinghe
+              - type: add_profile
+                profile: yin_zhibai
+              - type: add_evidence
+                evidence: p137_archive_scene
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。修复室正门 22:42:10 刷的是叶清禾的见习卡，22:47 她和尹巡员一起出来；此前整晚正门没有第二个人刷卡。
+              - type: dialogue
+                speaker: suye
+                text: 钟馆长工作手机还停在草稿箱：21:18 写“邵理事长已到修复室”，21:36 写“他动怒了，他要抢鉴定报告，快通知林墨把副本交苏……”。这不是没头没尾的草稿，是杀人前最后的时间线。
+              - type: add_evidence
+                evidence: p152_victim_drafts
+          - id: autopsy
+            name: 尸检与尸温报告
+            desc: 初检按 18°C 推定死亡 22:00—22:40；致命伤为直径 3.2 厘米圆形凹陷，一次重击后迅速失去意识；按 40°C 修正死亡窗口 21:20—21:50。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我是法医韩青。钟叙白后枕偏右有一处直径 3.2 厘米圆形凹陷骨折，颅骨粉碎并大量出血，是单次钝器重击，伤后迅速失去意识，没有第二次击打。
+              - type: add_evidence
+                evidence: p138_autopsy_temp
+              - type: dialogue
+                speaker: medical
+                text: 我 22:47 到场时尸体温度偏高，按修复室平常 18°C 估算死亡时间在 22:00 到 22:40。可如果房间真被加热到 40°C，尸冷会明显变慢，死亡时间必须往前提。
+              - type: dialogue
+                speaker: suye
+                text: 21:18 邵文渊已到修复室，21:36 两人争执升级；若死亡时间提前到 21:40，22:42 才进门的叶清禾根本不可能是凶手。
+          - id: temperature
+            name: 恒温修复室与远程日志
+            desc: 修复室设定 18°C；21:44:10 邵文渊手机令牌绑定的账号远程改为 40°C，22:36:20 才切回 18°C，期间正门无人进入。
+            steps:
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 我是声学工程师陆声遥。蜡筒修复室日常必须保持 18°C，太热蜡筒会软化。可温湿度日志显示 21:44:10 设定被改成 40°C，22:36:20 才改回 18°C。
+              - type: add_profile
+                profile: lu_shengyao
+              - type: add_evidence
+                evidence: p139_repair_room_temp_log
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 改温走的是基金会远程运维后台，账号 shao_wenyuan，两次操作都通过邵文渊本人手机令牌动态码；现场本地面板被溶剂擦过，没有指纹。
+              - type: add_evidence
+                evidence: p150_remote_heating_log
+              - type: dialogue
+                speaker: suye
+                text: 21:44 改温，正好在 21:40 死亡推测之后四分钟；22:36 切回时叶清禾还在编目室，22:42 才刷正门。有人杀了人，再让尸体在 40°C 里慢慢冷却，把死亡时间往后推。
+          - id: weapon
+            name: 黄铜音叉与血迹
+            desc: 1.6 公斤音叉握柄底端形成 3.2 厘米圆形伤；握柄被擦净，血迹只在底端单侧，叉臂无甩溅；叶清禾指纹只在叉颈。
+            steps:
+              - type: dialogue
+                speaker: shi_yan
+                text: 我是铜字修复师石岩。这只 A=440 黄铜音叉重 1.6 公斤，握柄是直径 3.2 厘米的圆柱，底端平齐；底端沾着钟叙白的血、毛发和脑组织，与后枕圆形凹陷完全咬合。
+              - type: add_evidence
+                evidence: p140_tuning_fork
+              - type: dialogue
+                speaker: shi_yan
+                text: 握柄中段被溶剂擦净，没有任何指纹；叉身和叉颈有叶清禾的指纹。血迹只集中在握柄底端单侧，叉臂没有甩溅血点，这不像握柄连续挥击。
+              - type: add_evidence
+                evidence: p141_fork_blood_pattern
+              - type: dialogue
+                speaker: suye
+                text: 如果叶清禾真是握柄打人，握柄上为什么没有她的指纹？如果她只是蹲下时碰到滚到脚边的叉颈，血又为什么只在凶手擦不到或没在意的底端？
+          - id: cylinder
+            name: 百年第一声蜡筒与材料
+            desc: 展出的“百年第一声”在 40°C 下不变形，材质为环氧树脂与铝粉涂层，内圈刻 HSM-2024；音频含 50Hz 市电哼声，1926 年不可能出现。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。展盒标签写“1926 年开楼第一声·原件”，钟馆长 20:30 把它取到修复室，说要为明天封存礼做最后检测。
+              - type: add_evidence
+                evidence: p142_first_cylinder
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 可这枚蜡筒在 38°C 到 40°C 放近一小时，外壁一点没软，内圈还有注塑合缝和 HSM-2024 微刻。材料检测是环氧树脂加铝粉涂层，不是 1926 年的蜡。
+              - type: add_evidence
+                evidence: p143_cylinder_material_report
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 频谱里还有稳定 50Hz 交流哼声和 16kHz 采样镜像；钟楼 1958 年才通电，1926 年人力敲钟、机械号筒录音，不可能录进市电哼声。
+              - type: dialogue
+                speaker: suye
+                text: 所以“百年第一声”不是百年原件，而是现代仿品；凶手把房间升到 40°C，反而帮我们验出了它——真蜡筒早该化了。
+          - id: archive
+            name: 馆藏注销单与仿制订单
+            desc: 1978 年原版蜡筒霉损注销，2005 年邵文渊签字改回“原件在展”；海雾声学模型厂订单承制树脂仿古蜡筒，联系人与付款均为邵文渊。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。1978 年库房漏水，1926 年原版蜡筒霉变、声槽脱落，已注销馆藏，只剩空盒；可 2005 年目录又被改成“原件在展·状态良好”，签字人是刚接手基金会的邵文渊。
+              - type: add_profile
+                profile: shao_wenyuan
+              - type: add_evidence
+                evidence: p144_collection_writeoff
+              - type: dialogue
+                speaker: archivist
+                text: 旧档里还夹着海雾声学模型厂的订单副本：树脂仿古蜡筒 3 枚，内圈刻 HSM-2024，联系人邵文渊，送货到基金会办公室，18 万费用由“文渊文化”支付。
+              - type: add_evidence
+                evidence: p145_replica_order
+              - type: dialogue
+                speaker: suye
+                text: 1978 年原版已毁，2005 年邵文渊签字改回原件，两年前又订做树脂赝品；他比任何人都清楚明早封存礼一旦播放并鉴定，“百年第一声”就会当众露馅。
+          - id: fund
+            name: 600 万基金与 1926 套预售
+            desc: 600 万修复基金流入邵文渊实控的文渊文化，18 万付仿制订单；1926 套“原版灌录”复刻蜡筒预售 1155.6 万；钟叙白讲稿原定封存礼公开鉴定并冻结。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是财政监理方知微。600 万“百年钟声数字修复基金”分三笔拨给文渊文化，邵文渊是实际控制人；其中 18 万付了声学模型厂的仿古蜡筒订单，其余以咨询费转进关联账户，没有一项真实修复成果。
+              - type: add_evidence
+                evidence: p146_fund_ledger
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 基金会还以“原版第一声直接灌录”预售 1926 套复刻蜡筒，每套 6000 元，共 1155.6 万，收款账户也是文渊文化。
+              - type: add_evidence
+                evidence: p147_presale_ledger
+              - type: dialogue
+                speaker: archivist
+                text: 钟馆长明早 09:00 的封存礼讲稿已写好：当众宣布展品是树脂赝品、1978 年原版已注销、600 万基金与 1926 套预售须冻结并移交检方；若他未能到场，副本交苏律师和我。
+              - type: add_evidence
+                evidence: p148_sealing_event_script
+              - type: dialogue
+                speaker: suye
+                text: 21:06 拟好讲稿，21:18 邵文渊到修复室，21:36 争执升级，21:40 钟叙白遇害；这四分钟就是 600 万基金和 1155.6 万预售的生死线。
+          - id: schedule
+            name: 彩排舞台、货梯与讲稿
+            desc: 邵文渊 21:15 离台、21:58 回台；理事长卡 21:20—21:56 刷开藏品货梯直达三层；21:44 远程升温；正门只有叶清禾 22:42 记录。
+            steps:
+              - type: dialogue
+                speaker: zhu_qinghe
+                text: 我是封存礼策展人祝清和。21:15 邵理事长说去馆里检查“第一声”备份蜡筒，离开彩排舞台，直到 21:58 才回来，期间由我代主持；对讲机 21:16 到 21:57 都没有他的声音。
+              - type: add_profile
+                profile: zhu_qinghe
+              - type: add_evidence
+                evidence: p151_stage_departure_record
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。正门没有邵理事长记录，但藏品货梯不经过门卫室；货梯日志显示他的理事长卡 21:20:15 上三层，21:56:40 才回一层。
+              - type: add_evidence
+                evidence: p149_freight_elevator_log
+              - type: dialogue
+                speaker: suye
+                text: 21:15 离台，21:20 进货梯，21:40 行凶，21:44 远程把修复室升到 40°C，21:56 乘货梯离开，21:58 回到舞台；而叶清禾 22:42 才第一次刷开正门。时间线闭合了。
+      - type: dialogue
+        speaker: suye
+        text: 邵文渊为掩盖“百年第一声”是树脂赝品、600 万基金与 1155.6 万复刻预售，21:40 在修复室用音叉击杀钟叙白，再远程把房间升到 40°C 拖慢尸冷、伪造 22:00 后的死亡时间，把 22:42 入室的叶清禾变成替罪羊。
+      - type: gate
+        text: 两日终审前还缺关键证物。请把现场与草稿、尸温、恒温远程日志、音叉血迹、蜡筒材料、注销单与仿制订单、基金预售、舞台与货梯记录再查一遍。
+        fallback: investigation14
+        requiresEvidence:
+          - p137_archive_scene
+          - p138_autopsy_temp
+          - p139_repair_room_temp_log
+          - p140_tuning_fork
+          - p141_fork_blood_pattern
+          - p142_first_cylinder
+          - p143_cylinder_material_report
+          - p144_collection_writeoff
+          - p145_replica_order
+          - p146_fund_ledger
+          - p147_presale_ledger
+          - p148_sealing_event_script
+          - p149_freight_elevator_log
+          - p150_remote_heating_log
+          - p151_stage_departure_record
+          - p152_victim_drafts
+        requiresProfiles:
+          - zhong_xubai
+          - ye_qinghe
+          - shao_wenyuan
+          - lu_shengyao
+          - zhu_qinghe
+          - yin_zhibai
+      - type: goto
+        scene: trial14_day1
+
+  - id: trial14_day1
+    title: 终审第一日 · 40°C 修复室与百年第一声
+    music: turnabout
+    background: courtroom
+    day: 35
+    location: 海雾镇旧法院 · 百年钟声档案馆特别法庭
+    turnabout: A66
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。百年钟声封存礼前夜，钟声档案馆总编纂钟叙白死在蜡筒修复室，见习编目员叶清禾被控故意杀人并盗窃馆藏。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 叶清禾 22:42 刷卡进入修复室，22:45 报警；现场只有她，黄铜音叉有她的指纹和死者血迹。她为偷换“百年第一声”蜡筒、掩盖倒卖文物，用音叉击杀钟叙白。
+      - type: dialogue
+        speaker: suye
+        text: 检方把初检的 22:00 到 22:40 当成铁律，可现场室温 38°C、恒温日志显示房间被远程升到 40°C。尸冷变慢会推迟死亡时间；音叉血迹、蜡筒材料与理事长离台的 43 分钟，会重建出完全不同的 21:40。
+      - type: dialogue
+        speaker: judge
+        text: 准许辩护方先进行案件重建，再传召第一日证人。
+      - type: mechanism
+        id: m_c14_reconstruction
+        kind: reconstruction
+        prompt: 【A10 案件重建】用尸温、30 秒室温日志、音叉伤痕与蜡筒材料，重建 21:40 的修复室，指出检方重建中的四处错误。
+        consult: 四组关键：40°C 室温与尸冷、音叉握柄底端与指纹位置、21:44 远程账号、40°C 下不变形的树脂赝品。
+        rounds:
+          - prompt: 第一处重建：钟叙白的真实死亡时间是什么时候？
+            correct:
+              - r_time14
+            hint: 修复室 21:44—22:36 被设定 40°C；按 40°C 环境重算尸冷，死亡窗口 21:20—21:50，最可能 21:40；叶清禾 22:42 才刷正门。
+            targets:
+              - id: r_time14
+                name: 21:20—21:50，最可能 21:40；40°C 室温使尸冷变慢，初检 22:00—22:40 偏晚
+                desc: 尸温报告修正 + 21:44 远程改温日志 + 22:42 入室记录
+              - id: r_time15
+                name: 22:00—22:40，叶清禾 22:42 入室后立即行凶
+                desc: 按平常 18°C 的初检结果，未计入 40°C 室温
+              - id: r_time16
+                name: 22:42—22:45，叶清禾入室后三分钟内行凶
+                desc: 与尸温、尸斑及 21:36 草稿冲突
+            success:
+              - type: narration
+                text: 重建修正：钟叙白 21:40 左右遇害，21:44 邵文渊远程把修复室升到 40°C，尸体在高温中冷却变慢，初检才误判为 22:00—22:40。
+          - prompt: 第二处重建：凶器音叉是怎样被使用的，叶清禾的指纹为什么在叉颈？
+            correct:
+              - r_fork14
+            hint: 音叉重 1.6 公斤，握柄底端直径 3.2 厘米；握柄被擦净无指纹，血迹只在底端单侧，叉臂无甩溅，叶清禾指纹只在叉颈。
+            targets:
+              - id: r_fork14
+                name: 凶手握音叉握柄、以底端重击一次后擦净握柄；叶清禾事后碰到滚落脚边的叉颈
+                desc: 底端圆形伤 + 握柄擦净 + 指纹仅在叉颈 + 无甩溅
+              - id: r_fork15
+                name: 叶清禾握住音叉握柄连续击打，血迹溅满叉臂
+                desc: 与握柄无指纹、叉臂无甩溅血冲突
+              - id: r_fork16
+                name: 钟叙白自己摔倒撞上音叉底端
+                desc: 后枕圆形凹陷为单次重击，现场无摔倒碰撞条件
+            success:
+              - type: narration
+                text: 重建修正：凶手以音叉握柄底端一次重击，随后擦净握柄；叶清禾蹲下时只碰到滚落脚边的叉颈，所以握柄无指纹、叉颈有她的指纹。
+          - prompt: 第三处重建：谁在何时把修复室改成 40°C？
+            correct:
+              - r_heat14
+            hint: 21:44:10 账号 shao_wenyuan 通过邵文渊本人手机令牌改温；22:36:20 切回；本地面板无指纹，本地无法覆盖远程。
+            targets:
+              - id: r_heat14
+                name: 21:44:10 邵文渊用本人手机令牌远程设为 40°C，22:36:20 切回 18°C
+                desc: 远程日志 + 动态码二次验证 + 邵文渊账号
+              - id: r_heat15
+                name: 钟叙白为修复蜡筒自己把房间升到 40°C
+                desc: 蜡筒修复须 18°C，40°C 会毁掉真蜡筒
+              - id: r_heat16
+                name: 叶清禾 22:42 入室后打开热风，让尸体继续升温
+                desc: 改温发生在 21:44，比叶清禾入室早 58 分钟
+            success:
+              - type: narration
+                text: 重建修正：21:44:10 邵文渊在离开修复室前用本人手机令牌远程升温，22:36:20 切回；这既拖慢尸冷，也恰好发生在他 21:20—21:56 的货梯行程内。
+          - prompt: 第四处重建：“百年第一声”蜡筒为什么在 40°C 修复室没有软化？
+            correct:
+              - r_wax14
+            hint: 现场蜡筒在 38—40°C 完好无损，内圈有注塑合缝与 HSM-2024；材料检测是环氧树脂加铝粉，不是石蜡或蜂蜡。
+            targets:
+              - id: r_wax14
+                name: 它不是 1926 年蜡筒，而是环氧树脂仿品；真蜡筒在 40°C 会软化变形
+                desc: 耐热 + 注塑合缝 + HSM-2024 + 环氧树脂
+              - id: r_wax15
+                name: 它是真蜡筒，只是用了耐高温石蜡配方
+                desc: 1926 年蜡筒无此配方，且材料检测无蜡
+              - id: r_wax16
+                name: 钟叙白为保护赝品故意把房间加热做旧
+                desc: 与 18°C 保存规程、远程账号记录冲突
+            success:
+              - type: narration
+                text: 重建修正：“百年第一声”在 40°C 不变形，反而暴露它是现代树脂赝品；凶手想用高温伪造死亡时间，却让赝品在“高温验真”中现形。四段重建完成：21:40 行凶，21:44 升温，22:42 叶清禾被引来当替罪羊。
+      - type: testimony
+        id: t109
+        title: 门卫老赵与夜巡员尹知白 · 22:42 的正门与滚落的音叉
+        speaker: guard
+        health: 5
+        consult: 22:42 正门刷卡、谁先发现尸体、现场温度、音叉与蜡筒的位置、是否存在其他出入口。
+        witnesses:
+          - id: guard
+            name: 门卫老赵
+          - id: yin_zhibai
+            name: 文保科夜巡员尹知白
+        intro:
+          - type: narration
+            text: 老赵拿着正门门禁单，尹知白抱着夜巡记录本；两人都记得 22:45 冲进修复室时扑面而来的热浪。
+        statements:
+          - id: t109-s1
+            speaker: guard
+            witness: guard
+            text: 修复室正门 22:42 到 22:47 只有叶清禾的见习卡记录，所以整晚只有她进过修复室，凶手只能是她。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: think
+                text: 正门没有，不代表货梯没有；三层修复室走廊连着藏品货梯。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 货梯归谁管？门卫室能看到货梯刷卡记录吗？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 货梯是藏品调拨专用，不经过门卫室，我……我没查。
+          - id: t109-s2
+            speaker: yin_zhibai
+            witness: yin_zhibai
+            text: 我 22:46 进门时，钟馆长倒在修复台旁，后脑有血，黄铜音叉滚在他左脚边；叶清禾蹲在旁边，手上是血。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 我跟着进去，第一感觉就是屋里热得不正常，像开了热风。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 音叉当时在叶清禾手里，还是在地上？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: think
+                text: 滚在地上，靠近她脚边；她手上有血，但她没握着音叉。
+          - id: t109-s3
+            speaker: guard
+            witness: guard
+            text: 修复室平时一直 18°C，门又锁着，没人能提前把房间加热到 40°C。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: normal
+                text: 可墙上的温湿度表确实停在 38°C，修复台显示 40°C。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 恒温系统有没有远程控制功能？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 那个是基金会捐赠的新系统，具体谁能远程改我不知道。
+          - id: t109-s4
+            speaker: yin_zhibai
+            witness: yin_zhibai
+            text: 修复室只有正门，窗户是封死的，不可能有人绕过正门进出。
+            reactions:
+              - speaker: guard
+                emotion: think
+                text: 走廊尽头……好像还有一部货梯门。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 修复室走廊的货梯通向哪里？谁能刷开？
+              - type: dialogue
+                speaker: guard
+                emotion: normal
+                text: 货梯一层直达三层走廊，只有基金会理事和藏品管理员有卡。
+        rules:
+          - statement: t109-s1
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门确实只有叶清禾 22:42:10 进入，但藏品货梯日志显示邵文渊理事长卡 21:20:15 上三层、21:56:40 离开；只看正门才漏掉了真正的入室者。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 理事长卡……21:20 就上了三层？
+          - statement: t109-s2
+            evidence: p137_archive_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片也拍到音叉滚在死者左脚旁而不是叶清禾手中，蜡筒开盒放在台上完好无损，室温计停在 38°C；她不是持凶器行凶的姿势。
+              - type: dialogue
+                speaker: yin_zhibai
+                text: 我确认，音叉是在地上，她手上是扶尸体时沾的血。
+          - statement: t109-s3
+            evidence: p150_remote_heating_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 恒温系统 21:44:10 被邵文渊手机令牌绑定的账号远程改成 40°C，22:36:20 才切回 18°C；根本不需要有人留在房间。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 远程改的？21:44 那时候叶清禾还没进钟楼啊。
+          - statement: t109-s4
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 藏品货梯日志写明邵文渊理事长卡 21:20:15 进入三层修复室走廊，21:56:40 才离开；这就是绕过正门的通道。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 我漏查了货梯记录……21:20 到 21:56，他一直在三层。
+      - type: testimony
+        id: t110
+        title: 法医韩青与声学工程师陆声遥复审 · 尸温与 21:40
+        speaker: medical
+        health: 5
+        consult: 初检死亡时间、40°C 室温对尸冷的影响、圆形凹陷与音叉形状、修正后的窗口。
+        witnesses:
+          - id: medical
+            name: 法医韩青
+          - id: lu_shengyao
+            name: 声学工程师陆声遥
+        intro:
+          - type: narration
+            text: 韩青把初检报告与修正计算并排放在证物台上，陆声遥调出修复室温湿度曲线；两条线在 21:44 同时出现明显转折。
+        statements:
+          - id: t110-s1
+            speaker: medical
+            witness: medical
+            text: 我坚持初检结论：钟叙白死于 22:00 到 22:40，尸温不会因为房间热一点就差四十多分钟。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: normal
+                text: 可房间不是热一点，是 40°C，整整持续了 52 分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果 22:00 前尸体已经在 40°C 房间，尸温会怎样？
+              - type: dialogue
+                speaker: medical
+                emotion: think
+                text: 环境温度接近体温，尸冷会明显变慢，初检时间会偏晚。
+          - id: t110-s2
+            speaker: medical
+            witness: medical
+            text: 后脑是直径 3.2 厘米的圆形凹陷，可音叉是双叉，只会打出两条平行伤，不可能形成圆形伤，凶器应该不是音叉。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: normal
+                text: 音叉最重的不是叉臂，是 1.6 公斤的握柄底端。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 音叉握柄的直径是多少？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: normal
+                text: 3.2 厘米黄铜圆柱，底端平齐，正好能打出 3.2 厘米圆形凹陷。
+          - id: t110-s3
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 修复室恒温记录一直正常保持 18°C，那晚根本没有高温。
+            reactions:
+              - speaker: medical
+                emotion: think
+                text: 可我到场时墙上的温度计显示 38°C。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 温湿度日志 21:44 到 22:36 的记录是多少？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: 被改成了 40°C……我先前只看了日常设定栏。
+          - id: t110-s4
+            speaker: medical
+            witness: medical
+            text: 就算按 40°C 重算，死亡时间也只会在 22:00 前后，绝不可能早到 21:40。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: shock
+                text: 按 40°C 环境重算，尸冷曲线不是只提前十几分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 请当庭说明，以 40°C 环境重新计算，死亡窗口是什么？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 21:20 到 21:50，最可能 21:40；我先前按 18°C 估算才得到 22:00 到 22:40。
+        rules:
+          - statement: t110-s1
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检报告修正栏写得很清楚：按修复室实际 40°C 重算，死亡窗口是 21:20 到 21:50，最可能 21:40；初检 22:00 到 22:40 建立在 18°C 的错误前提上。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 初检前提确实错了……我应按实际室温修正。
+          - statement: t110-s2
+            evidence: p140_tuning_fork
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 音叉重 1.6 公斤，握柄是直径 3.2 厘米的黄铜圆柱；底端沾有死者血迹、毛发和脑组织，与 3.2 厘米圆形凹陷完全咬合。双叉不会造成圆形伤，握柄底端会。
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 凶器就是音叉，但用的是握柄底端。
+          - statement: t110-s3
+            evidence: p139_repair_room_temp_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 温湿度日志显示 21:44:10 设定由 18°C 改为 40°C，22:36:20 才恢复；现场 22:46 仍有 38°C，热风出风口还有热气。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: 我重新核对，记录确实被远程改过。
+          - statement: t110-s4
+            evidence: p139_repair_room_temp_log
+            turnabout: A66
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！修复室 21:44—22:36 实际维持 40°C，尸冷减慢使初检偏晚；按 40°C 修正，死亡窗口 21:20—21:50、最可能 21:40。叶清禾 22:42 才到，21:40 的真凶另有其人！
+              - type: dialogue
+                speaker: medical
+                emotion: shock
+                text: 21:40……那她 22:42 进门时，钟馆长已经死去一个小时了。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: shock
+                text: 21:44 远程升温，正好在死亡之后四分钟。
+      - type: testimony
+        id: t111
+        title: 档案员林墨与策展人祝清和 · 封存礼与百年第一声
+        speaker: archivist
+        health: 5
+        consult: “百年第一声”的来源与馆藏记录、封存礼流程、钟叙白取走蜡筒的原因、展品耐热表现。
+        witnesses:
+          - id: archivist
+            name: 档案员林墨
+          - id: zhu_qinghe
+            name: 封存礼策展人祝清和
+        intro:
+          - type: narration
+            text: 林墨把锦盒与馆藏目录放在证物台上，祝清和翻开明早封存礼的流程册；蜡筒标签“1926 年开楼第一声·原件”格外醒目。
+        statements:
+          - id: t111-s1
+            speaker: archivist
+            witness: archivist
+            text: 这枚蜡筒是 1926 年开楼原件，馆藏目录一直写“原件在展”，从未被注销或替换。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: normal
+                text: 封存礼最大卖点就是这件百年原件。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 1978 年库房旧账有没有关于它的记录？
+              - type: dialogue
+                speaker: archivist
+                emotion: think
+                text: 我查到一份注销单……但后来的目录又改回原件在展。
+          - id: t111-s2
+            speaker: zhu_qinghe
+            witness: zhu_qinghe
+            text: 钟馆长 20:30 取走蜡筒只是为封存礼做例行调试，他说明早要播放最完美的钟声。
+            reactions:
+              - speaker: archivist
+                emotion: think
+                text: 可他下午还让我准备材料检测的副本。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 封存礼流程册上，钟馆长讲稿的标题是什么？
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: sweat
+                text: 原稿标题是《百年第一声鉴定通告》……他说要当众公布检测结果。
+          - id: t111-s3
+            speaker: zhu_qinghe
+            witness: zhu_qinghe
+            text: 21:00 彩排时钟馆长没出现，但应该只是路上耽搁；他不可能在跟谁争执。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 他工作手机草稿里 21:18 写着“邵理事长已到修复室”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:00 后钟馆长的手机草稿写了什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 21:18 邵理事长已到修复室；21:36 他动怒了，要抢鉴定报告，快通知林墨。
+          - id: t111-s4
+            speaker: archivist
+            witness: archivist
+            text: 蜡筒在 40°C 修复室放了一小时都没变形，正说明它是保存良好的真蜡筒。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: normal
+                text: 真蜡筒不是遇热会软吗？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 材料检测和频谱报告怎么说？
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 材料是环氧树脂，内圈有注塑合缝和 HSM-2024；频谱有 50Hz 市电哼声，1926 年不可能有。
+        rules:
+          - statement: t111-s1
+            evidence: p144_collection_writeoff
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 1978 年注销单写明原版蜡筒霉变、声槽脱落、注销馆藏，只留空盒；2005 年邵文渊接手基金会后签字改回“原件在展”，所以目录在说谎。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 1978 年就注销了……那现在展出的到底是什么？
+          - statement: t111-s2
+            evidence: p148_sealing_event_script
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟叙白讲稿写明 09:00 先播放第一声，再宣布展品是树脂赝品、1978 年原版已注销、600 万基金与 1926 套预售须冻结并移交检方；这不是例行调试，是公开揭假。
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: shock
+                text: 他要在封存礼上揭假……那预售和基金全完了。
+          - statement: t111-s3
+            evidence: p152_victim_drafts
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟叙白未发短信草稿 21:18 写“邵理事长已到修复室，先谈第一声鉴定”，21:36 写“他动怒了，他要抢鉴定报告”；说明他 21:00 后就在修复室与邵文渊争执。
+              - type: dialogue
+                speaker: archivist
+                text: 手机还停在草稿箱，最后一句没发出来。
+          - statement: t111-s4
+            evidence: p143_cylinder_material_report
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 真蜡筒在 40°C 会软化，现场蜡筒却完好，因为它根本不是蜡：材料是环氧树脂加铝粉涂层，内圈 HSM-2024，频谱还有 1926 年不可能出现的 50Hz 市电哼声。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 所以高温没有毁掉它，反而验出它是现代树脂赝品。
+      - type: testimony
+        id: t112
+        title: 铜字修复师石岩与声学工程师陆声遥复审 · 音叉与血迹
+        speaker: shi_yan
+        health: 5
+        consult: 音叉重量与伤痕、握柄指纹与擦拭痕、血迹分布、叶清禾指纹为何只在叉颈。
+        witnesses:
+          - id: shi_yan
+            name: 铜字修复师石岩
+          - id: lu_shengyao
+            name: 声学工程师陆声遥
+        intro:
+          - type: narration
+            text: 石岩把音叉与后脑伤痕拓片并排放在灯下，陆声遥举起叉颈与握柄的指纹照片；握柄中段明显比叉身干净。
+        statements:
+          - id: t112-s1
+            speaker: shi_yan
+            witness: shi_yan
+            text: 音叉最重的是双叉，握柄又细又轻，不可能造成 3.2 厘米圆形凹陷，凶器还要另找。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: normal
+                text: 握柄是实心黄铜，全叉 1.6 公斤，握柄底端直径正好 3.2 厘米。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 握柄底端有没有检出与伤口一致的组织？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: think
+                text: 有死者血迹、毛发和脑组织，底端弧度与凹陷吻合。
+          - id: t112-s2
+            speaker: shi_yan
+            witness: shi_yan
+            text: 既然音叉是凶器，握柄上一定留着挥击者的指纹；叶清禾的指纹在叉身，说明她就是挥击者。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: normal
+                text: 可握柄中段被擦得干干净净，一个指纹都没有。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 叉臂有没有挥击产生的甩溅血？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 没有，血只集中在握柄底端单侧。
+          - id: t112-s3
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 叶清禾的指纹只在叉颈与叉身，那是她事后碰到音叉才留下的，不能证明她握柄杀人。
+            reactions:
+              - speaker: shi_yan
+                emotion: think
+                text: 如果她只是碰到，为什么手上会有那么多血？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她碰到音叉前，手上有没有接触尸体？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: normal
+                text: 现场照片显示她跪在尸体旁，双手扶过钟馆长肩部，血迹是那时沾上的。
+          - id: t112-s4
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 音叉上全是喷溅血，说明叶清禾握着音叉连续击打了钟馆长。
+            reactions:
+              - speaker: shi_yan
+                emotion: shock
+                text: 鉴定报告不是这样写的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 血迹分布与指纹位置究竟支持谁？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 握柄被擦净、指纹只在叉颈、血迹只在底端单侧，只支持一次重击后擦拭，以及叶清禾事后触碰。
+        rules:
+          - statement: t112-s1
+            evidence: p140_tuning_fork
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 音叉重 1.6 公斤，握柄是直径 3.2 厘米黄铜圆柱；底端平齐并嵌有死者血迹、毛发与脑组织，与后枕圆形凹陷完全咬合。双叉打不出圆形伤，握柄底端可以。
+              - type: dialogue
+                speaker: shi_yan
+                text: 我确认，致命伤来自握柄底端。
+          - statement: t112-s2
+            evidence: p141_fork_blood_pattern
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 握柄中段有溶剂擦拭纹并被擦净，没有任何指纹；血迹只在底端单侧，叉臂无甩溅。叶清禾指纹只在叉颈，与“握柄挥击”相反。
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 如果她握柄打人，握柄上不可能连一枚指纹都没有。
+          - statement: t112-s3
+            evidence: p137_archive_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片显示音叉滚在死者左脚旁，叶清禾蹲在尸体肩侧、双手沾血；她供称扶过死者并碰到滚到脚边的叉颈，和指纹、血迹位置一致。
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 她不是持叉行凶，而是事后触碰。
+          - statement: t112-s4
+            evidence: p141_fork_blood_pattern
+            turnabout: A67
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！血迹只在握柄底端单侧，叉臂没有甩溅；握柄被溶剂擦净无指纹，叶清禾指纹只在叉颈。她只是事后碰到滚落脚边的音叉，真正握柄重击的人擦掉了指纹！
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 所以凶器是真的，挥击者却不是叶清禾。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: shock
+                text: 凶手擦净握柄，故意把音叉留在现场，让她的指纹替自己背锅。
+      - type: testimony
+        id: t113
+        title: 策展人祝清和与门卫老赵 · 21:15 离台的理事长
+        speaker: zhu_qinghe
+        health: 5
+        consult: 邵文渊在彩排舞台的行踪、21:15—21:58 的空档、对讲机记录、货梯与理事长卡。
+        witnesses:
+          - id: zhu_qinghe
+            name: 封存礼策展人祝清和
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 祝清和抱着舞台监督记录本，老赵拿着货梯刷卡单；21:15 与 21:58 两个时间被红笔圈在一起。
+        statements:
+          - id: t113-s1
+            speaker: zhu_qinghe
+            witness: zhu_qinghe
+            text: 21:00 到 22:40 邵理事长一直在广场舞台主持彩排，中间没离开过，几千观众都能作证。
+            reactions:
+              - speaker: guard
+                emotion: think
+                text: 可舞台到钟楼货梯只要几分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 舞台监督手写记录上，21:15 和 21:58 发生了什么？
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: sweat
+                text: 21:15 他说去检查第一声蜡筒备份离开，21:58 才回来，让我代主持。
+          - id: t113-s2
+            speaker: guard
+            witness: guard
+            text: 邵理事长整晚没走过正门，也没回过钟楼，我的访客簿可以证明。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: normal
+                text: 他回来时西装袖口有灰，说去后台搬了展板。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 回钟楼一定要走正门吗？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 三楼修复室走廊……连着藏品货梯，不经过正门。
+          - id: t113-s3
+            speaker: zhu_qinghe
+            witness: zhu_qinghe
+            text: 21:45 我在台上还听见邵理事长通过耳麦指示流程，他不可能同时在三层修复室。
+            reactions:
+              - speaker: guard
+                emotion: shock
+                text: 可对讲机频道 21:16 到 21:57 一直是静默。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:45 那条“指示”是谁在耳麦里说的？
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: sweat
+                text: 是……是后台播放的彩排预录提示音，我以为他还在频道里。
+          - id: t113-s4
+            speaker: guard
+            witness: guard
+            text: 货梯只给布展工人用，理事长不可能有货梯卡，更不可能刷开三层。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: think
+                text: 可基金会接手后，货梯权限归理事长办公室统一管理。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 货梯日志 21:20 到 21:56 刷的是谁的卡？
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 邵文渊理事长卡……21:20:15 上三层，21:56:40 回一层。
+        rules:
+          - statement: t113-s1
+            evidence: p151_stage_departure_record
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 舞台监督手写记录写明邵文渊 21:15 说去检查第一声蜡筒备份离台，21:58 才回，期间由祝清和代主持；他并没有全程在台上。
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: sweat
+                text: 我替他代了 43 分钟主持……
+          - statement: t113-s2
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门没有记录不等于没回钟楼：货梯日志显示他的理事长卡 21:20:15 到三层修复室走廊、21:56:40 返回一层，正好绕开正门门卫。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 他从货梯回了三层，我的访客簿当然看不到。
+          - statement: t113-s3
+            evidence: p151_stage_departure_record
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 对讲机记录显示 21:16 到 21:57 邵文渊频道静默、无舞台指令，21:58 才重新试音；21:45 的声音只是彩排预录提示，他本人不在频道里。
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: shock
+                text: 原来 21:45 的提示音是预录的……我被他骗了。
+          - statement: t113-s4
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 货梯日志明确记录邵文渊理事长卡 21:20:15 进入三层、21:56:40 离开；他不是没有卡，而是唯一在死亡时间前后刷开三层货梯的人。
+              - type: dialogue
+                speaker: guard
+                text: 记录上就是他的卡，我先前不知道货梯归基金会管。
+      - type: testimony
+        id: t114
+        title: 财政监理方知微与档案员林墨复审 · 600 万基金与 1155.6 万预售
+        speaker: fang_zhiwei
+        health: 5
+        consult: 600 万基金去向与成果、1926 套预售收款账户、钟叙白封存礼讲稿、邵文渊对馆藏目录的干预。
+        witnesses:
+          - id: fang_zhiwei
+            name: 财政监理方知微
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 方知微把三笔 600 万拨款凭证和预售流水摊开，林墨把钟叙白的封存礼讲稿压在旁边；收款方一栏反复出现“文渊文化”。
+        statements:
+          - id: t114-s1
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 600 万“百年钟声数字修复基金”全部用于原版第一声的修复与全息复原，账目合规、成果真实。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 可展出的蜡筒连蜡都不是。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这 600 万最终进了谁的账户，又支付了哪一笔订单？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 进了文渊文化，其中 18 万付给海雾声学模型厂……是仿古蜡筒模具费。
+          - id: t114-s2
+            speaker: archivist
+            witness: archivist
+            text: 1926 套“百年第一声”复刻蜡筒只是正常文创预售，货款全部进入基金会公账，和邵文渊个人无关。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: shock
+                text: 预售收款账户明明是文渊文化。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 预售总额是多少？宣传册声称录音来源是什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 1926 套，每套 6000 元，共 1155.6 万；宣传册写“由 1926 年原版蜡筒直接灌录”。
+          - id: t114-s3
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 钟馆长准备在封存礼上宣布修复大获成功，还要感谢邵理事长和基金会。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 他讲稿标题是《百年第一声鉴定通告》，不是感谢稿。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 讲稿要求 09:00 后做什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 当众宣布展品是树脂赝品、原版 1978 年已注销、600 万基金和 1926 套预售立即冻结并移交检方。
+          - id: t114-s4
+            speaker: archivist
+            witness: archivist
+            text: 邵理事长只是出资人，从没干涉馆藏目录、基金拨付和预售账户。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: normal
+                text: 可这些文件上全是他的签字与授权。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 馆藏目录 2005 年是谁签字改回“原件在展”？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 邵文渊……那时他刚接手基金会。
+        rules:
+          - statement: t114-s1
+            evidence: p146_fund_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水显示 600 万全部拨入邵文渊实控的文渊文化，18 万支付声学模型厂仿古蜡筒模具，其余以咨询费转入关联账户，没有一项真实修复成果。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我重新核对，确属套取专项基金。
+          - statement: t114-s2
+            evidence: p147_presale_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 预售账写明 1926 套、每套 6000 元，共 1155.6 万，收款账户是文渊文化，宣传册写“原版直接转录”；这不是正常文创，是用赝品冒充原件吸金。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 买家付的是百年原件的钱，收到的却是仿品转录。
+          - statement: t114-s3
+            evidence: p148_sealing_event_script
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟叙白讲稿写明次晨 09:00 要宣布展品是环氧树脂赝品、1978 年原版已注销、600 万基金与 1926 套预售须冻结并移交检方；一旦公开，邵文渊的资金与名声同时崩盘。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 所以钟馆长不是合作伙伴，是揭假的人。
+          - statement: t114-s4
+            evidence: p144_collection_writeoff
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 1978 年注销单写明原版已毁；2005 年正是邵文渊签字把目录改回“原件在展·状态良好”，等于由他亲手把赝品洗成百年原件。
+              - type: dialogue
+                speaker: archivist
+                text: 目录变更签字栏确实是邵文渊。
+      - type: testimony
+        id: t115
+        title: 见习编目员叶清禾与夜巡员尹知白 · 22:42 的发现
+        speaker: ye_qinghe
+        health: 5
+        consult: 叶清禾入室时间、门禁卡、如何触碰音叉、报警经过、修复室是否有其他出入口。
+        witnesses:
+          - id: ye_qinghe
+            name: 钟声档案馆见习编目员叶清禾
+          - id: yin_zhibai
+            name: 文保科夜巡员尹知白
+        intro:
+          - type: narration
+            text: 叶清禾换上干净的编目工装走上证人席，尹知白把 22:42 的刷卡单和现场照片放在台前；她说话时仍不敢看那枚音叉。
+        statements:
+          - id: t115-s1
+            speaker: ye_qinghe
+            witness: ye_qinghe
+            text: 我 22:42 进门看见钟馆长倒地，想拿音叉检查，所以握了握柄；握柄上的指纹应该是那时留下的。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: think
+                text: 可鉴定说握柄被擦得一个指纹都没有，她的指纹只在叉颈。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你到底碰了音叉的哪个部位？
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sad
+                text: 它滚在我脚边，我蹲下时手碰到叉颈，看见底端有血就吓得松手了，握柄我没握。
+          - id: t115-s2
+            speaker: ye_qinghe
+            witness: ye_qinghe
+            text: 修复室门是锁着的，我的见习卡刷不开，是尹巡员赶来后帮我开的门。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: shock
+                text: 门禁记录明明是你 22:42:10 自己刷卡开的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你的见习卡能不能刷开修复室正门？
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sweat
+                text: 能……我有正门权限，因为要送封存礼流程单；我刚才太害怕说错了。
+          - id: t115-s3
+            speaker: yin_zhibai
+            witness: yin_zhibai
+            text: 我进门时叶清禾双手是血，还握着音叉，肯定是她刚打完人还没松手。
+            reactions:
+              - speaker: ye_qinghe
+                emotion: shock
+                text: 我没有握音叉！我双手是扶钟馆长时沾的血！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片里音叉在谁手里？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: sweat
+                text: 照片里……音叉滚在钟馆长左脚旁，不在她手里。
+          - id: t115-s4
+            speaker: yin_zhibai
+            witness: yin_zhibai
+            text: 修复室只有正门，窗是封死的，所以 22:42 前绝不可能有人进去过。
+            reactions:
+              - speaker: ye_qinghe
+                emotion: think
+                text: 三层走廊尽头不是还有一部货梯吗？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 货梯通向哪里，谁能刷开？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: sweat
+                text: 货梯直达修复室走廊，理事长卡和藏品管理员卡都能刷开。
+        rules:
+          - statement: t115-s1
+            evidence: p141_fork_blood_pattern
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 音叉握柄中段被溶剂擦净，没有任何指纹；叶清禾的指纹只在叉颈，血迹也只在底端单侧。她碰到的是叉颈，不是握柄，更不是挥击。
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sad
+                text: 我真的只碰到叉颈，看到血就松手了。
+          - statement: t115-s2
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门记录显示 22:42:10 是叶清禾见习卡刷开修复室，22:47 与夜巡员一同离开；她确有正门权限，但不是提前入室。
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sweat
+                text: 我有正门权限，22:42 才第一次刷开。
+          - statement: t115-s3
+            evidence: p137_archive_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片清楚拍到音叉滚在钟叙白左脚旁，而不是握在叶清禾手里；她双手沾血是扶尸体时形成，袖口没有挥击喷溅。
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: shock
+                text: 照片里音叉确实在地上……我当时看错了。
+          - statement: t115-s4
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 藏品货梯直达三层修复室走廊，邵文渊理事长卡 21:20:15 进入、21:56:40 离开；所以 22:42 前完全有人从货梯进出，根本不必走正门。
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: shock
+                text: 21:20 到 21:56……正好是我还没巡到三层的空档。
+      - type: testimony
+        id: t116
+        title: 声学工程师陆声遥与档案员林墨复审 · 百年第一声是赝品
+        speaker: lu_shengyao
+        health: 5
+        consult: 蜡筒外观与耐热、内圈模具号、材质与频谱、1978 年注销单、仿制订单与付款人。
+        witnesses:
+          - id: lu_shengyao
+            name: 声学工程师陆声遥
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 陆声遥把“百年第一声”蜡筒、内圈微距照片与频谱图依次放上展台，林墨拿着 1978 年旧账和仿制订单副本站在一旁。
+        statements:
+          - id: t116-s1
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 蜡筒表面有螺旋声槽，标签写 1926 年开楼第一声，外观符合早期蜡筒，应该是原件。
+            reactions:
+              - speaker: archivist
+                emotion: think
+                text: 可它内圈有一条很直的合缝线。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 筒芯内圈还刻了什么？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: HSM-2024……还有注塑模具合缝。
+          - id: t116-s2
+            speaker: archivist
+            witness: archivist
+            text: 馆藏目录一直写“原件在展”，没有任何赝品替换或注销记录。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: normal
+                text: 可 1978 年旧账里夹着一张注销单。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 注销单写原版怎么了？
+              - type: dialogue
+                speaker: archivist
+                emotion: sad
+                text: 1978 年库房漏水，原版霉变、声槽脱落，注销后只剩空盒。
+          - id: t116-s3
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 音频频谱很干净，没有交流哼声，完全符合 1926 年机械号筒录音。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 报告上明明写着 50Hz 市电哼声。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 1926 年钟楼有没有接通市电？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: 钟楼 1958 年才通电……1926 年不可能有 50Hz 市电哼声。
+          - id: t116-s4
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 就算它 40°C 不变形、材质是环氧树脂，也可能是早年保护性复制品，不能证明是邵文渊造假。
+            reactions:
+              - speaker: archivist
+                emotion: angry
+                text: 可内圈 HSM-2024 是 2024 年第 3 号模具，仿制订单就压在旧账里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: HSM-2024 与哪张订单对得上？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 海雾声学模型厂两年前的订单：树脂仿古蜡筒 3 枚，HSM-2024，联系人邵文渊，18 万由文渊文化付款。
+        rules:
+          - statement: t116-s1
+            evidence: p142_first_cylinder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 蜡筒在 38—40°C 放置近一小时仍无软化、无声槽塌陷，内圈有注塑合缝与 HSM-2024 微刻；真 1926 年蜡筒不会这样。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: 我确认内圈是注塑合缝，不是手工蜡筒。
+          - statement: t116-s2
+            evidence: p144_collection_writeoff
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 1978 年注销单写明原版蜡筒霉变、声槽脱落并注销馆藏，只剩空盒；2005 年邵文渊签字把目录改回“原件在展·状态良好”。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 所以目录里的“原件”是后来改出来的。
+          - statement: t116-s3
+            evidence: p143_cylinder_material_report
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 材料与频谱报告检出稳定 50Hz 市电哼声、16kHz 采样镜像，材质为环氧树脂加铝粉；钟楼 1958 年才通电，1926 年机械录音不可能有这些。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: shock
+                text: 这些全是现代电气录音与数字回放特征，我先前没看完整报告。
+          - statement: t116-s4
+            evidence: p143_cylinder_material_report
+            turnabout: A68
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！“百年第一声”不是保护性复制品：材质为环氧树脂与铝粉涂层，声槽是模具压印，内圈 HSM-2024 与声学模型厂两年前订单一致，订单联系人和付款人都是邵文渊；1978 年真原版早已注销！
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 所以他先用赝品冒充原件，再拿它套取 600 万基金、预售 1926 套复刻蜡筒。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: shock
+                text: 40°C 没有毁掉它，反而让这枚树脂赝品彻底现形。
+      - type: dialogue
+        speaker: judge
+        text: 第一日庭审到此结束。明日继续审理邵文渊 21:15—21:58 的行踪、21:44 远程升温记录与叶清禾入室经过。
+      - type: goto
+        scene: trial14_day2
+
+  - id: trial14_day2
+    title: 终审第二日 · 百年第一声的终局与十四票
+    music: turnabout
+    background: courtroom
+    day: 36
+    location: 海雾镇旧法院 · 百年钟声档案馆特别法庭
+    turnabout: A70
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 继续开庭。第一日已确认钟叙白真正死亡窗口为 21:20—21:50、最可能 21:40，叶清禾 22:42 才进入修复室；检方仍坚持她可能提前从货梯入室，请双方继续举证。
+      - type: dialogue
+        speaker: yanduo
+        text: 即使死亡时间提前，叶清禾熟悉蜡筒编目，也可能提前走货梯进入、擦掉指纹后在 22:42 刷正门伪装发现尸体；邵文渊理事长 21:00 到 22:40 一直在彩排舞台，没有杀人时间。
+      - type: dialogue
+        speaker: suye
+        text: 那请看舞台监督记录、货梯刷卡记录，以及 21:44 把修复室改成 40°C 的手机令牌日志。叶清禾 22:42 前没进过修复室，而理事长在 21:20 到 21:56 恰好在三层。
+      - type: dialogue
+        speaker: judge
+        text: 传召第二日证人。先由钟楼文化基金会理事长邵文渊作证。
+      - type: testimony
+        id: t117
+        title: 基金会理事长邵文渊初审 · 彩排舞台的不在场
+        speaker: shao_wenyuan
+        health: 5
+        consult: 邵文渊 21:00—22:40 的行踪、基金与预售、是否进过修复室、音叉归属。
+        witnesses:
+          - id: shao_wenyuan
+            name: 钟楼文化基金会理事长邵文渊
+          - id: zhu_qinghe
+            name: 封存礼策展人祝清和
+        intro:
+          - type: narration
+            text: 邵文渊穿着深灰礼服走上证人席，先向审判长与旁听席鞠躬；祝清和抱着彩排记录坐在旁边，神情明显不安。
+        statements:
+          - id: t117-s1
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 21:00 到 22:40 我一直在钟楼广场彩排舞台主持封存礼，几千观众和工作人员都能作证，21:40 绝不可能在档案馆。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: think
+                text: 可舞台监督记录写着他 21:15 离开、21:58 才回来。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:15 到 21:58 这 43 分钟你在哪里？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 我……在后台核对流程，舞台太吵，我走开了一会儿。
+          - id: t117-s2
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我最支持钟馆长发布百年第一声，600 万修复基金和 1926 套复刻预售全部合规，钟馆长也很感谢基金会。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: shock
+                text: 可钟馆长讲稿写的是鉴定通告，要揭发展品是赝品。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 600 万基金最后拨给了哪家公司，又支付了哪一笔订单？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 文渊文化只是代为执行……18 万是正常的模型制作费。
+          - id: t117-s3
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我整晚没进过钟楼，也没进过修复室；我的理事长卡没有任何进入记录。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: shock
+                text: 货梯日志上明明有理事长卡。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 正门没有记录，藏品货梯呢？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 货梯是藏品管理员用的，我……我不清楚那晚谁拿了我的卡。
+          - id: t117-s4
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 那枚音叉是叶清禾个人做编目校准用的，我连它是铜是铁、有多重都不知道。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: normal
+                text: 音叉柄尾刻着“钟声档案馆·声学校准 03”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 音叉是馆内公有设备还是叶清禾个人物品？
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: normal
+                text: 馆内公有标准音叉，一直放在修复室声学校准台，谁都能拿。
+        rules:
+          - statement: t117-s1
+            evidence: p151_stage_departure_record
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 舞台监督记录写明你 21:15 说去检查第一声蜡筒备份离台，21:58 才回后台，期间由祝清和代主持；对讲机 21:16 到 21:57 也完全静默。
+              - type: dialogue
+                speaker: zhu_qinghe
+                text: 我替他代了 43 分钟，记录上写得清清楚楚。
+          - statement: t117-s2
+            evidence: p146_fund_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 600 万基金全部拨入你实控的文渊文化，其中 18 万支付海雾声学模型厂仿古蜡筒订单，其余以咨询费转入关联账户；钟叙白讲稿要当众揭假并冻结基金。
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: angry
+                text: 那是公司正常经营安排，和杀人无关！
+          - statement: t117-s3
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门没有记录，但藏品货梯日志显示你的理事长卡 21:20:15 刷入三层修复室走廊，21:56:40 才返回一层；这条通道不经过门卫室。
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 卡……卡可能被别人拿走了。
+          - statement: t117-s4
+            evidence: p140_tuning_fork
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 音叉柄尾清楚刻着“钟声档案馆·声学校准 03”，重 1.6 公斤，是馆内公有标准音叉，不是叶清禾个人工具。
+              - type: dialogue
+                speaker: zhu_qinghe
+                text: 修复室人人都能取用，和叶清禾个人无关。
+      - type: testimony
+        id: t118
+        title: 策展人祝清和与门卫老赵复审 · 21:15—21:58 的货梯与舞台
+        speaker: zhu_qinghe
+        health: 5
+        consult: 邵文渊离台时长、去了几层、理事长卡是否借人、手机令牌与草稿短信。
+        witnesses:
+          - id: zhu_qinghe
+            name: 封存礼策展人祝清和
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 祝清和把舞台监督手写页翻到 21:15 那一行，老赵把货梯刷卡单放到旁边；两处都写着同一张理事长卡。
+        statements:
+          - id: t118-s1
+            speaker: zhu_qinghe
+            witness: zhu_qinghe
+            text: 邵理事长只离开舞台不到五分钟，21:20 前就回来了，不可能在 21:40 到三层杀人。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 货梯记录上他 21:56 才离开三层。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 舞台监督记录写的离台和回台时间是几点？
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: sweat
+                text: 21:15 离台，21:58 回台，中间由我代主持。
+          - id: t118-s2
+            speaker: zhu_qinghe
+            witness: zhu_qinghe
+            text: 他说去一楼库房取备份蜡筒，没上三层，所以不可能去修复室。
+            reactions:
+              - speaker: guard
+                emotion: think
+                text: 可他的卡刷的是三层货梯。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 货梯能停哪几层？
+              - type: dialogue
+                speaker: guard
+                emotion: normal
+                text: 货梯只设一层藏品库和三层修复室走廊，中间不停。
+          - id: t118-s3
+            speaker: guard
+            witness: guard
+            text: 货梯记录只能证明卡，不能证明人；也许理事长把卡借给助理，自己一直在舞台。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: think
+                text: 可 21:44 修复室的远程温控还用了邵理事长本人手机令牌。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:18 钟叙白手机草稿写谁已到修复室？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 写“邵理事长已到修复室”……不是助理。
+          - id: t118-s4
+            speaker: guard
+            witness: guard
+            text: 所以理事长卡可能被偷用，手机也可能被助理保管，没有直接证据证明邵理事长 21:40 在三层。
+            reactions:
+              - speaker: zhu_qinghe
+                emotion: shock
+                text: 可 21:44 的远程升温、21:20 的货梯、21:18 的草稿全指着同一个人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 货梯卡、手机令牌、草稿和死亡时间，能不能拼成一个人？
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 21:20 进，21:40 死亡，21:44 远程升温，21:56 离开……全是他。
+        rules:
+          - statement: t118-s1
+            evidence: p151_stage_departure_record
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 舞台监督手写记录写明你 21:15 离开、21:58 返回，整整 43 分钟由你代主持；不是五分钟，21:40 他完全不在舞台。
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: sweat
+                text: 我确认记录，他确实走了 43 分钟。
+          - statement: t118-s2
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 货梯只通一层藏品库和三层修复室走廊，日志显示理事长卡 21:20:15 上三层、21:56:40 才回一层；他去的不是一楼库房，而是三层。
+              - type: dialogue
+                speaker: guard
+                text: 货梯中间不停，刷三层就是去了修复室走廊。
+          - statement: t118-s3
+            evidence: p150_remote_heating_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 21:44:10 的远程升温用邵文渊本人手机令牌动态码二次验证，登录设备是他办公室配发手机，无异地登录；卡和手机不可能同时被助理拿去还刚好配合。
+              - type: dialogue
+                speaker: zhu_qinghe
+                text: 而且 21:18 钟馆长亲手写“邵理事长已到修复室”。
+          - statement: t118-s4
+            evidence: p149_freight_elevator_log
+            turnabout: A69
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！21:15 离台、21:18 草稿写他已到修复室、21:20 理事长卡上三层、21:40 死亡、21:44 他手机令牌远程升温、21:56 货梯离开、21:58 回舞台——卡、手机、草稿与时间线全部锁定邵文渊本人！
+              - type: dialogue
+                speaker: zhu_qinghe
+                emotion: shock
+                text: 21:44 他人在三层，却用手机把房间改成 40°C……他是在给尸体保温！
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 我先前只查正门，才让他在货梯里来去无踪。
+      - type: testimony
+        id: t119
+        title: 财政监理方知微与档案员林墨复审 · 赝品资金链
+        speaker: fang_zhiwei
+        health: 5
+        consult: 600 万基金到底做了什么、1155.6 万预售款进了谁的口袋、1978 年旧档、仿制订单委托人。
+        witnesses:
+          - id: fang_zhiwei
+            name: 财政监理方知微
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 方知微把基金流水与预售收款账户并列，林墨把 1978 年旧账和仿制订单原件摊开；每一条资金都汇向同一家公司。
+        statements:
+          - id: t119-s1
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 600 万基金确实完成了“原版第一声全息复原”，展出的蜡筒就是修复成果，不存在套取。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 可那蜡筒是两年前才订做的树脂仿品。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 基金中有多少直接支付了海雾声学模型厂？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 18 万，名义是“模型制作”，实际是 3 枚树脂仿古蜡筒的模具费。
+          - id: t119-s2
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 1926 套复刻蜡筒预售款 1155.6 万全部进入基金会公账，没有流入邵文渊个人或关联公司。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 预售账上的收款账户是文渊文化。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 文渊文化的实际控制人是谁？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 邵文渊，银行 U 盾和授权都在他手里。
+          - id: t119-s3
+            speaker: archivist
+            witness: archivist
+            text: 1978 年旧账只写锦盒受潮，原版蜡筒一直保存在库，不可能在当年注销。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: normal
+                text: 可注销单写“声槽脱落、无法修复”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 注销单的鉴定结论与处理结果是什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: sad
+                text: 原版霉变、声槽脱落，注销馆藏，只留锦盒与标签。
+          - id: t119-s4
+            speaker: archivist
+            witness: archivist
+            text: 仿制订单是匿名客户下的，厂方不知道委托人和付款人，不能证明和邵文渊有关。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: normal
+                text: 订单副本上联系人一栏写着邵文渊。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 订单的送货地址和付款账户是什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 送货到基金会办公室，付款是文渊文化，附言还写“封存礼核心展品，40°C 不得软化”。
+        rules:
+          - statement: t119-s1
+            evidence: p146_fund_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 600 万全部拨入文渊文化，18 万付声学模型厂仿古蜡筒模具，其余以咨询费转进关联账户；所谓全息复原演示全基于伪造音频，没有真实修复成果。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我重新审计，确属以赝品成果套取专项基金。
+          - statement: t119-s2
+            evidence: p147_presale_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 预售账写明 1926 套、每套 6000 元、总额 1155.6 万，收款账户是文渊文化，宣传称“原版直接转录”，实际原版 1978 年已注销。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 这笔钱确实进了邵文渊控制的公司。
+          - statement: t119-s3
+            evidence: p144_collection_writeoff
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 1978 年注销单明确写原版蜡筒霉变、声槽脱落、无法修复并注销馆藏，仅留空盒；2005 年邵文渊签字把目录改回“原件在展”。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 我一直以为旧账只是受潮，原来注销单被压在目录后面。
+          - statement: t119-s4
+            evidence: p145_replica_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 订单副本联系人邵文渊，送货到基金会办公室，18 万由文渊文化支付，内圈 HSM-2024 与现场蜡筒微刻一致，附言还要求通过 40°C 检查不得软化。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 订单、付款、送货、模具号全部指向他本人。
+      - type: testimony
+        id: t120
+        title: 声学工程师陆声遥与铜字修复师石岩复审 · 树脂赝品与 50Hz 哼声
+        speaker: lu_shengyao
+        health: 5
+        consult: 树脂为何不变形、50Hz 哼声为何不可能是旧电线、HSM-2024 模具号、订单能否被冒名。
+        witnesses:
+          - id: lu_shengyao
+            name: 声学工程师陆声遥
+          - id: shi_yan
+            name: 铜字修复师石岩
+        intro:
+          - type: narration
+            text: 陆声遥把环氧树脂样片、频谱图和内圈微距照片并排展示，石岩举着音叉与陈列架；40°C 的记录成为赝品最好的显影剂。
+        statements:
+          - id: t120-s1
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 环氧树脂确实在 40°C 不变形，但这只能证明蜡筒是赝品，不能证明邵文渊订制。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 内圈 HSM-2024 和订单上的模具编号一模一样。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 订单是谁联系的，附言写了什么？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 联系人邵文渊，附言“封存礼核心展品，40°C 不得软化”。
+          - id: t120-s2
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 频谱里的 50Hz 哼声可能来自档案馆旧电线，不能说明录音是现代伪造。
+            reactions:
+              - speaker: shi_yan
+                emotion: think
+                text: 可 1926 年钟楼还没通电。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟楼哪一年接入市电？1926 年录音使用什么方式？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: 1958 年才通电；1926 年是人力敲钟、机械号筒蜡筒录音，不可能有 50Hz 交流哼声和数字采样镜像。
+          - id: t120-s3
+            speaker: shi_yan
+            witness: shi_yan
+            text: HSM-2024 是博物馆 2024 年保护性复制的批号，不是外面模型厂的模具号。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: shock
+                text: 可模型厂订单上明明白白写着 2024 年第 3 号模具。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 博物馆 2024 年有没有保护性复制记录？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sweat
+                text: 没有；反而是海雾声学模型厂 2024 年第 3 号模具，订单 18 万由文渊文化支付。
+          - id: t120-s4
+            speaker: lu_shengyao
+            witness: lu_shengyao
+            text: 就算订单写着邵文渊，也可能是别人冒用他的名义订做赝品。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 可付款账户也是文渊文化，还是邵文渊本人授权。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 18 万付款和送货地址有冒名迹象吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 没有，付款账户、送货地址、联系人全是邵文渊与文渊文化。
+        rules:
+          - statement: t120-s1
+            evidence: p145_replica_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 海雾声学模型厂订单写明树脂仿古蜡筒 3 枚、内圈 HSM-2024、联系人邵文渊，送货到基金会办公室，18 万由文渊文化支付，附言还专门要求 40°C 不得软化。
+              - type: dialogue
+                speaker: shi_yan
+                text: 所以他从下单时就知道这赝品要经受高温检查。
+          - statement: t120-s2
+            evidence: p143_cylinder_material_report
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报告写明稳定 50Hz 市电哼声、16kHz 采样镜像，属于现代电气录音与数字回放；钟楼 1958 年才通电，1926 年机械录音不可能有这些。
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: sweat
+                text: 我确认，旧电线解释不成立，只能是现代制作。
+          - statement: t120-s3
+            evidence: p145_replica_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 订单写明海雾声学模型厂 2024 年第 3 号模具、内圈刻 HSM-2024，博物馆没有任何 2024 年保护性复制记录。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 我收回，HSM-2024 就是模型厂模具号。
+          - statement: t120-s4
+            evidence: p145_replica_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 订单联系人、送货地址、付款账户全部是邵文渊与文渊文化，18 万付款有本人授权，没有任何冒名迹象；订单附言还写着“封存礼核心展品”。
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 从订货到付款都绕不开他。
+      - type: testimony
+        id: t121
+        title: 理事长邵文渊当庭翻供 · 去劝钟叙白但否认杀人
+        speaker: shao_wenyuan
+        health: 5
+        consult: 邵文渊为何去修复室、21:20—21:35 发生了什么、离开时室内温度、钟叙白是否活着。
+        witnesses:
+          - id: shao_wenyuan
+            name: 钟楼文化基金会理事长邵文渊
+          - id: yin_zhibai
+            name: 文保科夜巡员尹知白
+        intro:
+          - type: narration
+            text: 邵文渊终于改口承认进过修复室；他扶着证人台，试图把 21:40 说成自己离开后的激情杀人，尹知白皱眉翻着夜巡记录。
+        statements:
+          - id: t121-s1
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我改口：21:20 从货梯上三层，只是劝钟叙白别在封存礼上闹事；21:35 就离开，他还活着。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: think
+                text: 可货梯记录显示你 21:56 才离开三层。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:35 离开为什么货梯到 21:56 才刷出？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 我……我又在走廊待了一会儿，没再进修复室。
+          - id: t121-s2
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我走时房间还是 18°C，谁把恒温改成 40°C 我不知道；也许钟馆长自己修蜡筒弄错了。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: shock
+                text: 可 21:44 是你手机令牌远程改的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:44 你在哪里，手机在谁手里？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 我……手机一直在我身上，可能是不小心点到了。
+          - id: t121-s3
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我只和他争吵，没碰过音叉；我离开时他坐在恒温台边校蜡筒，还让我转告林墨明早照常播放。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: think
+                text: 可法医说 21:40 一击后他立即失去意识。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟叙白手机 21:36 最后一条草稿写什么？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: normal
+                text: “他动怒了，他要抢鉴定报告，快通知林墨把副本交苏……”后面没写完。
+          - id: t121-s4
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 21:40 左右我确实离开了，叶清禾 22:42 进去时钟馆长才刚死；她完全可能补上致命一击。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: shock
+                text: 死亡窗口最可能是 21:40，不是 22:42。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检为何确定伤后立即失去意识？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: normal
+                text: 3.2 厘米圆形凹陷造成颅骨粉碎和大出血，一次重击后不可能再说话或活动。
+        rules:
+          - statement: t121-s1
+            evidence: p152_victim_drafts
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟叙白 21:36 还在草稿里写“他动怒了，他要抢鉴定报告”，说明你 21:35 并没有离开；货梯记录也显示你到 21:56 才走。
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 那只是他单方面写的……我记错时间了。
+          - statement: t121-s2
+            evidence: p150_remote_heating_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 恒温后台记录 21:44:10 通过你本人手机令牌动态码二次验证，把修复室设为 40°C，22:36 才切回；本地面板无指纹，也不可能是钟叙白自己改。
+              - type: dialogue
+                speaker: yin_zhibai
+                text: 不小心点到不会连续两次验证，还正好改成 40°C。
+          - statement: t121-s3
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检确认钟叙白 21:40 左右遭单次重击，伤后迅速失去意识，不可能在 21:40 后坐着校蜡筒或让你转告林墨。
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: shock
+                text: 他……他当然不可能再说话。
+          - statement: t121-s4
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 死亡窗口 21:20—21:50、最可能 21:40，且仅一次致命重击；叶清禾 22:42 才进门，不可能对死去一小时的遗体“补上致命一击”。
+              - type: dialogue
+                speaker: yin_zhibai
+                text: 我确认，22:42 前修复室没有人。
+      - type: testimony
+        id: t122
+        title: 夜巡员尹知白与法医韩青复审 · 40°C 房间与远程账号
+        speaker: yin_zhibai
+        health: 5
+        consult: 22:42 前是否有人进入、现场温度、40°C 对尸冷与死亡窗口的影响。
+        witnesses:
+          - id: yin_zhibai
+            name: 文保科夜巡员尹知白
+          - id: medical
+            name: 法医韩青
+        intro:
+          - type: narration
+            text: 尹知白把温湿度计与夜巡记录摆在台前，韩青拿着修正后的尸温曲线；22:46 的热浪成了改写死亡时间的关键。
+        statements:
+          - id: t122-s1
+            speaker: yin_zhibai
+            witness: yin_zhibai
+            text: 22:42 前修复室没人，因为我一直守在正门楼梯口，没见任何人上去。
+            reactions:
+              - speaker: medical
+                emotion: think
+                text: 可三层走廊连着藏品货梯，不必经过正门。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你守的是哪条通道？三层还有什么入口？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: sweat
+                text: 我守正门楼梯；三层走廊尽头还有藏品货梯，我巡逻时没注意。
+          - id: t122-s2
+            speaker: yin_zhibai
+            witness: yin_zhibai
+            text: 屋里那么热，一定是叶清禾 22:42 进门后打开了恒温台热风，想毁掉蜡筒。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 可 21:44 温控日志就已经改成 40°C 了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 温控系统能不能远程改温？本地面板有没有指纹？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: sweat
+                text: 是基金会装的远程系统，本地面板被擦干净，没有指纹。
+          - id: t122-s3
+            speaker: medical
+            witness: medical
+            text: 就算实际室温 40°C，对尸冷影响也有限；死亡时间最多提前十分钟，应在 21:50 到 22:00。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: shock
+                text: 可 21:44 已经改温，21:36 钟馆长还在发草稿。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 请按 40°C 环境重新说明死亡窗口。
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 21:20 到 21:50，最可能 21:40；环境温度接近体温，尸冷速度显著下降。
+          - id: t122-s4
+            speaker: medical
+            witness: medical
+            text: 死亡窗口最早到 21:50，所以钟叙白 21:44 仍可能活着，邵文渊离开时他一定还有呼吸。
+            reactions:
+              - speaker: yin_zhibai
+                emotion: think
+                text: 可死亡窗口最可能 21:40，且伤口只有一次。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果 21:40 受击，21:44 还能说话吗？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 不能；颅骨粉碎并大量出血，伤后立即失去意识，21:40 后没有任何活动能力。
+        rules:
+          - statement: t122-s1
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 藏品货梯直达三层修复室走廊，不经过正门；日志显示邵文渊理事长卡 21:20:15 进入、21:56:40 离开，所以你守正门看不到他。
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: shock
+                text: 他走货梯，我守正门当然看不到。
+          - statement: t122-s2
+            evidence: p150_remote_heating_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 温控后台 21:44:10 由邵文渊本人手机令牌把修复室改为 40°C，22:36:20 切回；本地面板无指纹，叶清禾 22:42 还没到，怎么开热风？
+              - type: dialogue
+                speaker: yin_zhibai
+                emotion: sweat
+                text: 21:44……比她进门早了 58 分钟。
+          - statement: t122-s3
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检修正报告写明按 40°C 环境重算，死亡窗口为 21:20—21:50、最可能 21:40；不是只提前十分钟。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我确认修正值，最可能 21:40。
+          - statement: t122-s4
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报告写明后枕重击伤后迅速失去意识，无第二次击打；21:40 后钟叙白不可能说话、校蜡筒或活动。
+              - type: dialogue
+                speaker: medical
+                text: 所以 21:44 的升温只能是在处理已经死亡的遗体。
+      - type: testimony
+        id: t123
+        title: 见习编目员叶清禾与档案员林墨复审 · 22:42 入室到报警
+        speaker: ye_qinghe
+        health: 5
+        consult: 叶清禾 22:42 前在哪、是否触碰音叉、有没有远程温控权限、22:42 进门时钟叙白是否还活着。
+        witnesses:
+          - id: ye_qinghe
+            name: 钟声档案馆见习编目员叶清禾
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 叶清禾把封存礼流程单和见习卡放在台前，林墨翻开当晚编目室交接记录；22:42 的入室时间终于不再被扭曲。
+        statements:
+          - id: t123-s1
+            speaker: ye_qinghe
+            witness: ye_qinghe
+            text: 我 22:42 进门时钟馆长还有呼吸，我跪下去想扶他，手上才沾了血。
+            reactions:
+              - speaker: archivist
+                emotion: sad
+                text: 可法医说 21:40 重击后他立即失去意识。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你进门时有没有检查呼吸或脉搏？
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sad
+                text: 屋里很热，我叫他没反应，手碰到他肩颈都是凉的……我以为他只是昏倒。
+          - id: t123-s2
+            speaker: ye_qinghe
+            witness: ye_qinghe
+            text: 我碰了音叉握柄，所以握柄才没有我的指纹、只有叉颈有，对吗？
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 鉴定反了：握柄被擦净，指纹只在叉颈。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你碰的是音叉哪个部位？
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sweat
+                text: 叉颈，我蹲下时手碰到滚过来的叉颈，不是握柄。
+          - id: t123-s3
+            speaker: archivist
+            witness: archivist
+            text: 叶清禾是见习编目员，也能登录基金会远程温控后台，完全可能是她提前把房间改成 40°C。
+            reactions:
+              - speaker: ye_qinghe
+                emotion: shock
+                text: 我连远程后台账号都没有，只有编目系统见习权限。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 温控后台账号是谁的？登录方式是什么？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 账号 shao_wenyuan，必须邵文渊本人手机令牌动态码，见习编目员根本没有权限。
+          - id: t123-s4
+            speaker: archivist
+            witness: archivist
+            text: 正门 22:42 才开，叶清禾如果真有罪，只能开门后三分钟内杀完人、擦掉指纹再报警，太勉强了。
+            reactions:
+              - speaker: ye_qinghe
+                emotion: sad
+                text: 我进门时钟馆长已经没有任何反应，我立刻打电话叫尹巡员。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 法医修正后的死亡时间和入室时间差多久？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 死亡最可能 21:40，叶清禾 22:42 才进门，差了整整一小时。
+        rules:
+          - statement: t123-s1
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检确认钟叙白最可能 21:40 死亡，单次重击后立即失去意识、无法呼吸应答；叶清禾 22:42 见到的是已经死亡一小时的遗体。
+              - type: dialogue
+                speaker: ye_qinghe
+                emotion: sad
+                text: 我摸到他肩颈都是凉的……他那时已经走了。
+          - statement: t123-s2
+            evidence: p141_fork_blood_pattern
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 音叉握柄中段被溶剂擦净，没有指纹；叶清禾的指纹只在叉颈，血迹只在底端单侧，说明她只碰到叉颈，没有握柄挥击。
+              - type: dialogue
+                speaker: ye_qinghe
+                text: 我只碰了叉颈，看到血就松手了。
+          - statement: t123-s3
+            evidence: p150_remote_heating_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 远程温控账号是 shao_wenyuan，两次操作都要邵文渊本人手机令牌动态码，登录设备是他办公室配发手机；叶清禾没有后台账号，也没有令牌。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 见习编目员确实没有远程温控权限，是我想当然了。
+          - statement: t123-s4
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 死亡最可能 21:40，叶清禾 22:42 才首次刷卡进门，相差一小时；她进门后三分钟就报警，没有行凶时间，也没有挥击喷溅。
+              - type: dialogue
+                speaker: archivist
+                text: 时间上根本不可能是她。
+      - type: testimony
+        id: t124
+        title: 理事长邵文渊终审对质 · 第一声赝品与 21:40 音叉
+        speaker: shao_wenyuan
+        health: 5
+        consult: 邵文渊何时离开修复室、钟叙白何时死亡、音叉与指纹、远程升温、资金与赝品动机。
+        witnesses:
+          - id: shao_wenyuan
+            name: 钟楼文化基金会理事长邵文渊
+          - id: lu_shengyao
+            name: 声学工程师陆声遥
+        intro:
+          - type: narration
+            text: 邵文渊第三次站上证人席，领带已经松开；证物台上并排摆着树脂赝品、音叉、货梯记录和 21:44 的远程升温日志。
+        statements:
+          - id: t124-s1
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我 21:20 到三层后只劝了十分钟，21:30 就从货梯离开，绝不可能在 21:40 行凶。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: shock
+                text: 可货梯记录写你 21:56 才走。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:30 到 21:56 这 26 分钟你在哪里？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 我……在走廊接电话，没进修复室。
+          - id: t124-s2
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 我承认伪造第一声、套取基金是诈骗，但钟叙白 21:35 还活着；我走后叶清禾 22:42 才补了致命一击，杀人的不是我。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: normal
+                text: 法医说 21:40 一击后立即失去意识，22:42 不可能再补致命一击。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟叙白 21:36 的最后草稿写了什么？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: normal
+                text: “他动怒了，他要抢鉴定报告，快通知林墨……”4 分钟后钟叙白死亡。
+          - id: t124-s3
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 21:44 的温控指令不是我发的；当时手机在助理手里，动态码也可能被别人看见。
+            reactions:
+              - speaker: lu_shengyao
+                emotion: shock
+                text: 后台记录登录设备是你办公室配发手机，且无异地登录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 动态码认证和登录设备能不能伪造？
+              - type: dialogue
+                speaker: lu_shengyao
+                emotion: normal
+                text: 两次动态码都通过本人手机令牌，登录设备是邵文渊配发手机，没有异地或异常提醒。
+          - id: t124-s4
+            speaker: shao_wenyuan
+            witness: shao_wenyuan
+            text: 你们没有证据证明 21:40 那一击是我打的！音叉上没有我的指纹，我离开时他还活着，是叶清禾后来补了致命一击！
+            reactions:
+              - speaker: lu_shengyao
+                emotion: shock
+                text: 21:40 死亡、21:44 他用手机把房间改成 40°C……全对上了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你在 21:44 用手机把修复室改成 40°C，是为了什么？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: angry
+                text: 我、我只是想让蜡筒保持干燥……你们凭什么说那是给尸体保温！
+        rules:
+          - statement: t124-s1
+            evidence: p149_freight_elevator_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 货梯日志显示你的理事长卡 21:20:15 上三层、21:56:40 才返回一层；如果 21:30 就走了，21:30 到 21:56 的刷卡记录从哪里来？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: sweat
+                text: 我……我记错时间了。
+          - statement: t124-s2
+            evidence: p138_autopsy_temp
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检修正报告写明死亡窗口 21:20—21:50、最可能 21:40，3.2 厘米重击造成当场失去意识，只有一次重击；叶清禾 22:42 才入室，不可能补击。
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 21:40 之后钟叙白不可能再活着。
+          - statement: t124-s3
+            evidence: p150_remote_heating_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 21:44:10 和 22:36:20 两次温控操作均通过你本人手机令牌动态码，登录设备为你的配发手机，无异地登录；手机一直在你身上，怎么会被助理拿去？
+              - type: dialogue
+                speaker: shao_wenyuan
+                emotion: shock
+                text: 两次都是动态码……我忘了。
+          - statement: t124-s4
+            evidence: p150_remote_heating_log
+            turnabout: A70
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！你 21:20 从货梯进三层，21:36 仍与钟叙白争执，21:40 用音叉握柄底端一次重击杀人并擦净握柄，21:44 用手机令牌把修复室升到 40°C 拖慢尸冷、伪造 22:00 后死亡时间，21:56 离开，把 22:42 入室的叶清禾推成替罪羊！
+              - type: dialogue
+                speaker: suye
+                text: 你为掩盖“百年第一声”是树脂赝品、600 万修复基金与 1155.6 万复刻预售，宁愿让钟叙白死在揭假前夜；40°C 没能毁掉赝品，反而把它和你的手机令牌一起烤了出来。
+              - type: breakdown
+                speaker: shao_wenyuan
+                text: 我花了两年做旧、花了 18 万做模具、把 40°C 写进订单……最后却是我自己把房间加热，帮你们验出了树脂，也把我锁在 21:44！
+              - type: dialogue
+                speaker: judge
+                text: 尸温、室温日志、货梯与手机令牌、音叉伤痕、蜡筒材料与资金流水完全吻合，记录在案。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行终局辩论。十四名百年评议员仍被“叶清禾 22:42 入室用音叉杀人、死亡时间 22:00—22:40、百年第一声是真品”的检方摘要误导，请让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。本次百年钟声评议会共十四票，请辩护方开始终局辩论。
+      - type: mechanism
+        id: m_c14_final_debate
+        kind: final_debate
+        prompt: 【B10 终局辩论】十四名百年评议员仍相信“叶清禾 22:42 入室用音叉杀人、死亡时间 22:00—22:40、百年第一声是真品”。指出五组矛盾，翻转全部 14 票。
+        votes: 14
+        consult: 五组矛盾：40°C 尸温与 21:40、音叉握柄与叉颈指纹、树脂赝品与基金、理事长货梯与手机令牌、终局时间线。
+        rounds:
+          - prompt: 第一组矛盾：钟叙白究竟死在 22:00—22:40，还是 21:40？
+            correct:
+              - c14_d1
+            votes: 3
+            targets:
+              - id: c14_d1
+                name: 最可能 21:40；修复室 21:44—22:36 被远程升到 40°C，尸冷变慢使初检误判 22:00—22:40；叶清禾 22:42 才刷卡
+                desc: 尸温修正 + 温控日志 + 正门记录
+              - id: c14_d2
+                name: 22:00—22:40，叶清禾 22:42 入室后立即行凶
+                desc: 按 18°C 初检，未计入 40°C 室温
+              - id: c14_d3
+                name: 22:42—22:45，叶清禾三分钟内完成杀人擦指纹
+                desc: 与 21:36 草稿、尸斑尸温冲突
+            success:
+              - type: narration
+                text: 翻转 3 票：钟叙白 21:40 遇害，21:44 远程升温拖慢尸冷；叶清禾 22:42 才入室，初检的 22:00—22:40 是 40°C 室温制造的假象。
+          - prompt: 第二组矛盾：音叉上为什么有叶清禾指纹却没有握柄指纹？
+            correct:
+              - c14_d4
+            votes: 3
+            targets:
+              - id: c14_d4
+                name: 凶手握握柄以底端一次重击后擦净握柄；血迹只在底端单侧、叉臂无甩溅；叶清禾指纹只在叉颈，是事后碰到滚落脚边的音叉
+                desc: 底端 3.2cm 圆形伤 + 握柄无指纹 + 叉颈指纹
+              - id: c14_d5
+                name: 叶清禾握柄连续击打，事后擦掉自己指纹却忘了叉颈
+                desc: 与叉臂无甩溅、握柄擦拭纹冲突
+              - id: c14_d6
+                name: 钟叙白摔倒撞上音叉底端，叶清禾只是扶尸
+                desc: 单次重击圆形凹陷，不是摔倒能形成
+            success:
+              - type: narration
+                text: 翻转 3 票：音叉确实夺命，但凶手擦净握柄后留在现场；叶清禾只在叉颈留下指纹，是发现尸体后触碰滚落脚边的凶器。
+          - prompt: 第三组矛盾：“百年第一声”是真原件，还是套取 600 万与 1155.6 万的树脂赝品？
+            correct:
+              - c14_d7
+            votes: 3
+            targets:
+              - id: c14_d7
+                name: 树脂仿品，40°C 不变形；原版 1978 年注销；订单联系人与付款人为邵文渊；600 万基金与 1926 套预售共 1155.6 万流入文渊文化
+                desc: 材料 + 注销单 + 订单 + 基金预售
+              - id: c14_d8
+                name: 1926 年真蜡筒，耐高温配方所以不变形
+                desc: 材料检测无蜡，50Hz 哼声与 1926 年不符
+              - id: c14_d9
+                name: 叶清禾为倒卖馆藏伪造赝品并杀人灭口
+                desc: 订单、付款、模具号全指向邵文渊
+            success:
+              - type: narration
+                text: 翻转 3 票：“百年第一声”是环氧树脂赝品，原版 1978 年已注销；600 万基金与 1155.6 万预售全流入邵文渊实控公司，钟叙白原定封存礼当众揭假。
+          - prompt: 第四组矛盾：邵文渊 21:40 在哪里，40°C 是谁改的？
+            correct:
+              - c14_d10
+            votes: 3
+            targets:
+              - id: c14_d10
+                name: 21:15 离台，21:20 理事长卡上货梯，21:44 本人手机令牌远程升到 40°C，21:56 离开，21:58 回舞台
+                desc: 舞台记录 + 货梯日志 + 远程令牌 + 草稿短信
+              - id: c14_d11
+                name: 邵文渊 21:00—22:40 一直在舞台，卡和手机借给助理
+                desc: 舞台记录、草稿、手机令牌均否定
+              - id: c14_d12
+                name: 叶清禾 22:42 入室后打开热风伪造现场
+                desc: 21:44 改温早于她入室 58 分钟
+            success:
+              - type: narration
+                text: 翻转 3 票：邵文渊 21:15 离台、21:20 进货梯、21:44 用本人手机令牌升温、21:56 离开；卡、手机、草稿和舞台空档完整重合。
+          - prompt: 第五组矛盾：21:40 那一击与全案真相如何收束？
+            correct:
+              - c14_d13
+            votes: 2
+            targets:
+              - id: c14_d13
+                name: 邵文渊为掩盖赝品、600 万基金与 1155.6 万预售，21:40 用音叉杀害钟叙白；21:44 远程升至 40°C 伪造死亡时间，22:42 叶清禾入室被嫁祸
+                desc: 动机 + 机会 + 凶器 + 温度 + 资金闭环
+              - id: c14_d14
+                name: 叶清禾 22:42 入室后因分赃不均杀人
+                desc: 无赃款往来，22:42 前未入室
+              - id: c14_d15
+                name: 钟叙白伪造赝品后畏罪自杀，邵文渊只隐瞒诈骗
+                desc: 单次重击他杀，音叉握柄被擦净
+            success:
+              - type: narration
+                text: 翻转 2 票：全案收束——邵文渊 21:20 入室、21:40 行凶、21:44 远程升温、21:56 离馆；叶清禾 22:42 才入室发现尸体，无罪。
+        success:
+          - type: narration
+            text: 十四票全部翻转。百年评议席上，十四份删去 40°C 室温、音叉指纹位置、赝品检测与手机令牌的检方摘要被依次合上；百年第一声的真相终于归真。
+      - type: verdict
+        result: not_guilty
+        title: 叶清禾无罪，邵文渊故意杀人、诈骗专项基金、伪造馆藏文物与虚假预售并案追诉
+        text: 本庭宣判：一、被告叶清禾无罪，当庭释放；二、邵文渊犯故意杀人罪、诈骗罪、职务侵占罪、伪造馆藏文物罪，移交检察机关并案追诉，撤销钟楼文化基金会理事长及百年钟声工程负责人职务；三、追缴“文渊文化”套取的 600 万元钟声数字修复基金及 1926 套复刻蜡筒预售款 1155.6 万元；四、“百年第一声”树脂赝品撤展封存，钟楼档案馆依 1978 年注销单恢复真实馆藏说明并公开致歉。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 钟声可以复原，记忆可以重录，但尸体会记住室温，蜡筒会记住材质，手机也会记住每一次改温。用百年赝品换来的第一声，终究只是空响。闭庭。
+      - type: dialogue
+        speaker: shao_wenyuan
+        emotion: shock
+        text: 我做了两年赝品，算好了尸体冷却、算好了叶清禾刷卡时间，却没算到树脂不怕热，也没算到我自己的手机令牌会替死者保温……
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对叶清禾的起诉。我们只盯着正门和时间，却把 40°C 的房间与理事长离台的 43 分钟漏在卷宗外……这次是我输了。
+      - type: dialogue
+        speaker: ye_qinghe
+        emotion: sad
+        text: 我只想把封存礼流程单送到钟馆长手里，却看见他倒在滚烫的修复室……谢谢你，苏律师。
+      - type: dialogue
+        speaker: suye
+        text: 你没有伪造第一声，也没有杀他；你只是第一个走进那间热屋、想扶他起来的人。百年钟声该被记住的不是赝品，而是每一个替真相保温的人。
+      - type: goto
+        scene: epilogue
 
   - id: epilogue
-    title: 尾声 · 十三响后的清晨
+    title: 尾声 · 百年第一声归真后的清晨
     music: victory
     background: bellroom
-    day: 33
+    day: 37
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -16659,7 +19356,7 @@ scenes:
         text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。现在连倒走的钟针，也终于只走自己的时间了。
       - type: dialogue
         speaker: suye
-        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟、零点被偷换的十二响和闰日锤下的两处伤，每一记回声都找到了源头。
+        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟、零点被偷换的十二响、闰日锤下的两处伤，还有 40°C 修复室里不变形的“百年第一声”，每一记回声都找到了源头。
       - type: dialogue
         speaker: archivist
         text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；岑鹤年总监的录音笔、第十二响凸轮、22:17 彩排带与季衡 23:06 鉴定通告也会归零归档。
@@ -16702,9 +19399,15 @@ scenes:
       - type: dialogue
         speaker: lu_tingchao
         text: 我教了半辈子钟匠，最该记住的不是零点会多响一声，而是活人的血会凝、死后的伤不会出血。第十三响归天历钟，死亡时间归尸检与怀表。
+      - type: dialogue
+        speaker: ye_qinghe
+        text: 苏律师，我把“百年第一声”的树脂赝品和 1978 年注销单一起收进了真馆藏展柜。以后每件展品都要写清来处，再也不让一个 40°C 的夜晚替谎言保温。
+      - type: dialogue
+        speaker: suye
+        text: 尸体会记住室温，蜡筒会记住材质，手机也会记住每一次改温。用百年赝品换来的第一声，最后只留下了空响。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至十三章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至十四章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
-        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。第十三章，史料部主任秦疏为掩盖仿铸第 366 齿闰日凸轮、套取 400 万修复基金与私铸 2800 枚纪念章，23:20 用十三齿锁轮击杀历钟馆长季衡，23:22 拔掉闰日锤保险销并移尸锤下，让 00:00 真第十三响只留下死后压痕；两处伤情、停摆怀表 23:20:14、死者记忆重建、石青编目手套纤维与十三票最终辩论还原全程，俞舟无罪，原铸闰日凸轮归还天历钟。剧情线 A《钟塔回声》第一至十三章 完。
+        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。第十三章，史料部主任秦疏为掩盖仿铸第 366 齿闰日凸轮、套取 400 万修复基金与私铸 2800 枚纪念章，23:20 用十三齿锁轮击杀历钟馆长季衡，23:22 拔掉闰日锤保险销并移尸锤下，让 00:00 真第十三响只留下死后压痕；两处伤情、停摆怀表 23:20:14、死者记忆重建、石青编目手套纤维与十三票最终辩论还原全程，俞舟无罪，原铸闰日凸轮归还天历钟。第十四章，钟楼文化基金会理事长邵文渊为掩盖“百年第一声”实为环氧树脂赝品、套取 600 万修复基金与 1926 套复刻蜡筒预售款 1155.6 万，21:20 从货梯进入蜡筒修复室，21:40 用黄铜音叉握柄击杀总编纂钟叙白并擦净握柄，21:44 用本人手机令牌远程把修复室升至 40°C 拖慢尸冷、伪造 22:00—22:40 死亡时间，把 22:42 入室的见习编目员叶清禾推成替罪羊；尸温修正、树脂材质与 50Hz 市电哼声、货梯与手机令牌日志、十四票终局辩论还原全程，叶清禾无罪，赝品撤展、基金与预售款追缴。剧情线 A《钟塔回声》第一至十四章 完。

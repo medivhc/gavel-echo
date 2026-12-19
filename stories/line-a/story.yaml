@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 八章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链八层反转，40 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 九章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆九层反转，45 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至八章 · 回声钟楼密室
+  subtitle: 第一至九章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 5
+  version: 6
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -20,7 +20,8 @@ meta:
     第五章旧案重审，再从防火柜夹层里的第五页复写纸追出纵火真凶；
     第六章新钟揭幕前，铸钟师死在铁胎假钟下，不会存在的第十三响指向铜料差价与真凶；
     第七章古钟机芯被调包，守钟人死在融冰延时的钟声里，被借走的半小时终于归还；
-    第八章伪证链浮出水面，书记员的笔录与证人签名在交叉质证下全部翻供。
+    第八章伪证链浮出水面，书记员的笔录与证人签名在交叉质证下全部翻供；
+    第九章证物保管员死在证物库，陪审员的临终指认与十二票判决，都源于被药物和谎言改写的记忆。
 
 characters:
   - id: suye
@@ -186,6 +187,30 @@ characters:
     side: right
     art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2e3640", accent: "#9c6b4a", skin: "#d9ae86" }
     aliases: [段律师, 段思育, 对方律师]
+  - id: qiao_zhen
+    name: 证物保管员乔振
+    color: "#8b8f7a"
+    side: center
+    art: { kind: portrait, hair: short, accessory: cap, outfit: "#3c4038", accent: "#b8b09a", skin: "#d9ae86" }
+    aliases: [乔师傅, 乔保管员, 老乔]
+  - id: jiang_tinglan
+    name: 陪审员江听澜
+    color: "#e0a07a"
+    side: left
+    art: { kind: portrait, hair: bun, outfit: "#44505a", accent: "#e0a07a", skin: "#f0c9a8" }
+    aliases: [江陪审员, 江听澜, 陪审员江]
+  - id: gu_wenbo
+    name: 司法鉴定人顾文博
+    color: "#9fb3c8"
+    side: left
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#334455", accent: "#9fb3c8", skin: "#e6c3a0" }
+    aliases: [顾鉴定人, 顾文博, 鉴定人]
+  - id: luo_wenzhao
+    name: 鉴定所所长罗文昭
+    color: "#c9a227"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2e3640", accent: "#c9a227", skin: "#d9ae86" }
+    aliases: [罗所长, 罗文昭, 罗鉴定]
 
 backgrounds:
   - id: courtroom
@@ -694,6 +719,104 @@ evidence:
       时序：22:10 笔录落款；22:15 邮件指令；22:31 确认；22:40 签署；23:10 入库。
       结论：certified copy 在落款后仍被修改，非庭审实时笔录。
     art: { kind: document, palette: "#a0784f" }
+  - id: p63_vault_seal
+    name: 证物库封条
+    desc: 封条外层是新撕口，内层旧切口被胶水重新粘过。
+    detail: |
+      封条：外层新撕口毛糙，内层旧切口平直，背面残留二次粘贴胶痕。
+      撕开方向：从库内向外，不是外部闯入留下的拉扯痕。
+      结论：有人先在库内割开封条再贴回，案发后伪装成外部闯入。
+    art: { kind: document, palette: "#b9a98c" }
+  - id: p64_bloody_latch
+    name: 带血保险柜插销
+    desc: 方形黄铜插销沾着死者血迹，却没有江听澜的指纹，也打不出圆形创口。
+    detail: |
+      保险柜插销：方形黄铜，长约 18cm，表面沾死者血迹，无江听澜指纹。
+      血迹形态：只在插销一端附着，无高速飞溅，不能对应后脑致命创。
+      凹槽：检出胶水与封条纤维，是事后搬动现场的道具。
+    art: { kind: wrench, palette: "#b08a5a" }
+  - id: p65_brass_weight
+    name: 黄铜检定砝码
+    desc: 2kg 圆形检定砝码，底面沾着死者血迹与头发，是真正的凶器。
+    detail: |
+      黄铜检定砝码：2kg，圆形底座，边缘有死者血迹、头发与组织。
+      圆形底面与后脑圆形凹陷创口吻合；提手缝检出实验室手套纤维。
+      来源：海雾司法鉴定所标准器清单第 13 号，缺登记借出。
+    art: { kind: wrench, palette: "#c9a227" }
+  - id: p66_memory_recorder
+    name: 乔振的助听记录器
+    desc: 记录器连续录音至 22:18 断电，留下 22:10 男声与 22:12 击打声。
+    detail: |
+      助听记录器：证物保管员乔振随身佩戴，连续录音至 22:18 断电。
+      录音：22:10 男声“江陪审员会来取评议记录”，22:12 钝器击打与倒地声。
+      内部时钟：已与庭审录音系统校时，误差不超过 2 秒。
+    art: { kind: tape, palette: "#8b7f6a" }
+  - id: p67_sound_spectrogram
+    name: 声纹频谱图
+    desc: 证物库走廊拾音器与助听记录器交叉频谱：22:10 男声、22:12 钝响，22:38 女声，22:40 无钟声。
+    detail: |
+      音源：证物库走廊拾音器连续录音，与乔振助听记录器 22:05—22:18 片段交叉校准。
+      声纹：22:10 男声（约 55 岁）与 22:38 女声分开，22:12 有 2kg 钝器落地声。
+      脚步：22:10 皮鞋声沉重；22:38 平底鞋声轻，与江听澜当晚鞋底一致。
+      22:40：没有钟声，只有门禁落锁声；所谓“钟响时江在场”是误记。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p68_glass_fragment
+    name: 镜片碎片
+    desc: 死者掌心攥着 +3.50 老花镜片，镜架编码 HW-JD-01 登记领用人是罗文昭。
+    detail: |
+      镜片碎片：从死者右手掌心提取，树脂镜片，+3.50 老花度数，防蓝光镀膜。
+      镜架编码：HW-JD-01，海雾司法鉴定所统一配发，登记领用人罗文昭。
+      断裂痕新鲜，与罗文昭案发后更换的备用眼镜缺失镜片吻合。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: p69_jury_ledger
+    name: 陪审团评议记录簿
+    desc: 原记录 9 票认为证据不足，被整页改成“全体 12 票有罪”。
+    detail: |
+      原记录：12 票中 9 票认为证据不足，3 票有罪。
+      涂改后：整页改为“全体 12 票有罪”，墨迹与罗文昭终审发言稿同一批蓝黑墨水。
+      借阅栏：21:30 罗文昭以“复核鉴定”借阅，22:00 归还，页角留有茶渍。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p70_jury_payment
+    name: 陪审员津贴转账单
+    desc: 海雾司法鉴定所账户向 12 名陪审员各转 5 万元，授权签名罗文昭。
+    detail: |
+      转账单：海雾司法鉴定所账户向 12 名陪审员各转 5 万元。
+      附言：统一写“专家咨询费”，授权签名罗文昭，转账时间终审前三天。
+      收款记录：12 名陪审员全部签收，合计 60 万元；无交通补贴科目。
+    art: { kind: document, palette: "#b9a98c" }
+  - id: p71_keycard_log
+    name: 证物库门禁记录
+    desc: 罗文昭 22:10 入内 22:17 离开，江听澜 22:38 才进，22:45 发现遗体。
+    detail: |
+      22:10 罗文昭刷卡入内，22:17 刷卡离开。
+      22:38 江听澜刷卡入内，22:42 刷卡离开。
+      22:45 门卫老赵刷卡入内发现遗体；值班室与库区之间只有一道门。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p72_cleanroom_camera
+    name: 鉴定室监控硬盘
+    desc: 监控时间比标准时间快 17 分钟，校时账号是罗文昭；校正后他 22:05 离开。
+    detail: |
+      时间戳：比标准时间快 17 分钟；操作日志显示 21:50 由账号 luo_wenzhao 手动校时。
+      校正后：罗文昭 22:05 离开鉴定室，22:48 返回，袖口有湿痕。
+      原录像“22:22 离开”是错误时间戳，不能证明其 22:10—22:17 不在证物库。
+    art: { kind: register, palette: "#8d99a6" }
+  - id: p73_autopsy_toxic
+    name: 法医补充毒理与死亡时间报告
+    desc: 死者血液含镇静剂右佐匹克隆，死亡时间 22:20—22:45，感官与记忆被药物削弱。
+    detail: |
+      毒理：血液检出右佐匹克隆，浓度峰值与 22:05 饮茶吻合，杯底残留同成分药膜。
+      死亡时间：22:12 遭钝击致颅内出血，胃内容与体温推定死亡窗口 22:20—22:45。
+      濒死期：药物与出血使濒死期延长，22:38 仍有微弱呼吸，22:45 发现时已停止。
+      尸体表现：无防御伤，药物使其意识模糊，临终感官与时间感被削弱。
+    art: { kind: document, palette: "#74a6a6" }
+  - id: p74_confession_draft
+    name: 罗文昭的终审发言稿
+    desc: 发言稿预写“陪审团全体 12 票有罪”，页边写明了 22:10 取簿、22:38 引江的计划。
+    detail: |
+      终审发言稿：落款案发当日下午，正文预写“陪审团全体 12 票认定江听澜有罪”。
+      页边批注：“22:10 取评议簿，22:38 让江去现场，22:40 门禁落锁，22:45 发现”。
+      夹页：转账清单与 12 名陪审员姓名一致；稿纸茶渍与评议簿一致。
+    art: { kind: document, palette: "#a0784f" }
 
 turnabouts:
   - id: A01
@@ -1056,6 +1179,51 @@ turnabouts:
     mechanism: [A5, A10, B3, B10]
     hintRefs: [evidence:p53_certified_copy, evidence:p54_certified_seal, evidence:p55_witness_signature, evidence:p56_audio_transcript, evidence:p57_email_chain, evidence:p58_handwriting_analysis, evidence:p59_recorder_log, evidence:p60_recusal_motion, evidence:p61_notary_archive, evidence:p62_cross_exam_plan, statement:t30-s4]
     setupRefs: [scene:investigation8, evidence:p57_email_chain, evidence:p62_cross_exam_plan]
+  - id: A41
+    scene: trial9
+    type: evidence
+    level: segment
+    title: 凶器不是保险柜插销
+    description: 后脑创口是圆形凹陷，与 2kg 黄铜检定砝码吻合；方形插销只是事后沾血的道具。
+    mechanism: [B7, A7]
+    hintRefs: [evidence:p64_bloody_latch, evidence:p65_brass_weight, evidence:p63_vault_seal, evidence:p73_autopsy_toxic, statement:t31-s1]
+    setupRefs: [scene:investigation9, evidence:p65_brass_weight]
+  - id: A42
+    scene: trial9
+    type: testimony
+    level: segment
+    title: 被药物改写的临终记忆
+    description: 助听记录器显示 22:10 男声、22:12 钝响，江听澜 22:38 才进库；镇静剂让乔振把预告当成袭击者。
+    mechanism: [B3, B7, B9]
+    hintRefs: [evidence:p66_memory_recorder, evidence:p67_sound_spectrogram, evidence:p68_glass_fragment, evidence:p73_autopsy_toxic, statement:t33-s1]
+    setupRefs: [scene:investigation9, evidence:p66_memory_recorder, evidence:p67_sound_spectrogram]
+  - id: A43
+    scene: trial9
+    type: identity
+    level: segment
+    title: 鉴定所所长不是中立专家
+    description: 罗文昭既是海雾司法鉴定所所长，又通过所账户向 12 名陪审员各发 5 万元咨询费。
+    mechanism: [B4, A4]
+    hintRefs: [evidence:p70_jury_payment, evidence:p69_jury_ledger, evidence:p74_confession_draft, statement:t40-s1]
+    setupRefs: [scene:investigation9, evidence:p70_jury_payment]
+  - id: A44
+    scene: trial9
+    type: motive
+    level: segment
+    title: 终审发言稿与陪审团津贴
+    description: 乔振发现罗文昭收买陪审员并改写评议记录，准备在终审揭发；罗文昭为保发言稿和裁决灭口。
+    mechanism: [B12, B7]
+    hintRefs: [evidence:p69_jury_ledger, evidence:p70_jury_payment, evidence:p71_keycard_log, evidence:p74_confession_draft, statement:t40-s3]
+    setupRefs: [scene:investigation9, evidence:p69_jury_ledger, evidence:p74_confession_draft]
+  - id: A45
+    scene: trial9
+    type: cognition
+    level: chapter
+    title: 被改写的记忆与十二票
+    description: 罗文昭 22:10 入证物库下药击倒乔振，22:38 用假短信引来江听澜；最终辩论指出矛盾，翻转陪审团十二票并还原记忆。
+    mechanism: [A5, A10, B9, B10]
+    hintRefs: [evidence:p63_vault_seal, evidence:p66_memory_recorder, evidence:p67_sound_spectrogram, evidence:p68_glass_fragment, evidence:p69_jury_ledger, evidence:p70_jury_payment, evidence:p71_keycard_log, evidence:p72_cleanroom_camera, evidence:p73_autopsy_toxic, evidence:p74_confession_draft, statement:t42-s4]
+    setupRefs: [scene:investigation9, evidence:p66_memory_recorder, evidence:p74_confession_draft]
 
 scenes:
   - id: prologue
@@ -5102,13 +5270,1485 @@ scenes:
         speaker: judge
         text: 海雾钟楼的 certified copy 作废，庭审笔录恢复原件。闭庭。
       - type: goto
+        scene: investigation9
+
+  - id: investigation9
+    title: 调查 · 被改写的临终记忆
+    music: investigation
+    background: archive
+    day: 17
+    location: 旧法院证物库 / 司法鉴定所
+    steps:
+      - type: narration
+        text: 伪证链案审结的第二天清晨，证物保管员乔振被发现倒在证物库值班室。门卫老赵 22:42 看见陪审员江听澜满手是血离开，22:45 进库时乔振已经遇害；乔振的助听记录器还亮着红灯，直到 22:18 才断电。
+      - type: dialogue
+        speaker: yanduo
+        text: 江听澜 22:38 进入证物库、22:42 离开，乔振临终指着她喊“江陪审员”。保险柜插销上全是血，她为了抢陪审团评议记录杀人。
+      - type: dialogue
+        speaker: suye
+        text: 可乔振的掌心攥着一片老花镜片，记录器里 22:10 是男声、22:12 是钝响；他临终的“江陪审员”也许不是指认，而是一段被药物和预告改写的记忆。
+      - type: investigation
+        prompt: 检查证物库封条与插销、黄铜砝码、助听记录器、声纹频谱、镜片碎片、陪审团评议簿、津贴转账、门禁监控与终审发言稿，还原被改写的临终记忆。
+        required: [seal, weapon, recorder, lens, ledger, money, access, speech]
+        spots:
+          - id: seal
+            name: 证物库值班室现场
+            desc: 封条外层新撕口，内层旧切口被胶水贴回；方形保险柜插销沾着血。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。22:42 我在库门口撞见江陪审员满手是血跑出来，22:45 我刷卡进去，乔师傅已经倒在血泊里，保险柜插销掉在他手边。
+              - type: add_profile
+                profile: jiang_tinglan
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。封条外层是新鲜撕口，背面却有胶水，内层旧切口平直，是从库内割开再贴回去的。
+              - type: add_evidence
+                evidence: p63_vault_seal
+              - type: dialogue
+                speaker: medical
+                text: 插销是方形黄铜，血迹只沾在一端，没有高速喷溅；乔振后脑却是圆形凹陷创口，方插销打不出来。
+              - type: dialogue
+                speaker: suye
+                text: 插销没有江听澜的指纹，凹槽里还有封条纤维和胶水。它是凶手事后搬到现场的沾血道具，不是凶器。
+              - type: add_evidence
+                evidence: p64_bloody_latch
+          - id: weapon
+            name: 法医检验台
+            desc: 圆形黄铜检定砝码底面沾血；毒理报告显示乔振 22:05 喝下含镇静剂的茶。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我在库里一只标准器箱底下找到 2kg 黄铜检定砝码。圆形底面带着血、头发和组织，与后脑创口完全吻合。
+              - type: dialogue
+                speaker: suye
+                text: 砝码提手缝里有实验室手套纤维，编号是海雾司法鉴定所标准器第 13 号，没有借出登记。
+              - type: add_evidence
+                evidence: p65_brass_weight
+              - type: dialogue
+                speaker: medical
+                text: 毒理检出右佐匹克隆，浓度峰值与 22:05 饮茶吻合；杯底有同成分药膜，22:12 钝击造成颅内出血，死亡窗口 22:20 到 22:45。
+              - type: dialogue
+                speaker: medical
+                emotion: sad
+                text: 药物让他意识模糊、时间感迟钝，没有防御伤；临终感官很容易被别人的话暗示。
+              - type: add_evidence
+                evidence: p73_autopsy_toxic
+          - id: recorder
+            name: 乔振的助听记录器
+            desc: 记录器录下 22:10 男声“江陪审员会来取评议记录”，22:12 钝器击打，22:18 断电。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 乔师傅有听力障碍，随身佩戴助听记录器。它从 22:05 一直录到 22:18 断电，内部时钟与庭审录音系统校准过。
+              - type: add_profile
+                profile: qiao_zhen
+              - type: dialogue
+                speaker: suye
+                text: 22:10 的男声说“江陪审员会来取评议记录”，22:12 是一声沉重的钝器击打和倒地声。那时江听澜根本还没收到短信。
+              - type: add_evidence
+                evidence: p66_memory_recorder
+              - type: dialogue
+                speaker: watchmaker
+                text: 我是钟表店韩师傅。频谱里 22:10 是沉重皮鞋声、55 岁男声，22:38 才是轻平底鞋声和女声；22:40 没有钟声，只有门禁落锁声。
+              - type: add_evidence
+                evidence: p67_sound_spectrogram
+          - id: lens
+            name: 镜片碎片与鉴定人
+            desc: 死者掌心攥着 +3.50 老花镜片，镜架编码 HW-JD-01 登记领用人是罗文昭。
+            steps:
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 我是司法鉴定人顾文博。江听澜从不戴眼镜，现场这片镜片不可能来自她。
+              - type: add_profile
+                profile: gu_wenbo
+              - type: dialogue
+                speaker: suye
+                text: 镜片带防蓝光镀膜，+3.50 老花度数，镜架编码 HW-JD-01 是海雾司法鉴定所统一配发，登记领用人罗文昭。
+              - type: dialogue
+                speaker: archivist
+                text: 罗所长今天戴的是备用眼镜，左边镜片正好缺了一块，断裂边缘还是新的。
+              - type: add_evidence
+                evidence: p68_glass_fragment
+          - id: ledger
+            name: 陪审团评议记录簿
+            desc: 原记录 9 票认为证据不足，被整页改成“全体 12 票有罪”。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 评议簿借阅栏写着 21:30 罗文昭以“复核鉴定”借阅，22:00 归还；页角有一圈茶渍。
+              - type: dialogue
+                speaker: suye
+                text: 原记录背面还有 9 票“证据不足”的复写压痕，正面却被整页换成“全体 12 票有罪”，墨迹和罗文昭的终审发言稿一模一样。
+              - type: add_evidence
+                evidence: p69_jury_ledger
+          - id: money
+            name: 陪审员津贴转账单
+            desc: 海雾司法鉴定所向 12 名陪审员各转 5 万元，附言“专家咨询费”，授权签名罗文昭。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 银行流水显示海雾司法鉴定所账户向 12 名陪审员各转 5 万，合计 60 万，附言统一写“专家咨询费”。
+              - type: dialogue
+                speaker: suye
+                text: 转账授权签名是罗文昭，时间是终审前三天；法院预算里根本没有这笔钱。
+              - type: add_evidence
+                evidence: p70_jury_payment
+          - id: access
+            name: 证物库门禁与鉴定室监控
+            desc: 门禁记录罗文昭 22:10 入内、22:17 离开；鉴定室监控时间被账号 luo_wenzhao 拨快 17 分钟。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 门禁记录不会骗人：22:10 罗文昭所长刷卡进库，22:17 离开；22:38 江听澜才进，22:42 出，22:45 我发现遗体。
+              - type: add_evidence
+                evidence: p71_keycard_log
+              - type: dialogue
+                speaker: suye
+                text: 鉴定室监控比标准时间快 17 分钟，21:50 由账号 luo_wenzhao 手动校时。校正后罗文昭 22:05 就离开鉴定室，22:48 才回来。
+              - type: dialogue
+                speaker: qi_ke
+                text: 我是校时员祁刻。原录像的“22:22 离开”是错误时间，校准后他完全来得及在 22:10 进证物库。
+              - type: add_evidence
+                evidence: p72_cleanroom_camera
+          - id: speech
+            name: 罗文昭的终审发言稿
+            desc: 发言稿提前写好“全体 12 票有罪”，页边写着 22:10 取簿、22:38 引江、22:40 落锁、22:45 发现。
+            steps:
+              - type: dialogue
+                speaker: luo_wenzhao
+                text: 我是司法鉴定所所长罗文昭。终审发言稿只是草稿，提前写结果是为了节省庭审时间。
+              - type: add_profile
+                profile: luo_wenzhao
+              - type: dialogue
+                speaker: suye
+                text: 页边批注写着“22:10 取评议簿，22:38 让江去现场，22:40 门禁落锁，22:45 发现”，夹页还有 12 名陪审员的转账清单。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 稿纸上的茶渍和评议簿上的茶渍是同一杯茶留下的，连杯口缺口都对得上。
+              - type: add_evidence
+                evidence: p74_confession_draft
+      - type: dialogue
+        speaker: suye
+        text: 22:10 罗文昭进库下药，22:12 用检定砝码击倒乔振；22:38 他把江听澜引来当替罪羊，再把插销和镜子碎片留在现场。乔振临终记住的“江陪审员”，只是凶手提前说给他听的一句预告。
+      - type: gate
+        text: 终审还缺关键证物。再把封条、砝码、记录器、镜片、评议簿、转账单、门禁监控和发言稿查一遍。
+        fallback: investigation9
+        requiresEvidence: [p63_vault_seal, p64_bloody_latch, p65_brass_weight, p66_memory_recorder, p67_sound_spectrogram, p68_glass_fragment, p69_jury_ledger, p70_jury_payment, p71_keycard_log, p72_cleanroom_camera, p73_autopsy_toxic, p74_confession_draft]
+        requiresProfiles: [qiao_zhen, jiang_tinglan, gu_wenbo, luo_wenzhao]
+      - type: goto
+        scene: trial9
+
+  - id: trial9
+    title: 终审 · 被改写的记忆与十二票
+    music: turnabout
+    background: courtroom
+    day: 18
+    location: 海雾镇旧法院 · 终审陪审庭
+    turnabout: A45
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。陪审员江听澜被控于昨晚在证物库杀害证物保管员乔振，并企图窃取陪审团评议记录。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 被告江听澜 22:38 进入证物库、22:42 离开；乔振临终指认“江陪审员”，现场保险柜插销沾血，被告手上也全是死者血迹。她为抢评议记录杀人。
+      - type: dialogue
+        speaker: suye
+        text: 检方把临终指认当成录像，可乔振的助听记录器录下的不是“谁杀他”，而是一段被药物拉慢、被男声预告污染的临终记忆。十二票有罪的依据，本身也是被改写的。
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，请依序发问。
+      - type: narration
+        text: 苏叶请求法庭准许对被害人乔振最后的感官记忆进行重建。审判长准许后，助听记录器、镜片碎片、毒理报告与声纹频谱依次摆上证物台。
+      - type: mechanism
+        id: m_c9_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用助听记录器、镜片碎片、毒理报告与声纹频谱，修正乔振最后十分钟的主观感官，确认“江陪审员”究竟是谁。
+        rounds:
+          - prompt: 视觉：乔振倒下前最后看见的，是江听澜还是别人？
+            sense: 视觉
+            correct: [v_lens]
+            hint: 他掌心攥着 +3.50 老花镜片，镜架编码 HW-JD-01 登记领用人是罗文昭。
+            targets:
+              - { id: v_lens, name: 蓝光镀膜老花镜片与罗文昭的侧脸, desc: 死者掌心镜片与罗文昭备用眼镜缺失镜片吻合 }
+              - { id: v_jiang, name: 江听澜的陪审员徽章, desc: 22:38 江进库时并未佩戴徽章，这是事后摆放 }
+              - { id: v_latch, name: 保险柜插销的反光, desc: 插销无指纹且从库内搬来，不是第一现场 }
+            success:
+              - type: narration
+                text: 视觉修正：乔振最后看见的是罗文昭俯身时的老花镜片反光，他伸手扯下了一片镜片，不是江听澜的徽章。
+          - prompt: 听觉：22:10 那句“江陪审员会来取评议记录”，是谁说的？
+            sense: 听觉
+            correct: [a_male]
+            hint: 频谱显示 22:10 是 55 岁男声，江听澜 22:38 才进库，22:40 没有钟声。
+            targets:
+              - { id: a_male, name: 22:10 罗文昭的男声与 22:12 钝器钝响, desc: 频谱 55 岁男声，随后 2kg 钝器落地 }
+              - { id: a_female, name: 22:38 江听澜的平底鞋声, desc: 22:38 才进库的江听澜，她的声音不是 22:10 的预告 }
+              - { id: a_bell, name: 22:40 钟楼的钟声, desc: 频谱里只有门禁落锁声，钟楼 22:40 不报时 }
+            success:
+              - type: narration
+                text: 听觉修正：乔振在 22:10 听见罗文昭说“江陪审员会来取评议记录”，22:12 被砝码击倒；22:38 江听澜才进库。他把预告里的名字，错记成了袭击者的名字。
+          - prompt: 味觉：乔振喝下的茶为什么发苦，让他意识模糊？
+            sense: 味觉
+            correct: [t_drug]
+            hint: 毒理检出右佐匹克隆，杯底有药膜，浓度峰值与 22:05 饮茶吻合。
+            targets:
+              - { id: t_drug, name: 含右佐匹克隆的镇静茶, desc: 血液浓度与 22:05 饮茶吻合，药膜在杯底 }
+              - { id: t_wine, name: 江听澜带来的白酒, desc: 毒理无酒精，现场无酒瓶 }
+              - { id: t_ink, name: 评议簿上的蓝黑墨水, desc: 无口服墨迹，胃内容只检出药物与茶 }
+            success:
+              - type: narration
+                text: 味觉修正：苦味来自罗文昭递来的镇静茶，不是江听澜递的水。药物削弱了乔振的意识与时间感，让暗示轻易覆盖真实感官。
+          - prompt: 触觉：乔振最后攥在手里的，到底是什么？
+            sense: 触觉
+            correct: [h_lens]
+            hint: 死者右手掌心有镜片碎片，镜架断裂痕新鲜，与罗文昭备用眼镜缺失镜片吻合。
+            targets:
+              - { id: h_lens, name: 从罗文昭眼镜上扯下的镜片碎片, desc: 镜片编号 HW-JD-01，+3.50 老花，断裂痕新鲜 }
+              - { id: h_seal, name: 证物库封条, desc: 封条被胶水二次贴回，无死者握持痕 }
+              - { id: h_badge, name: 江听澜的陪审员徽章, desc: 徽章在遗体旁，是罗文昭事后摆放 }
+            success:
+              - type: narration
+                text: 触觉修正：乔振最后攥住的是罗文昭的镜片碎片。五感修正后的时间线清晰起来——22:10 罗文昭入证物库，22:12 用砝码击倒乔振，22:38 江听澜被假短信引来，22:45 门卫发现遗体。
+      - type: testimony
+        id: t31
+        title: 法医韩青证言 · 圆形创口与镇静剂
+        speaker: medical
+        health: 5
+        consult: 创口形状、插销血迹、砝码与毒理报告——先确认乔振到底被什么击中。
+        intro:
+          - type: narration
+            text: 韩法医把乔振的尸检照片、方形插销和圆形黄铜砝码并排放在证物台上，两种金属在灯下反射出完全不同的光。
+        statements:
+          - id: t31-s1
+            speaker: medical
+            text: 后脑创口呈方形，是保险柜插销重击造成，凶器就是带血插销。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 照片里的创口边缘是圆形凹陷，插销是方形；方形凶器能打出圆形伤口吗？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我、我只看了检方送来的插销，还没比对圆形砝码。
+          - id: t31-s2
+            speaker: medical
+            text: 死亡时间不会晚于 22:20，江听澜 22:38 进库时乔振早已死亡。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 毒理和体温支持 22:20 前死亡吗？记录器 22:12 的击打声又是什么？
+              - type: dialogue
+                speaker: medical
+                text: 重新推算，22:12 的钝击造成颅内出血，死亡窗口是 22:20 至 22:45；22:38 江进库时他还有微弱呼吸，22:45 前才停止。
+          - id: t31-s3
+            speaker: medical
+            text: 死者身上没有防御伤，说明他毫无反抗，正面被插销击中。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 没有防御伤也可能是先被镇静剂削弱。报告里检出什么药？
+              - type: dialogue
+                speaker: medical
+                text: 右佐匹克隆，血液浓度峰值与 22:05 饮茶吻合，杯底还有同成分药膜。
+          - id: t31-s4
+            speaker: medical
+            text: 插销上的血是高速喷溅，说明它就是致命凶器。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 血迹只在插销一端附着，有没有高速飞溅形态？
+              - type: dialogue
+                speaker: medical
+                text: 没有，只是接触性血迹；插销凹槽里还有封条胶和纤维。
+        rules:
+          - statement: t31-s1
+            evidence: p65_brass_weight
+            turnabout: A41
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！乔振后脑是圆形凹陷创口，方形插销打不出圆形伤；真正凶器是这只 2kg 圆形黄铜检定砝码。
+              - type: dialogue
+                speaker: suye
+                text: 砝码底面沾着死者血迹、头发与组织，提手缝里还有实验室手套纤维，编号正是司法鉴定所缺登记的标准器第 13 号。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我重新比对确认：创口与砝码圆形底面完全吻合；插销只是事后沾血的道具。
+              - type: dialogue
+                speaker: judge
+                text: 检方认定的保险柜插销不是凶器，记录在案。
+          - statement: t31-s2
+            evidence: p73_autopsy_toxic
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 毒理报告写明：乔振血液含右佐匹克隆，浓度峰值与 22:05 饮茶吻合；22:12 遭钝击，死亡窗口 22:20 至 22:45。
+              - type: dialogue
+                speaker: medical
+                text: 他 22:12 已遭钝击，22:38 还有微弱呼吸；死亡窗口跨过江进库时间，不能反推她杀人。
+          - statement: t31-s4
+            evidence: p64_bloody_latch
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 插销血迹只在端部附着，没有高速喷溅；凹槽里有胶水与封条纤维，无江听澜指纹。
+              - type: dialogue
+                speaker: medical
+                text: 对，插销只是接触血迹，不是致命打击形成。
+      - type: testimony
+        id: t32
+        title: 司法鉴定人顾文博证言 · 封条与现场
+        speaker: gu_wenbo
+        health: 5
+        consult: 封条撕痕、插销血迹、现场鞋印和镜片——核对他写下的现场鉴定意见。
+        intro:
+          - type: narration
+            text: 顾文博把现场鉴定意见摊开，纸页边缘有些发皱，像被反复捏过。
+        statements:
+          - id: t32-s1
+            speaker: gu_wenbo
+            text: 证物库封条是从外部强行撕开，凶手破门进入。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 封条背面有二次粘贴胶痕，内层旧切口平直，外部闯入会留下这种痕迹吗？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sweat
+                text: 我、我只看了外层新撕口……内层确实被胶水贴回过。
+          - id: t32-s2
+            speaker: gu_wenbo
+            text: 插销只有死者血迹，没有第三人痕迹，说明只有江听澜碰过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 插销凹槽里的封条纤维与胶水怎么来的？若它真是凶器，为何创口是圆形？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sweat
+                text: 我没比对创口……凹槽里的胶水像是从封条上沾的。
+          - id: t32-s3
+            speaker: gu_wenbo
+            text: 现场只有江听澜一人的鞋印，没有第二个人进入。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 声纹频谱里 22:10 的沉重皮鞋声、22:38 的平底鞋声，是谁的？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: shock
+                text: 22:10 是皮鞋……22:38 才是平底鞋，我真没听见录音。
+          - id: t32-s4
+            speaker: gu_wenbo
+            text: 死者掌心的镜片是江听澜的眼镜片，她因争执打碎了眼镜。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 江听澜从不戴眼镜；镜片度数和镜架编码 HW-JD-01 登记领用人是谁？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sweat
+                text: 编码登记领用人是罗文昭所长……我、我没核对申领台账。
+        rules:
+          - statement: t32-s1
+            evidence: p63_vault_seal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 封条背面有二次粘贴胶水痕，内层旧切口平直，撕开方向从库内向外；有人先割开再贴回，伪装外部闯入。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 对……我按“外部撕开”写的鉴定意见，和封条实际痕迹不符。
+          - statement: t32-s2
+            evidence: p64_bloody_latch
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 插销血迹只在端部，无高速喷溅，凹槽里还有胶水和封条纤维，不是致命凶器。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 我确认，插销只是事后沾血搬来的道具。
+          - statement: t32-s3
+            evidence: p67_sound_spectrogram
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 声纹频谱显示 22:10 有沉重皮鞋声和 55 岁男声，22:38 才是江听澜的平底鞋声。
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: shock
+                text: 22:10 还有第二个人……我的现场鉴定漏掉了。
+          - statement: t32-s4
+            evidence: p68_glass_fragment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 镜片是 +3.50 老花防蓝光镜片，镜架编码 HW-JD-01 登记领用人罗文昭，断裂痕与他的备用眼镜吻合。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 江听澜没有眼镜……这片镜片是罗所长的。
+      - type: testimony
+        id: t33
+        title: 陪审员江听澜证言 · 22:38 的假短信
+        speaker: jiang_tinglan
+        health: 5
+        consult: 助听记录器、声纹频谱、镜片与门禁记录——核对乔振临终指认和江听澜进库时间。
+        intro:
+          - type: narration
+            text: 江听澜走到证人席，双手还留着证物库的消毒水味；她不像被告，更像从一场噩梦里被拽出来的人。
+        statements:
+          - id: t33-s1
+            speaker: jiang_tinglan
+            text: 乔师傅临终前抓着我的手喊“江陪审员”，所以一定是我杀了他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器显示 22:10 有个男声说“江陪审员会来取评议记录”；22:12 钝响时你还没进库，对吗？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 22:10……那时我还在家，根本没收到短信；他喊的是预告里的我？
+          - id: t33-s2
+            speaker: jiang_tinglan
+            text: 我 22:30 收到乔振短信，约我 22:40 到证物库取终审材料。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那条短信的发送基站和号码登记是谁？门禁记录显示你 22:38 才刷卡入内。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 短信是陌生号码……我 22:38 到，灯是关的，进门就踩到地上的血。
+          - id: t33-s3
+            speaker: jiang_tinglan
+            text: 我摸到地上的插销才满手是血，乔师傅当时已经倒下了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 插销没有你的指纹，血迹也没有高速喷溅；你说的是扶他时沾上的，对吗？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: sad
+                text: 我摸到他的肩膀还是温的，想扶起来，手才碰到插销。
+          - id: t33-s4
+            speaker: jiang_tinglan
+            text: 我不知道评议记录被人改过，也从没拿过鉴定所的咨询费。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 转账单上 12 名陪审员各 5 万元，收款名单有没有你的名字？
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 我查过自己的账户，根本没有 5 万元入账；但评议记录和转账单上都有我的名字。
+          - id: t33-s5
+            speaker: jiang_tinglan
+            text: 开庭前罗所长说“江陪审员已经认罪”，让陪审团照着终审发言稿投票。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那份发言稿是什么时候写的？正文是不是提前写好“全体 12 票有罪”？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 是终审前一天……他说只要照着念，就不会有人发现。
+        rules:
+          - statement: t33-s1
+            evidence: p67_sound_spectrogram
+            turnabout: A42
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！声纹频谱显示 22:10 是 55 岁男声说“江陪审员会来取评议记录”，22:12 钝响，22:38 才是你的平底鞋声。
+              - type: dialogue
+                speaker: suye
+                text: 毒理报告检出右佐匹克隆，乔振的意识和时间感被药物削弱；他把 22:10 听到的预告，当成了袭击者的名字。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 所以乔师傅临死喊的“江陪审员”，是罗文昭提前说给我听的？
+              - type: dialogue
+                speaker: judge
+                text: 临终指认被药物与预告污染，不能单独作为被告杀人依据，记录在案。
+          - statement: t33-s2
+            evidence: p71_keycard_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录写明：罗文昭 22:10 入内、22:17 离开；你 22:38 才刷卡入内，22:42 离开。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 我进库时灯是灭的，罗所长早就不在里面了。
+          - statement: t33-s3
+            evidence: p64_bloody_latch
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 插销没有你的指纹，血迹是接触性附着，并非高速喷溅；你只是扶乔振时碰到它。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 对，我扶他时手才沾血。
+          - statement: t33-s4
+            evidence: p70_jury_payment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 转账单由海雾司法鉴定所账户向 12 名陪审员各转 5 万，附言专家咨询费，授权签名罗文昭。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 我账户里没有这笔钱，名单却被写进了“全体签收”。
+          - statement: t33-s5
+            evidence: p74_confession_draft
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 终审发言稿提前写好“全体 12 票有罪”，页边还标注 22:10 取簿、22:38 引江、22:40 落锁、22:45 发现。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 他让我们照着稿子念，说这就是终审。
+      - type: testimony
+        id: t34
+        title: 档案员林墨证言 · 出入库台账
+        speaker: archivist
+        health: 5
+        consult: 证物库权限、评议记录借阅簿、换页压痕与津贴转账——核对谁能提前接触证物。
+        intro:
+          - type: narration
+            text: 林墨把证物出入库台账翻到案发当天，手指停在 21:30 那条借阅记录上。
+        statements:
+          - id: t34-s1
+            speaker: archivist
+            text: 证物库只有乔振一人有钥匙，别人不可能在夜里进去。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁卡有权限的人是谁？22:10 刷卡入内、22:17 离开的名字是谁？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 还有所长卡……记录上写的是罗文昭。
+          - id: t34-s2
+            speaker: archivist
+            text: 乔振保管的陪审团评议记录从未离开证物库，没有人翻过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 借阅栏 21:30 签名的是谁？为什么归还时间写着 22:00，页角还有茶渍？
+              - type: dialogue
+                speaker: archivist
+                text: 罗文昭借阅“复核鉴定”，22:00 归还；我以为他只是核对鉴定页码。
+          - id: t34-s3
+            speaker: archivist
+            text: 评议记录原本写的就是全体有罪，不可能后来改写。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原记录页被整页换过，背面还留着 9 票“证据不足”的压痕，这是怎么回事？
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 9 票……原记录是 9 票证据不足，后来才被换成全体有罪。
+          - id: t34-s4
+            speaker: archivist
+            text: 罗文昭只是协助鉴定，从未给陪审员发过任何钱。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定所账户向 12 名陪审员各转 5 万，授权签名是谁？
+              - type: dialogue
+                speaker: archivist
+                text: 授权签名是罗文昭……附言写专家咨询费，可法院根本没有这笔预算。
+        rules:
+          - statement: t34-s1
+            evidence: p71_keycard_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录显示罗文昭 22:10 刷卡入内、22:17 离开；江听澜 22:38 才进，22:42 出。
+              - type: dialogue
+                speaker: archivist
+                text: 罗所长有所长卡，我忘了把所长权限算进夜间记录。
+          - statement: t34-s2
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 借阅栏写明罗文昭 21:30 借阅、22:00 归还，页角茶渍与终审发言稿上的茶渍一致。
+              - type: dialogue
+                speaker: archivist
+                text: 所以评议记录在他手里待了半小时，不是一直锁在库房。
+          - statement: t34-s3
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原页背面有 9 票证据不足的复写压痕，正面整页被换成“全体 12 票有罪”，墨迹与罗文昭发言稿同批。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 9 票不足被改成 12 票有罪……这是改写判决基础。
+          - statement: t34-s4
+            evidence: p70_jury_payment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 转账单从海雾司法鉴定所账户向 12 名陪审员各转 5 万，合计 60 万，授权签名罗文昭。
+              - type: dialogue
+                speaker: archivist
+                text: 法院没有这笔预算，钱全部来自鉴定所。
+      - type: testimony
+        id: t35
+        title: 门卫老赵证言 · 证物库门禁
+        speaker: guard
+        health: 5
+        consult: 夜间门禁、鉴定室监控时间、落锁声与封条——核对谁在 22:10 进入证物库。
+        intro:
+          - type: narration
+            text: 老赵把夜班登记簿和门禁卡放在证人席上，手一直按着那页 22:10 的记录。
+        statements:
+          - id: t35-s1
+            speaker: guard
+            text: 当晚只有江听澜进过证物库，22:38 进 22:42 出，凶手只会是她。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录里 22:10 入内、22:17 离开的人是谁？
+              - type: dialogue
+                speaker: guard
+                text: 是罗文昭所长……他拿着所长卡，说去复核证物，我没多问。
+          - id: t35-s2
+            speaker: guard
+            text: 罗所长整晚都在鉴定所加班，22:22 才从鉴定所出来，不可能来证物库。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定室监控时间比标准时间快 17 分钟，实际离开是几点？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 快 17 分钟……那实际是 22:05，22:17 前正好能到证物库。
+          - id: t35-s3
+            speaker: guard
+            text: 22:40 我听见钟楼敲钟，钟响时江听澜还在证物库。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟楼只在整点报时，22:40 不会敲钟；走廊拾音器频谱里 22:40 只有门禁落锁声，对吗？
+              - type: dialogue
+                speaker: guard
+                text: 那声音……是门禁落锁，我当时以为是钟声。
+          - id: t35-s4
+            speaker: guard
+            text: 证物库封条是江听澜进去后从外面撕开的，我巡查时还是完好的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 封条背面有二次粘贴胶痕，内层旧切口从库内向外，巡查前就被人割开贴回，对吗？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 我、我 21:40 巡查时没细看，只看见封条贴在那里。
+        rules:
+          - statement: t35-s1
+            evidence: p71_keycard_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录写明罗文昭 22:10 入内、22:17 离开，江听澜 22:38 才进。
+              - type: dialogue
+                speaker: guard
+                text: 对，罗所长才是第一个进库的人。
+          - statement: t35-s2
+            evidence: p72_cleanroom_camera
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定室监控时间被账号 luo_wenzhao 拨快 17 分钟；校正后罗文昭 22:05 离开，22:48 返回。
+              - type: dialogue
+                speaker: guard
+                text: 22:05……那他在 22:10 前就能到证物库。
+          - statement: t35-s3
+            evidence: p67_sound_spectrogram
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 频谱里 22:40 没有钟声，只有门禁落锁声；钟楼报时轮只在整点动作。
+              - type: dialogue
+                speaker: guard
+                text: 我把落锁声当成钟声了，22:40 根本没人敲钟。
+          - statement: t35-s4
+            evidence: p63_vault_seal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 封条背面有二次粘贴胶水，内层旧切口平直，是先从库内割开再贴回，不是江听澜从外撕开。
+              - type: dialogue
+                speaker: guard
+                text: 我巡查时封条已经贴回去了……
+      - type: testimony
+        id: t36
+        title: 修复师许青岚证言 · 封条与纸张
+        speaker: xu_qinglan
+        health: 5
+        consult: 封条胶痕、评议簿墨迹、转账附言与记录器校时——确认哪些纸和录音被动过。
+        intro:
+          - type: narration
+            text: 许青岚把封条、评议簿和转账单依次放在放大镜下，纸张纤维与墨迹在灯下显出不自然的层次。
+        statements:
+          - id: t36-s1
+            speaker: xu_qinglan
+            text: 封条只有外层新撕口，是一次性从外面撕开，没有二次粘贴。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 胶痕、内层切口方向与纸张纤维怎么解释？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sweat
+                text: 内层切口平直，背面有胶水，确实是先割开再贴回。
+          - id: t36-s2
+            speaker: xu_qinglan
+            text: 评议记录被涂改的地方是书记员整理时的笔误，不是伪造。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 涂改墨迹与罗文昭发言稿是同一批蓝黑墨水，原页还有 9 票证据不足的压痕，这算笔误？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: shock
+                text: 9 票不足……整页被换过，墨迹和发言稿一样。
+          - id: t36-s3
+            speaker: xu_qinglan
+            text: 转账单只是陪审员的交通补贴，没有人收买陪审员。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 每人 5 万元、附言专家咨询费、从司法鉴定所账户转出，交通补贴需要鉴定所授权吗？
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 不需要……这 60 万是鉴定所出的，法院没有这笔科目。
+          - id: t36-s4
+            speaker: xu_qinglan
+            text: 助听记录器只是一个录音玩具，时间戳不能作为证据。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器已与庭审录音系统校时，误差不超过两秒，22:12 的钝响与砝码吻合，你还要否认吗？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 我核对过校时记录……误差不到两秒，22:12 那声就是击打。
+        rules:
+          - statement: t36-s1
+            evidence: p63_vault_seal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 封条背面胶水与内层平直旧切口都证明它被割开后重新贴回，再在外层撕出一个假闯入痕。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 对，是一次精心伪装的二次粘贴。
+          - statement: t36-s2
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 评议簿原页 9 票证据不足，被整页改成全体有罪，墨迹与罗文昭发言稿同一批。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 不是笔误，是整页替换。
+          - statement: t36-s3
+            evidence: p70_jury_payment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 转账来自海雾司法鉴定所账户，12 名陪审员各 5 万，附言专家咨询费，授权罗文昭。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 法院没有交通补贴预算，这钱是鉴定所出的。
+          - statement: t36-s4
+            evidence: p66_memory_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 记录器从 22:05 录到 22:18 断电，内部时钟与庭审系统误差不超过两秒，22:12 的钝响清晰可辨。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我确认，记录器时间可以作为击打时间依据。
+      - type: testimony
+        id: t37
+        title: 校时员祁刻与钟表师韩师傅证言 · 被拨快的时间
+        speaker: qi_ke
+        witnesses:
+          - { id: qi_ke, name: 校时员祁刻 }
+          - { id: watchmaker, name: 钟表师韩师傅 }
+        health: 5
+        consult: 鉴定室监控校时、记录器时间戳、22:40 的声音——核对时间线是否被人为拨动。
+        intro:
+          - type: narration
+            text: 祁刻把鉴定室监控的校时日志放在证人席上；钟表师韩师傅戴着放大镜，把乔振的助听记录器与走廊拾音器频谱并排摆开。
+        statements:
+          - id: t37-s1
+            speaker: qi_ke
+            witness: qi_ke
+            text: 鉴定室监控时间准确，罗文昭 22:22 才离开，不可能 22:10 到证物库。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 操作日志显示 21:50 账号 luo_wenzhao 手动校时，快 17 分钟；校正后他几点离开？
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 校正后是 22:05……22:10 正好能到证物库。
+          - id: t37-s2
+            speaker: watchmaker
+            witness: watchmaker
+            text: 记录器的时间戳可能也被改过，22:12 不能证明击打发生在当时。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器内部时钟与庭审录音系统校时误差不超过两秒，且 22:18 才断电，你检查过吗？
+              - type: dialogue
+                speaker: watchmaker
+                text: 我检查过，误差两秒内；22:12 确实有 2kg 钝器落地声。
+          - id: t37-s3
+            speaker: watchmaker
+            witness: watchmaker
+            text: 22:40 钟楼确实敲了钟，钟声能证明江听澜当时在证物库。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钟楼报时轮只有整点凸齿，22:40 不会报时；走廊拾音器频谱里 22:40 的声音是什么？
+              - type: dialogue
+                speaker: watchmaker
+                emotion: shock
+                text: 是门禁落锁声，不是钟声……我把落锁声当成钟声了。
+          - id: t37-s4
+            speaker: qi_ke
+            witness: qi_ke
+            text: 我从没帮罗文昭调过监控时间，他的账号与我无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 校时日志的操作 IP 是哪间办公室？操作备注写的是什么？
+              - type: dialogue
+                speaker: qi_ke
+                text: 是鉴定所所长办公室……备注“按罗所长要求拨快 17 分钟”。
+        rules:
+          - statement: t37-s1
+            evidence: p72_cleanroom_camera
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定室监控被账号 luo_wenzhao 在 21:50 拨快 17 分钟，校正后罗文昭 22:05 离开，22:48 返回。
+              - type: dialogue
+                speaker: qi_ke
+                text: 原录像的 22:22 是假时间，校正后他完全来得及 22:10 进证物库。
+          - statement: t37-s2
+            evidence: p66_memory_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 助听记录器与庭审录音系统校时误差不到两秒，22:12 的钝响就是有效时间戳。
+              - type: dialogue
+                speaker: watchmaker
+                text: 记录器没被改过，22:12 的击打声可靠。
+          - statement: t37-s3
+            evidence: p67_sound_spectrogram
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 频谱里 22:40 没有钟声，只有门禁落锁声；江听澜的平底鞋声出现在 22:38。
+              - type: dialogue
+                speaker: watchmaker
+                text: 我确认，22:40 的“钟声”是落锁声。
+      - type: testimony
+        id: t38
+        title: 书记员陈静默证言 · 陪审团评议记录
+        speaker: chen_jingmo
+        health: 5
+        consult: 评议记录借阅、换页压痕、津贴转账与终审发言稿——核对她经手的记录流程。
+        intro:
+          - type: narration
+            text: 陈静默被法警带上证人席，她看了一眼罗文昭，又迅速把目光埋进评议记录的封皮。
+        statements:
+          - id: t38-s1
+            speaker: chen_jingmo
+            text: 陪审团评议记录是庭审结束后整理，终审前没有任何人借阅过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 借阅栏 21:30 签名是谁？22:00 归还时页角为什么有茶渍？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 是罗文昭……他说复核鉴定页码，我用他带来的茶接待他。
+          - id: t38-s2
+            speaker: chen_jingmo
+            text: 原记录写的就是 12 票有罪，没有改写过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原页背面有 9 票“证据不足”的复写压痕，整页换过，墨迹还与发言稿一致，你还要坚持？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: 9 票不足……他让我重新抄一遍，说只是排版。
+          - id: t38-s3
+            speaker: chen_jingmo
+            text: 陪审员津贴是法院统一发放，与司法鉴定所无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 转账单付款账户是海雾司法鉴定所，授权签名罗文昭，每个陪审员 5 万，这叫法院统一发放？
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 不是……是罗文昭让我做账时写“专家咨询费”，法院账上没有这笔钱。
+          - id: t38-s4
+            speaker: chen_jingmo
+            text: 罗文昭没有让我提前准备有罪判决，他只让我整理记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 终审发言稿为什么提前写好“全体 12 票有罪”？页边还写着 22:10 取簿、22:38 引江？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: shock
+                text: 那是他亲手写的……他说陪审团已经定了，只差走程序。
+        rules:
+          - statement: t38-s1
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 借阅簿写明罗文昭 21:30 借阅、22:00 归还，页角茶渍与发言稿一致。
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 他在值班室待了半小时，带着那杯茶。
+          - statement: t38-s2
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原记录背面有 9 票证据不足的压痕，正面被换成全体有罪，墨迹与发言稿相同。
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 我……我帮他重抄了那一页。
+          - statement: t38-s3
+            evidence: p70_jury_payment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 转账从海雾司法鉴定所账户支出，12 名陪审员各 5 万，授权签名罗文昭。
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 是罗文昭让我写专家咨询费，法院没有这笔预算。
+          - statement: t38-s4
+            evidence: p74_confession_draft
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 发言稿正文提前写好全体 12 票有罪，页边批注 22:10 取簿、22:38 引江、22:40 落锁、22:45 发现。
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 那是他亲手写的，我只负责打印。
+      - type: testimony
+        id: t39
+        title: 前律师段思育证言 · 转账链与陪审团
+        speaker: duan_siyu
+        health: 5
+        consult: 陪审员津贴转账、专家咨询费科目与终审发言稿——查清 60 万如何进入陪审团。
+        intro:
+          - type: narration
+            text: 段思育穿着囚服被带上证人席，她把转账单翻到授权签名页，指尖停在罗文昭三个字上。
+        statements:
+          - id: t39-s1
+            speaker: duan_siyu
+            text: 12 名陪审员的 5 万元是我个人伪造的转账，罗文昭不知情。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 转账授权签名是罗文昭，付款账户是海雾司法鉴定所，附言专家咨询费；你一个人能决定吗？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sweat
+                text: 是罗文昭让我用鉴定所账户转的……他说是专家咨询费。
+          - id: t39-s2
+            speaker: duan_siyu
+            text: 转账只是给陪审员的正常咨询费，与判决无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 终审前三天、每人 5 万、法院没有预算，这也能叫正常咨询？
+              - type: dialogue
+                speaker: duan_siyu
+                text: 是、是他提前发给陪审员的“定心费”，说终审前都会退。
+          - id: t39-s3
+            speaker: duan_siyu
+            text: 罗文昭只是让我拟一份发言稿，我不知道他改过评议记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 发言稿页边写着“22:10 取评议簿，22:38 引江、22:40 落锁、22:45 发现”，还有 12 名陪审员转账清单，你还要说不知道？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: 他、他连时间都写在稿子上了……我以为只是流程备注。
+          - id: t39-s4
+            speaker: duan_siyu
+            text: 罗文昭没有让我联系陪审员，陪审团是独立投票。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他让你以“专家咨询”为名，逐一确认 12 名陪审员会投有罪，对吗？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sad
+                text: 对……他说只要 12 票齐了，终审就只是念稿。
+        rules:
+          - statement: t39-s1
+            evidence: p70_jury_payment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 转账单授权签名罗文昭，付款账户海雾司法鉴定所；60 万不是你能个人伪造的。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 是罗文昭授权我转的。
+          - statement: t39-s3
+            evidence: p74_confession_draft
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 发言稿上连 22:10、22:38、22:40、22:45 都写好了，还夹着 12 名陪审员转账清单。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 那是罗文昭亲手交给我的，他说照着打印就行。
+          - statement: t39-s4
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 评议记录被从 9 票证据不足改成全体有罪，借阅人正是罗文昭。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 他早就把评议记录改了，投票只是做样子。
+      - type: testimony
+        id: t40
+        title: 鉴定所所长罗文昭证言 · 终审发言稿
+        speaker: luo_wenzhao
+        health: 5
+        consult: 陪审员津贴、门禁与监控、评议记录、镜片与终审发言稿——拆解他每一句不在场证明。
+        intro:
+          - type: narration
+            text: 罗文昭整理了一下西装袖口，袖口边缘有一小块浅色水渍；他在证人席上抬头看向旁听席，像在确认镜头位置。
+        statements:
+          - id: t40-s1
+            speaker: luo_wenzhao
+            text: 我只是海雾司法鉴定所所长，与陪审员津贴和评议记录没有任何关系。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那鉴定所账户向 12 名陪审员各转 5 万、授权签名罗文昭，又是谁？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 那、那是所里的专家咨询费，和陪审团无关。
+          - id: t40-s2
+            speaker: luo_wenzhao
+            text: 22:10 我在鉴定所加班，监控显示 22:22 才离开，不可能到证物库。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 监控被账号 luo_wenzhao 拨快 17 分钟，校正后你 22:05 就离开了；门禁 22:10 入内记录是谁？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: angry
+                text: 监控时间错了！门禁卡可能被人复制！
+          - id: t40-s3
+            speaker: luo_wenzhao
+            text: 乔振的死是江听澜抢劫评议记录时失手，我只是准备终审发言稿。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 发言稿提前写好“全体 12 票有罪”，页边还写着 22:10 取簿、22:38 引江，这是准备发言还是准备杀人？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: shock
+                text: 那、那是草稿备注！不代表我杀人！
+          - id: t40-s4
+            speaker: luo_wenzhao
+            text: 我的眼镜一直戴在脸上，从没碎过，更没去过证物库。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 死者掌心有 +3.50 老花镜片，镜架编码 HW-JD-01 登记领用人是你；备用眼镜为什么少了一片？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 我、我的备用眼镜早就丢了……
+          - id: t40-s5
+            speaker: luo_wenzhao
+            text: 我是法院请来的专家，你们不能凭一段录音和一个死人的记忆怀疑我！
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 证人，请正面回答法庭的问题。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: shock
+                text: 我要求见我的律师！我要求暂停终审！
+        rules:
+          - statement: t40-s1
+            evidence: p70_jury_payment
+            turnabout: A43
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！60 万从海雾司法鉴定所账户转出，12 名陪审员每人 5 万，授权签名正是罗文昭。
+              - type: dialogue
+                speaker: suye
+                text: 你自称中立的鉴定所所长，却用鉴定所的钱给陪审团发“专家咨询费”；你不是中立专家，是收买陪审团的当事人。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 那只是所里的正常咨询项目……
+              - type: dialogue
+                speaker: judge
+                text: 鉴定所所长向陪审员支付款项，身份与中立性记录在案。
+          - statement: t40-s2
+            evidence: p72_cleanroom_camera
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定室监控被账号 luo_wenzhao 手动拨快 17 分钟；校正后你 22:05 离开，门禁 22:10 进证物库，22:17 离开。
+              - type: dialogue
+                speaker: luo_wenzhao
+                text: 我……我只是回办公室拿资料。
+          - statement: t40-s3
+            evidence: p69_jury_ledger
+            turnabout: A44
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！评议记录原页是 9 票证据不足，你把它换成“全体 12 票有罪”，又提前写好终审发言稿。
+              - type: dialogue
+                speaker: suye
+                text: 乔振发现了评议记录、转账清单和你的发言稿，准备在终审前揭发；你杀他不是为了纠纷，是为了保住这套 60 万买来的判决。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: shock
+                text: 那个老头子……他明明答应只看鉴定科……
+              - type: dialogue
+                speaker: judge
+                text: 伪造评议记录、收买陪审员与杀人动机相互印证，记录在案。
+          - statement: t40-s4
+            evidence: p68_glass_fragment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 死者掌心镜片是 +3.50 老花防蓝光镜片，镜架编码 HW-JD-01 登记领用人罗文昭，断裂痕与你的备用眼镜吻合。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 备用眼镜……是、是我昨天摔的……
+      - type: testimony
+        id: t41
+        title: 司法鉴定人顾文博复审 · 当庭翻供
+        speaker: gu_wenbo
+        health: 5
+        consult: 封条、镜片、记录器与情况说明书——复审顾文博的现场鉴定意见。
+        intro:
+          - type: narration
+            text: 顾文博再次站上证人席，眼镜换了一副新的；他看了一眼罗文昭，又迅速低下头。
+        statements:
+          - id: t41-s1
+            speaker: gu_wenbo
+            text: 封条是外部撕开的鉴定意见，是我按罗所长要求写的，他说只要写成外部闯入就行。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 所以你明知封条背面有胶水、内层切口从库内向外，仍在鉴定意见上签字？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sad
+                text: 是……他拿我职称评审的把柄逼我签，我改了封条方向的描述。
+          - id: t41-s2
+            speaker: gu_wenbo
+            text: 镜片碎片我说是江听澜的，是因为我没比对镜架编码。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 编码 HW-JD-01 登记领用人是罗文昭，+3.50 老花度数也与他备用眼镜一致，你当庭确认吗？
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 我确认……镜片是罗所长的，不是江听澜的。
+          - id: t41-s3
+            speaker: gu_wenbo
+            text: 我从未改过助听记录器的时间戳，记录器到 22:40 都还在录音。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:18 就断电了，频谱显示 22:12 钝响后没有 22:40 钟声，是你说谎还是记录器说谎？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: shock
+                text: 是、是我按罗所长要求写“录音持续到 22:40”，实际上 22:18 就断了。
+          - id: t41-s4
+            speaker: gu_wenbo
+            text: 罗文昭没有让我做伪证，所有鉴定都是我独立完成。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那这份你签字的情况说明里，为什么写着“按罗所长要求修改封条、镜片和时间”？
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sad
+                text: 那是我昨晚写的……我受不了了，罗所长说只要他当上终审主席，就能保我。
+        rules:
+          - statement: t41-s1
+            evidence: p63_vault_seal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 封条背面二次粘贴胶痕与内层平直旧切口都表明是库内割开再贴回，顾文博当庭承认按罗文昭要求写成外部撕开。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 我承认，封条鉴定是伪证。
+          - statement: t41-s2
+            evidence: p68_glass_fragment
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 镜片编码 HW-JD-01 登记领用人罗文昭，断裂痕与他的备用眼镜吻合。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 镜片是罗所长的，不是江听澜的。
+          - statement: t41-s3
+            evidence: p66_memory_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:05 开始录音、22:18 断电，频谱里 22:12 钝响后没有 22:40 钟声。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 是我编造了录音持续到 22:40。
+          - statement: t41-s4
+            evidence: p74_confession_draft
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 你签字的情况说明写明罗文昭要求修改封条、镜片和记录器时间，与发言稿上的批注互相印证。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 我承认受罗文昭指使修改鉴定意见。
+      - type: testimony
+        id: t42
+        title: 陪审员江听澜复审 · 被改写的记忆与十二票
+        speaker: jiang_tinglan
+        health: 5
+        consult: 假短信、掌心肌肤记忆、评议簿与终审发言稿——还原江听澜被引到现场的全过程。
+        intro:
+          - type: narration
+            text: 江听澜再次走到证人席，手里攥着那张陌生号码的短信截图，指尖发白。
+        statements:
+          - id: t42-s1
+            speaker: jiang_tinglan
+            text: 我承认案发夜去了证物库，但我是收到“乔振”短信才去的；那条短信其实是罗文昭用伪基站发的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 短信发送时间 22:30，基站覆盖鉴定所；门禁显示你 22:38 到，这段时间罗文昭在鉴定室，你怎么解释？
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 他先用短信把我引过去，再让我成为唯一进过证物库的陪审员。
+          - id: t42-s2
+            speaker: jiang_tinglan
+            text: 我碰过插销，但乔师傅那时还有一口气，他抓住我的袖口，先含糊喊了一声“江陪审员”，又断断续续说“戴眼镜的……茶……苦”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这与死者掌心镜片、杯底药膜、毒理报告和记录器 22:12 的钝响完全吻合，对吗？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: sad
+                text: 对……他当时还有微弱呼吸，我吓坏了，跑出去叫门卫，没想到再回来已经没救了。
+          - id: t42-s3
+            speaker: jiang_tinglan
+            text: 陪审团第一次投票是 12 票有罪，没有人投反对票。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 评议记录原页背面的压痕是 9 票“证据不足”，换页前墨迹与罗文昭发言稿一致，你还说 12 票有罪？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 9 票不足……原来第一次投票只有 3 票有罪，是罗文昭后来改的！
+          - id: t42-s4
+            speaker: jiang_tinglan
+            text: 罗文昭在终审前对陪审团说“江听澜已经认罪”，并让我们照着终审发言稿一致投票。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 发言稿正文预写“全体 12 票有罪”，页边写着 22:10 取簿、22:38 引江、22:40 落锁、22:45 发现——这就是他替你写好的记忆。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: sad
+                text: 我们以为是在审判证据，原来只是在替他念一份写好的判决。
+          - id: t42-s5
+            speaker: jiang_tinglan
+            text: 我请求法庭恢复原评议记录，让陪审团重新听取证据，而不是继续念那份发言稿。
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 本庭准许。陪审团退出评议前，先进行最终辩论。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 请让十二票重新听见证据。
+        rules:
+          - statement: t42-s1
+            evidence: p71_keycard_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录显示你 22:38 入内、22:42 离开，而罗文昭 22:10 入内、22:17 离开；你只是被短信引来的人。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 我是被引来的，不是去杀人的。
+          - statement: t42-s2
+            evidence: p73_autopsy_toxic
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 毒理报告检出右佐匹克隆，杯底有药膜；22:12 遭钝击后濒死期延长到 22:45，乔振 22:38 抓你袖口时还有微弱呼吸，是药物让他神志模糊。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 他抓住我时先喊“江陪审员”，又说“戴眼镜的……茶……苦”……那是他最后的真实感官。
+          - statement: t42-s3
+            evidence: p69_jury_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 评议记录原页背面是 9 票证据不足，正面被罗文昭换成全体有罪，借阅人签名也是他。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 第一次投票只有 3 票有罪，12 票有罪是他伪造的。
+          - statement: t42-s4
+            evidence: p74_confession_draft
+            turnabout: A45
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！终审发言稿提前写好了“全体 12 票有罪”，页边还写着 22:10 取簿、22:38 引江、22:40 落锁、22:45 发现。
+              - type: dialogue
+                speaker: suye
+                text: 22:10 罗文昭进入证物库下药，22:12 用黄铜检定砝码击倒乔振；22:38 他用伪基站短信引来江听澜，再把带血插销和陪审员徽章布置成“陪审员杀人”。
+              - type: dialogue
+                speaker: suye
+                text: 乔振临终记住的“江陪审员”，只是罗文昭提前说给他听的一句预告；十二票有罪，也只是他提前写好的剧本。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: shock
+                text: 不……那份发言稿只是草稿……陪审团是独立投票的……
+              - type: dialogue
+                speaker: judge
+                text: 发言稿批注、门禁、毒理、镜片与评议簿形成完整时间线。现在进入最终辩论。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行最终辩论。陪审团十二票仍受“临终指认”和“全体有罪评议”影响，那就让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。陪审团共十二票，请辩护方开始最终辩论。
+      - type: mechanism
+        id: m_c9_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】陪审团十二票仍相信“临终指认、插销凶器与全体有罪评议”。指出四组矛盾，翻转全部 12 票。
+        votes: 12
+        consult: 四组矛盾：凶器与创口、临终记忆与录音、镜片与监控时间、陪审团津贴与评议簿。
+        rounds:
+          - prompt: 第一组矛盾：乔振真的是被保险柜插销打死的吗？
+            correct: [d1]
+            votes: 3
+            targets:
+              - { id: d1, name: 后脑圆形凹陷与 2kg 圆形黄铜砝码吻合；方形插销无指纹、血迹非喷溅 }
+              - { id: d2, name: 保险柜插销沾着死者血迹，所以就是凶器 }
+              - { id: d3, name: 砝码只是普通标准器，与创口形状无关 }
+            success:
+              - type: narration
+                text: 翻转 3 票：创口是圆形凹陷，方形插销打不出圆形伤；真正凶器是沾着死者血迹与头发的 2kg 黄铜检定砝码。
+          - prompt: 第二组矛盾：乔振临终喊“江陪审员”，就能证明江听澜是凶手吗？
+            correct: [d4]
+            votes: 3
+            targets:
+              - { id: d4, name: 记录器 22:10 男声、22:12 钝响，江听澜 22:38 才入内；镇静剂削弱感官与记忆 }
+              - { id: d5, name: 乔振临终指认江陪审员，所以一定是她 }
+              - { id: d6, name: 22:40 钟声证明江听澜当时在场 }
+            success:
+              - type: narration
+                text: 翻转 3 票：22:10 男声说“江陪审员会来取评议记录”，22:12 钝响时江听澜还没进库；22:40 只是门禁落锁声。临终指认被药物与预告污染。
+          - prompt: 第三组矛盾：现场镜片与监控能证明江听澜在场吗？
+            correct: [d7]
+            votes: 3
+            targets:
+              - { id: d7, name: 镜片编码 HW-JD-01 领用人罗文昭；监控被拨快 17 分钟，门禁 22:10 罗入内 }
+              - { id: d8, name: 镜片是江听澜的，她因争执打碎眼镜 }
+              - { id: d9, name: 鉴定室监控显示罗文昭 22:22 才离开，不可能到证物库 }
+            success:
+              - type: narration
+                text: 翻转 3 票：死者掌心是罗文昭的 +3.50 老花镜片；鉴定室监控被罗文昭账号拨快 17 分钟，校正后他 22:10 就在证物库。
+          - prompt: 第四组矛盾：陪审团“全体 12 票有罪”的评议记录可信吗？
+            correct: [d10]
+            votes: 3
+            targets:
+              - { id: d10, name: 鉴定所向 12 陪审员各转 5 万；评议簿从 9 票不足改成全体有罪；发言稿预写全体有罪 }
+              - { id: d11, name: 陪审员津贴只是法院统一发放的交通补贴 }
+              - { id: d12, name: 罗文昭只是协助鉴定的中立专家，不认识陪审员 }
+            success:
+              - type: narration
+                text: 翻转 3 票：60 万来自司法鉴定所，评议簿被整页改写，发言稿提前写好“全体 12 票有罪”；陪审团复述的细节全部来自同一份稿子。
+        success:
+          - type: narration
+            text: >-
+              十二票全部翻转。十二名陪审员复述的“22:40 钟声”“江听澜的眼镜”“全体有罪评议”逐条暴露矛盾——
+              他们记住的不是证据，而是同一份终审发言稿。陪审席上，有人摘下评议牌，有人低头把笔录合上。
+      - type: verdict
+        result: not_guilty
+        title: 江听澜无罪，罗文昭伪造证据、行贿陪审员与杀人并案追诉
+        text: >-
+          本庭宣判：一、被告江听澜无罪，当庭释放；二、陪审团原“全体 12 票有罪”评议记录系罗文昭换页伪造，予以作废，恢复原 9 票证据不足、3 票有罪记录；经最终辩论，十二票一致认定指控不成立；三、海雾司法鉴定所向 12 名陪审员支付的 60 万元“专家咨询费”构成行贿，依法追缴；四、罗文昭犯故意杀人罪、伪造证据罪、行贿罪，移交检察机关并案追诉；五、顾文博、陈静默、段思育的伪证行为另案处理。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 记忆可以被药物削弱，笔录可以被墨迹改写，但证据会替死者把被改写的部分一字一字改回来。闭庭。
+      - type: dialogue
+        speaker: luo_wenzhao
+        emotion: shock
+        text: 我的发言稿……我的终审……我写好了十二票，怎么会一票都不剩……
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对江听澜的起诉……这一次，是我把一份提前写好的发言稿当成了陪审团的真实声音。
+      - type: dialogue
+        speaker: jiang_tinglan
+        emotion: sad
+        text: 乔师傅最后抓住我说“茶……苦”。如果那天我没有喝他递来的茶，也许还能听清他真正想说什么。
+      - type: dialogue
+        speaker: suye
+        text: 你听见了，乔振也留下了记录器。被改写的记忆可以修正，被买走的十二票也能重新投票。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
-    title: 尾声 · 伪证链的回声
+    title: 尾声 · 被归还的记忆
     music: victory
     background: bellroom
-    day: 16
+    day: 19
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -5127,7 +6767,7 @@ scenes:
         text: 新钟会重新开炉。梁师傅教我的配比，我一克都不会改。
       - type: dialogue
         speaker: judge
-        text: 二十年前的旧案和这只假钟，都已宣判。下一次钟响，会是真正的铜声。
+        text: 二十年前的旧案、假钟、古钟机芯、伪证链与证物库命案都已宣判。下一次钟响，会是真正的铜声。
       - type: dialogue
         speaker: fang_zhiwei
         text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室。
@@ -5135,29 +6775,20 @@ scenes:
         speaker: qi_ke
         text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人。
       - type: dialogue
-        speaker: archivist
-        text: 闻师傅的手记和原装摆陀的编号，会一起收进档案室。被调包的机芯，也终于有了完整的记录。
-      - type: dialogue
-        speaker: qi_ke
-        text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人。
+        speaker: jiang_tinglan
+        text: 陪审团的评议记录恢复了原页，乔师傅的助听记录器也会收进档案室。他最后听见的话，终于有人替他说完。
       - type: dialogue
         speaker: archivist
-        text: 闻师傅的手记和原装摆陀的编号，会一起收进档案室。被调包的机芯，也终于有了完整的记录。
-      - type: dialogue
-        speaker: chen_jingmo
-        emotion: sad
-        text: certified copy…… certified copy 是按要求修改的……
-      - type: dialogue
-        speaker: judge
-        text: 海雾钟楼的 certified copy 作废，庭审笔录恢复原件。伪证链的回声，今天终于停了。
+        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录，都会一起保存。被改写的记忆，也终于有了原件。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至八章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至九章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
         text: >-
           清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；
           第五页复写纸被收进法院档案室，钟楼旧翼开始重建。
-          铁胎假钟与融冰延时两案也相继审结，闻守时的原装摆陀归还钟楼。
-          伪证链案审结， certified copy 作废，庭审笔录恢复原件。
-          剧情线 A《钟塔回声》第一至八章 完。
+          铁胎假钟、融冰延时与伪证链案相继审结，闻守时的原装摆陀归还钟楼。
+          证物保管员乔振的临终记忆经五感重建得以还原，罗文昭伪造评议记录、收买陪审团并杀人，被并案追诉；
+          陪审团十二票在最终辩论中全部翻转，江听澜无罪。
+          剧情线 A《钟塔回声》第一至九章 完。

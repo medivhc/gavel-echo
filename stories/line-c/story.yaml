@@ -6094,7 +6094,7 @@ scenes:
               - type: set_flag
                 flag: c7_proved_tape_intact
       - type: mechanism
-        id: m_c7_forensics
+        id: m_c7_forensics_tape
         kind: forensics
         prompt: 【A7 科学搜查】鉴定母带与评分规则，确认母带是否被剪接、规则第 0 条从何而来。
         rounds:
@@ -6114,7 +6114,7 @@ scenes:
                   “小铃，戴耳塞”；规则文本元数据显示，第 0 条是在钟楼静音改造合同签署当晚，
                   用安静的个人账号补录进规则库的。所谓“城市规则”，从头到尾只为这一座钟楼服务。
       - type: mechanism
-        id: m_c7_rebuild
+        id: m_c7_rebuild_tape
         kind: reconstruction
         prompt: 【A10 案件重建】重建预算算法如何把老钟的 0.8 秒一步步变成“必须清除的误差”。
         rounds:

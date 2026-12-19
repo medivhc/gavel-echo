@@ -412,6 +412,7 @@
       this.resumeCross = null;
       let roundIndex = resume ? (resume.roundIndex || 0) : 0;
       let votes = resume ? (resume.votes || 0) : 0;
+      let pendingSuccess = !!(resume && typeof resume.successFor === "number" && resume.successFor === roundIndex);
       const needVotes = step.votes || 6;
 
       while (roundIndex < rounds.length) {
@@ -425,38 +426,52 @@
           solved: [],
           health: this.health
         };
+        if (pendingSuccess) this.crossState.successFor = roundIndex;
         this.autoSave();
-        this.ui.showSceneChip("机制 · " + mechanismLabel(step.kind) + " " + (roundIndex + 1) + "/" + rounds.length);
 
-        const action = await this.ui.mechanism(step, round, {
-          roundIndex: roundIndex,
-          total: rounds.length,
-          votes: votes,
-          needVotes: needVotes
-        });
-        if (token !== this.token) return "aborted";
-        if (!action || action.type === "abort") return "aborted";
+        if (!pendingSuccess) {
+          this.ui.showSceneChip("机制 · " + mechanismLabel(step.kind) + " " + (roundIndex + 1) + "/" + rounds.length);
 
-        if (!M.judge(round, action.ids)) {
-          const dead = await this.mechanismPenalty(step, round);
-          if (dead === "title") return "aborted";
-          if (dead === "retry") {
-            roundIndex = 0;
-            votes = 0;
-            this.health = step.health || this.maxHealth;
-            this.ui.setHealth(this.health, this.maxHealth);
+          const action = await this.ui.mechanism(step, round, {
+            roundIndex: roundIndex,
+            total: rounds.length,
+            votes: votes,
+            needVotes: needVotes
+          });
+          if (token !== this.token) return "aborted";
+          if (!action || action.type === "abort") return "aborted";
+
+          if (!M.judge(round, action.ids)) {
+            const dead = await this.mechanismPenalty(step, round);
+            if (dead === "title") return "aborted";
+            if (dead === "retry") {
+              roundIndex = 0;
+              votes = 0;
+              this.health = step.health || this.maxHealth;
+              this.ui.setHealth(this.health, this.maxHealth);
+              continue;
+            }
             continue;
           }
-          continue;
+
+          this.wrongStreak = 0;
+          this.sound.play(step.kind === "perception" ? "perceive" : "point");
+          votes = M.addVotes(votes, round);
+          this.crossState.votes = votes;
+          // 先记录“本轮已答对、待播成功演出”，避免演出中存档后重开本轮重复计票/跳过后续轮次。
+          this.crossState.successFor = roundIndex;
+          pendingSuccess = true;
+          this.autoSave();
         }
 
-        this.wrongStreak = 0;
-        this.sound.play(step.kind === "perception" ? "perceive" : "point");
-        votes = M.addVotes(votes, round);
-        this.crossState.votes = votes;
         const r = await this.runSteps(round.success || [], 0, token, false);
         if (r) return r;
+        pendingSuccess = false;
         roundIndex++;
+        if (this.crossState) {
+          this.crossState.successFor = null;
+          this.crossState.roundIndex = roundIndex;
+        }
         this.autoSave();
         if (step.kind === "final_debate" && votes >= needVotes) break;
       }

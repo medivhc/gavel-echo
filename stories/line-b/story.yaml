@@ -1,7 +1,7 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 十章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版
-# 75 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 十一章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码
+# 90 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
@@ -10,6 +10,7 @@
 # 第八章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十二组新证言含多证人同席与当庭翻供。
 # 第九章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B9 死者记忆重建 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
 # 第十章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
+# 第十一章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -18,7 +19,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 7
+  version: 8
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -44,6 +45,10 @@ meta:
     在 2026 年指引与《国家赔偿与司法救助息访承诺书》样表中换词续写；
     林小满与六案家属撤回受胁迫签署的息访承诺，法庭废止 2026 年指引草案与国家赔偿息访样表，
     恢复六起事故家属的复议、诉讼、追责、国家赔偿与受访权利。
+    第十一章追查 2026 年 12 月 27 日东港冷链氨管泄漏事故：夜班操作员岑晓被写成“违规关报警”，
+    焊缝原始不合格报告被改写、80 万元善后协议以死亡证明和遗体相逼、2027 年指引由罗守成起草签发；
+    法庭通过 1998 年改制预案、考核表、买断协议与 2027 年指引逐项对照，确认“先定性、限制取证、专项代偿、统一口径”
+    是跨越三十年的模板源代码，判决岑晓无罪，顾承安、邵文远、罗守成责任链罪名成立，2027 年指引与冷链善后协议废止。
 
 characters:
   - id: linche
@@ -266,6 +271,87 @@ characters:
     art: { kind: portrait, hair: long, outfit: "#44503f", accent: "#d2dfc4", skin: "#f0c9a8" }
     aliases: [小满, 东港十二户联络人]
 
+  - id: cen_xiao
+    name: 岑晓
+    color: '#c9d6e8'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#324a5e'
+      accent: '#c9d6e8'
+      skin: '#f0c9a8'
+    aliases:
+      - 岑操作员
+      - 冷链夜班
+  - id: gu_chengan
+    name: 顾承安
+    color: '#c9a227'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#2b2f38'
+      accent: '#c9a227'
+      skin: '#e6c3a0'
+    aliases:
+      - 顾总
+      - 东港冷链总经理
+  - id: tao_jing
+    name: 陶静
+    color: '#b6c8a8'
+    side: left
+    art:
+      kind: portrait
+      hair: long
+      outfit: '#44503f'
+      accent: '#d2dfc4'
+      skin: '#f0c9a8'
+    aliases:
+      - 陈港家属
+      - 原质检员
+  - id: luo_shoucheng
+    name: 罗守成
+    color: '#b9a58c'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#4a4338'
+      accent: '#d6c6a8'
+      skin: '#e6c3a0'
+    aliases:
+      - 罗副局长
+      - 2027 指引起草人
+  - id: zhao_shuigen
+    name: 赵水根
+    color: '#a9b2a0'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3d4438'
+      accent: '#c5cfbf'
+      skin: '#d9ae86'
+    aliases:
+      - 赵师傅
+      - 1998 职工代表
+  - id: shao_wenyuan
+    name: 邵文远
+    color: '#9ba9a4'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#3c4642'
+      accent: '#c2cfc8'
+      skin: '#e6c3a0'
+    aliases:
+      - 邵副主任
+      - 经开区安委办主任
 backgrounds:
   - id: north_dike
     name: 北堤 · 退潮
@@ -301,6 +387,16 @@ backgrounds:
     name: 北堤暗管 · 退潮后
     art: { kind: tower, seed: 211 }
 
+  - id: bg_c11_coldstore
+    name: 东港冷链 · 氨管机房
+    art:
+      kind: workshop
+      seed: 212
+  - id: bg_c11_1998_archive
+    name: 市档案馆 · 1998 改制卷宗
+    art:
+      kind: archive
+      seed: 213
 evidence:
   - id: e01_flashlight
     name: 手电筒
@@ -1031,6 +1127,230 @@ evidence:
       使用单位：市府办、市信访局；经办人栏印有宋雅琴姓名，审批栏齐明远；用途备注“用于东港十二户及四案家属一次性化解”。
     art: { kind: document, palette: "#b9ae90" }
 
+  - id: e82_ammonia_alarm_log
+    name: 冷库氨气报警与阀门日志
+    desc: 02:08 报警被 GC-ADMIN 远程静音 30 分钟；02:12 压力超限；02:16 3 号管爆裂。
+    detail: |-
+      东港冷链中控系统日志（2026-12-27 夜）：
+      02:06 3 号氨管压力缓慢上升，值班操作员岑晓电话报告渗漏。
+      02:08:14 账号 GC-ADMIN（权限归属总经理顾承安）远程静音声光报警 30 分钟。
+      02:09:40 岑晓工牌 CX-07 刷卡尝试手动复位，被管理员权限覆盖。
+      02:12 压力超过红线；02:16 3 号管焊缝爆裂，氨气灌入分拣区。
+      值班记录本却写：“02:10 巡检正常，无异常。”
+    art:
+      kind: document
+      palette: '#a8b6a0'
+  - id: e83_coldstore_autopsy
+    name: 三名遇难者尸检与毒理报告
+    desc: 陈港、周水生、林阿福死于急性氨中毒并冻伤，死亡窗口 02:15—02:20，非爆炸冲击致死。
+    detail: |-
+      三名死者：陈港（叉车工）、周水生（夜班班长）、林阿福（制冷学徒）。
+      气管与肺内检出高浓度氨及腐蚀性坏死，体表冻伤，死亡时间 02:15—02:20。
+      爆炸冲击伤仅为次要伤；若 02:08 报警未被静音，分拣区可在 02:11 前完成撤离。
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: e84_valve_weld_photo
+    name: 3 号氨管焊缝与短接照片
+    desc: 3 号管焊缝未焊透并有二次补焊；压力表信号线被短接，超限不触发联锁。
+    detail: |-
+      现场勘查照片：3 号氨管环焊缝存在未焊透与气孔，外侧有应急补焊痕迹。
+      压力表信号线被铜线短接，超限信号无法触发联锁停机。
+      阀门手动轮有岑晓 02:09 后的操作痕迹，与“违规关报警”无关。
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: e85_guideline_2027_draft
+    name: 《鹭港市事故善后处置工作指引（2027 试行）》
+    desc: 2027 指引四步：风险定性、现场管控（未经专班批准不得取样拍照）、补偿代偿、统一发布（未经批准不得受访）。
+    detail: |-
+      《鹭港市事故善后处置工作指引（2027 试行）》：
+      起草说明：“本指引不沿用 2010 年示范文本及 2026 年修订稿。”
+      第 4 条 风险定性：事故现场先定性、先封存，未经专班批准不得取样、拍照。
+      第 7 条 补偿代偿：由企业安全生产责任险先行垫付，家属签署一次性补偿协议。
+      第 9 条 统一发布：未经专班批准不得接受采访、发布信息；媒体须签通气会纪要。
+      起草人：罗守成；专家库审核：乔振邦（挂名）；印发日期 2026-12-22。
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e86_coldstore_comp_nda
+    name: 东港冷链善后补助及保密协议
+    desc: 每户 80 万元补助，附条件放弃再审、复议、诉讼、上访与受访；违约退还并追责；不签不给死亡证明与遗体。
+    detail: |-
+      《东港冷链“12·27”事故善后补助及保密协议》（编号 DG-LS-2027-01）：
+      第 1 条 一次性补助 80 万元，由企业安全生产责任险先行垫付。
+      第 3 条 领款人自愿放弃就事故结论申请再审、复议、诉讼、上访及要求重新鉴定的权利。
+      第 5 条 不得披露协议内容，不得接受媒体采访；违反退还全部补助并承担违约金。
+      第 6 条 未签署本协议前，暂不办理死亡证明、遗体交接与遗物返还。
+      末尾已有陶静等家属手印；签署时间栏空白，经办人顾承安。
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e87_alarm_mute_auth
+    name: 报警静音远程授权记录
+    desc: 02:08:14 GC-ADMIN 远程静音；02:09:40 岑晓刷卡复位被管理员覆盖；授权人顾承安。
+    detail: |-
+      中控远程授权日志：
+      02:08:14 账号 GC-ADMIN 执行“声光报警静音 30 分钟”，来源 IP 为总经理办公室。
+      02:09:40 工牌 CX-07（岑晓）在机房手动复位，系统提示“管理员权限已覆盖”。
+      02:15:02 GC-ADMIN 再次延长静音 15 分钟。
+      账号 GC-ADMIN 登记使用人：东港冷链总经理顾承安。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e88_weld_inspection_report
+    name: 3 号焊缝检测存档报告
+    desc: 存档版结论“合格”；与原始不合格报告字迹、日期、编号不一致。
+    detail: |-
+      《压力管道焊缝检测报告》（存档版）：
+      检测日期 2026-11-18；3 号氨管焊缝结论“合格，可投用”；
+      报告编号 DG-W-2026-1118；检测人栏“陶静”，但签名笔迹与陶静其他文件不符。
+      页脚有二次打印痕迹；原始不合格报告编号与存档版相同，结论却相反。
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: e89_coldstore_cctv_log
+    name: 冷库监控、广播与停录日志
+    desc: 01:55—02:35 监控被 GC-ADMIN 手动停录；02:14 应急广播录下周水生“3 号阀漏了，快撤”后中断。
+    detail: |-
+      冷库监控与控制日志：
+      01:55—02:35 视频通道被账号 GC-ADMIN 手动停录，备注“系统维护”。
+      02:14 应急广播自动录音留存：周水生喊“3 号阀漏了，快撤！”随后广播被中控切断。
+      02:17 分拣区摄像头恢复，画面中三名工人已倒在 3 号阀附近。
+    art:
+      kind: tape
+      palette: '#6d7d8c'
+  - id: e90_1998_restructure_plan
+    name: 1998《东港渔业公司改制职工安置及息访工作预案》
+    desc: 市体改办 1998-04-15 正式印发：先定性、限制取证、专项代偿、统一口径四步齐全。
+    detail: |-
+      《东港渔业公司改制职工安置及息访工作预案》（市体改办〔1998〕17 号）：
+      第 1 条 先定性：拒签职工按“自动离职”处理，不进入安置程序。
+      第 2 条 限制取证：改制档案统一封存，职工不得复制、拍照、查阅原始工龄记录。
+      第 3 条 专项代偿：一次性买断工龄安置费 1.8 万元，由企业改制专项支付。
+      第 4 条 统一口径：职工及家属不得上访、复议、诉讼或接受媒体采访。
+      起草人：乔振邦、罗守成；印发日期 1998-04-15；抬头“请各市属企业参照执行”。
+    art:
+      kind: document
+      palette: '#b6a57e'
+  - id: e91_1998_buyout_agreement
+    name: 1998《职工买断工龄及息访协议书》
+    desc: 每名职工 1.8 万元安置费，附条件放弃复议、诉讼、上访与受访，违约退还。
+    detail: |-
+      《东港渔业公司职工买断工龄及息访协议书》（模板编号 DG-GZ-1998-01）：
+      第 1 条 一次性买断工龄安置费人民币 1.8 万元。
+      第 3 条 领款人自愿放弃就改制及工龄认定申请复议、提起诉讼、上访的权利。
+      第 5 条 不得接受媒体采访或披露协议内容；第 6 条 违约退还全部安置费并承担违约金。
+      第 7 条 未签协议者，档案、社保转移与住房手续暂不办理。
+      末尾按有职工手印 109 份；拒签 12 人名字单独列附页。
+    art:
+      kind: document
+      palette: '#b9ad8d'
+  - id: e92_1998_worker_roster
+    name: 1998 东港渔业公司职工名册与安置费签收表
+    desc: 在册 121 人，109 人签收 1.8 万元，12 名拒签者被写“自动离职”。
+    detail: |-
+      《东港渔业公司职工名册及安置费签收表（1998）》：
+      在册职工 121 人；签收买断安置费 109 人，每人 1.8 万元，合计 196.2 万元。
+      12 名拒签者备注“自动离职，档案转出”，未发安置费。
+      赵水根（工号 017）签收，备注“代收 3 户家属”；末页手写“不签不给档案”。
+    art:
+      kind: register
+      palette: '#a8b6a0'
+  - id: e93_1998_stability_scorecard
+    name: 1998 企业改制维稳考核评分表
+    desc: “进京赴省上访一票否决”“零上访、无诉讼、无曝光加 5 分”“息访率与下年度改制资金挂钩”。
+    detail: |-
+      《鹭港市企业改制维稳目标考核评分表（1998 试行）》：
+      第 3 项：发生进京、赴省上访的，实行一票否决。
+      第 8 项：改制期间零上访、无诉讼、无媒体曝光的，加 5 分。
+      第 11 项：息访率、协议签订率与下一年度改制专项资金分配挂钩。
+      制表人：罗守成；审核：市体改办；日期 1998-04-15，与改制预案同日印发。
+    art:
+      kind: document
+      palette: '#aeb0a0'
+  - id: e94_1998_meeting_minutes
+    name: 1998 改制办会议记录与签到表
+    desc: 乔振邦主讲“先定性、后补证、专项买断、统一口径”四步；罗守成记录，邵文远签到。
+    detail: |-
+      《东港渔业公司改制安置工作会议记录》（1998-04-14）：
+      主讲人乔振邦：“四步不能乱：先定性，把拒签写成自动离职；再封档，不让人取证；
+      然后用买断费一次性了结；最后统一口径，谁都不许上访受访。”
+      记录人：罗守成；签到表有“市体改办 邵文远”签名。
+      页脚手写：“按乔老师四步办，先定性，责任就在下面。”
+    art:
+      kind: document
+      palette: '#b3ad8c'
+  - id: e95_2027_training_audio
+    name: 2027 指引培训班录音
+    desc: 2026-12-20 罗守成原声：“1998 年那套四步不能丢，换皮不换骨”；顾承安问冷链能否照办，罗答“先压报警、先签协议”。
+    detail: |-
+      2026-12-20 市应急局 2027 指引培训班录音（叶蓁从参训干部处取得）：
+      罗守成：“1998 年那套四步不能丢。换皮不换骨，先定性，责任就在下面。
+      乔老虽然判了，专家库名字照挂；媒体先签通气会纪要，按统一口径发。”
+      顾承安：“东港冷链 3 号管有点渗漏，年底考核要紧，能不能按这个办？”
+      罗守成：“先压报警记录，等定性出来再补检测；补偿协议先签，一次性化解。”
+      声纹比对：讲课人声纹与罗守成吻合度 98.6%。
+    art:
+      kind: tape
+      palette: '#707a80'
+  - id: e96_cen_xiao_phone
+    name: 岑晓手机通话录音与工牌复位记录
+    desc: 02:06 岑晓报告 3 号阀渗漏；顾承安答“等专班定性，先别响报警”；02:09 岑晓刷卡复位被覆盖。
+    detail: |-
+      岑晓手机通话录音（2026-12-27 02:06:12）：
+      岑晓：“顾总，3 号阀压力在涨，焊缝可能漏了，我申请停机。”
+      顾承安：“专班还没定性，先别响报警，等天亮再说。别乱动，出事你负责？”
+      02:09:40 工牌 CX-07 在机房控制台刷卡，系统记录“尝试手动复位，被 GC-ADMIN 覆盖”。
+      02:20 岑晓再次拨打电话报警，并留在机房抢修。
+    art:
+      kind: tape
+      palette: '#7d8fa0'
+  - id: e97_tao_jing_original_inspection
+    name: 3 号焊缝检测原始不合格报告
+    desc: 2026-11-18 原始结论：3 号管焊缝未焊透、气孔，水压试验不合格，建议停用；陶静签名。
+    detail: |-
+      《压力管道焊缝检测报告》（原始件，陶静保存）：
+      检测日期 2026-11-18；3 号氨管环焊缝未焊透、气孔，水压试验不合格；
+      结论：“禁止投用，建议更换 3 号管段。”检测人签名：陶静。
+      背面铅笔字：“顾总要求改成合格，否则本月奖金和岗位都保不住。原件带回家。”
+    art:
+      kind: document
+      palette: '#c0b292'
+  - id: e98_1998_unmailed_letter
+    name: 1998 十二名拒签职工联名信
+    desc: “不签买断协议就不给档案、社保和住房”；十二人签名，1998-06-20，未寄出。
+    detail: |-
+      《致省总工会的联名信》（1998-06-20，赵水根保存，未寄出）：
+      “公司说改制是自愿，可不签买断协议就不给档案、社保和住房证明；
+      我们十二个人被写成自动离职，连工龄都不算。请上级调查。”
+      末尾十二名职工签名按手印；赵水根：“我们怕寄出去连累家里，就一直藏着。”
+    art:
+      kind: document
+      palette: '#c1b291'
+  - id: e99_coldstore_insurance_file
+    name: 东港冷链安全责任险批单与安泰善后服务确认单
+    desc: 12-01 加保氨泄漏及爆炸责任险 1200 万；12-21 安泰签 120 万善后服务确认单，早于事故 6 天。
+    detail: |-
+      安全生产责任险批单：2026-12-01 加保“氨泄漏及爆炸责任险”，保额 1200 万元，
+      被保险人东港冷链物流有限公司；特别约定“事故善后补偿由保险人先行垫付”。
+      安泰安全服务有限公司《善后服务确认单》：2026-12-21 签订，服务费 120 万元，
+      服务内容“按 2027 指引四步完成定性、封存、补偿与统一发布”，事故结论栏已预填“夜班违规操作”。
+    art:
+      kind: ticket
+      palette: '#c98f6a'
+  - id: e100_2027_signoff_notice
+    name: 市应急局〔2026〕81 号 2027 指引印发通知
+    desc: 2026-12-22 印发，要求各镇街、各国企参照执行；起草人兼签发人罗守成，专家库挂名乔振邦。
+    detail: |-
+      《关于印发〈鹭港市事故善后处置工作指引（2027 试行）〉的通知》（市应急〔2026〕81 号）：
+      抬头：市应急管理局；正文“请各镇街、各国企参照执行”；印发日期 2026-12-22。
+      起草人：罗守成；签发人：罗守成（副局长代签）；专家库审核：乔振邦（挂名）。
+      第 4、7、9 条与 1998 改制预案四步逐项对应；起草说明却写“不沿用任何旧文本”。
+      页脚批注：“1227 冷链事故按此文本办，先定性、再善后。”
+    art:
+      kind: document
+      palette: '#b5a88a'
 turnabouts:
   - id: B-R01
     scene: trial1
@@ -1711,6 +2031,332 @@ turnabouts:
     hintRefs: [evidence:e71_demo_signoff_notice, evidence:e74_subsidy_visiting_agreement, evidence:e75_stability_scorecard, evidence:e77_guideline_2026_draft, evidence:e79_internal_meeting_2026, evidence:e81_compensation_visiting_form, statement:t10_final_s1]
     setupRefs: [scene:investigation10, evidence:e77_guideline_2026_draft, scene:investigation10, evidence:e79_internal_meeting_2026]
 
+  - id: B-R76
+    scene: trial11_day1
+    type: evidence
+    level: segment
+    title: 报警不是岑晓关的，是顾承安账号远程静音并覆盖复位
+    description: 02:08:14 GC-ADMIN 静音 30 分钟；02:09:40 岑晓工牌尝试复位被管理员覆盖；顾承安账号在办公室 IP。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e87_alarm_mute_auth
+      - evidence:e96_cen_xiao_phone
+      - evidence:e82_ammonia_alarm_log
+      - statement:t11_cen1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e82_ammonia_alarm_log
+      - scene:investigation11
+      - evidence:e87_alarm_mute_auth
+  - id: B-R77
+    scene: trial11_day1
+    type: evidence
+    level: segment
+    title: 焊缝不是合格，原始报告写明未焊透禁止投用，存档件被改写
+    description: 原始检测报告结论未焊透、水压试验不合格、禁止投用；存档合格报告签名笔迹不符、二次打印改写。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e88_weld_inspection_report
+      - evidence:e97_tao_jing_original_inspection
+      - evidence:e84_valve_weld_photo
+      - statement:t11_gu1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e88_weld_inspection_report
+      - scene:investigation11
+      - evidence:e97_tao_jing_original_inspection
+  - id: B-R78
+    scene: trial11_day1
+    type: motive
+    level: segment
+    title: 80 万不是普通补助，是 2027 版买断/息访协议
+    description: DG-LS-2027-01 第 3、5、6 条放弃再审、复议、上访、受访；不签不给死亡证明与遗体。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e86_coldstore_comp_nda
+      - evidence:e91_1998_buyout_agreement
+      - evidence:e74_subsidy_visiting_agreement
+      - statement:t11_tao1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e86_coldstore_comp_nda
+      - scene:investigation11
+      - evidence:e91_1998_buyout_agreement
+  - id: B-R79
+    scene: trial11_day1
+    type: evidence
+    level: segment
+    title: 死因不是单纯爆炸，是急性氨中毒与冻伤，死亡窗口 02:15—02:20
+    description: 三份尸检显示高浓度氨吸入、腐蚀性坏死与冻伤，死亡时间 02:15—02:20，早于 02:16 焊缝爆裂。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e83_coldstore_autopsy
+      - evidence:e82_ammonia_alarm_log
+      - evidence:e89_coldstore_cctv_log
+      - statement:t11_du1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e83_coldstore_autopsy
+      - scene:investigation11
+      - evidence:e82_ammonia_alarm_log
+  - id: B-R80
+    scene: trial11_day1
+    type: cognition
+    level: chapter
+    title: 2027 指引不是新文件，是 1998 改制预案—2010 示范文本—2027 指引同一源代码换皮
+    description: 四步：先定性、限制取证、专项代偿、统一口径；1998 市体改办 17 号→2010 示范文本→2026 指引→2027 指引逐项对应，起草人罗守成、专家库挂乔振邦。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e85_guideline_2027_draft
+      - evidence:e90_1998_restructure_plan
+      - evidence:e100_2027_signoff_notice
+      - evidence:e61_donggang_demo_text
+      - statement:t11_luo1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e85_guideline_2027_draft
+      - scene:investigation11
+      - evidence:e90_1998_restructure_plan
+  - id: B-R81
+    scene: trial11_day1
+    type: motive
+    level: segment
+    title: 1998 买断不是自愿安置，是以档案社保相要挟的息访协议
+    description: DG-GZ-1998-01 放弃复议、诉讼、上访、受访；未签者档案、社保、住房暂不办理；121 人中 12 人拒签被记自动离职。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e91_1998_buyout_agreement
+      - evidence:e92_1998_worker_roster
+      - evidence:e98_1998_unmailed_letter
+      - statement:t11_zhao1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e91_1998_buyout_agreement
+      - scene:investigation11
+      - evidence:e92_1998_worker_roster
+  - id: B-R82
+    scene: trial11_day1
+    type: evidence
+    level: segment
+    title: 1998 预案不是内部讨论，是市体改办正式印发，乔振邦主讲四步、罗守成记录
+    description: 市体改办〔1998〕17 号 1998-04-15 正式印发并参照执行；会议记录乔振邦主讲四步，罗守成记录，邵文远签到。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e90_1998_restructure_plan
+      - evidence:e94_1998_meeting_minutes
+      - evidence:e93_1998_stability_scorecard
+      - statement:t11_qiao1_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e90_1998_restructure_plan
+      - scene:investigation11
+      - evidence:e94_1998_meeting_minutes
+  - id: B-R83
+    scene: trial11_day2
+    type: identity
+    level: segment
+    title: 顾承安当庭翻供：焊缝报告被邵文远要求改写，静音指令源自 2027 指引培训班
+    description: 顾承安承认 11-20 按邵文远要求让检测方重出合格报告；12-20 培训班录音中罗守成提出先压报警、补偿先签。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e97_tao_jing_original_inspection
+      - evidence:e95_2027_training_audio
+      - evidence:e87_alarm_mute_auth
+      - statement:t11_gu2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e97_tao_jing_original_inspection
+      - scene:investigation11
+      - evidence:e95_2027_training_audio
+  - id: B-R84
+    scene: trial11_day2
+    type: testimony
+    level: segment
+    title: 陶静当庭翻供：80 万协议附条件放弃再审受访，不签不给遗体；岑晓曾报告渗漏被压住
+    description: 陶静翻供称被顾承安教唆；协议第 6 条不签不给死亡证明与遗体；岑晓 02:06 报告、02:09 复位、02:20 报警记录齐全。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B7
+      - B16
+    hintRefs:
+      - evidence:e86_coldstore_comp_nda
+      - evidence:e96_cen_xiao_phone
+      - evidence:e87_alarm_mute_auth
+      - statement:t11_cen2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e86_coldstore_comp_nda
+      - scene:investigation11
+      - evidence:e96_cen_xiao_phone
+  - id: B-R85
+    scene: trial11_day2
+    type: cognition
+    level: chapter
+    title: 模板源代码四步跨 1998 改制、2010/2026/2027 事故与媒体口径，2027 事故仍在运行
+    description: 2027 指引第 9 条约媒体签通气会纪要统一口径；1998 四步、2010 示范文本、2026 指引、2027 冷链事故与媒体通稿同源。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e95_2027_training_audio
+      - evidence:e85_guideline_2027_draft
+      - evidence:e90_1998_restructure_plan
+      - evidence:e93_1998_stability_scorecard
+      - statement:t11_du2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e95_2027_training_audio
+      - scene:investigation11
+      - evidence:e85_guideline_2027_draft
+  - id: B-R86
+    scene: trial11_day2
+    type: evidence
+    level: segment
+    title: 罗守成不是传达者，他是 1998 预案记录人、2027 指引起草签发人，培训班讲课声纹吻合
+    description: 2027 通知起草人、签发人均为罗守成；1998 会议记录人也是他；培训班讲课声纹吻合 98.6%。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e100_2027_signoff_notice
+      - evidence:e94_1998_meeting_minutes
+      - evidence:e95_2027_training_audio
+      - statement:t11_luo2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e100_2027_signoff_notice
+      - scene:investigation11
+      - evidence:e95_2027_training_audio
+  - id: B-R87
+    scene: trial11_day2
+    type: motive
+    level: segment
+    title: 2027 事故善后沿用 1998/2010 息访模板，把补偿变成终局
+    description: 2027 协议第 3、5、6 条与 1998 买断协议、2010 息访协议逐字对应；安泰确认单 12-21 已预填事故结论。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e86_coldstore_comp_nda
+      - evidence:e91_1998_buyout_agreement
+      - evidence:e74_subsidy_visiting_agreement
+      - statement:t11_tao2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e86_coldstore_comp_nda
+      - scene:investigation11
+      - evidence:e91_1998_buyout_agreement
+  - id: B-R88
+    scene: trial11_day2
+    type: cognition
+    level: segment
+    title: 1998 到 2027 不是城市巧合，考核表+四步预案+息访协议构成同一责任链
+    description: 1998 考核表第 3、8、11 项与 2010 考核表第 4、9、12 项照抄；四步与协议模板编号从 1998 排到 2027。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e93_1998_stability_scorecard
+      - evidence:e90_1998_restructure_plan
+      - evidence:e69_template_lineage_map
+      - statement:t11_zhao2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e93_1998_stability_scorecard
+      - scene:investigation11
+      - evidence:e90_1998_restructure_plan
+  - id: B-R89
+    scene: trial11_day2
+    type: identity
+    level: segment
+    title: 邵文远不是局外监管者，1998 改制办成员到 2027 经开区副主任一直在执行同一模板
+    description: 1998 会议签到表有邵文远；2026-11-20 会议纪要要求零事故、顾承安指其要求先别停 3 号管；安泰确认单预填结论。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e94_1998_meeting_minutes
+      - evidence:e97_tao_jing_original_inspection
+      - evidence:e99_coldstore_insurance_file
+      - statement:t11_shao2_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e94_1998_meeting_minutes
+      - scene:investigation11
+      - evidence:e99_coldstore_insurance_file
+  - id: B-R90
+    scene: trial11_day2
+    type: cognition
+    level: chapter
+    title: 模板源代码从 1998 到 2027 从未改变：先定性、限取证、专项代偿、统一口径；判决切断链条
+    description: 1998 改制预案、2010 示范文本、2026 指引、2027 指引四步与考核/协议/媒体口径逐项对应；2027 事故是模板执行而非孤立违规。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e85_guideline_2027_draft
+      - evidence:e90_1998_restructure_plan
+      - evidence:e94_1998_meeting_minutes
+      - evidence:e95_2027_training_audio
+      - evidence:e100_2027_signoff_notice
+      - statement:t11_final_s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:e85_guideline_2027_draft
+      - scene:investigation11
+      - evidence:e90_1998_restructure_plan
+      - scene:investigation11
+      - evidence:e100_2027_signoff_notice
 scenes:
   - id: prologue
     title: 序章 · 北堤浮尸
@@ -11415,13 +12061,2317 @@ scenes:
         emotion: normal
         text: 爸，望潮的九个人，东港的十二个人，临港、东湾和泵站的人，都不会再被写成“失踪”“违规”或“息访对象”了。
       - type: goto
+        scene: investigation11
+
+  - id: investigation11
+    title: 第十一章·调查 · 模板的源代码
+    music: investigation
+    background: bg_c11_coldstore
+    day: 29
+    location: 东港冷链物流园 / 市应急局 2027 专班 / 遇难家属安置点 / 市档案馆 1998 改制卷宗 / 老职工宿舍
+    steps:
+      - type: narration
+        text: 【第十一章·调查】第十章判决生效后的第一个冬至夜，2026 年 12 月 27 日 02:16，东港渔港二期冷链物流仓库 3 号氨管焊缝爆裂。三名夜班工人——叉车工陈港、班长周水生、制冷学徒林阿福——倒在分拣区，再没醒来。
+      - type: narration
+        text: 事故发生前五天，市应急局刚以市应急〔2026〕81 号印发《鹭港市事故善后处置工作指引（2027 试行）》；事故后六小时，冷链公司拿出编号 DG-LS-2027-01 的“善后补助及保密协议”；当天下午，经开区通稿把原因写成“夜班操作员岑晓违规关闭报警、违规操作”。岑晓被刑拘，案卷移送再审复审。
+      - type: dialogue
+        speaker: ji
+        text: 省检察院监督意见：岑晓案卷里只有报警静音记录的一页摘录，没有原始日志、没有焊缝检测原件、没有家属协议全文；1998 年东港渔业公司改制卷宗又刚好被借出。省高院决定合并再审复审，由梁素琴审判长审理。
+      - type: dialogue
+        speaker: linche
+        text: 一张协议扣遗体，一份报告写合格，一声报警被静音。三件事发生在同一个夜晚，不会只是巧合。
+      - type: dialogue
+        speaker: ye
+        text: 我拿到一盒 12 月 20 日 2027 指引培训班的录音，里面有人提到“1998 年那套四步不能丢”。知微姐的档案袋里也有一张没寄出的 1998 年联名信照片。
+      - type: dialogue
+        speaker: laoya
+        text: 冷链机房、法医室、中控室、家属安置点、市应急局专班、培训班录音、市档案馆 1998 卷宗、老职工宿舍——八处都要查。这次要把模板的第一页也翻出来。
+      - type: investigation
+        prompt: 调查冷链机房、尸检、中控日志、家属安置点、2027 指引专班、培训班录音、1998 改制卷宗与老职工宿舍，查清 12·27 事故与模板源代码。
+        required:
+          - coldstore_scene
+          - autopsy
+          - control_room
+          - family
+          - guideline
+          - training_audio
+          - archive1998
+          - old_workers
+        spots:
+          - id: coldstore_scene
+            name: 东港冷链 · 3 号氨管机房
+            desc: 3 号管焊缝未焊透并有补焊；压力表信号线被短接；报警面板指示灯被静音，复位记录停在 02:09。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 我是老鸦。机房门口没有外人闯入痕迹，3 号管阀门手动轮有岑晓的指纹。她 02:09 确实来关过阀，可焊缝本身是漏的。
+              - type: narration
+                text: 现场勘查：3 号氨管环焊缝存在未焊透、气孔与应急补焊；压力表信号线被铜线短接，超限无法触发联锁；中控值班记录却写“02:10 巡检正常”。
+              - type: dialogue
+                speaker: linche
+                text: 焊缝不合格、信号线短接、巡检记录又写正常。这不是操作员失误，是有人提前把 3 号管变成了一只定时漏气的罐子。
+              - type: add_evidence
+                evidence: e82_ammonia_alarm_log
+              - type: add_evidence
+                evidence: e84_valve_weld_photo
+              - type: add_profile
+                profile: cen_xiao
+              - type: add_profile
+                profile: gu_chengan
+              - type: dialogue
+                speaker: cen_xiao
+                text: 我 02:06 就报了渗漏，顾总让我等专班定性、先别响报警。我 02:09 去复位，系统说管理员权限已覆盖。
+                emotion: sad
+          - id: autopsy
+            name: 市医院 · 法医检验室
+            desc: 三名死者气管与肺内高浓度氨、腐蚀性坏死、体表冻伤，死亡窗口 02:15—02:20；爆炸冲击伤仅为次要伤。
+            steps:
+              - type: dialogue
+                speaker: du
+                text: 我是杜衡。三份尸检都显示急性氨中毒并冻伤，死亡时间 02:15—02:20。02:16 焊缝才爆裂，他们不是被爆炸炸死，是被泄漏的氨气放倒的。
+              - type: dialogue
+                speaker: du
+                text: 如果 02:08 报警没被静音，分拣区 02:11 前就能撤完。02:14 应急广播里周水生还喊了“3 号阀漏了，快撤”，随后广播被中控切断。
+                emotion: sad
+              - type: add_evidence
+                evidence: e83_coldstore_autopsy
+              - type: dialogue
+                speaker: linche
+                text: 死亡窗口精确到分钟，报警静音也精确到秒。这七分钟不是天灾，是谁按下了静音键。
+          - id: control_room
+            name: 冷库中控室 · 日志与录音
+            desc: 02:08:14 GC-ADMIN 远程静音 30 分钟并覆盖岑晓复位；培训与检测存档文件混在中控柜里。
+            steps:
+              - type: narration
+                text: 中控室主机自动备份日志：02:08:14 GC-ADMIN 静音 30 分钟，来源 IP 为总经理办公室；02:09:40 工牌 CX-07 尝试复位被覆盖；02:15:02 GC-ADMIN 再次延长静音 15 分钟。01:55—02:35 监控视频被 GC-ADMIN 手动停录。
+              - type: dialogue
+                speaker: ye
+                text: 02:14 应急广播自动录音还在：周水生喊“3 号阀漏了，快撤！”然后就是电流杂音。02:17 摄像头恢复，三个人已经倒在 3 号阀旁。
+              - type: add_evidence
+                evidence: e87_alarm_mute_auth
+              - type: add_evidence
+                evidence: e89_coldstore_cctv_log
+              - type: add_evidence
+                evidence: e96_cen_xiao_phone
+              - type: add_evidence
+                evidence: e88_weld_inspection_report
+              - type: dialogue
+                speaker: linche
+                text: 岑晓的手机录音在顾承安办公室 IP 的静音记录前两分钟。她报了、申请停机了、去复位了；真正关报警的人，坐在总经理办公室。
+          - id: family
+            name: 遇难家属临时安置点
+            desc: 陶静保存 3 号焊缝原始不合格报告；善后协议第 3、5、6 条附条件放弃再审、复议、上访、受访，不签不给死亡证明与遗体。
+            steps:
+              - type: dialogue
+                speaker: tao_jing
+                text: 我是陶静，陈港的妻子，也是冷链原来的质检员。他们说不签 80 万协议就不给开死亡证明、不给领遗体。我按了手印，才见到陈港最后一面。
+                emotion: sad
+              - type: narration
+                text: 《东港冷链善后补助及保密协议》DG-LS-2027-01：每户 80 万元，第 3 条放弃再审、复议、诉讼、上访，第 5 条不得披露、不得受访，第 6 条未签协议前暂不办理死亡证明、遗体交接与遗物返还。
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 条款跟我们 2010 年签的东港息访协议一模一样，只把“补助”改成“补偿”，把“货舱”改成“焊缝”。
+              - type: add_evidence
+                evidence: e86_coldstore_comp_nda
+              - type: add_evidence
+                evidence: e97_tao_jing_original_inspection
+              - type: add_profile
+                profile: tao_jing
+              - type: dialogue
+                speaker: tao_jing
+                text: 原始焊缝报告我藏在家里。顾总让我改成合格，否则扣奖金、调岗位。我改了，也离职了。陈港说要举报，我让他等过了年……
+                emotion: sad
+          - id: guideline
+            name: 市应急局 · 2027 指引专班办公室
+            desc: 2027 指引四步与 1998 预案、2010 示范文本逐项对应；起草人兼签发人罗守成，专家库挂名乔振邦；安泰确认单事故前预填结论。
+            steps:
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我是罗守成，市应急局副局长、2027 指引专班组长。2027 指引是按新形势重新起草的，不沿用 2010 年文本，也跟 1998 年改制没有关系。
+              - type: narration
+                text: 《鹭港市事故善后处置工作指引（2027 试行）》：风险定性、现场管控（未经专班批准不得取样拍照）、补偿代偿（责任险先行垫付）、统一发布（未经批准不得接受采访发布）。起草人罗守成，专家库审核乔振邦（挂名），2026-12-22 以市应急〔2026〕81 号正式印发，要求各镇街、各国企参照执行。页脚批注“1227 冷链事故按此文本办”。
+              - type: narration
+                text: 安泰安全服务有限公司《善后服务确认单》2026-12-21 签订，服务费 120 万元，服务内容“按 2027 指引四步完成定性、封存、补偿与统一发布”，事故结论栏预填“夜班违规操作”。责任险 12-01 加保氨泄漏及爆炸责任险 1200 万元。
+              - type: add_evidence
+                evidence: e85_guideline_2027_draft
+              - type: add_evidence
+                evidence: e99_coldstore_insurance_file
+              - type: add_evidence
+                evidence: e100_2027_signoff_notice
+              - type: add_profile
+                profile: luo_shoucheng
+              - type: add_profile
+                profile: shao_wenyuan
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 经开区只是转发培训通知、做例行安全检查。企业改报告、静音报警，都是企业自主行为。
+                emotion: normal
+              - type: dialogue
+                speaker: linche
+                text: 事故前六天签善后服务、前五天印指引、前一天加保责任险。事故还没发生，结论和服务费都已经写好了。
+          - id: training_audio
+            name: 2027 指引培训班录音
+            desc: 2026-12-20 罗守成原声：“1998 年那套四步不能丢，换皮不换骨”；顾承安问冷链渗漏能否照办，罗答“先压报警、先签协议”。
+            steps:
+              - type: dialogue
+                speaker: ye
+                text: 录音是参训干部偷偷录的。罗守成在台上说：“1998 年那套四步不能丢。换皮不换骨，先定性，责任就在下面。乔老虽然判了，专家库名字照挂；媒体先签通气会纪要，按统一口径发。”
+              - type: narration
+                text: 录音后半段：顾承安问“东港冷链 3 号管有点渗漏，年底考核要紧，能不能按这个办？”罗守成答“先压报警记录，等定性出来再补检测；补偿协议先签，一次性化解。”声纹比对吻合度 98.6%。
+              - type: add_evidence
+                evidence: e95_2027_training_audio
+              - type: dialogue
+                speaker: linche
+                text: 事故前七天，专班主任在培训班上教企业压报警、补检测、签协议；这不是政策宣讲，是作案说明书。
+          - id: archive1998
+            name: 市档案馆 · 1998 改制卷宗
+            desc: 市体改办〔1998〕17 号《东港渔业公司改制职工安置及息访工作预案》四步齐全；会议记录乔振邦主讲四步、罗守成记录、邵文远签到。
+            steps:
+              - type: dialogue
+                speaker: wei_guoan
+                text: 我是魏国安。1998 年东港渔业公司改制卷宗一直封存在这里：预案、考核表、买断协议、会议记录都在。预案是市体改办〔1998〕17 号正式印发的。
+              - type: narration
+                text: 1998 预案四步：先定性（拒签按自动离职）、限制取证（档案封存不得复制拍照）、专项代偿（1.8 万元买断工龄）、统一口径（不得上访复议诉讼受访）。1998-04-14 会议记录：乔振邦主讲四步，记录人罗守成，签到表“市体改办 邵文远”；页脚手写“按乔老师四步办”。
+              - type: narration
+                text: 同日印发《企业改制维稳目标考核评分表（1998 试行）》：进京赴省上访一票否决；零上访、无诉讼、无曝光加 5 分；息访率与下年度改制资金挂钩。制表人罗守成。
+              - type: add_evidence
+                evidence: e90_1998_restructure_plan
+              - type: add_evidence
+                evidence: e91_1998_buyout_agreement
+              - type: add_evidence
+                evidence: e93_1998_stability_scorecard
+              - type: add_evidence
+                evidence: e94_1998_meeting_minutes
+              - type: dialogue
+                speaker: linche
+                text: 1998 年的四步，和 2027 年指引逐项对得上。模板的源代码不在 2010 年，在更早的 1998 年。
+          - id: old_workers
+            name: 东港老职工宿舍 · 赵水根家
+            desc: 1998 职工名册 121 人，109 人签收 1.8 万，12 名拒签被写“自动离职”；赵水根保存十二人未寄出的联名信。
+            steps:
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 我是赵水根，原东港渔业公司工号 017。1998 年买断工龄，说好每人 1.8 万，不签就不给档案、社保和住房证明。我们十二户没签，被写成自动离职。
+              - type: narration
+                text: 《职工名册及安置费签收表》：在册 121 人，109 人签收 1.8 万元合计 196.2 万元；12 名拒签者备注“自动离职，档案转出”，未发安置费。赵水根保存的十二人联名信写：“不签买断协议就不给档案、社保和住房证明。”信未寄出。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 这封信我藏了二十八年。今年听说东港冷链又用同一张纸逼家属签字，我想它该寄到法庭了。
+                emotion: sad
+              - type: add_evidence
+                evidence: e92_1998_worker_roster
+              - type: add_evidence
+                evidence: e98_1998_unmailed_letter
+              - type: add_profile
+                profile: zhao_shuigen
+              - type: dialogue
+                speaker: sumu
+                text: 1998 年他们扣档案，2010 年扣工牌和骨灰，2027 年扣遗体。模板换了好几代，家属要的从来只是一句真话。
+      - type: mechanism
+        id: m_c11_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】用金属探伤与 X 光透视核验 3 号氨管焊缝与存档检测报告，确认焊缝未焊透、报告被二次改写。
+        consult: 金属探伤可查焊缝内部未焊透与气孔；X 光可看压力表信号线短接与报告打印层。
+        rounds:
+          - prompt: 选择两种工具，核对 3 号氨管焊缝与检测报告。
+            select: 2
+            correct:
+              - t_metal
+              - t_xray
+            hint: 金属探伤查焊缝未焊透；X 光查验报告与压力表短接。
+            targets:
+              - id: t_metal
+                name: 金属探伤
+                tool: metal
+                desc: 检出 3 号管环焊缝未焊透、气孔与应急补焊痕迹，水压试验不合格
+              - id: t_xray
+                name: X 光透视
+                tool: xray
+                desc: 存档报告二次打印改写；压力表信号线被铜线短接，超限不触发联锁
+              - id: t_toxin
+                name: 毒物检测
+                tool: toxin
+                desc: 与焊缝和报告无关
+              - id: t_luminol
+                name: 鲁米诺试剂
+                tool: luminol
+                desc: 现场无血迹反应
+            success:
+              - type: narration
+                text: 检验成立：3 号焊缝未焊透、气孔，水压试验不合格；存档“合格”报告系二次打印改写，压力表信号线被短接。焊缝缺陷与报告改写均非岑晓操作造成。
+      - type: mechanism
+        id: m_c11_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把 1998 改制预案、1998 考核表、1998 买断协议、2027 指引与 2027 冷链善后协议连成同一条模板源代码。
+        consult: 四步永远是先定性、限制取证、专项代偿、统一口径；考核表管一票否决，协议管签字闭嘴。
+        rounds:
+          - prompt: 选择两条事实，连成 1998—2027 模板源代码延续链。
+            select: 2
+            correct:
+              - f_1998
+              - f_2027
+            hint: 1998 预案四步与 2027 指引四步逐项对应；协议条款从 DG-GZ-1998-01 排到 DG-LS-2027-01。
+            targets:
+              - id: f_1998
+                name: 1998 市体改办 17 号预案四步：先定性、限制取证、专项代偿、统一口径
+              - id: f_2027
+                name: 2027 指引四步换词：风险定性、现场管控、补偿代偿、统一发布
+              - id: f_weather
+                name: 2026 年冬至夜东港有东北风
+              - id: f_new
+                name: 2027 指引已删除全部旧文本条款并向社会公开全文
+            success:
+              - type: narration
+                text: 延续链成立：1998 改制预案四步，经 2010 示范文本、2011 望潮模板、2024 安泰手册、2026 指引，换词写入 2027 指引；考核表与息访协议同步沿用。
+      - type: mechanism
+        id: m_c11_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用报警日志、通话录音、尸检与培训录音，重建 12·27 冷链事故从隐患到封口的完整时间线。
+        rounds:
+          - prompt: 第一步：2026-11-18 至 12-21，东港冷链与经开区做了什么？
+            select: 2
+            correct:
+              - r_report
+              - r_insure
+            hint: 原始报告未焊透不合格，顾承安按邵文远要求改合格；12-01 加保、12-21 签安泰善后服务确认单。
+            targets:
+              - id: r_report
+                name: 原始检测不合格，顾承安按邵文远要求让检测方重出“合格”报告，陶静被逼改报告离职
+              - id: r_insure
+                name: 12-01 加保氨泄漏及爆炸责任险，12-21 签安泰 120 万善后服务确认单并预填“夜班违规操作”
+              - id: r_stop
+                name: 立即停用 3 号管并公开检测原始报告
+              - id: r_fix
+                name: 完成焊缝更换并通过水压试验后再投用
+            success:
+              - type: narration
+                text: 第一步成立：焊缝不合格被改成合格，责任险加保、善后服务确认单与预填结论在事故前全部办完。
+          - prompt: 第二步：2026-12-27 02:06—02:20 冷链机房发生了什么？
+            select: 2
+            correct:
+              - r_report_call
+              - r_mute
+            hint: 岑晓 02:06 报告申请停机；顾承安要求先别响报警；02:08 GC-ADMIN 静音并覆盖 02:09 复位。
+            targets:
+              - id: r_report_call
+                name: 岑晓 02:06 电话报告 3 号阀渗漏并申请停机，顾承安要求等专班定性、先别响报警
+              - id: r_mute
+                name: 02:08 GC-ADMIN 远程静音 30 分钟，02:09 覆盖岑晓复位，02:15 再延长 15 分钟
+              - id: r_silent
+                name: 岑晓擅自离岗并关闭报警，工人未收到任何信号
+              - id: r_blast
+                name: 02:16 焊缝爆裂先炸死三名工人，氨气泄漏发生在之后
+            success:
+              - type: narration
+                text: 重建完成：02:06 报告—02:08 静音—02:09 复位被覆盖—02:14 广播喊撤离被切断—02:15 至 02:20 三人急性氨中毒死亡—02:16 焊缝爆裂。
+      - type: topics
+        prompt: 开庭前，还有什么要问陶静的？
+        character: tao_jing
+        exitText: 问完了
+        topics:
+          - id: tp_c11_tao
+            name: 关于陈港和协议
+            desc: 按下手印那天发生了什么？
+            once: true
+            requiresEvidence: e86_coldstore_comp_nda
+            steps:
+              - type: dialogue
+                speaker: tao_jing
+                text: 他们把协议摊在桌上，只翻到最后一页让我按手印。我问能不能先看陈港，他们说签了才给开死亡证明。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 所以他们扣的不是补助，是遗体；换的不是签字，是你以后不再追问。
+      - type: topics
+        prompt: 赵师傅还有什么要交给法庭的？
+        character: zhao_shuigen
+        exitText: 问完了
+        topics:
+          - id: tp_c11_zhao
+            name: 关于 1998 联名信
+            desc: 为什么现在才拿出来？
+            once: true
+            requiresEvidence: e98_1998_unmailed_letter
+            steps:
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 当年我们十二户怕连累孩子，把信藏在饭盒里。前些天听说冷链又扣遗体逼签字，我就想，再藏下去，模板还要用第四十年。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这封信没有寄到省总工会，但它今天寄到了法庭。
+      - type: gate
+        text: 第十一章的关键证物或人物档案还不齐，先把冷链机房、法医室、中控室、家属安置点、2027 专班、培训班录音、1998 卷宗和老职工宿舍再查一遍。
+        fallback: investigation11
+        requiresEvidence:
+          - e82_ammonia_alarm_log
+          - e83_coldstore_autopsy
+          - e84_valve_weld_photo
+          - e85_guideline_2027_draft
+          - e86_coldstore_comp_nda
+          - e87_alarm_mute_auth
+          - e88_weld_inspection_report
+          - e89_coldstore_cctv_log
+          - e90_1998_restructure_plan
+          - e91_1998_buyout_agreement
+          - e92_1998_worker_roster
+          - e93_1998_stability_scorecard
+          - e94_1998_meeting_minutes
+          - e95_2027_training_audio
+          - e96_cen_xiao_phone
+          - e97_tao_jing_original_inspection
+          - e98_1998_unmailed_letter
+          - e99_coldstore_insurance_file
+          - e100_2027_signoff_notice
+        requiresProfiles:
+          - cen_xiao
+          - gu_chengan
+          - tao_jing
+          - luo_shoucheng
+          - zhao_shuigen
+          - shao_wenyuan
+      - type: dialogue
+        speaker: linche
+        text: 1998 年他们叫买断工龄，2010 年叫善后补助，2026 年叫国家赔偿，2027 年叫保密补偿。四步没变，只是每换一个年代，就多一批名字被写进协议。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，你说“如果他们改了封面，就把内页也翻出来”。现在连封面前面的 1998 年目录都翻出来了。
+      - type: goto
+        scene: trial11_day1
+  - id: trial11_day1
+    title: 第十一章·庭审第 1 天 · 模板的源代码
+    music: turnabout
+    background: court
+    day: 30
+    location: 省高院 · 再审复审庭
+    turnabout: B-R76
+    steps:
+      - type: narration
+        text: 【第十一章·庭审第 1 天】再审复审庭把 1998 年改制卷宗、2010 年示范文本、2027 年指引与 12·27 冷链事故卷并排放在证据台上。旁听席第一排坐着赵水根、陶静、林小满，陈港的工牌放在最前面。梁素琴敲下法槌，宣布再审复审开庭。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在开庭。本庭审理东港冷链“12·27”氨泄漏事故再审案，以及 1998 年东港渔业公司改制安置协议、2027 年善后处置工作指引合法性一案。传岑晓、顾承安。
+      - type: dialogue
+        speaker: ji
+        text: 检方意见：一审认定岑晓违规关闭报警、违规操作导致 3 号氨管爆裂，造成陈港、周水生、林阿福三人死亡；顾承安、邵文远、罗守成均称事故系企业自主行为与孤立违规。
+      - type: dialogue
+        speaker: linche
+        text: 岑晓没有关报警，她 02:06 报告渗漏、02:09 去复位、02:20 报警；关报警的是顾承安账号，把不合格焊缝改成合格的是邵文远和顾承安，把 1998 年四步写进 2027 年指引的是罗守成。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 辩护人，请依序询问证人。
+      - type: testimony
+        id: t11_cen1
+        title: 岑晓、顾承安的证言 · 报警是操作员关的
+        speaker: gu_chengan
+        health: 5
+        consult: 02:08 报警静音授权来自顾承安账号 GC-ADMIN；02:09 岑晓刷卡复位被管理员覆盖；岑晓 02:06 已电话报告渗漏。
+        witnesses:
+          - id: cen_xiao
+            name: 岑晓
+          - id: gu_chengan
+            name: 顾承安
+        intro:
+          - type: narration
+            text: 岑晓穿着橙色操作服站上被告席，顾承安坐在证人席。书记员把中控日志与 3 号氨管照片并排放上投影台。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 先由东港冷链总经理顾承安陈述 12·27 事故当晚情况。
+        statements:
+          - id: t11_cen1_s1
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 02:08 的报警静音是夜班操作员岑晓用自己工牌关的，公司从没要求任何人关报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 中控日志里，02:08:14 执行静音的是哪个账号？
+              - type: dialogue
+                speaker: gu_chengan
+                text: 是……是夜班账号吧，具体我不清楚。
+                emotion: sweat
+            reactions:
+              - speaker: cen_xiao
+                text: 我 02:09 去复位过，工牌记录可以作证。
+                emotion: angry
+          - id: t11_cen1_s2
+            witness: cen_xiao
+            speaker: cen_xiao
+            text: 我 02:06 发现 3 号阀压力上涨，先电话报告顾总申请停机；顾总让我等专班定性，先别响报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 通话录音 02:06:12 里，顾总说的是‘专班还没定性，先别响报警，等天亮再说’。
+              - type: dialogue
+                speaker: cen_xiao
+                text: 我 02:09 还是去机房复位，可 GC-ADMIN 把我的操作覆盖了。
+                emotion: sad
+            reactions:
+              - speaker: gu_chengan
+                text: 她胡说，电话里她只说服了会处理。
+                emotion: angry
+          - id: t11_cen1_s3
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 3 号焊缝 11 月检测合格，事故是岑晓违规操作导致压力超限，与公司和专班无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 存档报告结论‘合格’，可检测人签名笔迹和陶静其他文件不一致。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 报告是检测机构出的，我没改过。
+                emotion: sweat
+            reactions:
+              - speaker: cen_xiao
+                text: 原始报告不是合格。
+                emotion: sad
+        rules:
+          - statement: t11_cen1_s1
+            evidence: e87_alarm_mute_auth
+            turnabout: B-R76
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！02:08:14 执行‘声光报警静音 30 分钟’的是 GC-ADMIN，登记使用人就是你顾承安，来源 IP 还是总经理办公室！02:09:40 岑晓工牌 CX-07 刷卡尝试复位，系统提示‘管理员权限已覆盖’——她不是关报警的人，她是想恢复报警的人！
+                fx: objection
+              - type: narration
+                text: 投影展开中控授权日志：02:08:14 GC-ADMIN 远程静音；02:09:40 CX-07 复位被覆盖；02:15:02 GC-ADMIN 再次延长静音 15 分钟。与岑晓手机 02:06:12 通话录音同步播放。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 我……我只是让中控把提示音关小一点，免得影响夜班。
+                emotion: shock
+              - type: dialogue
+                speaker: linche
+                text: 关小提示音？你关掉的是三名工人最后十五分钟的撤离机会。
+            wrongText: 顾承安说报警是岑晓关的；日志显示静音由顾承安 GC-ADMIN 账号执行，岑晓刷卡尝试复位被管理员覆盖。
+            penalty: 1
+          - statement: t11_cen1_s2
+            evidence: e96_cen_xiao_phone
+            reply:
+              - type: narration
+                text: 手机通话录音 02:06:12：岑晓‘顾总，3 号阀压力在涨，焊缝可能漏了，我申请停机。’顾承安‘专班还没定性，先别响报警，等天亮再说。出事你负责？’
+              - type: dialogue
+                speaker: cen_xiao
+                text: 我按规程报了，也去复位了。你说的等天亮，没有等到天亮。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这段录音不是岑晓违规的证据，是公司压住报警的直接指令。
+            wrongText: 顾承安说岑晓只说服了会处理；通话录音里岑晓 02:06 申请停机，顾承安要求先别响报警。
+            penalty: 1
+          - statement: t11_cen1_s3
+            evidence: e84_valve_weld_photo
+            reply:
+              - type: narration
+                text: 3 号氨管环焊缝未焊透、气孔，外侧有应急补焊痕迹；压力表信号线被铜线短接，超限信号无法触发联锁停机。
+              - type: dialogue
+                speaker: linche
+                text: 违规操作不会让焊缝自己长出未焊透和短接铜线。3 号管从投用那天起就不该带压运行。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 补焊是抢修……年底考核不能停机。
+                emotion: sad
+            wrongText: 顾承安说焊缝合格、岑晓违规操作；焊缝未焊透且压力信号线被短接，超限不会触发联锁。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传顾承安、邵文远，核对 3 号焊缝检测与 2027 指引培训班。
+      - type: testimony
+        id: t11_gu1
+        title: 顾承安、邵文远的证言 · 焊缝合格，事故是孤立违规
+        speaker: gu_chengan
+        health: 5
+        consult: 存档检测报告‘合格’与陶静保存的原始不合格报告相反；安泰 120 万善后服务确认单签于事故前 6 天。
+        witnesses:
+          - id: gu_chengan
+            name: 顾承安
+          - id: shao_wenyuan
+            name: 邵文远
+        intro:
+          - type: narration
+            text: 顾承安与经开区管委会副主任邵文远同席。邵文远把一摞安全检查台账放在桌上，顾承安低头翻着检测报告。
+        statements:
+          - id: t11_gu1_s1
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 3 号焊缝 11 月 18 日由第三方检测，结论合格，有盖章报告为证；事故是岑晓违规操作造成。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 陶静保存的原始报告，编号相同，结论却是‘未焊透、水压试验不合格、禁止投用’。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 可能……检测机构重出了一份。
+                emotion: sweat
+            reactions:
+              - speaker: shao_wenyuan
+                text: 经开区安委办也核查过，企业台账齐全。
+                emotion: normal
+          - id: t11_gu1_s2
+            witness: shao_wenyuan
+            speaker: shao_wenyuan
+            text: 12 月经开区安委办检查东港冷链，未发现重大隐患，也没有要求企业停用 3 号管。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 20 日培训班后，顾承安问罗守成‘3 号管有点渗漏，年底考核要紧’，罗守成让他先压报警记录、等定性再补检测。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 培训班是政策宣讲，企业怎么执行我们管不了。
+                emotion: sweat
+            reactions:
+              - speaker: gu_chengan
+                text: 邵副主任只是例行检查。
+                emotion: normal
+          - id: t11_gu1_s3
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 12 月 21 日签安泰 120 万是常规安全评估，不是善后服务；保险也是正常投保。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 安泰《善后服务确认单》服务内容写着‘按 2027 指引四步完成定性、封存、补偿与统一发布’，事故结论栏已预填‘夜班违规操作’，比事故早 6 天。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 那是……模板预填。
+                emotion: shock
+            reactions:
+              - speaker: shao_wenyuan
+                text: 企业自主经营，管委会不干预。
+                emotion: normal
+        rules:
+          - statement: t11_gu1_s1
+            evidence: e88_weld_inspection_report
+            turnabout: B-R77
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！存档报告写‘合格’，可陶静保存的 11 月 18 日原始报告白纸黑字：3 号氨管焊缝未焊透、气孔，水压试验不合格，结论‘禁止投用’。原始件有陶静签名，存档件的签名笔迹对不上，页脚还有二次打印和改写日期痕迹！
+                fx: objection
+              - type: narration
+                text: 投影对比两份报告：编号均为 DG-W-2026-1118；原始结论‘未焊透，禁止投用’，存档版结论‘合格，可投用’；陶静证言说明顾承安要求重出报告，否则扣奖金调岗。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 我让检测方重出一份……只是把措辞改轻一点。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 把‘禁止投用’改成‘合格可投用’，不是改措辞，是把三名工人的判决书提前写在了 11 月。
+            wrongText: 顾承安说焊缝检测合格；原始报告写明 3 号焊缝未焊透、水压试验不合格、禁止投用，存档合格报告系改写。
+            penalty: 1
+          - statement: t11_gu1_s2
+            evidence: e95_2027_training_audio
+            reply:
+              - type: narration
+                text: 2026-12-20 培训班录音：顾承安问‘3 号管有点渗漏，年底考核要紧，能不能按这个办？’罗守成答‘先压报警记录，等定性出来再补检测；补偿协议先签，一次性化解。’
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 培训班上谈的是政策原则。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 三条人命之前六天，经开区副主任在场，听着企业问怎么压报警，这叫例行检查？
+            wrongText: 邵文远说经开区未要求停用 3 号管；培训班录音里罗守成让顾承安先压报警记录、等定性再补检测。
+            penalty: 1
+          - statement: t11_gu1_s3
+            evidence: e99_coldstore_insurance_file
+            reply:
+              - type: narration
+                text: 责任险批单 12-01 加保氨泄漏及爆炸责任险 1200 万；安泰《善后服务确认单》12-21 签订，服务费 120 万，‘按 2027 指引四步完成定性、封存、补偿与统一发布’，结论预填‘夜班违规操作’。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 保险和安泰合同都是公司正常风控。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 事故还没发生，结论已经预填、服务费已经签好。这不是风控，是预写尸检。
+            wrongText: 顾承安说 120 万是常规安全评估；安泰确认单 12-21 签、结论预填‘夜班违规操作’，与 12-01 加保批单配套。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传陶静、林小满，核对遇难家属签署的补助文件。
+      - type: testimony
+        id: t11_tao1
+        title: 陶静、林小满的证言 · 家属签的是普通收据
+        speaker: tao_jing
+        health: 5
+        consult: 陶静手里有原始焊缝不合格报告；《善后补助及保密协议》DG-LS-2027-01 要求放弃再审、复议、上访与受访，不签不给死亡证明和遗体。
+        witnesses:
+          - id: tao_jing
+            name: 陶静
+          - id: lin_xiaoman
+            name: 林小满
+        intro:
+          - type: narration
+            text: 陶静把一只透明文件袋抱在胸前，袋里露出 11 月焊缝检测原始件。林小满坐在她左侧，手里是东港十二户的联名撤回声明。
+        statements:
+          - id: t11_tao1_s1
+            witness: tao_jing
+            speaker: tao_jing
+            text: 事故后公司给每户 80 万补助，我们签的是普通收款收据，没有放弃追责、没有保密条款，也没人拿遗体逼我们。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 协议编号 DG-LS-2027-01，第 3、5、6 条写着放弃再审、复议、诉讼、上访、受访，违约退还全部补助；第 6 条还写未签协议前暂不办理死亡证明、遗体交接。
+              - type: dialogue
+                speaker: tao_jing
+                text: 他们只翻到最后一页让我按手印……
+                emotion: sweat
+            reactions:
+              - speaker: lin_xiaoman
+                text: 陶静昨天还不敢把协议拿出来。
+                emotion: sad
+          - id: t11_tao1_s2
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 东港十二户这次只是来旁听，2027 年冷链事故跟 2010 年息访协议没有关系，我们也不认识冷链公司。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 两份协议模板号只差两位：1998-GZ、2010-SH、2027-LS；连‘放弃复议诉讼、不得受访、违约退还’的顺序都一样。
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 原来他们连模板都懒得改。
+                emotion: sad
+            reactions:
+              - speaker: tao_jing
+                text: 林姐把十二户撤回声明借给我看。
+                emotion: normal
+          - id: t11_tao1_s3
+            witness: tao_jing
+            speaker: tao_jing
+            text: 陈港生前只说 3 号阀有异响，是我让他忍到年底；他违规操作才出事，我不怪公司。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始报告检测人签名是你陶静，背面写着顾承安要求改成合格，否则扣奖金调岗。你因为拒签改了报告才被迫离职，对吗？
+              - type: dialogue
+                speaker: tao_jing
+                text: 我签了字，也改了报告。陈港说要去举报，我让他再等等……
+                emotion: sad
+            reactions:
+              - speaker: lin_xiaoman
+                text: 陶静，你手里那份原始检测报告不是这么写的。
+                emotion: angry
+        rules:
+          - statement: t11_tao1_s1
+            evidence: e86_coldstore_comp_nda
+            turnabout: B-R78
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是普通收据，是《东港冷链善后补助及保密协议》DG-LS-2027-01：第 3 条放弃再审、复议、诉讼、上访；第 5 条不得披露、不得受访；第 6 条不签暂不办理死亡证明、遗体交接和遗物返还！80 万买走的不是悲伤，是你们往后所有追问的权利！
+                fx: objection
+              - type: narration
+                text: 投影展开协议全文与陶静按下的手印；第 6 条被红笔圈出。旁边并列 1998 年《职工买断工龄及息访协议书》与 2010 年《东港沉船事故善后补助及息访协议书》。三份文件条款顺序一致。
+              - type: dialogue
+                speaker: tao_jing
+                text: 他们说不签，陈港就开不了死亡证明，遗体也不能领。我按了手印才见到他最后一面。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 1998 年扣档案社保，2010 年扣死亡证明和骨灰，2027 年扣遗体。三十年过去，协议换了编号，手印还是按在同一个地方。
+            wrongText: 陶静说签的是普通收款收据；协议 DG-LS-2027-01 第 3、5、6 条附条件放弃再审、复议、上访、受访，未签不给死亡证明与遗体。
+            penalty: 1
+          - statement: t11_tao1_s2
+            evidence: e90_1998_restructure_plan
+            reply:
+              - type: narration
+                text: 1998 市体改办〔1998〕17 号《东港渔业公司改制职工安置及息访工作预案》第 1—4 条：先定性、限制取证、专项代偿、统一口径；与 2027 指引四步逐项对应。
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 我们东港十二户不是旁观者。1998 年买断、2010 年沉船、2027 年冷链，都是同一套四步。
+                emotion: angry
+              - type: dialogue
+                speaker: linche
+                text: 你不是来旁听，你是来认亲的。这套模板的祖先，就藏在 1998 年的档案里。
+            wrongText: 林小满说 2027 事故与 2010 无关；1998 预案与 2027 指引四步逐项对应，同一模板跨年代沿用。
+            penalty: 1
+          - statement: t11_tao1_s3
+            evidence: e97_tao_jing_original_inspection
+            reply:
+              - type: narration
+                text: 原始报告 2026-11-18：3 号焊缝未焊透、气孔，水压试验不合格，结论‘禁止投用’；检测人陶静；背面铅笔字‘顾总要求改成合格，否则本月奖金和岗位都保不住’。
+              - type: dialogue
+                speaker: tao_jing
+                text: 我改了报告，也离开了公司。陈港说要把原件交出去，我让他等过了年。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 他把原件留给了你，你把原件带到了法庭。这一次不用再等了。
+            wrongText: 陶静说陈港违规操作；原始不合格报告由陶静签名，背面写明顾承安要求改成合格。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传杜衡、叶蓁，核对三名死者的尸检与死亡时间。
+      - type: testimony
+        id: t11_du1
+        title: 杜衡、叶蓁的证言 · 三名死者死于爆炸冲击
+        speaker: du
+        health: 5
+        consult: 尸检：急性氨中毒并冻伤，死亡窗口 02:15—02:20；02:08 报警静音，02:14 广播喊‘3 号阀漏了，快撤’后中断。
+        witnesses:
+          - id: du
+            name: 杜衡
+          - id: ye
+            name: 叶蓁
+        intro:
+          - type: narration
+            text: 杜衡把三份尸检报告并排放在证物台，叶蓁打开 02:14 应急广播的录音波形。
+        statements:
+          - id: t11_du1_s1
+            witness: du
+            speaker: du
+            text: 三名死者是氨管爆炸冲击致死，血液氨浓度不高，跟 02:08 报警静音没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 气管与肺内高浓度氨、腐蚀性坏死、体表冻伤，死亡时间 02:15—02:20；爆炸冲击伤只是次要伤。
+              - type: dialogue
+                speaker: du
+                text: 我……只看了结论页，冲击伤更显眼。
+                emotion: sweat
+            reactions:
+              - speaker: ye
+                text: 可尸检报告第一页写的是急性氨中毒并冻伤。
+                emotion: shock
+          - id: t11_du1_s2
+            witness: ye
+            speaker: ye
+            text: 岑晓 02:12 才在群里报告泄漏，之前中控没有任何异常记录，工人没收到撤离指令不怪公司。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 02:06:12 岑晓已经电话报告顾承安；02:08:14 GC-ADMIN 远程静音；02:14 广播里周水生喊‘3 号阀漏了，快撤’后被切断。
+              - type: dialogue
+                speaker: ye
+                text: 她报得比群里早六分钟，是报警被静音了。
+                emotion: sad
+            reactions: []
+          - id: t11_du1_s3
+            witness: du
+            speaker: du
+            text: 死亡时间在 02:40 以后，和 02:08 的报警静音无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 三份尸检死亡窗口都是 02:15—02:20；02:17 监控恢复时三人已经倒在 3 号阀附近。
+              - type: dialogue
+                speaker: du
+                text: 02:40 是登记时间，不是死亡时间。
+                emotion: shock
+            reactions: []
+        rules:
+          - statement: t11_du1_s1
+            evidence: e83_coldstore_autopsy
+            turnabout: B-R79
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！尸检报告写明：三名死者气管与肺内检出高浓度氨及腐蚀性坏死，体表冻伤，死亡时间 02:15—02:20；爆炸冲击伤只是次要伤。他们不是被爆炸瞬间炸死，是在报警被静音后吸入氨气、冻伤、窒息而死！
+                fx: objection
+              - type: narration
+                text: 投影展开三份尸检：陈港、周水生、林阿福死亡时间均为 02:15—02:20；若 02:08 报警未被静音，分拣区可在 02:11 前完成撤离。
+              - type: dialogue
+                speaker: du
+                text: 我确认：死因是急性氨中毒并冻伤，爆炸冲击不是主要死因。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 02:08 到 02:15 之间有七分钟。那七分钟本来足够三个人跑到门外。
+            wrongText: 杜衡说三人死于爆炸冲击且与静音无关；尸检显示急性氨中毒并冻伤，死亡窗口 02:15—02:20，报警静音延误撤离。
+            penalty: 1
+          - statement: t11_du1_s2
+            evidence: e89_coldstore_cctv_log
+            reply:
+              - type: narration
+                text: 02:14 应急广播自动录音：‘3 号阀漏了，快撤！’——周水生的声音，随后广播被中控切断；02:17 监控恢复，三人已倒在阀旁。
+              - type: dialogue
+                speaker: ye
+                text: 广播录到了他最后一句话。他们本来在往外跑。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 不是工人没收到撤离指令，是公司把指令掐断在 02:14。
+            wrongText: 叶蓁说岑晓 02:12 才报告、工人未收到指令；岑晓 02:06 已报告，02:14 广播喊撤离后被中控切断。
+            penalty: 1
+          - statement: t11_du1_s3
+            evidence: e82_ammonia_alarm_log
+            reply:
+              - type: narration
+                text: 中控日志：02:06 压力上升、岑晓电话报告；02:08:14 报警静音；02:09:40 复位被覆盖；02:12 压力超限；02:16 3 号管焊缝爆裂。
+              - type: dialogue
+                speaker: du
+                text: 死亡时间锁在 02:15—02:20。02:08 的静音就是他们失去的七分钟。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 爆炸发生在他们已经倒下之后。真正杀死他们的是被压住的那声报警。
+            wrongText: 杜衡说死亡时间在 02:40 以后；尸检死亡窗口 02:15—02:20，中控日志证明 02:08 报警已被静音。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传罗守成、闻立平，核对 2027 年指引的起草来源。
+      - type: testimony
+        id: t11_luo1
+        title: 罗守成、闻立平的证言 · 2027 指引是新形势新文件
+        speaker: luo_shoucheng
+        health: 5
+        consult: 2027 指引四步与 1998 改制预案、2010 示范文本逐项对应；起草人兼签发人罗守成，专家库挂名乔振邦。
+        witnesses:
+          - id: luo_shoucheng
+            name: 罗守成
+          - id: wen_liping
+            name: 闻立平
+        intro:
+          - type: narration
+            text: 罗守成把 2027 指引摆在证人席正中，封面还带着新印油墨味。闻立平坐在他右侧，手里只有一份 2026 年处分决定书。
+        statements:
+          - id: t11_luo1_s1
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 2027 指引是按新形势重新起草的，与 1998 年改制预案、2010 年示范文本、2026 年修订稿都没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 风险定性、现场管控、补偿代偿、统一发布，和 1998 预案的先定性、限制取证、专项代偿、统一口径顺序、功能逐项对应。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 四步只是工作概括，哪个年代不是这样？
+                emotion: angry
+            reactions:
+              - speaker: wen_liping
+                text: 起草说明确实写‘不沿用旧文本’。
+                emotion: normal
+          - id: t11_luo1_s2
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2026 年我已经受处分，2027 指引没有让我参与，起草、审核、签发都是罗守成自己做的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2027 指引起草人、签发人栏都是罗守成，专家库审核栏还挂着乔振邦。
+              - type: dialogue
+                speaker: wen_liping
+                text: 我确实没参与。但乔振邦在服刑，名字怎么还会在专家库？
+                emotion: sad
+            reactions: []
+          - id: t11_luo1_s3
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 1998 年东港渔业公司改制是正常国企改革，没有‘四步模板’，更没有什么源代码。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 1998 市体改办〔1998〕17 号《安置及息访工作预案》第 1—4 条，四步原文都在；起草人是你罗守成和乔振邦。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 那是……年代久远的档案。
+                emotion: shock
+            reactions: []
+        rules:
+          - statement: t11_luo1_s1
+            evidence: e85_guideline_2027_draft
+            turnabout: B-R80
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！2027 指引不是新文件，它是 1998 年市体改办〔1998〕17 号《东港渔业公司改制职工安置及息访工作预案》的换皮版：先定性→风险定性，限制取证→现场管控未经专班批准不得取样拍照，专项代偿→补偿代偿由责任险先行垫付，统一口径→统一发布未经批准不得受访！三十年四步没变，起草人还是你罗守成，专家库还挂着乔振邦！
+                fx: objection
+              - type: narration
+                text: 投影并列四份文本：1998《改制安置及息访工作预案》、2010《应急善后示范文本》、2026《善后处置工作指引》、2027《事故善后处置工作指引》。四栏逐项高亮对应：先定性/限制取证/专项代偿/统一口径。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 1998 年那套是国企改制，2010 年是事故善后，2027 年是安全生产，领域不同……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 领域不同，四步相同：先把人定性成违规或自动离职，再封住证据，再拿一笔钱一次性了结，最后让所有人闭嘴。这就是模板的源代码。
+            wrongText: 罗守成说 2027 指引与 1998/2010 文本无关；四步逐项对应，1998 预案起草人含罗守成，2027 专家库仍挂乔振邦。
+            penalty: 1
+          - statement: t11_luo1_s2
+            evidence: e100_2027_signoff_notice
+            reply:
+              - type: narration
+                text: 市应急〔2026〕81 号通知：起草人罗守成，签发人罗守成（副局长代签），专家库审核乔振邦（挂名），2026-12-22 印发，要求各镇街、各国企参照执行；页脚批注‘1227 冷链事故按此文本办’。
+              - type: dialogue
+                speaker: wen_liping
+                text: 名字挂上去，文件发下去，事故按它办。我当年也以为只是写文件。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 2027 年这份不是草稿，是事故前五天已经发到基层的正式通知。
+            wrongText: 闻立平说 2027 指引未让自己参与；通知起草、签发均为罗守成，专家库挂名乔振邦，事故前五天已正式印发。
+            penalty: 1
+          - statement: t11_luo1_s3
+            evidence: e90_1998_restructure_plan
+            reply:
+              - type: narration
+                text: 1998 市体改办〔1998〕17 号文件：第 1 条先定性、第 2 条限制取证、第 3 条专项代偿、第 4 条统一口径；起草人乔振邦、罗守成；要求各市属企业参照执行。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我写过预案，可那是按乔老师要求整理的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你整理出的不是一份文件，是后面三十年所有事故的母版。
+            wrongText: 罗守成说 1998 改制没有四步模板；市体改办 17 号预案四步齐全，起草人含罗守成。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传赵水根、林海生，核对 1998 年买断工龄协议与职工名册。
+      - type: testimony
+        id: t11_zhao1
+        title: 赵水根、林海生的证言 · 1998 买断是自愿的
+        speaker: zhao_shuigen
+        health: 5
+        consult: 1998 买断协议 DG-GZ-1998-01 每工龄 1.8 万，附条件放弃复议、诉讼、上访、受访；未签者档案社保住房暂不办理；121 人中 12 人拒签被写自动离职。
+        witnesses:
+          - id: zhao_shuigen
+            name: 赵水根
+          - id: lin_haisheng
+            name: 林海生
+        intro:
+          - type: narration
+            text: 赵水根穿着一件洗得发白的旧工装，怀里抱着一只铁皮饭盒。林海生拄着拐杖坐在他右侧，两人中间放着 1998 年职工名册复印件。
+        statements:
+          - id: t11_zhao1_s1
+            witness: zhao_shuigen
+            speaker: zhao_shuigen
+            text: 1998 年我们签买断工龄协议都是自愿的，每人 1.8 万，没人胁迫，也没有放弃复议、上访那些条款。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 协议第 3、5、6 条：放弃复议、诉讼、上访、受访，违约退还全部安置费；第 7 条：未签者档案、社保、住房手续暂不办理。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 我们当时不签，连档案都拿不走……
+                emotion: sweat
+            reactions:
+              - speaker: lin_haisheng
+                text: 赵师傅，您饭盒里不是还留着那份协议吗？
+                emotion: normal
+          - id: t11_zhao1_s2
+            witness: lin_haisheng
+            speaker: lin_haisheng
+            text: 1998 年我还在东港跑船，没听说渔业公司改制和 2010 年东港沉船有什么关系，两件事扯不到一起。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 1998 改制预案第 2 条限制取证、第 4 条统一口径，2010 年签署示范文本的乔振邦就是 1998 预案起草人；2010 东港沉船后你们签的息访协议，条款和 1998 买断协议一模一样。
+              - type: dialogue
+                speaker: lin_haisheng
+                text: 我签 2010 补助协议时，他们也是说不签不给工牌和骨灰。
+                emotion: sad
+            reactions:
+              - speaker: zhao_shuigen
+                text: 小林那年才二十出头。
+                emotion: normal
+          - id: t11_zhao1_s3
+            witness: zhao_shuigen
+            speaker: zhao_shuigen
+            text: 当年拒签的人只是‘自动离职’，档案和社保都按正常手续转了，没有扣着不办。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 职工名册写 12 名拒签者‘自动离职，档案转出’，未发安置费；你写的联名信说‘不签就不给档案、社保和住房证明’。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 我们十二个人联名写信，怕连累家里，没敢寄。
+                emotion: sad
+            reactions: []
+        rules:
+          - statement: t11_zhao1_s1
+            evidence: e91_1998_buyout_agreement
+            turnabout: B-R81
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！《职工买断工龄及息访协议书》DG-GZ-1998-01 第 3 条放弃复议、诉讼、上访；第 5 条不得受访披露；第 6 条违约退还全部安置费；第 7 条未签协议者档案、社保转移与住房手续暂不办理！每户 1.8 万不是买断工龄，是买断往后的追问权！
+                fx: objection
+              - type: narration
+                text: 投影展开 1998 买断协议与 109 份手印，附页 12 名拒签职工名单；旁边并列 1998 联名信：‘不签买断协议就不给档案、社保和住房证明’。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 我签了，因为孩子要上学，档案取不出来。可那 12 户没签的人，被写成自动离职，什么都没有。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 赵师傅，1998 年你们签下的不是一张收据，是一份提前写好的息访承诺。
+            wrongText: 赵水根说买断协议没有放弃复议上访条款；协议第 3、5、6 条附条件放弃复议、诉讼、上访、受访，未签者档案社保住房暂不办理。
+            penalty: 1
+          - statement: t11_zhao1_s2
+            evidence: e90_1998_restructure_plan
+            reply:
+              - type: narration
+                text: 1998 预案与 2010 示范文本起草人均有乔振邦；四步条款沿用到 2011 望潮、2024 安泰、2026 指引、2027 指引。
+              - type: dialogue
+                speaker: lin_haisheng
+                text: 2010 年我签补助协议时，他们只说不签不给工牌和骨灰。原来那张纸 1998 年就写好了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 东港沉船不是模板的起点，是模板从企业改制走进事故善后的第一站。
+            wrongText: 林海生说 1998 改制与 2010 无关；两案共用乔振邦起草的四步，2010 息访协议与 1998 买断协议条款一致。
+            penalty: 1
+          - statement: t11_zhao1_s3
+            evidence: e92_1998_worker_roster
+            reply:
+              - type: narration
+                text: 职工名册：在册 121 人，签收 1.8 万安置费 109 人，合计 196.2 万元；12 名拒签者备注‘自动离职，档案转出’，未发安置费。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 那 12 户后来有的搬走，有的孩子上学都受影响。我替他们收着补偿名册，一直没敢丢。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 正常手续不会把拒签写成自动离职，也不会把档案、社保和住房一起扣下。
+            wrongText: 赵水根说拒签者档案社保正常转移；职工名册写 12 名拒签者被记自动离职、未发安置费，联名信称不签不给档案社保住房。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传乔振邦、罗守成，核对 1998 年预案是否正式印发。
+      - type: testimony
+        id: t11_qiao1
+        title: 乔振邦、罗守成的证言 · 1998 预案只是内部讨论
+        speaker: qiao_zhenbang
+        health: 5
+        consult: 1998 预案有市体改办〔1998〕17 号文号、印发日期 1998-04-15、要求各市属企业参照执行；会议记录显示乔振邦主讲四步、罗守成记录。
+        witnesses:
+          - id: qiao_zhenbang
+            name: 乔振邦
+          - id: luo_shoucheng
+            name: 罗守成
+        intro:
+          - type: narration
+            text: 乔振邦穿着囚服坐在左侧，罗守成坐在右侧。书记员把 1998 年会议记录原件与市体改办红头文件并排放置在两人面前。
+        statements:
+          - id: t11_qiao1_s1
+            witness: qiao_zhenbang
+            speaker: qiao_zhenbang
+            text: 1998 年那份《安置及息访工作预案》只是内部讨论稿，没有正式印发，也没有要求企业执行。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 文件抬头市体改办〔1998〕17 号，正文‘请各市属企业参照执行’，印发日期 1998-04-15，附件还有考核评分表。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 那是……办公室例行印发。
+                emotion: sweat
+            reactions:
+              - speaker: luo_shoucheng
+                text: 当时只是征求意见。
+                emotion: normal
+          - id: t11_qiao1_s2
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 1998 年我只是改制办记录员，预案是乔老师个人意见，不是正式文件，我也没参加过四步设计。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 会议记录末页记录人是你罗守成；签到表也有你的名字；2027 指引起草、签发人还是你。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 记录员……也参加了会。
+                emotion: shock
+            reactions: []
+          - id: t11_qiao1_s3
+            witness: qiao_zhenbang
+            speaker: qiao_zhenbang
+            text: 1998 年我没有讲过‘四步’，只讲过企业改制要稳定，不能出乱子。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 会议记录原文：乔振邦‘四步不能乱：先定性，把拒签写成自动离职；再封档，不让人取证；然后用买断费一次性了结；最后统一口径，谁都不许上访受访。’
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 我讲过……可我不是让谁去杀人。
+                emotion: sad
+            reactions: []
+        rules:
+          - statement: t11_qiao1_s1
+            evidence: e90_1998_restructure_plan
+            turnabout: B-R82
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是内部讨论稿：市体改办〔1998〕17 号红头文件，正文要求各市属企业参照执行，1998-04-15 正式印发，第 1—4 条四步齐全，起草人乔振邦、罗守成。同期印发的还有维稳考核评分表，把零上访、无诉讼、无曝光写进加分项！
+                fx: objection
+              - type: narration
+                text: 投影展开 1998 年红头文件、会议记录、考核评分表；会议记录末页记录人罗守成，签到表‘市体改办 邵文远’；乔振邦发言原文被逐句标红。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 我写的是维稳预案。企业改制会闹，我把它写成四步，让下面照办。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你写下四步的时候，没写谁会死；可每一个照着四步办的人，都知道该把谁写成自动离职、违规操作或者风浪失踪。
+            wrongText: 乔振邦说 1998 预案只是内部讨论；市体改办 17 号文件正式印发并要求参照执行，四步原文齐全，罗守成记录。
+            penalty: 1
+          - statement: t11_qiao1_s2
+            evidence: e94_1998_meeting_minutes
+            reply:
+              - type: narration
+                text: 1998-04-14 会议记录：主讲人乔振邦，记录人罗守成，签到表有邵文远；页脚手写‘按乔老师四步办，先定性，责任就在下面’。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我记的。每个字都是我记的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你记下的不是会议纪要，是 2027 年罗副局长签发的指引第一稿。
+            wrongText: 罗守成说只是记录员、未参加设计；会议记录记录人罗守成、签到有邵文远，笔记写‘按乔老师四步办’。
+            penalty: 1
+          - statement: t11_qiao1_s3
+            evidence: e94_1998_meeting_minutes
+            reply:
+              - type: narration
+                text: 会议记录原文：‘四步不能乱：先定性，把拒签写成自动离职；再封档，不让人取证；然后用买断费一次性了结；最后统一口径，谁都不许上访受访。’
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 我讲四步，是让改制平稳。后来他们拿去写事故善后，我没拦住。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 模板没有脚，它靠每一个说‘只是照办’的人往前走。
+            wrongText: 乔振邦说未讲过四步；会议记录原文载明其主讲先定性、封档、买断、统一口径四步。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 今天庭审到此。明天上午继续核对 1998—2027 模板源代码，并进行最终辩论。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在休庭。
+        fx: gavel
+      - type: goto
+        scene: trial11_day2
+  - id: trial11_day2
+    title: 第十一章·庭审第 2 天 · 模板的源代码
+    music: turnabout
+    background: court
+    day: 31
+    location: 省高院 · 再审复审庭
+    turnabout: B-R83
+    steps:
+      - type: narration
+        text: 【第十一章·庭审第 2 天】再审复审庭外的台阶上，赵水根把 1998 年十二人联名信复印件分给旁听者，陶静把陈港的工牌放在第一排。梁素琴敲下法槌，宣布进入最后证据调查。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 继续开庭。传顾承安、邵文远，核对 3 号焊缝检测报告与 2027 指引培训班录音。
+      - type: testimony
+        id: t11_gu2
+        title: 顾承安、邵文远的证言 · 顾承安当庭翻供
+        speaker: gu_chengan
+        health: 5
+        consult: 原始不合格报告是陶静保存；顾承安称邵文远要求改写报告；12-20 培训班录音里罗守成提出先压报警、补偿先签。
+        witnesses:
+          - id: gu_chengan
+            name: 顾承安
+          - id: shao_wenyuan
+            name: 邵文远
+        intro:
+          - type: narration
+            text: 顾承安从证人席站起，主动把一份手写说明交给书记员。邵文远坐在旁边，手指压在 11 月检测报告复印件上。
+        statements:
+          - id: t11_gu2_s1
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 我当庭翻供。11 月 18 日原始检测结论是‘未焊透、不合格、禁止投用’，邵文远要求我让检测方重出‘合格’报告，原报告被陶静带回家。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 陶静交出的原始报告编号与存档版一致，结论相反；你 11 月 20 日的付款审批单里还有一笔‘检测复出费用’。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 我付了复出费，也改了报告。
+                emotion: sad
+            reactions:
+              - speaker: shao_wenyuan
+                text: 顾承安，你血口喷人！
+                emotion: angry
+          - id: t11_gu2_s2
+            witness: shao_wenyuan
+            speaker: shao_wenyuan
+            text: 经开区从没要求改检测报告，也没在 12 月 20 日培训班后让冷链‘先别响报警’，企业行为与管委会无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 20 日录音里，罗守成讲完四步后，顾承安问 3 号管渗漏怎么办，罗守成答‘先压报警记录，等定性出来再补检测；补偿协议先签’。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 培训班上的话……不能当命令。
+                emotion: sweat
+            reactions: []
+          - id: t11_gu2_s3
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 02:08 我让中控静音，是因为罗守成在培训班上说‘先定性、先压报警、补偿先签’，邵文远还让我‘把 12 月考核撑过去’。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 静音授权 IP 在总经理办公室；02:15 又延长 15 分钟；02:06 岑晓电话申请停机被你拒绝。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 我以为只要压到天亮，等专班来了就没事。
+                emotion: sad
+            reactions: []
+        rules:
+          - statement: t11_gu2_s1
+            evidence: e97_tao_jing_original_inspection
+            turnabout: B-R83
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！原始报告写明 3 号焊缝未焊透、水压试验不合格、禁止投用，检测人陶静签名；存档‘合格’版是二次打印的改写件。顾承安当庭承认按邵文远要求让检测方重出报告，并支付‘检测复出费用’——这不是孤立违规，是有指令的改写！
+                fx: objection
+              - type: narration
+                text: 投影对比原始不合格报告、存档合格报告、11-20 检测复出费用审批单；三份日期、编号、签名笔迹并列展示。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 我改报告，是因为邵副主任说年底考核不能出事故，3 号管先别停。
+                emotion: sad
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 我只是提醒企业注意考核节点，没有让他造假！
+                emotion: angry
+              - type: dialogue
+                speaker: linche
+                text: 提醒注意考核，就是提醒把‘不合格’写成‘合格’。
+            wrongText: 顾承安原称焊缝合格、企业自主；当庭翻供承认按邵文远要求改写检测报告，原始报告为未焊透不合格、禁止投用。
+            penalty: 1
+          - statement: t11_gu2_s2
+            evidence: e95_2027_training_audio
+            reply:
+              - type: narration
+                text: 2026-12-20 录音：顾承安问冷链 3 号管渗漏能否按 2027 指引办；罗守成答‘先压报警记录，等定性出来再补检测；补偿协议先签，一次性化解。’
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 录音是培训讨论，不是具体指令。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 事故前七天，专班主任在台上教企业压报警、补检测、签协议；这叫模板培训，不叫讨论。
+            wrongText: 邵文远说从未要求先别响报警；培训班录音里罗守成明确要求先压报警记录、等定性补检测、补偿先签。
+            penalty: 1
+          - statement: t11_gu2_s3
+            evidence: e87_alarm_mute_auth
+            reply:
+              - type: narration
+                text: 02:08:14 GC-ADMIN 静音 30 分钟；02:09:40 岑晓复位被覆盖；02:15:02 GC-ADMIN 延长静音 15 分钟；账号登记人顾承安，来源 IP 总经理办公室。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 是我点的静音，也是我延长了 15 分钟。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你延长的那 15 分钟，正好盖住三名死者倒下的时间。
+            wrongText: 顾承安说只是让中控关小提示音；日志显示其账号两次静音并覆盖岑晓复位，来源 IP 为总经理办公室。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传岑晓、陶静，核对报案通话与善后协议签署经过。
+      - type: testimony
+        id: t11_cen2
+        title: 岑晓、陶静的证言 · 陶静当庭翻供：不签协议不给遗体
+        speaker: tao_jing
+        health: 5
+        consult: 陶静翻供称被顾承安教唆说‘普通收据’；协议第 6 条不签不给死亡证明与遗体；岑晓 02:06 报告渗漏被顾承安压住。
+        witnesses:
+          - id: tao_jing
+            name: 陶静
+          - id: cen_xiao
+            name: 岑晓
+        intro:
+          - type: narration
+            text: 陶静把协议原件推到桌中央，手印处被泪水打湿。岑晓坐在她右侧，面前的手机播放着 02:06 通话录音。
+        statements:
+          - id: t11_cen2_s1
+            witness: tao_jing
+            speaker: tao_jing
+            text: 我当庭翻供。昨天说‘普通收据’是顾承安在庭外教我说的；协议第 3、5、6 条写放弃再审、复议、上访、受访，不签不给死亡证明和遗体，我才按了手印。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 第 6 条原文‘未签署本协议前，暂不办理死亡证明、遗体交接与遗物返还’。你按手印那天见到陈港了吗？
+              - type: dialogue
+                speaker: tao_jing
+                text: 按完手印，他们才把遗体推出来。
+                emotion: sad
+            reactions:
+              - speaker: cen_xiao
+                text: 陶姐，你说出来就不用再替他们瞒了。
+                emotion: sad
+          - id: t11_cen2_s2
+            witness: cen_xiao
+            speaker: cen_xiao
+            text: 我 02:06 电话报告渗漏，顾总让我‘等专班定性，先别响报警’；02:09 我去复位，GC-ADMIN 把我的权限覆盖了。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 通话录音 02:06:12 与工牌刷卡记录完全吻合；02:20 你又拨打 110 报警。
+              - type: dialogue
+                speaker: cen_xiao
+                text: 我救了能救的人，可我没能让他们早七分钟跑出去。
+                emotion: sad
+            reactions:
+              - speaker: tao_jing
+                text: 岑晓给我打过电话，说她报过警。
+                emotion: normal
+          - id: t11_cen2_s3
+            witness: tao_jing
+            speaker: tao_jing
+            text: 公司说 80 万是保险赔的，与公司无关，也不影响我们以后追责。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 协议第 3、5 条放弃再审、复议、诉讼、上访与受访；第 6 条违约退还全部补助并承担违约金。保险批单特别约定‘事故善后补偿由保险人先行垫付’。
+              - type: dialogue
+                speaker: tao_jing
+                text: 他们用保险的钱买我们的沉默。
+                emotion: angry
+            reactions: []
+        rules:
+          - statement: t11_cen2_s1
+            evidence: e86_coldstore_comp_nda
+            turnabout: B-R84
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！陶静当庭翻供：协议 DG-LS-2027-01 第 3 条放弃再审、复议、诉讼、上访；第 5 条不得披露、不得受访；第 6 条未签协议前暂不办理死亡证明、遗体交接与遗物返还。她不是自愿签收据，是被扣押亲人遗体逼着按手印！
+                fx: objection
+              - type: narration
+                text: 投影协议全文与第 6 条红框，旁边是 02:06 通话录音波形、02:09 复位被覆盖记录；陶静手印与陈港死亡证明时间对照。
+              - type: dialogue
+                speaker: tao_jing
+                text: 陈港的遗体停在冷柜里，他们说不签协议就不给开死亡证明。我按了手印，才见到他最后一面。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 1998 年他们扣档案社保，2010 年扣死亡证明骨灰，2027 年扣遗体。这不是补助，是拿死者做人质。
+            wrongText: 陶静原称签的是普通收据；当庭翻供协议附条件放弃再审、复议、上访、受访，不签不给死亡证明与遗体。
+            penalty: 1
+          - statement: t11_cen2_s2
+            evidence: e96_cen_xiao_phone
+            reply:
+              - type: narration
+                text: 02:06:12 通话录音：岑晓申请停机，顾承安答‘专班还没定性，先别响报警，等天亮再说。出事你负责？’02:09:40 CX-07 刷卡复位被 GC-ADMIN 覆盖；02:20 岑晓拨打 110。
+              - type: dialogue
+                speaker: cen_xiao
+                text: 我报了，也去复位了。可是报警还是没响。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 岑晓不是被告，她是唯一试图把报警恢复的人。真正关掉报警的是顾承安。
+            wrongText: 岑晓称自己只等天亮未报警；录音与刷卡记录证明她 02:06 报告、02:09 复位、02:20 报警。
+            penalty: 1
+          - statement: t11_cen2_s3
+            evidence: e99_coldstore_insurance_file
+            reply:
+              - type: narration
+                text: 责任险批单 12-01 加保，特别约定‘事故善后补偿由保险人先行垫付’；安泰确认单 12-21 签，结论预填‘夜班违规操作’。
+              - type: dialogue
+                speaker: tao_jing
+                text: 他们拿保险的钱赔我们，再拿协议让我们闭嘴。
+                emotion: angry
+              - type: dialogue
+                speaker: linche
+                text: 保险先行垫付本来是为了让家属先拿到救治和补偿，不是让公司借保险的手买断追责权。
+            wrongText: 陶静原称 80 万是保险赔的、不影响追责；保险批单与协议配套，协议要求放弃再审、复议、受访，违约退款。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传杜衡、白晓，核对媒体报道与尸检结论。
+      - type: testimony
+        id: t11_du2
+        title: 杜衡、白晓的证言 · 媒体报道是独立采访
+        speaker: bai
+        health: 5
+        consult: 2027 指引第 9 条要求统一发布、媒体签通气会纪要；培训班录音中罗守成要求媒体按统一口径；尸检只写急性氨中毒，未提报警静音。
+        witnesses:
+          - id: bai
+            name: 白晓
+          - id: du
+            name: 杜衡
+        intro:
+          - type: narration
+            text: 白晓把 2026-12-28 的报道剪报放在桌上，标题是《冷链夜班违规操作致三死》。杜衡坐在她左侧，面前是三份只写死因结论的尸检简报。
+        statements:
+          - id: t11_du2_s1
+            witness: bai
+            speaker: bai
+            text: 12 月 28 日那篇报道是我独立采访写的，没有拿过任何通稿，也没签过什么通气会纪要。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2027 指引第 9 条要求统一发布、未经专班批准不得采访，媒体须签通气会纪要；12 月 20 日培训班录音里罗守成说‘媒体先签通气会纪要，按统一口径发’。
+              - type: dialogue
+                speaker: bai
+                text: 我……签了通气会纪要，他们说签了才有通稿。
+                emotion: sweat
+            reactions:
+              - speaker: du
+                text: 报道里只写急性氨中毒？
+                emotion: normal
+          - id: t11_du2_s2
+            witness: du
+            speaker: du
+            text: 尸检报告只写‘急性氨中毒’，没有提报警被静音或焊缝缺陷，说明死亡与公司管理无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 尸检报告同时写了死亡窗口 02:15—02:20；02:08 报警静音、02:14 广播被切断。只写死因不写延误，是报告被摘录过。
+              - type: dialogue
+                speaker: du
+                text: 给媒体的简报只摘了死因一句，时间线被删了。
+                emotion: sad
+            reactions: []
+          - id: t11_du2_s3
+            witness: bai
+            speaker: bai
+            text: 我采访了经开区邵副主任，他说 2027 指引只是内部参考，没有限制采访，也没有要求统一口径。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 市应急〔2026〕81 号通知明确要求各镇街、各国企参照执行；第 4、9 条限制取样拍照与采访发布；邵文远本人在 1998 会议签到表上签过名。
+              - type: dialogue
+                speaker: bai
+                text: 他接受采访时还说只是内部参考……
+                emotion: shock
+            reactions: []
+        rules:
+          - statement: t11_du2_s1
+            evidence: e95_2027_training_audio
+            turnabout: B-R85
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是独立采访，是模板第四步‘统一口径’：2027 指引第 9 条规定未经专班批准不得采访发布，媒体须签通气会纪要；培训班录音里罗守成原声要求‘媒体先签通气会纪要，按统一口径发’，白晓的签名就在签到本上！从 1998 改制、2010 示范文本、2026 指引到 2027 冷链事故，先定性、限制取证、专项代偿、统一口径四步一步没变，媒体口径就是最后一步！
+                fx: objection
+              - type: narration
+                text: 投影展开 1998—2027 模板源代码谱系：1998 改制预案四步→2010 示范文本→2010 考核表/息访协议→2011 望潮模板→2024 安泰手册→2026 指引/国家赔偿样表→2027 指引/冷链事故。2010 与 2027 的媒体通稿、通气会纪要并列。
+              - type: dialogue
+                speaker: bai
+                text: 我签了通气会纪要，报道只写了‘夜班违规操作’，没写报警静音和焊缝不合格。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 1998 年他们统一口径不让职工上访，2010 年统一口径写成风浪，2027 年统一口径写成违规操作。模板的第四步，从来都是让真相晚一步到达。
+            wrongText: 白晓说独立采访未签通气会纪要；录音与 2027 指引第 9 条要求媒体签纪要统一口径，1998—2027 四步一脉相承。
+            penalty: 1
+          - statement: t11_du2_s2
+            evidence: e83_coldstore_autopsy
+            reply:
+              - type: narration
+                text: 尸检报告完整版：急性氨中毒并冻伤，死亡时间 02:15—02:20；给媒体的简报只摘‘急性氨中毒’，删去时间线与报警静音。
+              - type: dialogue
+                speaker: du
+                text: 简报是我签的摘录。他们说不必写时间线，写死因就行。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 死因写氨中毒，时间线删掉，就没人问为什么 02:15 才死。
+            wrongText: 杜衡说尸检只写急性氨中毒；完整尸检有死亡窗口 02:15—02:20，媒体简报删去时间线与报警静音。
+            penalty: 1
+          - statement: t11_du2_s3
+            evidence: e100_2027_signoff_notice
+            reply:
+              - type: narration
+                text: 市应急〔2026〕81 号通知要求各镇街、各国企参照执行；第 4、9 条限制取样拍照与采访发布；文件起草、签发人罗守成。
+              - type: dialogue
+                speaker: bai
+                text: 邵副主任还说文件只是内部参考，可以放心发通稿。
+                emotion: angry
+              - type: dialogue
+                speaker: linche
+                text: 文件不是参考，是正式印发；他没告诉你的是，他自己 1998 年就在这张模板的会议签到表上。
+            wrongText: 白晓说邵文远称 2027 指引只是内部参考；通知正式印发并要求参照执行，限制取样与采访发布。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传罗守成、闻立平，核对 2027 指引起草人与培训班讲课人。
+      - type: testimony
+        id: t11_luo2
+        title: 罗守成、闻立平的证言 · 我只是传达和把关
+        speaker: luo_shoucheng
+        health: 5
+        consult: 2027 指引起草人、签发人均为罗守成；1998 会议记录人也是罗守成；培训班讲课声纹与罗守成吻合 98.6%。
+        witnesses:
+          - id: luo_shoucheng
+            name: 罗守成
+          - id: wen_liping
+            name: 闻立平
+        intro:
+          - type: narration
+            text: 罗守成把 2027 指引翻到起草人页，手指遮住自己的名字。闻立平坐在右侧，带来 1998 年档案借阅登记复印件。
+        statements:
+          - id: t11_luo2_s1
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 2027 指引是法规科集体起草，我只是签发前把关；乔振邦已经服刑，没有参与，专家库只是挂名。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 市应急〔2026〕81 号通知起草人罗守成、签发人罗守成（副局长代签），专家库审核乔振邦（挂名）；起草说明却写‘不沿用旧文本’。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 起草人栏……是我让加上去的。
+                emotion: sweat
+            reactions:
+              - speaker: wen_liping
+                text: 起草人栏明明印着你的名字。
+                emotion: sad
+          - id: t11_luo2_s2
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2026 年 12 月罗守成找过我，让我把 1998 年预案原件从档案室借出，说只是参考历史；我没借，他是不是作者我不知道。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 1998 年会议记录末页记录人就是你罗守成；签到表有邵文远；预案起草人栏写乔振邦、罗守成。
+              - type: dialogue
+                speaker: wen_liping
+                text: 他借档案不是参考，是怕原件被翻出来。
+                emotion: sad
+            reactions: []
+          - id: t11_luo2_s3
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 12 月 20 日培训班我没讲课，录音里那个声音不是我的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 培训班录音声纹与罗守成吻合度 98.6%；录音里还点名让媒体签通气会纪要、把乔振邦挂专家库。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 录音……谁录的？
+                emotion: shock
+            reactions: []
+        rules:
+          - statement: t11_luo2_s1
+            evidence: e100_2027_signoff_notice
+            turnabout: B-R86
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！2027 指引起草人、签发人都是你罗守成，专家库审核挂乔振邦；1998 年改制会议记录人也是你，1998 预案起草人栏同样有你的名字，培训班讲课声纹与你吻合 98.6%！你不是传达者，你是从 1998 记录员做到 2027 起草人的源代码执行人！
+                fx: objection
+              - type: narration
+                text: 投影展开 1998 会议记录与 2027 印发通知签名并排；声纹比对报告显示 98.6%；1998 签到表邵文远签名与 2026 经开区文件签名一致。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我 1998 年记下乔老师四步，2027 年又把它们写进新指引。我以为只是换了个说法。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你换的不是说法，是事故的名字：1998 叫自动离职，2027 叫夜班违规操作。四步一步没变。
+            wrongText: 罗守成说只是签发把关、乔振邦未参与；2027 指引起草签发均罗守成、专家库挂乔振邦，1998 记录与 2027 讲课声纹均指向他。
+            penalty: 1
+          - statement: t11_luo2_s2
+            evidence: e94_1998_meeting_minutes
+            reply:
+              - type: narration
+                text: 1998 会议记录：主讲乔振邦，记录罗守成；签到表有邵文远；页脚手写‘按乔老师四步办，先定性，责任就在下面’。
+              - type: dialogue
+                speaker: wen_liping
+                text: 他借 1998 预案，是怕我把原件交给检察院。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 一份 1998 年的会议记录，连起了 2027 年的专班主任、经开区副主任和冷链总经理。
+            wrongText: 闻立平说罗守成只是借档案参考；会议记录证明罗守成是记录人、邵文远签到，页脚写‘按乔老师四步办’。
+            penalty: 1
+          - statement: t11_luo2_s3
+            evidence: e95_2027_training_audio
+            reply:
+              - type: narration
+                text: 培训班录音：罗守成原声‘1998 年那套四步不能丢，换皮不换骨……媒体先签通气会纪要，按统一口径发’；声纹吻合 98.6%。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 是我讲的。我讲的是工作方法。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 你讲的工作方法，对应 1998 预案、2010 示范文本、2027 指引，一字不差。
+            wrongText: 罗守成说未在培训班讲课；录音声纹吻合 98.6%，其原声要求换皮不换骨、媒体签通气会纪要。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传陶静、林秀琴、孙梅，核对善后协议的跨案沿用。
+      - type: testimony
+        id: t11_tao2
+        title: 陶静、林秀琴、孙梅的证言 · 2027 补偿与 2010 协议无关
+        speaker: lin_xiuqin
+        health: 5
+        consult: 2027 协议 DG-LS-2027-01 与 1998 买断协议、2010 息访协议条款顺序一致；第 6 条不签不给死亡证明与遗体；协议范围不限于补助。
+        witnesses:
+          - id: tao_jing
+            name: 陶静
+          - id: lin_xiuqin
+            name: 林秀琴
+          - id: sun_mei
+            name: 孙梅
+        intro:
+          - type: narration
+            text: 陶静、林秀琴、孙梅三人并排坐在证人席。林秀琴把 2010 年东港息访协议与 2027 冷链协议并排摊开，孙梅怀里抱着周海的旧手帕。
+        statements:
+          - id: t11_tao2_s1
+            witness: lin_xiuqin
+            speaker: lin_xiuqin
+            text: 2027 年冷链事故的协议是独立的新补偿，跟 2010 年东港息访协议没有沿用关系，条款也不一样。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 两份协议第 3 条都写放弃复议、诉讼、上访；第 5 条都写不得披露、不得受访；第 6 条都写违约退还全部款项。
+              - type: dialogue
+                speaker: lin_xiuqin
+                text: 我们只看了补助金额……
+                emotion: sweat
+            reactions:
+              - speaker: tao_jing
+                text: 我按手印的时候，他们也没让我看前面的条款。
+                emotion: sad
+          - id: t11_tao2_s2
+            witness: tao_jing
+            speaker: tao_jing
+            text: 2010 年签协议时林姐她们拿的是补助，我们 2027 也是自愿领补助，没有人拿死者逼签字。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2010 年协议第 6 条写未签协议不交付死亡证明、骨灰与遗物；2027 年协议第 6 条写未签协议暂不办理死亡证明、遗体交接。
+              - type: dialogue
+                speaker: tao_jing
+                text: 陈港的遗体停在冷柜里，他们说不签就不给开证明……
+                emotion: sad
+            reactions: []
+          - id: t11_tao2_s3
+            witness: sun_mei
+            speaker: sun_mei
+            text: 东港十二户已经签了息访协议，早就不再追责，2027 年这些家属签不签协议都一样，翻不了案。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 第十章判决已经确认 2010 年息访协议中放弃复议诉讼、不得受访披露条款无效；2027 协议又把同样条款抄了一遍。
+              - type: dialogue
+                speaker: sun_mei
+                text: 周海签那张纸时，他们说不签就不给工牌和骨灰。
+                emotion: sad
+            reactions:
+              - speaker: lin_xiuqin
+                text: 我们不是不想追，是签了字以后连问都不敢问。
+                emotion: sad
+        rules:
+          - statement: t11_tao2_s1
+            evidence: e86_coldstore_comp_nda
+            turnabout: B-R87
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！2027 协议 DG-LS-2027-01 与 1998 买断协议、2010 息访协议不是两份独立文件，而是同一模板的三次换皮：第 3 条同样放弃再审、复议、诉讼、上访；第 5 条同样不得披露、不得受访；第 6 条同样以违约退还全部款项相要挟；2027 年还加上未签协议不办理死亡证明、遗体交接与遗物返还！
+                fx: objection
+              - type: narration
+                text: 投影并列三份协议：1998《职工买断工龄及息访协议书》、2010《东港沉船事故善后补助及息访协议书》、2027《东港冷链善后补助及保密协议》。条款序号 1、3、5、6 逐行高亮，文字几乎重合。
+              - type: dialogue
+                speaker: lin_xiuqin
+                text: 我们签 2010 年协议时，他们也说不签就不给工牌和骨灰。原来 2027 年连这一条都照抄了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 从扣档案、扣工牌到扣遗体，模板一直在升级人质，从来没有升级过理由。
+            wrongText: 林秀琴说 2027 协议与 2010 协议无关；两份协议第 3、5、6 条附条件放弃复议诉讼、上访受访、违约退还，条款顺序一致。
+            penalty: 1
+          - statement: t11_tao2_s2
+            evidence: e91_1998_buyout_agreement
+            reply:
+              - type: narration
+                text: 1998 协议第 7 条：未签协议者档案、社保转移与住房手续暂不办理；2010 协议第 6 条：未签协议不交付死亡证明、骨灰与遗物；2027 协议第 6 条：未签协议暂不办理死亡证明、遗体交接与遗物返还。
+              - type: dialogue
+                speaker: tao_jing
+                text: 他们不是拿补助换我们签字，是拿陈港的遗体换我们按手印。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 三代协议，三次扣押：档案、骨灰、遗体。你们不是自愿，是被逼到没有别的选择。
+            wrongText: 陶静说签协议是自愿领补助；协议第 6、7 条以档案、骨灰、遗体相要挟，不签不办理必要手续。
+            penalty: 1
+          - statement: t11_tao2_s3
+            evidence: e74_subsidy_visiting_agreement
+            reply:
+              - type: narration
+                text: 2010 年东港十二户《善后补助及息访协议书》已被第十章判决确认限制复议诉讼、受访披露的条款无效；2027 协议再次沿用相同条款，并新增保险先行垫付与保密义务。
+              - type: dialogue
+                speaker: sun_mei
+                text: 判决书说那几条无效，可我们按手印的时候没人告诉我们。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 判决不是终点。只要 2027 年还有人拿同一张纸让家属按手印，模板就还在运行。
+            wrongText: 孙梅说东港十二户签协议后已不能翻案；第十章判决已确认息访协议限制复议诉讼与受访的条款无效，2027 协议再次沿用。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传赵水根、林小满、林海生，核对 1998—2010 考核与名册的沿用。
+      - type: testimony
+        id: t11_zhao2
+        title: 赵水根、林小满、林海生的证言 · 1998 考核与后来无关
+        speaker: zhao_shuigen
+        health: 5
+        consult: 1998 考核表第 3、8、11 项与 2010 考核表第 4、9、12 项照抄；1998 预案与 2027 指引四步对应；协议模板编号一路排到 2027。
+        witnesses:
+          - id: zhao_shuigen
+            name: 赵水根
+          - id: lin_xiaoman
+            name: 林小满
+          - id: lin_haisheng
+            name: 林海生
+        intro:
+          - type: narration
+            text: 赵水根打开铁皮饭盒，里面是 1998 年联名信与考核表复印件。林小满把东港十二户的判决书复印件放在桌上，林海生坐在右侧。
+        statements:
+          - id: t11_zhao2_s1
+            witness: zhao_shuigen
+            speaker: zhao_shuigen
+            text: 1998 年维稳考核表只针对国营渔业公司，跟 2010 年东港沉船、2027 年冷链事故没有关系，什么模板源代码都是拼凑。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 1998 考核表第 3 项进京赴省上访一票否决、第 8 项零上访无诉讼无曝光加 5 分、第 11 项息访率挂钩下年度改制资金；2010 考核表第 4、9、12 项几乎逐字照抄。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 我当年就是因为怕被一票否决，才没敢把联名信寄出去。
+                emotion: sad
+            reactions:
+              - speaker: lin_xiaoman
+                text: 赵师傅，您饭盒里那张考核表和 2010 年那张连加分都一样。
+                emotion: normal
+          - id: t11_zhao2_s2
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 东港十二户的复审已经拖了十多年，签了协议就不能再翻案，模板在 2010 年就结束了。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 第十章判决恢复了东港十二户复审申请，确认息访条款无效；2027 年指引又把四步写回正式文件。
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 原来我们不是最后一个，2027 年还有人接着签。
+                emotion: sad
+            reactions: []
+          - id: t11_zhao2_s3
+            witness: lin_haisheng
+            speaker: lin_haisheng
+            text: 我签 2010 年协议是自愿领补助，没有因为不签就不给工牌和骨灰；1998 年的事我没见过，也管不着。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2010 年协议第 6 条写着未签协议不交付死亡证明、骨灰与遗物；2011 年望潮模板、2024 年安泰手册都沿用了这套写法。
+              - type: dialogue
+                speaker: lin_haisheng
+                text: 我签的时候，他们确实说签了才给工牌和骨灰。
+                emotion: sad
+            reactions:
+              - speaker: zhao_shuigen
+                text: 小林，1998 年我们签的是买断工龄，2010 年你们签的是息访补助，纸不一样，套路一样。
+                emotion: sad
+        rules:
+          - statement: t11_zhao2_s1
+            evidence: e93_1998_stability_scorecard
+            turnabout: B-R88
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是两张无关的表格：1998 考核表第 3 项‘进京赴省上访一票否决’、第 8 项‘零上访、无诉讼、无曝光加 5 分’、第 11 项‘息访率与下年度改制资金挂钩’；2010 年维稳考核表第 4、9、12 项逐字照抄，只是把‘改制’换成‘善后’！同一套考核指挥棒，从 1998 年一直指挥到 2027 年！
+                fx: objection
+              - type: narration
+                text: 投影并列 1998 与 2010 两份维稳考核表：一票否决、零上访加分、息访率挂钩资金三项高亮；旁边是 1998 买断协议 DG-GZ-1998-01、2010 息访协议 DG-SH-2010-01、2027 冷链协议 DG-LS-2027-01，编号同轨延续。
+              - type: dialogue
+                speaker: zhao_shuigen
+                text: 我们十二户拒签，被写成自动离职，连考核表上都成了‘零上访’的分子。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 考核表管干部的帽子，协议管家属的嘴，预案管事故的定性。三份文件合起来，才是完整的源代码。
+            wrongText: 赵水根说 1998 考核表与后来无关；1998 与 2010 考核表一票否决、零上访加分、息访率挂钩资金三项照抄，协议编号同轨延续到 2027。
+            penalty: 1
+          - statement: t11_zhao2_s2
+            evidence: e69_template_lineage_map
+            reply:
+              - type: narration
+                text: 模板谱系图：1998 改制预案→2010 应急善后示范文本→2010 考核表/息访协议→2011 望潮模板→2024 安泰手册→2026 指引/国家赔偿样表→2027 指引/冷链善后协议。2027 年 12 月仍有家属被要求按同一文本签字。
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 所以第十章判了，下一版还是印出来了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 模板不是一份文件，是一条会自己找下一个事故的生产线。判决只能一段一段地剪断它。
+            wrongText: 林小满说模板在 2010 年结束；模板谱系从 1998 延续到 2027，2027 年仍在使用同一四步与协议条款。
+            penalty: 1
+          - statement: t11_zhao2_s3
+            evidence: e74_subsidy_visiting_agreement
+            reply:
+              - type: narration
+                text: 2010《东港沉船事故善后补助及息访协议书》第 6 条：未签署协议前，暂不交付死亡证明、骨灰与遗物；第 3、5 条：放弃复议诉讼、不得受访披露。
+              - type: dialogue
+                speaker: lin_haisheng
+                text: 我签了，可我从来没觉得那是自愿。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 拿亲人的骨灰和工牌当签字条件，法律上只有一个名字：胁迫。
+            wrongText: 林海生说 2010 协议是自愿签补助；协议第 6 条以工牌骨灰为条件，第 3、5 条限制复议与受访。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传邵文远、顾承安，核对 1998 签到与 2026 年改写报告、安泰确认单。
+      - type: testimony
+        id: t11_shao2
+        title: 邵文远、顾承安的证言 · 邵文远只是例行监管
+        speaker: shao_wenyuan
+        health: 5
+        consult: 1998 会议签到表有邵文远；2026-11-20 顾承安称邵文远要求改写报告；安泰确认单 12-21 预填事故结论。
+        witnesses:
+          - id: shao_wenyuan
+            name: 邵文远
+          - id: gu_chengan
+            name: 顾承安
+        intro:
+          - type: narration
+            text: 邵文远把经开区安全检查台账摞在桌上，顾承安坐在旁边，手里攥着 11 月检测复出费用审批单。
+        statements:
+          - id: t11_shao2_s1
+            witness: shao_wenyuan
+            speaker: shao_wenyuan
+            text: 我 1998 年不在市体改办，签到表上的‘邵文远’是同名；2026 年经开区也只是例行安全检查，从未干预企业检测和报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 1998 年会议签到表‘市体改办 邵文远’签名，与你在 2026 年经开区文件上的签名笔迹一致；会议记录页脚写‘按乔老师四步办，先定性，责任就在下面’。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 同名同姓的人很多……
+                emotion: sweat
+            reactions:
+              - speaker: gu_chengan
+                text: 邵副主任，11 月 20 日是你让我把报告改成合格的。
+                emotion: sad
+          - id: t11_shao2_s2
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 改报告是邵文远口头要求，我没有书面证据；安泰确认单只是服务框架，没有人预谋事故。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 安泰确认单 12 月 21 日签，事故结论栏预填‘夜班违规操作’，服务内容写‘按 2027 指引四步完成定性、封存、补偿与统一发布’，比事故早 6 天。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 他们送来时结论栏已经填好了，说按模板走就行。
+                emotion: sad
+            reactions: []
+          - id: t11_shao2_s3
+            witness: shao_wenyuan
+            speaker: shao_wenyuan
+            text: 2027 指引是罗守成起草，经开区只是转发；企业改报告是顾承安装大，我完全不知情。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 培训班录音里顾承安问 3 号管渗漏，罗守成答‘先压报警，等定性再补检测’；你作为经开区副主任坐在前排，会后还要求企业‘把 12 月考核撑过去’。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 我只是……提醒考核节点。
+                emotion: sweat
+            reactions:
+              - speaker: gu_chengan
+                text: 你提醒的考核节点，最后变成了三条人命。
+                emotion: angry
+        rules:
+          - statement: t11_shao2_s1
+            evidence: e94_1998_meeting_minutes
+            turnabout: B-R89
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！1998 年 4 月 14 日改制办会议签到表上，‘市体改办 邵文远’的签名与 2026 年经开区文件上的签名笔迹一致；会议记录主讲乔振邦、记录罗守成、页脚‘按乔老师四步办，先定性，责任就在下面’。你从 1998 年改制办成员做到 2027 年经开区副主任，一直在这条模板上！
+                fx: objection
+              - type: narration
+                text: 投影并列 1998 签到表、2026 经开区文件签名与 11 月 20 日顾承安检测复出费用审批单；旁边是 12 月 21 日安泰《善后服务确认单》，事故结论栏预填‘夜班违规操作’。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 我 1998 年只是去旁听，后来……后来就习惯了照四步办。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 旁听的人变成了执行的人，执行的人变成了定调的人。模板就是这样一代代传下来的。
+            wrongText: 邵文远说 1998 不在改制办、签到是同名；签到表签名与本人笔迹一致，会议记录载明四步，2026 年又要求企业撑过考核。
+            penalty: 1
+          - statement: t11_shao2_s2
+            evidence: e99_coldstore_insurance_file
+            reply:
+              - type: narration
+                text: 安泰《善后服务确认单》2026-12-21 签订，服务费 120 万元，服务内容‘按 2027 指引四步完成定性、封存、补偿与统一发布’，事故结论栏预填‘夜班违规操作’；责任险 12-01 加保。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 事故前六天就把结论写好了，我只负责签字。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这不是服务框架，是把事故结论、赔偿金额和封口流程提前打包的订单。
+            wrongText: 顾承安说安泰确认单只是服务框架；确认单在事故前 6 天签订，已预填事故结论与四步服务内容。
+            penalty: 1
+          - statement: t11_shao2_s3
+            evidence: e95_2027_training_audio
+            reply:
+              - type: narration
+                text: 培训班录音 2026-12-20：罗守成提出先压报警、等定性补检测、补偿先签；顾承安当场问东港冷链 3 号管渗漏能否照办；邵文远在场并要求企业撑过年底考核。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 我没想到顾承安真的会关报警。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你没想到的不是关报警，是这一次真的死了人。以前你们只是把事故写成自动离职、风浪失踪、违规操作。
+            wrongText: 邵文远说对改报告和压报警不知情；培训班录音与会议记录证明其在场并要求企业撑过考核，事故预填结论与改写报告相互配套。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传罗守成、顾承安、乔振邦、邵文远，进行最后核对。
+      - type: testimony
+        id: t11_final
+        title: 罗守成、顾承安、乔振邦、邵文远的证言 · 模板各自独立
+        speaker: luo_shoucheng
+        health: 6
+        consult: 1998 预案、2010 示范文本、2026 指引、2027 指引四步逐项对应；起草人罗守成、乔振邦挂名；培训班录音声纹吻合 98.6%；安泰确认单预填结论。
+        witnesses:
+          - id: luo_shoucheng
+            name: 罗守成
+          - id: gu_chengan
+            name: 顾承安
+          - id: qiao_zhenbang
+            name: 乔振邦
+          - id: shao_wenyuan
+            name: 邵文远
+        intro:
+          - type: narration
+            text: 罗守成、顾承安、乔振邦、邵文远四人同席。旁听席上，赵水根举起 1998 年联名信，陶静把陈港的工牌放在第一排栏杆上。法庭安静得能听见投影机散热声。
+        statements:
+          - id: t11_final_s1
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 今天庭审证明，1998 预案、2010 示范文本、2026 指引、2027 指引只是不同年代文件，各自独立，不存在同一条源代码；我最多是起草失误。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 四份文件四步逐项对应：先定性→风险定性，限制取证→现场管控，专项代偿→补偿代偿，统一口径→统一发布；1998 起草人含你，2027 起草签发也是你。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我……只是把旧说法换了个新词。
+                emotion: sad
+            reactions:
+              - speaker: qiao_zhenbang
+                text: 换词不换骨，是我 1998 年教你的。
+                emotion: sad
+          - id: t11_final_s2
+            witness: gu_chengan
+            speaker: gu_chengan
+            text: 静音报警和改报告是我个人决定，与模板无关；罗守成只是讲政策，没有教我压报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 20 日培训班录音里，你问 3 号管渗漏能不能按 2027 指引办，罗守成答‘先压报警记录，等定性再补检测；补偿协议先签’。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 他那样一说，我就觉得关报警不是大事。
+                emotion: sad
+            reactions: []
+          - id: t11_final_s3
+            witness: shao_wenyuan
+            speaker: shao_wenyuan
+            text: 1998 签到只是同名，2027 安泰确认单只是提前准备服务框架，不代表预谋；我从未要求企业造假。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 签到表签名笔迹一致；确认单事故结论预填‘夜班违规操作’；顾承安当庭供述你要求改写检测报告、撑过年底考核。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 我只是想把考核撑过去。
+                emotion: sad
+            reactions: []
+          - id: t11_final_s4
+            witness: qiao_zhenbang
+            speaker: qiao_zhenbang
+            text: 我已经服刑，2027 指引挂名是别人冒用；我的四步只是维稳经验，没让任何人压报警或改报告。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2027 通知专家库审核栏仍印着你的名字；培训班录音里罗守成说‘乔老虽然判了，专家库名字照挂’；四步原文来自你 1998 年会议讲话。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 判了刑，名字还在替他们压着下一场事故。
+                emotion: sad
+            reactions:
+              - speaker: luo_shoucheng
+                text: 乔老师，我确实用了你的名字。
+                emotion: sad
+        rules:
+          - statement: t11_final_s1
+            evidence: e85_guideline_2027_draft
+            turnabout: B-R90
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是四份各自独立的文件，而是同一条模板源代码的四次编译：1998 年市体改办〔1998〕17 号预案——先定性、限制取证、专项代偿、统一口径；2010 年乔振邦示范文本；2026 年修订指引；2027 年你罗守成起草并签发的指引，四步逐项对应，连考核表、买断协议、息访协议、冷链保密协议都沿同一编号轨道排到 2027！模板从 1998 年一直运行到 12·27 冷链事故，从未停止！
+                fx: objection
+              - type: narration
+                text: 投影展开 1998—2027 源代码谱系长卷：1998 改制预案/考核表/买断协议→2010 示范文本/考核表/息访协议→2011 望潮模板→2024 安泰手册→2026 指引/国家赔偿样表→2027 指引/冷链善后协议/安泰确认单。四步关键词逐列对应，起草人栏罗守成、乔振邦、邵文远名字依次亮起。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我 1998 年记录，2027 年签发。四步从来没有变过，只是每换一个年代，就换一个词。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 换词不是修改，是伪装。你们把同一套‘先定性、再封口’的源代码，编译成了国企改制、沉船善后、事故赔偿和保密协议。
+            wrongText: 罗守成说四份文本各自独立不存在源代码；1998—2027 四步逐项对应，考核、协议、培训与确认单构成同一延续链。
+            penalty: 1
+          - statement: t11_final_s2
+            evidence: e95_2027_training_audio
+            reply:
+              - type: narration
+                text: 2026-12-20 培训班录音：罗守成原声‘1998 年那套四步不能丢，换皮不换骨……先压报警记录，等定性出来再补检测；补偿协议先签，一次性化解。’顾承安问‘3 号管有点渗漏，年底考核要紧，能不能按这个办？’声纹吻合 98.6%。
+              - type: dialogue
+                speaker: gu_chengan
+                text: 我以为只要压到天亮，等专班来了就没事。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你压住的不是报警，是三名工人最后的七分钟。
+            wrongText: 顾承安说静音与模板无关；培训班录音中罗守成明确要求先压报警、等定性补检测、补偿先签，顾承安当场询问冷链渗漏。
+            penalty: 1
+          - statement: t11_final_s3
+            evidence: e99_coldstore_insurance_file
+            reply:
+              - type: narration
+                text: 12-01 加保氨泄漏及爆炸责任险 1200 万；12-21 安泰确认单服务费 120 万，预填事故结论‘夜班违规操作’；12-27 事故发生后按 2027 指引四步封存、补偿、统一发布。
+              - type: dialogue
+                speaker: shao_wenyuan
+                text: 我们只是提前把流程准备好……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 提前六天写好的不是流程，是事故结论；提前准备的不是服务，是让岑晓顶罪。
+            wrongText: 邵文远说安泰确认单只是服务框架；确认单在事故前 6 天预填事故结论，与责任险加保、改写报告配套。
+            penalty: 1
+          - statement: t11_final_s4
+            evidence: e100_2027_signoff_notice
+            reply:
+              - type: narration
+                text: 市应急〔2026〕81 号 2027 指引通知：专家库审核乔振邦（挂名）；培训录音罗守成原声‘乔老虽然判了，专家库名字照挂’；1998 会议记录乔振邦主讲四步。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                text: 我的四步没有让谁去关报警，可他们每一步都拿着我的四步往下走。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你写下四步时没写死人，但模板运行三十年，每一页都写着代价。
+            wrongText: 乔振邦说 2027 挂名是冒用、四步只是维稳经验；通知仍挂其名，培训录音确认其名字被继续使用，1998 会议记录载明其主讲四步。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证据调查结束。现在进行死者记忆重建与法庭最终辩论。
+      - type: mechanism
+        id: m_c11_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用 02:14 应急广播、尸检与现场照片，重新还原周水生最后听见、看见和感到的七分钟。
+        consult: 周水生 02:14 喊‘3 号阀漏了，快撤’后被切断广播；死亡窗口 02:15—02:20；尸检为急性氨中毒并冻伤。
+        rounds:
+          - prompt: 视觉：02:14 周水生在 3 号阀旁最后看见的是什么？
+            sense: 视觉
+            correct:
+              - v_c11_valve
+            hint: 现场照片显示 3 号管焊缝渗漏、压力表信号线被短接；中控报警灯被静音熄灭。
+            targets:
+              - id: v_c11_valve
+                name: 3 号阀法兰喷出白色氨雾，控制台报警灯熄灭，岑晓在阀旁试图复位
+                desc: 焊缝未焊透并短接信号线，报警被 GC-ADMIN 静音
+              - id: v_c11_blast
+                name: 02:16 焊缝爆裂的火光将三人掀翻
+                desc: 死亡窗口 02:15—02:20，爆炸冲击仅为次要伤
+              - id: v_c11_leave
+                name: 岑晓转身离开机房并锁上阀门
+                desc: 刷卡记录显示岑晓 02:09 尝试复位被管理员覆盖，02:20 报警
+            success:
+              - type: narration
+                text: 视觉修正：周水生最后看见的是 3 号阀喷出的白色氨雾与被静音熄灭的报警灯。岑晓没有逃走，她正在阀旁试图复位。
+          - prompt: 听觉：周水生最后听见的声音是什么？
+            sense: 听觉
+            correct:
+              - a_c11_broadcast
+            hint: 02:14 应急广播录下周水生的喊声，随后被中控切断；02:08 报警已静音。
+            targets:
+              - id: a_c11_broadcast
+                name: 自己的喊声从应急广播传出‘3 号阀漏了，快撤’，随后被中控切断
+                desc: 02:14 广播自动录音留存，02:16 焊缝才爆裂
+              - id: a_c11_alarm
+                name: 持续响亮的声光报警和联锁停机提示
+                desc: 02:08:14 GC-ADMIN 远程静音 30 分钟
+              - id: a_c11_cen
+                name: 岑晓在 02:12 才通过微信群通知撤离
+                desc: 岑晓 02:06:12 已电话报告顾承安，02:20 拨打 110
+            success:
+              - type: narration
+                text: 听觉修正：周水生最后听见的不是报警，而是自己被切断的呼喊。那声撤离指令本可以救下分拣区，却在 02:14 被中控掐断。
+          - prompt: 触觉与嗅觉：周水生最后感到的是什么？
+            sense: 触觉
+            correct:
+              - t_c11_ammonia
+            hint: 三份尸检：气管与肺内高浓度氨、腐蚀性坏死、体表冻伤，死亡窗口 02:15—02:20。
+            targets:
+              - id: t_c11_ammonia
+                name: 喉咙与肺部灼烧、皮肤冻伤，握着阀轮的手逐渐失去力气
+                desc: 急性氨中毒并冻伤，死亡时间 02:15—02:20
+              - id: t_c11_blast
+                name: 爆炸冲击波将身体抛向墙面，立即死亡
+                desc: 爆炸冲击伤仅为次要伤，死亡早于 02:16 爆裂
+              - id: t_c11_drown
+                name: 大量海水灌入肺部导致溺亡
+                desc: 现场为冷库机房，无海水；尸检为氨中毒与冻伤
+            success:
+              - type: narration
+                text: 记忆重建完成：02:06 岑晓报告—02:08 顾承安远程静音—02:09 复位被覆盖—02:14 周水生喊撤离被切断—02:15 至 02:20 三人急性氨中毒并冻伤死亡—02:16 焊缝爆裂。
+      - type: mechanism
+        id: m_c11_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】复审听证团仍有人相信“岑晓关报警、焊缝合格、家属自愿、1998 改制正常、2027 指引是新文件、事故是孤立违规”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：报警静音与复位记录、焊缝原始不合格与存档改写、80 万协议附条件与扣遗体、1998 改制四步与拒签名册、1998—2027 模板源代码与预填结论。
+        rounds:
+          - prompt: 第一组：02:08 的报警到底是谁关的？
+            votes: 2
+            correct:
+              - d1
+            targets:
+              - id: d1
+                name: 02:08:14 GC-ADMIN（顾承安账号、总经理办公室 IP）静音 30 分钟；02:09:40 岑晓刷卡尝试复位被管理员覆盖；02:06:12 岑晓已电话报告渗漏
+              - id: d2
+                name: 岑晓用自己工牌关闭报警并离岗，顾承安从未接触中控系统
+              - id: d3
+                name: 报警系统当晚故障自动静音，与任何人的账号无关
+            success:
+              - type: narration
+                text: 翻转 2 票：关闭报警的是顾承安账号，岑晓是唯一尝试复位并报警的人；02:08 至 02:15 的七分钟被远程静音夺走。
+          - prompt: 第二组：3 号氨管焊缝真的合格吗？
+            votes: 2
+            correct:
+              - d4
+            targets:
+              - id: d4
+                name: 原始检测报告：3 号焊缝未焊透、气孔、水压试验不合格、禁止投用；存档‘合格’报告二次打印改写、签名笔迹不符，顾承安当庭承认按邵文远要求重出报告
+              - id: d5
+                name: 11 月 18 日检测合格，事故纯属岑晓违规操作导致压力超限
+              - id: d6
+                name: 原始不合格报告是陶静事后伪造，存档合格报告才是唯一真实结论
+            success:
+              - type: narration
+                text: 翻转 2 票：焊缝原始结论为不合格、禁止投用，存档合格报告是被要求改写的版本，事故隐患在 11 月已经写进档案。
+          - prompt: 第三组：家属签的 80 万真的是普通补助收据吗？
+            votes: 2
+            correct:
+              - d7
+            targets:
+              - id: d7
+                name: 协议 DG-LS-2027-01 第 3、5、6 条要求放弃再审、复议、诉讼、上访与受访，违约退还全部补助；未签协议暂不办理死亡证明、遗体交接与遗物返还；保险先行垫付与安泰确认单配套
+              - id: d8
+                name: 家属签的是无条件收款收据，没有保密与放弃追责条款
+              - id: d9
+                name: 80 万元由顾承安个人支付，与安全生产责任险和安泰公司无关
+            success:
+              - type: narration
+                text: 翻转 2 票：80 万元是附条件放弃再审、复议、上访与受访的封口协议，未签不给死亡证明与遗体；这是拿死者做人质。
+          - prompt: 第四组：1998 年买断工龄真的是自愿安置吗？
+            votes: 2
+            correct:
+              - d10
+            targets:
+              - id: d10
+                name: 市体改办〔1998〕17 号预案四步正式印发；买断协议 DG-GZ-1998-01 放弃复议、诉讼、上访、受访，未签者档案、社保、住房暂不办理；121 人中 12 名拒签者被写成自动离职；联名信‘不签不给档案社保住房’被扣 28 年
+              - id: d11
+                name: 1998 年买断完全自愿，职工未签也照常办理档案、社保与住房手续
+              - id: d12
+                name: 1998 年预案只是乔振邦个人内部讨论稿，从未正式印发，也未要求企业执行
+            success:
+              - type: narration
+                text: 翻转 2 票：1998 买断不是自愿安置，是以档案、社保、住房相要挟的息访协议；四步预案由市体改办正式印发并用于 109 户签字、12 户拒签者被记自动离职。
+          - prompt: 第五组：2027 年冷链事故只是孤立违规，还是 1998 模板源代码的继续运行？
+            votes: 2
+            correct:
+              - d13
+            targets:
+              - id: d13
+                name: 1998 改制预案四步→2010 示范文本→2026 指引→2027 指引逐项对应；起草签发罗守成、专家库挂名乔振邦、邵文远 1998 签到并 2026 要求改写；12-20 培训班录音教压报警；12-21 安泰确认单预填‘夜班违规操作’；1998 考核表与 2010 考核表照抄
+              - id: d14
+                name: 2027 指引是新形势下的全新政策，已删除所有旧文本条款，与 1998 改制和 2010 示范文本无关
+              - id: d15
+                name: 1998—2027 的相似只是不同年代公文用语巧合，不存在同一模板或责任链
+            success:
+              - type: narration
+                text: 翻转 2 票：2027 事故不是孤立违规，而是 1998 年源代码的继续运行——先定性、限制取证、专项代偿、统一口径，一步未改。
+        success:
+          - type: narration
+            text: 十票全部翻转。旁听席上，赵水根举起 1998 年十二人联名信，陶静把陈港的工牌放在判决书复印件前；梁素琴让书记员把 1998—2027 模板源代码与责任链完整写入再审复审笔录。
+      - type: verdict
+        result: guilty
+        title: 岑晓无罪；顾承安、邵文远、罗守成责任链罪名成立，2027 指引与冷链善后协议废止
+        text: 本庭再审复审宣判：一、被告人岑晓无罪，当庭释放；二、被告人顾承安犯重大责任事故罪、不报谎报安全事故罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十八年；三、被告人邵文远犯滥用职权罪、重大责任事故罪，数罪并罚，判处有期徒刑十二年；四、被告人罗守成犯滥用职权罪、玩忽职守罪，数罪并罚，判处有期徒刑十四年；五、乔振邦在 1998 年改制预案与 2027 年指引挂名审核中的行为并入前罪数罪并罚；六、陶静受胁迫改写检测报告，鉴于主动交出原始不合格报告并当庭作证，依法免予刑事处罚。本庭确认：2027 年《鹭港市事故善后处置工作指引（试行）》及《东港冷链善后补助及保密协议》中限制取证、再审、复议、诉讼、上访、受访与以遗体相要挟的条款一律无效；陈港、周水生、林阿福系急性氨中毒并冻伤死亡，非“夜班违规操作”致死。东港冷链三名遇难者家属与 1998 年 12 名拒签职工的复议、诉讼、追责、国家赔偿、社保工龄核定与受访权利不受任何协议限制；安泰安全服务有限公司 120 万元善后服务确认单及 2027 指引相关合同依法撤销并追缴。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 闭庭。模板可以换封面，可以换词，可以把责任一层层往下推；但每一份原始报告、每一盘录音、每一个被扣押的名字，都会在法庭上回到它原来的位置。退庭。
+        fx: gavel
+      - type: dialogue
+        speaker: linche
+        text: 从 1998 年的买断工龄，到 2010 年的息访补助，到 2027 年的保密补偿，模板换了三十年的词。今天，法庭把它的源代码写进了判决书。
+      - type: dialogue
+        speaker: cen_xiao
+        text: 我以为没人会信一个夜班操作员。谢谢你们把 02:06 那通电话听完。
+        emotion: sad
+      - type: dialogue
+        speaker: tao_jing
+        text: 陈港，协议作废了。你不必再被写成“违规操作”，我也不必再替他们瞒着。
+        emotion: sad
+      - type: dialogue
+        speaker: zhao_shuigen
+        text: 二十八年前没寄出的联名信，今天终于有人签收了。
+        emotion: sad
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，你说如果他们改了封面，就把内页也翻出来。现在连 1998 年的目录、考核表和源代码都翻出来了。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，东港的十二个人、望潮的九个人、冷链的三个人，都不用再被写成“老办法”了。
+      - type: dialogue
+        speaker: lin_xiaoman
+        text: 周海，十二户的复审恢复了，1998 年那十二户的工龄社保也开始核查了。你写的“桶有渗漏”，以后不会再被改成“风浪”。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 28
+    day: 32
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -11456,6 +14406,19 @@ scenes:
         speaker: ye
         emotion: normal
         text: 知微姐，你留下的最后一盘磁带，不只录下了 2010 年，也录下了模板的下一版。下一版今天停印了。
+      - type: dialogue
+        speaker: linche
+        text: 冷链案也判了。岑晓无罪，顾承安、邵文远、罗守成责任链成立；2027 年指引和冷链善后协议废止，陈港、周水生、林阿福不再被写成“违规操作”。
+      - type: dialogue
+        speaker: tao_jing
+        emotion: normal
+        text: 陈港，协议作废了，你的名字写回判决书了。明年清明，我不用再瞒着孩子说那是一场“违规操作”。
+      - type: dialogue
+        speaker: zhao_shuigen
+        text: 1998 年那十二户的档案、工龄和社保开始重新核查了。二十八年前没寄出的联名信，终于有了回执。
+      - type: dialogue
+        speaker: linche
+        text: 模板的源代码写在 1998 年，编译过 2010、2016、2024、2026、2027。今天法庭把它逐行写进判决，下一代人再想照抄，就得先越过一份生效判决。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”
       - type: end
@@ -11470,5 +14433,8 @@ scenes:
           乔振邦编写的《应急善后示范文本（试行）》与 2011 望潮模板、2024 安泰手册构成同一条责任转移链。
           再审复审确认：齐明远、宋雅琴、闻立平责任链罪名成立，2026 年善后处置工作指引草案与国家赔偿息访承诺样表废止；
           东港十二户复审申请恢复受理，六起事故家属的复议、诉讼、追责、国家赔偿与受访权利不受协议限制。
+          冷链事故再审：岑晓无罪，顾承安、邵文远、罗守成责任链罪名成立；
+          陈港、周水生、林阿福系急性氨中毒并冻伤死亡，2027 年指引与东港冷链善后协议废止；
+          1998 年改制预案、考核表、买断协议与 2027 年指引被确认共享同一四步模板源代码。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至十章 完。
+          剧情线 B《潮退之后》第一至十一章 完。

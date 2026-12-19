@@ -1,23 +1,24 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 五章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审五层反转，25 段反转全部登记。
-# 第 5/10/15/20/25 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 六章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟六层反转，30 段反转全部登记。
+# 第 5/10/15/20/25/30 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至五章 · 回声钟楼密室
+  subtitle: 第一至六章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 2
+  version: 3
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
     检方以“23:00 的十二响钟声”和一把裁纸刀锁定凶手。
     苏叶必须在四章庭审中证明：钟声是录音，密室是升降机，
     凶器是时针，而真正的杀人命令来自二十年前的纵火者；
-    第五章旧案重审，再从防火柜夹层里的第五页复写纸追出纵火真凶。
+    第五章旧案重审，再从防火柜夹层里的第五页复写纸追出纵火真凶；
+    第六章新钟揭幕前，铸钟师死在铁胎假钟下，不会存在的第十三响指向铜料差价与真凶。
 
 characters:
   - id: suye
@@ -129,6 +130,24 @@ characters:
     side: center
     art: { kind: portrait, hair: short, accessory: cap, outfit: "#33403a", accent: "#c8a24c", skin: "#d9ae86" }
     aliases: [秦伯, 老秦, 门房]
+  - id: liang_shouzhong
+    name: 铸钟师梁守钟
+    color: "#b08a5a"
+    side: center
+    art: { kind: portrait, hair: short, accessory: beard, outfit: "#3a342a", accent: "#c8a24c", skin: "#d9ae86" }
+    aliases: [梁师傅, 梁守钟, 老铸钟师]
+  - id: ling_xiaoman
+    name: 学徒凌小满
+    color: "#e0a07a"
+    side: left
+    art: { kind: portrait, hair: bob, outfit: "#44505a", accent: "#e0a07a", skin: "#f0c9a8" }
+    aliases: [小满, 凌小满, 铸钟学徒]
+  - id: shao_huaijin
+    name: 邵怀金
+    color: "#c9a227"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2e3640", accent: "#c9a227", skin: "#e6c3a0" }
+    aliases: [邵老板, 邵理事, 捐钟人]
 
 backgrounds:
   - id: courtroom
@@ -405,6 +424,78 @@ evidence:
       页角画着防火柜夹层：“原件烧了就烧了，副本不能烧。”
       末页夹着一张钟楼旧照片，背面写着“沈砚保管”。
     art: { kind: document, palette: "#a0784f" }
+  - id: p34_bell_core
+    name: 新钟刮样与铁胎
+    desc: 新钟表层只是薄铜皮，刮开后露出铸铁钟胎。
+    detail: |
+      刮样位置：新钟钟腰，刮痕下呈暗灰色铸铁。
+      检测：表层镀铜约 0.3mm，铁含量 92%，非合同约定锡青铜。
+      钟体声阻尼异常，轻敲只有闷响，没有青铜余音。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p35_cast_contract
+    name: 新钟承铸合同
+    desc: 八十万承包铸造锡青铜新钟，承铸方为海雾铸钟社。
+    detail: |
+      合同总价：八十万；材质：锡青铜（铜 80%、锡 20%）。
+      承铸方：海雾铸钟社；现场监铸：铸钟师梁守钟。
+      验收条款：取样检测钟体，不得以镀层代替整体材质。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p36_clapper
+    name: 封存钟舌
+    desc: 圆形青铜钟舌仍封在草绳包装箱里，从未安装，无血迹。
+    detail: |
+      新钟钟舌：圆形青铜，直径 18cm，表面光滑无棱角。
+      包装箱铅封完整，草绳未拆，出厂编号与合同一致。
+      钟舌表面无血迹、无组织残留，不可能造成方形创口。
+    art: { kind: wrench, palette: "#b08a5a" }
+  - id: p37_iron_ear
+    name: 断裂的铁钟耳
+    desc: 新钟内部断裂的方形铁钟耳，缝里有死者血迹与铁屑。
+    detail: |
+      断片：方形截面铸铁，长约 22cm，重 3.8kg。
+      断口与死者后脑方形创口吻合；凹槽检出死者血迹。
+      铁屑成分与假钟铁胎一致，是钟体内部断裂的吊耳。
+    art: { kind: wrench, palette: "#7d8790" }
+  - id: p38_strike_log
+    name: 报时轮检验记录
+    desc: 报时轮只有十二枚凸齿，新钟次日才联调，21:00 不会自动响。
+    detail: |
+      钟楼报时轮：十二枚凸齿，最多自动敲十二响，无第十三齿。
+      新钟联调计划：次日上午 09:00；21:00 尚未连接报时轮。
+      21:00 手动摇柄铅封完好，无自动报时记录。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p39_fake_donation
+    name: 假捐钟证书与划款回执
+    desc: “公益捐钟”查无登记，法院八十万却转进了邵怀金的铸钟社。
+    detail: |
+      捐钟证书：署名“海雾公益金会”，民政登记查无此会。
+      法院划款回执：八十万工程款直接转入海雾铸钟社账户。
+      海雾铸钟社法人代表：邵怀金；证书落款在其收款之后。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p40_iron_invoice
+    name: 废铁采购单
+    desc: 海雾铸钟社花八万买了二十吨废铁，全部送进铸钟工棚。
+    detail: |
+      采购单：二十吨废铁，总价八万，买方海雾铸钟社。
+      送货地址：法院钟楼旁铸钟工棚，签收人邵怀金。
+      对比合同：八十万锡青铜料款，差价超过六十万。
+    art: { kind: document, palette: "#b0a08c" }
+  - id: p41_visitor_log
+    name: 钟楼夜间出入登记
+    desc: 邵怀金 20:32 入塔、20:52 离开；凌小满 20:58 才进场。
+    detail: |
+      20:32 邵怀金入钟楼，事由栏写“验收新钟”。
+      20:52 邵怀金出钟楼，手提帆布袋，神色匆忙。
+      20:58 凌小满入钟楼；21:05 塔内呼救电话拨出。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p42_master_note
+    name: 梁守钟的试钟字条
+    desc: “若不能明说，揭幕时连敲十三下为号——十三响不是报时，是报警。”
+    detail: |
+      字条笔迹：梁守钟。
+      “新钟声闷，刮开表层见铁色，疑为铁胎。揭幕若不能明说，连敲十三下为号。”
+      “十三响不是报时，是报警。让全城都听出这钟不对劲。”
+    art: { kind: document, palette: "#a0784f" }
 
 turnabouts:
   - id: A01
@@ -632,6 +723,51 @@ turnabouts:
     mechanism: [B3, B10, B12]
     hintRefs: [evidence:p29_carbon_fifth, evidence:p30_alarm_controller, evidence:p31_key_register, evidence:p33_fang_notebook, statement:t14-s3]
     setupRefs: [scene:investigation5, evidence:p33_fang_notebook]
+  - id: A26
+    scene: trial6
+    type: evidence
+    level: segment
+    title: 铁钟耳才是凶器
+    description: 创口是方形且嵌着铁屑，圆形钟舌仍封在包装箱里；真凶器是假钟断裂的铁钟耳。
+    mechanism: [B7, A7]
+    hintRefs: [evidence:p36_clapper, evidence:p37_iron_ear, evidence:p34_bell_core, statement:t15-s1]
+    setupRefs: [scene:investigation6, evidence:p36_clapper, evidence:p37_iron_ear]
+  - id: A27
+    scene: trial6
+    type: testimony
+    level: segment
+    title: 不会响的十三响
+    description: 新钟次日才联调且报时轮只有十二齿，21:00 不可能自动敲十三响，邵怀金的不在场证明是伪造。
+    mechanism: [B3, B7]
+    hintRefs: [evidence:p38_strike_log, evidence:p41_visitor_log, statement:t20-s2]
+    setupRefs: [scene:investigation6, evidence:p38_strike_log]
+  - id: A28
+    scene: trial6
+    type: identity
+    level: segment
+    title: 捐钟人其实是承包人
+    description: 公益金会查无登记，八十万工程款直接转入邵怀金的铸钟社，他既是承铸方又是凶手。
+    mechanism: [B4, A4]
+    hintRefs: [evidence:p39_fake_donation, evidence:p35_cast_contract, statement:t20-s1]
+    setupRefs: [scene:investigation6, evidence:p39_fake_donation]
+  - id: A29
+    scene: trial6
+    type: motive
+    level: segment
+    title: 六十万铜料差价
+    description: 合同八十万铸锡青铜，邵怀金却用八万废铁铸造并私吞差价，梁守钟发现铁胎后才被灭口。
+    mechanism: [B12, B7]
+    hintRefs: [evidence:p35_cast_contract, evidence:p40_iron_invoice, evidence:p34_bell_core, statement:t20-s3]
+    setupRefs: [scene:investigation6, evidence:p35_cast_contract, evidence:p40_iron_invoice]
+  - id: A30
+    scene: trial6
+    type: cognition
+    level: chapter
+    title: 铁胎钟里的第十三响
+    description: 新钟是铁胎镀铜，梁守钟计划揭幕时连敲十三下报警，却被邵怀金用断铁钟耳灭口并嫁祸学徒。
+    mechanism: [A5, A10, B3, B10]
+    hintRefs: [evidence:p34_bell_core, evidence:p42_master_note, evidence:p37_iron_ear, evidence:p41_visitor_log, statement:t20-s4]
+    setupRefs: [scene:investigation6, evidence:p42_master_note]
 
 scenes:
   - id: prologue
@@ -2650,13 +2786,681 @@ scenes:
         speaker: yanduo
         text: 检方没有异议。二十年前的钟声，今天才算真正停下。
       - type: goto
+        scene: investigation6
+
+  - id: investigation6
+    title: 调查 · 铁胎新钟与第十三响
+    music: investigation
+    background: workshop
+    day: 9
+    location: 法院钟楼铸钟工棚 / 钟室
+    steps:
+      - type: narration
+        text: 旧案审结的第二天，为钟楼复建新铸的大钟刚吊上钟架。铸钟师梁守钟却倒在钟架下，手里还攥着一块试钟用的砂纸。
+      - type: dialogue
+        speaker: yanduo
+        text: 学徒凌小满与梁守钟因铜料起争执，用钟舌击倒师父。现场只有她一个人，袖口全是血。
+      - type: dialogue
+        speaker: suye
+        text: 可钟舌如果是凶器，为什么包装箱的铅封还没拆？先查新钟本身，再查那晚到底有没有钟声。
+      - type: investigation
+        prompt: 检查新钟钟体、钟架断片、承铸账册、报时轮、捐钟证书与夜班登记，找出铁胎假钟和真正的凶器。
+        required: [bell, weapon, contract, wheel, donation, toolbox]
+        spots:
+          - id: bell
+            name: 新钟钟体
+            desc: 钟腰有一道新刮痕，薄薄铜皮下面露出暗灰色金属。
+            steps:
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 我是梁师傅的学徒凌小满。这口钟一吊上来，师傅听了听声音就说不对，拿砂纸刮了这里。
+              - type: add_profile
+                profile: ling_xiaoman
+              - type: dialogue
+                speaker: suye
+                text: 铜皮只有零点三毫米，里面全是铸铁。这不是锡青铜新钟，是一口镀了铜的铁钟。
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sad
+                text: 师傅说有人把八十万的铜料换成了废铁，揭幕那天一定要让全城都知道。
+              - type: add_evidence
+                evidence: p34_bell_core
+          - id: weapon
+            name: 钟架下的断片
+            desc: 钟架脚边有一截带血方形铁块，旁边是未拆封的钟舌木箱。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 死者后脑创口是方形断面，缝里嵌着铁屑。可检方送来的钟舌是圆形青铜，还没拆封。
+              - type: dialogue
+                speaker: suye
+                text: 这截铁钟耳是从钟体内部断下来的，方形断口和伤口完全吻合，凹槽里还有死者血迹。
+              - type: dialogue
+                speaker: medical
+                text: 我补充比对：创口与铁钟耳一致，钟舌没有血迹，也没有击打痕迹。
+              - type: add_evidence
+                evidence: p36_clapper
+              - type: add_evidence
+                evidence: p37_iron_ear
+          - id: contract
+            name: 承铸账册
+            desc: 合同写明八十万锡青铜，夹在里面的却是废铁采购单。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是旧翼修复工程监理方知微，新钟项目也归我验收。合同写明八十万整体铸造锡青铜，承铸方是海雾铸钟社。
+              - type: dialogue
+                speaker: suye
+                text: 可这张采购单上，海雾铸钟社只花了八万买了二十吨废铁，签收人还是邵怀金。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 六十多万的铜料款，全被换成了废铁差价。
+              - type: add_evidence
+                evidence: p35_cast_contract
+              - type: add_evidence
+                evidence: p40_iron_invoice
+          - id: wheel
+            name: 报时轮与验收台
+            desc: 拆开的报时轮只有十二枚凸齿，新钟联调单写着次日上午。
+            steps:
+              - type: dialogue
+                speaker: watchmaker
+                text: 我是钟表店韩师傅。这具报时轮只有十二枚凸齿，最多敲十二下；新钟要明天上午才联调。
+              - type: dialogue
+                speaker: suye
+                text: 也就是说，昨晚 21:00 新钟既没接报时轮，也不可能自动敲出十三响。
+              - type: dialogue
+                speaker: watchmaker
+                text: 对。手动摇柄的铅封也没动过，昨晚钟楼里最多只有人拿东西敲钟架。
+              - type: add_evidence
+                evidence: p38_strike_log
+          - id: donation
+            name: 捐钟证书
+            desc: 证书上的“公益金会”查无登记，法院划款单却指向铸钟社。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 邵怀金说新钟是他以海雾公益金会名义捐的，可分文没到法院账上，反而法院把八十万划给了海雾铸钟社。
+              - type: add_profile
+                profile: shao_huaijin
+              - type: dialogue
+                speaker: suye
+                text: 我去查了登记，海雾公益金会根本不存在。邵怀金既是卖钟的承包人，又是自称的捐钟人。
+              - type: add_evidence
+                evidence: p39_fake_donation
+          - id: toolbox
+            name: 梁守钟的工具箱与夜班登记
+            desc: 工具箱夹层有一张试钟字条，门房登记簿记着当晚进出的人。
+            steps:
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 师傅的工具箱里一直压着一张字条，他说揭幕时要照上面做。
+              - type: add_profile
+                profile: liang_shouzhong
+              - type: dialogue
+                speaker: suye
+                text: “若不能明说，揭幕时连敲十三下为号。十三响不是报时，是报警。”原来第十三响是梁师傅留下的报警暗号。
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 那晚门房登记簿写得清楚：邵怀金 20:32 进钟楼，20:52 出来；小满 20:58 才进去。
+              - type: add_evidence
+                evidence: p42_master_note
+              - type: add_evidence
+                evidence: p41_visitor_log
+      - type: dialogue
+        speaker: suye
+        text: 铁胎假钟、八十万合同、八万废铁、20:32 的入塔登记——邵怀金卖掉的是铜料，杀掉的是要敲响第十三响的人。
+      - type: gate
+        text: 假钟案还缺关键证物。再把钟体、承铸账册、报时轮和门房登记查一遍。
+        fallback: investigation6
+        requiresEvidence: [p34_bell_core, p35_cast_contract, p36_clapper, p37_iron_ear, p38_strike_log, p39_fake_donation, p40_iron_invoice, p41_visitor_log, p42_master_note]
+        requiresProfiles: [liang_shouzhong, ling_xiaoman, shao_huaijin]
+      - type: goto
+        scene: trial6
+
+  - id: trial6
+    title: 终审 · 铁胎钟里的第十三响
+    music: turnabout
+    background: courtroom
+    day: 10
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A30
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。铸钟学徒凌小满被控于昨晚在钟楼杀害铸钟师梁守钟，检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 被告与师父因铜料起争执，用钟舌击打其头部致死，又伪造成钟架坠落。现场只有她一人，袖口沾满死者血迹。
+      - type: dialogue
+        speaker: suye
+        text: 检方说的钟舌还封在包装箱里；真正敲响这场谎言的，是那口根本不会响的第十三响。
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，请依序发问。
+      - type: testimony
+        id: t15
+        title: 法医证言 · 致命创口
+        speaker: medical
+        health: 5
+        consult: 创口断面、铁屑和未拆封的钟舌——先确认凶器到底是什么。
+        intro:
+          - type: narration
+            text: 韩法医把补充尸检照片并排放在证物台上，死者后脑的创口被放大了三倍。
+        statements:
+          - id: t15-s1
+            speaker: medical
+            text: 后脑创口呈圆形，是钟舌一类的圆形青铜器造成的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 照片里的创口断面是方形，边缘还有铁屑，圆形钟舌能打出方形伤口？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我、我只看过检方提供的钟舌照片，还没做断面比对。
+          - id: t15-s2
+            speaker: medical
+            text: 死亡时间在 20:45 到 21:00 之间，正好是被告进塔之后。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门房登记写着邵怀金 20:32 进塔、20:52 离开，这段时间也在死亡窗口里，为什么只问小满？
+              - type: dialogue
+                speaker: medical
+                text: 我只能确定时间窗口，不能替检方选嫌疑人。
+          - id: t15-s3
+            speaker: medical
+            text: 死者身上没有抵抗伤，说明凶手是熟人，且趁其不备下手。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 梁师傅背对钟架检查钟体时，任何一个叫他名字的人都能做到这一点。
+              - type: dialogue
+                speaker: medical
+                text: 从伤口方向看，确实是从背后突然击打。
+          - id: t15-s4
+            speaker: medical
+            text: 被告袖口的血与死者一致，她一定碰过凶器。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她手指缝里有没有铁屑？有没有握持沉重铁器的肌肉挫伤？
+              - type: dialogue
+                speaker: medical
+                text: 没有。血迹集中在袖口前侧，像是蹲下扶人时沾上的。
+        rules:
+          - statement: t15-s1
+            evidence: p37_iron_ear
+            turnabout: A26
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！死者创口是方形断面，缝里嵌着铁屑；圆形青铜钟舌表面光滑，根本打不出这种伤口。
+              - type: dialogue
+                speaker: suye
+                text: 真正凶器是钟架下这截断裂的铁钟耳：方形截面、重三公斤，凹槽里检出死者血迹。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我重新比对确认：创口与铁钟耳完全吻合。钟舌仍封在木箱里，没有血迹。
+              - type: dialogue
+                speaker: judge
+                text: 检方认定的钟舌不是凶器，记录在案。
+      - type: testimony
+        id: t16
+        title: 监理方知微证言 · 验收与捐钟
+        speaker: fang_zhiwei
+        health: 5
+        consult: 敲钟的刮样、承铸合同和废铁采购单会说明新钟到底是什么做的。
+        intro:
+          - type: narration
+            text: 方知微把新钟项目的验收夹放到证人席上，夹子里露出刮样照片和两张票据。
+        statements:
+          - id: t16-s1
+            speaker: fang_zhiwei
+            text: 新钟验收合格，钟体是合同规定的锡青铜。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 验收有没有刮开表层取样？还是只看了一眼镀铜颜色？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 只看了外表和出厂证明……刮样是梁师傅昨晚自己做的。
+          - id: t16-s2
+            speaker: fang_zhiwei
+            text: 新钟 21:00 已经接好报时轮，可以自动敲钟报时。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 联调单上写的可是次日上午九点，报时轮有几枚凸齿？
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 十二枚……我记错了，昨晚 21:00 新钟还没接报时轮。
+          - id: t16-s3
+            speaker: fang_zhiwei
+            text: 承铸厂只进了合同里的锡青铜，废铁单只是脚手架材料。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这张采购单的送货地址是铸钟工棚，签收人还是邵怀金，脚手架需要二十吨废铁？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 不……那是铸钟用的废铁，他们根本没买合同里的锡青铜。
+          - id: t16-s4
+            speaker: fang_zhiwei
+            text: 八十万是海雾公益金会捐的，法院没出钱，邵怀金只是中间人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 公益金会的登记编号是多少？法院账上那笔划给海雾铸钟社的八十万又是什么？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 我查不到编号……划款回执上的收款人，就是邵怀金的铸钟社。
+        rules:
+          - statement: t16-s1
+            evidence: p34_bell_core
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 刮样显示：表层镀铜仅 0.3 毫米，里面铁含量 92%，是铸铁路子。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 原来我们验收的是一口假钟。
+          - statement: t16-s2
+            evidence: p38_strike_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报时轮只有十二枚凸齿，最多敲十二下；新钟要到次日上午才联调，21:00 不可能自动报时。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 是我把计划时间说早了，昨晚它确实没有接上报时轮。
+          - statement: t16-s3
+            evidence: p40_iron_invoice
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 采购单写明：海雾铸钟社花八万买了二十吨废铁，全部送进铸钟工棚，签收人邵怀金。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 合同八十万锡青铜，实际只花了八万废铁……差价去了哪里，一查便知。
+      - type: testimony
+        id: t17
+        title: 学徒凌小满证言 · 试钟之夜
+        speaker: ling_xiaoman
+        health: 5
+        consult: 师傅的字条、门房登记和梁守钟的刮样，能还原他最后一晚在做什么。
+        intro:
+          - type: narration
+            text: 凌小满站上证人席，手指缝里还留着洗不掉的青铜锈色。
+        statements:
+          - id: t17-s1
+            speaker: ling_xiaoman
+            text: 新钟是合格的锡青铜钟，师傅从没怀疑过它。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那这张写着“刮开见表层见铁色，疑为铁胎”的试钟字条，是谁留给你的？
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sad
+                text: 是师傅写的。他刮开钟腰就变了脸色，说这口钟是假的。
+          - id: t17-s2
+            speaker: ling_xiaoman
+            text: 那晚邵老板没来过工棚，他和师傅没联系。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门房登记上 20:32 进塔的“邵怀金”三个字，是谁替他写的？
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 他真的来过！我在钟架后面听见他和师傅吵架，他说不能验钟。
+          - id: t17-s3
+            speaker: ling_xiaoman
+            text: 我袖口上的血是杀师傅时沾上的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 法医说你手指缝里没有铁屑，握持重器的肌肉也没有挫伤，这血怎么来的？
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sad
+                text: 我听见响声跑进去，师傅已经倒下了。我蹲下去按住他的头，血才沾到袖子上。
+          - id: t17-s4
+            speaker: ling_xiaoman
+            text: 师傅没留下什么交代，只说第二天揭幕要亲自动手敲钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 字条上写“连敲十三下为号”，他要敲的不是报时，是让全城听出假钟的报警。
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 他教过我，十三下不是时辰，是出事了。
+        rules:
+          - statement: t17-s1
+            evidence: p42_master_note
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 字条是梁守钟亲笔：“新钟声闷，刮开表层见铁色，疑为铁胎。揭幕若不能明说，连敲十三下为号。”
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 他早就知道钟是假的……所以才会被邵老板灭口。
+          - statement: t17-s2
+            evidence: p41_visitor_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门房登记簿写着：邵怀金 20:32 入钟楼，20:52 出钟楼；凌小满 20:58 才进场。
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 他走的时候提着一只帆布袋，袖口全是铁锈。
+      - type: testimony
+        id: t18
+        title: 夜班门房证言 · 钟楼夜班
+        speaker: qin_shouyi
+        health: 5
+        consult: 夜间出入登记会告诉你，20:32 到 20:52 之间谁在塔里。
+        intro:
+          - type: narration
+            text: 秦守义又坐回证人席，这一次手里捧着重新装订过的钟楼夜间登记簿。
+        statements:
+          - id: t18-s1
+            speaker: qin_shouyi
+            text: 那晚邵怀金没进过钟楼，只有梁师傅和学徒在里面。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 登记簿上 20:32 的签名和 20:52 的离场，是你替谁编的？
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: sweat
+                text: 不是编的！他亲自签了字，说上去验收新钟，我不敢拦。
+          - id: t18-s2
+            speaker: qin_shouyi
+            text: 20:35 左右我听见梁师傅和邵老板在塔里争吵。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他们吵的内容，你听见了多少？
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 邵老板说“揭幕前把钟换掉”，梁师傅说“十三响一敲，全城都知道是铁”。
+          - id: t18-s3
+            speaker: qin_shouyi
+            text: 邵怀金离开时两手空空，身上干干净净。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他那只沉甸甸的帆布袋和袖口铁锈，你也没看见？
+              - type: dialogue
+                speaker: qin_shouyi
+                emotion: sad
+                text: 他提着袋子，走得很急。我问是什么，他说是废铁样品。
+          - id: t18-s4
+            speaker: qin_shouyi
+            text: 21:00 后钟楼很安静，我没听见钟声。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果新钟真的自动敲了十三下，你守在楼下会听不见？
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 我耳朵不聋。那晚除了 21:05 的呼救，什么都没响。
+        rules:
+          - statement: t18-s1
+            evidence: p41_visitor_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 登记簿明确记着：20:32 邵怀金入，20:52 邵怀金出；20:58 凌小满入。
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 对，是我一时怕惹事。他确实在塔里待了二十分钟。
+      - type: testimony
+        id: t19
+        title: 钟表店韩师傅证言 · 十二齿报时轮
+        speaker: watchmaker
+        health: 5
+        consult: 报时轮齿数、钟舌铅封和刮样会拆掉“十三响自动报时”的假象。
+        intro:
+          - type: narration
+            text: 韩师傅把拆下来的报时轮捧上证人席，十二枚凸齿在灯下排成一圈。
+        statements:
+          - id: t19-s1
+            speaker: watchmaker
+            text: 新钟的钟舌早就装好试敲过，声音很响。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这只铅封未拆的木箱里装的是什么？
+              - type: dialogue
+                speaker: watchmaker
+                emotion: sweat
+                text: 是钟舌……我还以为他们试敲过，原来连箱都没开。
+          - id: t19-s2
+            speaker: watchmaker
+            text: 新钟报时轮可以自动敲出十三响，多一齿就行。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你手里这具报时轮，一共几枚凸齿？
+              - type: dialogue
+                speaker: watchmaker
+                text: 十二枚。旧钟新钟都一样，自动报时最多十二响，第十三下只能靠人手敲。
+          - id: t19-s3
+            speaker: watchmaker
+            text: 新钟声音清亮，必定是锡青铜所铸。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 刮开钟腰铜皮后，里面的铁色是什么？
+              - type: dialogue
+                speaker: watchmaker
+                emotion: shock
+                text: 我、我只看外表……这刮样分明是铁胎，声音闷得不像铜。
+          - id: t19-s4
+            speaker: watchmaker
+            text: 旧钟的报时机构早已拆换，不可能再被敲响。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 旧钟不能敲，新钟没接报时轮，那 21:00 的十三响从哪里来？
+              - type: dialogue
+                speaker: watchmaker
+                text: 只能来自某个说谎的人。
+        rules:
+          - statement: t19-s1
+            evidence: p36_clapper
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟舌还封在草绳箱里，铅封完整，没有血迹也没有击打痕迹，它从未被安装过。
+              - type: dialogue
+                speaker: watchmaker
+                text: 我确认，铅封是出厂原封。
+          - statement: t19-s3
+            evidence: p34_bell_core
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 刮样显示铜层只有 0.3 毫米，内部是含铁 92% 的铸铁胎。
+              - type: dialogue
+                speaker: watchmaker
+                emotion: angry
+                text: 这哪里是锡青铜钟，分明是拿废铁骗钱。
+      - type: testimony
+        id: t20
+        title: 邵怀金证言 · 捐钟人
+        speaker: shao_huaijin
+        health: 5
+        consult: 捐钟证书、报时轮记录、废铁单和钟体刮样，会拼出他杀人的全部动机。
+        intro:
+          - type: narration
+            text: 邵怀金整了整西装领带走到证人席，目光在刮样照片上停了半秒。
+        statements:
+          - id: t20-s1
+            speaker: shao_huaijin
+            text: 我是公益捐钟的中间人，分文未取，更不是承铸方。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那海雾铸钟社的法人代表是谁？法院那八十万划款回执的收款人又是谁？
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: sweat
+                text: 那、那是走账方便！钱都用在公益项目上了。
+          - id: t20-s2
+            speaker: shao_huaijin
+            text: 21:00 我在工棚外亲耳听见新钟自动敲了十三下，那时梁师傅还活着。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 新钟昨晚连报时轮都没接，你听到的是哪一口钟的十三响？
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: angry
+                text: 我听得清清楚楚！就是新钟的声音，十三下！
+          - id: t20-s3
+            speaker: shao_huaijin
+            text: 梁师傅只是嫌工钱少，我们争执了几句，我没有杀他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 合同八十万买锡青铜，你花八万买废铁，这六十多万也是工钱争执？
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: sweat
+                text: 差价是、是正常损耗……
+          - id: t20-s4
+            speaker: shao_huaijin
+            text: 新钟是真正的锡青铜钟，刮开只是表面氧化。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 氧化层下面会是含铁 92% 的铸铁？梁师傅的试钟字条还写着“连敲十三下为号”。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: shock
+                text: 那张字条……他居然真的留了字条？！
+          - id: t20-s5
+            speaker: shao_huaijin
+            text: 我是捐钟人，你们不能这样对一个捐钟人！
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 证人，请正面回答法庭的问题。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: shock
+                text: 我要求见我的律师！
+        rules:
+          - statement: t20-s1
+            evidence: p39_fake_donation
+            turnabout: A28
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！海雾公益金会在民政登记里查无此会，捐钟证书是自制的假文件。
+              - type: dialogue
+                speaker: suye
+                text: 法院的八十万工程款直接转入海雾铸钟社，法人代表正是邵怀金。你不是捐钟人，你是拿钱卖假钟的承包人。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: sweat
+                text: 那、那是项目走账，不代表我杀人！
+          - statement: t20-s2
+            evidence: p38_strike_log
+            turnabout: A27
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！报时轮只有十二枚凸齿，最多敲十二下；新钟要到次日上午才联调，21:00 绝不可能自动敲十三下。
+              - type: dialogue
+                speaker: suye
+                text: 门房登记还写着：你 20:32 入塔，20:52 出塔。21:00 你根本不在塔外听钟，你的不在场证明是编的。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: shock
+                text: 我、我只是记错时间了！
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 登记簿上是你亲手签的字，我没记错。
+          - statement: t20-s3
+            evidence: p40_iron_invoice
+            turnabout: A29
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！合同八十万整体铸造锡青铜，你却花八万买了二十吨废铁，差价六十多万全进了你的铸钟社。
+              - type: dialogue
+                speaker: suye
+                text: 梁守钟刮开钟体发现了铁胎，准备在揭幕时连敲十三下报警。你杀他不是为了工钱，是为了让这口假钟永远发不出声。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: sweat
+                text: 我……我只是想让他别在揭幕式上乱说话……
+          - statement: t20-s4
+            evidence: p34_bell_core
+            turnabout: A30
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！刮样不会说谎：表面铜皮只有 0.3 毫米，里面是含铁 92% 的铸铁钟胎。
+              - type: dialogue
+                speaker: suye
+                text: 梁守钟的试钟字条写着“连敲十三下为号——十三响不是报时，是报警”。他早就准备亲手拆穿你这口假钟。
+              - type: dialogue
+                speaker: suye
+                text: 20:32 你进塔逼他换钟，20:52 你提着帆布袋离开；梁守钟从背后被你用自己伪造的铁钟耳击中，再也没能等到揭幕。
+              - type: dialogue
+                speaker: suye
+                text: 铁胎钟里没有第十三响，只有你吞掉的六十万和一条人命。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: shock
+                text: 不……那口钟明明只要镀上铜，就没人能看得出来……
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sad
+                text: 师傅听出来了。他一辈子铸钟，铁和铜的声音从来骗不过他。
+              - type: dialogue
+                speaker: judge
+                text: 本庭确认：邵怀金以废铁假冒锡青铜铸钟、侵吞工程款，并杀害发现真相的梁守钟，嫁祸学徒凌小满。罪名成立。
+              - type: dialogue
+                speaker: shao_huaijin
+                emotion: shock
+                text: 我的钟……我的八十万……
+      - type: dialogue
+        speaker: judge
+        text: 本庭宣判：被告凌小满，无罪。邵怀金犯故意杀人罪、诈骗罪、伪造证明文件罪，数罪并罚。
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对凌小满的起诉……这一次，是我只听钟声，没有听钟里的铁。
+      - type: dialogue
+        speaker: ling_xiaoman
+        emotion: sad
+        text: 师傅，等真钟铸好，我会替你敲那十三下。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 第十二响
     music: victory
     background: bellroom
-    day: 8
+    day: 11
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -2671,10 +3475,13 @@ scenes:
         speaker: archivist
         text: 档案室会重新清点缺页。那卷蜡筒，也会作为证物保存下去。
       - type: dialogue
+        speaker: ling_xiaoman
+        text: 新钟会重新开炉。梁师傅教我的配比，我一克都不会改。
+      - type: dialogue
         speaker: judge
-        text: 二十年前的旧案已经重审宣判。这一次，没有人再让钟声替人说话。
+        text: 二十年前的旧案和这只假钟，都已宣判。下一次钟响，会是真正的铜声。
       - type: dialogue
         speaker: fang_zhiwei
         text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至五章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至六章 完 ——

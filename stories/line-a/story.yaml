@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 六章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟六层反转，30 段反转全部登记。
-# 第 5/10/15/20/25/30 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 七章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时七层反转，35 段反转全部登记。
+# 第 5/10/15/20/25/30/35 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至六章 · 回声钟楼密室
+  subtitle: 第一至七章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 3
+  version: 4
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -18,7 +18,8 @@ meta:
     苏叶必须在四章庭审中证明：钟声是录音，密室是升降机，
     凶器是时针，而真正的杀人命令来自二十年前的纵火者；
     第五章旧案重审，再从防火柜夹层里的第五页复写纸追出纵火真凶；
-    第六章新钟揭幕前，铸钟师死在铁胎假钟下，不会存在的第十三响指向铜料差价与真凶。
+    第六章新钟揭幕前，铸钟师死在铁胎假钟下，不会存在的第十三响指向铜料差价与真凶；
+    第七章古钟机芯被调包，守钟人死在融冰延时的钟声里，被借走的半小时终于归还。
 
 characters:
   - id: suye
@@ -148,6 +149,24 @@ characters:
     side: right
     art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2e3640", accent: "#c9a227", skin: "#e6c3a0" }
     aliases: [邵老板, 邵理事, 捐钟人]
+  - id: wen_shoushi
+    name: 守钟人闻守时
+    color: "#b8a37a"
+    side: center
+    art: { kind: portrait, hair: short, accessory: beard, outfit: "#3d4048", accent: "#c8a24c", skin: "#d9ae86" }
+    aliases: [闻师傅, 闻守时, 老守钟人]
+  - id: qi_ke
+    name: 校时员祁刻
+    color: "#9fb3c8"
+    side: left
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#3b4a5a", accent: "#9fb3c8", skin: "#e6c3a0" }
+    aliases: [小祁, 祁刻, 校时学徒]
+  - id: he_bancheng
+    name: 贺半城
+    color: "#c9a227"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#342f2a", accent: "#c9a227", skin: "#d9ae86" }
+    aliases: [贺老板, 贺顾问, 文物顾问]
 
 backgrounds:
   - id: courtroom
@@ -496,6 +515,86 @@ evidence:
       “新钟声闷，刮开表层见铁色，疑为铁胎。揭幕若不能明说，连敲十三下为号。”
       “十三响不是报时，是报警。让全城都听出这钟不对劲。”
     art: { kind: document, palette: "#a0784f" }
+  - id: p43_balance_report
+    name: 古钟机芯鉴定报告
+    desc: 原装鎏金铜摆陀被换下，机芯里装着现代仿制件。
+    detail: |
+      鉴定对象：钟楼保存的“海雾古钟”机芯。
+      结论：原装鎏金铜摆陀缺失，现装摆陀为现代仿件。
+      机芯夹板有新近拆装划痕，拆装时间在最近三天内。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p44_replica_bob
+    name: 仿制铜摆陀
+    desc: 机芯里的仿件有现代车床刀痕，内核是锌合金，不是古青铜。
+    detail: |
+      仿制摆陀：表面做旧，边缘有均匀车床刀痕。
+      材质检测：锌合金内核，外层电镀仿金，重 1.8kg。
+      与原装 2.4kg 鎏金青铜摆陀重量、音色均不符。
+    art: { kind: wrench, palette: "#b08a5a" }
+  - id: p45_consignment_contract
+    name: 拍卖寄售合同
+    desc: 第 07 号拍品“海雾古钟鎏金摆陀”，寄售人贺半城，底价一百二十万。
+    detail: |
+      拍品编号：07；名称：海雾古钟鎏金摆陀。
+      寄售人：贺半城；底价：一百二十万；预展次日，拍卖第三日。
+      合同备注：原物附钟楼维修编号，来源写“私人旧藏”。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: p46_original_bob
+    name: 带血的原装铜摆陀
+    desc: 钟室煤箱里找到的原装鎏金铜摆陀，沾着死者血迹与头发。
+    detail: |
+      原装摆陀：鎏金青铜，重 2.4kg，编号与古钟机芯一致。
+      圆弧边缘检出死者血迹与头发；重量、弧度与后脑创口吻合。
+      缝隙里夹着钟室煤灰，是凶手行凶后仓促藏入煤箱。
+    art: { kind: wrench, palette: "#c8a24c" }
+  - id: p47_ice_latch
+    name: 融冰延时卡扣
+    desc: 卡在试音锤拉绳上的黄铜卡扣，用盐冰块顶住，融化后释放锤子。
+    detail: |
+      卡扣：黄铜制，系在试音锤拉绳与钟架之间，残留盐水。
+      设计：冰块顶住卡扣横杆；盐水冰点低，约四十五分钟融穿。
+      冰块融尽后横杆脱扣，试音锤下落，在 23:00 自动敲响一声。
+    art: { kind: wrench, palette: "#9aa6b2" }
+  - id: p48_puddle_sample
+    name: 钟室水渍化验
+    desc: 地面水渍含盐与铜屑，不是屋顶漏雨。
+    detail: |
+      水渍样本：含盐量高，检出黄铜屑与铁锈微粒。
+      钟室屋顶干燥无裂，四周墙脚无渗水痕。
+      水渍集中在卡扣正下方，与融冰延时装置对应。
+    art: { kind: document, palette: "#8d99a6" }
+  - id: p49_bell_hammer_rope
+    name: 试音锤拉绳
+    desc: 拉绳被卡扣固定后延时释放，绳结上析出盐晶，没有烧焦痕。
+    detail: |
+      试音锤拉绳：绳结处磨损，析出白色盐晶，无火烧焦痕。
+      拉绳有长时间绷紧痕，说明试音锤曾被卡扣吊住再释放。
+      试音锤只落下一次，正好在 23:00 敲响新钟。
+    art: { kind: tape, palette: "#8b7f6a" }
+  - id: p50_tower_access_log
+    name: 钟楼机芯维修登记
+    desc: 贺半城 21:50 以文物顾问身份进塔，22:35 离塔；祁刻 23:02 才进。
+    detail: |
+      21:50 贺半城入塔，事由“查看古钟机芯”，签名完整。
+      22:35 贺半城出塔，备注“带走旧图纸一筒”。
+      23:02 祁刻入塔；23:06 出塔，门房备注“手上有血”。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: p51_wen_notebook
+    name: 闻守时的校时手记
+    desc: 手记记下摆陀被调包，并写明每晚 23:00 亲手敲一下试音锤。
+    detail: |
+      22:05 记录：“机芯原装摆陀被换成新件，原物不见了。贺半城说揭幕后再换回，我不信。”
+      “今晚把编号抄下，明早交给法院。”
+      末页备注：“每晚 23:00，由我亲手拉绳敲一下试音锤校时。”
+    art: { kind: document, palette: "#a0784f" }
+  - id: p52_dinner_signin
+    name: 拍卖晚宴签到表
+    desc: 贺半城 23:00 签到并在场至 23:40，只能证明 23:00 之后。
+    detail: |
+      海雾拍卖行晚宴签到：贺半城 23:00 到场，23:40 离席。
+      签到前 22:00—22:55 无任何在场记录。
+      从钟楼步行到拍卖行约十五分钟，22:35 离塔后正好赶上。
+    art: { kind: register, palette: "#b9a98c" }
 
 turnabouts:
   - id: A01
@@ -768,6 +867,51 @@ turnabouts:
     mechanism: [A5, A10, B3, B10]
     hintRefs: [evidence:p34_bell_core, evidence:p42_master_note, evidence:p37_iron_ear, evidence:p41_visitor_log, statement:t20-s4]
     setupRefs: [scene:investigation6, evidence:p42_master_note]
+  - id: A31
+    scene: trial7
+    type: evidence
+    level: segment
+    title: 坠落是伪装
+    description: 后脑创口是原装铜摆陀形成的圆弧压痕，不是坠落撞击钟架；凶器藏在煤箱里。
+    mechanism: [B7, A7]
+    hintRefs: [evidence:p46_original_bob, evidence:p43_balance_report, evidence:p44_replica_bob, statement:t21-s1]
+    setupRefs: [scene:investigation7, evidence:p46_original_bob]
+  - id: A32
+    scene: trial7
+    type: testimony
+    level: segment
+    title: 不会自己响的试音锤
+    description: 23:00 的钟声是融冰卡扣释放试音锤，不是闻守时手敲；死亡时间实际在 22:00—22:30。
+    mechanism: [B3, B7]
+    hintRefs: [evidence:p47_ice_latch, evidence:p48_puddle_sample, evidence:p49_bell_hammer_rope, statement:t23-s1]
+    setupRefs: [scene:investigation7, evidence:p47_ice_latch]
+  - id: A33
+    scene: trial7
+    type: identity
+    level: segment
+    title: 顾问其实是寄售人
+    description: 贺半城自称义务文物顾问，实际是拍卖第 07 号古钟摆陀的寄售人。
+    mechanism: [B4, A4]
+    hintRefs: [evidence:p45_consignment_contract, evidence:p50_tower_access_log, statement:t26-s1]
+    setupRefs: [scene:investigation7, evidence:p45_consignment_contract]
+  - id: A34
+    scene: trial7
+    type: motive
+    level: segment
+    title: 一百二十万的古钟摆陀
+    description: 原装摆陀寄售底价一百二十万，闻守时发现调包并要留证举报，贺半城为此灭口。
+    mechanism: [B12, B7]
+    hintRefs: [evidence:p45_consignment_contract, evidence:p51_wen_notebook, evidence:p46_original_bob, statement:t26-s3]
+    setupRefs: [scene:investigation7, evidence:p51_wen_notebook]
+  - id: A35
+    scene: trial7
+    type: cognition
+    level: chapter
+    title: 被冰借走的半小时
+    description: 22:20 用原装摆陀击杀，22:35 离塔，23:00 融冰释放试音锤制造活着的假象，自己则在晚宴签到拥有不在场证明。
+    mechanism: [A5, A10, B3, B10]
+    hintRefs: [evidence:p46_original_bob, evidence:p47_ice_latch, evidence:p48_puddle_sample, evidence:p49_bell_hammer_rope, evidence:p50_tower_access_log, evidence:p51_wen_notebook, evidence:p52_dinner_signin, statement:t26-s4]
+    setupRefs: [scene:investigation7, evidence:p47_ice_latch, evidence:p52_dinner_signin]
 
 scenes:
   - id: prologue
@@ -3454,13 +3598,764 @@ scenes:
         emotion: sad
         text: 师傅，等真钟铸好，我会替你敲那十三下。
       - type: goto
+        scene: investigation7
+
+  - id: investigation7
+    title: 调查 · 融冰借走的半小时
+    music: investigation
+    background: bellroom
+    day: 11
+    location: 法院钟楼 · 古钟机芯室 / 钟室
+    steps:
+      - type: narration
+        text: 铁胎假钟案审结的第二天，钟楼开始修复那口保存了百年的海雾古钟。守钟人闻守时却倒在机芯室煤箱旁，校时员祁刻天亮前满手是血地跑出塔门。
+      - type: dialogue
+        speaker: yanduo
+        text: 校时员祁刻与闻守时因校时起争执，23:00 将老人推下钟架。他 23:02 进塔，23:06 满手是血离开，现场只有他一个人。
+      - type: dialogue
+        speaker: suye
+        text: 可是检方说 23:00 的钟声证明闻守时当时还活着，那这声钟到底是谁敲的？先查机芯、凶器和延迟装置。
+      - type: investigation
+        prompt: 检查古钟机芯、钟室煤箱、拍卖寄售合同、试音装置、门房登记与守钟人遗物，还原被借走的半小时。
+        required: [movement, coalbox, contract, ice, access, notebook]
+        spots:
+          - id: movement
+            name: 古钟机芯
+            desc: 机芯夹板有新拆装划痕，摆陀边缘带着现代车床刀痕。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。古钟今天开盖检修，机芯里的摆陀一拿起来就轻得不对。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是监理方知微。鉴定报告写明：原装鎏金青铜摆陀缺失，现在装的是现代仿制件。
+              - type: add_evidence
+                evidence: p43_balance_report
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 仿件有均匀车床刀痕，内核是锌合金，只重 1.8 公斤；原装鎏金摆陀是 2.4 公斤。
+              - type: add_evidence
+                evidence: p44_replica_bob
+              - type: dialogue
+                speaker: qi_ke
+                text: 我叫祁刻，是钟楼的校时员。这三天只有贺半城顾问来查看过机芯，他说是义务修复。
+              - type: add_profile
+                profile: qi_ke
+          - id: coalbox
+            name: 钟室煤箱
+            desc: 煤箱底层压着一只沉甸甸的鎏金铜摆陀，圆弧边缘沾着暗红血迹与头发。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 死者后脑不是摔伤。创口是圆弧形压痕，边缘有反复的铜器撞击痕。
+              - type: dialogue
+                speaker: suye
+                text: 如果凶器是原装摆陀，它重 2.4 公斤，圆弧边缘正好能留下这种压痕。
+              - type: dialogue
+                speaker: medical
+                text: 我在煤箱里找到这只带血摆陀，编号与古钟机芯一致，血迹和头发都是死者的。
+              - type: add_evidence
+                evidence: p46_original_bob
+          - id: contract
+            name: 拍卖寄售合同
+            desc: 拍卖行第 07 号拍品正是“海雾古钟鎏金摆陀”，寄售人贺半城，底价一百二十万。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 拍卖行寄售簿里夹着这份合同，第 07 号拍品名称与古钟原装摆陀完全一致。
+              - type: dialogue
+                speaker: suye
+                text: 寄售人写着贺半城，底价一百二十万；备注还写着原物附钟楼维修编号，来源却是“私人旧藏”。
+              - type: add_profile
+                profile: he_bancheng
+              - type: dialogue
+                speaker: archivist
+                emotion: sad
+                text: 贺半城一直对外自称义务文物顾问。原来他早把偷出来的原装摆陀送上了自家拍卖台。
+              - type: add_evidence
+                evidence: p45_consignment_contract
+          - id: ice
+            name: 试音锤拉绳与地面水渍
+            desc: 拉绳上卡着黄铜卡扣，地面一滩含盐含铜屑的水渍；绳结析出盐晶，没有烧焦痕。
+            steps:
+              - type: dialogue
+                speaker: watchmaker
+                text: 我是钟表店韩师傅。这枚黄铜卡扣不是钟楼零件，它卡在试音锤拉绳和钟架之间。
+              - type: dialogue
+                speaker: suye
+                text: 卡扣横杆上残留盐水，冰块顶住横杆，融化后横杆脱扣，试音锤就会在 23:00 自己落下。
+              - type: add_evidence
+                evidence: p47_ice_latch
+              - type: dialogue
+                speaker: watchmaker
+                text: 地面这滩水含盐很高，还有黄铜屑；钟室屋顶干燥无裂，四周墙脚没有渗水痕。
+              - type: add_evidence
+                evidence: p48_puddle_sample
+              - type: dialogue
+                speaker: shenqing
+                text: 拉绳绳结上全是白色盐晶，没有半点火烧焦痕。它被卡扣绷紧了很久，只释放过一次。
+              - type: add_evidence
+                evidence: p49_bell_hammer_rope
+          - id: access
+            name: 门房登记与拍卖晚宴签到
+            desc: 钟楼登记簿记着贺半城 21:50 入塔、22:35 出塔；晚宴签到表却写他 23:00 才到场。
+            steps:
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 我是夜班门房秦守义。那晚 21:50 贺半城以文物顾问身份进塔，22:35 才出来，还带走一筒旧图纸。
+              - type: dialogue
+                speaker: qin_shouyi
+                text: 23:02 校时员祁刻进塔，23:06 就跑出来，手上全是血。我当时吓坏了，只记了这一句。
+              - type: add_evidence
+                evidence: p50_tower_access_log
+              - type: dialogue
+                speaker: archivist
+                text: 拍卖行晚宴签到表显示：贺半城 23:00 到场，23:40 离席；22:00 到 22:55 之间没有任何在场记录。
+              - type: dialogue
+                speaker: suye
+                text: 从钟楼步行到拍卖行要十五分钟。22:35 离塔，正好赶上 23:00 的签到，这份不在场证明只覆盖钟声响后。
+              - type: add_evidence
+                evidence: p52_dinner_signin
+          - id: notebook
+            name: 闻守时的校时手记
+            desc: 手记记着摆陀被调包，闻守时准备留证举报，并写明每晚 23:00 由他亲手拉绳敲一下试音锤。
+            steps:
+              - type: dialogue
+                speaker: shenqing
+                text: 闻师傅的手记一直放在校时台抽屉里。他说机芯里的原装摆陀被换成了新件，原物不见了。
+              - type: dialogue
+                speaker: shenqing
+                emotion: sad
+                text: 手记写着：“今晚把编号抄下，明早交给法院。”“每晚 23:00，由我亲手拉绳敲一下试音锤校时。”
+              - type: add_profile
+                profile: wen_shoushi
+              - type: dialogue
+                speaker: suye
+                text: 闻守时发现摆陀被调包，还准备第二天举报。凶手必须在明早之前让他永远沉默，再让 23:00 的钟声替自己作证。
+              - type: add_evidence
+                evidence: p51_wen_notebook
+      - type: dialogue
+        speaker: suye
+        text: 21:50 贺半城入塔，22:20 原装摆陀击倒闻守时，22:35 离塔；融冰卡扣替他等到 23:00 才敲响试音锤。被冰借走的半小时，就是他的不在场证明。
+      - type: gate
+        text: 古钟案还缺关键证物。再把机芯、煤箱、寄售合同、拉绳、出入登记和闻守时手记查一遍。
+        fallback: investigation7
+        requiresEvidence: [p43_balance_report, p44_replica_bob, p45_consignment_contract, p46_original_bob, p47_ice_latch, p48_puddle_sample, p49_bell_hammer_rope, p50_tower_access_log, p51_wen_notebook, p52_dinner_signin]
+        requiresProfiles: [wen_shoushi, qi_ke, he_bancheng]
+      - type: goto
+        scene: trial7
+
+  - id: trial7
+    title: 终审 · 被冰借走的半小时
+    music: turnabout
+    background: courtroom
+    day: 12
+    location: 海雾镇旧法院 · 第三法庭
+    turnabout: A35
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。校时员祁刻被控于昨晚在钟楼机芯室杀害守钟人闻守时，检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 被告祁刻 23:00 与闻守时因校时起争执，将老人推下钟架致死。钟声响起时死者还活着，被告 23:02 进塔、23:06 满手是血离开，无可辩驳。
+      - type: dialogue
+        speaker: suye
+        text: 检方把 23:00 的钟声当成死者的呼吸，可那声钟不过是一块融冰释放的试音锤。被借走的半小时，今天必须归还。
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，请依序发问。
+      - type: testimony
+        id: t21
+        title: 法医证言 · 坠落与圆弧创口
+        speaker: medical
+        health: 5
+        consult: 创口形态、死亡时间和煤箱里的带血摆陀——先确认闻守时是怎么死的。
+        intro:
+          - type: narration
+            text: 韩法医把闻守时的尸检照片和煤箱摆陀并排放在证物台上，圆弧形创口在灯下格外刺眼。
+        statements:
+          - id: t21-s1
+            speaker: medical
+            text: 死者后脑创口是坠落时撞击钟架棱角造成的，属于意外失足。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 创口边缘是圆弧压痕还是钟架棱角的直线压痕？煤箱里这只带血摆陀又怎么解释？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我、我只看了现场照片，还没有比对那只摆陀。
+          - id: t21-s2
+            speaker: medical
+            text: 死亡时间在 22:55 到 23:05 之间，正好是 23:00 钟声响起的时候。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸僵和体温曲线支持 23:00 吗？闻守时手记里写的“亲手敲钟”又说明什么？
+              - type: dialogue
+                speaker: medical
+                text: 重新推算，死亡时间应在 22:00 到 22:30 之间；23:00 的钟声不可能是他亲手敲的。
+          - id: t21-s3
+            speaker: medical
+            text: 死者指甲干净，身上没有挣扎伤，说明他毫无防备地被人推下钟架。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他背对煤箱整理机芯时，凶手从背后用摆陀击打，不也一样没有抵抗伤？
+              - type: dialogue
+                speaker: medical
+                text: 确实……伤口方向符合从背后突然击打，不是仰面坠落。
+          - id: t21-s4
+            speaker: medical
+            text: 煤箱里的摆陀重 2.4 公斤，圆弧边缘沾着死者血迹和头发。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 它的编号与古钟机芯一致吗？
+              - type: dialogue
+                speaker: medical
+                text: 完全一致，它就是缺失的原装鎏金青铜摆陀，创口与它吻合。
+        rules:
+          - statement: t21-s1
+            evidence: p46_original_bob
+            turnabout: A31
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！后脑创口是圆弧压痕，不是钟架棱角撞击；真正的凶器是煤箱里这只带血的 2.4 公斤原装摆陀。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我重新比对确认：创口与摆陀圆弧边缘完全吻合，摆陀缝隙里还有死者血迹和头发。
+              - type: dialogue
+                speaker: judge
+                text: 检方认定的坠落不是死因，记录在案。
+          - statement: t21-s2
+            evidence: p51_wen_notebook
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 闻守时手记写明：每晚 23:00 由他亲手拉绳敲一下试音锤校时。
+              - type: dialogue
+                speaker: medical
+                text: 可他实际死于 22:00 至 22:30。23:00 那声钟，只能来自别的装置。
+      - type: testimony
+        id: t22
+        title: 校时员祁刻证言 · 23:02 进塔
+        speaker: qi_ke
+        health: 5
+        consult: 门房登记、试音锤拉绳和机芯状态——核对祁刻进塔前后发生了什么。
+        intro:
+          - type: narration
+            text: 祁刻站上证人席，右手手背还留着在煤箱边缘擦出的黑灰。
+        statements:
+          - id: t22-s1
+            speaker: qi_ke
+            text: 我 23:00 听见钟声后才进塔查看，23:02 登记入塔时还没有人倒地。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门房登记写的是 23:02 入塔、23:06 出塔，23:00 你人在哪里？
+              - type: dialogue
+                speaker: qi_ke
+                text: 我在塔外巷口，钟声响过才上楼；进机芯室时闻师傅已经倒下了。
+          - id: t22-s2
+            speaker: qi_ke
+            text: 闻师傅每晚 23:00 都会亲手拉绳敲一下试音锤，从来不会缺席。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果拉绳被卡扣吊住，再用冰块顶住卡扣，会怎样？
+              - type: dialogue
+                speaker: qi_ke
+                emotion: shock
+                text: 冰化了卡扣就会松……试音锤会自己落下，敲出和亲手拉绳一样的一声。
+          - id: t22-s3
+            speaker: qi_ke
+            text: 我手上的血是闻师傅的，我进塔前还和他吵过架，你们当然怀疑我。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 法医，他手上有握持 2.4 公斤重器的肌肉挫伤吗？
+              - type: dialogue
+                speaker: medical
+                text: 没有。血迹集中在前臂和手掌，是蹲下扶起死者时碰到的。
+          - id: t22-s4
+            speaker: qi_ke
+            text: 我进机芯室时，机芯里的摆陀看起来是旧铜，我没发现它是仿件。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告写出了表层车床刀痕和锌合金内核，你当时没细看，对吗？
+              - type: dialogue
+                speaker: qi_ke
+                text: 对……我只当它是原装旧件，没想到早被人换过。
+        rules:
+          - statement: t22-s1
+            evidence: p50_tower_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门房登记写明：贺半城 21:50 入塔、22:35 离塔；23:02 祁刻入塔，23:06 出塔。
+              - type: dialogue
+                speaker: suye
+                text: 闻守时 22:00 至 22:30 已经遇害，祁刻 23:02 进塔只看到尸体，他手上的血来自扶起死者。
+          - statement: t22-s3
+            evidence: p46_original_bob
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 凶器摆陀藏在煤箱里，沾着死者血迹；祁刻手上没有握持重器的挫伤，血迹位置也符合搀扶。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sad
+                text: 我真的只是想把闻师傅扶起来……他后脑已经凹下去了。
+          - statement: t22-s4
+            evidence: p44_replica_bob
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 仿制摆陀有均匀车床刀痕，内核是锌合金，重 1.8 公斤，不是原装 2.4 公斤青铜摆陀。
+              - type: dialogue
+                speaker: qi_ke
+                text: 难怪机芯走时一直偏慢……原来它根本不是古钟原来的心脏。
+      - type: testimony
+        id: t23
+        title: 钟表店韩师傅证言 · 试音锤与水渍
+        speaker: watchmaker
+        health: 5
+        consult: 拉绳卡扣、地面水渍和绳结盐晶——确认 23:00 的钟声是谁敲的。
+        intro:
+          - type: narration
+            text: 韩师傅把那枚黄铜卡扣、装着地面水渍样本的玻璃瓶和拉绳绳结一起放上证人席。
+        statements:
+          - id: t23-s1
+            speaker: watchmaker
+            text: 23:00 的钟声必定是守钟人亲手拉绳敲响的，试音锤不会自己落下来。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那这枚卡在拉绳与钟架之间、残留盐水的黄铜卡扣是什么？
+              - type: dialogue
+                speaker: watchmaker
+                emotion: sweat
+                text: 卡扣横杆本来由一块盐冰顶住……冰融穿横杆就会脱扣，锤子自己落下。
+          - id: t23-s2
+            speaker: watchmaker
+            text: 钟室地面那滩水一定是屋顶漏雨，与试音装置无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 水渍样本检出高盐和什么金属屑？钟室屋顶这段时间漏过雨吗？
+              - type: dialogue
+                speaker: watchmaker
+                text: 检出盐和铜屑，屋顶干燥无裂，墙脚也没有渗水痕……这是冰块融化的水。
+          - id: t23-s3
+            speaker: watchmaker
+            text: 拉绳一定被火烧断，才会在 23:00 自己释放试音锤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 绳结上有烧焦痕吗？还是只有白色盐晶和长时间绷紧的压痕？
+              - type: dialogue
+                speaker: watchmaker
+                text: 没有焦痕，只有盐晶和绷紧痕……是卡扣延时释放，不是火烧。
+          - id: t23-s4
+            speaker: watchmaker
+            text: 试音锤只落下一次，正好在 23:00，所以那声钟响就是它发出的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 从冰块开始融化到脱扣，大约需要多久？
+              - type: dialogue
+                speaker: watchmaker
+                text: 盐水冰点低，约四十五分钟。22:15 放上冰块，23:00 正好敲响。
+        rules:
+          - statement: t23-s1
+            evidence: p47_ice_latch
+            turnabout: A32
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！黄铜卡扣系在试音锤拉绳与钟架之间，卡扣上残留盐水，是盐冰块顶住横杆的延时装置。
+              - type: dialogue
+                speaker: suye
+                text: 22:15 放上冰块，约四十五分钟融穿，23:00 横杆脱扣，试音锤自行下落敲响一声。
+              - type: dialogue
+                speaker: watchmaker
+                emotion: shock
+                text: 45 分钟……正好是盐水冰块融穿的时间，这声钟不是人敲的。
+              - type: dialogue
+                speaker: judge
+                text: 23:00 的钟声不再证明死者当时活着，记录在案。
+          - statement: t23-s2
+            evidence: p48_puddle_sample
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 水渍样本含盐量高，检出黄铜屑；钟室屋顶干燥无裂，这就是融冰留下的水。
+              - type: dialogue
+                speaker: watchmaker
+                text: 对，屋顶没有漏雨，水只集中在卡扣正下方。
+          - statement: t23-s3
+            evidence: p49_bell_hammer_rope
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 拉绳绳结没有烧焦痕，只析出白色盐晶，并留下长时间绷紧的压痕。
+              - type: dialogue
+                speaker: watchmaker
+                text: 这说明试音锤曾被卡扣吊住，再被融冰释放，只落下一次。
+      - type: testimony
+        id: t24
+        title: 监理方知微证言 · 被调包的机芯
+        speaker: fang_zhiwei
+        health: 5
+        consult: 机芯鉴定、仿制摆陀和带血原装摆陀——确认古钟里到底少了什么。
+        intro:
+          - type: narration
+            text: 方知微把鉴定报告摊开在证人席上，报告最后一页贴着仿制摆陀的切面照片。
+        statements:
+          - id: t24-s1
+            speaker: fang_zhiwei
+            text: 古钟机芯里的摆陀是原装鎏金青铜，最近从未被拆换过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告怎么写着“原装缺失、现装仿件”，夹板还有最近三天的拆装划痕？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 我只看过验收封条……原来封条早就被人动过了。
+          - id: t24-s2
+            speaker: fang_zhiwei
+            text: 就算摆陀是仿件，重量和音色也该和原装一样。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 仿件切面是锌合金内核，只重 1.8 公斤；原装是 2.4 公斤鎏金青铜，对吗？
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 差 0.6 公斤，音色也发飘……是我验收失职。
+          - id: t24-s3
+            speaker: fang_zhiwei
+            text: 原装摆陀早就封存在库房，不可能出现在钟室煤箱里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那煤箱里这只编号与机芯一致、沾着死者血迹和头发的摆陀，是从哪里来的？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 编号完全一致……这就是被换走的原装摆陀，凶手拿它当了凶器。
+          - id: t24-s4
+            speaker: fang_zhiwei
+            text: 贺半城只是义务文物顾问，不经手拍卖，更不可能寄售古钟零件。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 拍卖行第 07 号拍品的寄售合同上，签名和底价写的是谁？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 寄售人贺半城，底价一百二十万……他根本不是在修复古钟，是在拆卖古钟。
+        rules:
+          - statement: t24-s1
+            evidence: p43_balance_report
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告写明原装鎏金铜摆陀缺失，现装为现代仿件，夹板有新近拆装划痕。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 拆装就在最近三天内……难怪只有贺半城进过机芯室。
+          - statement: t24-s2
+            evidence: p44_replica_bob
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 仿制摆陀边缘有均匀车床刀痕，内核是锌合金，外层电镀仿金，重 1.8 公斤。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 原装重 2.4 公斤，难怪这三天古钟报时总是慢半拍。
+          - statement: t24-s3
+            evidence: p46_original_bob
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 煤箱里的原装摆陀编号与机芯一致，重 2.4 公斤，圆弧边缘检出死者血迹和头发。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sad
+                text: 它没有封存在库房，而是被凶手用来夺走了闻师傅的命。
+          - statement: t24-s4
+            evidence: p45_consignment_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 寄售合同写明：第 07 号拍品“海雾古钟鎏金摆陀”，寄售人贺半城，底价一百二十万。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: angry
+                text: 他偷走原装摆陀送去拍卖，闻师傅发现了调包，他就下了杀手。
+      - type: testimony
+        id: t25
+        title: 档案员林墨证言 · 拍卖簿与晚宴签到
+        speaker: archivist
+        health: 5
+        consult: 寄售合同、钟楼出入登记和晚宴签到表——核对贺半城的时间线与身份。
+        intro:
+          - type: narration
+            text: 林墨把拍卖行寄售簿、钟楼维修登记和晚宴签到表依次排在证物台上，三份纸的落款时间互相咬合。
+        statements:
+          - id: t25-s1
+            speaker: archivist
+            text: 第 07 号拍品来源写“私人旧藏”，与法院钟楼没有任何关系。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 合同备注里那串钟楼维修编号，为什么会出现在“私人旧藏”后面？
+              - type: dialogue
+                speaker: archivist
+                text: 编号与古钟机芯完全一致……“私人旧藏”只是遮掩来源的写法。
+          - id: t25-s2
+            speaker: archivist
+            text: 贺半城当晚从没进过钟楼，门房登记上也没有他的名字。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那这份 21:50 入塔、22:35 出塔，事由“查看古钟机芯”的登记是谁签的？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 是贺半城亲笔签名……我、我只看了最后一页的离塔记录。
+          - id: t25-s3
+            speaker: archivist
+            text: 晚宴签到从 22:00 就开始，证明贺半城 22:00 到 23:40 一直在宴会厅。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 签到表上的到场时间是 23:00，22:00 到 22:55 有任何在场记录吗？
+              - type: dialogue
+                speaker: archivist
+                text: 没有……只有 23:00 到场和 23:40 离席两行字。
+          - id: t25-s4
+            speaker: archivist
+            text: 闻守时的手记只记录日常校时，从没写过摆陀被调包的事。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 手记 22:05 写的“原装摆陀被换成新件，原物不见了”，又是谁写的？
+              - type: dialogue
+                speaker: archivist
+                emotion: sad
+                text: 是闻师傅亲笔……他还写下“明早交给法院”。
+        rules:
+          - statement: t25-s1
+            evidence: p45_consignment_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 寄售合同备注明确写着原物附钟楼维修编号，来源“私人旧藏”只是掩饰。
+              - type: dialogue
+                speaker: archivist
+                text: 所以第 07 号拍品就是古钟失窃的原装摆陀。
+          - statement: t25-s2
+            evidence: p50_tower_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟楼维修登记写明：贺半城 21:50 入塔、22:35 离塔，事由是查看古钟机芯。
+              - type: dialogue
+                speaker: archivist
+                text: 他确实在塔里待了四十五分钟，正好覆盖死者的真实死亡时间。
+          - statement: t25-s3
+            evidence: p52_dinner_signin
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 晚宴签到表只有 23:00 到场、23:40 离席，签到前 22:00 至 22:55 无任何在场记录。
+              - type: dialogue
+                speaker: archivist
+                text: 从钟楼到这里步行十五分钟，他 22:35 离塔正好赶上 23:00 签到。
+          - statement: t25-s4
+            evidence: p51_wen_notebook
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 闻守时手记写着摆陀被调包、原物不见，并计划明早把编号交给法院。
+              - type: dialogue
+                speaker: archivist
+                text: 他发现了真相，所以没能等到第二天早上。
+      - type: testimony
+        id: t26
+        title: 贺半城证言 · 义务文物顾问
+        speaker: he_bancheng
+        health: 5
+        consult: 寄售合同、出入登记、守钟人手记和晚宴签到，会拼出他的身份、动机与延时诡计。
+        intro:
+          - type: narration
+            text: 贺半城整理了一下袖口，在证人席上坐下，视线避开煤箱摆陀的照片。
+        statements:
+          - id: t26-s1
+            speaker: he_bancheng
+            text: 我只是义务文物顾问，既不收藏古钟，也没寄售任何拍品。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那这份寄售合同上，“第 07 号拍品海雾古钟鎏金摆陀”的寄售人是谁？
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: sweat
+                text: 那、那是帮朋友代签，底价也是随便写写的。
+          - id: t26-s2
+            speaker: he_bancheng
+            text: 21:50 我进塔只是看机芯，22:00 前就离开了，闻守时那时还好好的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门房登记写着你 22:35 才出塔，还带走一筒旧图纸，这二十分钟你在做什么？
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: angry
+                text: 我在检查机芯！老人什么时候死的，我怎么会知道？
+          - id: t26-s3
+            speaker: he_bancheng
+            text: 闻守时只是贪财想偷换摆陀，我没有理由杀他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他的手记写着已经发现摆陀被调包，准备明早把编号交给法院；你的一百二十万拍品还保得住吗？
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: sweat
+                text: 手记？什么手记……那个老头子不会写字！
+          - id: t26-s4
+            speaker: he_bancheng
+            text: 23:00 我在拍卖晚宴签到，钟声响起时我在宴会厅，有不在场证明。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 签到表写的是 23:00 到场，死亡时间是 22:00 至 22:30，你的不在场证明从何时才开始？
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: shock
+                text: 23:00 之后……可钟声那时响了，他明明还活着！
+          - id: t26-s5
+            speaker: he_bancheng
+            text: 我是法院请来的文物顾问，你们不能这样审我！
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 证人，请正面回答法庭的问题。
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: shock
+                text: 我要求见我的律师！
+        rules:
+          - statement: t26-s1
+            evidence: p45_consignment_contract
+            turnabout: A33
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 等等！拍卖寄售合同写明：第 07 号拍品“海雾古钟鎏金摆陀”，寄售人贺半城，底价一百二十万。
+              - type: dialogue
+                speaker: suye
+                text: 你自称义务顾问，实际是偷走原装摆陀再高价寄售的寄售人；来源“私人旧藏”还留着钟楼维修编号。
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: sweat
+                text: 代签、代签而已！合同不代表我拿了钟楼的东西！
+          - statement: t26-s2
+            evidence: p50_tower_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟楼维修登记写明你 21:50 入塔、22:35 出塔，你离开时还带走一筒旧图纸。
+              - type: dialogue
+                speaker: suye
+                text: 法医确认死亡时间在 22:00 至 22:30；这段时间钟楼里只有你和闻守时。
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: sweat
+                text: 我、我只是进去看机芯，离开时他还坐在椅子上……
+          - statement: t26-s3
+            evidence: p51_wen_notebook
+            turnabout: A34
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！闻守时手记写着：“机芯原装摆陀被换成新件，原物不见了”“明早把编号交给法院”。
+              - type: dialogue
+                speaker: suye
+                text: 原装摆陀寄售底价一百二十万。他发现了调包，还准备举报；你杀他不是为了争执，是为了灭口和保住拍品。
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: shock
+                text: 那个老头子……他明明说只要换回来就不声张……
+          - statement: t26-s4
+            evidence: p52_dinner_signin
+            turnabout: A35
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！晚宴签到写着 23:00 到场、23:40 离席；22:00 至 22:55 没有你的任何在场记录。
+              - type: dialogue
+                speaker: suye
+                text: 22:20 你用原装摆陀击倒闻守时，22:35 离塔赶往拍卖行，正好赶上 23:00 签到。
+              - type: dialogue
+                speaker: suye
+                text: 离开前你把盐水冰块顶在黄铜卡扣上，卡在试音锤拉绳与钟架之间；约四十五分钟后冰融脱扣，23:00 试音锤自行落下一声。
+              - type: dialogue
+                speaker: suye
+                text: 那声钟不是闻守时的呼吸，是你从时间那里借走的半小时。现在，半小时归还了。
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: shock
+                text: 不……那声钟明明替我证明他当时还活着……
+              - type: dialogue
+                speaker: judge
+                text: 本庭确认：贺半城调包古钟原装摆陀、以融冰延时制造不在场证明，并在 22:20 左右杀害闻守时、嫁祸校时员祁刻。罪名成立。
+          - statement: t26-s5
+            evidence: p46_original_bob
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 凶器原装摆陀藏在煤箱里，沾着闻守时的血迹和头发；你带走图纸的动作也被门房登记记下。
+              - type: dialogue
+                speaker: he_bancheng
+                emotion: shock
+                text: 我……我的拍卖……我的一百二十万……
+      - type: dialogue
+        speaker: judge
+        text: 本庭宣判：被告祁刻，无罪。贺半城犯故意杀人罪、盗窃罪、诈骗罪，数罪并罚。
+      - type: dialogue
+        speaker: qi_ke
+        emotion: sad
+        text: 闻师傅，您没来得及交出去的编号，法庭替您收下了。
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对祁刻的起诉……这次我不仅听错了钟声，还算错了半小时。
+      - type: dialogue
+        speaker: judge
+        text: 海雾古钟的原装摆陀归还钟楼，拍卖第 07 号拍品撤销。闭庭。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
-    title: 尾声 · 第十二响
+    title: 尾声 · 归还的半小时
     music: victory
     background: bellroom
-    day: 11
+    day: 13
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -3483,12 +4378,19 @@ scenes:
       - type: dialogue
         speaker: fang_zhiwei
         text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室。
+      - type: dialogue
+        speaker: qi_ke
+        text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人。
+      - type: dialogue
+        speaker: archivist
+        text: 闻师傅的手记和原装摆陀的编号，会一起收进档案室。被调包的机芯，也终于有了完整的记录。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至五章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至七章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
         text: >-
           清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；
           第五页复写纸被收进法院档案室，钟楼旧翼开始重建。
-          剧情线 A《钟塔回声》第一至五章 完。
+          铁胎假钟与融冰延时两案也相继审结，闻守时的原装摆陀归还钟楼。
+          剧情线 A《钟塔回声》第一至七章 完。

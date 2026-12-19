@@ -1,8 +1,10 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 四章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后
-# 20 段反转全部登记；第 5/10/15/20 条为章节级反转。
-# QA-08 机制：A7 指纹比对 / A8 拖拽旋转 / B7 慢放 已嵌入调查段。
+# gavel-echo · 剧情线 B《潮退之后》· 五章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净
+# 25 段反转全部登记；第 5/10/15/20/25 条为章节级反转。
+# 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
+# QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
+# 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -11,12 +13,14 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 1
+  version: 2
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
     法援律师林澈从一枚被链条油封住的指纹开始，发现北堤不是第一现场；
     退潮之后，露出的是十五年前的排污暗管与一整套被合法排除的证据。
+    第五章再审望潮案：火灾后第六天的“老办法”、九十万元“补助”、
+    凌晨四点的封管施工单，把一个人的批示还原成一套可复制的行政模板。
 
 characters:
   - id: linche
@@ -91,6 +95,30 @@ characters:
     side: left
     art: { kind: portrait, hair: short, accessory: cap, outfit: "#3a3128", accent: "#c9a227", skin: "#d9ae86" }
     aliases: [前刑警]
+  - id: zhou_bingkun
+    name: 周秉坤
+    color: "#b08d57"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#4a4338", accent: "#c9a227", skin: "#e6c3a0" }
+    aliases: [周副市长, 周秉坤]
+  - id: chenbo
+    name: 陈伯
+    color: "#8a9a7b"
+    side: left
+    art: { kind: portrait, hair: short, accessory: cap, outfit: "#4c5044", accent: "#b8b09a", skin: "#d9ae86" }
+    aliases: [陈守闸, 陈伯]
+  - id: shen_yulan
+    name: 沈玉兰
+    color: "#b7c9b2"
+    side: center
+    art: { kind: portrait, hair: bun, outfit: "#3f4a42", accent: "#b7c9b2", skin: "#e6c3a0" }
+    aliases: [沈村医, 沈玉兰]
+  - id: guqing
+    name: 顾清
+    color: "#d8b45a"
+    side: center
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2f3a4a", accent: "#d8b45a", skin: "#e6c3a0" }
+    aliases: [顾审判长, 顾法官]
 
 backgrounds:
   - id: north_dike
@@ -120,6 +148,12 @@ backgrounds:
   - id: hospital
     name: 市医院 · 病历室
     art: { kind: courtroom, seed: 209 }
+  - id: bg_c5_archive
+    name: 市政府旧档案室
+    art: { kind: archive, seed: 210 }
+  - id: bg_c5_dike
+    name: 北堤暗管 · 退潮后
+    art: { kind: tower, seed: 211 }
 
 evidence:
   - id: e01_flashlight
@@ -211,6 +245,7 @@ evidence:
     detail: |
       2011 年望潮村纵火案：苏望山认罪，判死缓。
       9 岁苏木的证词由郑砚秋口述、杜衡代写，签名笔迹不一致。
+      卷宗副本第 3 页页脚有书记员编号 L.C.，不是郑砚秋的笔迹。
     art: { kind: document, palette: "#b0a08c" }
   - id: e13_old_usb
     name: 旧案 U 盘
@@ -240,6 +275,7 @@ evidence:
     detail: |
       批示残页：“……按老办法办，注意影响。周。”
       郑砚秋保存十五年，与沈知微的定时邮件一致。
+      残页右下角没有落款日期；纸边有被裁掉的印刷编号 08-20。
     art: { kind: document, palette: "#c9b27a" }
   - id: e17_zhou_signature
     name: 拆迁纪要签字
@@ -247,6 +283,8 @@ evidence:
     detail: |
       2011 年拆迁纪要：常务副市长周秉坤签字。
       批语与批示残页笔迹一致。
+      纪要正文标题是“望潮村火灾善后及拆迁衔接”；
+      落款日期栏被订书钉锈迹盖住，侧光下可见“8·20”。
     art: { kind: register, palette: "#b9a98c" }
   - id: e18_su_wangshan_letter
     name: 苏望山遗书
@@ -261,6 +299,8 @@ evidence:
     detail: |
       证物清单写作“损坏吊坠”，实为微型摄像头。
       落水后仍录制 11 分钟；48 小时自动上传。
+      22:04 录下韩峙与陆鸿年通话；22:06 录音里另有一通专线，
+      听筒里只有一句：“按老办法办，先封管。”
     art: { kind: tape, palette: "#6d7d8c" }
   - id: e20_four_letters
     name: 四封信
@@ -304,6 +344,82 @@ evidence:
       北堤浅水区退潮后露出直径半米的排污暗管。
       管口漆粒与沈知微肺水中的船底漆、柴油成分一致。
     art: { kind: photo, palette: "#8b7f6a" }
+  - id: e26_2011_meeting_minutes
+    name: 2011 市长办公会纪要（补签）
+    desc: 落款 2011-08-20，火灾后六天；决议“按老办法办，注意影响”。
+    detail: |
+      2011 年 8 月 20 日第 23 次市长办公会纪要。
+      议题：望潮村“8·14 火灾”善后与化工园二期推进。
+      决议：按老办法办，注意影响；对外统一为拆迁纠纷引发意外。
+      列席：鹭港化工董事长陆鸿年。签发：常务副市长周秉坤。
+      纸张背面印刷批次水印：2011-08-20。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e27_relief_fund_ledger
+    name: 望潮村善后补助台账
+    desc: 9 户补助共 90 万，资金来自鹭港化工“安全整改专项”；沈玉兰拒签，苏望山 0 元。
+    detail: |
+      2011 年 9 月望潮村“8·14 善后”一次性困难补助台账。
+      9 户死者家属各 10 万元，合计 90 万元。
+      资金来源：鹭港化工集团“安全整改专项”转入市财政专户，备注“代缴”。
+      第 4 户沈玉兰（村医）家属：沈知微拒签，栏内手写“先查暗管，再谈补助”。
+      第 9 户苏望山（纵火犯）：补助 0 元，备注“家属无申请资格”。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: e28_duty_call_record
+    name: 市政府总值班室通话记录
+    desc: 2011-08-14 23:26 与 2026-09-18 22:06，陆鸿年两次打进周秉坤专线。
+    detail: |
+      2011-08-14 23:26 陆鸿年 → 市政府总值班室（周秉坤专线），通话 1 分 12 秒。
+      2026-09-18 22:06 陆鸿年 → 市政府总值班室（周秉坤专线），通话 47 秒。
+      接听终端代码 Z-01（常务副市长办公室）。
+      2011 年次日 02:00 周办发出“善后口径”通知；
+      2026 年次日 03:40 周办通知北堤值守“别开闸”。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: e29_plug_order
+    name: 北堤暗管封堵施工单
+    desc: 2026-09-19 04:00 封管，签字周秉坤，备注“按老办法，先封后报”。
+    detail: |
+      市政应急队施工单：2026-09-19 04:00 北堤暗管封堵。
+      备注：按老办法，先封后报；不得取样、不得拍照。
+      现场负责人签字栏；市府办督办签字：周秉坤。
+      复写纸第二联背面有 03:40 周办来电记录压痕。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e30_gate_log
+    name: 北堤值守日志
+    desc: 陈伯的值守记录：2011 夜陆的车来过；2026 凌晨 04:00 市政车封管。
+    detail: |
+      值守人：陈伯。
+      2011-08-14 23:20 化工仓库方向起火，23:26 一辆黑色轿车停在闸口，车牌尾号 7。
+      2026-09-19 03:40 接到“周办”电话，要求“别开闸”；
+      04:00 市政应急车进场封堵暗管，车牌尾号 7。
+      9 月 20 日以后有人让他“别乱记”，他偷偷保留了原始页。
+    art: { kind: register, palette: "#b9a98c" }
+  - id: e31_zhou_work_note
+    name: 周秉坤工作笔记
+    desc: 2011“先定纵火，再谈补助”；2026“封管，等潮退”——同一笔迹的“老办法”。
+    detail: |
+      黑色硬皮工作笔记，扉页签名周秉坤。
+      2011-08-15 02:10：“仓库烧了，陆来电。省里下周查暗管。
+      按老办法：先定纵火，再谈补助。苏家儿子在场，可用。”
+      2026-09-19 04:30：“暗管已封，尸体送北堤。按老办法，等潮退。”
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e32_lin_transcript_2011
+    name: 林澈的批示抄录页
+    desc: 2011 年书记员林澈抄下的批示，背面写着“我没敢交出去”。
+    detail: |
+      泛黄抄录纸，页脚：书记员 林澈 2011.09.03。
+      抄录内容与批示残页一致：“……按老办法办，注意影响。周。”
+      背面铅笔字：“我没敢交给审判长。郑庭长说，留着，等一个愿意输的人。”
+      纸张压痕与旧案卷宗第 7 页底稿吻合。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e33_outfall_sample_2026
+    name: 2026 暗管废液检测
+    desc: 废液苯系物与 2011 水样瓶同源；管壁树脂与肺水漆粒同批。
+    detail: |
+      2026-09-19 01:10 北堤暗管取样：苯系物、废溶剂成分与 2011 水样瓶一致。
+      暗管水泥护壁检出与白鹭号船底防污漆同批次的树脂颗粒。
+      暗管十五年未断，9 月 19 日凌晨仍在排放；
+      04:00 封管不是维修，是切断持续排污的证据链。
+    art: { kind: document, palette: "#a8b6a0" }
 
 turnabouts:
   - id: B-R01
@@ -486,6 +602,51 @@ turnabouts:
     mechanism: [B3, B16, A12]
     hintRefs: [evidence:e20_four_letters, evidence:e23_medical_record, evidence:e19_necklace_camera, statement:st_four_letters]
     setupRefs: [scene:investigation4, evidence:e20_four_letters]
+  - id: B-R21
+    scene: trial5_day1
+    type: evidence
+    level: segment
+    title: 批示不是纵火令，是火灾后的封口令
+    description: “按老办法办”的纪要落款 8·20，晚于 8·14 火灾六天，是事后补批的善后口径。
+    mechanism: [B3, A7]
+    hintRefs: [evidence:e16_suppressed_order, evidence:e17_zhou_signature, evidence:e26_2011_meeting_minutes, statement:t5_zhou1_s1]
+    setupRefs: [scene:investigation3, evidence:e16_suppressed_order, evidence:e17_zhou_signature]
+  - id: B-R22
+    scene: trial5_day1
+    type: motive
+    level: segment
+    title: 九条命被写成维稳支出
+    description: 90 万补助来自鹭港化工“安全整改专项”；沈玉兰拒签、苏望山 0 元，补助是封口费不是抚恤。
+    mechanism: [B3, B4]
+    hintRefs: [evidence:e15_water_sample, evidence:e27_relief_fund_ledger, statement:t5_zhou1_s3]
+    setupRefs: [scene:investigation3, evidence:e15_water_sample, scene:investigation5]
+  - id: B-R23
+    scene: trial5_day1
+    type: identity
+    level: segment
+    title: 林澈也抄过那份批示
+    description: 十五年前的小书记员林澈抄下批示却选择沉默；他辩护不是旁观，是补交当年的抄件。
+    mechanism: [B3, B12]
+    hintRefs: [evidence:e12_old_case_file, evidence:e32_lin_transcript_2011, statement:t5_zheng_s1]
+    setupRefs: [scene:investigation2, evidence:e12_old_case_file, scene:trial3]
+  - id: B-R24
+    scene: trial5_day2
+    type: testimony
+    level: segment
+    title: 22:06 专线与凌晨四点封管令
+    description: 值班室通话记录、项链录音与施工单证明周秉坤当夜知情，并在 04:00 下令封堵暗管。
+    mechanism: [B3, A7, B9]
+    hintRefs: [evidence:e19_necklace_camera, evidence:e28_duty_call_record, evidence:e29_plug_order, evidence:e30_gate_log, statement:t5_zhou2_s1]
+    setupRefs: [scene:investigation4, evidence:e19_necklace_camera, scene:investigation5]
+  - id: B-R25
+    scene: trial5_day2
+    type: cognition
+    level: chapter
+    title: “老办法”不是一个人，是一套可复制的模板
+    description: 2011 与 2026 的工作笔记是同一套处置模板；庭审把它写进判决，才有失效的可能。
+    mechanism: [B3, B10, B16]
+    hintRefs: [evidence:e20_four_letters, evidence:e26_2011_meeting_minutes, evidence:e27_relief_fund_ledger, evidence:e31_zhou_work_note, statement:t5_zhou2_s3]
+    setupRefs: [scene:trial4, evidence:e20_four_letters, scene:investigation5]
 
 scenes:
   - id: prologue
@@ -1084,6 +1245,9 @@ scenes:
               - type: dialogue
                 speaker: zheng
                 text: 我藏了十五年，不是为了等清官，是等一个愿意输的律师。
+              - type: dialogue
+                speaker: zheng
+                text: 十五年前，我让一个年轻书记员抄了一份批示。他把抄件锁了十五年，也把自己锁了十五年。
           - statement: st_old_order
             evidence: e17_zhou_signature
             turnabout: B-R14
@@ -1274,22 +1438,890 @@ scenes:
                 speaker: zheng
                 text: 本庭宣判：苏木无罪。望潮案再审，陆鸿年、韩峙、周秉坤另案处理。
       - type: goto
+        scene: investigation5
+
+  - id: investigation5
+    title: 第五章·调查 · 退潮后的档案
+    music: investigation
+    background: bg_c5_archive
+    day: 6
+    location: 市政府旧档案室 / 北堤暗管 / 潮声工作室
+    steps:
+      - type: narration
+        text: >-
+          【第五章·调查】第四次庭审结束后第六天，鹭港中院决定再审望潮案，
+          并另案审理常务副市长周秉坤。潮水退干净了，档案室却刚刚打开。
+      - type: dialogue
+        speaker: linche
+        text: 上次我们证明北堤不是第一现场；这次要查清，十五年前那一纸“老办法”到底是谁写的、什么时候写的。
+      - type: dialogue
+        speaker: laoya
+        text: 市政府旧档案室、北堤暗管、潮声工作室三处的封条我都看过了。老办法不是一句脏话，是一套能反复填写的表格。
+      - type: investigation
+        prompt: 调查市政府旧档案室、北堤暗管与潮声工作室遗留材料，把“老办法”的来路补齐。
+        required: [minutes, ledger, calllog, plug, gateline, notebook, transcript, outfall]
+        spots:
+          - id: minutes
+            name: 2011 市长办公会纪要
+            desc: 落款 8 月 20 日，火灾后第六天；决议“按老办法办，注意影响”。
+            steps:
+              - type: narration
+                text: >-
+                  档案盒编号 2011-08-20-23。纪要正文写着“望潮村 8·14 火灾善后”，
+                  不是“拆迁部署”；列席名单里，陆鸿年的名字排在第一个。
+              - type: dialogue
+                speaker: linche
+                text: 火灾是 8 月 14 日，这份纪要是 8 月 20 日。所谓“事前批示”，其实是事后补出来的善后口径。
+              - type: add_evidence
+                evidence: e26_2011_meeting_minutes
+              - type: add_profile
+                profile: zhou_bingkun
+          - id: ledger
+            name: 望潮村善后补助台账
+            desc: 90 万补助来自鹭港化工“安全整改专项”；沈玉兰拒签，苏望山 0 元。
+            steps:
+              - type: narration
+                text: >-
+                  九户死者家属各十万，总额九十万；资金来源却不是市财政，
+                  而是鹭港化工集团“安全整改专项”转入财政专户，备注“代缴”。
+              - type: narration
+                text: >-
+                  沈玉兰一栏写着“家属沈知微拒签：先查暗管，再谈补助”；
+                  苏望山一栏写着“补助 0 元，家属无申请资格”。
+              - type: dialogue
+                speaker: linche
+                emotion: sad
+                text: 这不是抚恤，是把九条命折成九张收据。沈知微拒签的那一笔，才是她十五年后回来的原因。
+              - type: add_evidence
+                evidence: e27_relief_fund_ledger
+              - type: add_profile
+                profile: shen_yulan
+          - id: calllog
+            name: 市政府总值班室通话记录
+            desc: 2011-08-14 23:26 与 2026-09-18 22:06，陆鸿年两次打进周秉坤专线。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 总值班室的旧纸质登记和电子记录都在。2011 年火灾夜一次，2026 年案发夜又一次。
+              - type: narration
+                text: >-
+                  两次来电间隔十五年，接听终端都是 Z-01（常务副市长办公室）。
+                  2026 年次日凌晨 03:40，周办还通知北堤值守“别开闸”。
+              - type: add_evidence
+                evidence: e28_duty_call_record
+          - id: plug
+            name: 北堤暗管封堵施工单
+            desc: 2026-09-19 04:00 封管，备注“按老办法，先封后报”。
+            steps:
+              - type: narration
+                text: >-
+                  施工单签字栏里，市府办督办签字是周秉坤。
+                  备注只有八个字：按老办法，先封后报；不得取样、不得拍照。
+              - type: dialogue
+                speaker: linche
+                text: 他们封的不是一根旧管子，是 9 月 19 日凌晨还在排的废液。
+              - type: add_evidence
+                evidence: e29_plug_order
+          - id: gateline
+            name: 北堤值守日志
+            desc: 陈伯的原始值守页：2011 夜与 2026 凌晨，都有一辆车牌尾号 7 的黑色轿车。
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                emotion: sweat
+                text: 你们真把档案翻出来了……我记性不好，可那辆车尾号 7，我记了十五年。
+              - type: narration
+                text: >-
+                  2011-08-14 23:26 黑色轿车停在闸口；2026-09-19 04:00 市政应急车封管。
+                  两页纸的边缘都有周办秘书让他“别乱记”时留下的折痕，他偷偷留了原页。
+              - type: add_evidence
+                evidence: e30_gate_log
+              - type: add_profile
+                profile: chenbo
+          - id: notebook
+            name: 周秉坤工作笔记
+            desc: 黑色硬皮笔记本；2011 与 2026 两页写着同一个“老办法”。
+            steps:
+              - type: narration
+                text: >-
+                  2011-08-15 02:10：“仓库烧了，陆来电。省里下周查暗管。
+                  按老办法：先定纵火，再谈补助。苏家儿子在场，可用。”
+              - type: narration
+                text: >-
+                  2026-09-19 04:30：“暗管已封，尸体送北堤。按老办法，等潮退。”
+              - type: dialogue
+                speaker: linche
+                text: 同一支笔，同一句话。十五年里，他连处置步骤都懒得换。
+              - type: add_evidence
+                evidence: e31_zhou_work_note
+          - id: transcript
+            name: 批示抄录页
+            desc: 页脚“书记员 林澈 2011.09.03”，背面写着“我没敢交出去”。
+            steps:
+              - type: narration
+                text: >-
+                  泛黄抄录纸夹在旧卷宗第 7 页底稿后面。字迹年轻、用力，页脚签着书记员林澈。
+                  背面铅笔字是：“我没敢交给审判长。郑庭长说，留着，等一个愿意输的人。”
+              - type: dialogue
+                speaker: linche
+                emotion: sad
+                text: 十五年前我抄过它，也亲手把它放回了档案袋。今天该把它交出去了。
+              - type: add_evidence
+                evidence: e32_lin_transcript_2011
+          - id: outfall
+            name: 北堤暗管取样口
+            desc: 暗管废液苯系物与 2011 水样瓶同源，管壁树脂与肺水漆粒同批。
+            steps:
+              - type: dialogue
+                speaker: du
+                text: 2026 年 9 月 19 日凌晨的废液，苯系物和 2011 年水样瓶一致；管壁树脂和白鹭号船底漆同批。
+              - type: dialogue
+                speaker: linche
+                text: 十五年暗管没断。04:00 封管，是为了切断仍在排污的证据，不只是毁现场。
+              - type: add_evidence
+                evidence: e33_outfall_sample_2026
+      - type: mechanism
+        id: m_c5_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】用工具检查 2011 纪要的纸张水印与 2026 施工单的复写压痕。
+        rounds:
+          - prompt: 选择两种工具，确认两份文件各自的形成时间。
+            select: 2
+            correct: [t_xray, t_metal]
+            hint: X 光看纸张纤维里的水印；金属探测器找复写时的压痕和订书钉锈迹。
+            targets:
+              - { id: t_xray, name: X 光透视, tool: xray, desc: 看穿纸张纤维里的 2011-08-20 批次水印 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 在施工单第二联背面找到复写压痕与订书钉锈迹 }
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 检查血迹，与纸龄无关 }
+              - { id: t_toxin, name: 毒物检测, tool: toxin, desc: 检测食物饮水，与本案无关 }
+            success:
+              - type: narration
+                text: >-
+                  X 光显示纪要用的是 2011-08-20 印刷批次；金属探测器在施工单背面读出
+                  03:40 周办来电压痕。两份文件都不是事后补签的“普通程序”。
+      - type: mechanism
+        id: m_c5_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把档案里的散乱情报整理成三条必须追问的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_time, q_money, q_plug]
+            hint: 先问时间，再问钱，最后问凌晨四点封了什么。
+            targets:
+              - { id: q_time, name: “按老办法办”到底何时形成, desc: 2011-08-14 火灾，还是 2011-08-20 会议？ }
+              - { id: q_money, name: 九户补助的 90 万从哪来, desc: 市财政抚恤，还是化工集团“安全整改专项”？ }
+              - { id: q_plug, name: 2026-09-19 04:00 为什么封管, desc: 例行维护，还是切断暗管废液证据？ }
+              - { id: q_weather, name: 9 月 19 日会不会下雨, desc: 与档案无关 }
+              - { id: q_lunch, name: 档案室午饭吃什么, desc: 老鸦建议带鱼 }
+            success:
+              - type: narration
+                text: >-
+                  三条线汇成一句话：周秉坤不是“事后才知道”的老人，他把“老办法”
+                  从 2011 年的善后口径，复用到 2026 年的封管令。
+      - type: mechanism
+        id: m_c5_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】陈伯心里锁着两件事：一件是刻意瞒下的日志，一件是他十五年前不敢开的闸。
+        locks:
+          - id: c5_lock_red
+            level: red
+            text: 他故意藏起了 2011 年值守日志的原始页。
+            evidence: e30_gate_log
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。陈伯承认：2011 年那晚他看见黑色轿车停在闸口，车里人让他“别开闸”，
+                  他照做了；原始页他一直压在床板下，直到今天才敢拿出来。
+          - id: c5_lock_black
+            level: black
+            text: 他真正怕的不是周秉坤，是自己当年没敢开闸放走村民。
+        rounds:
+          - prompt: 黑锁不能强解，选择继续听陈伯说。
+            correct: [listen]
+            targets:
+              - { id: listen, name: 听陈伯说完 }
+              - { id: force, name: 强行撬开黑锁, desc: 黑锁不可用证物强解 }
+            success:
+              - type: narration
+                text: 陈伯低声说：“我守了十五年闸，那晚闸没开。现在你们把灯举高了，我总算看清了放闸的手。”
+        success:
+          - type: narration
+            text: 红锁解开，黑锁松了一道缝。陈伯愿意出庭作证。
+      - type: topics
+        prompt: 还有什么要问陈伯的？
+        character: chenbo
+        exitText: 问完了
+        topics:
+          - id: tp_c5_2011
+            name: 关于 2011 年那晚
+            desc: 你看见车里是谁了吗？
+            once: true
+            requiresEvidence: e30_gate_log
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                text: 我只看见尾号 7 和一只伸出来摆手的手。那只手戴着和周副市长一样的金表。
+              - type: dialogue
+                speaker: linche
+                text: 你记了十五年。
+          - id: tp_c5_2026
+            name: 关于 2026 封管
+            desc: 凌晨四点你接到谁的电话？
+            once: true
+            requiresEvidence: e28_duty_call_record
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                emotion: sad
+                text: 周办打来的，原话是“按老办法，先封后报，别开闸”。我听见“老办法”三个字，手就抖了。
+              - type: dialogue
+                speaker: laoya
+                text: 三个字用了十五年，连语气都没改。
+          - id: tp_c5_laoya
+            name: 关于旧档案
+            desc: 这些材料为什么现在才出现？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                text: 郑庭长上个月把档案柜钥匙交给叶姑娘，说该让潮水退一次了。
+              - type: dialogue
+                speaker: linche
+                text: 她也把自己写进了交换条件里。
+      - type: ask_evidence
+        prompt: 把关键证物拿给陈伯看，也许能补上值守日志缺的那几行。
+        character: chenbo
+        once: true
+        wrongText: 陈伯眯眼看了一会儿，摇摇头：这件东西和那晚的闸口对不上。
+        penalty: 1
+        answers:
+          - ref: evidence:e26_2011_meeting_minutes
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                emotion: shock
+                text: 8 月 20 日……那晚火都灭了六天，他们才开会写“按老办法办”？
+          - ref: evidence:e29_plug_order
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                emotion: sweat
+                text: 对，就是这张施工单。递给我看的人说“按老办法”，我才没敢拦市政车。
+              - type: set_flag
+                flag: c5_chen_confirms_plug
+          - ref: evidence:e31_zhou_work_note
+            steps:
+              - type: dialogue
+                speaker: chenbo
+                emotion: sad
+                text: 先定纵火，再谈补助……原来我那晚没开闸，也是被写进本子里的“办法”。
+      - type: gate
+        text: 第五章的关键证物或人物档案还不齐，先把档案室、暗管与工作室再查一遍。
+        fallback: investigation5
+        requiresEvidence: [e26_2011_meeting_minutes, e27_relief_fund_ledger, e28_duty_call_record, e29_plug_order, e30_gate_log, e31_zhou_work_note, e32_lin_transcript_2011, e33_outfall_sample_2026]
+        requiresProfiles: [zhou_bingkun, shen_yulan, chenbo]
+      - type: dialogue
+        speaker: linche
+        text: 材料齐了。明天开庭，我们把十五年前的“老办法”和今年的封管令放在同一张桌上。
+      - type: goto
+        scene: trial5_day1
+
+  - id: trial5_day1
+    title: 第五章·庭审第 1 天 · 批示不是纵火令
+    music: trial_tension
+    background: court
+    day: 7
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R21
+    steps:
+      - type: narration
+        text: >-
+          【第五章·庭审第 1 天】再审望潮村纵火案兼审周秉坤案。因原审判长郑砚秋涉及旧案，
+          省高院指定顾清担任审判长；郑砚秋今以证人身份出庭。
+      - type: add_profile
+        profile: guqing
+      - type: dialogue
+        speaker: guqing
+        text: 现在开庭。本庭审理望潮村“8·14”纵火案再审，并合并审查周秉坤在善后与封管中的责任。先传证人周秉坤。
+      - type: dialogue
+        speaker: zhou_bingkun
+        text: 我配合调查，但我要说明：十五年前我只是按程序签文件，具体执行是化工集团和下面的人。
+      - type: dialogue
+        speaker: ji
+        text: 检察员提醒证人：今天问的不只是十五年前，还有 2026 年 9 月 19 日凌晨的封管令。
+      - type: testimony
+        id: t5_zhou1
+        title: 周秉坤的陈述 · 那年只是按程序办
+        speaker: zhou_bingkun
+        health: 5
+        consult: 先核对“按老办法办”的形成时间，再核对九户补助资金的来源与沈玉兰的档案。
+        intro:
+          - type: narration
+            text: 周秉坤坐进证人席，把金边眼镜摘下擦了擦，像在审阅一份与自己无关的文件。
+        statements:
+          - id: t5_zhou1_s1
+            speaker: zhou_bingkun
+            text: 2011 年我签“按老办法办”时，望潮村还没有发生火灾，那只是依法拆迁的常规部署。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 批示残页没有落款日期，拆迁纪要的日期栏被锈迹盖住——你在回避哪一天？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: normal
+                text: 机关文件流转慢，后补日期很正常。
+          - id: t5_zhou1_s2
+            speaker: zhou_bingkun
+            text: 我不认识村医沈玉兰，也没见过她递什么水样报告。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 沈玉兰是望潮村村医，2011 年 7 月带着儿童血铅数据和水样报告找过常务副市长。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 每天来递材料的人那么多，我不可能每个都记得。
+          - id: t5_zhou1_s3
+            speaker: zhou_bingkun
+            text: 九名死者家属都签了补助；那是市财政正常抚恤，与鹭港化工没有任何关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 台账摘要里的“代缴”两个字，是谁让财政写的？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 财政科目的事，我不清楚。
+          - id: t5_zhou1_s4
+            speaker: zhou_bingkun
+            text: 2011 年 8 月 20 日那天我在省里开会，没主持过什么市长办公会。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 可纪要签发栏写着你的名字，列席名单还有陆鸿年。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 那……那是秘书统一盖的章。
+        rules:
+          - statement: t5_zhou1_s1
+            evidence: e26_2011_meeting_minutes
+            turnabout: B-R21
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这份纪要落款是 2011 年 8 月 20 日——火灾之后第六天！
+              - type: narration
+                text: >-
+                  麦……不，林澈把纪要举到投影下：议题是“望潮村 8·14 火灾善后”，
+                  决议是“按老办法办，注意影响；对外统一为拆迁纠纷引发意外”。
+              - type: dialogue
+                speaker: linche
+                text: 它不是事前纵火令，是事后封口令。把九条人命改写成“拆迁纠纷”，再拿补助封住家属的嘴。
+              - type: dialogue
+                speaker: guqing
+                text: 证人，你刚才说签批时火灾尚未发生。请解释纪要上的 8 月 20 日。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 那、那是善后纪要……火灾已经发生了，我签的是善后！
+            wrongText: 先看这份文件到底形成于哪一天，再谈它是不是事前部署。
+            penalty: 1
+          - statement: t5_zhou1_s2
+            evidence: profile:shen_yulan
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 人物档案写得很清楚：沈玉兰，望潮村村医，2011 年 7 月向市府递交地下水检测报告；报告签收人正是常务副市长。
+              - type: dialogue
+                speaker: shen_yulan
+                emotion: normal
+                text: （档案记录）她说：“我不是来要钱的。你们把管子堵了，孩子们就不用喝这个水。”
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: ……我签收过，但我没想到他们会烧仓库。
+            wrongText: 用人物档案确认沈玉兰的身份和她递交过什么。
+            penalty: 1
+          - statement: t5_zhou1_s3
+            evidence: e27_relief_fund_ledger
+            turnabout: B-R22
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！九户补助共九十万，全部来自鹭港化工“安全整改专项”，备注“代缴”！
+              - type: narration
+                text: >-
+                  林澈把台账翻到签名页：沈玉兰家属一栏写着“沈知微拒签：先查暗管，再谈补助”；
+                  苏望山一栏写着“补助 0 元，家属无申请资格”。
+              - type: dialogue
+                speaker: linche
+                text: 这不是抚恤，是封口费。拒签的沈知微成了十五年后必须闭嘴的人；顶罪的苏望山连收据都不配有。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 企业捐资帮助困难群众，有什么问题？钱又不是进了我的口袋！
+              - type: dialogue
+                speaker: linche
+                text: 钱没进你口袋，它进了你的“稳定报表”。九条命在报表上只是九笔已核销的支出。
+            wrongText: 补助资金的来源和沈玉兰、苏望山两栏的空白，才是动机所在。
+            penalty: 1
+          - statement: t5_zhou1_s4
+            evidence: e26_2011_meeting_minutes
+            reply:
+              - type: narration
+                text: >-
+                  纪要末页签到栏有周秉坤亲笔签名，会议主持栏也写着他的名字；
+                  列席人员第一行是鹭港化工董事长陆鸿年。
+              - type: dialogue
+                speaker: linche
+                text: 秘书可以盖章，但主持人的签名和会议记录不会自己长出来。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: ……我主持了。行了吧？我只是主持了一个善后会！
+            wrongText: 签到栏、主持栏、列席名单都能对应当天这场会。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：2011 年 8 月 20 日纪要形成于火灾之后。传唤第二位证人，郑砚秋。
+      - type: choice
+        prompt: 【B13 法官提问】审判长问：哪一份证据最直接证明“按老办法办”形成于火灾之后？
+        penalty: 1
+        options:
+          - text: 2011 年 8 月 20 日市长办公会纪要
+            correct: true
+            steps:
+              - type: dialogue
+                speaker: guqing
+                text: 正确。会议日期与火灾日期相差六天，且议题就是“8·14 火灾善后”。
+          - text: 2011 年 7 月的望潮村拆迁公告
+            correct: false
+            wrongText: 拆迁公告早于火灾，不能证明“按老办法办”是事后形成。
+          - text: 苏望山在狱中写下的遗书
+            correct: false
+            wrongText: 遗书能证明苏望山顶罪，却不能单独锁定纪要形成时间。
+      - type: testimony
+        id: t5_zheng
+        title: 郑砚秋的证言 · 批示的另一份抄件
+        speaker: zheng
+        health: 5
+        consult: 她说只有自己保管批示；旧卷宗页脚的 L.C. 是谁？查一查批示抄录页。
+        intro:
+          - type: narration
+            text: 郑砚秋没有穿法袍，只穿一件灰色外套。她走上证人席时，朝林澈点了一下头。
+        statements:
+          - id: t5_zheng_s1
+            speaker: zheng
+            text: 批示残页十五年来只有我一个人保管；林澈当年只是旁听书记员，什么都不知道。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你确定没有第二个人看过？
+              - type: dialogue
+                speaker: zheng
+                emotion: normal
+                text: 没有。我把它锁在档案柜最底层。
+          - id: t5_zheng_s2
+            speaker: zheng
+            text: 我交出批示，是因为沈知微的定时邮件先找到了我。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 她在邮件里写了什么？
+              - type: dialogue
+                speaker: zheng
+                emotion: sad
+                text: 她写：“郑庭长，你等的那个愿意输的律师，来了吗？”
+          - id: t5_zheng_s3
+            speaker: zheng
+            text: 2011 年我只按程序补了苏木证词的日期，没有参与调包消防鉴定。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 可卷宗第 7 页原始报告被换成杜衡的鉴定页，换页时间正好是你保管卷宗的那周。
+              - type: dialogue
+                speaker: zheng
+                emotion: sweat
+                text: 我看见了，却没有拦。那也是共谋。
+          - id: t5_zheng_s4
+            speaker: zheng
+            text: 我认罪。可我保留批示十五年，不是替自己赎罪，是替那个还相信程序的孩子留一条路。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那个孩子是谁？
+              - type: dialogue
+                speaker: zheng
+                emotion: sad
+                text: 你比谁都清楚，林律师。
+        rules:
+          - statement: t5_zheng_s1
+            evidence: e32_lin_transcript_2011
+            turnabout: B-R23
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！批示抄录页页脚写着“书记员 林澈 2011.09.03”——第二个人不是不知道，是我。
+              - type: narration
+                text: >-
+                  林澈把泛黄抄录页举过头顶；背面铅笔字被投影放大：
+                  “我没敢交给审判长。郑庭长说，留着，等一个愿意输的人。”
+              - type: dialogue
+                speaker: linche
+                emotion: sad
+                text: 十五年前我抄下了它，却把它放回档案袋。我不是旁观者，我是沉默的共犯。
+              - type: dialogue
+                speaker: linche
+                emotion: angry
+                text: 所以今天我站在这里，不是替谁翻案，是把我当年没敢交的那一页补交法庭。
+              - type: dialogue
+                speaker: guqing
+                text: 书记官记录：辩护人林澈与本案旧卷宗存在职务关联，但其主动提交原始抄件并申请回避此前程序，本庭准许继续履行辩护职责。
+            wrongText: 她说批示只有她保管；找一份能证明第二个人抄过批示的证物。
+            penalty: 1
+          - statement: t5_zheng_s3
+            evidence: e14_fire_report_2011
+            reply:
+              - type: narration
+                text: >-
+                  原始消防报告与现卷宗鉴定页并排投影：起火点从“村口化工仓库”被改成“苏家柴房”，
+                  换页压痕与郑砚秋签收的卷宗流转单同日。
+              - type: dialogue
+                speaker: zheng
+                emotion: sweat
+                text: 我签收了换页后的卷宗。我没有亲手改，却让错误合法地过了十五年。
+            wrongText: 她说只补了日期；用原始消防报告对照卷宗第 7 页。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭宣布休庭。明天上午继续开庭，审理 2026 年 9 月 18 日至 19 日的封管与毁灭证据经过。
+      - type: goto
+        scene: trial5_day2
+
+  - id: trial5_day2
+    title: 第五章·庭审第 2 天 · 潮水退干净
+    music: turnabout
+    background: court
+    day: 8
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R25
+    steps:
+      - type: narration
+        text: >-
+          【第五章·庭审第 2 天】刑一庭座无虚席。旁听席上有人举着望潮村九个名字的纸牌，
+          没有闪光灯，也没有直播。顾清敲下法槌，庭内安静得能听见雨停后的滴水声。
+      - type: dialogue
+        speaker: guqing
+        text: 继续开庭。先由辩护人申请，对被害人沈知微最后十一分钟的项链录像进行记忆重建。
+      - type: dialogue
+        speaker: linche
+        text: 审判长，我不是让死者回来作证。我只是请法庭听清，她在最后十一分钟里听到了什么。
+      - type: mechanism
+        id: m_c5_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用项链录像与物证修正沈知微最后十一分钟的主观感官，还原 22:06 的专线声音。
+        rounds:
+          - prompt: 视觉：沈知微最后看见的是北堤潮位尺，还是别的？
+            sense: 视觉
+            correct: [v_yacht]
+            hint: 肺水里有船底防污漆和白鹭号螺旋桨纤维。
+            targets:
+              - { id: v_yacht, name: 白鹭号船舷灯与救生衣反光, desc: 与螺旋桨纤维、船底漆吻合 }
+              - { id: v_dike, name: 北堤潮位尺, desc: 尸体被送回后潮水才推她到堤脚 }
+              - { id: v_clock, name: 停摆的手表表盘, desc: 遗物不在现场画面里 }
+            success:
+              - type: narration
+                text: 视觉修正：她最后看见的是白鹭号船舷灯，不是北堤潮位尺。第一现场在游艇旁。
+          - prompt: 听觉：落水声之外，项链还录到了什么？
+            sense: 听觉
+            correct: [a_order]
+            hint: 22:06 总值班室专线，听筒里只有一句话。
+            targets:
+              - { id: a_order, name: “按老办法办，先封管”, desc: 来自陆鸿年拨通的专线听筒 }
+              - { id: a_siren, name: 救护车警笛, desc: 录像里没有警笛声 }
+              - { id: a_gull, name: 海鸥叫, desc: 雨夜没有海鸥 }
+            success:
+              - type: narration
+                text: >-
+                  听觉修正：22:06，陆鸿年拨通市政府总值班室专线；听筒里传来周秉坤的声音：
+                  “按老办法办，先封管。”项链摄像头把这句命令录了下来。
+          - prompt: 触觉：她掌心最后攥着什么？
+            sense: 触觉
+            correct: [t_pendant]
+            hint: 证物清单把项链写成“损坏吊坠”。
+            targets:
+              - { id: t_pendant, name: 项链摄像头吊坠, desc: 落水后仍工作 11 分钟 }
+              - { id: t_usb, name: 旧案 U 盘, desc: 早已放进苏木外卖箱夹层 }
+              - { id: t_key, name: 档案柜钥匙, desc: 在郑砚秋处 }
+            success:
+              - type: narration
+                text: 触觉修正：她攥着项链摄像头，指腹一直压着录音键。她知道会有人替她按下播放。
+          - prompt: 嗅觉与味觉：她呛入的是北堤淤泥，还是别的？
+            sense: 味觉
+            correct: [m_diesel]
+            hint: 尸检与肺水报告写着柴油、防污漆颗粒，没有北堤硅藻。
+            targets:
+              - { id: m_diesel, name: 柴油、船底防污漆与港内海水, desc: 与肺水报告、暗管取样一致 }
+              - { id: m_mud, name: 北堤淤泥, desc: 肺水硅藻与北堤海水不符 }
+              - { id: m_rain, name: 雨水, desc: 无法解释漆粒与柴油 }
+            success:
+              - type: narration
+                text: 感官修正完成：北堤只是展示台，游艇是死亡现场，而 22:06 的封管命令来自市政府总值班室。
+      - type: dialogue
+        speaker: ji
+        text: 审判长，检察方补充说明：22:06 专线记录与项链录音相互印证。传证人周秉坤。
+      - type: testimony
+        id: t5_zhou2
+        title: 周秉坤的陈述 · 按老办法办，先封管
+        speaker: zhou_bingkun
+        health: 5
+        consult: 专线记录、凌晨施工单、工作笔记两页——他到底哪一句说“不知道”？
+        intro:
+          - type: narration
+            text: 周秉坤再次走上证人席。这一次他没有擦眼镜，手指一直按着证人席边缘。
+        statements:
+          - id: t5_zhou2_s1
+            speaker: zhou_bingkun
+            text: 2026 年 9 月 18 日案发夜，我在市政府直播会议，22:06 没有和陆鸿年通话，也不知道北堤死了人。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 总值班室记录里 22:06 那通 47 秒的专线，接听终端 Z-01 是哪间办公室？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 专线……可能是秘书代接。
+          - id: t5_zhou2_s2
+            speaker: zhou_bingkun
+            text: 北堤暗管封堵只是市政例行维护，凌晨四点的施工单是事后补签，我没有下令。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 施工单背面为什么有 03:40 周办来电记录压痕？陈伯的值守日志也写着“别开闸”。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: ……那是催他们注意安全。
+          - id: t5_zhou2_s3
+            speaker: zhou_bingkun
+            text: 我的工作笔记只记会议安排；“按老办法办”只是提醒干部注意工作方法，不是命令。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那为什么 2011 年那页写着“先定纵火，再谈补助。苏家儿子在场，可用”？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 那、那只是随手记的处置思路……
+          - id: t5_zhou2_s4
+            speaker: zhou_bingkun
+            text: 十五年前的事已经过去。就算有人死了，也是化工仓库意外和当时的制度局限，不是我一个人的责任。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你把“老办法”写进 2011 年纪要，又在 2026 年写进封管令，然后说它不是你？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 制度就是这样运转的。换谁坐在这个位置上，都会写“按老办法办”。
+        rules:
+          - statement: t5_zhou2_s1
+            evidence: e28_duty_call_record
+            turnabout: B-R24
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！2026 年 9 月 18 日 22:06，陆鸿年打进总值班室周秉坤专线，通话 47 秒！
+              - type: dialogue
+                speaker: linche
+                text: 同一分钟，项链摄像头录下你的声音：“按老办法办，先封管。”你说你不知道北堤死了人？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 一通电话而已……我只是让他先封住管子，别让污水再流出去！
+              - type: dialogue
+                speaker: linche
+                text: 命令里还有“先封后报”。封的是暗管，后报的是人命。
+            wrongText: 值班室专线记录能对上 22:06，也对应项链录音里的那句命令。
+            penalty: 1
+          - statement: t5_zhou2_s2
+            evidence: e29_plug_order
+            turnabout: B-R24
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！施工单 03:40 复写压痕来自周办，04:00 封管签字是你；备注写着“按老办法，先封后报，不得取样”！
+              - type: narration
+                text: >-
+                  林澈把陈伯的值守日志并排放上投影：03:40 周办来电要求“别开闸”，04:00 应急车进场。
+                  同一时段，暗管仍在排出与 2011 年水样同源的苯系物废液。
+              - type: dialogue
+                speaker: linche
+                text: 这不是例行维护。你在毁灭持续排污的证据，也在替 22:06 那通电话善后。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 我……我只是不想让十五年前的事再被翻出来。城市还要往前跑。
+            wrongText: 施工单的签字与 03:40 压痕，说明封管不是事后补签的例行维护。
+            penalty: 1
+          - statement: t5_zhou2_s3
+            evidence: e31_zhou_work_note
+            turnabout: B-R25
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！你的工作笔记 2011 年写着“先定纵火，再谈补助”，2026 年写着“封管，等潮退”——同一支笔，同一句“老办法”！
+              - type: narration
+                text: >-
+                  两页笔记并排放大：十五年前，把火灾改成拆迁纠纷；十五年后，把谋杀改成溺亡意外。
+                  步骤一模一样：先定性，再补文件，最后等潮水把证据送回来。
+              - type: dialogue
+                speaker: linche
+                text: 你不是一时起意的坏人。你把“老办法”做成模板，换多少个签字人都能重复使用。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 我……我以为只要每一步都有文件、有会议、有签字，就没有人能追到个人头上……
+              - type: dialogue
+                speaker: linche
+                text: 所以今天判的不能只是你一个人。要让“按老办法办”这四个字，不能再出现在下一份纪要里。
+            wrongText: 工作笔记 2011 与 2026 两页是同一套流程模板，不是随口的工作方法。
+            penalty: 1
+          - statement: t5_zhou2_s4
+            evidence: e27_relief_fund_ledger
+            reply:
+              - type: narration
+                text: >-
+                  台账上“鹭港化工安全整改专项代缴”、沈知微的“先查暗管，再谈补助”、
+                  苏望山的“0 元”，把“制度局限”还原成具体的人一笔一笔算过的账。
+              - type: dialogue
+                speaker: linche
+                text: 制度不是自己长出来的。是有人把九条命写成九笔支出，把拒签的人写成事故，把顶罪的人写成 0 元。
+            wrongText: “制度局限”不是抽象词；台账上每一栏都有具体签字和金额。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 证人陈述完毕。辩护人，是否还有补充？
+      - type: breakdown
+        speaker: zhou_bingkun
+        text: 我只是在每个文件上写“按老办法办”！我没想到潮水真的会退，没想到十五年后还有人把那张纸翻出来！
+      - type: mechanism
+        id: m_c5_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团中仍有人相信“周秉坤只是执行制度”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾依次是：纪要日期、九十万元来源、22:06 专线、凌晨封管、两页同笔迹的“老办法”。
+        rounds:
+          - prompt: 第一组矛盾：这份“老办法”到底形成于何时？
+            votes: 2
+            correct: [d1]
+            targets:
+              - { id: d1, name: 市长办公会纪要落款 8·20，火灾后第六天，议题是火灾善后 }
+              - { id: d2, name: 批示形成于火灾前，是事前拆迁部署 }
+              - { id: d3, name: 纪要日期是秘书笔误，不影响内容 }
+            success:
+              - type: narration
+                text: 翻转 2 票：所谓事前授权，是火灾后第六天的善后封口。
+          - prompt: 第二组矛盾：九十万元补助是谁出的钱？
+            votes: 2
+            correct: [d4]
+            targets:
+              - { id: d4, name: 鹭港化工“安全整改专项”代缴；沈玉兰拒签，苏望山 0 元 }
+              - { id: d5, name: 市财政正常抚恤，九户一视同仁 }
+              - { id: d6, name: 沈知微拒签只是个人情绪，与暗管无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：九条命被写成企业出资的维稳支出，拒签者成了目标。
+          - prompt: 第三组矛盾：2026 年 22:06 周秉坤在哪里？
+            votes: 2
+            correct: [d7]
+            targets:
+              - { id: d7, name: 总值班室专线记录 22:06 接听 Z-01，项链录音同步出现“按老办法办，先封管” }
+              - { id: d8, name: 周秉坤在直播会议全程在线，不可能接电话 }
+              - { id: d9, name: 专线是秘书代接，周秉坤完全不知情 }
+            success:
+              - type: narration
+                text: 翻转 2 票：直播是预录，22:06 的命令来自周秉坤办公室。
+          - prompt: 第四组矛盾：凌晨四点为什么封堵暗管？
+            votes: 2
+            correct: [d10]
+            targets:
+              - { id: d10, name: 04:00 施工单由周秉坤督办签字，备注“先封后报，不得取样”；陈伯日志记录 03:40 周办来电 }
+              - { id: d11, name: 封管是例行维护，与案件无关 }
+              - { id: d12, name: 施工单是事后补签，04:00 没有任何人在场 }
+            success:
+              - type: narration
+                text: 翻转 2 票：封管是为切断仍在排污的暗管证据，而非维护。
+          - prompt: 第五组矛盾：“老办法”只是口头禅，还是可复制的处置模板？
+            votes: 2
+            correct: [d13]
+            targets:
+              - { id: d13, name: 工作笔记 2011“先定纵火，再谈补助”与 2026“封管，等潮退”同一笔迹同一流程 }
+              - { id: d14, name: 只是工作方法的口头禅，没有具体指令 }
+              - { id: d15, name: 全是制度局限，不能归责于任何签字人 }
+            success:
+              - type: narration
+                text: 翻转 2 票：这不是一个人的失手，是一套被反复复用的行政模板。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。听证席上，举着九个名字纸牌的人慢慢站起来；
+              顾清没有敲法槌，只让书记员把“按老办法办”四个字完整记入庭审笔录。
+      - type: verdict
+        result: not_guilty
+        title: 撤销原判，苏望山无罪
+        text: >-
+          本庭宣判：撤销 2011 年望潮村纵火案原判，苏望山系救火者，宣告无罪；
+          周秉坤利用“老办法”组织事后补批、以企业资金置换补助、于 2026 年 9 月 19 日凌晨
+          下令封堵暗管并毁灭取样条件，当庭移送检察机关另案追诉。
+          陆鸿年、韩峙维持此前判决并数罪并罚；郑砚秋、杜衡因主动交出原始材料、当庭作证，依法从轻处理。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 闭庭。望潮村九名死者的名字，从今天起写回判决书正文，不再写成“善后支出”。
+      - type: dialogue
+        speaker: linche
+        emotion: sad
+        text: 十五年前我没敢交出的那页纸，今天终于念完了。
+      - type: dialogue
+        speaker: sumu
+        emotion: normal
+        text: 爸，你可以回家了。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
-    music: sad
+    music: victory
     background: north_dike
-    day: 5
+    day: 8
     location: 北堤 · 退潮
     steps:
       - type: narration
-        text: 退潮后的北堤露出十五年前的排污暗管，像一道结痂的伤疤。
+        text: 退潮后的北堤露出十五年前的排污暗管，封管水泥还湿着，像一道刚刚结痂的伤疤。
       - type: dialogue
         speaker: linche
         text: 今天赢的不是正义，是证据。正义要等潮水退干净，才看得见底下那根管子。
       - type: dialogue
         speaker: sumu
-        text: 你们一直叫我“杀人犯的儿子”。可我爸是去救人的。
+        text: 你们一直叫我“杀人犯的儿子”。可我爸是去救人的。今天判决书终于也这么写了。
+      - type: dialogue
+        speaker: zheng
+        emotion: normal
+        text: 林澈，十五年前我没替你把那页纸递上去。今天你替我递完了。
+      - type: dialogue
+        speaker: linche
+        text: 不是替你。是替下一个还会抄下批示的年轻书记员，让他不用再锁十五年。
       - type: narration
-        text: 林澈把沈知微最后一封信折好，放进西装内袋。
+        text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”

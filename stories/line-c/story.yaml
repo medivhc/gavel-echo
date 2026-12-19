@@ -1,15 +1,15 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 九章 · 45 反转（20 主反转 + 第五章 5 反转 + 第六章 5 反转 + 第七章 5 反转 + 第八章 5 反转 + 第九章 5 反转）
+# 十章 · 50 反转（20 主反转 + 第五至十章各 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五、六、七、八、九章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
-# C-R31 ~ C-R35 为第七章新增，C-R36 ~ C-R40 为第八章新增，C-R41 ~ C-R45 为第九章新增；
-# 第 5/10/15/20/25/30/35/40/45 条 level=chapter。
+# C-R31 ~ C-R35 为第七章，C-R36 ~ C-R40 为第八章，C-R41 ~ C-R45 为第九章，
+# C-R46 ~ C-R50 为第十章终局审判；第 5/10/15/20/25/30/35/40/45/50 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20、第五章 C-R25、第六章 C-R30、第七章 C-R35、第八章 C-R40 与第九章 C-R45 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20 及第五至第十章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -19,16 +19,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 6
+  version: 7
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
-    她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
+    她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿一个又一个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 45 反转大纲，九章结构：会说话的死者 / 月亮失窃案 /
-    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴
-    （第五至九章含完整调查与两日庭审台本）。
+    本文件为 50 反转大纲，十章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
+    最后一次返场的谢幕（第五至十章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -206,6 +206,37 @@ characters:
     art: { kind: portrait, palette: amber, seed: 2835, hair: bald, outfit: "#4a3f2a", accent: "#e8d9a8", accessory: beard }
     aliases: [终审庭主审, 审判长先生]
 
+  - id: laok
+    name: 老K
+    color: "#4a4a6a"
+    side: center
+    art: { kind: portrait, palette: steel, seed: 2936, hair: short, outfit: "#3a3a52", accent: "#d9c7a8", accessory: none }
+    aliases: [腹语师老K, 最后一位返场演员, 死者老K]
+  - id: dongzong
+    name: 董座
+    color: "#7a2f3a"
+    side: right
+    art: { kind: portrait, palette: burgundy, seed: 3037, hair: short, outfit: "#3b1f2a", accent: "#d9b44a", accessory: glasses }
+    aliases: [董总, 回声娱乐董事长, 终局被告]
+  - id: yizheng
+    name: 医正
+    color: "#2f7d7a"
+    side: left
+    art: { kind: portrait, palette: teal, seed: 3038, hair: short, outfit: "#e8f0ef", accent: "#2f7d7a", accessory: glasses }
+    aliases: [值班医生, 急救医生]
+  - id: baizhuli
+    name: 白助理
+    color: "#6b6f78"
+    side: right
+    art: { kind: portrait, palette: silver, seed: 3039, hair: short, outfit: "#2b2f38", accent: "#f4f4f4", accessory: glasses }
+    aliases: [白手套, 董座特别助理]
+  - id: haomi
+    name: 郝秘
+    color: "#8a6d3b"
+    side: left
+    art: { kind: portrait, palette: amber, seed: 3040, hair: bun, outfit: "#5a4a35", accent: "#e8d6b0", accessory: glasses }
+    aliases: [董事会秘书, 董座秘书]
+
 backgrounds:
   - id: bg_c1_dressing
     name: 回声大剧院·化妆间
@@ -291,6 +322,19 @@ backgrounds:
   - id: bg_c9_appraisal_room
     name: 回声市·终审证据鉴定室
     art: { kind: workshop, palette: cyan, seed: 228 }
+
+  - id: bg_c10_theatre_dressing
+    name: 回声大剧院·老K化妆间
+    art: { kind: theater, palette: amber, seed: 229 }
+  - id: bg_c10_memory_studio
+    name: 回声娱乐·记忆存档室
+    art: { kind: server_room, palette: cyan, seed: 230 }
+  - id: bg_c10_board_archive
+    name: 回声娱乐集团·董事会档案室
+    art: { kind: evidence_room, palette: burgundy, seed: 231 }
+  - id: bg_c10_supreme_court
+    name: 回声市·终局法庭
+    art: { kind: courtroom, palette: oak, seed: 232 }
 
 evidence:
   - id: receipt_book
@@ -1581,6 +1625,210 @@ evidence:
     art: { kind: document, palette: steel, seed: 443 }
     tags: [document, evidence]
 
+  - id: c10_retrial_petition
+    name: 终局再审申请书
+    desc: 小柯提交的再审申请，称在父亲老K的人偶里发现了一枚“回声记忆卡”。
+    detail: >-
+      《终局再审申请书》：申请人小柯，请求对老K演出事故案启动终局再审。
+      附页列明新证据：“回声记忆卡”一枚、老K最后返场录像、以及一份被涂改过的死亡证明。
+      申请书背面有一行小柯的笔迹：“最后一场演出，是谁关了急救灯？”
+      页脚编号被人用黑笔涂掉，只剩“D-10”两个字符。
+    art: { kind: document, palette: steel, seed: 444 }
+    tags: [document, motive]
+  - id: c10_group_registry
+    name: 回声娱乐集团股权登记
+    desc: 回声娱乐集团董事长、实际控制人是董座；巧合部已改制为“意外采购部”。
+    detail: >-
+      《回声娱乐集团股权登记档案》：董事长、实际控制人董座，持股 68%。
+      集团组织架构图显示：原“回声娱乐·巧合部”于三年前改制为“意外采购部”，
+      负责人一栏写着“董事长直管”，办公室在剧院顶层 VIP-1。
+      档案还列明子公司“回声记忆科技”，专门生产植入式“回声记忆卡”。
+    art: { kind: register, palette: burgundy, seed: 445 }
+    tags: [document, identity]
+  - id: c10_hire_contract
+    name: 《笑话采购及演出配合协议》
+    desc: 甲方是回声娱乐意外采购部，乙方阿梗；采购内容写着“老K告别演出事故一次”。
+    detail: >-
+      《笑话采购及演出配合协议》：甲方“回声娱乐集团·意外采购部”，乙方阿梗；
+      采购内容：“老K告别演出事故一次（鸽羽过敏触发）”，配合事项包括狗哨放飞与后台引导。
+      报酬 30 万元，分两笔支付；经办人签章为“董座”，附件标注“白手套交接”。
+      协议签订日期在老K演出前三天。
+    art: { kind: document, palette: olive, seed: 446 }
+    tags: [document, motive]
+  - id: c10_kickback_ledger
+    name: 金笑奖买奖账本
+    desc: 账本记录 20 名评委收受“参评费”，老K拒绝退钱并留下录音。
+    detail: >-
+      《金笑奖买奖账本》：20 名评委分别收取 2 万至 10 万元“参评费”，总额 186 万元。
+      老K的名字旁用红笔写着：“已交 20 万，拒绝撤回举报，威胁曝光。”
+      页边有董座批注两个字：“处理。”账本最后一页贴着老K的录音备份编号。
+    art: { kind: receipt, palette: amber, seed: 447 }
+    tags: [document, motive]
+  - id: c10_insurance_policy
+    name: 老K演出意外险保单
+    desc: 老K的“演出意外险”受益人是回声娱乐集团，保额 1200 万元。
+    detail: >-
+      《演出意外险保单》：被保险人老K，受益人“回声娱乐集团文化基金”，保额 1200 万元。
+      特别条款：“因表演事故、舞台机关或演出期间突发疾病身故，全额赔付至集团文化基金。”
+      保单附件有董座签字，签署日期比老K死亡早一周。
+    art: { kind: document, palette: steel, seed: 448 }
+    tags: [document, motive]
+  - id: c10_death_order
+    name: 意外采购单 D-10
+    desc: 采购单写明目标老K、触发方式“鸽羽+狗哨+关闭急救灯”、批准人董座。
+    detail: >-
+      《意外采购单》编号 D-10：目标“老K”；触发方式“鸽羽 + 狗哨 + 关闭急救灯”；
+      执行人“阿梗”；批准人“董座”；预算 30 万元；日期为演出前三天。
+      单据下方盖着“回声娱乐集团·意外采购部”公章，与集团股权登记档案中的部门章一致。
+    art: { kind: document, palette: violet, seed: 449 }
+    tags: [document, motive]
+  - id: c10_suicide_note
+    name: “老K遗书”
+    desc: 遗书落款演出前夜，但墨迹形成于死亡后六小时，纸张是演出排期表背面。
+    detail: >-
+      “遗书”全文：“我对不起观众，先走一步。老K。”
+      纸张是演出排期表背面，边缘还印着“21:07 灯光熄灭”的场次备注。
+      墨迹检测显示形成时间在死亡后六小时；落款的“我”字收笔带印刷体特征，
+      与老K平时手写签名的笔压不一致。
+    art: { kind: document, palette: amber, seed: 450 }
+    tags: [document, evidence]
+  - id: c10_death_cert
+    name: 老K原始死亡证明
+    desc: 死亡时间 21:07，死因急性过敏；家属签字栏被涂改，急救笔被换。
+    detail: >-
+      《居民死亡医学证明书》：死亡时间 21:07，死因“急性过敏伴支气管痉挛”。
+      医生备注栏手写：“到场时急救笔已被换成喷墨整蛊笔，急救灯处于关闭状态。”
+      “家属签字”栏被涂改，原签名隐约可见“董”字；死亡证明编号与 D-10 采购单相同。
+    art: { kind: document, palette: cyan, seed: 451 }
+    tags: [document, evidence]
+  - id: c10_return_footage
+    name: 老K最后返场录像
+    desc: 老K谢幕时对侧幕喊“你答应过不关灯”，背景出现一只白手套。
+    detail: >-
+      未剪辑的返场录像：21:00 老K回到舞台，对着侧幕说：“你答应过不关灯。”
+      21:03 侧幕出现一只白手套，随后舞台灯与急救指示灯同时熄灭；
+      21:07 老K倒地，画面角落闪过“董”字胸牌的反光。
+      录像没有剪辑时间戳，原始文件创建于演出前三天。
+    art: { kind: tape, palette: violet, seed: 452 }
+    tags: [evidence, identity]
+  - id: c10_memory_chip
+    name: 老K的回声记忆卡
+    desc: 植入式记忆卡记录了老K最后 0.8 秒，卡面印着“ECHO MEMORY · DONG”。
+    detail: >-
+      小柯从“小K”人偶服夹层中取出的指甲盖大小芯片，卡面印着“ECHO MEMORY · DONG”。
+      芯片记录老K最后 0.8 秒的视觉、听觉、触觉、味觉与体感。
+      数据未经剪辑，但需要按五感顺序重建才能读取完整画面。
+    art: { kind: tape, palette: cyan, seed: 453 }
+    tags: [evidence, cognition]
+  - id: c10_whistle_spectrum
+    name: 狗哨频谱报告
+    desc: 20:45 的狗哨信号来自剧院顶层 VIP-1 包厢，不是后台道具间。
+    detail: >-
+      声学频谱报告：20:45:10 出现 20kHz 狗哨信号，强度为阿梗道具狗哨的三倍；
+      声源定位在剧院顶层 VIP-1 包厢，而非后台道具间。
+      信号波形与第一章物证“阿梗的狗哨”同源，但发射设备功率更大。
+    art: { kind: photo, palette: cyan, seed: 454 }
+    tags: [document, evidence]
+  - id: c10_obit_draft
+    name: 预写讣告
+    desc: 讣告发布时间 20:30，比老K死亡早 37 分钟；编辑账号是 ECHO-DONG-01。
+    detail: >-
+      回声娱乐官网后台的预写讣告：“著名腹语师老K昨晚演出中不幸离世。”
+      定时发布时间 20:30，比老K死亡时间 21:07 早 37 分钟；
+      最后编辑账号“ECHO-DONG-01”，标题字号已按“头条”排好。
+    art: { kind: document, palette: gray, seed: 455 }
+    tags: [document, motive]
+  - id: c10_stage_schedule
+    name: 老K告别演出排期表
+    desc: 20:45 一栏写着“鸽群放飞（意外采购部）”，21:07 写着“灯光熄灭（急救）”。
+    detail: >-
+      《老K告别演出排期表》：20:30 老K返场；20:45 鸽群放飞（意外采购部）；
+      21:00 谢幕；21:07 灯光熄灭（急救）。
+      其中“意外采购部”和“灯光熄灭（急救）”两行是后来用红笔改的，修改笔迹与董座签字一致。
+    art: { kind: document, palette: amber, seed: 456 }
+    tags: [document, evidence]
+  - id: c10_vent_log
+    name: 道具间通风口维护记录
+    desc: 20:15 通风口被从外打开，少一颗螺丝；维修人签名“DONG”。
+    detail: >-
+      《道具间通风口维护记录》：20:15 通风口挡板被从走廊一侧打开，少一颗固定螺丝。
+      维修人签名“DONG”，备注“确保鸽羽进入化妆间”。
+      记录时间在老K进入化妆间前十五分钟。
+    art: { kind: document, palette: amber, seed: 457 }
+    tags: [document, evidence]
+  - id: c10_medical_log
+    name: 老K过敏急救记录
+    desc: 20:50 急救灯被关，21:05 急救笔被换成喷墨笔，值班护士被调走。
+    detail: >-
+      剧院医务室急救记录：20:50 急救指示灯被人从走廊电闸关闭；
+      21:05 急救箱内的肾上腺素笔被换成“SQUIRT”喷墨整蛊笔；
+      值班护士留言“被临时调去 VIP 包厢”，签字栏写着“董”。
+    art: { kind: document, palette: cyan, seed: 458 }
+    tags: [document, evidence]
+  - id: c10_board_minutes
+    name: 回声娱乐董事会纪要
+    desc: 纪要写明老K掌握买奖证据，同意启动 D-10 意外采购，董座签字。
+    detail: >-
+      《回声娱乐集团董事会纪要》：议题“老K掌握金笑奖买奖证据，拟公开曝光”。
+      决议：“同意启动 D-10 意外采购，授权董事长董座全权执行。”
+      表决结果 7 票通过，董座签字；会议日期在演出前三天。
+    art: { kind: document, palette: steel, seed: 459 }
+    tags: [document, motive]
+  - id: c10_asset_trust
+    name: 回声娱乐资产信托合同
+    desc: 信托受益人是董座；老K死亡后其剧场 IP 与剧院产权归集团，含 1 元回购条款。
+    detail: >-
+      《回声娱乐资产信托合同》：受益人为董座；若老K因演出事故身故，
+      “老K剧场”IP、剧院产权及全部演出录像归回声娱乐集团，
+      集团有权以 1 元象征性对价回购老K家属持有的剩余份额。
+    art: { kind: document, palette: burgundy, seed: 460 }
+    tags: [document, motive]
+  - id: c10_payroll_shell
+    name: 空壳公司工资表
+    desc: 空壳公司“回音文化服务”向阿梗支付 30 万“演出配合费”，董座审批。
+    detail: >-
+      《回音文化服务有限公司工资表》：阿梗 30 万元“演出配合费”；
+      包打听 5 万元“观众见证费”；公司唯一股东为回声娱乐集团。
+      所有付款审批人签名均为董座，付款日期在演出前两天。
+    art: { kind: receipt, palette: amber, seed: 461 }
+    tags: [document, motive]
+  - id: c10_bribe_receipt
+    name: 金笑奖买奖收据
+    desc: 老K交 20 万“参评费”，背面手写“假”；收款方是回声娱乐金笑奖组委会。
+    detail: >-
+      《金笑奖参评费收据》：付款人老K，金额 20 万元，收款方“回声娱乐·金笑奖组委会”。
+      备注“保送决赛”；背面有老K手写的一个大字：“假。”
+      收据编号与买奖账本第 17 页记录一致。
+    art: { kind: receipt, palette: amber, seed: 462 }
+    tags: [document, motive]
+  - id: c10_signal_log
+    name: 顶层包厢遥控信号日志
+    desc: 20:45:10 从 VIP-1 发射 20kHz 狗哨信号，操作卡 DONG-01。
+    detail: >-
+      剧院遥控设备日志：20:45:10，频道 9 发射 20kHz 信号，持续 8 秒；
+      操作卡号“DONG-01”，设备位置“顶层 VIP-1 包厢”。
+      日志与狗哨频谱报告、阿梗的狗哨物证完全吻合。
+    art: { kind: receipt, palette: cyan, seed: 463 }
+    tags: [document, evidence]
+  - id: c10_memory_backup
+    name: 老K记忆备份
+    desc: 原始备份里老K说“你敢关灯，我就让全场看见”，随后一只白手套关上门。
+    detail: >-
+      老K记忆卡的原始备份：老K的声音说：“董座，你买奖的钱我留着；
+      你敢关灯，我就让全场看见。”随后画面出现一只白手套关门，
+      急救指示灯熄灭；背景音里有人低声说：“返场结束。”
+    art: { kind: tape, palette: violet, seed: 464 }
+    tags: [evidence, identity]
+  - id: c10_final_curtain
+    name: “最后一次返场”舞台机关图
+    desc: 机关图标明白手套在侧幕关闭急救灯，签名董座。
+    detail: >-
+      《“最后一次返场”舞台机关图》：双层幕布、侧幕暗门、顶部鸽笼与急救灯电闸位置。
+      侧幕暗门旁手写批注：“白手套在此关闭急救灯。”
+      图纸右下角签名“董座”，盖章“回声娱乐集团”。
+    art: { kind: document, palette: amber, seed: 465 }
+    tags: [document, motive]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -2639,6 +2887,128 @@ turnabouts:
     setupRefs:
       - scene:c9_investigation_atlas
       - scene:c9_trial_day2
+
+  - id: C-R46
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B3]
+    title: 阿梗不是主谋，只是被回声娱乐“意外采购部”雇佣的触发器
+    description: >-
+      玩家以为老K案在第一章已经结案，阿梗是唯一凶手；其实《笑话采购及演出配合协议》
+      写明甲方是“回声娱乐集团·意外采购部”，采购内容是“老K告别演出事故一次”，
+      报酬 30 万元由空壳公司“回音文化服务”支付，审批人是董座。阿梗当庭翻供：
+      他只负责狗哨和引鸽子，关闭急救灯、预写讣告、伪造遗书都有人接手。
+      伏笔：雇佣合同、空壳公司工资表、买奖收据、阿梗当庭翻供。
+      笑点：一份叫“笑话采购”的合同，采购的不是笑话，是一条人命；甲方还贴心地给事故起了编号。
+    scene: c10_trial_day1
+    hintRefs:
+      - evidence:c10_hire_contract
+      - evidence:c10_payroll_shell
+      - evidence:c10_bribe_receipt
+      - statement:c10_t2_s2
+    setupRefs:
+      - scene:c10_investigation_theatre
+      - scene:c10_investigation_studio
+      - evidence:c10_hire_contract
+
+  - id: C-R47
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, B3, B8]
+    title: “老K遗书”是死后六小时伪造的：墨迹、排期表背面与死亡证明对不上
+    description: >-
+      玩家以为老K留下遗书、是自杀或早有预感；其实“遗书”写在演出排期表背面，
+      墨迹形成于死亡后六小时，“我”字收笔带印刷体特征，与老K笔压不符；
+      原始死亡证明显示死因是急性过敏伴支气管痉挛，急救笔被换、急救灯被关。
+      遗书不是死者最后的自白，而是凶手用来遮住“意外采购”的幕布。
+      伏笔：遗书、死亡证明、急救记录、排期表背面。
+      笑点：凶手连遗书都只肯用排期表背面省纸，结果背面正好印着“21:07 灯光熄灭”。
+    scene: c10_trial_day1
+    hintRefs:
+      - evidence:c10_suicide_note
+      - evidence:c10_death_cert
+      - evidence:c10_medical_log
+      - evidence:c10_stage_schedule
+      - statement:c10_t6_s2
+    setupRefs:
+      - scene:c10_investigation_theatre
+      - evidence:c10_suicide_note
+
+  - id: C-R48
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A5, A7, B4, B6, B9]
+    title: 小柯当庭翻供：父亲最后看到的不是阿梗，而是白手套和董座胸牌
+    description: >-
+      玩家以为小柯只是第一章里躲在人偶服中的受惊女孩；其实她一直保留着老K的“回声记忆卡”。
+      她当庭翻供，承认自己之前只说了“阿梗进过后台”，却不敢说侧幕里还有一只白手套。
+      记忆卡与原始备份重建出最后 0.8 秒：老K对董座说“你敢关灯，我就让全场看见”，
+      随后白手套关门、急救灯熄灭，背景音有人说“返场结束”。
+      伏笔：记忆卡、记忆备份、返场录像、小柯翻供。
+      笑点：小柯说她之前不是撒谎，是“只说了能活到第二天的那部分”。
+    scene: c10_trial_day2
+    hintRefs:
+      - evidence:c10_memory_chip
+      - evidence:c10_memory_backup
+      - evidence:c10_return_footage
+      - evidence:c10_final_curtain
+      - statement:c10_t7_s2
+    setupRefs:
+      - scene:c10_investigation_theatre
+      - evidence:c10_memory_chip
+
+  - id: C-R49
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A7, A9, B2, B13]
+    title: 狗哨信号来自顶层 VIP 包厢：预写讣告与遥控日志证明谋杀是预谋
+    description: >-
+      玩家以为狗哨是阿梗在后台随手吹的；其实频谱定位显示 20:45:10 的 20kHz 信号
+      来自剧院顶层 VIP-1 包厢，操作卡号 DONG-01，强度是阿梗道具狗哨的三倍。
+      官网讣告在 20:30 已定时发布——比老K死亡早 37 分钟，编辑账号 ECHO-DONG-01。
+      伏笔：狗哨频谱、遥控信号日志、预写讣告、第一章的狗哨物证。
+      笑点：讣告比死亡早三十七分钟，连新闻都要抢首发，只是抢错了方向。
+    scene: c10_trial_day2
+    hintRefs:
+      - evidence:c10_whistle_spectrum
+      - evidence:c10_signal_log
+      - evidence:c10_obit_draft
+      - statement:c10_t8_s2
+    setupRefs:
+      - scene:c10_investigation_studio
+      - evidence:c10_obit_draft
+
+  - id: C-R50
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A10, B9, B10, B15]
+    title: 终局幕后是回声娱乐董事长董座：买奖、保单、董事会与“死亡订单”全部指向他
+    description: >-
+      玩家以为老K之死是过气艺人的演出意外，或者只是阿梗的嫉妒；其实董座因老K掌握
+      “金笑奖买奖账本”并拒绝封口，召开董事会启动 D-10 意外采购：以“演出意外险”
+      1200 万保额和 1 元回购剧场 IP 的信托合同获利，并安排阿梗、白手套、预写讣告、
+      伪造遗书和关闭急救灯。最终记忆重建还原老K最后 0.8 秒，麦秆以五组矛盾完成最终辩论，
+      听证团 10 票全部翻转，董座谋杀与伪造证据罪名成立，老K的“最后一次返场”终于谢幕。
+      伏笔：股权登记、董事会纪要、死亡订单、保单、资产信托、记忆备份、舞台机关图。
+      笑点：一个把所有流程都做成表格的集团，最后败在一张“返场录像”和一枚指甲盖大的记忆卡上。
+    scene: c10_trial_day2
+    hintRefs:
+      - evidence:c10_group_registry
+      - evidence:c10_board_minutes
+      - evidence:c10_death_order
+      - evidence:c10_insurance_policy
+      - evidence:c10_asset_trust
+      - evidence:c10_memory_backup
+      - evidence:c10_final_curtain
+      - statement:c10_t12_s1
+    setupRefs:
+      - scene:c10_investigation_board
+      - scene:c10_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -13166,14 +13536,2759 @@ scenes:
           大厅外，钟楼传来整点的钟声，清脆、平稳，一声接一声。麦秆抬头数了数，这一次，
           钟声后面没有图鉴的销量，只有广场上人们的说话声、脚步声和笑声。
           她低头看着手里的文件袋，忽然觉得，证据编号上那行小字比平时更像真相。
+      - type: narration
+        text: >-
+          三天后，小柯抱着一只“小K”人偶服走进麦秆的办公室。人偶服心口的夹层里，
+          露出一枚指甲盖大小的芯片，卡面印着一行小字：“ECHO MEMORY · DONG”。
+          “麦律师，他们说我爸爸是自杀。”小柯把一张再审申请书放在桌上，
+          “可这枚芯片里，还留着他最后 0.8 秒没说完的话。”
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 那就让老K把最后 0.8 秒说完。第十次开庭，我们审的不是阿梗——是整座回声娱乐。
+      - type: goto
+        scene: c10_investigation_theatre
+
+  - id: c10_investigation_theatre
+    title: 第十章·调查段（一）：老K的化妆间
+    background: bg_c10_theatre_dressing
+    day: 11
+    location: 回声大剧院·老K化妆间
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十章·调查段（一）】终审结束一周后，回声大剧院后台重新亮起了灯。
+          老K的化妆间门上还贴着封条，封条边缘却被人从里面掀开了一角。
+          小柯站在门口，怀里抱着“小K”人偶服，手里攥着一张写满字的再审申请书。
+          “麦律师，我爸爸不是自杀。他最后一场演出，是有人替他关了灯。”
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 我整理爸爸的人偶服时，在夹层里摸到一枚芯片。上面印着“ECHO MEMORY · DONG”。
+          我不知道它录了什么，只知道爸爸每次上台前都会把它贴在心口。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 回声记忆卡？集团子公司“回声记忆科技”的产品。能记录最后 0.8 秒的五感数据，
+          需要按视觉、听觉、触觉、味觉和体感重建，才能读成完整画面。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 那就从这间化妆间开始查。老K的最后一场演出，是谁买了票、谁关了灯，票据都还在吧？
+      - type: add_profile
+        profile: laok
+      - type: investigation
+        prompt: 调查老K化妆间。查清再审申请、演出排期、通风口、急救箱、遗书与记忆卡。
+        required: [makeup_table, prop_room, medical_cabinet, puppet_trunk]
+        spots:
+          - id: makeup_table
+            name: 化妆台与再审申请
+            desc: 台面上摊着终局再审申请书和一张被红笔改过的演出排期表。
+            steps:
+              - type: narration
+                text: >-
+                  化妆台镜子裂了一道缝，缝里卡着一张小柯的再审申请书。
+                  旁边是《老K告别演出排期表》：20:30 返场，20:45 鸽群放飞，21:00 谢幕，
+                  21:07 灯光熄灭。后两行被人用红笔改写，墨迹很新。
+              - type: dialogue
+                speaker: chenmo
+                text: 20:45 后面括号写着“意外采购部”，21:07 后面写着“灯光熄灭（急救）”。
+                  演出排期表不是流程表，是采购单。有人把杀人写进了舞台流程。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 再审申请书背面也写着“D-10”。小柯，你爸爸去世那晚，你看到谁进过侧幕？
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sweat
+                text: 我……我只看见阿梗。其他人我都没看清。
+              - type: add_evidence
+                evidence: c10_retrial_petition
+              - type: add_evidence
+                evidence: c10_stage_schedule
+          - id: prop_room
+            name: 道具间与通风口
+            desc: 道具间的通风口少了一颗螺丝，墙角压着舞台机关图。
+            steps:
+              - type: narration
+                text: >-
+                  道具间里堆着老K历年用过的木偶和鸽笼。通风口挡板歪着，少了一颗螺丝，
+                  螺丝孔边缘有新的划痕。墙角压着一张《“最后一次返场”舞台机关图》，
+                  标注了侧幕暗门、顶部鸽笼与急救灯电闸。
+              - type: dialogue
+                speaker: chenmo
+                text: 维护记录写着 20:15 有人从走廊一侧打开挡板，签名“DONG”，备注“确保鸽羽进入化妆间”。
+                  老K 20:30 才进化妆间，通风口提前十五分钟就被打开了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 机关图的侧幕暗门旁还写着一行字：“白手套在此关闭急救灯。”签名是董座。
+              - type: add_evidence
+                evidence: c10_vent_log
+              - type: add_evidence
+                evidence: c10_final_curtain
+          - id: medical_cabinet
+            name: 医务室急救箱
+            desc: 急救箱里只剩一支喷墨整蛊笔，旁边压着一张皱巴巴的“遗书”。
+            steps:
+              - type: narration
+                text: >-
+                  医务室急救箱被翻得乱七八糟：肾上腺素笔不见了，只剩一支印着“SQUIRT”的喷墨笔。
+                  急救记录写着 20:50 急救灯被关、21:05 急救笔被换，值班护士被临时调去 VIP 包厢。
+                  记录本里夹着一张“遗书”，纸张背面居然是演出排期表的复写联。
+              - type: dialogue
+                speaker: chenmo
+                text: 遗书写在排期表背面，落款“演出前夜”，但墨迹边缘有扩散，像刚写不久。
+                  更巧的是，排期表背面正好印着“21:07 灯光熄灭（急救）”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 所以这封“遗书”是在灯光熄灭之后写的。写遗书的人，比老K更清楚他几点死。
+              - type: add_evidence
+                evidence: c10_medical_log
+              - type: add_evidence
+                evidence: c10_suicide_note
+          - id: puppet_trunk
+            name: 人偶服夹层与旧摄像带
+            desc: “小K”人偶服夹层里藏着记忆卡，箱底还有一盘未剪辑的返场录像。
+            steps:
+              - type: narration
+                text: >-
+                  小柯把“小K”人偶服平铺在地上，从心口夹层里取出一枚指甲盖大小的芯片。
+                  箱底还有一盘标着“返场·未剪”的摄像带。录像里，老K在 21:00 回到舞台，
+                  对着侧幕说：“你答应过不关灯。”21:03 一只白手套出现，随后灯光熄灭。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 爸爸每次返场都会说这句。他说只要灯亮着，观众就能看见他手里的木偶。
+                  可是那天灯灭了，他倒下去的时候，手里还攥着“小K”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 记忆卡和录像都在。小柯，这一次，我们让老K把最后 0.8 秒说完。
+              - type: add_evidence
+                evidence: c10_return_footage
+              - type: add_evidence
+                evidence: c10_memory_chip
+      - type: mechanism
+        id: m_c10_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】检查遗书墨迹、通风口螺丝与记忆卡封条。
+        rounds:
+          - prompt: 选择三种工具，分别检查遗书墨迹、通风口挡板与记忆卡芯片。
+            select: 3
+            correct: [t_uv, t_lens, t_meta]
+            hint: 墨迹看形成时间，挡板看划痕与螺丝，芯片看写入日志。
+            targets:
+              - { id: t_uv, name: 紫外灯与墨迹测龄仪, desc: 测定遗书墨迹形成时间 }
+              - { id: t_lens, name: 高倍放大镜, desc: 观察通风口螺丝划痕 }
+              - { id: t_meta, name: 芯片元数据读取器, desc: 读取记忆卡写入时间与设备号 }
+              - { id: t_toxin, name: 毒物检测试剂, desc: 遗书纸张不含毒物 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 现场没有血迹 }
+            success:
+              - type: narration
+                text: >-
+                  紫外灯显示遗书墨迹形成于老K死亡后六小时；放大镜下通风口螺丝有从走廊侧撬动的划痕；
+                  芯片元数据写入时间为演出前三天的“集团批量初始化”，设备编号 DONG-01。
+      - type: topics
+        prompt: 要问小柯或陈默什么？
+        character: xiaoke
+        exitText: 问完了
+        topics:
+          - id: tp_c10_father
+            name: 关于老K的最后一场演出
+            desc: 老K为什么在谢幕后又返场？
+            once: true
+            requiresEvidence: c10_stage_schedule
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                text: 爸爸说有人买了“金笑奖”，他留了收据。那天他本来要在大屏幕上放出来，
+                  可导演突然说要加一段返场。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 加返场不是给观众看的，是给“21:07 灯光熄灭”留时间。
+          - id: tp_c10_tape
+            name: 关于返场录像
+            desc: 录像里的白手套是谁？
+            once: true
+            requiresEvidence: c10_return_footage
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                text: 我只看清一只白手套，还有他胸口反光的“董”字。可是我不敢说，
+                  我怕说了以后，连爸爸的木偶都保不住。
+              - type: dialogue
+                speaker: chenmo
+                text: 白手套、董字胸牌、VIP 包厢，这些线索已经够申请调取集团档案了。
+          - id: tp_c10_memory
+            name: 关于记忆卡
+            desc: 记忆卡里到底录了什么？
+            once: true
+            requiresEvidence: c10_memory_chip
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                text: 爸爸说，人上台前心跳最快的那 0.8 秒，会把真话一起录进去。
+                  他从不让别人碰这枚卡，除了……董座来过后台那次。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 那就把记忆卡带回存档室，按五感重建。老K会替自己作证。
+      - type: ask_evidence
+        prompt: 把证物拿给小柯看。
+        character: xiaoke
+        once: true
+        wrongText: 小柯摇摇头：这件证物和爸爸的最后一场演出对不上。
+        answers:
+          - ref: evidence:c10_memory_chip
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 这是爸爸的卡。卡面那行“DONG”，是董座来后台那天之后才多出来的。
+              - type: set_flag
+                flag: c10_exposed_chip
+          - ref: evidence:c10_suicide_note
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: angry
+                text: 这不是爸爸的字。爸爸写“我”字从不带钩，这张纸上的“我”像打印机刻出来的。
+              - type: set_flag
+                flag: c10_exposed_note
+      - type: gate
+        text: 化妆间的关键证物还没集齐。再审申请书、排期表、通风记录、机关图、急救记录、遗书、录像和记忆卡，一样都不能少。
+        fallback: c10_investigation_theatre
+        requiresEvidence: [c10_retrial_petition, c10_stage_schedule, c10_vent_log, c10_final_curtain, c10_medical_log, c10_suicide_note, c10_return_footage, c10_memory_chip]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 化妆间看完了。接下来去回声娱乐的记忆存档室——记忆卡、讣告和狗哨信号，应该都在那里。
+      - type: goto
+        scene: c10_investigation_studio
+  - id: c10_investigation_studio
+    title: 第十章·调查段（二）：记忆存档室
+    background: bg_c10_memory_studio
+    day: 11
+    location: 回声娱乐·记忆存档室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十章·调查段（二）】回声娱乐大厦地下二层，记忆存档室的灯永远亮着。
+          一整面墙的磁带柜嗡嗡作响，中央屏幕上滚动着“回声记忆卡·已备份”的绿色字样。
+          陈默把老K的记忆卡插进读取槽，屏幕跳出一行提示：
+          “检测到原始备份一份，未剪辑。是否按五感重建？”
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 先别急着播放。存档室里还有死亡证明、狗哨频谱、讣告后台和人事档案。
+          如果董座要买一场“意外”，所有手续都会在这里留下副本。
+      - type: add_profile
+        profile: yizheng
+      - type: investigation
+        prompt: 调查记忆存档室。查清死亡证明、狗哨频谱、讣告后台、信号日志、雇佣合同与保单。
+        required: [memory_terminal, audio_lab, newsroom_backend, hr_archive]
+        spots:
+          - id: memory_terminal
+            name: 记忆读取终端
+            desc: 终端里存着老K记忆备份与原始死亡证明扫描件。
+            steps:
+              - type: narration
+                text: >-
+                  终端显示老K记忆备份：原始文件未剪辑，创建于演出前三天。
+                  旁边是《居民死亡医学证明书》扫描件：死亡时间 21:07，死因急性过敏伴支气管痉挛；
+                  医生备注“急救笔被换成喷墨笔，急救灯关闭”；家属签字栏隐约透出“董”字。
+              - type: dialogue
+                speaker: chenmo
+                text: 死亡证明上的时间，和返场录像、排期表完全对得上。21:07，灯灭，人倒。
+                  可这份证明的家属签字栏，为什么会有“董”字？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 因为签字的人根本没打算让家属看。把原始备份和死亡证明都带上。
+              - type: add_evidence
+                evidence: c10_memory_backup
+              - type: add_evidence
+                evidence: c10_death_cert
+          - id: audio_lab
+            name: 声学分析台
+            desc: 频谱显示狗哨信号来自顶层 VIP-1 包厢，操作卡 DONG-01。
+            steps:
+              - type: narration
+                text: >-
+                  声学分析台上并排放着第一章的狗哨物证与剧院遥控日志。
+                  频谱报告显示：20:45:10 出现 20kHz 狗哨信号，强度是阿梗道具狗哨的三倍；
+                  声源定位在顶层 VIP-1 包厢。设备日志的操作卡号是 DONG-01。
+              - type: dialogue
+                speaker: chenmo
+                text: 阿梗在后台吹狗哨，最多让鸽子飞起来；可 VIP 包厢这一声，是拿着扩音器给全剧院下命令。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 顶层包厢、DONG-01、20kHz。董座坐在最好的位置，看自己买的“意外”准时上演。
+              - type: add_evidence
+                evidence: c10_whistle_spectrum
+              - type: add_evidence
+                evidence: c10_signal_log
+          - id: newsroom_backend
+            name: 新闻后台
+            desc: 讣告在 20:30 已定时发布，比死亡早 37 分钟；编辑账号 ECHO-DONG-01。
+            steps:
+              - type: narration
+                text: >-
+                  新闻后台的定时发布队列里躺着一条未发出的讣告：
+                  “著名腹语师老K昨晚演出中不幸离世。”发布时间 20:30，
+                  最后编辑账号 ECHO-DONG-01，标题字号已经按“头条”排好。
+                  文件夹里还夹着老K交“参评费”的收据，背面写着一个“假”字。
+              - type: dialogue
+                speaker: chenmo
+                text: 20:30 发讣告，21:07 才死亡。提前三十七分钟把死讯写好的编辑，
+                  不是未卜先知，是看过采购单。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 收据背面这个“假”字，是老K留给金笑奖的评语。董座大概觉得，留评语的人不该活到颁奖礼。
+              - type: add_evidence
+                evidence: c10_obit_draft
+              - type: add_evidence
+                evidence: c10_bribe_receipt
+          - id: hr_archive
+            name: 人事与保险档案柜
+            desc: 柜里锁着《笑话采购协议》和老K的“演出意外险”保单。
+            steps:
+              - type: narration
+                text: >-
+                  人事档案柜里，《笑话采购及演出配合协议》甲方写着“回声娱乐集团·意外采购部”，
+                  乙方阿梗，采购内容“老K告别演出事故一次”，报酬 30 万元，经办人签章“董座”。
+                  旁边是《老K演出意外险保单》：受益人回声娱乐集团文化基金，保额 1200 万元。
+              - type: dialogue
+                speaker: chenmo
+                text: 一边花 30 万买事故，一边收 1200 万保额。这笔买卖的利润率，算盘看了都要沉默。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 合同、保单、讣告、频谱，全都指向同一间顶层办公室。接下来去董事会档案室，找那份“同意执行”的纪要。
+              - type: add_evidence
+                evidence: c10_hire_contract
+              - type: add_evidence
+                evidence: c10_insurance_policy
+      - type: mechanism
+        id: m_c10_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】把“买奖曝光→意外采购→演出事故→保险与 IP 回收”的链条按顺序排好。
+        rounds:
+          - prompt: 选出四个关键节点，重建董座从买奖到灭口的流程。
+            select: 4
+            correct: [r1, r2, r3, r4]
+            hint: 先有买奖账本，再有董事会授权，然后才是演出事故与资产回收。
+            targets:
+              - { id: r1, name: 老K交 20 万参评费并掌握买奖账本，拒绝封口, desc: 金笑奖买奖收据背面写着“假” }
+              - { id: r2, name: 董事会通过 D-10 意外采购，董座签字, desc: 7 票通过，授权董事长全权执行 }
+              - { id: r3, name: 演出当晚狗哨、鸽羽、关闭急救灯同时触发, desc: 20:45 VIP 包厢信号，21:07 灯灭 }
+              - { id: r4, name: 集团获得 1200 万保险金并 1 元回购老K剧场 IP, desc: 资产信托与保单 }
+              - { id: r5, name: 老K主动把剧场捐给观众, desc: 与信托合同相反 }
+              - { id: r6, name: 阿梗买下整个回声娱乐集团, desc: 阿梗连合同尾款都还没结清 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：老K买奖留证→董事会启动 D-10→演出事故→保险金与 IP 回收。
+                  链条的每一环都有董座的签字，只有最后一环写着“意外”。
+      - type: topics
+        prompt: 要问陈默什么？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c10_insurance
+            name: 关于 1200 万保单
+            desc: 谁会为一场演出买这么高的意外险？
+            once: true
+            requiresEvidence: c10_insurance_policy
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 投保人是集团，受益人是集团文化基金，连“舞台机关”都写进赔付条款。
+                  这不是保险，是给谋杀准备的对账单。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 他们连老K怎么死都提前选好了：舞台事故。这样保险赔得顺，讣告也写得顺。
+          - id: tp_c10_obit
+            name: 关于预写讣告
+            desc: 为什么讣告比死亡早 37 分钟？
+            once: true
+            requiresEvidence: c10_obit_draft
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 因为董座要在 20:30 确认“头条”排期。讣告一旦定时，老K就必须在 21:07 死。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一个连死讯都要抢首发的人，最后会败在发布时间上。
+          - id: tp_c10_whistle
+            name: 关于狗哨
+            desc: 狗哨信号为什么来自 VIP 包厢？
+            once: true
+            requiresEvidence: c10_whistle_spectrum
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 阿梗的狗哨只是把鸽子引到通风口；VIP 包厢的遥控信号，才是让鸽子同时起飞、
+                  把老K围在化妆间里的那一声。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 所以阿梗只是台上的傀儡，拉线的人在包厢里。
+      - type: ask_evidence
+        prompt: 把证物拿给陈默看。
+        character: chenmo
+        once: true
+        wrongText: 陈默看了一眼：这件证物在存档室里对不上号。
+        answers:
+          - ref: evidence:c10_signal_log
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 20:45:10，VIP-1，DONG-01。时间、地点、操作人，三个字段一个不少。
+              - type: set_flag
+                flag: c10_exposed_signal
+          - ref: evidence:c10_hire_contract
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 合同里的“白手套交接”是附件三。看来白手套不是比喻，是岗位。
+      - type: gate
+        text: 存档室的关键证物还没集齐。记忆备份、死亡证明、频谱、信号日志、讣告、买奖收据、雇佣合同和保单都要拿到。
+        fallback: c10_investigation_studio
+        requiresEvidence: [c10_memory_backup, c10_death_cert, c10_whistle_spectrum, c10_signal_log, c10_obit_draft, c10_bribe_receipt, c10_hire_contract, c10_insurance_policy]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 最后去董事会档案室。我要看那份董事会纪要，看看是谁投票同意“处理”老K的。
+      - type: goto
+        scene: c10_investigation_board
+  - id: c10_investigation_board
+    title: 第十章·调查段（三）：董事会档案室
+    background: bg_c10_board_archive
+    day: 11
+    location: 回声娱乐集团·董事会档案室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十章·调查段（三）】回声娱乐集团顶层，董事会档案室的落地窗外是整个回声市。
+          董座站在长桌尽头，手里端着一杯没有加冰的茶，像在等一份早就签好的文件。
+          “麦律师，老K的事我很遗憾。但集团每一步都合法合规，你可以查。”
+      - type: add_profile
+        profile: dongzong
+      - type: add_profile
+        profile: baizhuli
+      - type: add_profile
+        profile: haomi
+      - type: dialogue
+        speaker: dongzong
+        emotion: smile
+        text: 我是董座，回声娱乐集团董事长。老K是我们最优秀的艺人，集团为他的离开深感痛心。
+          至于什么“意外采购部”，我从没听说过。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 没听说过？那这份《股权登记》里的“董事长直管”，是哪位董事长直管的？
+      - type: investigation
+        prompt: 调查董事会档案室。查清股权登记、董事会纪要、D-10 采购单、空壳工资表、资产信托与买奖账本。
+        required: [board_vault, procurement_desk, trust_safe]
+        spots:
+          - id: board_vault
+            name: 董事会档案柜
+            desc: 档案柜里有集团股权登记和董事会纪要，纪要上写着“启动 D-10 意外采购”。
+            steps:
+              - type: narration
+                text: >-
+                  《回声娱乐集团股权登记档案》：董事长、实际控制人董座，持股 68%；
+                  原“巧合部”三年前改制为“意外采购部”，负责人一栏写着“董事长直管”，办公室在顶层 VIP-1。
+                  旁边是《董事会纪要》：老K掌握买奖证据，同意启动 D-10 意外采购，7 票通过，董座签字。
+              - type: dialogue
+                speaker: chenmo
+                text: 董事长直管、7 票通过、董座签字。董座刚才说他没听说过意外采购部，
+                  可这个部门的负责人栏写的就是他。
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 集团部门很多，我不可能每个都记得。签字是秘书放好的，我只是例行公事。
+              - type: add_evidence
+                evidence: c10_group_registry
+              - type: add_evidence
+                evidence: c10_board_minutes
+          - id: procurement_desk
+            name: 采购部办公桌
+            desc: 桌上放着 D-10 意外采购单和空壳公司工资表。
+            steps:
+              - type: narration
+                text: >-
+                  《意外采购单 D-10》：目标老K；触发方式“鸽羽 + 狗哨 + 关闭急救灯”；
+                  执行人阿梗；批准人董座；预算 30 万元。
+                  夹在下面的《回音文化服务有限公司工资表》显示：阿梗 30 万“演出配合费”，
+                  包打听 5 万“观众见证费”，所有付款审批人都是董座。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 董座，你说不认识阿梗。可你批给他的 30 万，比老K一辈子的演出费都高。
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 那是……那是采购部正常的外部服务费。阿梗是喜剧演员，我们买他的笑话。
+              - type: dialogue
+                speaker: chenmo
+                text: 买笑话买到“关闭急救灯”，这笑话够冷的。
+              - type: add_evidence
+                evidence: c10_death_order
+              - type: add_evidence
+                evidence: c10_payroll_shell
+          - id: trust_safe
+            name: 资产信托保险柜
+            desc: 保险柜里有资产信托合同和金笑奖买奖账本，信托受益人写着董座。
+            steps:
+              - type: narration
+                text: >-
+                  《回声娱乐资产信托合同》：受益人董座；若老K因演出事故身故，
+                  “老K剧场”IP、剧院产权及全部演出录像归集团，集团有权以 1 元回购家属剩余份额。
+                  旁边是《金笑奖买奖账本》：20 名评委收受参评费，老K交了 20 万并拒绝撤回举报，
+                  董座在页边批注“处理”。
+              - type: dialogue
+                speaker: chenmo
+                text: 1 元回购剧场 IP，1200 万保险金，外加买奖账本永远闭嘴。
+                  董座，这不是“遗憾”，这是一份算得很清楚的资产回收计划。
+              - type: dialogue
+                speaker: dongzong
+                emotion: angry
+                text: 合同是法务写的，账本是财务记的，我从没下过什么命令！你们有证据就拿出来！
+              - type: add_evidence
+                evidence: c10_asset_trust
+              - type: add_evidence
+                evidence: c10_kickback_ledger
+      - type: mechanism
+        id: m_c10_mental_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把董事会档案室里的线索整理成三条必须当庭追问的主线。
+        rounds:
+          - prompt: 选出三条最关键的主线。
+            select: 3
+            correct: [q_purchase, q_money, q_asset]
+            hint: 谁下的命令？谁付的钱？谁最后拿到资产？
+            targets:
+              - { id: q_purchase, name: 董座直管意外采购部并签发 D-10, desc: 股权登记、董事会纪要、死亡订单 }
+              - { id: q_money, name: 空壳公司付阿梗 30 万、包打听 5 万, desc: 工资表与付款审批 }
+              - { id: q_asset, name: 老K死后集团拿 1200 万保额并 1 元回购 IP, desc: 保单与资产信托 }
+              - { id: q_tea, name: 董座喝什么茶, desc: 不加冰，加枸杞 }
+              - { id: q_weather, name: 顶层窗外是否下雨, desc: 与案子无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条主线：董座直管并签发 D-10、集团通过空壳公司付款、老K死后集团回收保险金与 IP。
+                  麦秆把档案装进证物袋：“明天终局法庭，让董座逐条解释。”
+      - type: topics
+        prompt: 要问董座什么？
+        character: dongzong
+        exitText: 问完了
+        topics:
+          - id: tp_c10_registry
+            name: 关于股权登记
+            desc: 股权登记上的“董事长直管”是什么意思？
+            once: true
+            requiresEvidence: c10_group_registry
+            steps:
+              - type: dialogue
+                speaker: dongzong
+                text: 就是挂个名。集团业务这么多，我不可能每个部门都亲自管。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 挂名挂到 D-10 采购单的批准人，董座，你这个“挂名”握着实权。
+          - id: tp_c10_note
+            name: 关于买奖账本
+            desc: 账本上“处理”两个字是谁写的？
+            once: true
+            requiresEvidence: c10_kickback_ledger
+            steps:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: “处理”是财务术语，意思是“处理账目”，不是处理人。你们律师不要咬文嚼字。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 财务术语后面紧跟着 D-10 意外采购单，董座，你们的财务术语真血腥。
+          - id: tp_c10_asset
+            name: 关于资产信托
+            desc: 为什么老K一死，集团就能 1 元回购剧场 IP？
+            once: true
+            requiresEvidence: c10_asset_trust
+            steps:
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 那是法务的模板……1 元只是象征性对价，表示集团愿意承接老K的债务。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 承接债务用 1 元，承接 1200 万保额用 0 元。董座，你的象征性真会挑地方。
+      - type: ask_evidence
+        prompt: 把证物拿给董座看。
+        character: dongzong
+        once: true
+        wrongText: 董座推了推眼镜：这件东西和集团的经营无关。
+        answers:
+          - ref: evidence:c10_death_order
+            steps:
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 这份采购单……我没见过。批准人签名是伪造的，我的签名没有这么工整。
+              - type: set_flag
+                flag: c10_exposed_d10
+          - ref: evidence:c10_final_curtain
+            steps:
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: 机关图上的字……是舞台总监写的！白手套只是普通道具，台上经常用！
+      - type: gate
+        text: 董事会档案室的关键证物还没集齐。股权登记、董事会纪要、D-10 采购单、空壳工资表、资产信托和买奖账本都要拿到。
+        fallback: c10_investigation_board
+        requiresEvidence: [c10_group_registry, c10_board_minutes, c10_death_order, c10_payroll_shell, c10_asset_trust, c10_kickback_ledger]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 董座，明天终局法庭见。这一次，不是集团审老K，是老K的最后一场返场审集团。
+      - type: goto
+        scene: c10_trial_day1
+  - id: c10_trial_day1
+    title: 第十章·终局审判第 1 天：死者的最后一次返场
+    background: bg_c10_supreme_court
+    day: 12
+    location: 回声市·终局法庭
+    music: court_open
+    turnabout: C-R46
+    steps:
+      - type: narration
+        text: >-
+          【第十章·终局审判第 1 天】终局法庭。穹顶的灯全部亮着，连旁听席最后一排都坐满了人。
+          被告席上，董座穿着深色西装，胸前的“回声娱乐”徽章擦得发亮。
+          原告席上，小柯抱着“小K”人偶服；麦秆把再审申请书、死亡证明和记忆卡并排放在桌上。
+          主审审判敲下法槌，回声在穹顶下荡了三圈。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 终局再审现在开庭。申请人小柯，请求对老K演出事故案启动再审。
+          被告：回声娱乐集团董事长董座。案由：涉嫌以“演出意外”名义谋杀老K、
+          伪造遗书、预写讣告并骗取保险金。先由申请人陈述。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 审判长，第一章我们抓到了阿梗，以为案子结了。可老K的女儿在父亲的人偶服里找到了这枚记忆卡。
+          它记录的不是老K怎么死，而是谁在他最后 0.8 秒里关了灯。
+      - type: dialogue
+        speaker: dongzong
+        emotion: smile
+        text: 审判长，我对老K的离世深表遗憾。但阿梗已经认罪，集团也配合调查过。
+          现在凭一枚来历不明的芯片重开终审，恐怕只会打扰死者安宁。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 打扰死者安宁的，不是芯片，是提前三十七分钟写好的讣告。
+          本庭作为终局监督检察官，请求传唤第一位证人。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许。传包打听。
+      - type: narration
+        text: >-
+          包打听穿着一件印着“观众见证人”的旧马甲走上证人席，手里还攥着那本卷了边的场记本。
+          他先朝董座点了点头，又赶紧把目光移开，像怕被人看见自己在数酬劳。
+      - type: dialogue
+        speaker: baodating
+        emotion: smug
+        text: 审判长，我包打听那晚就在后台门口守着！我亲眼看见只有阿梗一个人进去，
+          绝对没有第二个人进过老K的化妆间！
+      - type: testimony
+        id: c10_t1
+        title: 包打听的证言 · 后台只有阿梗一个人
+        speaker: baodating
+        health: 4
+        consult: 包打听说只有阿梗进过后台。可通风口是谁在 20:15 打开的？排期表上的红笔字是谁改的？他那 5 万块又是什么费？
+        statements:
+          - id: c10_t1_s1
+            speaker: baodating
+            text: 案发那晚我在后台门口守着呢，从头到尾只有阿梗一个人进去过，绝对没有第二个人！
+            hint: 道具间通风口维护记录上，20:15 是谁从走廊一侧打开挡板？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我把门守得死死的，连只苍蝇都飞不进去——啊不，鸽子不算！
+              - type: dialogue
+                speaker: chenmo
+                text: 门守住了，通风口呢？通风口可从走廊那边开。
+          - id: c10_t1_s2
+            speaker: baodating
+            text: 演出排期表上 20:45 是鸽群放飞，那只是舞台效果，跟杀人一点关系都没有！
+            hint: 排期表上 20:45 和 21:07 两行被红笔改成了什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 鸽子飞出来多喜庆啊！观众都喜欢，老K也喜欢……大概。
+              - type: dialogue
+                speaker: chenmo
+                text: 观众喜欢鸽子，可没让鸽子把老K堵在化妆间里。
+          - id: c10_t1_s3
+            speaker: baodating
+            text: 我收了 5 万块，那是观众见证费，不是封口费！我作证完全出于公心！
+            hint: 空壳公司“回音文化服务”的工资表上，包打听那 5 万写的是什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 观众见证费嘛，就是见证观众有多爱老K……这钱拿得光明正大！
+              - type: dialogue
+                speaker: chenmo
+                text: 光明正大到要从一家空壳公司的账上走？
+        rules:
+          - statement: c10_t1_s1
+            evidence: c10_vent_log
+            reply:
+              - type: narration
+                text: >-
+                  维护记录投影：20:15，道具间通风口挡板被从走廊一侧打开，少一颗螺丝；
+                  维修人签名“DONG”，备注“确保鸽羽进入化妆间”。
+              - type: dialogue
+                speaker: chenmo
+                text: 20:15 打开通风口，老K 20:30 才进化妆间。开门的人根本没进化妆间，
+                  他只要在走廊上拧掉一颗螺丝就够了。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 啊？我以为……我以为那是道具组通风！签名 DONG 是谁？我不认识！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：后台入口之外，通风口在 20:15 被从走廊一侧打开。证人继续。
+            wrongText: 包打听说没人进后台，可通风口是从走廊打开的。找那份记录“DONG”签名的通风口维护记录。
+            penalty: 1
+          - statement: c10_t1_s2
+            evidence: c10_stage_schedule
+            reply:
+              - type: narration
+                text: >-
+                  排期表投影：20:45 一栏被红笔改成“鸽群放飞（意外采购部）”；
+                  21:07 一栏改成“灯光熄灭（急救）”。两行红笔笔迹与董座的签字笔画一致。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 舞台效果会写“意外采购部”？舞台效果会单独标“急救”？
+                  包打听，这不是节目单，是事故流程表。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我只负责照着单子念流程……红笔是后来才加上去的！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：排期表 20:45 与 21:07 两栏被红笔改写为“意外采购部”与“灯光熄灭（急救）”。记入笔录。
+            wrongText: 用那张把 20:45 改成“意外采购部”、21:07 改成“灯光熄灭（急救）”的排期表击穿。
+            penalty: 1
+          - statement: c10_t1_s3
+            evidence: c10_payroll_shell
+            reply:
+              - type: narration
+                text: >-
+                  《回音文化服务有限公司工资表》投影：包打听 5 万元，名目“观众见证费”；
+                  阿梗 30 万元，名目“演出配合费”；唯一股东为回声娱乐集团，
+                  所有付款审批人签名均为董座。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 包打听，你见证的不是观众，是董座的付款审批。5 万块让你把“只有阿梗”念了一整年。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我、我招了！是董座让我盯住后台，别让人靠近医务室！他说只是怕记者乱拍！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭记录：证人收取 5 万元“见证费”，并受董座指示看守后台。证人可以下去了。
+            wrongText: 包打听不是出于公心；用那张写着他 5 万元“观众见证费”、董座审批的空壳公司工资表击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我以后再也不敢当“见证人”了。老K的化妆间，那晚真的不像只有一个人在布局……
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 包打听，你至少还肯说。下一位证人，大概连合同都不肯认。
+      - type: narration
+        text: >-
+          阿梗被带上证人席时，台下一阵骚动。他剃短了头发，身上那件“鸽子笑话之王”的T恤洗得发白。
+          他先看了一眼董座，又低头盯着自己的手，像在数一根看不见的线。
+      - type: dialogue
+        speaker: ageng
+        emotion: sad
+        text: 我叫阿梗。第一章我已经认了，是我用狗哨引鸽子，害老K过敏。
+          但今天我要说清楚：我只做了我做过的那部分。
+      - type: testimony
+        id: c10_t2
+        title: 阿梗的证言 · 我只偷了笑话
+        speaker: ageng
+        health: 4
+        consult: 阿梗说没人指使、没签协议、没拿钱。空壳工资表上那 30 万是什么？《笑话采购协议》的甲方又是谁？
+        statements:
+          - id: c10_t2_s1
+            speaker: ageng
+            text: 我只偷了老K的笑话，没人指使我，也没人给我钱。我就是嫉妒他比我红。
+            hint: 空壳公司工资表上，阿梗那 30 万元的发放名目是什么？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: sad
+                text: 我这种人，哪有人会花钱请我？我就是个说笑话的，偷完还得自己跑。
+              - type: dialogue
+                speaker: chenmo
+                text: 说笑话的偷笑话，账户里却多出 30 万“演出配合费”。阿梗，你跑得挺贵。
+          - id: c10_t2_s2
+            speaker: ageng
+            text: 我根本不认识董座，更没签过什么《笑话采购协议》！你们别想把脏水泼到集团身上！
+            hint: 《笑话采购及演出配合协议》的甲方是谁、采购内容是什么、经办人签章是谁？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: sweat
+                text: 我连董座长什么样都是电视上看的，怎么可能签协议？
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 你连合同都不认识，却知道要替他撇清。阿梗，台本背得比第一章还熟。
+          - id: c10_t2_s3
+            speaker: ageng
+            text: 狗哨是我一个人在后台吹的，哪有什么遥控信号？你们有本事找出第二只狗哨！
+            hint: 20:45:10 的狗哨信号来自哪里？操作卡号是什么？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: normal
+                text: 我肺活量好，吹得响！一只狗哨就能让全剧院的鸽子起飞！
+              - type: dialogue
+                speaker: chenmo
+                text: 肺活量再大，也吹不出 20kHz 的远程信号和 VIP 包厢定位。
+        rules:
+          - statement: c10_t2_s1
+            evidence: c10_payroll_shell
+            reply:
+              - type: narration
+                text: >-
+                  工资表投影：阿梗 30 万元，名目“演出配合费”，付款方“回音文化服务有限公司”，
+                  该公司唯一股东为回声娱乐集团；付款审批人签名：董座。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 30 万，分两笔，演出前两天先付一半。阿梗，这可不是“嫉妒”的价码，这是采购价。
+              - type: dialogue
+                speaker: ageng
+                emotion: shock
+                text: 我、我没说那钱是白拿的……我以为那只是封口费，让我别在法庭上乱说！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭记录：阿梗收到 30 万元“演出配合费”。证人继续。
+            wrongText: 阿梗说没人给钱；找那张写着他 30 万元“演出配合费”、董座审批的空壳公司工资表。
+            penalty: 1
+          - statement: c10_t2_s2
+            evidence: c10_hire_contract
+            turnabout: C-R46
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 这份《笑话采购及演出配合协议》写得清清楚楚：甲方“回声娱乐集团·意外采购部”，乙方阿梗！
+                  采购内容：“老K告别演出事故一次（鸽羽过敏触发）”；报酬 30 万；经办人签章：董座！
+              - type: narration
+                text: >-
+                  合同投影：附件三标注“白手套交接”；签约日期在老K演出前三天。
+                  补充条款写着：“执行人只负责狗哨与鸽群引导，其余由甲方接管。”
+              - type: dialogue
+                speaker: chenmo
+                text: 阿梗只是触发器。真正按流程关灯、换笔、发讣告的，是合同里的“甲方接管”。
+              - type: dialogue
+                speaker: ageng
+                emotion: shock
+                text: 我、我招了！是董座的人拿合同找我！他说只是吓唬老K，让他别去颁奖礼，
+                  我以为最多过敏住院……关灯和遗书都不是我干的！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：阿梗受回声娱乐意外采购部雇佣，只负责狗哨与鸽群引导，其余环节由甲方接管。记入笔录。
+            wrongText: 阿梗不是主谋。用那份甲方写着“意外采购部”、采购“老K告别演出事故一次”的协议击穿。
+            penalty: 1
+          - statement: c10_t2_s3
+            evidence: c10_signal_log
+            reply:
+              - type: narration
+                text: >-
+                  遥控信号日志投影：20:45:10，频道 9 发射 20kHz 狗哨信号，持续 8 秒；
+                  操作卡号“DONG-01”，设备位置“顶层 VIP-1 包厢”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 阿梗在后台吹的那只，只是让鸽子飞起来；VIP 包厢这一声，才是让鸽子同时冲进化妆间。
+                  一只负责点火，一只负责开闸。阿梗，你只是那只点火的小火花。
+              - type: dialogue
+                speaker: ageng
+                emotion: sweat
+                text: 我的狗哨……只能吹响，顶楼那台是远程的。董座的人说，他们会“配合放大”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：20:45:10 的遥控狗哨信号来自顶层 VIP-1，操作卡 DONG-01。证人继续。
+            wrongText: 用那份显示 20:45:10 由 VIP-1 包厢、操作卡 DONG-01 发射 20kHz 信号的日志击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: ageng
+            emotion: sad
+            text: 董座说，只要我认了偷笑话，集团会给我妈妈付医药费。我没想到他们连遗书都准备好了。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 阿梗，偷笑话该罚，杀人更该罚。你至少今天把拉线的人说出来了。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，小录。
+      - type: narration
+        text: >-
+          小录抱着一块场记板走上证人席，工牌已经从“现场导播”换成了“待业”。
+          她不敢看董座，只把场记板举得高高的，像举一面小盾牌。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: sweat
+        text: 我是小录，老K告别演出的现场导播。那晚的熄灯只是正常谢幕，返场录像里也没有别人。
+      - type: testimony
+        id: c10_t3
+        title: 小录的证言 · 21:07 只是正常熄灯
+        speaker: xiaolu
+        health: 4
+        consult: 小录说熄灯正常、侧幕没人、机关图普通。排期表红字、返场录像白手套、机关图批注都能拆。
+        statements:
+          - id: c10_t3_s1
+            speaker: xiaolu
+            text: 演出排期表是我做的，21:07 只是正常熄灯，根本不是什么急救灯关闭！
+            hint: 排期表上 21:07 那行被红笔加了什么？急救灯和主灯是同一路电吗？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 舞台熄灯很正常啊，谢幕完了就关灯，难道还留着灯过夜？
+              - type: dialogue
+                speaker: chenmo
+                text: 正常熄灯会特意在括号里写“急救”两个字？
+          - id: c10_t3_s2
+            speaker: xiaolu
+            text: 返场录像我看过，老K是自己倒下的，侧幕根本没有人！
+            hint: 返场录像 21:03 的侧幕里出现了什么？画面角落反光的胸牌写着什么？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 侧幕黑漆漆的，就算有人也看不清……录像里什么都没有！
+              - type: dialogue
+                speaker: chenmo
+                text: 黑漆漆的侧幕里，一只白手套可显眼得很。
+          - id: c10_t3_s3
+            speaker: xiaolu
+            text: 舞台机关图只是普通双层幕布图，哪有什么白手套关闭急救灯？
+            hint: 机关图侧幕暗门旁的手写批注写了什么？右下角是谁的签名？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 双层幕布、顶部鸽笼、侧幕暗门，哪个剧场都有，这也能当证据？
+              - type: dialogue
+                speaker: chenmo
+                text: 别的剧场机关图会写“白手套在此关闭急救灯”吗？
+        rules:
+          - statement: c10_t3_s1
+            evidence: c10_stage_schedule
+            reply:
+              - type: narration
+                text: >-
+                  排期表 21:07 一栏被红笔改为“灯光熄灭（急救）”；灯光控制台记录显示：
+                  21:07 主灯与急救指示灯被同一路手动开关同时切断，操作位置为侧幕暗门。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 主灯谢幕可以关，急救灯是独立回路，只有侧幕暗门的手动闸能一起关掉。
+                  小录，这不是正常熄灯，这是把老K的救命灯也拉了。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 我、我只负责切主灯！急救灯那一路是董座亲自说要接过去的……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：21:07 主灯与急救灯被侧幕暗门同一开关切断。记入笔录。
+            wrongText: 21:07 不只是熄主灯，急救灯也被同路切断。用那张红笔标注“灯光熄灭（急救）”的排期表击穿。
+            penalty: 1
+          - statement: c10_t3_s2
+            evidence: c10_return_footage
+            reply:
+              - type: narration
+                text: >-
+                  返场录像逐帧投影：21:00 老K对侧幕说“你答应过不关灯”；21:03 一只白手套伸向暗门；
+                  21:07 灯灭；画面角落闪过“董”字胸牌反光。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 老K倒下前不是在谢幕，他是在问侧幕里的人：为什么关灯。
+                  小录，你剪掉的不是黑场，是这句问话。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 我以为那段已经删掉了！董座说只要把 21:03 之后剪成黑场，就没人看见白手套……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：21:03 侧幕出现白手套，21:07 熄灯，画面有“董”字胸牌反光。记入笔录。
+            wrongText: 录像 21:03 的侧幕有白手套，21:07 有“董”字胸牌。用那份未剪辑返场录像击穿。
+            penalty: 1
+          - statement: c10_t3_s3
+            evidence: c10_final_curtain
+            reply:
+              - type: narration
+                text: >-
+                  《“最后一次返场”舞台机关图》投影：侧幕暗门旁手写批注
+                  “白手套在此关闭急救灯”；右下角签名“董座”，盖章“回声娱乐集团”。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 普通演出图画的是怎么让演员出场；这张图画的是怎么让老K再也出不了场。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 是董座亲自改的图……他说“最后一次返场”要有记忆点，观众才会一直记得。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：舞台机关图由董座签名，明确标注白手套关闭急救灯。记入笔录。
+            wrongText: 机关图侧幕批注“白手套在此关闭急救灯”，还签着董座的名字。用机关图击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: sad
+            text: 审判长，我剪过很多片，从没剪过一条人命。可那天我按照董座的指示，把 21:03 剪成了黑场。
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 剪辑可以删掉画面，删不掉磁带上的磁粉。传下一位证人，算盘。
+      - type: narration
+        text: >-
+          算盘抱着一只老式计算器走上证人席，先按了三下归零，又下意识看了一眼被告席。
+          董座朝他微微点头，他的手指在归零键上停了一秒。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，我是受终局法庭委托复核集团账目的精算师算盘。金笑奖账目干净，集团也没有空壳公司。
+      - type: testimony
+        id: c10_t4
+        title: 算盘的证言 · 干净的账与 200 元报名费
+        speaker: suanpan
+        health: 4
+        consult: 算盘说金笑奖干净、没有空壳公司、老K只交 200 元。买奖账本、空壳工资表、20 万收据都能拆。
+        statements:
+          - id: c10_t4_s1
+            speaker: suanpan
+            text: 金笑奖账目干净得像一把新算盘，20 名评委都是独立投票，绝没有买奖！
+            hint: 《金笑奖买奖账本》上，20 名评委一共收了多少“参评费”？老K名字旁写了什么？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 我核过三遍，评委费都是正常劳务费，一人两万……啊不，一人两百！
+              - type: dialogue
+                speaker: chenmo
+                text: 一人两万还是一人两百？算盘，你的算珠刚才自己打了一下脸。
+          - id: c10_t4_s2
+            speaker: suanpan
+            text: 阿梗的 30 万是集团正常演出费，回声娱乐根本没有什么空壳公司！
+            hint: “回音文化服务”的唯一股东是谁？工资表上阿梗和包打听的付款审批人是谁？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 我们集团账目清晰，每一笔都有合同，从来不走歪门邪道。
+              - type: dialogue
+                speaker: chenmo
+                text: 走歪门邪道的公司，名字都起得很正——回音文化服务，听着就像专门服务回声娱乐的。
+          - id: c10_t4_s3
+            speaker: suanpan
+            text: 老K只交了 200 元报名费，收据上写得清清楚楚！哪来的 20 万买奖？
+            hint: 金笑奖买奖收据上的金额是多少？背面老K手写了什么字？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: smug
+                text: 200 块，一顿饭钱，这总不可能是买奖吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一顿饭钱？算盘，你翻过来看看背面。
+        rules:
+          - statement: c10_t4_s1
+            evidence: c10_kickback_ledger
+            reply:
+              - type: narration
+                text: >-
+                  买奖账本投影：20 名评委分别收取 2 万至 10 万元“参评费”，总额 186 万元；
+                  老K名字旁红笔写着：“已交 20 万，拒绝撤回举报，威胁曝光。”页边董座批注：“处理。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 186 万买 20 张票，老K交 20 万还不肯闭嘴，所以董座批了“处理”两个字。
+                  算盘，你算算这两个字值几条命？
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 这、这本账我没见过！董座让我复核的是另一本……只有劳务费的那本！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：金笑奖存在 186 万元买奖支出，老K交 20 万后拒绝撤回举报。记入笔录。
+            wrongText: 金笑奖不是独立投票；用那本记录 20 名评委收 186 万、董座批注“处理”的买奖账本击穿。
+            penalty: 1
+          - statement: c10_t4_s2
+            evidence: c10_payroll_shell
+            reply:
+              - type: narration
+                text: >-
+                  工资表投影：“回音文化服务有限公司”唯一股东为回声娱乐集团；
+                  阿梗 30 万元“演出配合费”、包打听 5 万元“观众见证费”；
+                  所有付款审批人签名：董座。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 唯一股东是集团，付款审批是董座，连公司名都姓“回音”。
+                  算盘，这叫空壳公司？这分明是集团自己的小钱包。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 我、我只是按董座要求把这两笔做成“外部服务采购”……他说这样审计好看！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：回音文化服务为集团全资空壳公司，向阿梗、包打听支付费用均由董座审批。记入笔录。
+            wrongText: 空壳公司唯一股东就是回声娱乐集团。用那张写清股东、名目和董座审批的工资表击穿。
+            penalty: 1
+          - statement: c10_t4_s3
+            evidence: c10_bribe_receipt
+            reply:
+              - type: narration
+                text: >-
+                  收据投影：付款人老K，金额 20 万元，收款方“回声娱乐·金笑奖组委会”，
+                  备注“保送决赛”；背面是老K手写的一个大字：“假。”
+              - type: dialogue
+                speaker: chenmo
+                text: 20 万写成 200 块，是你们账上的写法；老K背面的“假”字，是他给金笑奖的评语。
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 我招了！董座让我把 20 万拆成 200 块宣传费，说这样报表好看……
+                  我以为只是做账，没想到老K会因为这张收据送命！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：老K实际交纳 20 万元参评费，收据背面有其手写“假”字。记入笔录。
+            wrongText: 收据金额是 20 万，背面还有老K写的“假”。用这张买奖收据击穿“200 元报名费”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 我自愿退还全部咨询费，协助清查集团账目……这次我算明白了，董座那本账里，最贵的一项叫“意外”。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，甄号。
+      - type: narration
+        text: >-
+          甄号穿着熨得笔挺的公证员制服走上证人席，手里举着死亡证明和公证书。
+          他特意把“年度最诚实公证员”的旧徽章别在胸前，只是徽章边缘已经掉漆。
+      - type: dialogue
+        speaker: zhenhao
+        emotion: smug
+        text: 审判长，我是公证员甄号。我以专业身份证明：老K的死亡证明、急救记录和遗书都真实有效。
+      - type: testimony
+        id: c10_t5
+        title: 甄号的证言 · 三份都经过公证的文件
+        speaker: zhenhao
+        health: 4
+        consult: 甄号说死亡时间 21:00、急救正常、遗书公证。死亡证明、急救记录、遗书原件的细节都对不上。
+        statements:
+          - id: c10_t5_s1
+            speaker: zhenhao
+            text: 死亡证明写得明明白白：老K在 21:00 前已经死亡，和 21:07 的熄灯没有关系！
+            hint: 原始死亡证明上的死亡时间、死因和家属签字栏分别写着什么？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 死亡时间这种东西，医生怎么写我就怎么公证，难道我还能改吗？
+              - type: dialogue
+                speaker: chenmo
+                text: 医生写的是 21:07，你念的 21:00 是哪份“公证版”？
+          - id: c10_t5_s2
+            speaker: zhenhao
+            text: 急救记录一切正常，医院按流程抢救，根本没有人关灯，也没有人换急救笔！
+            hint: 20:50 和 21:05 的急救记录分别发生了什么？签字栏是谁？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: normal
+                text: 医务室记录整整齐齐：灯亮着，笔在箱子里，护士在岗位上，哪里不正常？
+              - type: dialogue
+                speaker: chenmo
+                text: 整整齐齐的记录，签字栏只有一个“董”字，护士却写着“被调去 VIP 包厢”。
+          - id: c10_t5_s3
+            speaker: zhenhao
+            text: 老K的遗书经过我公证，落款是演出前夜，绝对真实有效！
+            hint: 遗书纸张背面是什么？墨迹实际形成于什么时候？“我”字的收笔有什么问题？
+            press:
+              - type: dialogue
+                speaker: zhenhao
+                emotion: smug
+                text: 我亲眼看着老K签的……啊不，我亲眼看着遗书上的签名，绝对是老K亲笔！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 亲眼看着？那你看到遗书背面写着“21:07 灯光熄灭（急救）”了吗？
+        rules:
+          - statement: c10_t5_s1
+            evidence: c10_death_cert
+            reply:
+              - type: narration
+                text: >-
+                  原始死亡证明投影：死亡时间 21:07，死因“急性过敏伴支气管痉挛”；
+                  医生备注“急救笔被换成喷墨笔，急救灯处于关闭状态”；家属签字栏隐约显出“董”字。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 死亡时间 21:07，正好是返场录像里灯灭的那一刻。甄号，你把死亡时间往前挪七分钟，
+                  是想让董座的“意外熄灯”变成事后故事？
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 我、我抄的是董座给我的版本！他说只要把时间写成 21:00 前，就能避开返场录像……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：原始死亡证明死亡时间为 21:07，死因急性过敏；家属签字栏有“董”字。记入笔录。
+            wrongText: 原始死亡证明写的是 21:07、急性过敏，签字栏还有“董”字。用原始死亡证明击穿。
+            penalty: 1
+          - statement: c10_t5_s2
+            evidence: c10_medical_log
+            reply:
+              - type: narration
+                text: >-
+                  急救记录投影：20:50 急救指示灯被人从走廊电闸关闭；21:05 肾上腺素笔被换成
+                  “SQUIRT”喷墨整蛊笔；值班护士留言“被临时调去 VIP 包厢”，签字栏：“董”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 老K过敏发作时，最需要的是灯、是肾上腺素笔、是护士。
+                  三样东西在同一晚全部“正常”地消失了，签字的人叫“董”。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: sweat
+                text: 我只是公证员，不是医生……董座说急救记录只是补档，我就盖了章。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：20:50 急救灯关闭，21:05 急救笔被换，值班护士被调离，记录签字“董”。记入笔录。
+            wrongText: 急救记录显示急救灯被关、肾上腺素笔被换成喷墨笔。用急救记录击穿“一切正常”。
+            penalty: 1
+          - statement: c10_t5_s3
+            evidence: c10_suicide_note
+            reply:
+              - type: narration
+                text: >-
+                  遗书投影：纸张是演出排期表背面，边缘印着“21:07 灯光熄灭（急救）”；
+                  墨迹形成时间在死亡后六小时；“我”字收笔带印刷体特征。
+              - type: dialogue
+                speaker: chenmo
+                text: 死人写遗书，用的是活人排期表的背面，而且是在死后六小时才写完。
+                  甄号，你公证的不是遗书，是有人替老K补的“收尾手续”。
+              - type: dialogue
+                speaker: zhenhao
+                emotion: shock
+                text: 我、我招了！董座说老K死得太突然，补一份遗书流程上好看……我不知道墨迹是后写的！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：遗书墨迹形成于死亡后六小时，纸张为排期表背面，签名收笔与老K笔迹不符。记入笔录。
+            wrongText: 遗书写在排期表背面，墨迹形成于死后六小时。用遗书原件击穿“演出前夜亲笔”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: zhenhao
+            emotion: sad
+            text: 我以为只要文件齐、章盖正，就是程序正义。原来文件也可以替人把嘴缝上。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，票据鉴定师墨守。
+      - type: narration
+        text: >-
+          墨守提着一只旧皮箱走上证人席，箱子里装着放大镜、紫外灯和几份泛黄的笔迹样本。
+          他把遗书放在证人席上，先推了推眼镜，才抬头看向审判长。
+      - type: dialogue
+        speaker: moshou
+        emotion: normal
+        text: 审判长，我是回声票据鉴定室墨守。今天只鉴定一张纸：这份所谓的“老K遗书”。
+      - type: testimony
+        id: c10_t6
+        title: 墨守的证言 · 遗书的纸与墨
+        speaker: moshou
+        health: 5
+        consult: 墨守说遗书纸墨都是演出前夜、签名绝对手写。可墨迹形成时间、纸张背面、笔迹收笔都对不上。
+        statements:
+          - id: c10_t6_s1
+            speaker: moshou
+            text: 遗书的纸和墨都是演出前夜的，我验过，没问题。
+            hint: 墨迹测龄仪给出的形成时间是什么时候？纸张背面印着什么？
+            press:
+              - type: dialogue
+                speaker: moshou
+                emotion: normal
+                text: 纸是排期表用纸，墨是普通碳素墨，看上去都像那个年代的。
+              - type: dialogue
+                speaker: chenmo
+                text: “看上去像”和“测出来是”，中间差了六个小时。
+          - id: c10_t6_s2
+            speaker: moshou
+            text: 遗书上的“我”字收笔带钩，是标准手写体，绝不可能是印刷模仿！
+            hint: 老K平时写的“我”字收笔带不带钩？遗书上的“我”字和打印体像不像？
+            press:
+              - type: dialogue
+                speaker: moshou
+                emotion: normal
+                text: 我干了一辈子票据鉴定，手写体和印刷体还分不清吗？这个“我”字有笔锋！
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 有笔锋，不一定有笔压。墨守师傅，你放大看看收笔那个钩。
+          - id: c10_t6_s3
+            speaker: moshou
+            text: 就算遗书是假的，也不能说明老K死于谋杀。他本来就严重过敏，随时可能发作。
+            hint: 原始死亡证明的死因、急救记录里的急救灯与急救笔分别说明了什么？
+            press:
+              - type: dialogue
+                speaker: moshou
+                emotion: normal
+                text: 过敏体质的人，碰到鸽羽就可能没命，这难道不是医学常识？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 是医学常识。可医学常识还包括：发作时要有灯、有肾上腺素笔、有护士。
+        rules:
+          - statement: c10_t6_s1
+            evidence: c10_suicide_note
+            reply:
+              - type: narration
+                text: >-
+                  墨迹测龄仪报告投影：遗书墨迹形成于死亡后六小时；
+                  纸张背面是演出排期表复写联，印着“21:07 灯光熄灭（急救）”。
+              - type: dialogue
+                speaker: moshou
+                text: 我复核了三遍。墨迹不是演出前夜写的，是老K死后六小时才写的。
+                  换句话说，写遗书的人知道他几点死。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 老K 21:07 死亡，遗书在凌晨三点左右写成。董座，你们集团加班费怎么算？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：遗书墨迹形成于死亡后六小时。证人继续。
+            wrongText: 墨迹测龄显示遗书是死后六小时写的。用遗书原件与测龄报告击穿“演出前夜”。
+            penalty: 1
+          - statement: c10_t6_s2
+            evidence: c10_suicide_note
+            turnabout: C-R47
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 遗书上的“我”字收笔带钩，可老K存世的七份手写签名里，“我”字收笔全部平收，从不带钩！
+                  这个钩和打印体的收笔完全一致——遗书是死后用印刷体描出来的！
+              - type: narration
+                text: >-
+                  笔迹对比投影：老K签名样本“我”字平收；遗书“我”字收笔上钩，墨色均匀、无笔压变化；
+                  纸背排期表印着“21:07 灯光熄灭（急救）”。
+              - type: dialogue
+                speaker: moshou
+                emotion: sweat
+                text: 我……我重新看了。这个“我”确实不是老K写的，是照着打印体描的。
+                  我作证：遗书是伪造的，而且是在老K死后写的。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 所以老K没有自杀。有人在他死后补了一封遗书，想把谋杀写成谢幕。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：遗书“我”字系印刷体描摹，非老K笔迹；结合墨迹形成时间，遗书系死后伪造。记入笔录。
+            wrongText: 老K写“我”从不带钩，遗书上的钩和打印体一致。用遗书与笔迹样本击穿“标准手写体”。
+            penalty: 1
+          - statement: c10_t6_s3
+            evidence: c10_death_cert
+            reply:
+              - type: narration
+                text: >-
+                  死亡证明与急救记录并排投影：死因“急性过敏伴支气管痉挛”；
+                  但 20:50 急救灯被关、21:05 肾上腺素笔被换成喷墨笔、值班护士被调去 VIP 包厢，
+                  三处记录签字均为“董”。
+              - type: dialogue
+                speaker: chenmo
+                text: 过敏是真的，可救命的路被人为堵死了。老K不是“碰巧”发作，
+                  是有人算好他什么时候发作，再把灯和药一起拿走。
+              - type: dialogue
+                speaker: moshou
+                emotion: sad
+                text: 我明白了……纸不会撒谎，撒谎的是用纸的人。遗书是假的，急救记录也是被人动过的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：老K过敏发作期间，急救灯、急救笔与值班护士均被同一人调离。记入笔录。
+            wrongText: 过敏是真的，但急救灯被关、急救笔被换。用死亡证明与急救记录击穿“只是意外发作”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 审判长，第一天已经证明：阿梗只是被雇来的触发器，遗书是死后伪造，
+              急救灯和急救笔都被人为动过。但还有一个人，一直坐在被告席上没说话。
+          - type: dialogue
+            speaker: dongzong
+            emotion: angry
+            text: 麦律师，你绕了一天，不还是想说是我？证据呢？白手套是谁，谁看见了？
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 证据明天见。审判长，监督方请求明天当庭重建老K最后的记忆。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            fx: gavel
+            text: 准许。今天庭审到此结束，明天继续审理记忆卡、讣告、遥控信号与集团决策链。休庭！
+      - type: narration
+        text: >-
+          法槌落下，旁听席的灯一盏盏亮起。小柯把“小K”人偶服抱得更紧，轻声说：
+          “爸爸，明天就让你把最后一句说完。”
+          董座起身时，袖口露出一截白手套，又很快被他塞回口袋。
+      - type: goto
+        scene: c10_trial_day2
+  - id: c10_trial_day2
+    title: 第十章·终局审判第 2 天：最后一次返场
+    background: bg_c10_supreme_court
+    day: 13
+    location: 回声市·终局法庭
+    music: trial_tension
+    turnabout: C-R50
+    steps:
+      - type: narration
+        text: >-
+          【第十章·终局审判第 2 天】终局法庭的灯比昨天更亮。旁听席第一排，坐着小柯、墨守、小录、算盘、
+          甄号和包打听；阿梗坐在证人等候区，胸前别着一张手写的“我作证”纸条。
+          被告席上，董座换了一套更深色的西装，胸口的“回声娱乐”徽章依旧擦得发亮。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 继续终局再审。昨天已经确认：阿梗受雇充当触发器，遗书系死后伪造，急救灯与急救笔被人为动过。
+          今天审理最后一个问题：谁策划了这场“意外”，谁在侧幕关了老K的灯。先传唤小柯。
+      - type: dialogue
+        speaker: dongzong
+        emotion: smile
+        text: 审判长，我尊重法庭。但请允许我提醒一句：小柯是死者家属，她的记忆和一枚来历不明的芯片，
+          恐怕不能当作定集团罪的依据。
+      - type: narration
+        text: >-
+          小柯抱着“小K”人偶服走上证人席。她把衣服轻轻摊开，露出心口夹层里空出来的那个小口袋。
+          旁听席安静下来，连阿回都停止了复读，只听见法庭穹顶的灯发出细微的电流声。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 我叫小柯。第一章里，我躲在人偶服里，因为害怕，也因为……有人告诉我，只要我闭嘴，
+          爸爸的剧场就能留下来。今天我不想再只看见阿梗一个人了。
+      - type: testimony
+        id: c10_t7
+        title: 小柯的证言 · 我只看见阿梗
+        speaker: xiaoke
+        health: 4
+        consult: 小柯说只看见阿梗、从没听父亲提过董座、最后 0.8 秒只看到狗哨。返场录像、记忆备份、记忆卡都能拆。
+        statements:
+          - id: c10_t7_s1
+            speaker: xiaoke
+            text: 那晚我只看见阿梗一个人进后台，侧幕里绝对没有别人！
+            hint: 返场录像 21:03 的侧幕出现了什么？画面角落闪过的胸牌写着什么字？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sweat
+                text: 侧幕那么黑，我只看见一个影子……真的，我什么都没看清！我也不想再惹麻烦了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小柯，黑场可以剪掉，磁带上的白手套可剪不掉。你爸爸倒下前，到底看见了谁？
+          - id: c10_t7_s2
+            speaker: xiaoke
+            text: 我从没听爸爸提过董座，这枚记忆卡也只是我后来捡到的普通芯片。
+            hint: 记忆备份里老K在跟谁说话？卡面印着哪一行英文和名字？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 爸爸很少说集团的事，他只会说“台上灯亮着，就别下来”。
+              - type: dialogue
+                speaker: chenmo
+                text: 卡面印着“ECHO MEMORY · DONG”，备份里老K的第一句话就是“董座”。小柯，这不像捡来的。
+          - id: c10_t7_s3
+            speaker: xiaoke
+            text: 爸爸最后 0.8 秒只看到了阿梗的狗哨，不可能看到董座！
+            hint: 记忆卡未经剪辑，最后 0.8 秒的视觉里是谁的手、谁的胸牌？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sweat
+                text: 芯片里就 0.8 秒，画面那么乱，也许只有狗哨的反光……
+              - type: dialogue
+                speaker: chenmo
+                text: 那就别猜。记忆卡需要按五感重建，让老K自己把最后 0.8 秒放完。
+        rules:
+          - statement: c10_t7_s1
+            evidence: c10_return_footage
+            reply:
+              - type: narration
+                text: >-
+                  未剪辑返场录像投影：21:00 老K面对侧幕说“你答应过不关灯”；21:03 一只白手套
+                  伸向侧幕暗门；21:07 主灯与急救灯同时熄灭；画面角落闪过“董”字胸牌的反光。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: shock
+                text: 我看见了……我看见了那只白手套，还有胸牌上的“董”字。董座说，如果我说出去，
+                  爸爸的剧场就永远别想再亮灯。所以我只敢说阿梗。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：返场录像 21:03 侧幕出现白手套，21:07 灯灭，画面有“董”字胸牌反光。记入笔录。
+            wrongText: 小柯说侧幕没有别人；用那段拍到白手套和“董”字胸牌的未剪辑返场录像击穿。
+            penalty: 1
+          - statement: c10_t7_s2
+            evidence: c10_memory_backup
+            turnabout: C-R48
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 记忆卡原始备份里，老K亲口说：“董座，你买奖的钱我留着；你敢关灯，我就让全场看见！”
+                  随后一只白手套关上门，急救灯熄灭，还有人低声说：“返场结束。”
+              - type: narration
+                text: >-
+                  备份投影：卡面“ECHO MEMORY · DONG”；写入日志显示设备编号 DONG-01，
+                  初始化日期为演出前三天；背景音中“返场结束”的声纹与董座办公室录音一致。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 爸爸说，董座来过后台那天之后，卡面上才多出“DONG”。他把卡缝进“小K”心口，
+                  说这样上台时，真话就会跟他一起站着。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：记忆卡原始备份中老K直接对董座说话，随后白手套关门、急救灯熄灭。记入笔录。
+            wrongText: 小柯说没听父亲提过董座；用备份里老K亲口对董座说的那段话击穿。
+            penalty: 1
+          - statement: c10_t7_s3
+            evidence: c10_memory_chip
+            reply:
+              - type: narration
+                text: >-
+                  记忆卡读取界面投影：数据未经剪辑，写入设备 DONG-01；视觉片段第一帧并非狗哨，
+                  而是一只白手套与“董”字胸牌；需要按视觉、听觉、触觉、嗅觉、味觉顺序重建。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 审判长，被告方请求当庭重建老K最后的记忆。不是我们替他说话，是让他自己把最后 0.8 秒说完。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 准许。当庭启动五感记忆重建。
+            wrongText: 记忆卡未经剪辑，第一帧是白手套和“董”字胸牌。用老K的回声记忆卡击穿“只看到狗哨”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaoke
+            emotion: sad
+            text: 麦律师，爸爸倒下前一直攥着“小K”。他说过，只要灯亮着，他就能把最后一句说完。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 小柯，把芯片交给我。这一次，我们让灯亮着听完。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许被告方当庭进行记忆重建。技术席准备。
+      - type: mechanism
+        id: m_c10_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感修正老K最后的 0.8 秒：不是自杀，不是阿梗，是侧幕里的白手套。
+        consult: 五感线索：白手套与“董”字胸牌、那句“你敢关灯我就让全场看见”、心口震动的记忆卡、鸽羽粉尘、喷墨笔的苦味。
+        rounds:
+          - prompt: 视觉：老K倒下前，最后看见的是什么？
+            sense: 视觉
+            correct: [v_glove]
+            hint: 不是狗哨，是侧幕暗门边一只戴白手套的手，和胸口反光的“董”字。
+            targets:
+              - { id: v_glove, name: 侧幕的白手套与“董”字胸牌反光, desc: 21:03 暗门被推开，21:07 灯灭 }
+              - { id: v_whistle, name: 阿梗的狗哨, desc: 狗哨在 20:45 就响过了 }
+              - { id: v_audience, name: 满场观众的笑脸, desc: 侧幕看不见观众席 }
+            success:
+              - type: narration
+                text: 视觉修正：老K最后看见的是侧幕暗门边的白手套，以及转身时胸口闪过的“董”字胸牌。
+          - prompt: 听觉：除了舞台电流声，老K还听见了什么？
+            sense: 听觉
+            correct: [a_voice]
+            hint: 记忆备份里，老K对董座说了什么？关门后那个人又低声说了什么？
+            targets:
+              - { id: a_voice, name: “你敢关灯，我就让全场看见”与最后一句“返场结束”, desc: 声纹比对为董座 }
+              - { id: a_joke, name: 阿梗段子里的罐头笑声, desc: 21:00 前就播完了 }
+              - { id: a_applause, name: 观众的谢幕掌声, desc: 被熄灯切断 }
+            success:
+              - type: narration
+                text: 听觉修正：老K说“你敢关灯，我就让全场看见”；白手套关门后，董座低声说“返场结束”。
+          - prompt: 触觉：老K倒下时，掌心与胸口最清楚的感觉是什么？
+            sense: 触觉
+            correct: [t_chip]
+            hint: 记忆卡贴在心口，随着心跳震动；他用手护住了哪里？
+            targets:
+              - { id: t_chip, name: 心口记忆卡随心跳震动，手指死死护住夹层, desc: 卡面 ECHO MEMORY · DONG }
+              - { id: t_hammer, name: 道具锤砸在肩上的钝痛, desc: 第一章已证明是樱桃糖浆 }
+              - { id: t_cold, name: 舞台地板结冰的寒意, desc: 当晚舞台没有结冰 }
+            success:
+              - type: narration
+                text: 触觉修正：记忆卡贴着心口震动，老K倒下时仍用手指护住“小K”人偶服的夹层。
+          - prompt: 嗅觉：老K呼吸道里最后充斥的气味是什么？
+            sense: 嗅觉
+            correct: [s_feather]
+            hint: 死因是急性过敏伴支气管痉挛，化妆间通风口在 20:15 被打开。
+            targets:
+              - { id: s_feather, name: 鸽羽粉尘混着化妆间的旧霉味, desc: 通风口把鸽羽送进化妆间 }
+              - { id: s_syrup, name: 樱桃味舞台糖浆, desc: 是第一章伪造血迹用的 }
+              - { id: s_cedar, name: 新刷的雪松木地板, desc: 舞台地板没有换过 }
+            success:
+              - type: narration
+                text: 嗅觉修正：鸽羽粉尘从被打开的通风口涌入化妆间，点燃了老K的急性过敏。
+          - prompt: 味觉：老K嘴边最后尝到的苦味来自什么？
+            sense: 味觉
+            correct: [m_ink]
+            hint: 肾上腺素笔被换成了印着“SQUIRT”的喷墨整蛊笔。
+            targets:
+              - { id: m_ink, name: “SQUIRT”喷墨笔喷进嘴里的墨水苦味, desc: 急救笔 21:05 被调包 }
+              - { id: m_cherry, name: 樱桃糖浆的甜味, desc: 老K没有碰道具糖浆 }
+              - { id: m_almond, name: 杏仁味, desc: 毒物检测为阴性 }
+            success:
+              - type: narration
+                text: 味觉修正：老K伸手去够急救笔，喷进嘴里的却是“SQUIRT”整蛊墨水——真正的肾上腺素笔早被换走。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：白手套、董字胸牌、“返场结束”、心口记忆卡、鸽羽粉尘与喷墨苦味，
+              拼成老K最后 0.8 秒。老K不是自杀，也不是“意外过敏”——有人算准了他的死，
+              又亲手把灯、笔、护士和遗书一样样摆好。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 董座，老K最后看见的人是你，最后听见的声音也是你。现在，你还要说这是“意外”吗？
+      - type: dialogue
+        speaker: dongzong
+        emotion: sweat
+        text: 记忆……记忆可以剪辑！一枚芯片能证明什么？我是集团董事长，不是侧幕里的魔术师！
+      - type: narration
+        text: >-
+          董座被法警请上证人席。他整理了一下领带，又把胸前的徽章扶正，才抬头看向审判长。
+          旁听席上，小柯把人偶服抱在胸口，像抱着一盏不肯灭的灯。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 被告董座，请就集团经营、老K死亡及所谓“意外采购部”作出说明。本庭提醒你：如实陈述，
+          否则将承担伪证责任。
+      - type: dialogue
+        speaker: dongzong
+        emotion: smile
+        text: 审判长，我叫董座，回声娱乐集团董事长。集团经营一向合法合规，老K的离世是一场谁也不愿看到的意外。
+          我愿意配合法庭，把集团的管理流程说清楚。
+      - type: testimony
+        id: c10_t8
+        title: 董座的证言 · 集团只是正常经营
+        speaker: dongzong
+        health: 5
+        consult: 董座说没听过意外采购部、只有阿梗一声狗哨、讣告是误发、阿梗的 30 万是正常演出费。股权登记、信号日志、预写讣告、采购协议都能拆。
+        statements:
+          - id: c10_t8_s1
+            speaker: dongzong
+            text: 回声娱乐从来没有“意外采购部”，我也从没听说过这个部门。
+            hint: 股权登记档案里，原“巧合部”改制后叫什么？负责人一栏写着谁？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 集团部门那么多，我只管大方向。什么采购部、什么巧合部，听起来都像临时项目组。
+              - type: dialogue
+                speaker: chenmo
+                text: 临时项目组能拿到集团公章，还能直接向董事长汇报？
+          - id: c10_t8_s2
+            speaker: dongzong
+            text: 20:45 的狗哨是阿梗一个人在后台吹的，绝不可能有第二声。
+            hint: 狗哨频谱报告定位的声源在哪里？遥控日志的操作卡号是什么？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 阿梗是喜剧演员，肺活量好。他吹一声狗哨，整个后台的鸽子都得听他的。
+              - type: dialogue
+                speaker: chenmo
+                text: 肺活量再大，也吹不出 20kHz 的远程信号和三倍的强度。
+          - id: c10_t8_s3
+            speaker: dongzong
+            text: 官网那条讣告是系统误发模板，我根本不知道老K会死。
+            hint: 预写讣告的定时发布时间是几点？比死亡早多久？编辑账号是什么？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 集团官网每天自动生成很多内容，讣告模板放在后台，说不定是编辑按错了。
+              - type: dialogue
+                speaker: chenmo
+                text: 按错能把时间设到 20:30，还把标题字号排成“头条”？
+          - id: c10_t8_s4
+            speaker: dongzong
+            text: 阿梗的 30 万是正常演出费，集团和他没有任何私下协议。
+            hint: 《笑话采购及演出配合协议》的甲方是谁？采购内容与经办人签章是什么？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 我们买他的笑话，他给集团演出，30 万是市场价，合同都在法务那里。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 合同确实在法务那里。只是标题不叫演出合同，叫《笑话采购及演出配合协议》。
+        rules:
+          - statement: c10_t8_s1
+            evidence: c10_group_registry
+            reply:
+              - type: narration
+                text: >-
+                  《回声娱乐集团股权登记档案》投影：董事长、实际控制人董座，持股 68%；
+                  原“回声娱乐·巧合部”三年前改制为“意外采购部”，负责人一栏写着“董事长直管”，
+                  办公室在剧院顶层 VIP-1。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 负责人“董事长直管”，办公室“顶层 VIP-1”。董座，你刚才说你没听说过这个部门，
+                  那这个“董事长”是说谁？
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 那、那是工商登记写的挂名！集团部门都挂在董事长名下，方便管理……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：意外采购部由董座直接管理，办公室位于顶层 VIP-1。记入笔录。
+            wrongText: 董座说没听过意外采购部；用那份写着“董事长直管”、办公室在 VIP-1 的股权登记档案击穿。
+            penalty: 1
+          - statement: c10_t8_s2
+            evidence: c10_signal_log
+            turnabout: C-R49
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 遥控信号日志写得清清楚楚：20:45:10，频道 9 发射 20kHz 狗哨信号，持续 8 秒，
+                  操作卡号“DONG-01”，设备位置“顶层 VIP-1 包厢”！频谱强度是阿梗道具狗哨的三倍！
+              - type: narration
+                text: >-
+                  频谱报告与遥控日志并排投影：声源定位在顶层 VIP-1 包厢；信号波形与第一章
+                  “阿梗的狗哨”同源，但功率远大于后台道具；同一时间，阿梗正在侧台候场。
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: 顶层包厢的遥控设备……那是剧场统一管理的！卡号我、我我不知道怎么会出现在那里！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：20:45:10 的 20kHz 狗哨信号由顶层 VIP-1 包厢发射，操作卡号 DONG-01。记入笔录。
+            wrongText: 20:45 还有第二声狗哨，来自顶层 VIP-1，操作卡 DONG-01。用遥控信号日志击穿。
+            penalty: 1
+          - statement: c10_t8_s3
+            evidence: c10_obit_draft
+            reply:
+              - type: narration
+                text: >-
+                  官网后台投影：《著名腹语师老K昨晚演出中不幸离世》定时发布于 20:30，
+                  比老K死亡时间 21:07 早 37 分钟；最后编辑账号“ECHO-DONG-01”，标题字号已按“头条”排好。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 20:30 定好头条，21:07 老K死亡。董座，你不是知道他会死，你是先替他写好了死讯。
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 那、那是公共维护账号！编辑提前备稿是行业惯例，头条字号也是模板默认的……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：预写讣告于 20:30 定时发布，早于死亡 37 分钟，编辑账号 ECHO-DONG-01。记入笔录。
+            wrongText: 讣告不是误发，它在 20:30 定时，比死亡早 37 分钟，编辑账号 ECHO-DONG-01。用预写讣告击穿。
+            penalty: 1
+          - statement: c10_t8_s4
+            evidence: c10_hire_contract
+            reply:
+              - type: narration
+                text: >-
+                  《笑话采购及演出配合协议》投影：甲方“回声娱乐集团·意外采购部”，乙方阿梗；
+                  采购内容“老K告别演出事故一次（鸽羽过敏触发）”；报酬 30 万元；经办人签章“董座”；
+                  附件三标注“白手套交接”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 采购内容不是笑话，是“老K告别演出事故一次”。董座，你买的不是演出，是事故。
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: 那是……那是阿梗自己拟的标题！合同是下面的人拿给我签的，我没细看！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：董座签发《笑话采购及演出配合协议》，采购内容为老K演出事故。记入笔录。
+            wrongText: 协议采购的是“老K告别演出事故一次”，甲方是意外采购部，经办人签章是董座。用采购协议击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: dongzong
+            emotion: angry
+            text: 就算合同上有我的签字，那也是流程！集团每天几百份文件，我难道每一份都要亲自去后台吹狗哨？！
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 不用你亲自吹。你只需要签字，然后把白手套交出去。审判长，请求传唤董座特别助理，白助理。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。传白助理。
+      - type: narration
+        text: >-
+          白助理走上证人席时，双手戴着一副崭新的白手套。他站在证人席前，先把手指一根根并拢，
+          又无意识地去拉手套边缘，像在确认那层白色还穿得稳不稳。
+      - type: dialogue
+        speaker: baizhuli
+        emotion: normal
+        text: 我叫白助理，是董座的特别助理，负责日程、文件和……一些不太方便写进日程表的事。
+          审判长，我只是按吩咐办事。
+      - type: testimony
+        id: c10_t9
+        title: 白助理的证言 · 我只是负责递手套
+        speaker: baizhuli
+        health: 4
+        consult: 白助理说没去侧幕、没碰急救箱、没听见老K最后的话。机关图、急救记录、记忆备份都能拆。
+        statements:
+          - id: c10_t9_s1
+            speaker: baizhuli
+            text: 白手套只是舞台道具，21:03 我根本没去过侧幕暗门。
+            hint: 舞台机关图侧幕暗门旁手写了什么批注？返场录像里白手套在做什么？
+            press:
+              - type: dialogue
+                speaker: baizhuli
+                emotion: normal
+                text: 剧场里白手套多的是，魔术师、服务员、指挥都戴。凭什么看见白手套就想起我？
+              - type: dialogue
+                speaker: chenmo
+                text: 因为机关图上写着“白手套在此关闭急救灯”，而你的工牌就挂在暗门电闸旁边。
+          - id: c10_t9_s2
+            speaker: baizhuli
+            text: 急救箱里的肾上腺素笔我碰都没碰，急救灯也不是我关的。
+            hint: 急救记录里 20:50 和 21:05 分别发生了什么？值班护士被调去了哪里？
+            press:
+              - type: dialogue
+                speaker: baizhuli
+                emotion: normal
+                text: 我是董事长的助理，又不是医务室的人。换笔这种事，怎么可能轮到我？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 医务室的人被调去 VIP 包厢，走廊电闸和急救箱的签字都只有一个“董”字。
+          - id: c10_t9_s3
+            speaker: baizhuli
+            text: 老K倒下后我才到侧幕，他最后一句话我根本没听见。
+            hint: 记忆备份里老K对董座说了什么？关门后那个人低声说了什么？
+            press:
+              - type: dialogue
+                speaker: baizhuli
+                emotion: sweat
+                text: 我拉完闸就退到后面去了，后来才跑过去看……真的没听清！
+              - type: dialogue
+                speaker: chenmo
+                text: 没听清，却知道该把“返场结束”四个字写进值班记录？
+        rules:
+          - statement: c10_t9_s1
+            evidence: c10_final_curtain
+            reply:
+              - type: narration
+                text: >-
+                  《“最后一次返场”舞台机关图》投影：侧幕暗门旁手写批注“白手套在此关闭急救灯”，
+                  右下角签名“董座”，盖章“回声娱乐集团”；暗门电闸位置与返场录像 21:03 白手套伸出的位置一致。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 白助理，你不是去演魔术。你站在侧幕暗门，等老K返场，然后把主灯和急救灯一起拉掉。
+              - type: dialogue
+                speaker: baizhuli
+                emotion: shock
+                text: 是董座让我去的！他说只要拉下侧幕那个闸，让返场黑场三秒，吓唬吓唬老K，
+                  剩下的“急救人员”会处理……我不知道急救灯和主灯是同一路！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：白助理于 21:03 在侧幕暗门按董座指示切断主灯与急救灯。记入笔录。
+            wrongText: 机关图批注“白手套在此关闭急救灯”并签着董座的名字。用机关图与白助理的岗位击穿。
+            penalty: 1
+          - statement: c10_t9_s2
+            evidence: c10_medical_log
+            reply:
+              - type: narration
+                text: >-
+                  急救记录投影：20:50 急救指示灯被人从走廊电闸关闭；21:05 急救箱内肾上腺素笔
+                  被换成“SQUIRT”喷墨整蛊笔；值班护士留言“被临时调去 VIP 包厢”，签字栏：“董”。
+              - type: dialogue
+                speaker: chenmo
+                text: 20:50 关走廊电闸，21:05 换急救笔。白助理，你的日程表上这两格写的是什么？
+              - type: dialogue
+                speaker: baizhuli
+                emotion: sweat
+                text: 写的是“为董座取茶”和“送文件”……电闸是我按董座吩咐关的，笔也是我从道具间拿的。
+                  董座说只要让老K没法自己打针，他就会乖乖撤回举报……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：白助理受董座指示于 20:50 关闭急救灯、21:05 调包急救笔。记入笔录。
+            wrongText: 急救记录显示灯被关、笔被换成喷墨笔，护士被调去 VIP 包厢，签字“董”。用急救记录击穿。
+            penalty: 1
+          - statement: c10_t9_s3
+            evidence: c10_memory_backup
+            reply:
+              - type: narration
+                text: >-
+                  记忆备份音频投影：老K说“董座，你买奖的钱我留着；你敢关灯，我就让全场看见。”
+                  白手套关门，急救灯熄灭；背景音里董座低声说：“返场结束。”
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你就在门外。老K用最后一口气把话说完，董座回了他四个字——“返场结束”。
+                  白助理，这四个字，你也听见了吧？
+              - type: dialogue
+                speaker: baizhuli
+                emotion: shock
+                text: 我听见了……我全都听见了。我以为只是教训他一下，可董座说，灯一灭，老K就再也不会开口了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：白助理在侧幕听见老K与董座的最后对话。记入笔录。
+            wrongText: 记忆备份里老K直接对董座说话，白手套关门后董座说“返场结束”。用记忆备份击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baizhuli
+            emotion: sad
+            text: 审判长，我认罪。我拉过闸，换过笔，也关过门。但下令的人从始至终只有一个——董座。
+          - type: dialogue
+            speaker: dongzong
+            emotion: angry
+            text: 白助理！集团给你的薪水是让你在法庭上胡说八道的吗？！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 被告保持安静。传下一位证人，值班医生医正。
+      - type: narration
+        text: >-
+          医正穿着洗得发白的白大褂走上证人席，胸口的口袋里插着两支笔。他把死亡证明和急救记录
+          并排放在台面上，先深呼吸了一次。
+      - type: dialogue
+        speaker: yizheng
+        emotion: normal
+        text: 我叫医正，是老K告别演出的值班医生。原始死亡证明是我写的，后来的“公证版”……不是我愿意写的。
+      - type: testimony
+        id: c10_t10
+        title: 医正的证言 · 急性过敏的七分钟
+        speaker: yizheng
+        health: 4
+        consult: 医正说老K 21:00 前已死亡、急救一切正常、遗书说明他早有轻生念头。原始死亡证明、急救记录、伪遗书都能拆。
+        statements:
+          - id: c10_t10_s1
+            speaker: yizheng
+            text: 老K在 21:00 前就已经没有生命体征，21:07 的熄灯与死亡没有关系。
+            hint: 原始死亡证明上的死亡时间、死因与医生备注分别写着什么？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我赶到的时候他已经不行了……具体时间，也许、也许是我记错了。
+              - type: dialogue
+                speaker: chenmo
+                text: 原始死亡证明上白纸黑字写着 21:07。医正，你的“记错”偏差了七分钟。
+          - id: c10_t10_s2
+            speaker: yizheng
+            text: 老K过敏发作时，医务室灯亮着、急救笔在箱子里、护士也在岗位。
+            hint: 急救记录里 20:50、21:05 和护士留言分别写了什么？签字栏是谁？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我们医务室制度很严，急救箱每日清点，不可能出问题。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 每日清点，却在 21:05 清出一支印着“SQUIRT”的喷墨笔？
+          - id: c10_t10_s3
+            speaker: yizheng
+            text: 遗书证明老K早有轻生念头，也许他自己放弃了求救，不能怪急救不及时。
+            hint: 遗书的墨迹形成于什么时候？纸张背面印着什么？“我”字的收笔有什么问题？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 一个人要是自己不想活了，医生再怎么抢救也拉不回来……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 老K临死前抓着你的手，说的是“不想活”，还是“灯、笔”？
+        rules:
+          - statement: c10_t10_s1
+            evidence: c10_death_cert
+            reply:
+              - type: narration
+                text: >-
+                  原始死亡证明投影：死亡时间 21:07，死因“急性过敏伴支气管痉挛”；
+                  医生备注：“到场时急救笔已被换成喷墨整蛊笔，急救灯处于关闭状态”；
+                  “家属签字”栏被涂改，隐约可见“董”字。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 21:07，正是返场录像里灯灭、老K倒地的那一刻。你把死亡时间往前挪到 21:00 前，
+                  是想替董座把“关灯”从死因里摘出去。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 是董座让我改的！他说只要死亡时间写在 21:00 前，返场录像里的熄灯就只是“事后处理”，
+                  还答应给医务室换一批新设备……我糊涂，我改了副本。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：原始死亡证明死亡时间为 21:07，死因急性过敏，急救笔与急救灯均被动手脚。记入笔录。
+            wrongText: 原始死亡证明写的是 21:07、急性过敏，医生备注急救灯关闭、急救笔被换。用原始死亡证明击穿。
+            penalty: 1
+          - statement: c10_t10_s2
+            evidence: c10_medical_log
+            reply:
+              - type: narration
+                text: >-
+                  急救记录投影：20:50 急救指示灯被人从走廊电闸关闭；21:05 肾上腺素笔被换成
+                  “SQUIRT”喷墨整蛊笔；值班护士留言“被临时调去 VIP 包厢”，签字栏：“董”。
+              - type: dialogue
+                speaker: yizheng
+                text: 我赶到时，急救箱里只剩那支喷墨笔，灯是灭的，护士也不在。
+                  我按流程本该立刻注射肾上腺素，可我手里拿到的是一支会喷墨水的玩具。
+              - type: dialogue
+                speaker: chenmo
+                text: 灯灭、笔换、护士调走。三道救命手续在同一个人签字下全部失效。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：急救灯、急救笔与值班护士均被同一人调离，签字栏为“董”。记入笔录。
+            wrongText: 急救记录显示急救灯被关、急救笔被换成喷墨笔、护士被调去 VIP 包厢。用急救记录击穿。
+            penalty: 1
+          - statement: c10_t10_s3
+            evidence: c10_suicide_note
+            reply:
+              - type: narration
+                text: >-
+                  遗书鉴定投影：纸张为演出排期表背面，边缘印着“21:07 灯光熄灭（急救）”；
+                  墨迹形成于死亡后六小时；“我”字收笔带印刷体特征，与老K笔迹不符。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 老K抓着我的袖子，一直在说“灯……笔……小柯”。他不是想死，他是在求救。
+                  那封遗书是后来才出现的——老K到死都没提过遗书。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一个在生命最后一刻还攥着女儿木偶的人，不会提前一夜写遗书。他只想活着把灯打开。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：老K临死前仍在求救，遗书系死后伪造。记入笔录。
+            wrongText: 遗书是死后六小时写在排期表背面的伪造品，老K临死前仍在求救。用遗书鉴定击穿“早有轻生念头”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 我违背了医生的誓言。如果那盏灯亮着，如果我手里是真正的肾上腺素笔，老K也许还能看见小柯。
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 医生，你把真相说出来，至少让老K的最后七分钟有了证人。传下一位证人，郝秘。
+      - type: narration
+        text: >-
+          郝秘抱着一只贴满标签的档案盒走上证人席，金丝眼镜后面的眼睛一直看着地面。
+          她把档案盒放在台面上，盒盖上的“董事会·绝密”印章正对着旁听席。
+      - type: dialogue
+        speaker: haomi
+        emotion: normal
+        text: 我叫郝秘，是回声娱乐集团董事会秘书。集团的会议纪要、合同归档、付款流程……都经我的手。
+      - type: testimony
+        id: c10_t11
+        title: 郝秘的证言 · 一切流程合规
+        speaker: haomi
+        health: 5
+        consult: 郝秘说董事会没讨论过老K、D-10 只是设备单、保单信托与集团无关、空壳公司是正常劳务。纪要、采购单、保单与信托、工资表都能拆。
+        statements:
+          - id: c10_t11_s1
+            speaker: haomi
+            text: 董事会从没讨论过老K，更没有批准过什么 D-10 意外采购。
+            hint: 董事会纪要的议题、决议和表决结果分别是什么？
+            press:
+              - type: dialogue
+                speaker: haomi
+                emotion: normal
+                text: 董事会只讨论年度预算和节目排期，老K不过是一个艺人，怎么可能上董事会？
+              - type: dialogue
+                speaker: chenmo
+                text: 可这份纪要的议题第一行就写着“老K掌握金笑奖买奖证据，拟公开曝光”。
+          - id: c10_t11_s2
+            speaker: haomi
+            text: D-10 采购单只是普通舞台设备采购单，批准人签名是别人代签的。
+            hint: 采购单的目标、触发方式、执行人和批准人分别写着什么？
+            press:
+              - type: dialogue
+                speaker: haomi
+                emotion: normal
+                text: 采购单上写的是舞台设备，什么鸽笼、灯光、通风口，都是演出要用的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 舞台设备的触发方式会写“鸽羽 + 狗哨 + 关闭急救灯”？
+          - id: c10_t11_s3
+            speaker: haomi
+            text: 老K死后集团没有拿到任何保险金或资产，保单和信托与集团无关。
+            hint: 演出意外险的受益人和保额是什么？资产信托合同里，老K身故后集团能拿到什么？
+            press:
+              - type: dialogue
+                speaker: haomi
+                emotion: normal
+                text: 保险是艺人自己买的，信托是法务的模板，集团从来没有靠老K赚过一分钱。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 没赚过一分钱？那 1 元回购剧场 IP 的条款，是法务写着玩的？
+          - id: c10_t11_s4
+            speaker: haomi
+            text: 阿梗和包打听的钱是正常劳务费，回音文化服务也不是什么空壳公司。
+            hint: “回音文化服务”的唯一股东是谁？工资表上阿梗和包打听的付款审批人是谁？
+            press:
+              - type: dialogue
+                speaker: haomi
+                emotion: normal
+                text: 回音文化服务是集团的外部供应商，专门提供演出支持和观众服务。
+              - type: dialogue
+                speaker: chenmo
+                text: 外部供应商的唯一股东是回声娱乐集团，连名字都只差一个字。
+        rules:
+          - statement: c10_t11_s1
+            evidence: c10_board_minutes
+            reply:
+              - type: narration
+                text: >-
+                  《回声娱乐董事会纪要》投影：议题“老K掌握金笑奖买奖证据，拟公开曝光”；
+                  决议“同意启动 D-10 意外采购，授权董事长董座全权执行”；
+                  表决结果 7 票通过，董座签字；会议日期在老K演出前三天。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 董事会不是没讨论，是专门开了会讨论怎么处理老K。7 票通过，全权授权董座。
+                  郝秘，这纪要上的会议记录人是谁？
+              - type: dialogue
+                speaker: haomi
+                emotion: sweat
+                text: 是、是我记录的……董座让我把“处理”写成“风险预案”，我没敢改原稿。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：董事会 7 票通过启动 D-10 意外采购，授权董座全权执行。记入笔录。
+            wrongText: 董事会专门讨论过老K并 7 票通过 D-10，董座签字。用董事会纪要击穿。
+            penalty: 1
+          - statement: c10_t11_s2
+            evidence: c10_death_order
+            reply:
+              - type: narration
+                text: >-
+                  《意外采购单》编号 D-10 投影：目标“老K”；触发方式“鸽羽 + 狗哨 + 关闭急救灯”；
+                  执行人“阿梗”；批准人“董座”；预算 30 万元；盖“回声娱乐集团·意外采购部”公章。
+              - type: dialogue
+                speaker: chenmo
+                text: 目标、触发方式、执行人、批准人，四个字段齐全。这张单子的批准人签名，是你代签的吗？
+              - type: dialogue
+                speaker: haomi
+                emotion: shock
+                text: 不是！那是董座亲笔签的。我送进去的时候，他还用红笔在“关闭急救灯”旁边画了个圈，
+                  说“这一项必须保证执行”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：D-10 采购单由董座批准，明确列明关闭急救灯。记入笔录。
+            wrongText: D-10 写明了目标老K、触发方式和批准人董座，批准签名是董座亲笔。用意外采购单击穿。
+            penalty: 1
+          - statement: c10_t11_s3
+            evidence: c10_asset_trust
+            reply:
+              - type: narration
+                text: >-
+                  《回声娱乐资产信托合同》投影：受益人为董座；若老K因演出事故身故，
+                  “老K剧场”IP、剧院产权及全部演出录像归回声娱乐集团，集团有权以 1 元回购
+                  老K家属持有的剩余份额。附件保单：保额 1200 万元，受益人为集团文化基金，董座签字。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 一边用 1 元拿走老K的剧场，一边用 1200 万保单填集团的账。董座，
+                  你管这叫“与集团无关”？
+              - type: dialogue
+                speaker: haomi
+                emotion: sweat
+                text: 我、我替董座算过这笔收益……他说只要老K“因演出事故”身故，保险和 IP 就都能进集团。
+                  “演出事故”四个字，是他亲自让法务加进合同和保单的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：老K身故后集团可获得 1200 万保险金并以 1 元回购剧场 IP，受益人为董座。记入笔录。
+            wrongText: 保单保额 1200 万、资产信托让集团 1 元回购剧场 IP，受益人是董座。用资产信托合同击穿。
+            penalty: 1
+          - statement: c10_t11_s4
+            evidence: c10_payroll_shell
+            reply:
+              - type: narration
+                text: >-
+                  《回音文化服务有限公司工资表》投影：阿梗 30 万元“演出配合费”；
+                  包打听 5 万元“观众见证费”；公司唯一股东为回声娱乐集团；
+                  所有付款审批人签名均为董座。付款日期在演出前两天。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 唯一股东是集团，付款审批是董座，连名目都叫“演出配合费”和“观众见证费”。
+                  郝秘，这家公司是谁让你注册的？
+              - type: dialogue
+                speaker: haomi
+                emotion: sad
+                text: 是董座。他说用集团账户直接付太显眼，让我注册一家“看起来像外人”的公司走账。
+                  我照着做了，连公章都是我去刻的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：回音文化服务为集团全资空壳公司，相关付款均由董座审批。记入笔录。
+            wrongText: 回音文化服务唯一股东是回声娱乐集团，阿梗和包打听的付款都由董座审批。用工资表击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: haomi
+            emotion: sad
+            text: 审判长，我保存了所有原件。董座说“流程合规就没有人查得到”，可流程里每一个签名都是他自己。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传最后一位证人。被告董座，请再次走上证人席。
+      - type: narration
+        text: >-
+          董座再次走上证人席。这一次，他没有整理领带，只是把双手放在台面上，盯着自己的指节。
+          旁听席上，小柯、墨守、小录、算盘、甄号、包打听、阿梗、白助理、医正和郝秘依次站了起来。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 董座，集团决策链、付款链、现场执行链已经全部呈堂。现在，请你解释：为什么老K必须死在 21:07？
+      - type: dialogue
+        speaker: dongzong
+        emotion: normal
+        text: 审判长，我最后说一次：老K的死是意外。我承认管理上有疏忽，但谋杀？那是把经营判断写成小说。
+      - type: testimony
+        id: c10_t12
+        title: 董座的证言 · 一场没有动机的意外
+        speaker: dongzong
+        health: 5
+        consult: 董座说没有动机、D-10 与他无关、保险和信托他没签、侧幕与记忆卡无关、遥控和讣告不是他操作。买奖账本、采购单、资产信托、记忆备份、信号日志都能拆。
+        statements:
+          - id: c10_t12_s1
+            speaker: dongzong
+            text: 我和老K无冤无仇，集团也没有理由害他。他的死纯粹是一场意外。
+            hint: 买奖账本上老K名字旁写着什么？页边董座的批注是什么？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 老K年纪大了，票房一年不如一年。集团为什么要害一个过气艺人？
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 过气艺人手里那本 186 万的买奖账本，可一点都不过气。
+          - id: c10_t12_s2
+            speaker: dongzong
+            text: 就算集团有人签过什么采购单，也不代表我知道；D-10 与我无关。
+            hint: D-10 采购单的批准人是谁？董事会纪要授权了谁全权执行？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 我签的是集团战略文件，具体执行是采购部和舞台组的事。
+              - type: dialogue
+                speaker: chenmo
+                text: 具体执行的人，一个是你的特别助理，一个是你的董事会秘书。
+          - id: c10_t12_s3
+            speaker: dongzong
+            text: 老K死后集团没有获利，1200 万保单和资产信托都不是我签的。
+            hint: 保单的受益人、保额与签字人是谁？资产信托的受益人是谁，1 元回购什么？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 集团是文化企业，不是保险公司。老K的身后事，都是法务和财务按流程办的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 按流程办到 1200 万保险金进集团文化基金，按流程办到 1 元拿走老K剧场。
+          - id: c10_t12_s4
+            speaker: dongzong
+            text: 老K倒下时我不在侧幕，白手套和记忆卡里的“董”字都与我无关。
+            hint: 记忆备份里老K对谁说话？记忆卡卡面印着什么？机关图右下角是谁的签名？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: normal
+                text: 那枚芯片可能是小柯为了赔偿金伪造的，白手套满剧场都是，凭什么指向我？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 凭你签名的机关图，凭你调包的白手套，凭老K最后叫的那声“董座”。
+          - id: c10_t12_s5
+            speaker: dongzong
+            text: 20:45 的遥控信号和 20:30 的讣告，都不是我操作的。
+            hint: 遥控信号日志的操作卡号与位置是什么？讣告的编辑账号与发布时间是什么？
+            press:
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 剧场设备那么多，说不定是哪个工作人员误触了遥控器，讣告也是后台自动排的。
+              - type: dialogue
+                speaker: chenmo
+                text: 误触能精准卡在 20:45:10 发射 8 秒 20kHz，还能提前 37 分钟把讣告排成头条？
+        rules:
+          - statement: c10_t12_s1
+            evidence: c10_kickback_ledger
+            turnabout: C-R50
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 《金笑奖买奖账本》写着：20 名评委收受 186 万元参评费；老K交了 20 万，
+                  拒绝撤回举报并威胁曝光。页边董座的批注只有两个字——“处理”！
+              - type: narration
+                text: >-
+                  账本投影：老K名字旁红笔写着“已交 20 万，拒绝撤回举报，威胁曝光”；
+                  页边批注“处理”；附老K收据背面手写“假”字。
+                  后方并列：D-10 采购单批准人董座、保单 1200 万、资产信托 1 元回购剧场 IP。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 动机、命令、钱和善后，全在这里：老K要曝光买奖，董座就买一场“事故”，
+                  再用保险金和 1 元回购把剧场吞回集团。
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: “处理”只是处理账目！保险和信托是法务模板！你们不能把每个字都当成杀人计划！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：董座在买奖账本批注“处理”，并同步安排保险与资产回收。记入笔录。
+            wrongText: 老K掌握 186 万买奖账本并威胁曝光，董座批注“处理”。用买奖账本与整条利益链击穿“没有动机”。
+            penalty: 1
+          - statement: c10_t12_s2
+            evidence: c10_death_order
+            reply:
+              - type: narration
+                text: >-
+                  D-10 采购单与董事会纪要并排投影：采购单目标“老K”，触发方式“鸽羽 + 狗哨 + 关闭急救灯”，
+                  执行人阿梗，批准人董座；纪要 7 票通过，授权董事长董座全权执行，董座签字。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 董事会授权你全权执行，采购单批准人是你，执行的是你的助理和秘书。董座，
+                  这条命令链上还有哪一环不是你的？
+              - type: dialogue
+                speaker: dongzong
+                emotion: sweat
+                text: 我……我只是签了字，具体怎么执行我真的没管……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：D-10 由董座批准，并由董事会授权全权执行。记入笔录。
+            wrongText: D-10 批准人董座、董事会授权董座全权执行。用意外采购单与董事会纪要击穿“与我无关”。
+            penalty: 1
+          - statement: c10_t12_s3
+            evidence: c10_asset_trust
+            reply:
+              - type: narration
+                text: >-
+                  保单与资产信托投影：演出意外险保额 1200 万元，受益人为回声娱乐集团文化基金，
+                  董座签字；资产信托受益人为董座，老K因演出事故身故后，剧场 IP、剧院产权及录像归集团，
+                  集团有权以 1 元回购家属剩余份额。
+              - type: dialogue
+                speaker: chenmo
+                text: 1200 万进集团，剧场 IP 用 1 元回购。董座，这不叫获利，这叫把老K连人带舞台清算了一遍。
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: 那是……那是集团应得的风险补偿！老K的剧场本来就有集团的投资！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：老K身故后董座及集团可获得 1200 万保险金并以 1 元回购剧场 IP。记入笔录。
+            wrongText: 保单 1200 万由董座签字，资产信托受益人董座并约定 1 元回购剧场 IP。用合同击穿“集团没有获利”。
+            penalty: 1
+          - statement: c10_t12_s4
+            evidence: c10_memory_backup
+            reply:
+              - type: narration
+                text: >-
+                  记忆备份与机关图投影：老K说“董座，你买奖的钱我留着；你敢关灯，我就让全场看见。”
+                  白手套关门，急救灯熄灭，背景音“返场结束”；卡面“ECHO MEMORY · DONG”；
+                  舞台机关图侧幕批注“白手套在此关闭急救灯”，签名“董座”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 白手套是你助理的，关机图是你签的，记忆卡写 DONG-01，老K最后叫的是“董座”。
+                  你还要说这枚芯片是伪造的？
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: 我、我只是想让他闭嘴……我没想让他死！我算好急救灯关三分钟就打开，是白助理他……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：记忆备份、记忆卡与舞台机关图相互印证，董座在侧幕现场并下令关灯。记入笔录。
+            wrongText: 记忆卡写 DONG-01，备份里老K直接对董座说话，机关图由董座签名。用记忆备份击穿“与我无关”。
+            penalty: 1
+          - statement: c10_t12_s5
+            evidence: c10_signal_log
+            reply:
+              - type: narration
+                text: >-
+                  遥控日志与讣告后台投影：20:45:10，顶层 VIP-1 包厢，频道 9 发射 20kHz 信号 8 秒，
+                  操作卡“DONG-01”；20:30 预写讣告定时发布，编辑账号“ECHO-DONG-01”，早于死亡 37 分钟。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: DONG-01、ECHO-DONG-01、VIP-1 包厢。董座，你的办公室、你的卡、你的账号，
+                  连发射时间都和你安排好的流程分秒不差。
+              - type: dialogue
+                speaker: dongzong
+                emotion: shock
+                text: 那、那只是巧合！DONG-01 是董事长办公室的公共中控卡，谁都能拿去用！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：20:45:10 遥控信号使用董座办公室中控卡 DONG-01，预写讣告由 ECHO-DONG-01 定时发布。记入笔录。
+            wrongText: 遥控与讣告都用董座办公室账号 DONG-01 / ECHO-DONG-01，时间精确到秒。用信号日志击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: dongzong
+            emotion: angry
+            text: 你们没有证据证明遥控卡当时在我手里！就算我签了字，那也只是经营判断！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 经营判断不会在 20:30 写好讣告，也不会在 20:45 从自己包厢发射狗哨，更不会在 21:07 关掉急救灯。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 审判长，被告方请求进行最终辩论。听证团里还有人相信“这只是一场经营失误”，
+              那就让证据把“经营”和“谋杀”分开。
+      - type: breakdown
+        speaker: dongzong
+        text: 我是回声娱乐董事长！我签过上千万份文件，每一份都合法合规！老K不过是个过气艺人，
+          他为什么就不能安安静静地谢幕？！……那盏灯，为什么就关不掉？！
+      - type: narration
+        text: >-
+          董座在证人席上失控大喊，胸前的“回声娱乐”徽章掉在地上，滚到小柯脚边。
+          旁听席上，小柯、墨守、小录、算盘、甄号、包打听、阿梗、白助理、医正和郝秘依次站起；
+          麦秆把老K的记忆卡、舞台机关图和买奖账本并排放在证物台上。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许最终辩论。听证团由十一名委员中的三名到场委员与七名市民代表组成，共十票。
+          请被告方开始最终辩论。
+      - type: mechanism
+        id: m_c10_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团仍有十票相信“老K之死只是经营失误”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：杀人动机、董座的指挥链、狗哨与急救灯的真实执行者、伪遗书与预写讣告的掩盖、记忆卡与五感重建。
+        rounds:
+          - prompt: 第一组矛盾：老K只是过气艺人，董座没有杀人动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 老K掌握 186 万买奖账本并威胁曝光，董座批注“处理”，死后集团可获 1200 万保额并 1 元回购剧场 IP }
+              - { id: d2, name: 老K票房下滑，对集团已经没有商业价值 }
+              - { id: d3, name: 董座签保险和信托只是集团正常风险控制 }
+            success:
+              - type: narration
+                text: 翻转 2 票：老K之死同时解决买奖丑闻与资产回收，董座有明确、巨大且可量化的动机。
+          - prompt: 第二组矛盾：董座只是签字的董事长，没有直接指挥吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 董座直管意外采购部（VIP-1），董事会 7 票授权其全权执行 D-10，采购单批准人董座，白助理与郝秘均受其直接指示 }
+              - { id: d5, name: 集团部门众多，董事长不可能记得每个部门 }
+              - { id: d6, name: 签字只是例行公事，具体执行由下属自行决定 }
+            success:
+              - type: narration
+                text: 翻转 2 票：从董事会授权到采购单、白手套交接、空壳付款，指挥链每一环都指向董座。
+          - prompt: 第三组矛盾：狗哨和急救灯是阿梗一人所为，与董座无关吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 20:45:10 顶层 VIP-1 包厢以 DONG-01 发射 20kHz 狗哨信号，强度为阿梗道具三倍；机关图董座签名标注“白手套在此关闭急救灯”；急救记录签字“董” }
+              - { id: d8, name: 阿梗肺活量大，一只狗哨就能让全剧院鸽子起飞 }
+              - { id: d9, name: 白手套只是魔术师常用道具，不能证明有人在侧幕 }
+            success:
+              - type: narration
+                text: 翻转 2 票：阿梗只是地面触发器，VIP 包厢遥控、侧幕关灯、调包急救笔均由董座一方执行。
+          - prompt: 第四组矛盾：遗书与死亡证明证明老K自杀或意外，集团只是配合后事吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 遗书写在排期表背面、墨迹形成于死后六小时、“我”字系印刷体描摹；讣告 20:30 已定时发布，早于死亡 37 分钟，账号 ECHO-DONG-01 }
+              - { id: d11, name: 遗书落款演出前夜，说明老K早有轻生念头 }
+              - { id: d12, name: 讣告是官网系统误发模板，与董座无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：遗书是死后伪造，讣告在死亡前 37 分钟排好头条——所谓“意外”是提前写好的剧本。
+          - prompt: 第五组矛盾：记忆卡是剪辑伪造，不能证明董座在侧幕吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 记忆卡未经剪辑，五感重建显示白手套、“董”字胸牌、老K对董座说“你敢关灯，我就让全场看见”、董座回“返场结束”，与返场录像 21:03/21:07、机关图相互印证 }
+              - { id: d14, name: 0.8 秒记忆可以剪辑，而且小柯可能为了赔偿金造假 }
+              - { id: d15, name: 阿梗的狗哨才是老K最后听到的唯一声音 }
+            success:
+              - type: narration
+                text: 翻转 2 票：五感重建与录像、机关图、急救记录、白助理证言完全吻合，老K最后 0.8 秒锁定了董座。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。听证团席上，一位市民代表站起来，把手里的旁听记录本合上：
+              “我们相信过‘经营失误’四个字。可一份提前三十七分钟写好的讣告、一盏被人关掉的急救灯，
+              还有老K最后 0.8 秒里那句‘你敢关灯，我就让全场看见’，不是失误。
+              这是一场被写进流程表的谋杀。我们十个人，一致同意。”
+      - type: verdict
+        result: guilty
+        title: 终局再审改判：董座谋杀、伪造证据、保险诈骗罪名成立
+        text: >-
+          本庭宣判：一、撤销第一章对老K演出事故案的全部结论，确认老K系被他人以鸽羽过敏触发、
+          关闭急救灯并调包急救笔的方式谋杀；二、被告董座策划并指挥 D-10 意外采购，犯故意杀人罪、
+          伪造证据罪、保险诈骗罪，数罪并罚，移交司法机关执行；三、回声娱乐集团“意外采购部”即刻撤销，
+          1200 万元保险金及“1 元回购剧场 IP”条款无效，老K剧场产权与演出录像归还小柯；
+          四、阿梗、包打听、甄号、白助理、医正、郝秘等人依各自责任另案处理，主动作证、退赃者依法从轻；
+          五、老K的回声记忆卡与“小K”人偶服由小柯保管，作为本案永久证物。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：舞台的灯可以熄灭，真相的灯不能。闭庭。
+      - type: dialogue
+        speaker: dongzong
+        emotion: sad
+        text: 我为回声娱乐建了三十年的剧院……最后却输给了一枚指甲盖大的芯片，和一群不肯关灯的人。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 爸爸，灯亮了。你可以谢幕了。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，走。我们去把老K的舞台重新点亮。
+      - type: goto
+        scene: c10_epilogue
+  - id: c10_epilogue
+    title: 第十章·尾声：最后一次返场的谢幕
+    background: bg_c1_stage
+    day: 14
+    location: 回声大剧院·舞台
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】终局再审结束一周后，回声大剧院重新亮起了灯。舞台中央没有布景，只有一把椅子、
+          一只旧木偶和一台小放映机。观众席没有售票，门口贴着一张手写告示：
+          “今晚不演笑话，只放老K的最后一次返场。”
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 麦律师，剧院回来了。法院把产权和录像都还给了我们，集团的“回声记忆科技”也下架了所有
+          强制植入的记忆卡。爸爸的这枚，我留着，不卖。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 留着吧。它记录了老K最后 0.8 秒，也记录了董座那四个字。以后谁再说“舞台事故只是意外”，
+          就让他们来这儿看一场返场。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 我查过了，董座已经正式批捕，回声娱乐集团进入破产重整，意外采购部当天撤销。
+          那 1200 万保单成了涉案资产，1 元回购条款被法院认定无效，小柯拿回了全部份额。
+      - type: dialogue
+        speaker: chenmo
+        emotion: smile
+        text: 对了，郝秘交出的档案里还有一份“意外采购部”的五年计划，第一页写着：
+          “让回声市每一场意外，都提前开好发票。”——现在那张发票被贴在了法院证物墙上。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 从第一章那张“巧合部”的租鸽小票，到今天的 D-10 采购单，发票倒是从来没缺席。
+          只是这一次，它终于开给了开发票的人。
+      - type: narration
+        text: >-
+          后台门口，阿梗拎着一只褪色的道具箱走过来，箱子上的白鸽贴纸只剩半只。
+          包打听跟在他身后，怀里抱着一摞场记本，算盘则提着一只装了新算珠的布袋。
+      - type: dialogue
+        speaker: ageng
+        emotion: sad
+        text: 麦律师，小柯，我……我是来道歉的。偷笑话是我错，拿那 30 万更是错。
+          法院判我社区服务，我每周来剧院帮孩子们排喜剧，不收钱。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: normal
+        text: 阿梗叔，爸爸以前说你的笑话好笑，就是心太急。你以后要是再编笑话，别再拿别人的命当包袱。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 不敢了。我现在只编一个笑话：有个董事长把杀人写进流程表，最后被一枚指甲盖大的记忆卡
+          按了暂停。——不好笑，但我每天都讲一遍。
+      - type: dialogue
+        speaker: baodating
+        emotion: sweat
+        text: 麦律师，那 5 万“观众见证费”我全退了，还把当晚看到的、听到的、没敢说的都写成了场记。
+          以后谁再让我当“见证人”，我先问他有没有法院传票！
+      - type: dialogue
+        speaker: suanpan
+        emotion: normal
+        text: 我也把账重算了一遍：董座买了一场事故，花掉 30 万、赔上整个集团，最后换来一副手铐。
+          这张报表，是我算过最亏的一笔。
+      - type: narration
+        text: >-
+          小录把修好的返场录像放上舞台屏幕；墨守把遗书鉴定报告压在放映机旁；甄号抱着新印的公证须知，
+          站在门边一张张发给观众。医正也来了，白大褂洗得很干净，胸前别着“义诊”两个字。
+      - type: dialogue
+        speaker: yizheng
+        emotion: normal
+        text: 小柯，我在社区诊室重新开始值班了。以后任何演出后台，急救灯和肾上腺素笔都要双人签字。
+          这是我欠你爸爸的。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: normal
+        text: 我也回来了。这次我当舞台监督，不剪黑场。谁要关灯，先过我这块场记板。
+      - type: dialogue
+        speaker: zhenhao
+        emotion: sad
+        text: 我重新去考了公证资格。新的第一课只有一句：章可以盖，字不能替别人签。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭记录：终局再审改判生效，董座案已移送执行；另建议回声市所有剧院建立“演出安全双签制”，
+          急救灯回路不得与舞台主灯同闸。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 白监察，你现在越来越像剧院的安全员了。
+      - type: dialogue
+        speaker: bailu
+        emotion: smile
+        text: 我只是不想再看见一盏被谁随手关掉的灯，替一场谋杀打光。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 舞台监督，请开灯。今天的返场属于老K。
+      - type: narration
+        text: >-
+          舞台灯一盏盏亮起。屏幕上，老K抱着“小K”人偶从侧幕走回舞台，还是那句熟悉的台词：
+          “你答应过不关灯。”这一次，侧幕没有白手套，只有小柯抱着人偶服站在光里。
+          小柯把老K的记忆卡放进“小K”心口，拉上夹层拉链，眼泪掉在人偶的布脸上。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 爸爸，返场结束。灯亮着，你可以放心谢幕了。
+      - type: dialogue
+        speaker: laok
+        emotion: smile
+        text: 谢谢各位观众。最后一个笑话——台上那位董事长忘了，舞台的灯，从来不是他一个人的开关。
+      - type: narration
+        text: >-
+          老K的声音从旧录像里落下，观众席上先是安静，随后响起很久的掌声。
+          麦秆站在剧院门口，把那张折了很多次的“终局再审申请书”放回文件袋；陈默在她旁边，
+          抬头看了一眼剧院门楣上新换的灯牌——“老K剧场，照常开演”。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从会说话的死者，到不肯关灯的人。这一路，我们收了 167 件证物，也送走了很多“巧合”。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 证物会旧，发票会褪色，但灯亮着，台上台下的人就能把话说完。
+          下一次要是还有人把谋杀写进流程表——
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——按证据说话！按证据说话！
       - type: end
-        title: 第九章完成 · 不被销量解释的证据编号
+        title: 第十章完成 · 最后一次返场的谢幕
         ending: true_end
         text: >-
-          图神与终审庭证据认证办公室被依法调查并撤销，图神因伪造印章、指使作伪证、
-          预录证人证言等被追究责任；《证据图鉴·麦秆篇》认证无效，麦秆七案的证据编号恢复原样。
-          九名预录证人的不实证言被逐一复核，小票等受胁迫者免于处罚，并重新回到工作岗位。
-          麦秆律师恢复执业，回声法院在门口新增一块牌子：“本法院不按图鉴吞人，只按证据说话。”
-          小票把两本台账并排锁进柜子——一本纸的，一本电子的；钥匙由她保管，任何人调阅都要登记。
-          钟楼开放日的整点钟声照常响起，广场上有人举起旧闹钟，有人举起手机，
-          而麦秆在人群里听见有人小声说：“看，那个不被销量解释的律师来了。”
+          终局再审改判：董座因故意杀人、伪造证据与保险诈骗罪被依法追究，回声娱乐集团“意外采购部”撤销，
+          1200 万保险金与“1 元回购剧场 IP”条款无效，老K剧场归还小柯。阿梗、包打听、甄号、白助理、医正、
+          郝秘等人依各自责任另案处理，主动作证与退赃者获从轻处理；小柯把老K的回声记忆卡缝回“小K”人偶服心口。
+          回声市剧院实行急救灯双签与独立回路制度，麦秆和陈默仍守在那间总接“不可能荒唐案”的律所。
+          从第一章化妆间里“会说话的死者”，到第十章舞台上重新亮起的那盏灯，老K的最后一次返场终于谢幕——
+          灯亮着，真相也亮着。

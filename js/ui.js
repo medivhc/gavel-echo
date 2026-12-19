@@ -763,10 +763,12 @@
     closeModal() {
       const prevFocus = this.modalPrevFocus;
       this.modalPrevFocus = null;
+      const wasOpen = !this.el.modal.classList.contains("hidden");
       this.el.modal.classList.add("hidden");
       this.el.modal.innerHTML = "";
       this.modalClose = null;
       this.mode = this.mode === "modal" ? (this.prevMode || "idle") : this.mode;
+      if (wasOpen) this.sound.play("ui_close");
       if (prevFocus && prevFocus !== document.body && document.contains(prevFocus) &&
           typeof prevFocus.focus === "function" && prevFocus.offsetParent !== null) {
         try { prevFocus.focus({ preventScroll: true }); } catch (err) { /* ignore */ }
@@ -2003,7 +2005,8 @@
         return Promise.resolve();
       }
       if (!word) return Promise.resolve();
-      if (word === "objection" || word === "gavel") this.sound.play("objection");
+      if (word === "objection") this.sound.play("objection");
+      else if (word === "gavel") this.sound.play("gavel");
       else if (word === "hold_it") this.sound.play("hold_it");
       else if (word === "take_that") this.sound.play("take_that");
       else if (word === "shock") this.sound.play("damage");

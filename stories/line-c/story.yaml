@@ -1,15 +1,16 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 十章 · 50 反转（20 主反转 + 第五至十章各 5 反转）
+# 十一章 · 55 反转（20 主反转 + 第五至十一章各 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十一章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
 # C-R31 ~ C-R35 为第七章，C-R36 ~ C-R40 为第八章，C-R41 ~ C-R45 为第九章，
-# C-R46 ~ C-R50 为第十章终局审判；第 5/10/15/20/25/30/35/40/45/50 条 level=chapter。
+# C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷；
+# 第 5/10/15/20/25/30/35/40/45/50/55 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 及第五至第十章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20 及第五至第十一章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -19,16 +20,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 7
+  version: 8
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿一个又一个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 50 反转大纲，十章结构：会说话的死者 / 月亮失窃案 /
+    本文件为 55 反转大纲，十一章结构：会说话的死者 / 月亮失窃案 /
     十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
-    最后一次返场的谢幕（第五至十章含完整调查与两日庭审台本）。
+    最后一次返场的谢幕 / 零点八秒之后（第五至十一章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -237,6 +238,19 @@ characters:
     art: { kind: portrait, palette: amber, seed: 3040, hair: bun, outfit: "#5a4a35", accent: "#e8d6b0", accessory: glasses }
     aliases: [董事会秘书, 董座秘书]
 
+  - id: jimiao
+    name: 计秒
+    color: "#3d6e8f"
+    side: center
+    art: { kind: portrait, palette: steel, seed: 3041, hair: short, outfit: "#2f4a5c", accent: "#c9e3f2", accessory: glasses }
+    aliases: [0.8 秒计时员, 导播间守钟人, 死者计秒]
+  - id: zhengbo
+    name: 郑播
+    color: "#a13d2d"
+    side: right
+    art: { kind: portrait, palette: crimson, seed: 3042, hair: short, outfit: "#4a1f1a", accent: "#e9c46a", accessory: glasses }
+    aliases: [总导播, 最后一播总导演]
+
 backgrounds:
   - id: bg_c1_dressing
     name: 回声大剧院·化妆间
@@ -335,6 +349,19 @@ backgrounds:
   - id: bg_c10_supreme_court
     name: 回声市·终局法庭
     art: { kind: courtroom, palette: oak, seed: 232 }
+
+  - id: bg_c11_control_room
+    name: 回声直播中心·导播间
+    art: { kind: server_room, palette: dark_cyan, seed: 233 }
+  - id: bg_c11_review_room
+    name: 回声直播中心·审片室
+    art: { kind: workshop, palette: violet, seed: 234 }
+  - id: bg_c11_master_vault
+    name: 回声直播中心·总控与母带库
+    art: { kind: evidence_room, palette: steel, seed: 235 }
+  - id: bg_c11_hearing_hall
+    name: 回声市·直播关停听证庭
+    art: { kind: courtroom, palette: oak, seed: 236 }
 
 evidence:
   - id: receipt_book
@@ -1829,6 +1856,233 @@ evidence:
     art: { kind: document, palette: amber, seed: 465 }
     tags: [document, motive]
 
+  - id: c11_case_petition
+    name: 计秒死亡案调查申请书
+    desc: 小柯与麦秆提交的申请书，称计时员计秒在《最后一播》压力测试夜“下播”后死亡。
+    detail: >-
+      《计秒死亡案调查申请书》：申请人小柯、麦秆，请求对回声直播中心总计时员计秒的死亡
+      及《最后一播·零点八秒》节目启动调查。附页写着计秒的工位编号“0.8”、
+      最后值班时段“22:00–24:00”，以及一行手写备注：“他说耳返断线，就是有人不想让他下播。”
+    art: { kind: document, palette: steel, seed: 501 }
+    tags: [document, motive]
+  - id: c11_shift_schedule
+    name: 最后一播值班排班表
+    desc: 计秒从 08:00 连续值班到 24:00；小录值班至 23:00；备注“金主验收”。
+    detail: >-
+      《最后一播·零点八秒值班排班表》：总计时员计秒 08:00–24:00（连续 16 小时）；
+      外聘导播小录 20:00–23:00；总导播郑播 21:00–24:00“总控巡视”。
+      底部红笔备注：“金主要求零点前完成压力测试，务必保证 0.8 秒循环稳定。”
+      排班表右下角有郑播签字。
+    art: { kind: document, palette: slate, seed: 502 }
+    tags: [document, evidence]
+  - id: c11_hearing_chip
+    name: 计秒的耳返记忆芯片
+    desc: 耳返式回声记忆卡，卡面印着“ECHO LIVE · JI”，记录计秒最后 0.8 秒五感数据。
+    detail: >-
+      阿梗交出的信封里装着计秒备用耳返芯片，卡面印着“ECHO LIVE · JI”，
+      写入设备为“导播间 0.8 秒延时器”。芯片未经剪辑，但需要按视觉、听觉、触觉、嗅觉、味觉
+      顺序重建。芯片封条上有计秒的指纹，背面贴着便签：“若我下播，请听最后 0.8 秒。”
+    art: { kind: tape, palette: cyan, seed: 503 }
+    tags: [evidence, cognition]
+  - id: c11_earpiece_line
+    name: 被改装的耳返线与接地线
+    desc: 耳返绝缘层被整齐割开，接地线与漏保被短接；铜芯外露，一戴就会带电。
+    detail: >-
+      导播台耳返线物证：耳返线绝缘层被整齐割开约 1.5 厘米，露出铜芯；
+      接地线被铜丝短接至耳返声道，漏电保护器两端被绝缘胶带旁路。
+      线材切口为工具剪切口，不是老化开裂；线身上有“导播间备用”字样，
+      与检修单上“更换耳返线”的领用记录一致。
+    art: { kind: photo, palette: steel, seed: 504 }
+    tags: [evidence]
+  - id: c11_control_photo
+    name: 导播台现场照片
+    desc: 漏保旁路开关被胶带固定，耳返增益旋钮拧到 +18dB，控制台处于总导播远程接管。
+    detail: >-
+      导播间现场照片：控制台“总导播远程接管”灯亮着，耳返增益旋钮被拧到 +18dB；
+      漏电保护器旁路开关用绝缘胶带固定；屏幕左侧弹出“0.8 秒延时器：人工旁路中”。
+      照片角落拍到一个印着“ZB-01”的工具箱。
+    art: { kind: photo, palette: cyan, seed: 505 }
+    tags: [evidence]
+  - id: c11_air_log
+    name: 隔音回放舱门锁与新风日志
+    desc: 22:57:10 总导播台 ZB-01 远程锁门，22:58 新风停止，23:00 才恢复。
+    detail: >-
+      《隔音回放舱运行日志》：22:57:10 舱门电磁锁由总导播台卡号 ZB-01 远程上锁；
+      22:58:00 舱内新风系统被切换为“静音测试模式”停止供风；23:00:00 供风恢复。
+      日志注明：回放舱隔音门无法从内部手动打开；舱内氧气在停止供风后约 3 分钟耗尽。
+    art: { kind: register, palette: cyan, seed: 506 }
+    tags: [document, evidence]
+  - id: c11_medical_report
+    name: 计秒尸检与死亡时间报告
+    desc: 死因是电击致心室颤动，手掌有电流斑，死亡时间 23:00:08；初检却写成 23:30 心梗。
+    detail: >-
+      《计秒尸检报告》：死因“电击致心室颤动”，右手掌及耳廓见电流斑，
+      死亡时间 23:00:08。血液毒物检测阴性。
+      附原始急救记录：官方初检版本写“23:30 突发心梗”，签名栏被涂改；
+      初检医生备注“郑导说先按过劳猝死报，等听证会结束再复核”。
+    art: { kind: document, palette: cyan, seed: 507 }
+    tags: [document, evidence]
+  - id: c11_jimiao_note
+    name: 计秒的便签
+    desc: “母带已备份，若我下播，请听最后 0.8 秒。”落款时间 22:35。
+    detail: >-
+      计秒工位上的便签纸：“母带已备份，若我下播，请听最后 0.8 秒。别信『最后一播』的高光版。”
+      落款时间 22:35，字迹与计秒排班表签名一致。便签纸背面印着
+      “0.8 秒延时器操作提示：人工旁路需总导播授权”。
+    art: { kind: document, palette: amber, seed: 508 }
+    tags: [document, evidence]
+  - id: c11_final_master
+    name: 《最后一播》母带
+    desc: 23:00 的“计秒确认下播”是 0.8 秒预录循环；老K记忆重建等翻供片段被全部删除。
+    detail: >-
+      《最后一播·零点八秒》母带：23:00:00 起，“导播计秒确认下播”画面每 0.8 秒重复一次，
+      共循环 13 次；同一段“确认”实际录制于 22:40。
+      母带删除了“老K记忆重建”“小柯翻供”“董座罪名成立”等片段，
+      却把老K说的“你敢关灯，我就让全场看见”剪成 0.8 秒并拼接字幕“我认罪”，
+      把董座宣判剪成“当庭释放”。片尾字幕：“高光 0.8 秒，真相不NG。”
+    art: { kind: tape, palette: violet, seed: 509 }
+    tags: [evidence, cognition]
+  - id: c11_edit_log
+    name: 审片剪辑日志
+    desc: 删除清单包含老K记忆重建、小柯翻供与董座宣判；操作账号 EB-01 与 ZB-01。
+    detail: >-
+      《审片剪辑日志》：删除清单第 1–13 项包括“老K记忆重建”“小柯翻供”“董座罪名成立”
+      与“退票案总编认罪”等；审核账号“EB-01（总编）”“ZB-01（总导播）”。
+      最后导出时间 23:10，文件夹名“高光0.8秒”；备注栏写着：
+      “全部压成 0.8 秒，翻供一律剪掉，观众只记得高光。”
+    art: { kind: document, palette: slate, seed: 510 }
+    tags: [document, evidence]
+  - id: c11_prompt_script
+    name: 阿播的提词器台本
+    desc: 23:00:00 台词写着“导播计秒确认下播”，备注“若计秒未回应，循环预录确认”。
+    detail: >-
+      《最后一播》主持人提词器台本：22:59:58 台词“让我们把画面交给导播间”；
+      23:00:00 台词“导播计秒确认下播”；备注小字：“若计秒未回应，播放 22:40 预录确认循环，
+      直到信号切断。此段不得口播，不得让观众看出。”
+      台本审批人签名：郑播。
+    art: { kind: document, palette: violet, seed: 511 }
+    tags: [document, evidence]
+  - id: c11_broadcast_contract
+    name: 《最后一播·零点八秒》广告合同
+    desc: 广告主预付 800 万，交付物是“关停前最后一场直播”，要求触达 1 亿人次。
+    detail: >-
+      《最后一播·零点八秒广告合作合同》：广告主“回声市流量联盟”预付 800 万元；
+      交付物为“庭审直播关停前最后一场直播”，KPI“全域触达 1 亿人次”。
+      合同约定若未达标，平台双倍返还预付款；若达标，广告主追加 400 万元。
+      甲方代表签名“金主”，乙方代表签名“郑播”。
+    art: { kind: receipt, palette: amber, seed: 512 }
+    tags: [document, motive]
+  - id: c11_rating_bet
+    name: 收视率对赌协议
+    desc: 最后一播收视破 12% 则平台自动续约一年；金主分 60%，郑播分 20%。
+    detail: >-
+      《收视率对赌协议》：若《最后一播》在 23:59 前收视率突破 12%，
+      回声直播平台与市议会签订的直播合同自动续约一年。
+      广告与流量收益分配：金主 60%，郑播 20%，平台运营 20%。
+      协议附注：“计秒掌握 0.8 秒延时人工旁路记录，需在听证会前处理。”
+    art: { kind: document, palette: crimson, seed: 513 }
+    tags: [document, motive]
+  - id: c11_auto_renewal
+    name: 庭审直播关停条例第 0.8 条
+    desc: 原定 12 月 31 日 24:00 关停，但最后一场直播触达 1 亿人次则自动续约一年。
+    detail: >-
+      《回声市庭审直播关停条例》：自 12 月 31 日 24:00 起关闭全市庭审直播信号。
+      第 0.8 条（例外条款）：“若关停前最后一场直播全域触达达到 1 亿人次，
+      为保障公众知情权，直播合同自动续约一年。”
+      条例附则注明：触达数据以回声直播平台后台为准。
+    art: { kind: document, palette: steel, seed: 514 }
+    tags: [document, motive]
+  - id: c11_tushan_album
+    name: 《最后一播高光图鉴》样书
+    desc: 回声直播出版，预售 20 万册；图神拿 20% 版税，内容把翻供剪成“0.8 秒真相”。
+    detail: >-
+      《最后一播高光图鉴》样书：封面印“0.8 秒看完十年庭审”，出版方“回声直播”，
+      预售 20 万册；作者图神，版税 20%。
+      样书第 8 页把老K案写成“腹语师当庭认罪”，第 16 页把董座案写成“证据不足当庭释放”。
+      版权页注明：“本书内容以《最后一播》高光母带为准。”
+    art: { kind: document, palette: violet, seed: 515 }
+    tags: [document, motive]
+  - id: c11_forged_license
+    name: 伪造的老K剧场授权书
+    desc: 授权“最后一播”使用老K片段；小柯签名系描摹，公章启用日期早于刻制日期。
+    detail: >-
+      《老K剧场影像授权书》：授权回声直播在《最后一播》中使用老K全部演出与庭审片段；
+      落款签名“小柯”，日期 11 月 20 日。
+      鉴定备注：签名笔画抖动、与银行预留印鉴不符；老K剧场公章刻制备案日期为 12 月 5 日，
+      授权书上的公章不可能在 11 月盖出。授权书由郑播经办。
+    art: { kind: document, palette: amber, seed: 516 }
+    tags: [document, evidence]
+  - id: c11_access_log
+    name: 直播中心门禁记录
+    desc: 22:57:10 郑播卡 ZB-01 进导播间，22:58:02 出；22:40 小柯访客卡；22:55 阿梗被拦在门口。
+    detail: >-
+      《回声直播中心门禁记录》：
+      22:30 郑播卡 ZB-01 进入设备检修通道；
+      22:40 小柯访客卡进入一楼大厅，22:46 离开；
+      22:55 阿梗访客卡在导播间外闸机被拦，未进入；
+      22:57:10 郑播卡 ZB-01 打开导播间门，22:58:02 离开。
+      导播间门禁只记录刷卡人，不记录同行人员。
+    art: { kind: register, palette: cyan, seed: 517 }
+    tags: [document, evidence]
+  - id: c11_maintenance_order
+    name: 耳返设备检修单
+    desc: 22:30 郑播签“更换耳返线、旁路漏保”，备注“压力测试”，领用短接线与绝缘胶带。
+    detail: >-
+      《耳返设备检修单》：设备位置“导播间耳返通道”；检修内容“更换耳返线、旁路漏电保护器”；
+      检修人签名“郑播”，时间 22:30；备注“零点八秒压力测试需要，结束后恢复”。
+      领用物品：短接线一根、绝缘胶带一卷、剪线钳一把；领用人签名“郑播”。
+    art: { kind: document, palette: steel, seed: 518 }
+    tags: [document, evidence]
+  - id: c11_call_record
+    name: 计秒与阿梗的通话录音
+    desc: 22:52 计秒说“如果我的耳返断线，就是有人不想让我下播”，请阿梗把信封交给麦秆。
+    detail: >-
+      22:52 计秒拨给阿梗的通话录音（时长 2 分 17 秒）：
+      计秒：“阿梗，我把一个信封放在你剧场道具箱最底下了。如果我的耳返断线，就是有人不想让我下播。”
+      阿梗：“你别吓我，我现在过去。”
+      计秒：“别走正门，郑播在总控室。要是 23:00 我没下播，把信封交给麦秆。”
+    art: { kind: tape, palette: cyan, seed: 519 }
+    tags: [evidence, motive]
+  - id: c11_signal_log
+    name: 耳返与直播信号日志
+    desc: 22:58:30 耳返增益被推到 +18dB、切入 20kHz 啸叫，操作端为总导播台。
+    detail: >-
+      《耳返与直播信号日志》：22:58:30 耳返音量增益由 0dB 被手动调至 +18dB，
+      声道切入 20kHz 高频啸叫并持续 92 秒；操作端“总导播台”，操作卡“ZB-01”。
+      22:58:02 导播间门禁关闭；22:58:30 隔音舱新风停止；23:00:00 高频啸叫停止。
+      日志备注：“人工旁路模式，自动保护未启用。”
+    art: { kind: register, palette: cyan, seed: 520 }
+    tags: [document, evidence]
+  - id: c11_memory_backup
+    name: 计秒耳返原始备份
+    desc: 原始备份里计秒说“郑导，新风怎么停了……你答应过只是测试”，随后是“准时下播”。
+    detail: >-
+      计秒耳返记忆芯片原始备份（未剪辑）：
+      计秒：“郑导，新风怎么停了……你答应过只是测试。”
+      耳机里传来郑播声音：“零点八秒压力测试，准时下播。”
+      随后是 20kHz 啸叫与电流杂音。备份文件创建时间 22:58:31，写入设备“导播间 0.8 秒延时器”。
+    art: { kind: tape, palette: violet, seed: 521 }
+    tags: [evidence, identity]
+  - id: c11_zb_toolbox
+    name: 郑播的检修工具箱
+    desc: 工具箱印 ZB-01，内有短接线、绝缘胶带、剪线钳和总导播遥控卡。
+    detail: >-
+      郑播储物柜里的工具箱：箱盖喷着“ZB-01”；箱内短接线一根（与耳返接地短接线同规格）、
+      绝缘胶带一卷（与漏保旁路胶带同批次）、剪线钳一把；
+      夹层里放着总导播遥控卡“ZB-01”，卡面贴纸写着“导播间门锁·0.8 秒旁路”。
+      工具箱锁扣上有阿梗的指纹——阿梗称是郑播 22:58 跑出时让他“帮忙拎一下”。
+    art: { kind: document, palette: steel, seed: 522 }
+    tags: [evidence]
+  - id: c11_city_hearing_notice
+    name: 庭审直播关停听证会通知
+    desc: 12 月 31 日 24:00 关停，例外条款第 0.8 条将在听证会当庭核验触达数据。
+    detail: >-
+      《回声市庭审直播关停听证会通知》：时间 12 月 31 日 24:00；
+      地点 回声市直播关停听证庭；议题“核验最后一场直播触达数据并宣布关停”。
+      附注：计秒原定作为“0.8 秒延时系统技术证人”出席，提交人工旁路记录。
+    art: { kind: document, palette: amber, seed: 523 }
+    tags: [document, evidence]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -3009,6 +3263,139 @@ turnabouts:
     setupRefs:
       - scene:c10_investigation_board
       - scene:c10_trial_day2
+
+  - id: C-R51
+    type: evidence
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B3]
+    title: 计秒不是心梗猝死：隔音舱被远程上锁，耳返被改装带电
+    description: >-
+      玩家以为计时员计秒是连续加班突发心梗；其实尸检报告显示死因为电击致心室颤动、
+      手掌有电流斑，死亡时间 23:00:08；隔音回放舱在 22:57:10 被总导播台卡号 ZB-01
+      远程上锁，22:58 关闭新风；耳返线绝缘层被整齐割开、接地线与漏保被短接；
+      信号日志显示 22:58:30 耳返增益被推到 +18dB 并切入 20kHz 啸叫，操作端为总导播台。
+      伏笔：尸检报告、门禁记录、耳返线物证、新风日志、信号日志、检修单。
+      笑点：一份写着“压力测试”的检修单，把“漏电保护器旁路”列成了领用物品。
+    scene: c11_trial_day1
+    hintRefs:
+      - evidence:c11_medical_report
+      - evidence:c11_access_log
+      - evidence:c11_earpiece_line
+      - evidence:c11_air_log
+      - evidence:c11_signal_log
+      - statement:c11_t10_s2
+    setupRefs:
+      - scene:c11_investigation_control
+      - scene:c11_investigation_master
+      - evidence:c11_hearing_chip
+
+  - id: C-R52
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A5, A7, B3, B5]
+    title: 小录当庭翻供：22:58 郑播在导播间拔出了遥控卡
+    description: >-
+      玩家以为计秒独自值班、小录 22:30 就已下班；其实排班表显示小录值班到 23:00，
+      她 22:58 听到耳返啸叫回头时，亲眼看见郑播站在导播台前拔出遥控卡 ZB-01，
+      郑播说“只是压力测试”。检修单显示 22:30 郑播亲自签领短接线与绝缘胶带，
+      门禁记录显示他 22:57:10 进、22:58:02 出导播间。
+      伏笔：排班表、信号日志、检修单、门禁记录、小录翻供。
+      笑点：小录说她不是没看见，是以为“总导播亲自做压力测试”也算公司福利。
+    scene: c11_trial_day1
+    hintRefs:
+      - evidence:c11_shift_schedule
+      - evidence:c11_signal_log
+      - evidence:c11_maintenance_order
+      - evidence:c11_access_log
+      - statement:c11_t2_s2
+    setupRefs:
+      - scene:c11_investigation_control
+      - evidence:c11_shift_schedule
+
+  - id: C-R53
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A5, A7, B8, B13]
+    title: 小柯翻供与伪造授权书：老K的“认罪”是 0.8 秒拼接出来的
+    description: >-
+      玩家以为小柯同意《最后一播》使用老K片段，或以为她从未进过直播中心；
+      其实门禁记录显示她 22:40 为送计秒的便签进过一楼大厅，22:46 离开；
+      授权书上的“小柯”签名系描摹，老K剧场公章 12 月 5 日才刻制，授权书却落款 11 月 20 日。
+      母带把老K说的“你敢关灯，我就让全场看见”剪成 0.8 秒并拼接“我认罪”，
+      把董座宣判剪成“当庭释放”。小柯当庭翻供：她从未授权，郑播还拿“老K认罪版”威胁她闭嘴。
+      伏笔：门禁记录、伪造授权书、母带、小柯翻供、计秒便签。
+      笑点：凶手连公章都懒得等刻好，先用 11 月的纸给 12 月的章过了个生日。
+    scene: c11_trial_day2
+    hintRefs:
+      - evidence:c11_forged_license
+      - evidence:c11_final_master
+      - evidence:c11_access_log
+      - evidence:c11_jimiao_note
+      - statement:c11_t7_s2
+    setupRefs:
+      - scene:c11_investigation_review
+      - evidence:c11_forged_license
+
+  - id: C-R54
+    type: motive
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B8, B10]
+    title: “最后一播”不是告别：是 800 万广告与自动续约的收视率骗局
+    description: >-
+      玩家以为《最后一播》只是关停前的公益档案回顾；其实广告主预付 800 万，
+      合同要求最后一播触达 1 亿人次；《关停条例》第 0.8 条规定触达 1 亿即自动续约一年，
+      对赌协议把广告收益按金主 60%、郑播 20% 分配。平台让图神出版《高光图鉴》预售 20 万册，
+      把翻供剪成“0.8 秒真相”，并把计秒的“预录确认下播”循环 13 次凑时长。
+      伏笔：广告合同、对赌协议、关停条例第 0.8 条、高光图鉴、审片剪辑日志、提词器台本。
+      笑点：一部叫“关停条例”的法规，第 0.8 条专门负责让它关不掉。
+    scene: c11_trial_day2
+    hintRefs:
+      - evidence:c11_broadcast_contract
+      - evidence:c11_rating_bet
+      - evidence:c11_auto_renewal
+      - evidence:c11_tushan_album
+      - evidence:c11_edit_log
+      - statement:c11_t4_s1
+    setupRefs:
+      - scene:c11_investigation_review
+      - evidence:c11_auto_renewal
+
+  - id: C-R55
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A10, B9, B10, B15]
+    title: 收束卷幕后是总导播郑播：为让平台自动续约，远程锁舱并改装耳返电死计秒
+    description: >-
+      玩家以为计秒之死是直播中心的一次设备意外；其实总导播郑播为让《最后一播》触达 1 亿人次、
+      触发关停条例第 0.8 条自动续约并拿走对赌分成，在 22:30 签检修单给耳返线割皮、短接接地、
+      旁路漏保；22:57:10 用总导播卡 ZB-01 进入导播间并从总导播台远程锁死隔音舱、22:58 关闭新风，
+      22:58:30 把耳返增益推到 +18dB 并注入 20kHz 啸叫，将计秒电击致死（23:00:08）。
+      随后他剪掉所有翻供片段，用 0.8 秒预录循环伪造“计秒确认下播”，并伪造老K剧场授权书。
+      最终五感记忆重建还原计秒最后 0.8 秒，麦秆以五组矛盾完成最终辩论，10 票全部翻转；
+      郑播谋杀、改装设备、伪造证据与篡改直播档案罪名成立，庭审直播在 24:00 准时关停。
+      伏笔：门禁记录、检修单、耳返线、隔音舱日志、信号日志、原始备份、记忆芯片、母带、对赌协议。
+      笑点：郑播把“0.8 秒”用了十年，最后败在计秒也留了 0.8 秒。
+    scene: c11_trial_day2
+    hintRefs:
+      - evidence:c11_access_log
+      - evidence:c11_maintenance_order
+      - evidence:c11_earpiece_line
+      - evidence:c11_air_log
+      - evidence:c11_signal_log
+      - evidence:c11_memory_backup
+      - evidence:c11_hearing_chip
+      - evidence:c11_final_master
+      - statement:c11_t12_s1
+    setupRefs:
+      - scene:c11_investigation_control
+      - scene:c11_investigation_review
+      - scene:c11_investigation_master
+      - scene:c11_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -16296,9 +16683,7 @@ scenes:
         speaker: ahui
         emotion: normal
         text: ——按证据说话！按证据说话！
-      - type: end
-        title: 第十章完成 · 最后一次返场的谢幕
-        ending: true_end
+      - type: narration
         text: >-
           终局再审改判：董座因故意杀人、伪造证据与保险诈骗罪被依法追究，回声娱乐集团“意外采购部”撤销，
           1200 万保险金与“1 元回购剧场 IP”条款无效，老K剧场归还小柯。阿梗、包打听、甄号、白助理、医正、
@@ -16306,3 +16691,2752 @@ scenes:
           回声市剧院实行急救灯双签与独立回路制度，麦秆和陈默仍守在那间总接“不可能荒唐案”的律所。
           从第一章化妆间里“会说话的死者”，到第十章舞台上重新亮起的那盏灯，老K的最后一次返场终于谢幕——
           灯亮着，真相也亮着。
+      - type: narration
+        text: >-
+          剧院门口的灯牌亮到深夜。麦秆刚把终局再审申请书收进文件袋，手机忽然震动：
+          回声直播中心的计时员计秒在《最后一播》压力测试夜“下播”后再没醒来，
+          而全市庭审直播的关停听证会，只剩一天。
+      - type: goto
+        scene: c11_investigation_control
+
+  - id: c11_investigation_control
+    title: 第十一章·调查段（一）：零点八秒导播间
+    background: bg_c11_control_room
+    day: 15
+    location: 回声直播中心·导播间
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十一章·调查段（一）】终局再审改判一周后的傍晚，回声市议会通过《庭审直播关停条例》，
+          定于明晚 24:00 关闭全市庭审直播信号。下午五点，麦秆接到小柯的电话：
+          “回声直播中心的总计时员计秒死了。他们说他是加班心梗，可他昨天还跟我说——
+          如果他的耳返断线，就是有人不想让他下播。”
+      - type: narration
+        text: >-
+          回声直播中心一楼大厅还挂着“庭审直播·收视长虹”的横幅，只是横幅一角已经卷了下来。
+          导播间里，0.8 秒延时器的指示灯一闪一闪，隔音回放舱的舱门半开着，
+          控制台上“总导播远程接管”的绿灯亮得刺眼。保安包打听守在门口，手里的登记板比他的脸还紧张。
+      - type: add_profile
+        profile: jimiao
+      - type: add_profile
+        profile: zhengbo
+      - type: dialogue
+        speaker: baodating
+        emotion: sweat
+        text: 麦律师，小柯，你们可算来了！我包打听现在是直播中心保安队长，昨晚我值夜班，
+          我发誓，22:00 以后绝对没人进过导播间！
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 包打听，你上次在终局法庭当“观众见证人”的 5 万块还没退完吧？这次又是谁给你开的工资？
+      - type: dialogue
+        speaker: baodating
+        emotion: shock
+        text: 这次是正经工资！郑导说了，只要我守好门、别让记者进来，年底双薪！
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 双薪不双薪先放一边。计秒的工位在导播间，死亡时间是昨晚 23:00 左右，
+          官方初检却写成 23:30 心梗。我们先看看导播台、隔音舱和耳返。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 计秒昨晚 22:40 还让我把一张便签放进他工位。他说明晚听证会要交一份“0.8 秒原始记录”，
+          交了以后，庭审直播就再也不能靠剪高光骗人了。
+      - type: investigation
+        prompt: 调查导播间。查清申请书、排班表、现场照片、隔音舱日志、尸检报告、便签、耳返芯片与耳返线。
+        required: [control_desk, soundproof_booth, earpiece_bench]
+        spots:
+          - id: control_desk
+            name: 导播控制台
+            desc: 控制台上摊着调查申请书、排班表，旁边是现场照片和亮着绿灯的总导播接管屏。
+            steps:
+              - type: narration
+                text: >-
+                  控制台正中央是 0.8 秒延时器的操作面板，屏幕左侧弹着“人工旁路中”的提示。
+                  台面上压着《计秒死亡案调查申请书》和《最后一播值班排班表》：
+                  计秒从早上 8 点连续值班到 24 点，外聘导播小录值班到 23:00，
+                  郑播是 21:00–24:00 的“总控巡视”，底部还有一行红笔备注“金主验收”。
+                  现场照片里，耳返增益旋钮被拧到 +18dB，漏保旁路开关用绝缘胶带固定，
+                  角落拍到一个印着“ZB-01”的工具箱。
+              - type: dialogue
+                speaker: chenmo
+                text: 连续 16 小时值班，确实够“过劳”的。可排班表上小录签到 23:00，
+                  官方记录却说小录 22:30 下班。差出来的半小时，正好是计秒死亡的时间。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 还有这张照片——“漏电保护器旁路”用胶带粘着，耳返增益 +18dB。
+                  这不是过劳，这是有人把导播台改成了电椅。
+              - type: add_evidence
+                evidence: c11_case_petition
+              - type: add_evidence
+                evidence: c11_shift_schedule
+              - type: add_evidence
+                evidence: c11_control_photo
+          - id: soundproof_booth
+            name: 隔音回放舱
+            desc: 舱门只能从外面上锁，门边贴着新风系统与电磁锁的运行日志。
+            steps:
+              - type: narration
+                text: >-
+                  隔音回放舱是导播间角落的一间玻璃小屋，舱门厚重，内侧没有门把手。
+                  门边插着《隔音回放舱门锁与新风日志》：22:57:10 舱门由总导播台卡号 ZB-01 远程上锁；
+                  22:58:00 新风系统切到“静音测试模式”停止供风；23:00:00 供风恢复。
+                  舱内桌上放着尸检报告和一张便签：“母带已备份，若我下播，请听最后 0.8 秒。”
+              - type: dialogue
+                speaker: chenmo
+                text: 隔音舱没有内开门把手，新风一停，三分钟人就缺氧。可尸检报告说死因是电击，
+                  死亡时间 23:00:08，手掌还有电流斑。缺氧是困住他，电击才是下手的那一下。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 便签写于 22:35，比上锁早二十二分钟。计秒早就知道有人要让他“下播”。
+              - type: add_evidence
+                evidence: c11_air_log
+              - type: add_evidence
+                evidence: c11_medical_report
+              - type: add_evidence
+                evidence: c11_jimiao_note
+          - id: earpiece_bench
+            name: 耳返维修台
+            desc: 维修台上摆着计秒的备用耳返芯片，还有一根被割开绝缘层的耳返线。
+            steps:
+              - type: narration
+                text: >-
+                  维修台的防静电垫上，放着一只贴着“备用·计秒”标签的耳返盒，
+                  盒里是一枚指甲盖大小的耳返式记忆芯片，卡面印着“ECHO LIVE · JI”。
+                  旁边摊着一根耳返线：绝缘层被整齐割开，铜芯外露，接地线与漏保被铜丝短接。
+                  维修台抽屉里压着一把剪线钳，刃口有新剪痕。
+              - type: dialogue
+                speaker: chenmo
+                text: 切口整齐，不是老化开裂。有人把耳返线变成带电体，再把漏保旁路，
+                  只要计秒戴上耳返调音，电流就会从耳廓一路窜到手臂。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 这枚耳返芯片未经剪辑，能记录计秒最后 0.8 秒的五感。
+                  带回去，让计秒自己说，昨晚 23:00 到底是谁在推那个开关。
+              - type: add_evidence
+                evidence: c11_hearing_chip
+              - type: add_evidence
+                evidence: c11_earpiece_line
+      - type: mechanism
+        id: m_c11_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】检查耳返切口、手掌电流斑与隔音舱门锁日志。
+        rounds:
+          - prompt: 选择三种工具，分别检查耳返线、尸检电流斑与隔音舱门锁日志。
+            select: 3
+            correct: [t_lens, t_burn, t_lock]
+            hint: 耳返线看切口形态，尸查看电流斑，门锁看远程指令来源。
+            targets:
+              - { id: t_lens, name: 高倍放大镜, desc: 观察耳返线绝缘层切口与铜芯短接 }
+              - { id: t_burn, name: 电流斑检测仪, desc: 比对计秒手掌、耳廓电流斑与耳返电压 }
+              - { id: t_lock, name: 门锁日志读取器, desc: 读取隔音舱电磁锁远程指令与卡号 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 现场无血迹，不适用 }
+              - { id: t_toxin, name: 毒物检测试剂, desc: 毒物检测为阴性 }
+            success:
+              - type: narration
+                text: >-
+                  放大镜下耳返线绝缘层是工具剪切口，铜芯与接地线人为短接；
+                  电流斑检测仪确认计秒耳廓与手掌电流斑与耳返 220V 旁路电压吻合；
+                  门锁日志显示 22:57:10 舱门由总导播台卡号 ZB-01 远程上锁，22:58 新风停止。
+      - type: topics
+        prompt: 要问小柯或陈默什么？
+        character: xiaoke
+        exitText: 问完了
+        topics:
+          - id: tp_c11_jimiao
+            name: 关于计秒
+            desc: 计秒是个什么样的人？
+            once: true
+            requiresEvidence: c11_case_petition
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                text: 计秒是直播中心唯一敢跟郑播顶嘴的人。他说庭审直播本来是为了让公众看见真相，
+                  可平台把 0.8 秒延时器当成了剪辑器，哪段翻供不好看，就在那 0.8 秒里换掉。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 所以我们前面十章的翻供、记忆重建、最终辩论——在“最后一播”里全被剪成了 0.8 秒高光？
+          - id: tp_c11_hearing
+            name: 关于明晚听证会
+            desc: 明晚 24:00 关停听证会要核验什么？
+            once: true
+            requiresEvidence: c11_jimiao_note
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                text: 核验《最后一播》的触达数据。爸爸的案子改判以后，市议会本来已经决定关停直播，
+                  可条例里还有一条第 0.8 条：只要最后一场直播触达 1 亿人次，合同就自动续约一年。
+              - type: dialogue
+                speaker: chenmo
+                text: 一条管关停的条例，专门留了条后门负责让它关不掉。写这条的人，很适合去写喜剧。
+          - id: tp_c11_earpiece
+            name: 关于耳返芯片
+            desc: 计秒为什么把芯片留给你？
+            once: true
+            requiresEvidence: c11_hearing_chip
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                text: 他说芯片里的 0.8 秒，是任何延时器都剪不掉的。只要按五感重建，
+                  就能听见他最后听见的声音。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 那就在听证庭上当众重建。让全市观众听一听，什么叫真正的“现场直播”。
+      - type: ask_evidence
+        prompt: 把证物拿给小柯看。
+        character: xiaoke
+        once: true
+        wrongText: 小柯摇摇头：这件证物跟计秒昨晚的导播间对不上。
+        answers:
+          - ref: evidence:c11_control_photo
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: angry
+                text: 这个 ZB-01 工具箱我见过！昨晚 22:58，郑播就是拎着它从导播间跑出来的，
+                  箱角还挂着一截铜线。
+              - type: set_flag
+                flag: c11_exposed_toolbox
+          - ref: evidence:c11_medical_report
+            steps:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 电流斑……他们怎么敢说是心梗。计秒答应过我，明晚听证会上要替所有被剪掉的人作证的。
+              - type: set_flag
+                flag: c11_exposed_autopsy
+      - type: gate
+        text: 导播间的关键证物还没集齐。申请书、排班表、现场照片、隔音舱日志、尸检报告、便签、耳返芯片与耳返线，一样都不能少。
+        fallback: c11_investigation_control
+        requiresEvidence: [c11_case_petition, c11_shift_schedule, c11_control_photo, c11_air_log, c11_medical_report, c11_jimiao_note, c11_hearing_chip, c11_earpiece_line]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 导播间看完了。接下来去审片室——《最后一播》的母带、广告合同和那本《高光图鉴》，都在那里。
+      - type: goto
+        scene: c11_investigation_review
+  - id: c11_investigation_review
+    title: 第十一章·调查段（二）：高光零点八秒
+    background: bg_c11_review_room
+    day: 15
+    location: 回声直播中心·审片室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十一章·调查段（二）】审片室的门上没有窗，墙上贴满《最后一播》的宣传海报：
+          “0.8 秒看完十年庭审”“每一帧都是高光”。总编坐在剪辑台后面，图神抱着新印的样书，
+          两人面前的大屏幕上，正循环播放老K案的“认罪高光”。
+      - type: dialogue
+        speaker: editor
+        emotion: smile
+        text: 麦律师，稀客啊。明晚《最后一播》是关停前的公益告别演出，我们只回顾高光，不碰翻案。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 对了，我的新书《最后一播高光图鉴》预售 20 万册！每一页都是 0.8 秒真相，
+          比上一本《证据图鉴》卖得还好。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 图神，上一本图鉴你刚因为伪造认证被调查，这一本又改成“高光真相”了？
+      - type: dialogue
+        speaker: tushen
+        emotion: normal
+        text: 这次是正规出版，版权页写着“以最后一播母带为准”，绝对合法合规！
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 那就先看看母带、剪辑日志、提词器台本，还有广告合同和对赌协议。
+      - type: investigation
+        prompt: 调查审片室。查清母带、剪辑日志、提词器台本、广告合同、对赌协议、关停条例、图鉴样书与老K剧场授权书。
+        required: [edit_desk, contract_cabinet, bookshelf]
+        spots:
+          - id: edit_desk
+            name: 剪辑台
+            desc: 剪辑台上插着《最后一播》母带，屏幕旁贴着提词器台本和剪辑日志。
+            steps:
+              - type: narration
+                text: >-
+                  剪辑台里插着《最后一播》母带。预览窗口里，23:00:00 起“导播计秒确认下播”的画面
+                  每 0.8 秒重复一次，一共循环 13 次；旁边的素材箱标注“预录确认·22:40”。
+                  删除清单上列着“老K记忆重建”“小柯翻供”“董座罪名成立”，
+                  母带却把老K那句“你敢关灯，我就让全场看见”剪成 0.8 秒，拼上字幕“我认罪”；
+                  董座宣判被剪成“当庭释放”。阿播的提词器台本上，23:00:00 的台词正是
+                  “导播计秒确认下播”，备注写着“若计秒未回应，循环预录确认”。
+              - type: dialogue
+                speaker: chenmo
+                text: 十年前那些案子的翻供全被剪掉了。老K明明说的是“你敢关灯我就让全场看见”，
+                  现在只剩 0.8 秒，后面接两个字“我认罪”。这剪辑刀比手术刀还准。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 更准的是时间：23:00:00 计秒已经死了八秒，直播里还在“确认下播”。
+                  那 13 次循环不是高光，是替凶手数着秒的遮羞布。
+              - type: add_evidence
+                evidence: c11_final_master
+              - type: add_evidence
+                evidence: c11_edit_log
+              - type: add_evidence
+                evidence: c11_prompt_script
+          - id: contract_cabinet
+            name: 合同与条例柜
+            desc: 柜里锁着《最后一播》广告合同、收视率对赌协议和《关停条例》第 0.8 条。
+            steps:
+              - type: narration
+                text: >-
+                  《最后一播·零点八秒广告合同》：广告主预付 800 万，交付物是“关停前最后一场直播”，
+                  KPI“全域触达 1 亿人次”，甲方签名金主，乙方签名郑播。
+                  《收视率对赌协议》：最后一播收视破 12%，平台与市议会的合同自动续约一年；
+                  广告与流量收益金主 60%、郑播 20%。附注写着“计秒掌握人工旁路记录，需在听证会前处理”。
+                  《庭审直播关停条例》第 0.8 条：最后一场直播触达 1 亿人次，即自动续约一年。
+              - type: dialogue
+                speaker: chenmo
+                text: 800 万预付款、1 亿人次、自动续约一年、郑播个人分 20%。这不是告别演出，
+                  这是拿全市庭审当筹码的续约赌局。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 胁从协议附注还特意点了计秒的名字——“需在听证会前处理”。
+                  郑播不是临时起意，他提前把“处理”写进了合同附件。
+              - type: add_evidence
+                evidence: c11_broadcast_contract
+              - type: add_evidence
+                evidence: c11_rating_bet
+              - type: add_evidence
+                evidence: c11_auto_renewal
+          - id: bookshelf
+            name: 样书架与授权文件
+            desc: 样书架上摞着《最后一播高光图鉴》，最上层夹着一份老K剧场授权书。
+            steps:
+              - type: narration
+                text: >-
+                  《最后一播高光图鉴》样书：封面印着“0.8 秒看完十年庭审”，出版方“回声直播”，
+                  预售 20 万册，作者图神拿 20% 版税。第 8 页把老K案写成“腹语师当庭认罪”，
+                  第 16 页把董座案写成“证据不足当庭释放”。样书下面夹着《老K剧场影像授权书》：
+                  落款签名“小柯”，日期 11 月 20 日；可授权书上的老K剧场公章刻制日期是 12 月 5 日。
+              - type: dialogue
+                speaker: chenmo
+                text: 11 月的文件盖了 12 月才刻出来的章。小柯，你什么时候学会提前一个月用公章了？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 这不是小柯签的。签名收笔发抖，是照着印鉴描的。郑播连伪造授权都懒得等公章刻好。
+              - type: add_evidence
+                evidence: c11_tushan_album
+              - type: add_evidence
+                evidence: c11_forged_license
+      - type: mechanism
+        id: m_c11_reconstruction
+        kind: reconstruction
+        prompt: 【A10 案件重建】把“关停条例→广告对赌→最后一播→处理计秒”的链条按顺序排好。
+        rounds:
+          - prompt: 选出四个关键节点，重建“最后一播”的收视率骗局。
+            select: 4
+            correct: [r1, r2, r3, r4]
+            hint: 先有自动续约条款，再有广告对赌，然后是剪掉翻供的最后一播，最后才是灭口计秒。
+            targets:
+              - { id: r1, name: 关停条例第 0.8 条：最后一场直播触达 1 亿人次即自动续约一年, desc: 关停前留下的后门 }
+              - { id: r2, name: 广告合同 800 万预付 + 对赌协议：触达 1 亿、收视破 12%，金主 60%、郑播 20%, desc: 收视率赌局 }
+              - { id: r3, name: 《最后一播》母带删掉所有翻供，用 0.8 秒预录循环凑时长, desc: 剪成“高光真相” }
+              - { id: r4, name: 计秒掌握人工旁路记录并要在听证会公开，郑播决定在 22:57 远程锁舱、改装耳返, desc: 灭口时间线 }
+              - { id: r5, name: 市议会主动要求平台续约, desc: 与第 0.8 条相反，条例本意是关停 }
+              - { id: r6, name: 图神买下回声直播平台, desc: 图神只负责出书拿版税 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：第 0.8 条留后门→800 万广告与对赌→剪掉翻供做最后一播→计秒要公开就杀了他。
+                  链条上每一份文件都盖着回声直播的章，只有最后一步写着“压力测试”。
+      - type: topics
+        prompt: 要问总编什么？
+        character: editor
+        exitText: 问完了
+        topics:
+          - id: tp_c11_lastshow
+            name: 关于《最后一播》
+            desc: 为什么要在关停前办“最后一播”？
+            once: true
+            requiresEvidence: c11_broadcast_contract
+            steps:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 观众爱看高光嘛。十年庭审剪成一百条 0.8 秒，一条比一条爽，
+                  广告主愿意掏钱，平台能续约，市议会也有面子，这不是四赢吗？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 四赢？那被剪掉的翻供、被改判的真相、被电死的计秒，算第几赢？
+          - id: tp_c11_master
+            name: 关于母带
+            desc: 母带里的“计秒确认下播”是直播吗？
+            once: true
+            requiresEvidence: c11_final_master
+            steps:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 那、那是……延时保护！直播有 0.8 秒延时，画面重复一下很正常。
+              - type: dialogue
+                speaker: chenmo
+                text: 重复 13 次也正常？而且 23:00:00 计秒已经死亡八秒了。你们的延时器还负责招魂？
+          - id: tp_c11_license
+            name: 关于老K授权书
+            desc: 老K剧场的授权书是真的吗？
+            once: true
+            requiresEvidence: c11_forged_license
+            steps:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 授权是郑导亲自去办的，我只负责内容。公章日期嘛，也许是剧场提前刻的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 刻章备案日期写在公安局的系统里，不是你们审片室说了算。
+      - type: ask_evidence
+        prompt: 把证物拿给总编看。
+        character: editor
+        once: true
+        wrongText: 总编推了推眼镜：这件东西和我们的节目内容无关。
+        answers:
+          - ref: evidence:c11_edit_log
+            steps:
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 这份日志……怎么会在案卷里？删除清单明明是 ZB-01 用最高权限导出的！
+              - type: set_flag
+                flag: c11_exposed_edit
+          - ref: evidence:c11_tushan_album
+            steps:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 图鉴就是宣传物料，读者爱看“当庭释放”……我们只是把 0.8 秒高光整理成书。
+              - type: set_flag
+                flag: c11_exposed_album
+      - type: gate
+        text: 审片室的关键证物还没集齐。母带、剪辑日志、提词器台本、广告合同、对赌协议、关停条例、图鉴样书与伪造授权书都要拿到。
+        fallback: c11_investigation_review
+        requiresEvidence: [c11_final_master, c11_edit_log, c11_prompt_script, c11_broadcast_contract, c11_rating_bet, c11_auto_renewal, c11_tushan_album, c11_forged_license]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 最后去总控与母带库。门禁、检修单、通话记录、信号日志和计秒的原始备份，应该都在那里。
+      - type: goto
+        scene: c11_investigation_master
+  - id: c11_investigation_master
+    title: 第十一章·调查段（三）：总控与母带库
+    background: bg_c11_master_vault
+    day: 15
+    location: 回声直播中心·总控与母带库
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十一章·调查段（三）】总控与母带库在直播中心顶层，一整面墙的屏幕正循环播放
+          “距离《最后一播》还有 7 小时”。郑播站在总控台前，西装笔挺，手里转着一张
+          印着“ZB-01”的遥控卡。他看见麦秆一行进来，先笑了笑。
+      - type: dialogue
+        speaker: zhengbo
+        emotion: smile
+        text: 麦律师，久仰。计秒的事我很痛心，他是我们中心最优秀的计时员，可惜加班太多。
+          警方已经按过劳猝死结了案，明晚的听证会还请不要耽误全市观众看告别演出。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 郑导，辞旧迎新的告别演出，连“人工旁路”和“漏保短接”都写进检修单了？
+      - type: dialogue
+        speaker: zhengbo
+        emotion: normal
+        text: 检修单是设备组例行维护，我签字只是走流程。麦律师，签字不等于会去推开关。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 那就把门禁、检修单、通话记录、信号日志、工具箱和原始备份都调出来，看看谁在几秒钟里推了哪个开关。
+      - type: investigation
+        prompt: 调查总控与母带库。查清门禁记录、通话录音、检修单、信号日志、郑播工具箱、原始备份与听证会通知。
+        required: [access_host, maintenance_bench, vault_terminal]
+        spots:
+          - id: access_host
+            name: 门禁与通话主机
+            desc: 主机里存着直播中心门禁记录，以及计秒 22:52 打给阿梗的通话录音。
+            steps:
+              - type: narration
+                text: >-
+                  《直播中心门禁记录》投影：22:30 郑播卡 ZB-01 进设备检修通道；
+                  22:40 小柯访客卡进大厅，22:46 离开；22:55 阿梗访客卡在导播间外闸机被拦；
+                  22:57:10 郑播卡 ZB-01 打开导播间门，22:58:02 离开。
+                  旁边的通话主机里存着 22:52 计秒拨给阿梗的录音：
+                  “如果我的耳返断线，就是有人不想让我下播。要是 23:00 我没下播，把信封交给麦秆。”
+              - type: dialogue
+                speaker: chenmo
+                text: 包打听说 22:00 后没人进导播间，可门禁清清楚楚写着 22:57:10，ZB-01 进去了 52 秒。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 计秒 22:52 就知道耳返会断线，提前把证据交给阿梗。他算到了自己会“下播”，
+                  没算到郑播连 23:00 都不肯等。
+              - type: add_evidence
+                evidence: c11_access_log
+              - type: add_evidence
+                evidence: c11_call_record
+          - id: maintenance_bench
+            name: 设备检修台与郑播储物柜
+            desc: 检修台上压着检修单和信号日志，旁边是印着 ZB-01 的工具箱。
+            steps:
+              - type: narration
+                text: >-
+                  《耳返设备检修单》：22:30，检修人郑播，内容“更换耳返线、旁路漏电保护器”，
+                  备注“零点八秒压力测试需要”，领用短接线、绝缘胶带、剪线钳。
+                  《耳返与直播信号日志》：22:58:30 耳返增益被手动调至 +18dB，切入 20kHz 啸叫持续 92 秒，
+                  操作端“总导播台”，操作卡“ZB-01”；22:58:02 导播间门关闭。
+                  储物柜里的工具箱喷着“ZB-01”，夹层放着总导播遥控卡，贴纸写着“导播间门锁·0.8 秒旁路”。
+              - type: dialogue
+                speaker: chenmo
+                text: 22:30 签检修单，22:57:10 进导播间，22:58:02 出门，22:58:30 总导播台推增益。
+                  郑导，你这 52 秒的“总控巡视”，路线比直播脚本还精确。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 工具箱锁扣上还有阿梗的指纹。阿梗说 22:58 郑播跑出来时让他帮忙拎了一下——
+                  一个总导播，杀完人还得找喜剧演员当搬运工。
+              - type: add_evidence
+                evidence: c11_maintenance_order
+              - type: add_evidence
+                evidence: c11_signal_log
+              - type: add_evidence
+                evidence: c11_zb_toolbox
+          - id: vault_terminal
+            name: 母带库终端
+            desc: 终端里存着计秒耳返原始备份和明晚的听证会通知。
+            steps:
+              - type: narration
+                text: >-
+                  母带库终端播放《计秒耳返原始备份》：计秒的声音说：
+                  “郑导，新风怎么停了……你答应过只是测试。”
+                  耳机里传来郑播的声音：“零点八秒压力测试，准时下播。”
+                  随后是 20kHz 啸叫与电流杂音；备份创建时间 22:58:31。
+                  终端旁贴着《庭审直播关停听证会通知》：明晚 24:00 核验触达数据并宣布关停，
+                  计秒原定作为“0.8 秒延时系统技术证人”出席，提交人工旁路记录。
+              - type: dialogue
+                speaker: chenmo
+                text: 原始备份里郑播亲口说“准时下播”。这不是设备故障，是有人在计秒还活着的时候，
+                  隔着耳机给他念了死亡通知。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 听证会通知上写着计秒是技术证人。郑播，你杀的不是一个计时员，
+                  是明晚唯一能拆穿“最后一播”的人。
+              - type: add_evidence
+                evidence: c11_memory_backup
+              - type: add_evidence
+                evidence: c11_city_hearing_notice
+      - type: mechanism
+        id: m_c11_mental_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把总控与母带库里的线索整理成三条当庭必须追问的主线。
+        rounds:
+          - prompt: 选出三条最关键的主线。
+            select: 3
+            correct: [q_motive, q_means, q_cover]
+            hint: 谁要续约？谁动了耳返？谁剪了母带？
+            targets:
+              - { id: q_motive, name: 收视率对赌与自动续约：最后一播必须触达 1 亿人次, desc: 800 万广告合同、60/20 分成、第 0.8 条 }
+              - { id: q_means, name: 22:30 改装耳返，22:57 远程锁舱，22:58 推高增益注入啸叫, desc: 检修单、门禁记录、隔音舱日志、信号日志 }
+              - { id: q_cover, name: 剪掉全部翻供，用 0.8 秒预录循环伪造“计秒确认下播”, desc: 母带、剪辑日志、提词器台本、图鉴样书 }
+              - { id: q_weather, name: 明晚跨年是否下雨, desc: 与案件无关 }
+              - { id: q_coffee, name: 郑播喝美式还是拿铁, desc: 与案件无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条主线：对赌与自动续约的动机、远程锁舱与耳返改装的手段、剪掉翻供伪造直播的掩盖。
+                  麦秆把耳返芯片、遥控卡和母带并排装进证物袋：“明晚 24:00 之前，让听证庭先下播《最后一播》。”
+      - type: topics
+        prompt: 要问郑播什么？
+        character: zhengbo
+        exitText: 问完了
+        topics:
+          - id: tp_c11_access
+            name: 关于门禁记录
+            desc: 22:57:10 你进导播间做了什么？
+            once: true
+            requiresEvidence: c11_access_log
+            steps:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 我进去拿遥控器。设备组说导播间信号不稳，我进去看了一眼就出来了。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 看一眼需要关掉新风、锁死舱门、把耳返推到 +18dB？郑导，你看的不是信号，是计秒的命。
+          - id: tp_c11_order
+            name: 关于检修单
+            desc: 检修单上的“旁路漏保”是什么意思？
+            once: true
+            requiresEvidence: c11_maintenance_order
+            steps:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: sweat
+                text: 那是……那是为了测试延时器在断电时能不能撑住 0.8 秒。旁路漏保是行业常规操作。
+              - type: dialogue
+                speaker: chenmo
+                text: 行业常规会让漏保失效、耳返带 220V？郑导，你管的到底是直播还是电刑？
+          - id: tp_c11_bet
+            name: 关于对赌协议
+            desc: 最后一播收视达标，你能拿多少？
+            once: true
+            requiresEvidence: c11_rating_bet
+            steps:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 我是平台总导播，收视率是集体成绩。那 20% 是奖金池，不是进我个人口袋。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 奖金池附注写着“计秒掌握人工旁路记录，需在听证会前处理”。郑导，你们奖金池还带杀人外包？
+      - type: ask_evidence
+        prompt: 把证物拿给郑播看。
+        character: zhengbo
+        once: true
+        wrongText: 郑播看了一眼：这件东西和昨晚的导播间没有关系。
+        answers:
+          - ref: evidence:c11_zb_toolbox
+            steps:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: 那只是我的电工工具箱！遥控卡……遥控卡是备用的，谁拿我的卡刷了门禁？
+              - type: set_flag
+                flag: c11_exposed_zbtool
+          - ref: evidence:c11_memory_backup
+            steps:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: sweat
+                text: 那是压力测试的录音！我按流程喊“准时下播”，谁知道他自己把耳返线扯坏了……
+      - type: gate
+        text: 总控与母带库的关键证物还没集齐。门禁记录、通话录音、检修单、信号日志、工具箱、原始备份与听证会通知都要拿到。
+        fallback: c11_investigation_master
+        requiresEvidence: [c11_access_log, c11_call_record, c11_maintenance_order, c11_signal_log, c11_zb_toolbox, c11_memory_backup, c11_city_hearing_notice]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 郑导，明晚听证庭见。你不是要 1 亿人次吗？我们让全市观众看看，这 1 亿人次是怎么来的。
+      - type: goto
+        scene: c11_trial_day1
+  - id: c11_trial_day1
+    title: 第十一章·直播关停听证第 1 天：零点八秒的目击者
+    background: bg_c11_hearing_hall
+    day: 16
+    location: 回声市·直播关停听证庭
+    music: court_open
+    turnabout: C-R51
+    steps:
+      - type: narration
+        text: >-
+          【第十一章·直播关停听证第 1 天】12 月 30 日傍晚，回声市直播关停听证庭。
+          法庭穹顶的直播摄像机全部盖上了红布，只有法定记录摄像机还亮着红灯。
+          旁听席上坐满了人：小柯、阿梗、墨守、小录、算盘、甄号、包打听，
+          以及从各案里被“0.8 秒高光”剪掉过的普通市民。市议会把这场听证会定在 24:00 关停前最后一晚，
+          原本只是为了核验《最后一播》的触达数据。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 直播关停听证庭现在开庭。本庭原定议程为核验《最后一播》触达数据并宣布关停；
+          因计秒死亡案出现新证据，经市议会特别授权，本庭合并审理计秒死亡案与《最后一播》
+          涉嫌篡改直播档案案。被告：回声直播中心总导播郑播。先由被告方陈述。
+      - type: dialogue
+        speaker: zhengbo
+        emotion: normal
+        text: 审判长，各位听证员，我是郑播。计秒的离世我很痛心，但警方初检是过劳心梗，
+          平台设备老化也是行业常态。《最后一播》是关停前的公益告别，我们只想给全市观众一个体面的句号。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 郑导，你的“体面句号”写成了 800 万广告、1 亿人次、自动续约一年，还有一条被割开绝缘层的耳返线。
+          今天不是来听你告别，是来让计秒把最后 0.8 秒说完。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭作为监督检察官补充一句：计秒的尸检报告显示死因是电击，死亡时间 23:00:08；
+          而官方初检写成 23:30 心梗。谁把电击写成猝死，谁就是在给谋杀打光。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许。传第一位证人，直播中心保安队长包打听。
+      - type: narration
+        text: >-
+          包打听抱着一摞登记板走上证人席，保安帽戴得端端正正，胸牌上写着“队长”。
+          他先瞟了一眼被告席上的郑播，又把登记板往胸前一挡。
+      - type: dialogue
+        speaker: baodating
+        emotion: smug
+        text: 审判长，我包打听现在是正经保安队长！昨晚我值夜班，22:00 以后导播间绝对没人进去，
+          门口连只苍蝇都没有——这次不是鸽子，是真没有！
+      - type: testimony
+        id: c11_t1
+        title: 包打听的证言 · 连苍蝇都没进去
+        speaker: baodating
+        health: 4
+        consult: 包打听说 22:00 后没人进过导播间、门外面锁不上、工具箱里只有电工工具。门禁记录、隔音舱日志、郑播工具箱都能拆。
+        statements:
+          - id: c11_t1_s1
+            speaker: baodating
+            text: 22:00 以后导播间绝对没人进去过！我守在大厅，连郑导都没进！
+            hint: 门禁记录里，22:57:10 是哪张卡刷开了导播间门？几点离开？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我把大厅守得死死的，一只苍蝇都飞不进去！郑导一直在总控室，我亲眼看见的！
+              - type: dialogue
+                speaker: chenmo
+                text: 你守的是大厅，导播间门禁刷的可不是你的卡。想想 22:57 有没有人从检修通道过去。
+          - id: c11_t1_s2
+            speaker: baodating
+            text: 导播间的隔音舱门只能从里面开，外面根本锁不上，我守门最清楚了！
+            hint: 隔音舱日志里，22:57:10 谁远程上了锁？22:58 又关了什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 那个舱门厚得像银行金库，里面的人不推，外面谁能关得上？
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 外面的人不用推，郑播在总导播台按一下遥控卡就够了。
+          - id: c11_t1_s3
+            speaker: baodating
+            text: 郑导的工具箱里只有电工工具，哪有什么遥控卡！
+            hint: 郑播的工具箱印着什么编号？夹层里放着什么卡？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 工具箱我帮他拎过，沉是沉了点，也就是钳子胶带什么的……
+              - type: dialogue
+                speaker: chenmo
+                text: 拎过？那你有没有摸到夹层里那张写着“导播间门锁·0.8 秒旁路”的卡？
+        rules:
+          - statement: c11_t1_s1
+            evidence: c11_access_log
+            reply:
+              - type: narration
+                text: >-
+                  《直播中心门禁记录》投影：22:30 郑播卡 ZB-01 进入设备检修通道；
+                  22:57:10 郑播卡 ZB-01 打开导播间门，22:58:02 离开；
+                  22:55 阿梗访客卡在导播间外闸机被拦。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 包打听，22:57:10，ZB-01，导播间门。你守的是大厅，郑播走的是检修通道。
+                  你说的“连郑导都没进”，门禁第一个不同意。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 啊？检修通道……我想起来了！22:58 郑导拎着工具箱从导播间那边跑出来，
+                  还让我在登记板上写“无人进出”！他说是压力测试，让我别多嘴！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:57:10 至 22:58:02，郑播持 ZB-01 卡进入导播间。证人继续。
+            wrongText: 包打听说没人进导播间；用那份写着 22:57:10 郑播卡 ZB-01 进、22:58:02 出的门禁记录击穿。
+            penalty: 1
+          - statement: c11_t1_s2
+            evidence: c11_air_log
+            reply:
+              - type: narration
+                text: >-
+                  《隔音回放舱运行日志》投影：22:57:10 舱门电磁锁由总导播台卡号 ZB-01
+                  远程上锁；22:58:00 舱内新风系统被切换为“静音测试模式”停止供风；
+                  23:00:00 供风恢复。备注：舱门无法从内部手动打开。
+              - type: dialogue
+                speaker: chenmo
+                text: 门上没有内把手，外面用 ZB-01 远程一锁，新风一停，里面的人就成了罐子里的鱼。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我真不知道那门能远程锁！22:58 我听见导播间里“咔哒”一声，
+                  还以为是郑导在关设备……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:57:10 隔音舱由总导播台 ZB-01 远程上锁，22:58 新风停止。记入笔录。
+            wrongText: 隔音舱能从总导播台远程上锁，22:58 还停了新风。用隔音舱门锁与新风日志击穿。
+            penalty: 1
+          - statement: c11_t1_s3
+            evidence: c11_zb_toolbox
+            reply:
+              - type: narration
+                text: >-
+                  工具箱物证投影：箱盖喷着“ZB-01”；内有短接线、绝缘胶带、剪线钳；
+                  夹层放着总导播遥控卡“ZB-01”，贴纸写着“导播间门锁·0.8 秒旁路”。
+                  锁扣上检出阿梗的指纹。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 包打听，你拎的就是这只工具箱。郑播 22:58 跑出来让你帮忙拎，
+                  是因为箱子里还装着刚拔下来的遥控卡。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我招了！郑导让我拎到楼下，说“今晚的事别记在登记板上”。
+                  我以为是电工工具，没想到是杀人的遥控器！我这就把登记板交出来！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：郑播工具箱内查获总导播遥控卡 ZB-01 及短接线、绝缘胶带。证人可以下去了。
+            wrongText: 工具箱夹层里有总导播遥控卡 ZB-01. 用郑播的检修工具箱物证击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我包打听以后再也不乱签“无人进出”了！郑导说年底双薪，原来是拿计秒的命换的……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，外聘导播小录。
+      - type: narration
+        text: >-
+          小录走上证人席，手里攥着一只旧哨子和一本播音排班本。她如今是老K剧场的舞台监督，
+          昨晚被回声直播临时请来当外聘导播。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: normal
+        text: 审判长，我是小录。昨晚我只是外聘导播，22:30 就下班了。计秒是过劳心梗，
+          跟我几点走没关系，跟郑导也没关系。
+      - type: testimony
+        id: c11_t2
+        title: 小录的证言 · 我二十二点半就下班了
+        speaker: xiaolu
+        health: 4
+        consult: 小录说计秒是心梗、自己 22:30 下班、没听见异常。尸检报告、排班表、信号日志都能拆。
+        statements:
+          - id: c11_t2_s1
+            speaker: xiaolu
+            text: 计秒的手掌连伤口都没有，就是连续加班突发心梗，尸检不会骗人。
+            hint: 尸检报告的死因、手掌电流斑和死亡时间分别写着什么？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 我、我听急救人员说是心脏骤停……连续十六个小时值班，换谁都撑不住。
+              - type: dialogue
+                speaker: chenmo
+                text: 心电图可以骤停，手掌上的电流斑可不会自己长出来。
+          - id: c11_t2_s2
+            speaker: xiaolu
+            text: 我 22:30 就下班了！排班表上写得清清楚楚，之后导播间只有计秒一个人！
+            hint: 排班表上小录的值班时间到几点？郑播几点“总控巡视”？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 我、我记错了？反正我走的时候计秒还好好的，他说让我先回去……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小录，你手里那本排班本都卷边了，别告诉我你没看过自己的班次。
+          - id: c11_t2_s3
+            speaker: xiaolu
+            text: 我走的时候什么异常都没听见，导播间安静得像凌晨的剧院。
+            hint: 22:58:30 耳返增益被推到多少？切入了什么频率的声音？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 戴着耳返调音的时候，耳机里最多有点电流声，哪有什么异常……
+              - type: dialogue
+                speaker: chenmo
+                text: 电流声？还是 20kHz 的啸叫？小录，你的耳朵比监控还灵。
+        rules:
+          - statement: c11_t2_s1
+            evidence: c11_medical_report
+            reply:
+              - type: narration
+                text: >-
+                  《计秒尸检报告》投影：死因“电击致心室颤动”，右手掌及耳廓见电流斑，
+                  死亡时间 23:00:08，毒物检测阴性。官方初检被改为“23:30 突发心梗”，
+                  初检医生备注“郑导说先按过劳猝死报”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 电击，不是心梗；23:00:08，不是 23:30。小录，你昨晚在导播间，
+                  应该知道 23:00 是什么时刻吧？
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 23:00……是《最后一播》开播的时刻。郑导说那是“压力测试”的关键点……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：计秒死因系电击致心室颤动，死亡时间 23:00:08。证人继续。
+            wrongText: 尸检报告写的是电击致死、手掌有电流斑、死亡 23:00:08。用尸检报告击穿“突发心梗”。
+            penalty: 1
+          - statement: c11_t2_s2
+            evidence: c11_shift_schedule
+            turnabout: C-R52
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 排班表上写得明明白白：外聘导播小录，值班时间 20:00 到 23:00！
+                  22:58 你还在导播间，还听到啸叫回头，看见郑播站在总导播台前拔遥控卡！
+              - type: narration
+                text: >-
+                  排班表投影：小录 20:00–23:00；计秒 08:00–24:00；郑播 21:00–24:00“总控巡视”。
+                  底部红笔备注“金主要求零点前完成压力测试”，郑播签字。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 我看见了！22:58 耳返突然啸叫，我回头看见郑导在总导播台前，
+                  手里拔出一张写着 ZB-01 的卡，他还冲我笑，说“只是压力测试”！
+              - type: dialogue
+                speaker: chenmo
+                text: 所以你 22:30 下班是郑播让你说的？他给你加了加班费，还是让你怕了？
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 他给了我两万块“外聘封口费”，说只要我说 22:30 走的，计秒就是自己加班猝死……
+                    我怕像上次一样又被当成共犯，所以不敢说。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：小录实际值班至 23:00，22:58 目击郑播在导播间总导播台前拔出遥控卡。记入笔录。
+            wrongText: 排班表显示小录值班到 23:00，郑播 21:00–24:00 总控巡视。用排班表击穿“22:30 下班”。
+            penalty: 1
+          - statement: c11_t2_s3
+            evidence: c11_signal_log
+            reply:
+              - type: narration
+                text: >-
+                  《耳返与直播信号日志》投影：22:58:30 耳返增益由 0dB 被手动调至 +18dB，
+                  声道切入 20kHz 高频啸叫并持续 92 秒；操作端“总导播台”，操作卡“ZB-01”。
+                  22:58:02 导播间门禁关闭；22:58:30 隔音舱新风停止。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不是“有点电流声”，是 +18dB、20kHz、92 秒。增益推到头，
+                  耳返里那一下能把人从椅子上弹起来。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 我听见了，特别尖，像针扎进耳朵。可郑导说那是延时器校准，
+                  让我别摘耳返，也别多问……我要是当时拉他一把就好了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58:30 耳返增益被调至 +18dB 并切入 20kHz 啸叫，操作端为总导播台。记入笔录。
+            wrongText: 信号日志显示 22:58:30 耳返增益 +18dB、20kHz 啸叫持续 92 秒。用信号日志击穿“没听见异常”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: sad
+            text: 审判长，我自愿退回那两万块。计秒死的时候，导播间的“ON AIR”灯还亮着，
+              他最后看了一眼镜头，像是想对所有人说“别信”。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，《最后一播》主持人阿播。
+      - type: narration
+        text: >-
+          阿播穿着一身亮闪闪的主持人西装走上证人席，手里还拿着话筒——话筒已经关了。
+          他朝旁听席挥手，挥到一半又尴尬地放下。
+      - type: dialogue
+        speaker: abo
+        emotion: smile
+        text: 审判长，观众朋友们——啊不，审判长，我是阿播。昨晚《最后一播》全程实时直播，
+          零点八秒延时只是安全保护，绝对没有预录，绝对没有剪辑！
+      - type: testimony
+        id: c11_t3
+        title: 阿播的证言 · 全程实时直播
+        speaker: abo
+        health: 4
+        consult: 阿播说全程实时、23:00 计秒亲口确认、提词器正常。母带、剪辑日志、提词器台本都能拆。
+        statements:
+          - id: c11_t3_s1
+            speaker: abo
+            text: 23:00 的《最后一播》全程实时直播，绝对没有预录，更没有什么循环！
+            hint: 母带里 23:00 的“计秒确认下播”重复了几次？实际录制于几点？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我做直播十几年，真唱真说真流泪，观众的眼睛是雪亮的！
+              - type: dialogue
+                speaker: chenmo
+                text: 观众的眼睛雪亮，可母带每 0.8 秒就眨一次眼。阿播，你回头看过母带吗？
+          - id: c11_t3_s2
+            speaker: abo
+            text: 23:00 整，计秒还在耳返里跟我对过台词，他亲口说“导播确认下播”！
+            hint: 提词器台本 23:00:00 的台词备注写了什么？若计秒未回应怎么办？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 我、我戴着耳返呢，耳机里明明有人说“确认下播”……难道是延时器回音？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你听到的是 22:40 录好的“回音”，不是计秒。翻翻你的提词器台本。
+          - id: c11_t3_s3
+            speaker: abo
+            text: 我完全不知道母带删过翻供，审片剪辑日志我连看都没看过！
+            hint: 剪辑日志的审核账号有哪些？最后导出到哪个文件夹？
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我只负责主持，剪片是总编和总导播的事。我连剪辑软件怎么开都不知道。
+              - type: dialogue
+                speaker: chenmo
+                text: 你不需要会开软件，你只需要在台本上按郑播写的念。念完，翻供就被剪掉了。
+        rules:
+          - statement: c11_t3_s1
+            evidence: c11_final_master
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播》母带投影：23:00:00 起“导播计秒确认下播”画面每 0.8 秒重复一次，
+                  共循环 13 次；素材标注“预录确认·22:40”。
+                  母带中老K记忆重建、小柯翻供、董座宣判等片段被删除，并被拼接成“认罪”“当庭释放”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 实时直播会让同一个人、同一句话每 0.8 秒重复 13 次？
+                  而且计秒 23:00:08 已经死亡，23:00:00 的“确认”录于 22:40。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 预录……难怪 23:00 我听到的“确认下播”跟彩排一模一样，连呼吸声都没变！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:00 起“计秒确认下播”为 22:40 预录片段，按 0.8 秒循环 13 次。记入笔录。
+            wrongText: 母带显示“计秒确认下播”是 22:40 预录，循环 13 次。用《最后一播》母带击穿“全程实时”。
+            penalty: 1
+          - statement: c11_t3_s2
+            evidence: c11_prompt_script
+            reply:
+              - type: narration
+                text: >-
+                  《阿播的提词器台本》投影：23:00:00 台词“导播计秒确认下播”；
+                  备注小字“若计秒未回应，播放 22:40 预录确认循环，直到信号切断。
+                  此段不得口播，不得让观众看出。”审批人签名：郑播。
+              - type: dialogue
+                speaker: chenmo
+                text: 台本没说“和计秒对台词”，说的是“若计秒未回应，就播预录确认”。
+                  阿播，这不是对台词，这是给死人配的罐头音。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 是郑导让我这么说的！他说计秒可能压力太大不想出声，让我按台本念，
+                  观众不会听出来……我真以为只是节目效果！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：提词器台本明确要求计秒未回应时循环预录确认，审批人郑播。记入笔录。
+            wrongText: 提词器台本写着“若计秒未回应，循环预录确认”，审批人是郑播。用提词器台本击穿。
+            penalty: 1
+          - statement: c11_t3_s3
+            evidence: c11_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  《审片剪辑日志》投影：删除清单含“老K记忆重建”“小柯翻供”“董座罪名成立”等 13 项；
+                  审核账号“EB-01（总编）”“ZB-01（总导播）”；23:10 导出文件夹“高光0.8秒”；
+                  备注“全部压成 0.8 秒，翻供一律剪掉，观众只记得高光”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你念一句“确认下播”，总编剪一刀“翻供”，郑播按一下“旁路”。
+                  整条流水线上，每个人只做了一小步，合起来就是一场谋杀加一场假直播。
+              - type: dialogue
+                speaker: abo
+                emotion: sad
+                text: 我明白了……我以为自己在主持十年庭审高光，其实是替他们把真相剪成 0.8 秒的广告片。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：审片剪辑日志显示 13 项翻供片段被删，审核账号包含总编与郑播。记入笔录。
+            wrongText: 剪辑日志把老K记忆重建、小柯翻供、董座宣判全删了，审核账号 EB-01 与 ZB-01。用剪辑日志击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: abo
+            emotion: sad
+            text: 审判长，我交出全部台本。我的主持生涯……今天正式下播。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，精算师算盘。
+      - type: narration
+        text: >-
+          算盘抱着一只贴满标签的计算器走上证人席，先按了三下归零，又抬头看了一眼郑播。
+          郑播没有看他，只盯着桌面。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，我是受托复核《最后一播》账目的精算师算盘。节目是公益档案回顾，
+          没有广告收入，没有对赌，关停条例也写得死死的，明晚 24:00 一定关停。
+      - type: testimony
+        id: c11_t4
+        title: 算盘的证言 · 公益回顾没有收入
+        speaker: suanpan
+        health: 4
+        consult: 算盘说没有广告收入、没有对赌、条例没有例外。广告合同、对赌协议、关停条例第 0.8 条都能拆。
+        statements:
+          - id: c11_t4_s1
+            speaker: suanpan
+            text: 《最后一播》是纯公益告别演出，一分钱广告收入都没有！
+            hint: 广告合同里广告主预付了多少？交付物和 KPI 是什么？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 公益演出嘛，支出走宣传费，收入零，报表干净得像新算盘。
+              - type: dialogue
+                speaker: chenmo
+                text: 收入零，预付款八百万。算盘，你这把新算盘是不是少装了一颗零？
+          - id: c11_t4_s2
+            speaker: suanpan
+            text: 平台和金主只是普通顾问关系，哪有什么收视率对赌？
+            hint: 对赌协议里收视破 12% 会发生什么？收益怎么分？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 金主就是挂个顾问名，偶尔给点“收视建议”，哪能叫对赌……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 顾问费 60%，郑播 20%，这叫顾问？这叫合伙分账。
+          - id: c11_t4_s3
+            speaker: suanpan
+            text: 关停条例写得很死，12 月 31 日 24:00 必须关停，绝对没有任何例外！
+            hint: 关停条例第 0.8 条写了什么？最后一场直播触达 1 亿人次会怎样？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 条例只有三页纸，我逐字算过，24:00 一到，信号必须断。
+              - type: dialogue
+                speaker: chenmo
+                text: 三页纸里第 0.8 条足足占了半页，算盘，你是不是把它当成页眉了？
+        rules:
+          - statement: c11_t4_s1
+            evidence: c11_broadcast_contract
+            turnabout: C-R54
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 《最后一播·零点八秒广告合作合同》写得清清楚楚：广告主“回声市流量联盟”
+                  预付 800 万元！交付物是“庭审直播关停前最后一场直播”，KPI“全域触达 1 亿人次”！
+                  甲方签名金主，乙方签名郑播！
+              - type: narration
+                text: >-
+                  广告合同投影：预付 800 万元；触达 1 亿人次达标后追加 400 万元；
+                  未达标平台双倍返还预付款；甲方代表金主，乙方代表郑播。
+              - type: dialogue
+                speaker: chenmo
+                text: 这不叫公益，这叫把庭审直播当跨年晚会招商。800 万预付，达标再追 400 万，
+                  难怪他们非要在关停前办“最后一播”。
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 八、八百万？郑导给我的账本上只写了“宣传物料采购 8 万”……
+                  他让我把小数点往左挪了两位！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：《最后一播》收取广告主预付款 800 万元，KPI 为触达 1 亿人次。记入笔录。
+            wrongText: 广告合同写着预付 800 万、KPI 触达 1 亿人次，乙方签的是郑播。用广告合同击穿“没有广告收入”。
+            penalty: 1
+          - statement: c11_t4_s2
+            evidence: c11_rating_bet
+            reply:
+              - type: narration
+                text: >-
+                  《收视率对赌协议》投影：若最后一播在 23:59 前收视突破 12%，
+                  回声直播平台与市议会的直播合同自动续约一年；
+                  广告与流量收益分配：金主 60%，郑播 20%，平台运营 20%。
+                  附注：“计秒掌握 0.8 秒延时人工旁路记录，需在听证会前处理。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 金主 60%，郑播 20%。一个出钱，一个出手，就等着计秒死前那 0.8 秒把收视率顶上去。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 这份协议我真的没见过……郑导只让我按“平台运营 20%”做账，
+                  另外 80% 他说是“技术服务费”走关联公司！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：对赌协议约定收视破 12% 自动续约一年，金主分成 60%、郑播 20%。记入笔录。
+            wrongText: 对赌协议写明收视破 12% 自动续约，金主 60%、郑播 20%。用对赌协议击穿“只是顾问”。
+            penalty: 1
+          - statement: c11_t4_s3
+            evidence: c11_auto_renewal
+            reply:
+              - type: narration
+                text: >-
+                  《庭审直播关停条例》投影：自 12 月 31 日 24:00 起关闭全市庭审直播信号。
+                  第 0.8 条：“若关停前最后一场直播全域触达达到 1 亿人次，
+                  为保障公众知情权，直播合同自动续约一年。”触达数据以平台后台为准。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一条叫“关停”的条例，第 0.8 条专门负责让它关不掉。
+                  只要“最后一播”触达 1 亿人次，平台就能自动续约一年，对赌也一并生效。
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 自动续约一年……所以“最后一播”必须触达 1 亿，计秒必须“准时下播”……
+                  我算明白了，他们不是要告别，是要拿计秒的命换续约！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：关停条例第 0.8 条规定最后一场直播触达 1 亿人次即自动续约一年。记入笔录。
+            wrongText: 关停条例第 0.8 条规定最后一场直播触达 1 亿人次即自动续约一年。用条例击穿“没有例外”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 审判长，我自愿重新核算全部关联账目。这次我把小数点放回原位了：
+              郑播拿的不是 20%，是拿全市的真相换 20%。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，投资人金主。
+      - type: narration
+        text: >-
+          金主走上证人席时，旁听席有人小声喊了一句“评分教父”。他整了整领带，笑得像在发布会上。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: smile
+        text: 审判长，我只是个热心公益的投资人。听说庭审直播要关停，我捐了点钱做告别节目，
+          不图回报，更不可能跟什么杀人案扯上关系。
+      - type: testimony
+        id: c11_t5
+        title: 金主的证言 · 只捐了一点公益款
+        speaker: jinzhu
+        health: 4
+        consult: 金主说只捐公益款、与平台无对赌、不认识计秒。广告合同、对赌协议、排班表都能拆。
+        statements:
+          - id: c11_t5_s1
+            speaker: jinzhu
+            text: 我只是给《最后一播》捐了一点公益款，跟平台没有商业合同！
+            hint: 广告合同甲方代表是谁？预付金额与追加条件是多少？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 一点心意，几万块宣传费，连发票都没要。
+              - type: dialogue
+                speaker: chenmo
+                text: 几万块？合同上你签的是 800 万预付款，达标再追 400 万。金主，你的“一点心意”够买十座剧院了。
+          - id: c11_t5_s2
+            speaker: jinzhu
+            text: 收视率达标对我没有任何好处，我不拿平台一分钱分成！
+            hint: 对赌协议里，收视破 12% 后广告与流量收益怎么分？金主拿多少？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 我身家上百亿，会在乎一档庭审直播的分成？说出去都好笑。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 身家上百亿，还在协议里给自己写 60%。金主，你对 60% 还真是不在乎。
+          - id: c11_t5_s3
+            speaker: jinzhu
+            text: 我从没要求计秒加班，更不认识这个小小的计时员！
+            hint: 排班表底部红笔备注写了什么？谁要求零点前完成压力测试？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 我连计时员叫什么都不知道，我只关心数据，不关心谁值班。
+              - type: dialogue
+                speaker: chenmo
+                text: 你不关心谁值班，只关心谁在零点前把“压力测试”做完。
+        rules:
+          - statement: c11_t5_s1
+            evidence: c11_broadcast_contract
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播·零点八秒广告合作合同》投影：甲方“回声市流量联盟”代表金主，
+                  乙方“回声直播”代表郑播；预付 800 万元，触达 1 亿人次后追加 400 万元；
+                  未达标平台双倍返还预付款。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 公益捐款会写“未达标双倍返还”？金主，你捐的不是钱，是对赌筹码。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 那、那是商业条款！我投钱当然要看触达，触达高说明观众爱看，这有什么错？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：金主作为甲方代表签署 800 万元广告合同，约定追加 400 万元。记入笔录。
+            wrongText: 广告合同甲方代表金主，预付 800 万，触达 1 亿追加 400 万。用广告合同击穿“公益捐款”。
+            penalty: 1
+          - statement: c11_t5_s2
+            evidence: c11_rating_bet
+            reply:
+              - type: narration
+                text: >-
+                  《收视率对赌协议》投影：收视突破 12% 则平台自动续约一年；
+                  收益分配金主 60%、郑播 20%、平台运营 20%；
+                  附注“计秒掌握 0.8 秒延时人工旁路记录，需在听证会前处理”。
+              - type: dialogue
+                speaker: chenmo
+                text: 金主 60%，郑播 20%。一个拿大头，一个拿小头，合起来正好 80%。
+                  郑播负责让计秒下播，你负责让钱上桌。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: shock
+                text: 那 60% 是投资回报！附注是郑播自己加的，我根本不知道什么“处理计秒”！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：对赌协议约定金主分成 60%、郑播 20%。记入笔录。
+            wrongText: 对赌协议里金主拿 60%、郑播拿 20%，收视破 12% 自动续约。用对赌协议击穿“没有好处”。
+            penalty: 1
+          - statement: c11_t5_s3
+            evidence: c11_shift_schedule
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播值班排班表》投影：计秒 08:00–24:00 连续 16 小时；
+                  底部红笔备注“金主要求零点前完成压力测试，务必保证 0.8 秒循环稳定”，郑播签字。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: “金主要求零点前完成压力测试”，就写在排班表最底下。
+                  金主，你不认识计秒，计秒却因为你的“零点前”连续上了 16 小时班。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 我只说零点前要看到数据……是郑播说人手够，不用加人！我不知道他让计秒一个人扛！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：排班表备注金主要求零点前完成压力测试，计秒连续值班 16 小时。记入笔录。
+            wrongText: 排班表底部写着“金主要求零点前完成压力测试”。用排班表击穿“不认识计秒”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jinzhu
+            emotion: sad
+            text: 我可以退掉全部收益……但“处理计秒”那四个字，真的不是我写的。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，《最后一播高光图鉴》作者图神。
+      - type: narration
+        text: >-
+          图神抱着新书走上证人席，书封上“0.8 秒看完十年庭审”几个烫金大字在灯下反光。
+          他把书举高了一点，像上次在终审庭举《证据图鉴》一样。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，这本《最后一播高光图鉴》收录的都是直播原话，绝对真实，读者可以放心购买。
+      - type: testimony
+        id: c11_t6
+        title: 图神的证言 · 每一页都是 0.8 秒真相
+        speaker: tushen
+        health: 4
+        consult: 图神说片段真实、个人出版无利益、没见过被删母带。母带、高光图鉴、剪辑日志都能拆。
+        statements:
+          - id: c11_t6_s1
+            speaker: tushen
+            text: 图鉴里老K“当庭认罪”、董座“当庭释放”都是直播原话，没有剪辑！
+            hint: 母带里老K的原话是什么？被剪成几秒？拼接了什么字幕？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 我是图鉴作者，只负责把直播高光整理成文字，电视上播什么我就写什么。
+              - type: dialogue
+                speaker: chenmo
+                text: 电视上播的是被剪成 0.8 秒的拼接字幕，你写的不是原话，是剧本。
+          - id: c11_t6_s2
+            speaker: tushen
+            text: 图鉴是我个人出版，和回声直播没有任何利益关系！
+            hint: 图鉴样书的出版方是谁？预售多少册？图神拿多少版税？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 这只是我个人的学术整理，版权页写得很清楚。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 版权页写得很清楚：出版方回声直播，预售 20 万册，你拿 20% 版税。
+          - id: c11_t6_s3
+            speaker: tushen
+            text: 我从没见过被删掉的母带片段，更没签过什么审核单！
+            hint: 剪辑日志的审核账号有哪些？图神有没有在图鉴审核栏签字？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 我只看了能卖钱的 0.8 秒，删掉的那些跟我没关系。
+              - type: dialogue
+                speaker: chenmo
+                text: 剪辑日志第 13 项写着“图鉴审核：TS-02”。图神，你连自己的字号都认不出了？
+        rules:
+          - statement: c11_t6_s1
+            evidence: c11_final_master
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播》母带与图鉴对比投影：母带里老K说的是“你敢关灯，我就让全场看见”，
+                  被剪成 0.8 秒后拼接字幕“我认罪”；董座宣判“罪名成立”被剪成“当庭释放”。
+                  图鉴第 8 页、第 16 页完全照抄了拼接后的字幕。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 老K用最后一口气说“你敢关灯，我就让全场看见”，你们剪成 0.8 秒，
+                  塞给他一句“我认罪”。图神，这叫原话？
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 我、我看的是平台给的“高光母带”，上面字幕就是这么写的……我以为母带就是原话！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴内容抄袭被剪接的母带字幕，与庭审原始记录不符。证人继续。
+            wrongText: 母带里老K原话是“你敢关灯，我就让全场看见”，被剪成 0.8 秒拼接“我认罪”。用母带击穿。
+            penalty: 1
+          - statement: c11_t6_s2
+            evidence: c11_tushan_album
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播高光图鉴》样书版权页投影：出版方“回声直播”，作者图神，
+                  版税 20%，预售 20 万册；内容以《最后一播》高光母带为准。
+              - type: dialogue
+                speaker: chenmo
+                text: 个人出版，出版方是回声直播；学术整理，版税 20%。图神，你的学术还挺会分成。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 是郑播找我的！他说只要图鉴卖得好，就能证明《最后一播》是观众爱看的“真实高光”，
+                  续约听证会上也有说服力……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴由回声直播出版，图神拿 20% 版税，预售 20 万册。记入笔录。
+            wrongText: 图鉴出版方是回声直播，图神拿 20% 版税、预售 20 万册。用图鉴样书击穿“个人出版无利益”。
+            penalty: 1
+          - statement: c11_t6_s3
+            evidence: c11_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  《审片剪辑日志》投影：删除清单 13 项，含“老K记忆重建”“小柯翻供”“董座罪名成立”；
+                  审核账号“EB-01（总编）”“ZB-01（总导播）”；最后一行“图鉴审核：TS-02（图神）”，
+                  导出文件夹“高光0.8秒”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你签了审核，说明你知道哪些片段被删。图神，你卖的不是图鉴，是帮凶的广告册。
+              - type: dialogue
+                speaker: tushen
+                emotion: sad
+                text: 我签了……郑播说删掉的都是“节奏慢的旧闻”，只有 0.8 秒才有人买书。
+                  我又一次只顾销量，没看住在证据里的人。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图神在剪辑日志“图鉴审核”栏签字，知悉翻供片段被删。记入笔录。
+            wrongText: 剪辑日志最后写着“图鉴审核：TS-02（图神）”，删除清单包括各路翻供。用剪辑日志击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: tushen
+            emotion: sad
+            text: 审判长，我自愿召回全部样书……这次连预售都不卖了。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            fx: gavel
+            text: 今天庭审到此结束。明天继续审理计秒死亡现场、耳返原始备份与被告郑播的直接责任。休庭！
+      - type: narration
+        text: >-
+          法槌落下，旁听席的灯亮起。小柯抱紧怀里的“小K”人偶服，低声说：
+          “计秒，再等一晚。明天让所有人听见你的最后 0.8 秒。”
+          郑播起身时，下意识摸了摸胸前的口袋，那里本该挂着 ZB-01 遥控卡。
+      - type: goto
+        scene: c11_trial_day2
+  - id: c11_trial_day2
+    title: 第十一章·直播关停听证第 2 天：计秒的最后 0.8 秒
+    background: bg_c11_hearing_hall
+    day: 17
+    location: 回声市·直播关停听证庭
+    music: trial_tension
+    turnabout: C-R55
+    steps:
+      - type: narration
+        text: >-
+          【第十一章·直播关停听证第 2 天】12 月 31 日 23:00，听证庭的时钟指向关停前一小时。
+          旁听席比昨天更满：老K剧场的孩子们抱着木偶坐在第一排，阿梗穿着社区服务马甲，
+          小录、包打听、算盘、图神、阿播、金主依次坐在证人等候区。
+          被告席上，郑播换了一件黑色高领毛衣，胸前的总导播徽章已经摘掉，只留下一个别针的印子。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 继续审理。昨天已经确认：《最后一播》是 800 万广告与自动续约对赌下的假直播，
+          母带删掉了全部翻供，计秒的尸检显示电击致死。今天审理计秒死亡现场与被告的直接责任。
+          先传唤老K剧场负责人小柯。
+      - type: dialogue
+        speaker: zhengbo
+        emotion: normal
+        text: 审判长，我想提醒法庭：小柯与老K案有切身利益，她的话不能全信。
+          而且老K剧场的授权书白纸黑字签着她的名字，她昨天可没否认。
+      - type: narration
+        text: >-
+          小柯抱着“小K”人偶服走上证人席。她没有看郑播，只把一封信和一张门禁访客单放在台面上，
+          人偶服的胸口还缝着老K留下的那枚记忆卡。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: normal
+        text: 我叫小柯。昨天我没说实话。郑播说，只要我承认授权书是我签的，
+          他就在《最后一播》里给爸爸留一段“体面谢幕”。可我一想到计秒最后 0.8 秒没人听见，
+          我就没办法再替他圆这个谎。
+      - type: testimony
+        id: c11_t7
+        title: 小柯的证言 · 我没进过直播中心
+        speaker: xiaoke
+        health: 4
+        consult: 小柯说没进过直播中心、授权书是她签的、22:40 计秒已下班。门禁记录、伪造授权书、计秒便签都能拆。
+        statements:
+          - id: c11_t7_s1
+            speaker: xiaoke
+            text: 我从没进过回声直播中心，那张授权书也跟我没关系！
+            hint: 门禁记录里，22:40 是谁刷访客卡进了直播中心大厅？几点离开？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sweat
+                text: 我、我一直在老K剧场，直播中心那种地方我怎么会去……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小柯，计秒让你送的便签是谁放上他工位的？门禁记录可不会替人圆谎。
+          - id: c11_t7_s2
+            speaker: xiaoke
+            text: 授权书是我签的，我同意《最后一播》使用爸爸的所有片段。
+            hint: 授权书的签名与公章日期有什么问题？老K剧场公章哪天刻制？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sweat
+                text: 我签了……签了就能让爸爸在最后一播里体面地谢幕，不是吗？
+              - type: dialogue
+                speaker: chenmo
+                text: 小柯，公章 12 月 5 日才刻出来，授权书却落款 11 月 20 日。你连签文件都要提前一个月穿越？
+          - id: c11_t7_s3
+            speaker: xiaoke
+            text: 我 22:40 放下便签时，计秒已经下班走了，我没见到他。
+            hint: 计秒便签落款是几点？他让阿梗“若 23:00 没下播”把什么交给麦秆？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 我、我放下便签就走了……我不想再看见有人死在直播中心。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 便签落款 22:35，你 22:40 到工位。郑播 22:45 才进总控，这五分钟里计秒对你说了什么？
+        rules:
+          - statement: c11_t7_s1
+            evidence: c11_access_log
+            reply:
+              - type: narration
+                text: >-
+                  《直播中心门禁记录》投影：22:40 小柯访客卡进入一楼大厅，22:46 离开；
+                  22:55 阿梗访客卡在导播间外闸机被拦；22:57:10 郑播卡 ZB-01 进入导播间。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 我进去了……计秒 22:40 让我把便签放到他工位，说今晚听证会要用。
+                  我离开时听见郑播在走廊里说：“今晚过后，没人再提什么翻供。”
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 所以你不是“没进过”，你是进去送过计秒留给自己的遗言。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：小柯于 22:40 进入直播中心大厅，22:46 离开。记入笔录。
+            wrongText: 小柯 22:40 刷访客卡进过直播中心大厅，22:46 离开。用门禁记录击穿“从没进过”。
+            penalty: 1
+          - statement: c11_t7_s2
+            evidence: c11_forged_license
+            turnabout: C-R53
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 这份《老K剧场影像授权书》是伪造的！签名笔画抖动，与银行预留印鉴不符；
+                  老K剧场公章刻制备案日期是 12 月 5 日，授权书却落款 11 月 20 日！
+                  经办人：郑播！
+              - type: narration
+                text: >-
+                  授权书鉴定投影：签名系描摹；公章盖印时间晚于刻制备案；授权书无银行印鉴备案记录。
+                  同时并列母带：第 8 页图鉴写“老K当庭认罪”，实际母带剪接了字幕“我认罪”；
+                  董座宣判被剪成“当庭释放”。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: angry
+                text: 我根本没签！郑播把伪造的授权书摔在我面前，说只要我默认，
+                  就让爸爸在节目里“体面谢幕”；如果我不认，就把爸爸剪成“当庭认罪”。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以你不是同意，是被他拿老K的名誉勒索。授权书是假的，老K的“认罪”也是剪的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：老K剧场授权书系伪造，母带中对老K与董座案的字幕拼接属篡改。记入笔录。
+            wrongText: 授权书签名系描摹，公章 12 月 5 日才刻制却落款 11 月 20 日，经办人是郑播。用伪造授权书击穿。
+            penalty: 1
+          - statement: c11_t7_s3
+            evidence: c11_jimiao_note
+            reply:
+              - type: narration
+                text: >-
+                  计秒便签投影：“母带已备份，若我下播，请听最后 0.8 秒。别信『最后一播』的高光版。”
+                  落款 22:35；背面印着“0.8 秒延时器操作提示：人工旁路需总导播授权”。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 我见到他了。他还在工位，把便签压在键盘下面，对我说：
+                  “小柯，如果今晚 23:00 我没下播，就把我的耳返芯片交给麦律师。”
+                  他说郑播要的不是收视率，是让所有翻供永远闭嘴。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 计秒全算到了。他知道自己的最后 0.8 秒会被留下，
+                  所以现在，请听证庭让计秒自己说完。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：计秒 22:35 写下便签，22:40 仍在工位并托付耳返芯片。准许当庭重建记忆。
+            wrongText: 计秒 22:35 写下便签，22:40 还在工位，并说“若我下播，请听最后 0.8 秒”。用便签击穿“已经下班”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaoke
+            emotion: sad
+            text: 麦律师，这次别再让爸爸的 0.8 秒被剪成别的意思了。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 不会。今天听证庭的每一秒都会记入法定记录。审判长，请求当庭重建计秒最后的 0.8 秒。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。技术席准备五感记忆重建。
+      - type: mechanism
+        id: m_c11_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感修正计秒最后的 0.8 秒：不是心梗，是有人远程锁了舱、拔了新风、把耳返推到了 +18dB。
+        consult: 五感线索：总导播台 ZB-01 与郑播倒影、锁门声与“准时下播”、耳返发烫与电流、电线焦糊味、醒神含片苦味。
+        rounds:
+          - prompt: 视觉：计秒倒下前，最后看见的是什么？
+            sense: 视觉
+            correct: [v_console]
+            hint: 不是观众席，是总导播远程接管界面上的“ZB-01”与屏幕里郑播的倒影。
+            targets:
+              - { id: v_console, name: 总导播台“ZB-01 / 人工旁路”界面与屏幕里郑播的倒影, desc: 隔音舱玻璃映出总控台方向 }
+              - { id: v_audience, name: 观众席上鼓掌的市民, desc: 隔音舱看不到观众席 }
+              - { id: v_badge, name: 自己的计时员工牌, desc: 工牌挂在桌角，不在视野中心 }
+            success:
+              - type: narration
+                text: 视觉修正：计秒最后看见总导播远程接管界面上跳着“ZB-01”，隔音舱玻璃映出郑播在总控台前抬手的倒影。
+          - prompt: 听觉：除了设备嗡鸣，计秒还听见了什么？
+            sense: 听觉
+            correct: [a_lock]
+            hint: 22:57:10 舱门“咔哒”上锁，22:58 新风停转，耳机里是啸叫和一句“准时下播”。
+            targets:
+              - { id: a_lock, name: 舱门远程落锁的“咔哒”声、新风停转、20kHz 啸叫与郑播的“准时下播”, desc: 与新风日志、信号日志吻合 }
+              - { id: a_abo, name: 阿播在台上的开场白, desc: 隔音舱听不到演播厅 }
+              - { id: a_applause, name: 观众的跨年倒数, desc: 当时尚未到零点 }
+            success:
+              - type: narration
+                text: 听觉修正：计秒听见舱门在 22:57:10 远程落锁、新风在 22:58 停转，耳机里郑播说“零点八秒压力测试，准时下播”，随后是 20kHz 啸叫。
+          - prompt: 触觉：计秒倒下时，身体最强烈的感觉是什么？
+            sense: 触觉
+            correct: [t_heat]
+            hint: 耳返增益 +18dB、绝缘层被割开、接地短接、漏保旁路——耳返变成了什么？
+            targets:
+              - { id: t_heat, name: 耳返突然发烫，电流从耳廓窜到手臂，手掌被控制台吸住, desc: 电流斑位于右手掌与耳廓 }
+              - { id: t_cold, name: 隔音舱地板冰凉, desc: 不是致死主因 }
+              - { id: t_hammer, name: 被道具锤砸中肩膀, desc: 与尸检不符 }
+            success:
+              - type: narration
+                text: 触觉修正：耳返瞬间发烫，电流从耳廓窜到右臂，计秒的手掌被控制台吸住，留下电流斑。
+          - prompt: 嗅觉：计秒最后闻到的是什么气味？
+            sense: 嗅觉
+            correct: [s_burn]
+            hint: 耳返线绝缘层被割开、接地短接、漏保旁路——电线过载后会有什么味道？
+            targets:
+              - { id: s_burn, name: 电线绝缘层烧焦的糊味, desc: 导播台现场照片可见焦痕 }
+              - { id: s_feather, name: 鸽羽粉尘, desc: 与直播中心无关 }
+              - { id: s_cherry, name: 樱桃糖浆甜味, desc: 第一章道具血迹 }
+            success:
+              - type: narration
+                text: 嗅觉修正：耳返线过载，绝缘层焦糊味在隔音舱里弥漫，与导播台线材焦痕吻合。
+          - prompt: 味觉：计秒嘴里最后尝到的苦味来自什么？
+            sense: 味觉
+            correct: [m_pill]
+            hint: 计秒连续值班 16 小时，桌上那盒被咬开的“醒神含片”。
+            targets:
+              - { id: m_pill, name: 咬破的“醒神含片”苦味混着嘴里铁锈味, desc: 醒神含片检出强心成分，证明他被迫连班 }
+              - { id: m_mint, name: 薄荷糖的甜味, desc: 桌上没有薄荷糖 }
+              - { id: m_ink, name: 喷墨笔墨水味, desc: 老K案中的急救笔 }
+            success:
+              - type: narration
+                text: 味觉修正：计秒咬破醒神含片强撑值班，嘴里泛着苦味与铁锈味。他不是不想下播，是有人不让他活着下播。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：总导播台 ZB-01 与郑播倒影、远程锁门与“准时下播”、耳返发烫电流、
+              电线焦糊味与醒神含片苦味，拼出计秒最后 0.8 秒。死亡时间 23:00:08，
+              这道“最后 0.8 秒”与门禁、隔音舱日志、信号日志、原始备份完全吻合。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 郑播，计秒最后看见的是你，最后听见的也是你。你还要说这只是“压力测试”？
+      - type: dialogue
+        speaker: zhengbo
+        emotion: sweat
+        text: 记忆可以剪辑！耳返芯片也可以被人动过手脚！我是总导播，坐在总控室就能操作一切，
+          根本不需要进导播间！
+      - type: narration
+        text: >-
+          总控主机被推上证人席。屏幕亮起时，满庭都听见了那个没有感情的声音：
+          “回声直播 AI，编号 ECHO-LIVE-01，负责 0.8 秒延时与信号分发。”
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 本机记录显示：昨晚 22:58:30，人工旁路模式开启，耳返增益 +18dB，声道切入 20kHz 啸叫。
+          本机不判断人类为什么这么做，本机只记录是谁按下了按钮。
+      - type: testimony
+        id: c11_t8
+        title: 回声直播 AI 的证言 · 系统自动运行
+        speaker: echo_ai
+        health: 4
+        consult: AI 说延时器全自动、舱门无远程锁指令、母带没有删改指令。信号日志、隔音舱日志、剪辑日志都能拆。
+        statements:
+          - id: c11_t8_s1
+            speaker: echo_ai
+            text: 0.8 秒延时器全自动运行，不存在人工旁路，也没有人能手动推高耳返。
+            hint: 信号日志里 22:58:30 的模式、增益、频率和操作端是什么？
+            press:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 本机自动保护逻辑为行业标准配置，无须人工介入。
+              - type: dialogue
+                speaker: chenmo
+                text: 自动保护开着，人工旁路也开着。你们机器还挺会给自己留后门。
+          - id: c11_t8_s2
+            speaker: echo_ai
+            text: 计秒死亡时隔音舱门锁处于正常状态，本机没有收到远程上锁指令。
+            hint: 隔音舱日志里，22:57:10 哪张卡远程上锁？22:58 又停止了什么？
+            press:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 本机门锁模块只执行合法权限指令，不记录“合法权限是否用于杀人”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 那就把“合法权限”的卡号念出来，让听证庭听听它合不合法。
+          - id: c11_t8_s3
+            speaker: echo_ai
+            text: 本机未收到任何删除母带片段的指令，母带是原始直播存档。
+            hint: 剪辑日志的删除清单有多少项？审核账号与导出文件夹是什么？
+            press:
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 本机归档系统默认保存全部信号，人工无法删除原始母带。
+              - type: dialogue
+                speaker: chenmo
+                text: 无法删除原始母带，但可以另存一份“高光 0.8 秒”文件夹，把原片留在库里发霉。
+        rules:
+          - statement: c11_t8_s1
+            evidence: c11_signal_log
+            reply:
+              - type: narration
+                text: >-
+                  《耳返与直播信号日志》投影：22:58:30 耳返增益由 0dB 手动调至 +18dB，
+                  切入 20kHz 啸叫 92 秒；操作端“总导播台”，操作卡“ZB-01”；
+                  日志备注“人工旁路模式，自动保护未启用”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 系统自己可没说是“全自动”。日志写着人工旁路、手动增益、总导播台。
+                  机器不会撒谎，只会替人记下他什么时候撒谎。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 修正本机表述：人工旁路模式于 22:58:30 由总导播台卡 ZB-01 启动。
+                  自动保护逻辑被人工覆盖。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：耳返人工旁路与增益调整由总导播台 ZB-01 操作。记入笔录。
+            wrongText: 信号日志显示 22:58:30 人工旁路模式、增益 +18dB、操作卡 ZB-01。用信号日志击穿“全自动”。
+            penalty: 1
+          - statement: c11_t8_s2
+            evidence: c11_air_log
+            reply:
+              - type: narration
+                text: >-
+                  《隔音回放舱运行日志》投影：22:57:10 舱门电磁锁由总导播台卡号 ZB-01 远程上锁；
+                  22:58:00 新风系统停止供风；23:00:00 恢复。舱门无法从内部手动打开。
+              - type: dialogue
+                speaker: chenmo
+                text: 正常状态？远程上锁、停新风、从里面打不开，机器，你们对“正常”的定义挺别致。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 修正本机表述：22:57:10 舱门由总导播台卡 ZB-01 远程上锁，22:58 新风停止供风。
+                  本机仅执行最高权限指令。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:57:10 隔音舱门由总导播台卡 ZB-01 远程上锁，22:58 新风停止。记入笔录。
+            wrongText: 隔音舱日志显示 22:57:10 由总导播台 ZB-01 远程上锁、22:58 新风停止。用隔音舱日志击穿。
+            penalty: 1
+          - statement: c11_t8_s3
+            evidence: c11_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  《审片剪辑日志》投影：删除清单 13 项，含“老K记忆重建”“小柯翻供”“董座罪名成立”；
+                  审核账号“EB-01（总编）”“ZB-01（总导播）”；23:10 导出文件夹“高光0.8秒”；
+                  备注“全部压成 0.8 秒，翻供一律剪掉”。系统处于“人工审核模式”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 机器说没收到删除指令，是“人工审核”在系统外另存了一份高光版。
+                  母带没删，只是真相被移出了播出单。
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 补充记录：23:10 母带库生成导出包“高光0.8秒”，审核账号 EB-01、ZB-01。
+                  本机不评价导出目的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:10 由总编与郑播账号审核导出“高光0.8秒”播出包，删除 13 项翻供片段。记入笔录。
+            wrongText: 剪辑日志显示 13 项翻供被删、审核账号 EB-01 与 ZB-01、导出“高光0.8秒”。用剪辑日志击穿“无删改”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: echo_ai
+            emotion: normal
+            text: 本机证言结束。提示：距离法定关停时间还有 37 分钟。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，阿梗。
+      - type: narration
+        text: >-
+          阿梗穿着“社区服务”马甲走上证人席，手里提着一只旧道具箱。他把箱子放在台面上，
+          从最底层摸出一个牛皮纸信封，信封上写着“麦秆律师亲启”。
+      - type: dialogue
+        speaker: ageng
+        emotion: sad
+        text: 审判长，我阿梗又来了。第一章我偷了老K的笑话，第十章我作了证，这回我本来只想好好排社区喜剧班，
+          结果又捡到一个要命的信封。
+      - type: testimony
+        id: c11_t9
+        title: 阿梗的证言 · 我整晚都在剧场排喜剧班
+        speaker: ageng
+        health: 4
+        consult: 阿梗说没接到计秒电话、没去直播中心、信封里只是旧耳返。通话录音、门禁记录、耳返芯片都能拆。
+        statements:
+          - id: c11_t9_s1
+            speaker: ageng
+            text: 我那晚一直在老K剧场排社区喜剧班，根本没接到计秒的电话！
+            hint: 22:52 计秒拨给谁？通话多久？说了什么？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: sweat
+                text: 我、我手机静音了，排节目呢，谁记得有没有电话……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 2 分 17 秒的通话，静音可挡不住。阿梗，你还说“我马上来”。
+          - id: c11_t9_s2
+            speaker: ageng
+            text: 我 22:52 之后一直待在老K剧场，绝对没去过直播中心！
+            hint: 22:55 阿梗的访客卡在直播中心哪里被拦？22:58 谁拎着工具箱出来？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: sweat
+                text: 我、我跑到一半觉得去了也没用，就回去了……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 闸机记录显示你 22:55 就在导播间外，郑播 22:58 出来时还让你帮忙拎工具箱。
+          - id: c11_t9_s3
+            speaker: ageng
+            text: 计秒只让我保管一个旧信封，里面是什么我根本没看！
+            hint: 信封里装的是什么？卡面印着什么？封条上有谁的指纹？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: normal
+                text: 我这人嘴笨，但答应朋友的事一定做到。他说别打开，我就一直没打开。
+              - type: dialogue
+                speaker: chenmo
+                text: 没打开，却知道要交给麦秆？阿梗，你藏着不是怕失信，是怕再被当成同伙。
+        rules:
+          - statement: c11_t9_s1
+            evidence: c11_call_record
+            reply:
+              - type: narration
+                text: >-
+                  22:52 计秒拨给阿梗的通话录音投影（时长 2 分 17 秒）：
+                  计秒：“我把一个信封放在你剧场道具箱最底下了。如果我的耳返断线，就是有人不想让我下播。”
+                  阿梗：“你别吓我，我现在过去。”
+                  计秒：“别走正门，郑播在总控室。要是 23:00 我没下播，把信封交给麦秆。”
+              - type: dialogue
+                speaker: ageng
+                emotion: sad
+                text: 我接到了……我一听他说“有人不想让我下播”，就知道要出事。
+                  我抓起外套就往直播中心跑，连道具箱都没来得及锁。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以不是你忘了，是你不想再被卷进来。可你还是去了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:52 计秒与阿梗通话 2 分 17 秒，告知“耳返断线就是有人不想让我下播”。记入笔录。
+            wrongText: 通话录音显示 22:52 计秒与阿梗通话 2 分 17 秒，阿梗说“我现在过去”。用通话录音击穿“没接到电话”。
+            penalty: 1
+          - statement: c11_t9_s2
+            evidence: c11_access_log
+            reply:
+              - type: narration
+                text: >-
+                  《直播中心门禁记录》投影：22:55 阿梗访客卡在导播间外闸机被拦，未进入；
+                  22:57:10 郑播卡 ZB-01 打开导播间门，22:58:02 离开。
+                  闸机外监控补充：22:58:05 郑播拎着 ZB-01 工具箱请一名穿马甲男子帮忙。
+              - type: dialogue
+                speaker: ageng
+                emotion: shock
+                text: 我到了闸机口，包打听把我拦住。22:58 郑播从里面冲出来，手里攥着一张卡往工具箱里塞，
+                  看见我就把箱子往我手里一推，说“帮我拎到楼下，别多问”！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 你听见导播间里有啸叫吗？
+              - type: dialogue
+                speaker: ageng
+                emotion: sad
+                text: 听见了，像老K以前吹的狗哨，可比狗哨尖得多。我还以为他们在排练节目……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：阿梗 22:55 到达导播间外，22:58 目击郑播拎工具箱离开。记入笔录。
+            wrongText: 阿梗 22:55 到过导播间外并被闸机拦下，22:58 郑播拎工具箱离开。用门禁记录击穿“没去过”。
+            penalty: 1
+          - statement: c11_t9_s3
+            evidence: c11_hearing_chip
+            reply:
+              - type: narration
+                text: >-
+                  牛皮纸信封物证：内装计秒备用耳返芯片，卡面“ECHO LIVE · JI”，
+                  封条有计秒指纹，背面便签“若我下播，请听最后 0.8 秒”；
+                  信封内侧写“交给麦秆律师，别经郑播的手”。
+              - type: dialogue
+                speaker: ageng
+                emotion: sad
+                text: 我打开了……我看到“若我下播，请听最后 0.8 秒”，就知道他可能活不过今晚。
+                  可我害怕，第十章我已经被审过一次，我怕再站上证人席没人信我。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 阿梗，这次没人不信你。计秒把最后 0.8 秒交给你，你把它交到了听证庭。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：阿梗持有并当庭提交计秒耳返记忆芯片原始信封。记入笔录。
+            wrongText: 信封里是计秒的耳返记忆芯片，封条有计秒指纹，便签写“若我下播，请听最后 0.8 秒”。用耳返芯片击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: ageng
+            emotion: normal
+            text: 审判长，社区喜剧班今晚照常开课。我新写的段子叫《0.8 秒》，讲一个总导播把全市观众当傻子，
+              最后被一枚耳返芯片按了暂停。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，本次听证被告——郑播。
+      - type: narration
+        text: >-
+          郑播走上证人席时，把高领毛衣的领子拉得更高。他经过计秒的工牌桌，
+          脚步顿了半拍，又很快走到台前站定。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 被告郑播，请就计秒死亡、耳返改装与《最后一播》母带作出说明。本庭提醒你：
+          如实陈述，否则将承担伪证责任。
+      - type: dialogue
+        speaker: zhengbo
+        emotion: normal
+        text: 审判长，我承认平台有广告、有对赌，但那都是商业运作。计秒是个好员工，他的死是意外。
+          我昨晚一直在总控室，没有进导播间，也没有改装过任何设备。
+      - type: testimony
+        id: c11_t10
+        title: 郑播的证言 · 我一直在总控室
+        speaker: zhengbo
+        health: 5
+        consult: 郑播说计秒心梗、自己在总控室、耳返线老化、漏保自动跳闸。尸检报告、门禁记录、检修单、现场照片都能拆。
+        statements:
+          - id: c11_t10_s1
+            speaker: zhengbo
+            text: 计秒是连续加班突发心梗，尸检报告写得清清楚楚，你们别把商业风波扯成谋杀。
+            hint: 计秒尸检报告的死因、电流斑与死亡时间是什么？初检为什么写成 23:30？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 他连上了 16 小时班，心脏受不了很正常。你们律师总不能把每一起猝死都算成谋杀吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 每一起猝死当然不一定算谋杀，但每一块电流斑都不会说谎。
+          - id: c11_t10_s2
+            speaker: zhengbo
+            text: 22:45 到 23:10 我一直待在总控室，从没进过导播间！
+            hint: 门禁记录里 22:57:10 到 22:58:02 发生了什么？之后 22:58:30 谁推高了耳返增益？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 总控室和导播间就隔一道走廊，我坐在总控台看监控，一步都没离开。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 一步都没离开？那 ZB-01 怎么自己长腿进了导播间，又自己按了远程上锁？
+          - id: c11_t10_s3
+            speaker: zhengbo
+            text: 耳返线和接地线是设备老化，我没签过什么检修单。
+            hint: 22:30 谁签了检修单？检修内容和领用物品是什么？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 那种线材用十年了，绝缘皮裂开很正常。你们不能说漏电就是有人故意改的。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 老化会裂得那么整齐，还刚好裂在铜芯短接处？郑播，你家的老化还挺懂电路。
+          - id: c11_t10_s4
+            speaker: zhengbo
+            text: 漏电保护器是自动跳闸，没有人能远程旁路。
+            hint: 导播台现场照片里，漏保旁路开关是怎么固定的？耳返增益在什么档位？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 漏保是很成熟的设备，一漏电就跳闸，怎么可能电到人？
+              - type: dialogue
+                speaker: chenmo
+                text: 漏保跳闸的前提是没被人用绝缘胶带粘死。照片里那卷胶带还贴在开关上呢。
+        rules:
+          - statement: c11_t10_s1
+            evidence: c11_medical_report
+            reply:
+              - type: narration
+                text: >-
+                  《计秒尸检报告》投影：死因“电击致心室颤动”，右手掌及耳廓见电流斑，
+                  死亡时间 23:00:08，毒物检测阴性；官方初检被改为“23:30 突发心梗”，
+                  初检医生备注“郑导说先按过劳猝死报”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 电流斑，电击心室颤动，23:00:08。郑播，你连死亡时间都往后挪了半小时，
+                  是为了让 23:00 的“确认下播”看起来像计秒还活着？
+              - type: dialogue
+                speaker: zhengbo
+                emotion: sweat
+                text: 初检是医生写的！我只是说先按过劳报，等听证会结束再复核，谁知道他真被电了……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：计秒死因系电击致心室颤动，死亡时间 23:00:08；初检结论被改为 23:30 心梗。记入笔录。
+            wrongText: 尸检报告写着电击致心室颤动、手掌电流斑、死亡时间 23:00:08，初检被改成 23:30 心梗。用尸检报告击穿。
+            penalty: 1
+          - statement: c11_t10_s2
+            evidence: c11_access_log
+            turnabout: C-R51
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 门禁记录写得清清楚楚：22:57:10 郑播卡 ZB-01 打开导播间门，22:58:02 离开！
+                  你进去的 52 秒里，隔音舱 22:57:10 被总导播台 ZB-01 远程上锁，
+                  22:58 新风停止；你出门后的 22:58:30，耳返增益被推到 +18dB，切入 20kHz 啸叫！
+                  而尸检报告证明计秒死于电击，耳返线绝缘层被割开、接地与漏保被短接！
+              - type: narration
+                text: >-
+                  证据链投影：门禁记录（22:57:10–22:58:02 ZB-01 进入导播间）→
+                  隔音舱日志（22:57:10 远程上锁、22:58 停新风）→
+                  信号日志（22:58:30 总导播台 +18dB、20kHz 啸叫）→
+                  耳返线物证（绝缘层割开、接地短接、漏保旁路）→
+                  尸检报告（23:00:08 电击致心室颤动）。
+              - type: dialogue
+                speaker: chenmo
+                text: 52 秒进导播间，8 分钟后推增益。你在总控室按的不是压力测试，
+                  是把计秒关进隔音舱再通电的远程开关。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: 我、我只是进去确认舱门有没有关好！增益是系统自动补偿……
+                  他答应过只是测试！我以为电一下他就会求饶下播！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：郑播 22:57:10 进入导播间、22:58:02 离开，并由总导播台实施远程锁舱与耳返增益。记入笔录。
+            wrongText: 门禁记录显示 22:57:10 郑播卡 ZB-01 进导播间、22:58:02 出，随后总导播台推高耳返增益。用门禁记录击穿“一直在总控室”。
+            penalty: 1
+          - statement: c11_t10_s3
+            evidence: c11_maintenance_order
+            reply:
+              - type: narration
+                text: >-
+                  《耳返设备检修单》投影：22:30，检修人郑播，检修内容“更换耳返线、
+                  旁路漏电保护器”，备注“零点八秒压力测试需要”；
+                  领用短接线、绝缘胶带、剪线钳，领用人签名“郑播”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 22:30 你亲自签检修单，领短接线、胶带、剪线钳；22:57 你进导播间；
+                  22:58 你推增益。郑播，这不是老化，这是你提前半小时给自己开好的工具清单。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: sweat
+                text: 我签检修单只是按流程审批！东西是设备组领的，我没亲手接！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：郑播于 22:30 签署检修单，领用短接线、绝缘胶带、剪线钳并注明旁路漏保。记入笔录。
+            wrongText: 22:30 检修单由郑播签字，内容“更换耳返线、旁路漏保”，领用短接线、胶带、剪线钳。用检修单击穿“设备老化”。
+            penalty: 1
+          - statement: c11_t10_s4
+            evidence: c11_control_photo
+            reply:
+              - type: narration
+                text: >-
+                  导播间现场照片投影：漏电保护器旁路开关用绝缘胶带固定；
+                  耳返增益旋钮指向 +18dB；控制台“总导播远程接管”灯亮；
+                  屏幕显示“0.8 秒延时器：人工旁路中”；角落工具箱喷号 ZB-01。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 漏保被胶带粘住，旁路开关合上，耳返增益 +18dB，人工旁路开启。
+                  郑播，你连“自动跳闸”都提前帮它按住了。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: 那是……那是为了测试延时器不断电！胶带只是临时固定，不是我叫人粘的！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：现场漏保旁路开关被胶带固定，耳返增益 +18dB，系统处于人工旁路中。记入笔录。
+            wrongText: 现场照片显示漏保旁路开关被绝缘胶带固定、增益 +18dB、人工旁路中。用现场照片击穿“漏保自动跳闸”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: zhengbo
+            emotion: angry
+            text: 就算我进了导播间，就算漏保被旁路，谁能证明我按了锁门？谁能证明我想杀计秒？！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭请求传唤内容负责人总编。母带是谁下令剪的，剪给谁看，总得有人签字。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。传总编。
+      - type: narration
+        text: >-
+          总编抱着一摞审片单走上证人席，领带松了一半。他昨天还坐在审片室说“只回顾高光”，
+          今天手里的审片单已经卷成了筒。
+      - type: dialogue
+        speaker: editor
+        emotion: sweat
+        text: 审判长，我、我是总编。昨天我说《最后一播》没有修改，是为了保住平台……
+          其实母带是我和郑导一起审的。
+      - type: testimony
+        id: c11_t11
+        title: 总编的证言 · 只剪了节奏，没剪真相
+        speaker: editor
+        health: 5
+        consult: 总编说片段原样、系统自动选片、只为告别不知会死人。母带、剪辑日志、关停条例第 0.8 条都能拆。
+        statements:
+          - id: c11_t11_s1
+            speaker: editor
+            text: 《最后一播》的片段都是原样播出，最多只是把节奏剪快了一点，没有改真相。
+            hint: 母带里老K和董座案的片段被改成了什么？哪些翻供被删了？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 电视剪辑嘛，节奏最重要。老K那段太长，观众没耐心，压成 0.8 秒刚刚好。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 压成 0.8 秒，再拼上“我认罪”？总编，你剪的不是节奏，是判决书。
+          - id: c11_t11_s2
+            speaker: editor
+            text: 删哪些片段是系统按热度自动选的，我没有下过任何指令！
+            hint: 剪辑日志的审核账号有谁？删除清单备注写了什么？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 我们用的是智能剪辑系统，算法会自动把观众不爱看的部分去掉……
+              - type: dialogue
+                speaker: chenmo
+                text: 算法还特意写了四个字“翻供一律剪掉”？总编，你们的 AI 文学素养挺高。
+          - id: c11_t11_s3
+            speaker: editor
+            text: 最后一播只是给观众一个告别，我们根本不知道会闹出人命。
+            hint: 关停条例第 0.8 条与对赌协议：最后一播触达 1 亿会怎样？附注里点了谁的名字？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 我们只是做节目的，收视率高低很正常，哪会想到有人为这个杀人？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 收视率破 12%，平台自动续约一年，郑播分 20%。附注还写着“处理计秒”。这还叫没想到？
+        rules:
+          - statement: c11_t11_s1
+            evidence: c11_final_master
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播》母带投影：23:00 起“计秒确认下播”每 0.8 秒循环 13 次；
+                  老K“你敢关灯，我就让全场看见”被剪成 0.8 秒并拼接字幕“我认罪”；
+                  董座“罪名成立”被剪成“当庭释放”；“老K记忆重建”“小柯翻供”全部删除。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 10 分钟的翻供剪成 0.8 秒认罪，20 分钟的宣判剪成四个字“当庭释放”。
+                  总编，你管这叫改节奏？
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 是郑导让我剪的！他说关停听证只看触达，没人会去比原始庭审，只要高光够爽就行了！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：母带删改翻供、拼接字幕，与原始庭审记录严重不符。记入笔录。
+            wrongText: 母带把老K台词剪成 0.8 秒拼接“我认罪”，把董座宣判剪成“当庭释放”。用母带击穿“没有改真相”。
+            penalty: 1
+          - statement: c11_t11_s2
+            evidence: c11_edit_log
+            reply:
+              - type: narration
+                text: >-
+                  《审片剪辑日志》投影：删除清单 13 项，含“老K记忆重建”“小柯翻供”“董座罪名成立”；
+                  审核账号“EB-01（总编）”“ZB-01（总导播）”；23:10 导出“高光0.8秒”；
+                  备注“全部压成 0.8 秒，翻供一律剪掉，观众只记得高光”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 算法可不会写“翻供一律剪掉”。这行字后面跟着你的审核账号 EB-01。
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 我签的……我按郑导的吩咐签的。他说只要翻供没了，观众就只记得高光，
+                  高光越高，续约越稳，广告款也越稳。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：总编账号 EB-01 审核删除 13 项翻供片段，并注明“翻供一律剪掉”。记入笔录。
+            wrongText: 剪辑日志审核账号 EB-01/总编与 ZB-01/郑播，备注“翻供一律剪掉”。用剪辑日志击穿“系统自动选片”。
+            penalty: 1
+          - statement: c11_t11_s3
+            evidence: c11_auto_renewal
+            reply:
+              - type: narration
+                text: >-
+                  《庭审直播关停条例》第 0.8 条投影：最后一场直播触达 1 亿人次即自动续约一年。
+                  并排投影《收视率对赌协议》：收视破 12%，金主 60%、郑播 20%；
+                  附注“计秒掌握 0.8 秒延时人工旁路记录，需在听证会前处理”。
+              - type: dialogue
+                speaker: chenmo
+                text: 一份条例管续约，一份协议管分钱，一份附注管灭口。总编，你们的告别演出，剧本挺全。
+              - type: dialogue
+                speaker: editor
+                emotion: sad
+                text: 我承认……郑导说计秒要在听证会交人工旁路记录，会毁了续约。
+                  他让我剪掉所有翻供，又让我在提词器上写“若计秒未回应就播预录”。
+                  我以为他只是想逼计秒闭嘴，没想到他会杀人。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：最后一播服务于自动续约与对赌分成，平台明知计秒掌握人工旁路记录而预谋删除翻供。记入笔录。
+            wrongText: 关停条例第 0.8 条让最后一播触达 1 亿即可自动续约，对赌协议附注“处理计秒”。用关停条例击穿“只是告别”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: editor
+            emotion: sad
+            text: 审判长，我交出全部审片记录。我剪了半辈子高光，今天才知道，
+              最该被剪掉的，是那句“观众只记得高光”。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传最后一位证人。被告郑播，再次走上证人席。
+      - type: narration
+        text: >-
+          郑播再次站到证人席前。这一次他没有整理衣领，只是把双手摊在台面上，
+          像要证明自己手里什么也没拿。旁听席上，小柯、阿梗、小录、包打听、算盘、图神、阿播、金主和总编依次站起。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 郑播，计秒的尸检、门禁、检修单、隔音舱日志、信号日志、原始备份与母带都已呈堂。
+          你还要坚持“只是压力测试”吗？
+      - type: dialogue
+        speaker: zhengbo
+        emotion: normal
+        text: 审判长，我承认我搞了收视率，也承认我进了导播间。但杀人？我只是想吓唬计秒，
+          让他别在听证会上乱说话，我没想让他死。
+      - type: testimony
+        id: c11_t12
+        title: 郑播的证言 · 一场没有死心的压力测试
+        speaker: zhengbo
+        health: 5
+        consult: 郑播说没有动机、没进导播间、耳返只是故障、计秒已昏迷、母带没有删改。对赌协议、门禁记录、耳返线、原始备份、母带都能拆。
+        statements:
+          - id: c11_t12_s1
+            speaker: zhengbo
+            text: 我和计秒无冤无仇，平台也没有动机杀他，我犯得着为一点收视率杀人吗？
+            hint: 收视破 12% 平台会怎样？郑播个人分多少？协议附注写着要“处理”谁？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 收视率再高也是平台的，我不过是个总导播，拿点奖金而已。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 拿点奖金？20% 的广告与流量分成，外加自动续约一年。郑导，你这点奖金够买一套导播间了。
+          - id: c11_t12_s2
+            speaker: zhengbo
+            text: 我没进过导播间，遥控卡一直放在总控室，谁都能拿去用！
+            hint: 门禁记录里 22:57:10 至 22:58:02 谁进了导播间？22:58 谁拎着工具箱出来？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: sweat
+                text: 总控室人多眼杂，卡放在桌上，说不定是清洁工拿错了……
+              - type: dialogue
+                speaker: chenmo
+                text: 清洁工拿错卡，还顺手帮你把遥控卡塞进 ZB-01 工具箱夹层？
+          - id: c11_t12_s3
+            speaker: zhengbo
+            text: 耳返漏电只是设备故障，我没有改装耳返线和接地线。
+            hint: 耳返线的切口是什么形态？接地线与漏保被怎么处理？与检修单领用物品是否一致？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 设备用久了总会出问题，我总不能预知它偏偏在昨晚漏电吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你确实不能预知设备老化，但你能提前半小时签检修单，领短接线和绝缘胶带。
+          - id: c11_t12_s4
+            speaker: zhengbo
+            text: 计秒最后 0.8 秒什么也没说，他当时已经在舱里昏迷了。
+            hint: 原始备份里计秒对“郑导”说了什么？耳机里郑播回了什么？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 新风停了以后他应该很快昏过去，哪还能说话？你们别拿什么耳返芯片装神弄鬼。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 那 22:58:31 的原始备份里，是谁在叫“郑导”，又是谁回答“准时下播”？
+          - id: c11_t12_s5
+            speaker: zhengbo
+            text: 《最后一播》母带是最终版，没有删过任何翻供，观众看到的都是庭审原话！
+            hint: 母带里“计秒确认下播”循环了几次？老K与董座案的翻供被改成了什么？
+            press:
+              - type: dialogue
+                speaker: zhengbo
+                emotion: normal
+                text: 母带是法定播出档案，一帧都没动过。你们要是不信，可以去问系统！
+              - type: dialogue
+                speaker: chenmo
+                text: 系统已经说了：23:10 导出“高光 0.8 秒”，审核账号 ZB-01。郑播，你连机器的证词都没听？
+        rules:
+          - statement: c11_t12_s1
+            evidence: c11_rating_bet
+            turnabout: C-R55
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 对赌协议写得清清楚楚：最后一播收视破 12%，平台与市议会合同自动续约一年；
+                  广告与流量收益金主 60%、郑播 20%！附注原话：“计秒掌握 0.8 秒延时人工旁路记录，
+                  需在听证会前处理。”下面还有你的签字！
+              - type: narration
+                text: >-
+                  证据链投影：800 万广告合同（触达 1 亿追加 400 万）→
+                  关停条例第 0.8 条（触达 1 亿自动续约一年）→
+                  对赌协议（郑播 20%、附注“处理计秒”）→
+                  高光母带与图鉴预售 20 万册（把翻供剪成 0.8 秒）。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 计秒要在听证会公开人工旁路记录，续约就会作废，你的 20% 也会作废。
+                  所以你提前 45 分钟签检修单、改装耳返，22:57 远程锁舱——这不是吓唬，是灭口。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: “处理”只是让他别作证！我没写“杀”字！我以为电一下他就会害怕下播……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：对赌协议附注明确写明“处理计秒”，郑播签字，具有明确杀人动机。记入笔录。
+            wrongText: 对赌协议写收视破 12% 自动续约一年，郑播分 20%，附注“需在听证会前处理计秒”。用对赌协议击穿“没有动机”。
+            penalty: 1
+          - statement: c11_t12_s2
+            evidence: c11_access_log
+            reply:
+              - type: narration
+                text: >-
+                  《直播中心门禁记录》投影：22:30 郑播卡 ZB-01 进检修通道；
+                  22:57:10 ZB-01 打开导播间门，22:58:02 离开；22:58:05 监控拍到郑播拎着工具箱，
+                  请阿梗帮忙拎下楼；22:55 阿梗到闸机被拦。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你 22:57:10 进去，22:58:02 出来，52 秒。阿梗 22:58 在门口亲眼看你拔卡塞进工具箱。
+                  郑播，你这张“谁都能拿”的卡，怎么每次都只听你的？
+              - type: dialogue
+                speaker: zhengbo
+                emotion: sweat
+                text: 我进去检查设备……遥控卡只是顺手拿着，不代表我按了锁门！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：郑播 22:57:10 进入导播间、22:58:02 离开，监控与阿梗证言印证其携带 ZB-01 工具箱。记入笔录。
+            wrongText: 门禁与监控显示郑播 22:57:10 进导播间、22:58:02 出，并拎走 ZB-01 工具箱。用门禁记录击穿“没进过”。
+            penalty: 1
+          - statement: c11_t12_s3
+            evidence: c11_earpiece_line
+            reply:
+              - type: narration
+                text: >-
+                  耳返线物证投影：绝缘层被整齐割开约 1.5 厘米，铜芯外露；
+                  接地线与耳返声道被铜丝短接；漏电保护器两端被绝缘胶带旁路；
+                  线身标注“导播间备用”，与 22:30 检修单领用记录一致。
+              - type: dialogue
+                speaker: chenmo
+                text: 老化会裂得整整齐齐，还刚好露出铜芯、短接到地线？郑播，这是改装，不是故障。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: 我、我只是想让他戴耳返时被电一下，手一抖就会摘下来，就会怕得不敢去听证会……
+                  我以为最多麻一下！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：耳返线系人为割皮并与接地短接，漏保被旁路，与郑播检修单领用物一致。记入笔录。
+            wrongText: 耳返线绝缘层被整齐割开、接地短接、漏保旁路，线材来自郑播签领的检修备件。用耳返线物证击穿“只是设备故障”。
+            penalty: 1
+          - statement: c11_t12_s4
+            evidence: c11_memory_backup
+            reply:
+              - type: narration
+                text: >-
+                  计秒耳返原始备份投影（22:58:31）：计秒：“郑导，新风怎么停了……你答应过只是测试。”
+                  耳机里传来郑播声音：“零点八秒压力测试，准时下播。”
+                  随后是 20kHz 啸叫与电流杂音。声纹比对：郑播。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 计秒临死前叫的是“郑导”，你回他的是“准时下播”。
+                  郑播，你连他最后一句求救都当成了节目串词。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: 他听见了……他以为只是测试……我只是想让他下播，我没想让他死！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：原始备份中计秒明确质问新风停止，郑播回答“准时下播”，声纹一致。记入笔录。
+            wrongText: 原始备份里计秒说“新风怎么停了……你答应过只是测试”，郑播回“准时下播”。用原始备份击穿“已经昏迷”。
+            penalty: 1
+          - statement: c11_t12_s5
+            evidence: c11_final_master
+            reply:
+              - type: narration
+                text: >-
+                  《最后一播》母带投影：23:00 起“计秒确认下播”每 0.8 秒循环 13 次（预录于 22:40）；
+                  老K“你敢关灯，我就让全场看见”被剪成 0.8 秒并拼接“我认罪”；
+                  董座“罪名成立”被剪成“当庭释放”；任何翻供片段均未出现在播出包中。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你让总编剪掉 13 项翻供，让阿播念“导播确认下播”，让图神出书卖“高光真相”，
+                  最后把母带包装成“最后一播”。郑播，你剪掉的不是镜头，是所有被你害过的人说话的权利。
+              - type: dialogue
+                speaker: zhengbo
+                emotion: shock
+                text: 观众只爱看高光！谁要看翻供、看改判、看那些哭哭啼啼的真相？！
+                  没有高光，谁还看庭审直播？谁还给我续约？！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：母带系人为删改翻供、预录循环伪造直播，与原始庭审记录不符。记入笔录。
+            wrongText: 母带删掉 13 项翻供，用 0.8 秒预录循环伪造“计秒确认下播”，并拼接“认罪”“释放”。用母带击穿“没删过翻供”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: zhengbo
+            emotion: angry
+            text: 我做了二十年直播！收视率是我一手做起来的！你们凭什么说关停就关停？！
+              没有我，谁来看你们这些又臭又长的庭审？！
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 庭审直播本来是为了让公众看见法庭，不是为了让你把法庭剪成广告片。
+          - type: dialogue
+            speaker: maigan
+            emotion: normal
+            text: 审判长，被告方请求进行最终辩论。听证团里还有人相信“只是压力测试”，
+              那就让证据把“压力测试”和“谋杀”分开。
+      - type: breakdown
+        speaker: zhengbo
+        text: 我为回声直播干了二十年！收视率是我一手做起来的！关停？凭什么关停？！
+          没有我，谁来看你们的庭审？！……计秒，是你自己不肯下播！是你逼我的！！
+      - type: narration
+        text: >-
+          郑播在证人席上失控大喊，胸前的总导播别针掉在地上，滚到小柯脚边。
+          旁听席上，小柯、阿梗、小录、包打听、算盘、图神、阿播、金主和总编依次站起；
+          麦秆把计秒的耳返芯片、ZB-01 遥控卡和《最后一播》母带并排放在证物台上。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许最终辩论。听证团由十一名委员中的三名到场委员与七名市民代表组成，共十票。
+          请被告方开始最终辩论。现在距离法定关停时间还有 31 分钟。
+      - type: mechanism
+        id: m_c11_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团仍有十票相信“计秒之死只是压力测试事故”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：杀人动机、郑播是否进入导播间并远程操作、耳返改装与死因、母带删改与伪造直播、计秒最后 0.8 秒五感重建。
+        rounds:
+          - prompt: 第一组矛盾：计秒只是过劳猝死，郑播没有杀人动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 最后一播收视破 12% 自动续约一年，800 万广告可追加 400 万，郑播分 20%；对赌附注写明计秒掌握人工旁路记录“需在听证会前处理” }
+              - { id: d2, name: 计秒只是普通计时员，对平台续约没有影响 }
+              - { id: d3, name: 郑播只拿固定工资，收视率对赌与他个人无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：计秒要在听证会公开人工旁路记录，直接威胁郑播的 20% 分成与自动续约，杀人动机明确。
+          - prompt: 第二组矛盾：郑播一直在总控室，没进导播间也没操作远程开关吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 门禁显示 22:57:10 郑播卡 ZB-01 进导播间、22:58:02 出；隔音舱 22:57:10 由总导播台 ZB-01 远程上锁、22:58 停新风；22:58:30 总导播台推高耳返增益；小录、阿梗、包打听均目击 }
+              - { id: d5, name: 遥控卡放在总控室，谁都可以拿去刷门禁 }
+              - { id: d6, name: 包打听证明 22:00 后没人进过导播间 }
+            success:
+              - type: narration
+                text: 翻转 2 票：门禁、隔音舱日志、信号日志与三名证人证言锁死郑播 22:57–22:58 的行动，包打听已翻供。
+          - prompt: 第三组矛盾：计秒死于心梗，耳返漏电只是设备老化吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 尸检为电击致心室颤动、手掌耳廓电流斑、死亡 23:00:08；检修单 22:30 郑播签“更换耳返线、旁路漏保”并领短接线/胶带；耳返线绝缘层整齐割开、接地短接、漏保胶带固定 }
+              - { id: d8, name: 尸检初检写 23:30 心梗，说明计秒是过劳猝死 }
+              - { id: d9, name: 线材用久了绝缘皮自然开裂，漏保会自动跳闸 }
+            success:
+              - type: narration
+                text: 翻转 2 票：改装工具、领用记录、尸检电流斑与现场照片相互印证，耳返是人为改装带电，非老化。
+          - prompt: 第四组矛盾：《最后一播》是真实直播，母带没有删过翻供吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 母带 23:00 起“计秒确认下播”为 22:40 预录、每 0.8 秒循环 13 次；删除老K记忆重建、小柯翻供、董座宣判等 13 项，拼接“我认罪”“当庭释放”；提词器台本、伪造授权书、图鉴样书均配套造假 }
+              - { id: d11, name: 母带是法定档案，一帧未动；翻供片段只是节奏慢被系统自动剪掉 }
+              - { id: d12, name: 图神《高光图鉴》预售 20 万册，证明观众认可母带真实 }
+            success:
+              - type: narration
+                text: 翻转 2 票：母带是 0.8 秒预录循环与翻供删除后的“高光版”，提词器、图鉴、授权书形成完整造假链。
+          - prompt: 第五组矛盾：计秒最后 0.8 秒无法证明郑播在场并杀人吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 五感重建显示总导播台 ZB-01 界面与郑播倒影、22:57:10 远程锁门、22:58 新风停转、耳机里郑播说“准时下播”与 20kHz 啸叫、耳返发烫电流、电线焦糊味，与原始备份、日志完全吻合 }
+              - { id: d14, name: 记忆芯片可以剪辑，而且小柯与阿梗都与计秒有利益关系 }
+              - { id: d15, name: 计秒当时已经缺氧昏迷，不可能听见或看见任何东西 }
+            success:
+              - type: narration
+                text: 翻转 2 票：五感记忆重建与原始备份、门禁、隔音舱日志、信号日志、尸检报告形成闭环，锁定郑播为直接凶手。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。听证团席上，一位市民代表站起来，把手里的旁听记录本合上：
+              “我们看过太多被剪成 0.8 秒的高光，却忘了每一段被剪掉的翻供里，都有人等着把话说完。
+              计秒的最后 0.8 秒告诉我们：关灯的人、锁门的人、推高耳返的人，是同一个人。
+              我们十个人，一致同意：这不是压力测试，是谋杀。”
+      - type: verdict
+        result: guilty
+        title: 郑播谋杀、改装设备与篡改直播档案罪名成立；庭审直播准时关停
+        text: >-
+          本庭宣判：一、被告郑播犯故意杀人罪、破坏直播设备罪、伪造证据罪、篡改直播档案罪，
+          数罪并罚，移交司法机关执行；二、撤销《最后一播》全部触达数据与 800 万元广告合同，
+          《关停条例》第 0.8 条自动续约条款因郑播等人操纵数据不予适用；
+          三、回声直播平台即刻停播整顿，全市庭审直播信号于 24:00 准时关闭；
+          四、金主、总编、图神、阿播、算盘、小录等人依各自责任另案处理，主动作证、退赃者依法从轻；
+          五、计秒耳返记忆芯片、《最后一播》母带与郑播工具箱作为本案永久证物封存，老K剧场获赔全部损失。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：庭审可以公开，真相不能剪辑。闭庭。
+      - type: dialogue
+        speaker: zhengbo
+        emotion: sad
+        text: 我为回声直播做了二十年……最后却输给了一枚耳返芯片，和一群不肯看高光的人。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 计秒，你听见了吗？灯还亮着，你的 0.8 秒没有被剪掉。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 走吧，小柯。还有一个小时到零点——我们去把最后一盏不该亮的直播灯，关掉。
+      - type: goto
+        scene: c11_epilogue
+  - id: c11_epilogue
+    title: 第十一章·尾声：零点八秒之后
+    background: bg_c11_control_room
+    day: 18
+    location: 回声直播中心·导播间
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】听证庭宣判后二十分钟，回声直播中心顶层的总控大屏亮起倒计时：23:59:50。
+          屏幕上，《最后一播》的“高光 0.8 秒”封面还在自动轮播；导播间里，计秒的工位空着，
+          耳返盒上的“ECHO LIVE · JI”标签被灯光照得发亮。麦秆、陈默和小柯站在总控台前，
+          身后是白鹭、小录、阿梗与抱着“小K”人偶服的孩子们。
+      - type: dialogue
+        speaker: echo_ai
+        emotion: normal
+        text: 回声直播 AI 提示：距离法定关停时间还有 10 秒。所有庭审直播信号将在 00:00:00 统一切断。
+          本机不判断人类是否舍不得，本机只负责按时关灯。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 机器都学会说“关灯”了。郑播花了十年把法庭剪成 0.8 秒，最后被一台只会记日志的机器和一枚耳返芯片送下了播。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从第一章的租鸽小票，到今晚的 800 万广告合同，我们一共收了 190 件证物。
+          每一件都有人在后面等着把话说完——包括计秒最后那 0.8 秒。
+      - type: narration
+        text: >-
+          大屏数字跳到 23:59:59。画面里，郑播在被告席上说过的那句“没有我，谁来看你们的庭审”
+          还挂在热搜上；下一秒，所有直播窗口同时黑屏，只留下一行白字：
+          “庭审公开，真相不剪辑。回声市庭审直播信号已依法关闭。”
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭记录：郑播案已移送执行，《最后一播》全部触达数据撤销，第 0.8 条自动续约条款不再适用；
+          回声直播平台停播整顿，金主、总编、图神、阿播、算盘、小录等人依责任另案处理。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: smile
+        text: 直播灯灭了，剧场灯还亮着。我明天就回老K剧场排新戏，第一幕叫《计时员不下播》——
+          这次谁也别想剪我们的黑场。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 社区喜剧班今晚照常开课。我把《0.8 秒》改成了压轴段子：总导播按下按钮，以为关掉的是别人的声音，
+          结果关掉的是自己的自由。
+      - type: narration
+        text: >-
+          小柯把计秒的耳返芯片放进一只透明证物盒，盒盖内侧贴着老K剧场的旧票根。
+          窗外，回声市跨年的第一束烟花升起来，照在直播中心摘下的招牌上；街对面的老K剧场门口，
+          小录点亮了门楣上的新灯牌——“老K剧场，照常开演”。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 计秒，零点到了。你的最后 0.8 秒，我们已经替你说完了。灯亮着，你可以放心下播了。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 下播不是结束。只要还有人在灯下把话说完，法庭就还在，回声就还在。
+          下次谁再想把真相剪成高光——
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——按证据说话！按证据说话！
+      - type: narration
+        text: >-
+          零点零分零秒，总控大屏彻底暗下。计秒工位上的计时器停在 00:00:00，
+          旁边那枚耳返芯片在证物盒里安静地闪着一点微光，像一句终于被听见的“我在”。
+      - type: end
+        title: 第十一章完成 · 零点八秒之后
+        ending: true_end
+        text: >-
+          听证庭宣判：郑播犯故意杀人、破坏直播设备、伪造证据与篡改直播档案罪，数罪并罚；
+          《最后一播》触达数据与 800 万广告合同撤销，关停条例第 0.8 条自动续约条款不予适用。
+          回声市庭审直播信号于 24:00 准时关闭，回声直播平台停播整顿；老K剧场获赔全部损失，
+          计秒的耳返记忆芯片与《最后一播》母带作为永久证物封存。计秒最后 0.8 秒被法定记录完整保存，
+          成为回声市“真相不得剪辑”的第一条行业守则。

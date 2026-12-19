@@ -1,17 +1,18 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 十三章 · 65 反转（20 主反转 + 第五至十三章各 5 反转）
+# 十四章 · 70 反转（20 主反转 + 第五至十四章各 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十二章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十三章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
 # C-R31 ~ C-R35 为第七章，C-R36 ~ C-R40 为第八章，C-R41 ~ C-R45 为第九章，
 # C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷，C-R56 ~ C-R60 为第十二章终局卷，
 # C-R61 ~ C-R65 为第十三章盲审复诵庭卷（章级反转 C-R65）；
-# 第 5/10/15/20/25/30/35/40/45/50/55/60 条 level=chapter。
+# C-R66 ~ C-R70 为第十四章无讼调解卷（章级反转 C-R70）；
+# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 及第五至第十二章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20 及第五至第十四章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60/C-R65/C-R70 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -21,16 +22,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 10
+  version: 11
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿一个又一个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 60 反转大纲，十二章结构：会说话的死者 / 月亮失窃案 /
+    本文件为 70 反转大纲，十四章结构：会说话的死者 / 月亮失窃案 /
     十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
-    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭（第五至十三章含完整调查与两日庭审台本）。
+    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭 / 无讼调解（第五至十四章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -295,6 +296,31 @@ characters:
     side: center
     art: { kind: portrait, palette: amber, seed: 3049, hair: bun, outfit: "#7a4a35", accent: "#ffe0b8", accessory: ribbon }
     aliases: [陪审员裴婶, 七号陪审员, 广场舞队长]
+
+  - id: hejie
+    name: 贺解
+    color: "#4a6f5a"
+    side: center
+    art: { kind: portrait, palette: teal, seed: 3050, hair: short, outfit: "#2f4a40", accent: "#f0d9a8", accessory: glasses }
+    aliases: [金牌调解员, 首席调解员, 死者贺解]
+  - id: wusong
+    name: 邬讼
+    color: "#7a3f4a"
+    side: right
+    art: { kind: portrait, palette: burgundy, seed: 3051, hair: short, outfit: "#4a2530", accent: "#e8c95a", accessory: glasses }
+    aliases: [无讼办主任, 共享调解中心负责人, 握手主任]
+  - id: qiyue
+    name: 戚约
+    color: "#3f7a8a"
+    side: left
+    art: { kind: portrait, palette: cyan, seed: 3052, hair: bob, outfit: "#2f5560", accent: "#d6eef2", accessory: earring }
+    aliases: [签约员, 签约员戚约]
+  - id: haopo
+    name: 郝婆
+    color: "#b07a3f"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 3053, hair: bun, outfit: "#6a4a35", accent: "#ffe0b8", accessory: ribbon }
+    aliases: [郝婆婆, 社区调解员, 银牌调解员]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -2578,6 +2604,201 @@ evidence:
     art: { kind: document, palette: steel, seed: 645 }
     tags: [document, evidence]
 
+  - id: c14_case_petition
+    name: 贺解死亡案调查申请书
+    desc: 小柯与麦秆提交的申请书：金牌调解员贺解倒在 3 号握手舱，初检称“情绪激动心源性猝死”，死前留言“别握手，查第 0 号”。
+    detail: >-
+      《贺解死亡案调查申请书》：申请人小柯、麦秆，请求对回声市共享调解中心首席调解员贺解之死
+      及“握手即和”自动调解系统启动调查。附页写明：4 月 4 日 23:20 保安发现贺解倒在 3 号握手舱，
+      右手仍被握手椅手套握着；官方初检写“情绪激动诱发心梗”。
+      贺解 23:00 给小柯的最后一条消息：“若我出事，别握手，查第 0 号。”
+    art: { kind: document, palette: steel, seed: 646 }
+    tags: [document, motive]
+  - id: c14_mediation_log
+    name: 3 号握手舱运行日志
+    desc: 23:08:47 握手椅自动完成“成功握手”，握手时长 12 秒；23:09:10 贺解生命体征骤降；23:20 舱门才打开。
+    detail: >-
+      《3 号握手舱运行日志》：22:55 贺解刷卡进入 3 号舱；22:58 系统进入“夜间自动验收模式”；
+      23:08:47 握手椅右臂自动合拢，记录“成功握手/握手力度 42N/时长 12 秒/情绪指数 98”；
+      23:09:10 座椅生命体征传感器报警“脉搏骤停”；23:20 保安包打听手动断电开门。
+      日志备注：自动验收模式下，签到屏与协议打印机均不需要当事人现场确认。
+    art: { kind: register, palette: cyan, seed: 647 }
+    tags: [document, evidence]
+  - id: c14_handshake_photo
+    name: 3 号握手舱现场照片
+    desc: 贺解倒在握手椅上，右手卡在黑色握手手套里，虎口有针尖大出血点；屏幕显示“握手成功 100%”。
+    detail: >-
+      3 号握手舱现场照片：贺解靠在握手椅上，面色苍白，右手被握手椅的黑色“礼仪手套”握住；
+      右手虎口处有一枚针尖大出血点，手套掌心缝线被拆开重新缝过；
+      对面座位上放着一份《第 0 号和解协议》，屏幕滚动“握手成功，情绪指数 98，和解达成”；
+      地面散落一支印着“10% 氯化钾注射液”的玻璃药管空瓶。
+    art: { kind: photo, palette: steel, seed: 648 }
+    tags: [evidence]
+  - id: c14_agreement_zero
+    name: 第 0 号和解协议
+    desc: 协议生成时间 23:08:50，当事人却是老K与王老板，签名时间 22:40；双方 22:45 已离开调解中心。
+    detail: >-
+      《第 0 号和解协议》：甲方老K剧场、乙方王老板面包房，纠纷“奶油香干扰排练”。
+      协议落款处打印“双方于 22:40 亲笔签署”，但系统电子水印显示文件生成时间 23:08:50；
+      协议附件“握手成功抓拍”中两人的手部模糊、袖口颜色与 22:40 现场不符；
+      调解员签名栏为贺解的电子章，贺解备注栏有一行小字：“我未确认，自动生成。”
+    art: { kind: document, palette: amber, seed: 649 }
+    tags: [document, evidence]
+  - id: c14_handshake_manual
+    name: 自动握手椅说明书
+    desc: 掌心“防伪指尖采血针”仅 0.1 厘米、只取指尖一滴血测身份；须双人在场确认，可由 U-00 远程强制握手。
+    detail: >-
+      《“握手即和”自动握手椅说明书》：握手手套掌心内置 0.1 厘米防伪采血针，用于电子签约前
+      指尖采血核验身份，采血量 0.1 微升；采血须由签约员双人确认。
+      最高权限 U-00 可在中控室远程触发“强制握手”，可调整握手次数与压力，正常上限 3 次。
+      警告栏：“严禁改装针头长度或接入注射药管。”
+    art: { kind: document, palette: violet, seed: 650 }
+    tags: [document, evidence]
+  - id: c14_glove_needle
+    name: 改装握手手套针头
+    desc: 原装 0.1 厘米采血针被换成 3 厘米注射针，接一段软管与卡槽（可装 10ml 药管），掌心缝线有拆改痕迹。
+    detail: >-
+      3 号握手舱右手套检测：掌心采血针被换成 3 厘米长不锈钢注射针，针座接透明软管与药管卡槽，
+      卡槽内残留 10% 氯化钾注射液；手套缝线有二次手工缝合痕迹。
+      手套内衬提取到邬讼指纹；针头长度与贺解右手虎口针眼深度完全吻合。
+    art: { kind: document, palette: crimson, seed: 651 }
+    tags: [evidence]
+  - id: c14_autopsy_k
+    name: 贺解尸检报告
+    desc: 右手虎口针眼、血钾 9.8 mmol/L、心脏无梗死，死亡 23:09:10；死因系静脉注射氯化钾致心脏骤停。
+    detail: >-
+      《贺解尸检报告》：右手虎口处针尖大刺入伤，深度约 3 厘米；心血钾浓度 9.8 mmol/L，
+      显著高于正常值；心脏无急性梗死、无冠心病改变，胃内容物毒物筛查阴性；
+      死亡时间 23:09:10。结论：符合氯化钾静脉注射后急性高钾血症致心脏骤停死亡，非心源性猝死。
+      附页初检记录：“23:25 情绪激动诱发心梗”，签名医正。
+    art: { kind: document, palette: steel, seed: 652 }
+    tags: [document, evidence]
+  - id: c14_tech_log
+    name: 握手云后台日志
+    desc: 23:07:50 邬讼 U-00 在中控室对 3 号舱连续强制握手 3 次，压力逐次上调至 42N；23:08:47 第三次完成。
+    detail: >-
+      《握手云后台日志》：22:58 签约员戚约账号 QY-07 将 3 号舱切换为“夜间自动验收模式”；
+      23:07:50 最高权限 U-00 在中控室强制发起第 1 次握手（压力 25N，未完成接触）；
+      23:07:58 U-00 重新发起第 2 次握手（压力 35N）；
+      23:08:47 U-00 发起第 3 次握手（压力 42N，记录“成功握手/时长 12 秒/情绪指数 98”）；
+      23:09:10 生命体征报警；日志操作终端 IP 定位：调解中心中控室 03 号操作台。
+    art: { kind: register, palette: violet, seed: 653 }
+    tags: [document, evidence]
+  - id: c14_access_log
+    name: 调解中心门禁与中控记录
+    desc: 22:45 老K王老板离开；23:05:10 邬讼 U-00 进中控室，23:12:40 离开；23:00 后无人进入 3 号舱。
+    detail: >-
+      《共享调解中心门禁与中控记录》：22:40 老K、王老板进入 3 号舱签署 22:40 版本调解笔录；
+      22:45:20 两人刷卡离开调解中心；22:55 贺解刷卡进入 3 号舱；
+      23:05:10 邬讼持 U-00 卡进入中控室，23:12:40 离开；23:07—23:09 中控室 03 号操作台有 U-00 登录；
+      23:20 包打听断电开门。记录注明：U-00 最高权限仅邬讼持有。
+    art: { kind: register, palette: cyan, seed: 654 }
+    tags: [document, evidence]
+  - id: c14_override_card
+    name: U-00 最高权限卡套
+    desc: 邬讼专用的调解系统最高权限密钥，可远程发起强制握手、改动压力与次数，卡套内有 3 号舱高频使用记录。
+    detail: >-
+      调解系统最高权限密钥 U-00 卡套，标签“无讼办主任邬讼专用·强制握手/验收模式/数据覆盖通用”。
+      中控室读卡器记录：23:05:10 邬讼本人 U-00 刷卡进入中控室；
+      卡套芯片内缓存最近调用：3 号舱强制握手 ×3、验收模式确认 ×1；卡套外壳提取到邬讼右手拇指指纹。
+    art: { kind: document, palette: violet, seed: 655 }
+    tags: [evidence, identity]
+  - id: c14_contract_heshou
+    name: “无讼城市”采购合同与对赌协议
+    desc: “握手即和”系统 3 年 2.4 亿元；80% 握手率拿追加 5000 万，邬讼个人获 30%（1500 万）股权；验收直播定 4 月 5 日 00:00。
+    detail: >-
+      《“无讼城市·握手即和共享调解”采购合同副本》：甲方市无讼城市创建办，乙方和为贵科技；
+      3 年服务费总额 2.4 亿元，按“握手成功且零判决”案件每件补贴 600 元。
+      附《上市对赌协议》：4 月 5 日验收直播前握手率达到 100%、零判决，追加投资 5000 万元，
+      项目负责人邬讼个人获追加部分 30%（1500 万元）股权奖励；若验收失败则按 0 元回购并追责。
+      验收直播时间：4 月 5 日 00:00；预约人数 3.8 万。
+    art: { kind: document, palette: gold, seed: 656 }
+    tags: [document, motive]
+  - id: c14_zero_case_file
+    name: 第 0 号调解案卷
+    desc: 贺解的私藏案卷：系统在没有当事人确认的情况下自动生成 13 份“握手成功”协议，第 0 号当事人栏为空白。
+    detail: >-
+      《第 0 号调解案卷》：夹层里是 13 份自动生成的“握手成功”协议，当事人签名栏为空或复制粘贴；
+      第 0 号协议当事人栏空白，握手时间均集中在 22:58—23:10，地点全部为 3 号舱；
+      贺解逐页批注：“无人到场，椅子自己握手；验收直播必须当场拆椅。”
+    art: { kind: document, palette: amber, seed: 657 }
+    tags: [document, motive]
+  - id: c14_report_draft
+    name: 贺解的实名举报信草稿
+    desc: 拟于 4 月 5 日 00:00 验收直播当众拆开 3 号握手椅，公开第 0 号协议与自动握手日志。
+    detail: >-
+      《实名举报信（草稿）》：举报人贺解，拟于 4 月 5 日 00:00“无讼城市”验收直播现场
+      拆开 3 号握手椅手套，展示自动强制握手记录、空白第 0 号协议与“无人调解”后台；
+      并已向市检察院、3.8 万预约市民与媒体发出通知。
+      信末：“若我出事，请把第 0 号协议和第 0 号握手的最后 1.5 秒放给所有人听。”
+    art: { kind: document, palette: steel, seed: 658 }
+    tags: [document, motive]
+  - id: c14_pre_record
+    name: 预录“握手成功”音视频
+    desc: 22:30 生成的预录片段：握手成功音效与合成抓拍，人物手部为通用素材，23:08:50 被自动插入验收报告。
+    detail: >-
+      握手云素材库文件：原名“验收演示-握手成功-通用素材.mp4”，创建于 22:30；
+      画面里两只手戴同款黑色礼仪手套，无真实指纹；音轨“握手成功，情绪指数 98”为合成配音；
+      23:08:47 被自动插入 3 号握手舱验收记录及第 0 号协议附件，生成时间与现场监控不符。
+    art: { kind: tape, palette: cyan, seed: 659 }
+    tags: [evidence]
+  - id: c14_qi_phone
+    name: 戚约的手机
+    desc: 邬讼 23:00 短信“把 3 号舱切夜间自动，别留人工确认，协议我来签字”；23:12“今晚你只说我在中控室没离开”。
+    detail: >-
+      签约员戚约手机短信：4 月 4 日 23:00 邬讼：“把 3 号舱切到夜间自动验收模式，别留人工确认，
+      协议我来签。贺解要是问，就说系统自检。”23:12 邬讼：“今晚你只说我一直在中控室核对设备，
+      手套的事你一个字都别提。”发送基站：调解中心中控室。
+    art: { kind: document, palette: teal, seed: 660 }
+    tags: [document, evidence]
+  - id: c14_hepo_note
+    name: 郝婆的调解记录本
+    desc: 22:50 贺解对郝婆说“椅子今晚会自己握手”，并托她保管“第 0 号案卷”复印件。
+    detail: >-
+      社区调解员郝婆的调解记录本，4 月 4 日 22:50 条目：“贺解说，3 号舱切到夜间模式后，
+      没人碰它也会自己握手，还会自己打印第 0 号协议；他说今晚要守着拍下来，明天零点直播拆椅。
+      他托我收好一份案卷复印件，说要是他出事，就交给麦律师。”
+      本子里夹着第 0 号协议复印件。
+    art: { kind: document, palette: amber, seed: 661 }
+    tags: [document, evidence]
+  - id: c14_mediator_mic
+    name: 贺解的调解记录仪胸针
+    desc: 封条完整的离线记录仪，录下最后 1.5 秒：手套自动合拢、3cm 针刺入虎口、氯化钾药管推注、邬讼声音“握手成功，零判决”。
+    detail: >-
+      贺解佩戴的“金牌调解员”胸针，内置调解记录仪，封条完整，离线缓存最后 1.5 秒。
+      23:08:47 手套自动合拢并收紧；23:08:49 3 厘米针刺入右手虎口，药管卡槽机械推注；
+      23:08:51 邬讼声音从舱内扬声器传出：“握手成功，零判决，验收通过。”声纹比对邬讼；
+      另录到薄荷烟草味、旧机油味、清咽含片苦味等五感记录。
+    art: { kind: tape, palette: amber, seed: 662 }
+    tags: [evidence, identity]
+  - id: c14_medical_kit
+    name: 中控室急救箱
+    desc: 急救箱少了两支 10% 氯化钾注射液，领用登记被撕掉；箱盖有邬讼指纹，药管批号与现场空瓶一致。
+    detail: >-
+      中控室急救箱：药品清单列有“10% 氯化钾注射液 10ml × 2”，箱内空位两支；
+      领用登记本 4 月 4 日 23:02 一行被撕掉，残留纸痕可辨“领用人：邬”；
+      箱盖提取到邬讼左手拇指指纹；箱内另一支同批号药管与 3 号舱现场空瓶批号“KCL-240404”一致。
+    art: { kind: document, palette: crimson, seed: 663 }
+    tags: [evidence]
+  - id: c14_live_schedule
+    name: “无讼城市”验收直播排期
+    desc: 4 月 5 日 00:00 验收直播，预约 3.8 万人；流程含“3 号舱自动握手演示”，演示嘉宾原定贺解，后改邬讼。
+    detail: >-
+      《“无讼城市”验收直播排期表》：时间 4 月 5 日 00:00—00:30，平台预约 3.8 万人；
+      流程第 3 项“3 号握手舱自动握手演示”，演示人原定贺解，4 月 4 日 22:10 被邬讼改为自己；
+      备注：“贺解如提出拆机，直接切备用预录握手画面。”
+    art: { kind: document, palette: steel, seed: 664 }
+    tags: [document, motive]
+  - id: c14_autopsy_initial
+    name: 初检记录单
+    desc: 医正手写“23:25 情绪激动诱发心源性猝死”，备注“23:15 邬主任来电，先按心梗报，验收后再说”。
+    detail: >-
+      《贺解初检记录单》：诊断“情绪激动诱发心源性猝死”，死亡时间“23:25”；
+      备注栏手写：“23:15 邬主任来电，先按心梗报，验收直播后再说；手套和针眼先别写。”
+      签名医正。与正式尸检报告的 23:09:10 高钾血症死亡结论不符。
+    art: { kind: document, palette: steel, seed: 665 }
+    tags: [document, evidence]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -4160,6 +4381,142 @@ turnabouts:
       - scene:c13_investigation_audio
       - scene:c13_investigation_booth
       - evidence:c13_foreman_mic
+
+  - id: C-R66
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A5, B2, B3, B6, B8, B14]
+    title: 3 号舱没人进出？中控室 U-00 在 23:07—23:08 连续三次强制握手
+    description: >-
+      玩家以为 3 号握手舱 23:00 后反锁、没人进出，贺解是自己情绪激动；
+      其实门禁记录显示 23:05:10 邬讼持 U-00 进入中控室、23:12:40 离开，期间 03 号操作台以 U-00 登录握手云；
+      后台日志记录 23:07:50、23:07:58、23:08:47 三次强制握手，压力从 25N 上调到 42N，
+      第三次握手时长 12 秒并自动生成“握手成功/情绪指数 98”。戚约按邬讼短信把 3 号舱切换为夜间自动验收模式。
+      伏笔：门禁与中控记录、握手云后台日志、U-00 卡套、戚约手机短信。
+      笑点：调解员坐在舱里一动不动，握手椅却替他完成了三场“深入交流”。
+    scene: c14_trial_day1
+    hintRefs:
+      - evidence:c14_access_log
+      - evidence:c14_tech_log
+      - evidence:c14_override_card
+      - statement:c14_t1_s1
+    setupRefs:
+      - scene:c14_investigation_booth
+      - scene:c14_investigation_tech
+      - evidence:c14_access_log
+
+  - id: C-R67
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A7, A8, B3, B13, B14]
+    title: 贺解不是情绪激动心梗：虎口 3 厘米针眼，血钾 9.8，手套被改成氯化钾注射器
+    description: >-
+      玩家以为贺解是情绪激动诱发心源性猝死，初检没有外伤；
+      其实正式尸检显示右手虎口有针尖大刺入伤、深度约 3 厘米，心血钾 9.8 mmol/L，心脏无梗死，
+      死亡时间 23:09:10，符合氯化钾静脉注射致心脏骤停。3 号舱手套原装 0.1 厘米防伪采血针
+      被换成 3 厘米注射针并接药管卡槽，残留 10% 氯化钾；中控室急救箱少两支同批号氯化钾，
+      领用登记被撕掉，箱盖有邬讼指纹。
+      伏笔：尸检报告、初检记录单、现场照片、改装手套针头、说明书、中控室急救箱。
+      笑点：原本只扎指尖取一滴血的“防伪采血针”，被改成能直接给心脏“盖章”的注射器。
+    scene: c14_trial_day1
+    hintRefs:
+      - evidence:c14_autopsy_k
+      - evidence:c14_autopsy_initial
+      - evidence:c14_glove_needle
+      - evidence:c14_handshake_manual
+      - evidence:c14_medical_kit
+      - statement:c14_t3_s1
+    setupRefs:
+      - scene:c14_investigation_booth
+      - scene:c14_investigation_tech
+      - evidence:c14_autopsy_k
+
+  - id: C-R68
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B3, B5, B6, B15]
+    title: 第 0 号协议与“握手成功”是预录合成：当事人 22:45 已走，协议 23:08 才生成
+    description: >-
+      玩家以为第 0 号和解协议是老K与王老板 22:40 亲手签的、握手成功画面为实时抓拍；
+      其实门禁记录显示两人 22:45:20 已刷卡离开调解中心，22:55 后只有贺解在 3 号舱；
+      第 0 号协议电子水印生成时间为 23:08:50，签名时间却是 22:40，附件“握手抓拍”来自
+      22:30 创建的通用预录素材“握手成功-通用素材.mp4”，音轨与画面均为合成。
+      贺解私藏第 0 号案卷显示系统在无人到场时自动生成 13 份握手协议，贺解批注“我未确认，自动生成”。
+      伏笔：第 0 号协议、预录握手音视频、第 0 号案卷、门禁记录、郝婆记录本。
+      笑点：两个当事人走了半小时，协议还能自己长出一双戴手套的手来握手。
+    scene: c14_trial_day1
+    hintRefs:
+      - evidence:c14_agreement_zero
+      - evidence:c14_pre_record
+      - evidence:c14_zero_case_file
+      - evidence:c14_access_log
+      - statement:c14_t4_s1
+    setupRefs:
+      - scene:c14_investigation_booth
+      - scene:c14_investigation_archive
+      - evidence:c14_agreement_zero
+
+  - id: C-R69
+    type: motive
+    level: segment
+    layer: common_sense
+    mechanism: [A2, A9, A10, A11, B3, B8, B15]
+    title: 100% 握手率对赌：2.4 亿元合同＋追加 5000 万的 30%（1500 万）股权，验收拆椅就归零
+    description: >-
+      玩家以为邬讼只是按流程负责调解系统验收，与商业合同无关；
+      其实“无讼城市”采购合同总额 2.4 亿元、按握手成功且零判决每件补贴 600 元；
+      上市对赌协议约定 4 月 5 日 00:00 验收直播前握手率 100%、零判决，追加投资 5000 万元，
+      邬讼个人获追加部分 30%（1500 万元）股权奖励，失败则 0 元回购并追责。
+      贺解的实名举报信草稿与验收直播排期显示：他要在 00:00 直播中当众拆开 3 号握手椅手套，
+      公开第 0 号协议与强制握手日志；邬讼 22:10 将演示人改为自己并备注“贺解如提出拆机，切备用预录握手画面”。
+      伏笔：采购合同与对赌协议、实名举报信草稿、验收直播排期、第 0 号案卷、郝婆记录本。
+      笑点：每成功握一次手补贴 600 元，最贵的不是手套，是“零判决”三个字。
+    scene: c14_trial_day2
+    hintRefs:
+      - evidence:c14_contract_heshou
+      - evidence:c14_report_draft
+      - evidence:c14_live_schedule
+      - evidence:c14_zero_case_file
+      - statement:c14_t12_s1
+    setupRefs:
+      - scene:c14_investigation_archive
+      - evidence:c14_contract_heshou
+
+  - id: C-R70
+    type: identity
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A7, A8, A9, A10, A11, B3, B5, B6, B7, B8, B9, B10, B13, B15]
+    title: 握手即灭口：邬讼 U-00 强制握手，改装手套针头注氯化钾杀贺解，预录握手与第 0 号协议
+    description: >-
+      玩家以为贺解死于情绪激动心梗，或只是系统自动握手意外；其实邬讼为保住 2.4 亿元合同与
+      1500 万元股权，23:02 从中控室急救箱取走两支 10% 氯化钾注射液，23:05 持 U-00 进入中控室，
+      23:07:50 至 23:08:47 连续三次远程强制握手；3 号舱右手套已被换成 3 厘米注射针并接药管卡槽，
+      贺解在第三次握手时被注入氯化钾，23:09:10 死亡。邬讼随后返回中控室并让戚约、医正统一口径，
+      23:08:50 用预录素材生成“握手成功”与第 0 号协议。戚约与郝婆先后翻供，记录仪胸针最后 1.5 秒
+      五感重建与最终辩论十二票全部翻转，邬讼故意杀人、伪造证据、篡改数据与诈骗罪名成立，
+      “握手即和”系统废止，老K与王老板的纠纷按真实笔录重新处理。
+      伏笔：门禁与中控记录、U-00 密钥卡套、握手云后台日志、改装手套针头、氯化钾药管、
+      尸检报告、初检记录单、急救箱、第 0 号协议、预录音视频、戚约手机、郝婆记录本、
+      贺解记录仪胸针、采购合同与对赌协议、举报信草稿、验收直播排期。
+      笑点：邬讼设计了“握手即和”，最后被十二个市民用十二次“不同意”握住了手。
+    scene: c14_trial_day2
+    hintRefs:
+      - evidence:c14_override_card
+      - evidence:c14_mediator_mic
+      - evidence:c14_glove_needle
+      - evidence:c14_medical_kit
+      - evidence:c14_autopsy_k
+      - evidence:c14_pre_record
+      - statement:c14_t14_s3
+    setupRefs:
+      - scene:c14_investigation_booth
+      - scene:c14_investigation_tech
+      - scene:c14_investigation_archive
+      - evidence:c14_mediator_mic
 
 scenes:
   - id: c1_investigation
@@ -25966,13 +26323,3268 @@ scenes:
           盲审复诵庭的大门缓缓打开，阳光落在“十二人十二票”的木牌上。聂断的复诵扣与第 13 票预录母带并排封存，
           证物柜标签写着“不得剪辑、不得合成、不得代投”。回声市的法庭第一次不再数错票：
           十二个人坐下，十二个人开口，十二票落在光里，一票不多，一票不少。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 小柯，盲审庭的案子结了。调解中心刚送来一份新申请书——这次不是数票，是有人被一把椅子“握”死了。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 金牌调解员贺解，倒在 3 号握手舱里，最后一条消息只有八个字：“若我出事，别握手，查第 0 号。”
+      - type: goto
+        scene: c14_investigation_booth
+  - id: c14_investigation_booth
+    title: 第十四章·调查段（一）：3 号握手舱
+    background: bg_c12_review_lab
+    day: 27
+    location: 回声市·共享调解中心 3 号握手舱
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十四章·调查段（一）】4 月 4 日清晨，回声市共享调解中心门口挂起巨幅横幅：
+          “握手即和，零判决就是最好的判决。”大厅里十二台自动握手椅排成两列，号称“无讼城市”最后一块拼图。
+          可 3 号握手舱门口已经拉起警戒线。舱内，首席调解员贺解靠在握手椅上，
+          右手仍被一只黑色礼仪手套握着；屏幕定格在“握手成功，情绪指数 98，和解达成”。
+          官方初检写“情绪激动诱发心源性猝死”。贺解 23:00 给小柯的最后一条消息只有八个字：
+          “若我出事，别握手，查第 0 号。”
+      - type: narration
+        text: >-
+          小柯把贺解的旧调解员徽章包在手帕里，徽章背面刻着一行小字“金牌调解员·调解记录仪”。
+          调解中心签约员戚约站在门边，手里的平板一直亮着“夜间自动验收模式”；社区调解员郝婆提着菜篮，
+          隔着警戒线往里张望，嘴里念叨着“好好一个人，怎么握个手就没了”。
+      - type: add_profile
+        profile: hejie
+      - type: add_profile
+        profile: wusong
+      - type: add_profile
+        profile: qiyue
+      - type: add_profile
+        profile: haopo
+      - type: dialogue
+        speaker: qiyue
+        emotion: normal
+        text: 麦律师，贺老师昨晚只是留下来加班。3 号舱 22:58 切到夜间自动验收以后就没人进去过，
+          椅子自己运行了一下自检，谁知道他忽然就……这真的只是意外。
+      - type: dialogue
+        speaker: haopo
+        emotion: sad
+        text: 贺解那孩子心重，最近为了验收直播天天熬夜。我 22:50 还劝他回家歇歇，
+          他说再守一会儿，看看“第 0 号”到底会不会自己冒出来。我哪知道会出这种事。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: “第 0 号”不是编号，是有人不想让人看见的第一份协议。先查握手舱：
+          手套、椅子、协议打印机、运行日志，一件都别漏。
+      - type: investigation
+        prompt: 调查 3 号握手舱。查清握手椅与手套、现场协议与运行日志。
+        required: [handshake_chair, agreement_printer, mediation_terminal, scene_log]
+        spots:
+          - id: handshake_chair
+            name: 3 号握手椅
+            desc: 黑色礼仪手套还保持半握姿势，掌心缝线有拆改痕迹，虎口处卡着一枚细长针头。
+            steps:
+              - type: narration
+                text: >-
+                  3 号握手椅右臂的黑色礼仪手套被法警小心翻过来。掌心原本的“防伪采血针”不见了，
+                  取而代之的是一枚 3 厘米长的不锈钢注射针，针座接透明软管与药管卡槽，
+                  卡槽内还残留着“10% 氯化钾注射液”的玻璃安瓿碎片。手套缝线有二次手工缝合痕迹，
+                  内衬压着一枚清晰的右手拇指指纹。椅子对面的小托盘里放着《自动握手椅说明书》与现场照片。
+              - type: dialogue
+                speaker: chenmo
+                text: 说明书说原装采血针只有 0.1 厘米，只取指尖一滴血核验身份。
+                  现在这枚针 3 厘米，接上药管，扎进去就不是采血，是输液。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 氯化钾静脉注射会让心脏瞬间停跳，外表却很难看出外伤。难怪初检敢写“情绪激动”。
+                  可手套里这枚指纹，得告诉我们是哪只手改的针。
+              - type: add_evidence
+                evidence: c14_handshake_photo
+              - type: add_evidence
+                evidence: c14_handshake_manual
+              - type: add_evidence
+                evidence: c14_glove_needle
+          - id: agreement_printer
+            name: 协议打印机
+            desc: 出纸口压着《第 0 号和解协议》，签名栏是 22:40，文件水印却显示 23:08:50。
+            steps:
+              - type: narration
+                text: >-
+                  协议打印机里还剩半卷热敏纸，最上面一份是《第 0 号和解协议》：
+                  甲方老K剧场、乙方王老板面包房，纠纷“奶油香干扰排练”，打印签名时间 22:40。
+                  可纸张边缘的系统电子水印清清楚楚写着“生成时间 23:08:50”，
+                  调解员签名栏盖着贺解的电子章，旁边有一行手写小字：“我未确认，自动生成。”
+              - type: dialogue
+                speaker: chenmo
+                text: 22:40 签的协议，23:08 才由机器打印出来。两个当事人如果 22:45 就走了，
+                  那这半小时里是谁在替他们握手？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 贺解特意写了“我未确认，自动生成”。他知道机器会自己握手、自己盖章，
+                  所以才会留下“查第 0 号”那句话。
+              - type: add_evidence
+                evidence: c14_agreement_zero
+          - id: mediation_terminal
+            name: 握手舱控制终端
+            desc: 日志记录 23:08:47 握手椅自动完成“成功握手”，23:09:10 生命体征报警，23:20 才开门。
+            steps:
+              - type: narration
+                text: >-
+                  控制终端屏幕停在《3 号握手舱运行日志》：22:55 贺解刷卡进入；22:58 进入“夜间自动验收模式”；
+                  23:08:47 握手椅右臂自动合拢，记录“成功握手/握手力度 42N/时长 12 秒/情绪指数 98”；
+                  23:09:10 座椅生命体征传感器报警“脉搏骤停”；23:20 保安包打听手动断电开门。
+                  日志备注：自动验收模式下，签到屏与协议打印机均不需要当事人现场确认。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 23:08:47 握手成功，23:09:10 脉搏骤停。这十二秒里，贺叔叔到底经历了什么……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 机器记录的是“成功握手”，人记录的是“脉搏骤停”。中间这十二秒，
+                  就是我们要拆开的东西。
+              - type: add_evidence
+                evidence: c14_mediation_log
+          - id: scene_log
+            name: 贺解的工作台
+            desc: 工作台上压着调查申请书与一份《调解中心夜间值守表》，边角写满贺解的批注。
+            steps:
+              - type: narration
+                text: >-
+                  贺解的工作台收拾得整整齐齐。桌角压着《贺解死亡案调查申请书》，旁边是一份夜间值守表：
+                  22:50 贺解巡查 3 号舱，22:55 独自进入，23:20 保安发现异常。
+                  申请书背面是贺解的笔迹：“若我出事，别握手，查第 0 号。3 号舱夜间模式会自己握手，
+                  验收直播前必须当众拆椅。第 0 号协议当事人栏是空的，那才是第一份被机器造出来的和解。”
+              - type: dialogue
+                speaker: chenmo
+                text: 他早就知道椅子会自己握手，还准备在验收直播上拆椅。结果直播还没开始，
+                  他自己先被“握”走了。
+              - type: add_evidence
+                evidence: c14_case_petition
+      - type: mechanism
+        id: m_c14_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】选择三种工具，分别检查手套针头残留、贺解右手虎口与椅子扶手。
+        rounds:
+          - prompt: 选择三种工具，检查改装手套、右手虎口针眼与握手椅扶手。
+            select: 3
+            correct: [t_chem, t_finger, t_luminol]
+            hint: 化学试剂查氯化钾，指纹粉查手套内衬，鲁米诺查椅背与扶手有无被擦过的血迹。
+            targets:
+              - { id: t_chem, name: 氯化钾检测试剂, tool: toxin, desc: 检测手套卡槽残留液体与现场空药管 }
+              - { id: t_finger, name: 指纹粉与采样刷, tool: finger, desc: 提取手套内衬与针座指纹 }
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 检查椅背、扶手与地面有无被擦洗痕迹 }
+              - { id: t_xray, name: X 光机, tool: xray, desc: 用于检查金属内部结构，不适用于药液残留 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 只能扫出针头，无法确认药物成分 }
+            success:
+              - type: narration
+                text: >-
+                  氯化钾试剂在手套卡槽、软管与地面空药管中均呈阳性；指纹粉在手套内衬提取到邬讼右手拇指指纹；
+                  鲁米诺在椅背与扶手未检出清洗血迹，说明现场没有搏斗或外伤流血——
+                  这是一场不留血的注射谋杀。
+      - type: mechanism
+        id: m_c14_3d
+        kind: evidence3d
+        prompt: 【A8 3D 证物】旋转那只黑色握手手套，找出改装痕迹与药物通路。
+        rounds:
+          - prompt: 旋转手套，确认哪两处异常与谋杀有关。
+            select: 2
+            correct: [d_needle, d_slot]
+            targets:
+              - { id: d_needle, name: 掌心被换成 3 厘米不锈钢注射针，针尖带倒角, desc: 原装 0.1 厘米防伪采血针被拆除，针头长度与虎口针眼深度吻合 }
+              - { id: d_slot, name: 针座连接的药管卡槽与手背软管, desc: 卡槽内残留 10% 氯化钾注射液，软管可被椅臂挤压推注 }
+              - { id: d_line, name: 手套腕部的金色“礼仪”缝线, desc: 缝线原本装饰，与注射无关 }
+              - { id: d_label, name: 手套内侧的尺码标“L”, desc: 尺码完整，不能说明改装 }
+              - { id: d_logo, name: 手背压印的“握手即和”金色标志, desc: 产品标志，与致死无关 }
+            success:
+              - type: narration
+                text: >-
+                  旋转确认：掌心采血针被换成 3 厘米注射针，针座接透明软管与药管卡槽，卡槽内有氯化钾残留；
+                  手套缝线有人工拆改痕迹。原来“握手”不是核验身份，是把药直接推进虎口静脉。
+      - type: topics
+        prompt: 还要问签约员戚约什么？
+        character: qiyue
+        exitText: 问完了
+        topics:
+          - id: tp_c14_night_mode
+            name: 关于夜间模式
+            desc: 为什么 22:58 切到夜间自动验收？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 是例行维护。白天握手舱要接待群众，晚上切到自动验收，椅子会自己走一遍“握手流程”，
+                  检查机械臂、打印机和情绪识别。平时都是这么跑的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 自己走一遍握手流程，还不需要当事人确认。戚约，你觉得“握手”这两个字，
+                  在没有人的时候还叫握手吗？
+          - id: tp_c14_hejie
+            name: 关于贺解
+            desc: 贺解为什么留在 3 号舱？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sad
+                text: 贺老师说验收直播前要亲自盯一次夜间模式，说要看“椅子怎么自己握手”。
+                  他还问我，如果当事人栏是空的，系统会不会照样生成协议……我当时以为他在开玩笑。
+              - type: dialogue
+                speaker: chenmo
+                text: 一个准备当众拆椅的人，不会在验收前夜拿这个开玩笑。他是在留证据。
+      - type: gate
+        text: 3 号握手舱的关键证物还没集齐。调查申请书、运行日志、现场照片、第 0 号协议、说明书、改装手套与急救记录都要拿到。
+        fallback: c14_investigation_booth
+        requiresEvidence: [c14_case_petition, c14_mediation_log, c14_handshake_photo, c14_agreement_zero, c14_handshake_manual, c14_glove_needle]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 3 号舱的椅子会自己握手，手套会自己扎针。去中控室查：谁在 23:07 到 23:09 按下了“强制握手”。
+      - type: goto
+        scene: c14_investigation_tech
+  - id: c14_investigation_tech
+    title: 第十四章·调查段（二）：中控室与握手云
+    background: bg_c4_server
+    day: 27
+    location: 回声市·共享调解中心中控室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十四章·调查段（二）】中控室只有三排操作台，正中央 03 号台却亮着红灯，
+          屏幕停在“最高权限 U-00·强制握手队列”。桌上放着一只白色急救箱，箱盖半开，
+          里面少了两个药管卡位；登记本被撕掉一页，只留下毛边。中控室门禁主机不断闪回两条记录：
+          23:05:10 进入、23:12:40 离开，刷卡人：邬讼。
+      - type: narration
+        text: >-
+          小录抱着后台日志打印件赶来，劈头就说：“麦律师，握手云后台全被清过，幸好镜像还留着。
+          但戚约说 3 号舱一直没人进，后台也只是自动自检——我觉得她在替谁挡。”
+      - type: investigation
+        prompt: 调查中控室。查清握手云后台、门禁与最高权限、急救箱和戚约的通讯记录。
+        required: [console_03, access_reader, first_aid, qiyue_locker]
+        spots:
+          - id: console_03
+            name: 中控室 03 号操作台
+            desc: 屏幕缓存显示 23:07—23:08 三次强制握手，压力从 25N 调到 42N；旁边压着 U-00 卡套。
+            steps:
+              - type: narration
+                text: >-
+                  03 号操作台缓存里保留着未同步的握手云后台日志：22:58 签约员戚约账号 QY-07
+                  将 3 号舱切换为“夜间自动验收模式”；23:07:50 最高权限 U-00 强制发起第 1 次握手（25N，未完成接触）；
+                  23:07:58 重新发起第 2 次握手（35N）；23:08:47 发起第 3 次握手（42N，记录“成功握手/时长 12 秒/情绪指数 98”）；
+                  23:09:10 生命体征报警。操作终端 IP 定位正是中控室 03 号台。
+              - type: narration
+                text: >-
+                  操作台下方卡槽里插着一只紫黑色卡套，标签写着“无讼办主任邬讼专用·U-00”。
+                  卡套芯片缓存最近调用：3 号舱强制握手 ×3、验收模式确认 ×1；外壳上有一枚清晰的右手拇指指纹。
+              - type: dialogue
+                speaker: chenmo
+                text: 第一次 25N，第二次 35N，第三次 42N。前两次没“握成”，第三次终于握满了十二秒。
+                  这不是系统自检，是有人在反复调力度，直到机器替他“握”住。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 戚约账号切夜间模式，邬讼 U-00 强制握手，03 号台就在中控室。证据链已经会自己握手了。
+              - type: add_evidence
+                evidence: c14_tech_log
+              - type: add_evidence
+                evidence: c14_override_card
+          - id: access_reader
+            name: 中控室门禁主机
+            desc: 23:05:10 邬讼持 U-00 进入，23:12:40 离开；期间 03 号操作台以 U-00 登录。
+            steps:
+              - type: narration
+                text: >-
+                  《共享调解中心门禁与中控记录》打印出来：22:40 老K、王老板进入 3 号舱签署 22:40 版本调解笔录；
+                  22:45:20 两人刷卡离开调解中心；22:55 贺解刷卡进入 3 号舱；23:05:10 邬讼持 U-00 卡进入中控室，
+                  23:12:40 离开；23:07—23:09 中控室 03 号操作台有 U-00 登录；23:20 包打听断电开门。
+                  记录注明：U-00 最高权限仅邬讼持有。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 23:05 到 23:12，邬主任人就在中控室。可戚约刚才还说他一直在办公室写总结……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 老K和王老板 22:45 就走了。也就是说，3 号舱 22:55 以后只有贺解一个人，
+                  而 23:08:47 替他“握手”的，是一只被中控室远程驱动的手套。
+              - type: add_evidence
+                evidence: c14_access_log
+          - id: first_aid
+            name: 中控室急救箱
+            desc: 10% 氯化钾注射液少了两支，领用登记被撕去一页，残留纸痕写着“领用人：邬”。
+            steps:
+              - type: narration
+                text: >-
+                  急救箱盖上的药品清单列着“10% 氯化钾注射液 10ml × 2”，箱内两个卡位空空如也。
+                  领用登记本 4 月 4 日 23:02 一行被撕掉，残留纸痕可辨“领用人：邬”。
+                  箱盖提取到邬讼左手拇指指纹；箱内另一支同批号药管批号“KCL-240404”，
+                  与 3 号舱现场空瓶完全一致。
+              - type: dialogue
+                speaker: chenmo
+                text: 23:02 领药，23:05 进中控室，23:07 强制握手。时间对得像有人掐着秒表。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 氯化钾不是糖水。领药登记撕掉一页，也撕不掉纸背上的压痕。
+              - type: add_evidence
+                evidence: c14_medical_kit
+          - id: qiyue_locker
+            name: 戚约的储物柜
+            desc: 柜门没锁，里面放着她的工作平板和一部私人手机，短信提示灯一直在闪。
+            steps:
+              - type: narration
+                text: >-
+                  戚约的储物柜半开着。平板里是夜间模式操作记录：22:58 QY-07 切换 3 号舱；
+                  私人手机里保留着两条邬讼短信：23:00“把 3 号舱切到夜间自动验收模式，别留人工确认，
+                  协议我来签。贺解要是问，就说系统自检。”23:12“今晚你只说我一直在中控室核对设备，
+                  手套的事你一个字都别提。”发送基站均定位调解中心中控室。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: “手套的事一个字都别提”。戚约不是不知道，她是在替邬讼把最后一句话咽回去。
+              - type: add_evidence
+                evidence: c14_qi_phone
+      - type: mechanism
+        id: m_c14_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把两条事实连起来，确认 23:08:47 是谁在操控 3 号握手椅。
+        rounds:
+          - prompt: 选择两条能推出结论的事实。
+            select: 2
+            correct: [f_access, f_cache]
+            hint: 一条证明邬讼人在中控室，一条证明 03 号台用 U-00 发起了强制握手。
+            targets:
+              - { id: f_access, name: 23:05:10—23:12:40 邬讼持 U-00 进入中控室，03 号操作台以 U-00 登录, desc: 来源：门禁与中控记录 }
+              - { id: f_cache, name: 03 号操作台缓存显示 23:07—23:08 三次强制握手，压力升至 42N, desc: 来源：握手云后台日志 }
+              - { id: f_print, name: 协议打印机 23:08:50 自动生成第 0 号协议, desc: 系统结果，不直接证明操纵者 }
+              - { id: f_key, name: 3 号舱门禁 22:55 后无人进出, desc: 说明贺解独自在舱内，不指向中控室 }
+            success:
+              - type: narration
+                text: >-
+                  结论：23:08:47 在 3 号舱内“握手”的不是贺解自己，也不是系统自检，
+                  而是中控室里持有 U-00 的邬讼远程发起第三次强制握手。
+      - type: mechanism
+        id: m_c14_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把中控室里的散乱情报整理成三个必须追问的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_glove, q_drug, q_qiyue]
+            hint: 手套被谁改过？氯化钾从哪来？戚约为什么配合切模式？
+            targets:
+              - { id: q_glove, name: 3 厘米注射针与药管卡槽，内衬有邬讼指纹, desc: 手套被改装成注射器 }
+              - { id: q_drug, name: 急救箱少两支氯化钾，领用登记 23:02 被撕, desc: 药物来源与现场空瓶同批号 }
+              - { id: q_qiyue, name: 戚约 22:58 切换夜间模式，收到邬讼两条短信, desc: 系统自动只是人为安排 }
+              - { id: q_lunch, name: 调解中心午饭吃什么, desc: 与案件无关 }
+              - { id: q_decor, name: 大厅横幅是谁设计的, desc: 与谋杀无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条线合并成一条：邬讼 23:02 取药 → 让戚约切夜间模式 → 23:05 进中控室 →
+                  23:08:47 用 U-00 强制握手，把氯化钾经改装手套推入贺解虎口。
+      - type: mechanism
+        id: m_c14_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】戚约心里锁着两件事：一把红锁锁着“她切了夜间模式”，一把黑锁锁着“她为什么不敢说”。
+        locks:
+          - id: c14_lock_red
+            level: red
+            text: 她在刻意隐瞒：22:58 切换夜间模式不是例行自检，而是按邬讼短信执行。
+            evidence: c14_qi_phone
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。戚约承认：23:00 收到邬主任短信，让她把 3 号舱切到夜间自动验收模式，
+                  别留人工确认，协议他来签；23:12 又让她统一口径，只说自己在核对设备。
+              - type: set_flag
+                flag: c14_lock_red_broken
+          - id: c14_lock_black
+            level: black
+            text: 她害怕的不是丢工作，而是自己也会被写成“系统自动生成”的一行记录随时删掉。
+        rounds:
+          - prompt: 黑锁无法用证物强解，选择继续听她说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听她把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  戚约低声说：“我只是个签约员，账号一停就什么都不是。邬主任说贺解只是‘系统自检意外’，
+                  我要是多嘴，下一个被系统自动生成的就是我……”黑锁没有碎，但松了一点。
+      - type: topics
+        prompt: 还要问小录什么？
+        character: xiaolu
+        exitText: 问完了
+        topics:
+          - id: tp_c14_cloud
+            name: 关于握手云
+            desc: 后台为什么会被清？
+            once: true
+            requiresEvidence: c14_tech_log
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 23:14 有人用普通管理员账号清过中控缓存，但没清干净镜像。强制握手日志才留了下来。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 23:12 邬讼离开中控室，23:14 缓存被清。他以为删得掉，忘了机器还有影子。
+          - id: tp_c14_broadcast
+            name: 关于舱内广播
+            desc: 3 号舱广播能放什么？
+            once: true
+            requiresEvidence: c14_mediation_log
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 舱内广播平时放预录提示音，但中控室有最高权限，可以实时话筒喊话。23:08:51 的中控日志
+                  显示“舱内广播·实时开启 15 秒”，后面内容被删了。
+              - type: dialogue
+                speaker: chenmo
+                text: “实时开启 15 秒”。这十五秒里，有人对着 3 号舱说了什么？
+      - type: ask_evidence
+        prompt: 把证物拿给戚约看。
+        character: qiyue
+        once: true
+        wrongText: 戚约看了一眼：这件东西和 3 号舱夜间模式没关系吧。
+        answers:
+          - ref: evidence:c14_override_card
+            steps:
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: U-00 的卡套！邬主任说最高权限只是用来验收，平时锁在保险柜里。
+                  23:05 他确实回来过一次，说要去中控室拿验收资料……
+              - type: set_flag
+                flag: c14_exposed_override
+          - ref: evidence:c14_medical_kit
+            steps:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sad
+                text: 急救箱少了两支氯化钾……23:02 邬主任让我去签领用登记，说验收演示要校准心率仪。
+                  我不该签的，是他自己把登记撕了。
+              - type: set_flag
+                flag: c14_exposed_medkit
+      - type: gate
+        text: 中控室的关键证物还没集齐。后台日志、门禁记录、U-00 卡套、急救箱与戚约手机都要拿到。
+        fallback: c14_investigation_tech
+        requiresEvidence: [c14_tech_log, c14_access_log, c14_override_card, c14_medical_kit, c14_qi_phone]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 强制握手、氯化钾、夜间模式都对上了。去档案库找贺解留下的第 0 号案卷和最后 1.5 秒。
+      - type: goto
+        scene: c14_investigation_archive
+  - id: c14_investigation_archive
+    title: 第十四章·调查段（三）：第 0 号案卷与最后 1.5 秒
+    background: bg_c12_memory_bank
+    day: 27
+    location: 回声市·共享调解中心档案库
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十四章·调查段（三）】档案库最里面是一排调解员私人物品柜。贺解的柜门贴着便签：
+          “直播拆椅前，谁也别动。”柜里放着一只封条完整的“金牌调解员”胸针、一本第 0 号案卷复印件、
+          一只贴着“验收直播”标签的文件夹，以及贺解从医正那里复印来的尸检与初检材料。
+          郝婆站在柜子前，手里紧紧攥着一本卷了边的调解记录本。
+      - type: dialogue
+        speaker: haopo
+        emotion: sad
+        text: 麦律师，贺解 22:50 跟我说，椅子今晚会自己握手。我以为他开玩笑，还让他早点回家。
+          他塞给我一个牛皮纸袋，说要是他出事，就交给你们。我、我当时害怕，就把纸袋藏在本子里了。
+      - type: dialogue
+        speaker: chenmo
+        text: 藏起来不丢人，现在肯交出来就行。贺解把最后一环留给了你，郝婆，这案子就缺你这一本。
+      - type: investigation
+        prompt: 调查档案库。查清郝婆的记录本、第 0 号案卷、尸检材料、采购合同、直播排期与贺解的记录仪胸针。
+        required: [hepo_desk, zero_cabinet, autopsy_tray, contract_file, live_file, brooch_case]
+        spots:
+          - id: hepo_desk
+            name: 郝婆的调解记录本
+            desc: 22:50 条目写着贺解的话：“椅子会自己握手，还会自己打印第 0 号协议。”
+            steps:
+              - type: narration
+                text: >-
+                  郝婆的调解记录本 4 月 4 日 22:50 条目写得清清楚楚：“贺解说，3 号舱切到夜间模式后，
+                  没人碰它也会自己握手，还会自己打印第 0 号协议；他说今晚要守着拍下来，明天零点直播拆椅。
+                  他托我收好一份案卷复印件，说要是他出事，就交给麦律师。”本子里夹着第 0 号协议复印件。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 原来郝婆婆不是不知道，她是替贺叔叔把证据藏到了今天。
+              - type: add_evidence
+                evidence: c14_hepo_note
+          - id: zero_cabinet
+            name: 第 0 号案卷夹层
+            desc: 夹层里藏着 13 份自动生成的“握手成功”协议，第 0 号当事人栏空白。
+            steps:
+              - type: narration
+                text: >-
+                  《第 0 号调解案卷》夹层里还有 13 份自动生成的“握手成功”协议，
+                  当事人签名栏为空或复制粘贴，握手时间集中在 22:58—23:10，地点全部为 3 号舱。
+                  第 0 号协议当事人栏空白，握手时间 23:08:50。贺解逐页批注：
+                  “无人到场，椅子自己握手；验收直播必须当场拆椅。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 十三份协议，十三次空握手。第 0 号连当事人是谁都没写，系统照样判了“和解达成”。
+              - type: add_evidence
+                evidence: c14_zero_case_file
+          - id: autopsy_tray
+            name: 尸检材料袋
+            desc: 正式尸检写“虎口针眼、血钾 9.8、死亡 23:09:10”；初检单备注“23:15 邬主任来电，先按心梗报”。
+            steps:
+              - type: narration
+                text: >-
+                  《贺解尸检报告》结论：右手虎口针尖大刺入伤，深度约 3 厘米；心血钾浓度 9.8 mmol/L；
+                  心脏无急性梗死，胃内容物毒物筛查阴性；死亡时间 23:09:10；
+                  符合氯化钾静脉注射后急性高钾血症致心脏骤停死亡，非心源性猝死。
+                  另一份初检记录单写着：“23:25 情绪激动诱发心源性猝死。”备注栏：
+                  “23:15 邬主任来电，先按心梗报，验收直播后再说；手套和针眼先别写。”签名医正。
+              - type: dialogue
+                speaker: chenmo
+                text: 初检写 23:25，正式尸检写 23:09:10。差出来的十六分钟，正好够一个人从现场走回中控室。
+              - type: add_evidence
+                evidence: c14_autopsy_k
+              - type: add_evidence
+                evidence: c14_autopsy_initial
+          - id: contract_file
+            name: “无讼城市”合同文件夹
+            desc: “握手即和”系统 3 年 2.4 亿元；验收前握手率 100% 追加 5000 万，邬讼个人获 30%（1500 万）股权。
+            steps:
+              - type: narration
+                text: >-
+                  《“无讼城市·握手即和共享调解”采购合同副本》：甲方市无讼城市创建办，乙方和为贵科技；
+                  3 年服务费总额 2.4 亿元，按“握手成功且零判决”案件每件补贴 600 元。
+                  附《上市对赌协议》：4 月 5 日 00:00 验收直播前握手率达到 100%、零判决，
+                  追加投资 5000 万元，项目负责人邬讼个人获追加部分 30%（1500 万元）股权奖励；
+                  验收失败则按 0 元回购并追责。验收直播预约人数 3.8 万。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 1500 万股权、2.4 亿合同、3.8 万人观看的验收直播。贺解要当场拆椅，
+                  拆掉的不只是手套，是邬讼的整张对赌桌。
+              - type: add_evidence
+                evidence: c14_contract_heshou
+          - id: live_file
+            name: 验收直播文件夹
+            desc: 贺解的实名举报信草稿与直播排期：4 月 5 日 00:00 当众拆开 3 号握手椅，演示人却已被改为邬讼。
+            steps:
+              - type: narration
+                text: >-
+                  《实名举报信（草稿）》：举报人贺解，拟于 4 月 5 日 00:00“无讼城市”验收直播现场
+                  拆开 3 号握手椅手套，展示自动强制握手记录、空白第 0 号协议与“无人调解”后台；
+                  已向市检察院、3.8 万预约市民与媒体发出通知。信末：“若我出事，请把第 0 号协议和第 0 号握手的最后 1.5 秒放给所有人听。”
+                  《验收直播排期表》显示流程第 3 项“3 号握手舱自动握手演示”，演示人原定贺解，
+                  4 月 4 日 22:10 被邬讼改为自己；备注：“贺解如提出拆机，直接切备用预录握手画面。”
+              - type: dialogue
+                speaker: chenmo
+                text: 22:10 改演示人，22:50 贺解还在跟郝婆说今晚要守夜。邬讼那时已经决定，
+                  零点直播里不能有贺解，也不能有一把能拆开的椅子。
+              - type: add_evidence
+                evidence: c14_report_draft
+              - type: add_evidence
+                evidence: c14_live_schedule
+          - id: brooch_case
+            name: 贺解的胸针
+            desc: 背面封条完整的“调解记录仪”胸针；素材库里还有一段 22:30 创建的通用预录握手视频。
+            steps:
+              - type: narration
+                text: >-
+                  贺解的“金牌调解员”胸针背面印着“调解记录仪·离线缓存最后 1.5 秒”，封条完整未拆。
+                  小柯把胸针和素材库硬盘并排放好。硬盘里有一段《验收演示-握手成功-通用素材.mp4》：
+                  创建时间 22:30，两只戴同款黑手套的手，没有真实指纹，音轨是合成配音“握手成功，情绪指数 98”；
+                  23:08:47 被自动插入 3 号舱验收记录与第 0 号协议附件。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 预录素材 22:30 就准备好了，说明有人从一开始就没打算让验收直播“实时”。
+                  胸针封条还是好的，贺解最后 1.5 秒没被人动过。
+              - type: add_evidence
+                evidence: c14_pre_record
+              - type: add_evidence
+                evidence: c14_mediator_mic
+      - type: mechanism
+        id: m_c14_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建 4 月 4 日 23:00—23:20 的完整时间线。
+        rounds:
+          - prompt: 选出与时间线吻合的五条数据。
+            select: 5
+            correct: [r_take, r_enter, r_hand1, r_hand3, r_open]
+            targets:
+              - { id: r_take, name: 23:02 邬讼从中控室急救箱取走两支 10% 氯化钾, desc: 领用登记残痕“领用人：邬”与箱盖指纹 }
+              - { id: r_enter, name: 23:05:10 邬讼持 U-00 进入中控室，03 号台登录, desc: 门禁与中控记录 }
+              - { id: r_hand1, name: 23:07:50 起 U-00 连续三次强制握手，压力升至 42N, desc: 握手云后台日志 }
+              - { id: r_hand3, name: 23:08:47 第三次握手完成，23:08:51 舱内广播“握手成功，零判决”, desc: 握手舱日志与调解记录仪胸针 }
+              - { id: r_open, name: 23:09:10 贺解死亡，23:12:40 邬讼离开中控室，23:20 包打听开门, desc: 尸检与门禁记录 }
+              - { id: r_walk, name: 23:08 老K与王老板还在 3 号舱握手, desc: 两人 22:45:20 已离开调解中心 }
+              - { id: r_heart, name: 23:09:10 贺解情绪激动突发心梗, desc: 与尸检高钾血症、虎口针眼矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：23:02 取氯化钾 → 23:05 进中控室 → 23:07:50 至 23:08:47 三次强制握手 →
+                  23:08:49 针头推注 → 23:08:51 邬讼广播“握手成功，零判决” → 23:09:10 贺解死亡 →
+                  23:12:40 离开中控室。每一步都有日志、门禁或物证咬合。
+      - type: topics
+        prompt: 还要问郝婆什么？
+        character: haopo
+        exitText: 问完了
+        topics:
+          - id: tp_c14_hepo_visit
+            name: 关于 22:50
+            desc: 贺解最后跟你说了什么？
+            once: true
+            requiresEvidence: c14_hepo_note
+            steps:
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 他说他查到了，系统在没人到场时也会自动握手出协议，第 0 号连名字都没有。
+                  他还笑，说明天零点直播，全城人都会看见椅子自己伸手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他不是没防着。他把复印件交给你，是把最要紧的一环藏在了最不起眼的地方。
+          - id: tp_c14_hepo_fear
+            name: 关于为什么藏起来
+            desc: 为什么没有早点交出来？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 23:30 邬主任给我打电话，说贺解是“操作不当引发系统意外”，让我别乱说话，
+                  否则我的社区调解员资格明天就没了。我孙子还在上学，我……我怕。
+              - type: dialogue
+                speaker: chenmo
+                text: 你怕得有理。但现在你坐在这里，把本子交出来，贺解的最后 1.5 秒才不会被说成“系统提示音”。
+      - type: gate
+        text: 档案库的关键证物还没集齐。第 0 号案卷、尸检报告、初检记录、采购合同、举报信、直播排期、预录视频、记录仪胸针与郝婆记录本都要拿到。
+        fallback: c14_investigation_archive
+        requiresEvidence: [c14_hepo_note, c14_zero_case_file, c14_autopsy_k, c14_autopsy_initial, c14_contract_heshou, c14_report_draft, c14_live_schedule, c14_pre_record, c14_mediator_mic]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 证据齐了。明天开庭，先让那只“会自己握手”的椅子，当着全城的面把手伸出来。
+      - type: goto
+        scene: c14_trial_day1
+
+  - id: c14_trial_day1
+    title: 第十四章·无讼仲裁庭第 1 天：会自己握手的椅子
+    background: bg_c9_final_court
+    day: 28
+    location: 回声市·无讼仲裁法庭
+    music: trial_tension
+    steps:
+      - type: narration
+        text: >-
+          【第十四章·无讼仲裁庭第 1 天】4 月 4 日 09:00，回声市无讼仲裁法庭首次公开开庭。
+          法庭正中摆着一把从 3 号握手舱拆下来的自动握手椅，黑色手套被证物袋套着，像一只被按住的猛兽。
+          旁听席第一排坐着十几位社区调解员，手里的《无讼城市宣传册》封面上印着“握手即和，零判决”。
+          被告席上，邬讼穿着深灰西装，胸前别着“握手主任”金徽章，神情镇定。
+          贺解的旧调解记录胸针被封在透明证物袋里，摆在审判台最中央。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 无讼仲裁庭现在开庭。本案原定审理“无讼城市”自动握手设备意外致人死亡事件，
+          因发现贺解系遭改装针头注射氯化钾死亡，本庭合并审理贺解死亡案与“握手即和”系统造假案。
+      - type: dialogue
+        speaker: wusong
+        emotion: normal
+        text: 审判长，贺解是我最好的调解员，我比谁都痛心。但 3 号舱是夜间自动验收，出了故障应当查机器，
+          不能因为我是项目负责人，就把一场意外说成谋杀。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 邬主任，意外不会挑在 23:08 连做三次强制握手，也不会刚好把 0.1 厘米采血针换成 3 厘米注射针。
+          今天就从 3 号舱的门、协议和椅子开始，一件件把“自动”拆开。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 传签约员戚约与社区调解员郝婆。
+      - type: narration
+        text: >-
+          戚约走上证人席，手里还拿着那台平板，屏幕被她按灭又点亮；郝婆把记录本抱在胸前，
+          走到证人台前先朝证物袋里的贺解胸针点了点头。
+      - type: testimony
+        id: c14_t1
+        title: 戚约与郝婆的证言 · 3 号舱只是系统自检
+        speaker: qiyue
+        health: 4
+        consult: 戚约说 22:58 后 3 号舱没人进出、邬讼一直在中控室，夜间模式不会自动握手；郝婆说贺解只是加班累了。门禁与中控记录、运行日志、后台日志都能拆。
+        witnesses:
+          - { id: qiyue, name: 戚约 }
+          - { id: haopo, name: 郝婆 }
+        statements:
+          - id: c14_t1_s1
+            speaker: qiyue
+            witness: qiyue
+            text: 昨晚 22:58 以后 3 号舱就没人进去了，邬主任一直在中控室，没碰过任何设备，更没进过 3 号舱！
+            hint: 门禁与中控记录里 23:05:10 谁持 U-00 进了中控室？23:07—23:09 哪台操作台登录？几点离开？
+            reactions:
+              - { speaker: haopo, text: 对，邬主任那么大的领导，怎么会半夜去碰椅子…… }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 我在中控室值班，邬主任只是来核对验收材料，一直坐在旁边看报表，没动过操作台！
+              - type: dialogue
+                speaker: chenmo
+                text: 中控室 03 号操作台自己会登录 U-00、自己会把压力从 25N 调到 42N？
+                  戚约，机器可没你那么会替人遮掩。
+          - id: c14_t1_s2
+            speaker: haopo
+            witness: haopo
+            text: 贺解身体好得很，昨晚只是加班累了，坐在握手椅上歇一会儿，怎么可能突然没了。
+            hint: 3 号舱运行日志里 23:08:47 握手椅自动做了什么？23:09:10 又报了什么？
+            reactions:
+              - { speaker: qiyue, text: 对，夜间模式只是自检，椅子动一下而已，贺老师可能是太累了…… }
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 我 22:50 还见他好好的，他说再守一会儿看看机器。谁知道坐下歇歇就……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 歇一会儿，椅子会记录“成功握手、力度 42N、时长 12 秒、情绪指数 98”？
+                  裴婶跳广场舞都没这么齐整。郝婆，那不是歇着，是被握住了。
+          - id: c14_t1_s3
+            speaker: qiyue
+            witness: qiyue
+            text: 夜间自动验收模式只是让机器自检，不会自动握手，更不会打印什么协议。
+            hint: 握手云后台 23:07:50 起发起了几次强制握手？压力各是多少？22:58 谁把 3 号舱切成什么模式？
+            reactions:
+              - { speaker: haopo, text: 自动验收就是检查机器，我在社区听他们讲过，不会真握人的。 }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sweat
+                text: 自检就是……机械臂抬一抬、灯闪一闪。正常验收都要人工确认，不可能自己握手的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 正常验收要人工确认。可 23:07 到 23:08，有人用最高权限把“人工确认”四个字直接删了。
+        rules:
+          - statement: c14_t1_s1
+            evidence: c14_access_log
+            turnabout: C-R66
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没进过中控室？门禁记录写得清清楚楚：23:05:10 邬讼持 U-00 进入中控室，
+                  23:12:40 才离开！23:07 至 23:09，中控室 03 号操作台一直以 U-00 登录！
+              - type: narration
+                text: >-
+                  《共享调解中心门禁与中控记录》投影：22:45:20 老K、王老板刷卡离开；
+                  22:55 贺解进入 3 号舱；23:05:10 邬讼持 U-00 进入中控室，23:12:40 离开；
+                  23:07—23:09 03 号操作台 U-00 登录；23:20 包打听断电开门。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: 23:05……他跟我说只是回来拿验收资料！我以为他一直在旁边翻报表，没注意他坐到了 03 号台……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 拿资料不需要最高权限登录握手云。邬主任那七分半钟，坐在 03 号台前可不是看报表。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:05:10 至 23:12:40 邬讼持 U-00 在中控室，03 号操作台以 U-00 登录握手云。证人继续。
+            wrongText: 门禁与中控记录显示邬讼 23:05:10 持 U-00 进入中控室、23:12:40 离开，期间 03 号台以 U-00 登录。用门禁记录击穿“一直在中控室没碰设备”。
+            penalty: 1
+          - statement: c14_t1_s2
+            evidence: c14_mediation_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 歇一会儿？3 号舱日志写着 23:08:47 握手椅自动合拢，成功握手，力度 42N，时长 12 秒；
+                  23:09:10 生命体征报警“脉搏骤停”。郝婆，这叫歇着吗？
+              - type: narration
+                text: >-
+                  《3 号握手舱运行日志》投影：22:58 夜间自动验收模式；23:08:47 握手椅右臂自动合拢，
+                  记录“成功握手/握手力度 42N/时长 12 秒/情绪指数 98”；23:09:10 脉搏骤停；23:20 保安断电开门。
+                  日志备注：自动验收模式下，签到屏与协议打印机均不需要当事人现场确认。
+              - type: dialogue
+                speaker: haopo
+                emotion: shock
+                text: 十二秒……椅子握了他十二秒！我还以为他在里面坐着休息，我要是早点进去看一眼……
+              - type: dialogue
+                speaker: chenmo
+                text: 十二秒不是休息，是强制握手。郝婆，机器不会无故握人，是有人远程让它握的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:08:47 握手椅自动完成 12 秒强制握手，23:09:10 贺解生命体征骤停。证人继续。
+            wrongText: 运行日志显示 23:08:47 握手椅自动合拢并完成 12 秒强制握手，23:09:10 生命体征骤停。用运行日志击穿“只是歇着”。
+            penalty: 1
+          - statement: c14_t1_s3
+            evidence: c14_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 不会自动握手？握手云后台日志：23:07:50 U-00 强制发起第一次握手 25N，
+                  23:07:58 第二次 35N，23:08:47 第三次 42N，成功握手十二秒！操作终端就是中控室 03 号台！
+              - type: narration
+                text: >-
+                  《握手云后台日志》投影：22:58 戚约账号 QY-07 切换 3 号舱为夜间自动验收模式；
+                  23:07:50 U-00 强制握手 25N；23:07:58 U-00 强制握手 35N；
+                  23:08:47 U-00 强制握手 42N，记录成功握手/12 秒/情绪指数 98；23:09:10 生命体征报警。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: QY-07 是我……22:58 切换是我做的。可、可我以为只是例行验收，我不知道会真的握手！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 例行验收不会连调三次压力，更不会专挑贺解独自在舱里的时候。戚约，你的账号被用来开了门，
+                  真正伸手的是 03 号台的 U-00。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58 戚约账号切换夜间模式，23:07—23:08 U-00 在 03 号台三次强制握手，压力升至 42N。证人继续。
+            wrongText: 后台日志显示 U-00 于 23:07—23:08 连续三次强制握手，压力 25N→35N→42N，戚约账号 22:58 切换夜间模式。用后台日志击穿“只是自检”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: qiyue
+            emotion: sweat
+            text: 审判长，我承认 22:58 是我切了夜间模式。可我真的以为是正常验收，不是要握死人……
+          - type: dialogue
+            speaker: haopo
+            emotion: sad
+            text: 我只知道贺解是为了“第 0 号”留下来的。那孩子从来不乱说，他说椅子会自己握手，就一定会。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传当晚发现现场的保安队长包打听。
+      - type: narration
+        text: >-
+          包打听穿着“调解中心特约保安”的制服走上证人席，手里攥着一串钥匙，
+          左脚鞋带还散着，显然是一路小跑来的。他先朝那把被拆下来的握手椅看了一眼，咽了口唾沫。
+      - type: testimony
+        id: c14_t2
+        title: 包打听的证言 · 我撞开门时里面只有贺解一个人
+        speaker: baodating
+        health: 4
+        consult: 包打听说 3 号舱反锁、没人进出、贺解右手没针眼、椅子没动过。门禁记录、现场照片、运行日志都能拆。
+        statements:
+          - id: c14_t2_s1
+            speaker: baodating
+            text: 3 号舱的钥匙只有一把，在我腰上。22:50 我巡楼时门就反锁了，连只苍蝇都飞不进去！
+            hint: 22:55 谁刷卡进了 3 号舱？3 号舱是否只有钥匙一种开启方式？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我亲自锁的门！钥匙从不离身，谁能进去？贺解是调解员，他有卡也没用，门是从里面反锁的！
+              - type: dialogue
+                speaker: chenmo
+                text: 门从里面反锁，贺解自己刷卡进去的。包队长，你的钥匙只防得住走门的人，防不住中控室的 U-00。
+          - id: c14_t2_s2
+            speaker: baodating
+            text: 我 23:20 撞开门时，贺解右手好好放在扶手上，手套也没戴，哪有什么针眼？
+            hint: 现场照片里贺解右手在什么里面？虎口有什么？地上有什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我记得清清楚楚！他手就搭在椅子扶手上，手心朝下，干干净净的……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 干干净净？现场照片里他的右手被黑色握手手套握着，虎口一枚针尖大出血点，
+                  地上还躺着一支氯化钾空药管。包队长，你这眼睛是自带美颜？
+          - id: c14_t2_s3
+            speaker: baodating
+            text: 3 号舱里安安静静，握手椅根本没动过，屏幕也没显示什么握手成功。
+            hint: 3 号舱日志 23:08:47 记录了什么？屏幕停在什么字样？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我冲进去时屏幕黑着，椅子就那么停着。我还以为他趴桌上睡着了……
+              - type: dialogue
+                speaker: chenmo
+                text: 屏幕黑是因为你 23:20 断了电。断电前的记录，机器可替你存着呢。
+        rules:
+          - statement: c14_t2_s1
+            evidence: c14_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 苍蝇飞不进去？门禁记录显示 22:55 贺解刷卡进入 3 号舱，之后确实无人进出——
+                  可没人进出，不代表没人伸手。中控室的 U-00 隔着网络就能让椅子握手。
+              - type: narration
+                text: >-
+                  门禁与中控记录投影：22:55 贺解刷卡进入 3 号舱，22:55 后无任何人员进出；
+                  23:05:10—23:12:40 邬讼持 U-00 在中控室，03 号台 23:07—23:09 登录握手云。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 隔着网络？椅子还能被网络握手？我还以为锁了门就万无一失……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你守的是门，人家按的是最高权限。门没开，手伸进去了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:55 后无人进出 3 号舱，贺解独自在舱内；中控室 U-00 同期远程操作。证人继续。
+            wrongText: 门禁记录显示 22:55 后无人进出，但 23:05—23:12 邬讼持 U-00 在中控室，通过 03 号台远程操作。用门禁记录击穿“没人进得去就没事”。
+            penalty: 1
+          - statement: c14_t2_s2
+            evidence: c14_handshake_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 手套也没戴？现场照片里贺解右手卡在黑色握手手套里，虎口有针尖大出血点，
+                  手套掌心缝线被拆开重新缝过，地上还有一支“10% 氯化钾注射液”空药管！
+              - type: narration
+                text: >-
+                  3 号握手舱现场照片投影：贺解靠在握手椅上，右手被黑色礼仪手套握住；
+                  右手虎口针尖大出血点；手套掌心缝线有拆改痕迹；地面散落“10% 氯化钾注射液”空玻璃药管；
+                  屏幕滚动“握手成功，情绪指数 98，和解达成”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我、我当时只看见他还坐着，手被椅子握着，我以为那是椅子在扶着他……
+                  地上那个小瓶子我以为是葡萄糖！
+              - type: dialogue
+                speaker: chenmo
+                text: 葡萄糖不会让人血钾升到 9.8，也不会让虎口多出一个三厘米的针眼。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解右手在握手手套内，虎口有针眼，现场有氯化钾空药管。证人继续。
+            wrongText: 现场照片显示贺解右手在黑色握手手套内，虎口有针尖出血点，手套缝线拆改，地面有氯化钾空药管。用现场照片击穿“手套没戴、没有针眼”。
+            penalty: 1
+          - statement: c14_t2_s3
+            evidence: c14_mediation_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 椅子没动过？3 号舱日志写得明明白白：23:08:47 握手椅右臂自动合拢，
+                  成功握手，力度 42N，时长 12 秒，情绪指数 98；23:09:10 脉搏骤停。屏幕当时就亮着“握手成功”！
+              - type: narration
+                text: >-
+                  《3 号握手舱运行日志》投影：23:08:47 “成功握手/42N/12 秒/情绪指数 98”；
+                  23:09:10 生命体征传感器报警“脉搏骤停”；23:20 包打听手动断电开门。
+              - type: dialogue
+                speaker: baodating
+                emotion: sad
+                text: 我要是 23:09 就看见报警，是不是还能救他……都怪我看见屏幕太花，直接拉了闸。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你拉闸是想救急，不怪你。可机器在断电前已经把这十二秒记下来了——
+                  有人远程让它握的，而且握满了十二秒。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:08:47 握手椅完成 12 秒 42N 强制握手，屏幕显示成功握手；23:09:10 贺解生命体征骤停。证人继续。
+            wrongText: 运行日志显示 23:08:47 握手椅完成 42N、12 秒强制握手，23:09:10 生命体征骤停。用运行日志击穿“椅子没动过”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我包打听这回真不是瞎编，我是真没看清手套和药瓶。以后守门不光看锁，还得看屏幕！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传值班主任医正，就初检结论作证。
+      - type: prosecutor
+        speaker: bailu
+        text: 审判长，检方补充提交改装握手手套的检测报告。原装 0.1 厘米采血针被换成 3 厘米注射针，药管卡槽残留 10% 氯化钾。
+        evidence: c14_glove_needle
+        reopen: true
+      - type: narration
+        text: >-
+          医正走上证人席，手里拿着初检记录单。他今天没有穿白大褂，只穿了一件洗得发灰的衬衫，
+          站定后先看了一眼被告席上的邬讼，又迅速移开目光。
+      - type: testimony
+        id: c14_t3
+        title: 医正的证言 · 情绪激动诱发心源性猝死
+        speaker: yizheng
+        health: 4
+        consult: 医正说贺解 23:25 心梗死亡、无外伤无药瓶、初检是独立判断。正式尸检报告、改装针头、初检记录单都能拆。
+        statements:
+          - id: c14_t3_s1
+            speaker: yizheng
+            text: 我 23:25 到现场时贺解已经没有呼吸、脸色发白，就是典型的心梗，绝对没有外伤，也没有中毒。
+            hint: 正式尸检报告写明的死亡时间、虎口伤势与心血钾浓度是多少？心脏有没有梗死？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 现场没灯、没搏斗、没血迹，脉搏没了、瞳孔散了，按心梗报最符合流程。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 最符合流程，不一定最符合尸体。医正，你连虎口都没翻看一下？
+          - id: c14_t3_s2
+            speaker: yizheng
+            text: 现场没有看到药瓶针头，3 号舱里更不可能有人被注射什么东西。
+            hint: 3 号舱手套里藏着什么？卡槽残留物是什么？现场空药管是什么？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我只看了一眼椅子，手套黑乎乎的，谁知道里面有什么……地上也没有明显血迹。
+              - type: dialogue
+                speaker: chenmo
+                text: 没有血迹，是因为氯化钾不是刀。它不在地上流，它直接进血管。
+          - id: c14_t3_s3
+            speaker: yizheng
+            text: 初检记录写得很清楚，我是独立判断，没有人打电话让我怎么写。
+            hint: 初检记录单备注栏写着什么时间、谁来的电话、让怎么写？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我是有执业资格的医生，初检结论当然由我负责。你们不能因为尸检不一样，就怀疑我受人指使。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 我们不怀疑你受人指使，我们只看你亲笔写的备注栏。
+        rules:
+          - statement: c14_t3_s1
+            evidence: c14_autopsy_k
+            turnabout: C-R67
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 心梗？正式尸检报告写得清清楚楚：右手虎口针尖大刺入伤、深度约 3 厘米，
+                  心血钾浓度 9.8 mmol/L，心脏无急性梗死，死亡时间 23:09:10！这是氯化钾静脉注射致死！
+              - type: narration
+                text: >-
+                  《贺解尸检报告》投影：右手虎口针尖大刺入伤，深度约 3 厘米；心血钾 9.8 mmol/L；
+                  心脏无急性梗死、无冠心病改变；胃内容物毒物筛查阴性；死亡时间 23:09:10；
+                  结论：符合氯化钾静脉注射后急性高钾血症致心脏骤停死亡，非心源性猝死。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 9.8……我、我初检时根本没抽血，只凭“现场无外伤”就写了心梗。23:09:10，比初检早了十六分钟。
+              - type: dialogue
+                speaker: chenmo
+                text: 十六分钟，足够一个人从中控室走回办公室，也足够一通电话把“他杀”改成“心梗”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解死亡时间 23:09:10，死因系氯化钾静脉注射致急性高钾血症、心脏骤停，非心源性猝死。证人继续。
+            wrongText: 正式尸检报告显示虎口 3 厘米针眼、血钾 9.8、心脏无梗死，死亡时间 23:09:10，系氯化钾静脉注射致死。用尸检报告击穿“心梗无外伤”。
+            penalty: 1
+          - statement: c14_t3_s2
+            evidence: c14_glove_needle
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没有针头？3 号舱右手套掌心原本 0.1 厘米采血针，被换成 3 厘米不锈钢注射针，
+                  针座接透明软管和药管卡槽，卡槽里残留 10% 氯化钾！手套内衬还提取到邬讼的右手拇指指纹！
+              - type: narration
+                text: >-
+                  改装手套检测投影：掌心采血针被换成 3 厘米不锈钢注射针；针座连接透明软管与药管卡槽，
+                  卡槽残留 10% 氯化钾注射液；手套缝线有二次手工缝合痕迹；
+                  内衬提取邬讼右手拇指指纹；针头长度与贺解虎口针眼深度完全吻合。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 手套里藏着针……我要是翻一下手套，就看见了。可我看见邬主任在门口摆手，让我“先按心梗报”……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他摆一次手，你就把针眼写成蚊虫叮咬？医正，医生的手不能这么听人摆布。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：3 号舱手套被改装为 3 厘米注射针并接氯化钾药管，内衬有邬讼指纹。证人继续。
+            wrongText: 手套检测显示采血针被换成 3 厘米注射针，药管卡槽残留氯化钾，内衬有邬讼指纹，与虎口针眼吻合。用改装手套击穿“没有针头”。
+            penalty: 1
+          - statement: c14_t3_s3
+            evidence: c14_autopsy_initial
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: hold_it
+                text: 独立判断？初检记录单备注栏是你亲笔写的：“23:15 邬主任来电，先按心梗报，
+                  验收直播后再说；手套和针眼先别写。”这叫你独立判断？
+              - type: narration
+                text: >-
+                  《贺解初检记录单》投影：诊断“情绪激动诱发心源性猝死”，死亡时间“23:25”；
+                  备注栏手写“23:15 邬主任来电，先按心梗报，验收直播后再说；手套和针眼先别写”，签名医正。
+                  与正式尸检 23:09:10 高钾血症死亡结论不符。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 那通电话是 23:15 打来的……我还没写完初检，邬主任就说验收直播不能出岔子，
+                  让我先按心梗报，等直播结束再补尸检。我、我照写了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：医正初检“心梗”结论系 23:15 接邬讼电话后按指示填写，与正式尸检不符。证人继续。
+            wrongText: 初检记录单备注栏写明“23:15 邬主任来电，先按心梗报”，医正签名，与正式尸检矛盾。用初检记录单击穿“独立判断无人指使”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我愿当庭作废初检单，并接受执业调查。是我把医生的笔借给了权力。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传第 0 号协议当事人老K与王老板。
+      - type: narration
+        text: >-
+          老K和王老板一起走上证人席。老K手里还拎着剧场道具清单，王老板则捏着那只在上一章分过的奶油泡芙纸袋。
+          两人互相看了一眼，异口同声地表示：协议是他们 22:40 亲手签的，绝对错不了。
+      - type: testimony
+        id: c14_t4
+        title: 老K与王老板的证言 · 第 0 号协议是我们亲手签的
+        speaker: laok
+        health: 4
+        consult: 老K与王老板说 22:40 在 3 号舱亲手签协议并握手，抓拍和指纹都真。第 0 号协议、预录握手视频、第 0 号案卷都能拆。
+        witnesses:
+          - { id: laok, name: 老K }
+          - { id: wanglaoban, name: 王老板 }
+        statements:
+          - id: c14_t4_s1
+            speaker: laok
+            witness: laok
+            text: 22:40 我和王老板在 3 号舱签了第 0 号和解协议，还握了手，系统当场打印“握手成功”。
+            hint: 第 0 号协议的电子水印生成时间是多少？老K与王老板几点离开调解中心？
+            reactions:
+              - { speaker: wanglaoban, text: 对，我亲手按的指纹，签完字我们还握了一下，热乎的！ }
+            press:
+              - type: dialogue
+                speaker: laok
+                emotion: normal
+                text: 我们剧场和王老板的面包房因为奶油香味吵了半个月，调解员贺解让我们签协议握手，
+                  签完我们还赶着回去排练呢。
+              - type: dialogue
+                speaker: chenmo
+                text: 赶着回去排练，22:45 就走了。可协议的水印显示 23:08 才生成——你们俩是隔空握的手？
+          - id: c14_t4_s2
+            speaker: wanglaoban
+            witness: wanglaoban
+            text: 我亲手按的指纹，协议上的签名和抓拍里那只手都是我的！手套也是我的！
+            hint: 预录视频是什么时候创建的？画面里的手有真实指纹吗？音轨是怎么来的？
+            reactions:
+              - { speaker: laok, text: 抓拍里我们两只手戴着黑手套，还挺正式，怎么会是假的？ }
+            press:
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: sweat
+                text: 我签的时候是戴着手套……调解中心说握手要讲礼仪，必须戴他们的黑手套。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 必须戴手套，才好让另一双同样戴手套的手替你们握。王老板，你按的指纹在纸上，
+                  抓拍里那只手可没有指纹。
+          - id: c14_t4_s3
+            speaker: laok
+            witness: laok
+            text: 我们签完就走了，后面系统自动生成什么补充协议，我们根本不知道，那跟我们没关系。
+            hint: 第 0 号案卷里有多少份自动生成的握手协议？当事人签名栏是什么状态？
+            reactions:
+              - { speaker: wanglaoban, text: 对，后面的事我们真不知道！我们连协议内容都没细看。 }
+            press:
+              - type: dialogue
+                speaker: laok
+                emotion: normal
+                text: 我们只签了一份，后头什么第 0 号、第几号，我一概不知。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你们是不知道，可系统拿你们的名字又“握”了十三次。老K，你们签的不是一份协议，
+                  是一套自动握手模板的第一页。
+        rules:
+          - statement: c14_t4_s1
+            evidence: c14_agreement_zero
+            turnabout: C-R68
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 22:40 当场打印？第 0 号协议的电子水印写着生成时间 23:08:50，
+                  签名时间却倒退成 22:40！而门禁记录显示，你们 22:45:20 已经刷卡离开调解中心！
+              - type: narration
+                text: >-
+                  《第 0 号和解协议》投影：落款“双方于 22:40 亲笔签署”；
+                  系统电子水印“文件生成时间 23:08:50”；调解员签名栏为贺解电子章，
+                  贺解手写备注“我未确认，自动生成”。门禁记录：老K、王老板 22:45:20 已离开。
+              - type: dialogue
+                speaker: laok
+                emotion: shock
+                text: 23:08:50？我们那时候都在剧场搬道具了，谁还在舱里握手啊！
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: shock
+                text: 我 22:45 就回去揉面了，手上全是面粉，哪有空戴黑手套握手！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号协议生成于 23:08:50，晚于老K、王老板离开调解中心 23 分钟，非二人现场签署。证人继续。
+            wrongText: 第 0 号协议水印生成时间 23:08:50，而老K、王老板 22:45:20 已刷卡离开，二人不可能在 23:08 现场握手。用协议与门禁击穿“亲手签的”。
+            penalty: 1
+          - statement: c14_t4_s2
+            evidence: c14_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 抓拍里那只手是你的？这段视频原名叫《验收演示-握手成功-通用素材.mp4》，
+                  22:30 就创建好了！画面里两只手戴同款黑手套，没有真实指纹，音轨是合成配音！
+              - type: narration
+                text: >-
+                  握手云素材库投影：文件“验收演示-握手成功-通用素材.mp4”，创建时间 22:30；
+                  画面中两只手均戴同款黑色礼仪手套、无真实指纹；音轨“握手成功，情绪指数 98”为合成配音；
+                  23:08:47 被自动插入 3 号舱验收记录及第 0 号协议附件。
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: shock
+                text: 22:30 就准备好了？那比我签协议还早十分钟！原来这视频是提前拍好的“通用手”！
+              - type: dialogue
+                speaker: chenmo
+                text: 你们 22:40 签的是真协议，但第 0 号协议上的“握手抓拍”，是机器从素材库里贴上去的假手。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号协议所附“握手抓拍”系 22:30 预录通用素材，音画均为合成，非现场抓拍。证人继续。
+            wrongText: 预录素材 22:30 创建，画面为无指纹的通用手套、合成配音，23:08:47 被插入验收记录并附在第 0 号协议后。用预录视频击穿“抓拍里是我的手”。
+            penalty: 1
+          - statement: c14_t4_s3
+            evidence: c14_zero_case_file
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 你们不知道，机器可全记着。第 0 号案卷夹层里有 13 份自动生成的“握手成功”协议，
+                  当事人签名栏为空或复制粘贴，握手时间集中在 22:58—23:10，地点全是 3 号舱！
+              - type: narration
+                text: >-
+                  《第 0 号调解案卷》投影：夹层藏有 13 份自动生成的“握手成功”协议，
+                  签名栏空白或复制粘贴；第 0 号当事人栏空白，握手时间 23:08:50；
+                  贺解逐页批注：“无人到场，椅子自己握手；验收直播必须当场拆椅。”
+              - type: dialogue
+                speaker: laok
+                emotion: angry
+                text: 十三份？拿我们俩的名字当模板，一晚上让椅子自己握了十三次？这也叫调解？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 这不叫调解，这叫批量生产“和解”。贺解不肯签，所以有人让他永远签不了字。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号案卷内有 13 份无人到场自动生成的握手协议，第 0 号当事人栏空白。证人继续。
+            wrongText: 第 0 号案卷夹层有 13 份自动握手协议，签名栏空白或复制粘贴，贺解批注“无人到场，椅子自己握手”。用第 0 号案卷击穿“后面的事我们不知道”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: wanglaoban
+            emotion: sweat
+            text: 麦律师，我们那协议到底算不算数？我可不想回去被老K说我和椅子握了一晚上手！
+          - type: dialogue
+            speaker: laok
+            emotion: angry
+            text: 不算！明天我就把剧场道具清单贴到调解中心门口，让全城看看这“握手即和”有多离谱！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传签约员戚约就夜间模式接受补充询问。
+      - type: narration
+        text: >-
+          戚约重新走上证人席。这一次她没有拿平板，双手交叠放在身前，指尖因为用力而发白。
+          旁听席上有人举起“我们要真调解”的纸牌，她看了一眼，又迅速低下头。
+      - type: testimony
+        id: c14_t5
+        title: 戚约的更新证言 · 我只是按流程开了夜间模式
+        speaker: qiyue
+        health: 4
+        consult: 戚约仍说夜间模式是正常自检、没收到指示、自己一直在中控室核对设备。她的手机短信、后台日志和门禁记录都能拆，迫使她承认邬讼指使。
+        statements:
+          - id: c14_t5_s1
+            speaker: qiyue
+            text: 我 22:58 把 3 号舱切到夜间自动验收，是正常设备自检，没收到任何人的指示。
+            hint: 戚约手机里 23:00 邬讼发来的短信写了什么？让她把 3 号舱切到什么模式？
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 夜间模式本来就是签约员账号的常规操作，我每天都要切，不需要谁批准。
+              - type: dialogue
+                speaker: chenmo
+                text: 每天都要切，偏偏这一晚切完就有人死了。戚约，常规操作不会挑着 23:00 来一条短信。
+          - id: c14_t5_s2
+            speaker: qiyue
+            text: 戚约账号 QY-07 的操作都是系统自动记录，我根本没碰过中控台。
+            hint: 握手云后台日志里 QY-07 几点切换了哪个舱？中控室 03 号台是谁的登录？
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sweat
+                text: 账号是系统自动登录的！我只是站在旁边，可能是机器误识别了我的工牌……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 误识别能精准切到 3 号舱夜间模式，还能在 23:00 收到“别留人工确认”的短信？
+          - id: c14_t5_s3
+            speaker: qiyue
+            text: 我昨晚一直在中控室核对设备，邬主任离开中控室的事我完全不知道。
+            hint: 中控室门禁记录显示邬讼几点进入、几点离开？他离开时戚约在做什么？
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 我戴着耳机核对验收表，没注意旁边。邬主任走没走，我真的不知道。
+              - type: dialogue
+                speaker: chenmo
+                text: 你戴着耳机，却能替他记清“一直在办公室”。戚约，你的耳机还会传话？
+        rules:
+          - statement: c14_t5_s1
+            evidence: c14_qi_phone
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没收到指示？你手机里 23:00 邬讼的短信写着：“把 3 号舱切到夜间自动验收模式，
+                  别留人工确认，协议我来签。贺解要是问，就说系统自检。”23:12 又让你统一口径，手套的事一个字别提！
+              - type: narration
+                text: >-
+                  戚约手机短信投影：23:00 邬讼“把 3 号舱切到夜间自动验收模式，别留人工确认，协议我来签。
+                  贺解要是问，就说系统自检。”23:12 邬讼“今晚你只说我一直在中控室核对设备，
+                  手套的事你一个字都别提。”发送基站：调解中心中控室。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: 我……是邬主任发的。23:00 他让我切模式，说验收前要跑一遍“无人工”流程，
+                  让我把人工确认关掉。23:12 又让我咬死他在中控室核对设备。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 无人工流程，就是没有当事人、没有确认、没有阻拦。戚约，你关掉的不是确认键，是贺解的活路。
+              - type: update_testimony
+                message: 证词已更新：戚约承认按邬讼短信切换夜间模式并统一口径，请回头复查新的句子。
+                recheck: [c14_t5_s1, c14_t5_s2, c14_t5_s3]
+                replace:
+                  - id: c14_t5_s1
+                    text: 23:00 我收到邬主任短信，是他让我把 3 号舱切到夜间自动验收模式，别留人工确认，说协议他来签。
+                add:
+                  - id: c14_t5_s4
+                    speaker: qiyue
+                    witness: qiyue
+                    text: 邬主任还让我咬死他一直在中控室核对设备，手套的事一个字都别提。我照做了，因为他说不照做就停我的账号。
+                rules:
+                  - statement: c14_t5_s4
+                    evidence: c14_tech_log
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 让你统一口径，是因为他知道自己 23:07 到 23:08 在 03 号台做了什么。
+                          后台日志三次强制握手全由 U-00 发起，第三次 42N 握满十二秒。
+                      - type: narration
+                        text: >-
+                          《握手云后台日志》再次投影：22:58 QY-07 切换夜间模式；
+                          23:07:50、23:07:58、23:08:47 U-00 连续三次强制握手，压力 25N、35N、42N；
+                          03 号操作台正是中控室内唯一登录 U-00 的终端。
+                      - type: dialogue
+                        speaker: qiyue
+                        emotion: sad
+                        text: 他让我切模式、关确认，又让我说谎。我当时就该知道，那不是验收，是杀人。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：戚约受邬讼短信指使切换夜间模式、关闭人工确认并统一口径。证词更新在案。
+                    wrongText: 后台日志显示 23:07—23:08 U-00 在 03 号台三次强制握手，戚约按邬讼短信切夜间模式并统一口径。用后台日志击穿新证言。
+                    penalty: 1
+          - statement: c14_t5_s2
+            evidence: c14_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没碰过中控台？后台日志第一行就是 22:58 你的账号 QY-07 将 3 号舱切换为夜间自动验收模式，
+                  登录终端就在中控室！账号不会自己长脚走过去按鼠标。
+              - type: narration
+                text: >-
+                  后台日志操作链投影：22:58:10 QY-07 登录中控室 02 号台，切换 3 号舱夜间自动验收模式；
+                  22:58:42 关闭人工确认；23:00 邬讼短信到达；23:07:50 起 03 号台 U-00 强制握手。
+              - type: dialogue
+                speaker: qiyue
+                emotion: sweat
+                text: 是我切的……我关了人工确认。邬主任说验收直播要展示“全自动”，让我别走正常确认流程。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58 戚约账号 QY-07 在中控室切换夜间模式并关闭人工确认。证人继续。
+            wrongText: 后台日志显示 22:58 QY-07 登录中控室切换 3 号舱夜间模式并关闭人工确认。用后台日志击穿“账号自动记录、我没碰过”。
+            penalty: 1
+          - statement: c14_t5_s3
+            evidence: c14_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 不知道他离没离开？中控室门禁记录：23:05:10 邬讼持 U-00 进入，23:12:40 离开。
+                  这七分半钟，他就坐在你旁边的 03 号台！
+              - type: narration
+                text: >-
+                  中控室门禁记录投影：23:05:10 邬讼 U-00 进入；23:05:20—23:12:30 03 号台 U-00 在线；
+                  23:07:50—23:08:47 三次强制握手；23:12:40 邬讼离开；23:14 缓存被普通管理员账号清理。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: 他就坐我旁边……我戴着耳机，可我看得见他。他走的时候还拍了一下我的肩，
+                  说“今晚你什么都不知道”。
+              - type: dialogue
+                speaker: chenmo
+                text: 拍肩不是安慰，是提醒你闭嘴。戚约，你现在想起来了？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:05:10—23:12:40 邬讼在中控室，戚约当时在场。证人继续。
+            wrongText: 门禁记录显示邬讼 23:05:10 进入中控室、23:12:40 离开，03 号台同期被 U-00 使用。用门禁记录击穿“不知道他离开”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: qiyue
+            emotion: sad
+            text: 审判长，我把知道的全说了。是我关掉了人工确认，可我真的不知道手套里有针……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传社区调解员郝婆再次作证。
+      - type: narration
+        text: >-
+          郝婆把调解记录本放在证人台上，又看了一眼旁听席里的街坊。她张了张嘴，先说的却还是
+          “我什么都不知道”。麦秆没有催她，只把第 0 号协议复印件轻轻推到她面前。
+      - type: testimony
+        id: c14_t6
+        title: 郝婆的更新证言 · 椅子今晚会自己握手
+        speaker: haopo
+        health: 4
+        consult: 郝婆仍说贺解只提过压力大、没交给她东西、22:50 已回家。她的记录本、第 0 号案卷都能拆，迫使她说出贺解托付。
+        statements:
+          - id: c14_t6_s1
+            speaker: haopo
+            text: 贺解昨晚只说自己压力大，从没提过什么椅子自己握手，也没把什么东西交给我。
+            hint: 郝婆调解记录本 22:50 条目写着贺解说了什么？本子里夹着什么？
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: normal
+                text: 我们就是聊了几句家常，我劝他早点回家，他说明天还要直播。别的真没有。
+              - type: dialogue
+                speaker: chenmo
+                text: 聊家常会聊到“第 0 号协议”和“零点直播拆椅”？郝婆，你的家常记得挺专业。
+          - id: c14_t6_s2
+            speaker: haopo
+            text: 我就是个社区调解员，调解中心的事轮不到我插嘴，贺解的案卷我碰都没碰过。
+            hint: 第 0 号案卷里有什么？郝婆的记录本里夹着什么复印件？
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 我哪敢碰调解中心的案卷？我就是个社区调解员，平时调解的都是邻里吵架。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你没碰案卷，可贺解把案卷复印件交给了你。他不交给别人，是因为他知道你一定会留着。
+          - id: c14_t6_s3
+            speaker: haopo
+            text: 昨晚 22:50 我早就回家给孙子做饭了，根本没在调解中心见过贺解。
+            hint: 郝婆记录本 22:50 写着她在哪里、见了谁、听到了什么？
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: sweat
+                text: 我、我记错了？人老了，时间记不清。反正我没看见什么协议，也没听见什么椅子……
+              - type: dialogue
+                speaker: chenmo
+                text: 记不清时间，却记得清清楚楚“没有协议、没有椅子”。郝婆，你记得比谁都清楚。
+        rules:
+          - statement: c14_t6_s1
+            evidence: c14_hepo_note
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 没提过？你的调解记录本 22:50 条目写着：“贺解说，3 号舱切到夜间模式后，
+                  没人碰它也会自己握手，还会自己打印第 0 号协议；他说今晚要守着拍下来，明天零点直播拆椅。”
+              - type: narration
+                text: >-
+                  郝婆调解记录本投影：4 月 4 日 22:50 条目完整记录贺解的话——
+                  3 号舱夜间模式会自动握手、自动打印第 0 号协议，贺解要守夜拍下，明天零点直播拆椅；
+                  并托郝婆保管第 0 号案卷复印件，“要是他出事，就交给麦律师”。
+              - type: dialogue
+                speaker: haopo
+                emotion: shock
+                text: 我写的……是我写的。我怕他们说我多管闲事，怕社区调解员资格保不住，
+                  可贺解明明把最要紧的东西交给了我。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你记下的不是多管闲事，是贺解留给法庭的遗言。
+              - type: update_testimony
+                message: 证词已更新：郝婆承认贺解 22:50 已告知椅子会自己握手并托付案卷，请回头复查新的句子。
+                recheck: [c14_t6_s1, c14_t6_s2, c14_t6_s3]
+                replace:
+                  - id: c14_t6_s1
+                    text: 贺解 22:50 告诉我 3 号舱切夜间模式后椅子会自己握手、打印第 0 号协议，还托我保管案卷复印件，说要是我出事就交给麦律师。
+                add:
+                  - id: c14_t6_s4
+                    speaker: haopo
+                    witness: haopo
+                    text: 牛皮纸袋里是第 0 号协议复印件，我把它夹在记录本里藏了一夜。我因为怕邬主任，才一直不敢交出来。
+                rules:
+                  - statement: c14_t6_s4
+                    evidence: c14_zero_case_file
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 你藏的不是一份复印件，是十三份没人到场就被“握手成功”的协议。
+                          第 0 号当事人栏空白，握手时间 23:08:50，正是贺解遇害的那一刻！
+                      - type: narration
+                        text: >-
+                          《第 0 号案卷》与复印件并列投影：夹层内 13 份自动握手协议，签名栏空白或复制粘贴；
+                          第 0 号协议当事人栏空白，握手时间 23:08:50；贺解批注“无人到场，椅子自己握手”。
+                      - type: dialogue
+                        speaker: haopo
+                        emotion: sad
+                        text: 十三份……他一个人守着这些空协议，守到被人按在椅子上握手。
+                          审判长，我错了，我不该因为害怕就把本子藏起来。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：郝婆交出的记录本与第 0 号案卷印证无人自动握手协议存在。证词更新在案。
+                    wrongText: 第 0 号案卷含 13 份自动握手协议，第 0 号当事人栏空白，握手时间 23:08:50，与贺解记录本一致。用第 0 号案卷击穿新证言。
+                    penalty: 1
+          - statement: c14_t6_s2
+            evidence: c14_zero_case_file
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没碰过案卷？第 0 号案卷夹层里的复印件就在你记录本里夹着！
+                  十三份协议，签名栏空白或复制粘贴，第 0 号当事人栏空白——这不是案卷，是流水线。
+              - type: narration
+                text: >-
+                  《第 0 号案卷》投影：13 份自动生成的“握手成功”协议，签名栏为空或复制粘贴；
+                  第 0 号当事人栏空白；握手时间 22:58—23:10；地点全部 3 号舱。
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 是贺解塞给我的……他说他信不过别人，就信我这个老太婆不会把本子扔了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：郝婆持有第 0 号案卷复印件。证人继续。
+            wrongText: 第 0 号案卷夹层有 13 份自动握手协议，复印件就在郝婆记录本中。用第 0 号案卷击穿“没碰过案卷”。
+            penalty: 1
+          - statement: c14_t6_s3
+            evidence: c14_hepo_note
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 早就回家了？记录本 22:50 明确写着你还在调解中心，贺解亲手把案卷复印件交给你。
+                  你 22:50 见了他，23:00 才离开，对不对？
+              - type: narration
+                text: >-
+                  调解中心大厅门禁与记录本并排投影：郝婆 22:35 刷卡进入、23:02 离开；
+                  记录本 22:50 条目完整记录贺解托付案卷复印件及“若我出事交给麦律师”。
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 对，我 23:02 才走。回家以后一晚上没睡着，听见贺解出事，我更不敢把本子拿出来……
+              - type: dialogue
+                speaker: chenmo
+                text: 你怕，是因为知道有人不想让这本子见光。现在它见光了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：郝婆 22:50 在调解中心接收贺解托付的案卷复印件，23:02 离开。证人继续。
+            wrongText: 记录本 22:50 条目与门禁记录证明郝婆 22:50 仍在调解中心并接收贺解托付。用记录本击穿“早已回家”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: haopo
+            emotion: sad
+            text: 审判长，我老太婆胆子小，可我今天把话放这儿：贺解不是心梗，是有人不让他拆椅子。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传调解中心数据记录员小录，就后台日志与预录画面作证。
+      - type: narration
+        text: >-
+          小录抱着一摞后台日志打印件走上证人席，最上面那张还热着。他把打印件放下，
+          又从包里掏出硬盘：“镜像我带来了，谁删过、谁改过，都在里面。”
+      - type: testimony
+        id: c14_t7
+        title: 小录的证言 · 后台不会撒谎
+        speaker: xiaolu
+        health: 4
+        consult: 小录说后台只有自检、没有强制握手，第 0 号抓拍真实，贺解胸针没有录音功能。后台日志、预录视频、记录仪胸针都能拆。
+        statements:
+          - id: c14_t7_s1
+            speaker: xiaolu
+            text: 握手云后台只有系统自检记录，没有谁强制握手，更不可能远程操作。
+            hint: 23:07—23:08 后台记录了几次强制握手？由哪个账号发起？操作终端定位在哪里？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 后台日志我都看了，22:58 以后全是系统自检，没看到任何人工强制指令。
+              - type: dialogue
+                speaker: chenmo
+                text: 没看到人工指令，是因为你只看被清理过的表层日志。镜像里的 03 号台可没被清掉。
+          - id: c14_t7_s2
+            speaker: xiaolu
+            text: 第 0 号协议的握手抓拍是 22:40 现场抓拍，人物、手套、音轨都是真的。
+            hint: 预录视频的创建时间是多少？画面里有真实指纹吗？音轨是怎么合成的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 附件里那段握手视频有“握手成功”的声音，还有情绪指数，怎么看都是现场生成的……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 现场生成的画面，会连手指纹路都没有？小录，你再看看文件属性。
+          - id: c14_t7_s3
+            speaker: xiaolu
+            text: 贺解胸针？那只是普通金牌调解员胸针，没有录音功能，早就坏了。
+            hint: 胸针背面刻着什么？封条是否完整？离线缓存能录多久？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 那就是个装饰胸针，颁奖的时候发的。调解记录都走中控系统，谁会用胸针录音？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 中控系统会被删，胸针不会。贺解特意戴着它，就是防着有人删记录。
+        rules:
+          - statement: c14_t7_s1
+            evidence: c14_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没有强制握手？镜像日志写得清清楚楚：23:07:50、23:07:58、23:08:47，
+                  U-00 连续三次强制握手，压力 25N、35N、42N，操作终端就是中控室 03 号台！
+              - type: narration
+                text: >-
+                  握手云后台镜像投影：22:58 QY-07 切换夜间模式；23:07:50 U-00 强制握手 25N；
+                  23:07:58 U-00 强制握手 35N；23:08:47 U-00 强制握手 42N，成功握手 12 秒；
+                  23:09:10 生命体征报警；23:14 缓存被清理但镜像留存。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 镜像里真的有三次强制握手……我只看表层日志，还以为是系统自检。
+                  难怪 23:14 有人急着清缓存，他删的就是这三行！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：后台镜像显示 U-00 于 23:07—23:08 三次强制握手，03 号台为操作终端。证人继续。
+            wrongText: 后台镜像显示 U-00 于 23:07—23:08 连续三次强制握手，压力升至 42N，操作终端为中控室 03 号台。用后台日志击穿“只有自检”。
+            penalty: 1
+          - statement: c14_t7_s2
+            evidence: c14_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 现场抓拍？这段视频原名《验收演示-握手成功-通用素材.mp4》，创建时间 22:30，
+                  比贺解进舱还早半小时！两只手都是通用手套，没有指纹，声音是合成配音！
+              - type: narration
+                text: >-
+                  预录素材属性投影：创建时间 22:30；原名“验收演示-握手成功-通用素材.mp4”；
+                  画面两只手戴同款黑手套、无真实指纹；音轨为合成配音；
+                  23:08:47 自动插入 3 号舱验收记录及第 0 号协议附件。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 我……我以为附件是现场生成的。22:30 就做好“握手成功”，他们从一开始就打算用假画面交差。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以贺解怎么死的不重要，重要的是验收报告里必须“握手成功”。人命成了视频素材的附件。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号协议所附握手视频系 22:30 预录通用素材，非现场抓拍。证人继续。
+            wrongText: 预录视频 22:30 创建，原名通用素材，无真实指纹、合成配音，23:08:47 被插入验收记录。用预录视频击穿“现场抓拍”。
+            penalty: 1
+          - statement: c14_t7_s3
+            evidence: c14_mediator_mic
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 普通装饰？胸针背面刻着“调解记录仪·离线缓存最后 1.5 秒”，封条完整未拆！
+                  它不是装饰，是贺解随身带着的最后一名证人。
+              - type: narration
+                text: >-
+                  贺解调解记录仪胸针投影：背面“调解记录仪·离线缓存最后 1.5 秒”，封条完整；
+                  内置离线芯片，可记录音频、压力与五感数据；无需联网，中控系统无法远程删除。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 离线缓存 1.5 秒……中控系统删得掉日志，删不掉这枚胸针。贺主席早就防着这一手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他知道有人会删记录，所以把最后 1.5 秒留在了自己胸口。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解胸针为封条完整的离线调解记录仪，缓存最后 1.5 秒。证人继续。
+            wrongText: 胸针背面刻有“调解记录仪·离线缓存最后 1.5 秒”，封条完整，不受中控删除影响。用胸针击穿“只是装饰、没有录音功能”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，我申请将后台镜像与预录素材原件一并封存。这次我不会再只看表层日志了。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。本庭今日已确认：3 号舱无人进出却发生强制握手，贺解死于改装针头注射氯化钾。
+      - type: choice
+        prompt: 【B13 法官提问】握手椅没有人员进入，贺解真正的死因是什么？
+        penalty: 1
+        options:
+          - text: U-00 远程强制握手，改装手套的 3 厘米针头将氯化钾注入贺解虎口静脉，致心脏骤停
+            correct: true
+            steps:
+              - type: narration
+                text: >-
+                  回答正确。合议记录：贺解死亡时间 23:09:10，虎口 3 厘米针眼，血钾 9.8 mmol/L；
+                  手套采血针被换成注射针并接氯化钾药管；23:07—23:08 U-00 在 03 号台三次强制握手。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认被告方意见：贺解系被远程强制握手，经改装针头注射氯化钾致死，非心源性猝死。
+          - text: 贺解长期熬夜，情绪激动引发突发心梗
+            correct: false
+            wrongText: 正式尸检显示心脏无梗死，死因是虎口针眼注入氯化钾导致高钾血症。再想想那枚 3 厘米针头。
+          - text: 夜间模式机械臂失控，夹伤贺解颈部导致窒息
+            correct: false
+            wrongText: 尸检颈部和气道均无受压痕迹，虎口有针眼，血钾 9.8。凶器是改装手套，不是机械臂夹伤。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 本庭宣布休庭。明日继续审理：U-00 强制握手轨迹、预录握手视频、邬讼的动机，以及第 0 号握手的最后 1.5 秒。
+      - type: goto
+        scene: c14_trial_day2
+
+  - id: c14_trial_day2
+    title: 第十四章·无讼仲裁庭第 2 天：最后 1.5 秒
+    background: bg_c9_final_court
+    day: 29
+    location: 回声市·无讼仲裁法庭
+    music: trial_tension
+    turnabout: C-R70
+    steps:
+      - type: narration
+        text: >-
+          【第十四章·无讼仲裁庭第 2 天】4 月 5 日 09:00，无讼仲裁庭继续开庭。
+          法庭外的巨幅“零判决”横幅已被市民用便利贴贴满：“握手可以，别替我握。”
+          那把 3 号握手椅仍摆在中央证物台，黑色手套被翻开展示，3 厘米针头在灯下像一根冰冷的刺。
+          旁听席上，郝婆把社区调解员徽章摘下来放在膝头；戚约坐在证人候场区，手里不再拿平板。
+          邬讼依旧穿深灰西装，只是胸前的“握手主任”金徽章歪了一点。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 现在继续开庭。昨日已确认：贺解死于改装手套注射氯化钾，3 号舱由 U-00 远程强制握手。
+          今日审理三项：氯化钾来源与手套改装、U-00 强制握手轨迹、邬讼的动机与最后 1.5 秒。
+      - type: dialogue
+        speaker: wusong
+        emotion: normal
+        text: 审判长，我尊重法庭，但请别把系统故障夸大成杀人。调解中心每天握手几百次，
+          手套里有针、急救箱少药，都可能是基层管理疏漏。我身为主任，负领导责任，但不负杀人责任。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 领导责任不会让一个人 23:02 领氯化钾、23:05 进中控室、23:08 连调三次握手压力。
+          传签约员戚约与社区调解员郝婆。
+      - type: narration
+        text: >-
+          戚约和郝婆一同走上证人席。戚约的手一直攥着衣角，郝婆则把记录本端端正正摆在台面上，
+          像放下一份迟到的证词。
+      - type: testimony
+        id: c14_t8
+        title: 戚约与郝婆的证言 · 急救箱一支都没少
+        speaker: qiyue
+        health: 4
+        consult: 戚约说急救箱氯化钾一支没少、手套原装没改装；郝婆说邬讼整晚在办公室。急救箱记录、门禁记录、改装手套检测都能拆。
+        witnesses:
+          - { id: qiyue, name: 戚约 }
+          - { id: haopo, name: 郝婆 }
+        statements:
+          - id: c14_t8_s1
+            speaker: qiyue
+            witness: qiyue
+            text: 中控室急救箱里的氯化钾是上个月盘点用的，一支都没少，领用登记也完好无损。
+            hint: 急救箱清单列了几支氯化钾？箱内还剩几支？领用登记哪一页被撕掉，残留什么字？
+            reactions:
+              - { speaker: haopo, text: 急救箱我平时都不碰，那是他们年轻人的东西…… }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 清单上写两支，箱里应该也是两支。我每次盘点都核对，不可能少。
+              - type: dialogue
+                speaker: chenmo
+                text: 清单写两支，卡位却空了两个。戚约，你盘点的是纸，还是箱子？
+          - id: c14_t8_s2
+            speaker: haopo
+            witness: haopo
+            text: 我没看见邬主任拿药，也没看见他进过中控室，他整晚都在办公室写调解总结。
+            hint: 中控室门禁记录里邬讼几点进入、几点离开？期间 03 号台是什么状态？
+            reactions:
+              - { speaker: qiyue, text: 对，邬主任一直在办公室，我是中控室值班的，最清楚…… }
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: normal
+                text: 23:20 出事后，邬主任从办公室出来，还安慰我们说“这是意外，别慌”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他从办公室出来安慰你们？门禁记录可不是这么写的。郝婆，你看见的是他“出来”，
+                  没看见他“进去”的七分半钟。
+          - id: c14_t8_s3
+            speaker: qiyue
+            witness: qiyue
+            text: 3 号舱手套就是原装防伪采血针，只取指尖一滴血，绝对没有改装，更不可能注射药物。
+            hint: 手套里的针有多长？接了什么？卡槽里残留什么？内衬提取到谁的指纹？
+            reactions:
+              - { speaker: haopo, text: 手套就是握手用的，黑乎乎的，谁会去拆它？ }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sweat
+                text: 手套是原厂配的，我们没人拆过。掌心的针只会轻轻扎一下取血，我体检时也用过。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你体检用的针 0.1 厘米，这根 3 厘米，还接着氯化钾药管。戚约，你体检的时候顺便输液吗？
+        rules:
+          - statement: c14_t8_s1
+            evidence: c14_medical_kit
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 一支没少？急救箱清单写着 10% 氯化钾注射液十毫升两支，箱内两个卡位全空！
+                  领用登记 23:02 那页被撕掉，残留纸痕写着“领用人：邬”，箱盖还有邬讼左手拇指指纹！
+              - type: narration
+                text: >-
+                  中控室急救箱投影：清单“10% 氯化钾注射液 10ml × 2”，箱内空位两支；
+                  领用登记 4 月 4 日 23:02 一行被撕，残留纸痕“领用人：邬”；
+                  箱盖提取邬讼左手拇指指纹；箱内同批号药管与 3 号舱现场空瓶批号“KCL-240404”一致。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: 空了……23:02 邬主任让我拿登记本过去，说他签个字就行，我没看他写日期。
+                  他撕掉的那页，就是领药记录？！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 两支氯化钾，一支进了贺解的虎口，一支只剩空瓶躺在地上。戚约，这不是盘点，是领药。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：中控室急救箱 23:02 少了 2 支 10% 氯化钾，领用残痕指向邬讼，与现场空瓶同批号。证人继续。
+            wrongText: 急救箱少了两支 10% 氯化钾，23:02 领用登记被撕，残痕“领用人：邬”，箱盖有邬讼指纹，且与现场空瓶同批号。用急救箱击穿“一支没少”。
+            penalty: 1
+          - statement: c14_t8_s2
+            evidence: c14_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 整晚在办公室？中控室门禁：23:05:10 邬讼持 U-00 进入，23:12:40 离开！
+                  这七分半钟，03 号操作台一直挂着 U-00 的登录。
+              - type: narration
+                text: >-
+                  门禁与中控记录投影：23:05:10 邬讼持 U-00 进入中控室；23:05:20—23:12:30
+                  03 号台 U-00 在线；23:07:50—23:08:47 三次强制握手；23:12:40 离开；
+                  23:14 缓存被普通管理员账号清理；23:20 包打听开门。
+              - type: dialogue
+                speaker: haopo
+                emotion: shock
+                text: 他 23:05 就进了中控室？我 23:10 还看见他办公室灯亮着……
+              - type: dialogue
+                speaker: chenmo
+                text: 灯可以定时亮，人不会分身。郝婆，你看见的是灯，门禁看见的是人。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:05:10—23:12:40 邬讼持 U-00 在中控室，并非一直在办公室。证人继续。
+            wrongText: 中控室门禁记录显示邬讼 23:05:10 持 U-00 进入、23:12:40 离开，且 03 号台以其账号登录。用门禁记录击穿“整晚在办公室”。
+            penalty: 1
+          - statement: c14_t8_s3
+            evidence: c14_glove_needle
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 原装防伪采血针 0.1 厘米？检测报告写得清楚：被换成 3 厘米不锈钢注射针，
+                  接透明软管和药管卡槽，卡槽残留 10% 氯化钾！手套内衬还有邬讼的右手拇指指纹！
+              - type: narration
+                text: >-
+                  改装手套检测报告投影：掌心采血针被换成 3 厘米不锈钢注射针；
+                  针座接透明软管与药管卡槽，残留氯化钾；缝线二次手工缝合；
+                  内衬提取邬讼右手拇指指纹；针头长度与贺解虎口针眼深度吻合。
+              - type: dialogue
+                speaker: qiyue
+                emotion: sad
+                text: 那枚指纹……邬主任平时从来不进 3 号舱，他说握手是“低端劳动”，他只管验收。
+                  手套里却有他的指纹。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他只管验收，也管把采血针换成注射针。戚约，手套不是原装，是被他亲手改过的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：3 号舱手套采血针被换成 3 厘米注射针并接氯化钾药管，内衬有邬讼指纹。证人继续。
+            wrongText: 手套检测显示采血针被换成 3 厘米注射针，接药管卡槽并残留氯化钾，内衬有邬讼指纹，与贺解虎口针眼吻合。用改装手套击穿“原装没改装”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: qiyue
+            emotion: sad
+            text: 审判长，我愿意为 22:58 切换夜间模式负责。可我真的不知道，手套里藏着杀人的针。
+          - type: dialogue
+            speaker: haopo
+            emotion: normal
+            text: 我老婆子今天不躲了。邬主任办公室的灯是定时亮的，他的人在不在，门禁最清楚。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传保安队长包打听，就开门时所见与舱内广播补充作证。
+      - type: narration
+        text: >-
+          包打听再次走上证人席，这次他手里除了钥匙，还多了一副老花镜。
+          “我昨天看不清，今天特意戴上了。”他把眼镜往上推了推，语气比昨天低了不少。
+      - type: testimony
+        id: c14_t9
+        title: 包打听的证言 · 舱里广播只是系统语音
+        speaker: baodating
+        health: 4
+        consult: 包打听说开门时没看见手套针眼、没人碰过手套、舱内广播是系统语音。现场照片、U-00 卡套、说明书都能拆。
+        statements:
+          - id: c14_t9_s1
+            speaker: baodating
+            text: 我开门时贺解右手好好放在扶手上，手套也没戴，哪有什么针眼？
+            hint: 现场照片里贺解右手在什么里面？虎口有什么？地面有什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我戴着老花镜看的！手就在扶手上，手指头也没破，我记得清清楚楚！
+              - type: dialogue
+                speaker: chenmo
+                text: 老花镜看扶手，看不清手套。包队长，你再看照片，那只黑手套可一直握着他的手。
+          - id: c14_t9_s2
+            speaker: baodating
+            text: 3 号舱里只有贺解一个人，没别人进去，所以肯定没人碰过手套。
+            hint: 手套内衬有谁的指纹？U-00 能否远程强制握手、覆盖数据？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 门锁着，人没进去，手套总不能自己长手去改吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 手套不会自己改，但中控室的人可以提前改。U-00 除了远程握手，还能覆盖数据。
+          - id: c14_t9_s3
+            speaker: baodating
+            text: 舱里广播说“握手成功”肯定是系统自动语音，不可能是活人实时喊的。
+            hint: 说明书里 U-00 有哪些权限？中控室是否可以向 3 号舱实时广播？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 调解中心的广播都是录音，什么“请坐”“请握手”“握手成功”，一天要放几百遍。
+              - type: dialogue
+                speaker: chenmo
+                text: 录音会喊“零判决，验收通过”吗？包队长，系统提示音可不懂什么叫对赌。
+        rules:
+          - statement: c14_t9_s1
+            evidence: c14_handshake_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 手套没戴？现场照片里贺解右手卡在黑色握手手套里，虎口有针尖大出血点，
+                  手套缝线拆改，地面还有氯化钾空药管！包队长，老花镜该换了。
+              - type: narration
+                text: >-
+                  3 号握手舱现场照片投影：贺解靠在握手椅上，右手在黑色礼仪手套内；
+                  虎口针尖大出血点；手套缝线二次缝合；地面散落 10% 氯化钾空药管；
+                  屏幕显示“握手成功，情绪指数 98”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 哎呀！我昨天看的是左手，左手放在扶手上，右手在手套里！我这眼睛，真是越老越会挑地方看！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 左手干净，右手被针扎。包队长，你只看了想看见的那一半。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解右手在握手手套内，虎口有针眼，地面有氯化钾空药管。证人继续。
+            wrongText: 现场照片显示贺解右手在握手手套内，虎口有针尖出血点，缝线拆改，地面有氯化钾空药管。用现场照片击穿“手套没戴、没有针眼”。
+            penalty: 1
+          - statement: c14_t9_s2
+            evidence: c14_override_card
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人进去，不等于没人碰过手套。手套内衬提取到邬讼右手拇指指纹，
+                  而 U-00 最高权限可以远程强制握手、切换验收模式、覆盖数据！23:05 他持 U-00 进了中控室。
+              - type: narration
+                text: >-
+                  改装手套检测与 U-00 调用记录投影：手套内衬邬讼右手拇指指纹；
+                  U-00 卡套缓存“3 号舱强制握手 ×3、验收模式确认 ×1”；
+                  中控室读卡器记录 23:05:10 邬讼 U-00 进入。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 手套里有邬主任指纹？他平时连 3 号舱门都不进，说握手是给基层干的活儿……
+              - type: dialogue
+                speaker: chenmo
+                text: 他不进舱，只改手套、按中控。包队长，有些人不握手，只负责让人永远松不开手。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：手套内衬有邬讼指纹，U-00 具备远程强制握手与数据覆盖权限。证人继续。
+            wrongText: 手套内衬有邬讼右手拇指指纹，U-00 卡套缓存三次 3 号舱强制握手，23:05 邬讼持卡进中控室。用 U-00 卡套击穿“没人进去就没人碰手套”。
+            penalty: 1
+          - statement: c14_t9_s3
+            evidence: c14_handshake_manual
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 系统自动语音？说明书写明 U-00 可远程触发强制握手、调整次数与压力；
+                  中控室 03 号台 23:08:51 还开启了 3 号舱实时广播十五秒！系统提示音会实时开麦十五秒？
+              - type: narration
+                text: >-
+                  《自动握手椅说明书》投影：U-00 可远程触发“强制握手”，调整压力与次数，
+                  正常上限 3 次；警告栏“严禁改装针头长度或接入注射药管”。
+                  中控日志 23:08:51“3 号舱舱内广播·实时开启 15 秒”。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 实时开麦十五秒……那广播里那句“握手成功”后面，好像还有半句，我没听清……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 后面半句，贺解的胸针替我们听清了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：U-00 可强制握手，且 23:08:51 中控室曾对 3 号舱实时广播十五秒。证人继续。
+            wrongText: 说明书载明 U-00 可远程强制握手、调整压力次数；中控日志显示 23:08:51 对 3 号舱实时广播 15 秒。用说明书与日志击穿“自动语音”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sad
+            text: 审判长，我昨天没戴眼镜，不是没长眼。今天看清了：那把椅子不是自己动，是有人让它动。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传医正，就初检经过重新作证。
+      - type: narration
+        text: >-
+          医正重新走上证人席，手里没有拿初检单。他站定后，先向审判席鞠了一躬，又转向旁听席
+          低声说了一句“对不起”，才把手放在证人台上。
+      - type: testimony
+        id: c14_t10
+        title: 医正的更新证言 · 23:15 那通电话
+        speaker: yizheng
+        health: 4
+        consult: 医正仍说初检独立、虎口红点是蚊虫叮咬、氯化钾少两支与贺解无关。初检记录单、尸检报告、急救箱记录都能拆，迫使他承认受邬讼电话指使。
+        statements:
+          - id: c14_t10_s1
+            speaker: yizheng
+            text: 我再说一遍，初检是我独立判断，没有人给我打电话，也没有人让我先按心梗报。
+            hint: 初检记录单备注栏写着几点、谁来的电话、让怎么写？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我是医生，初检结论由我签字。你们不能因为正式尸检不同，就编出一通电话。
+              - type: dialogue
+                speaker: chenmo
+                text: 编电话？备注栏那行字可不是我们写的。医正，你的字迹鉴定已经出来了。
+          - id: c14_t10_s2
+            speaker: yizheng
+            text: 贺解虎口那个红点只是蚊虫叮咬，不是针眼，更不可能和输液有关。
+            hint: 正式尸检报告中虎口刺入伤有多深？心血钾浓度是多少？心脏有没有梗死？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 现场没有血，也没有针管。虎口一个小红点，最多是蚊子咬的，我总不能把它写成枪伤吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不是枪伤，是针眼。3 厘米深，正好接上手套里的注射针。
+          - id: c14_t10_s3
+            speaker: yizheng
+            text: 10% 氯化钾是急救常用药，中控室急救箱里少两支也正常，跟贺解没关系。
+            hint: 急救箱少了哪两种药？领用登记 23:02 被撕页残留什么？现场空瓶与箱内药管批号是否一致？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 急救箱盘点有损耗很正常。少两支氯化钾，也许是别人拿去补液了。
+              - type: dialogue
+                speaker: chenmo
+                text: 补液用 10% 氯化钾直接静推？医正，你是医生，应该知道那会要命。
+        rules:
+          - statement: c14_t10_s1
+            evidence: c14_autopsy_initial
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没人打电话？初检记录单备注栏是你亲笔写的：“23:15 邬主任来电，先按心梗报，
+                  验收直播后再说；手套和针眼先别写。”这叫你独立判断？
+              - type: narration
+                text: >-
+                  《贺解初检记录单》再次投影：诊断“情绪激动诱发心源性猝死”，死亡时间“23:25”；
+                  备注栏手写“23:15 邬主任来电，先按心梗报，验收直播后再说；手套和针眼先别写”；签名医正。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 是……23:15 邬主任打来电话，他说只要先按心梗报，等 00:00 验收直播结束，
+                  就帮我结清房贷，还说贺解反正已经没救了，写什么死因都一样。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 死因不一样。写心梗，是意外；写针眼，是谋杀。你一笔下去，差点替凶手把罪名抹掉。
+              - type: update_testimony
+                message: 证词已更新：医正承认 23:15 接邬讼电话后按指示填写心梗，请回头复查新的句子。
+                recheck: [c14_t10_s1, c14_t10_s2, c14_t10_s3]
+                replace:
+                  - id: c14_t10_s1
+                    text: 23:15 邬主任给我打电话，让我先按心梗报，验收直播后再说，手套和针眼先别写，我照做了。
+                add:
+                  - id: c14_t10_s4
+                    speaker: yizheng
+                    witness: yizheng
+                    text: 邬主任还答应帮我结清房贷。我知道正式尸检是高钾血症，还是签了心梗初检。
+                rules:
+                  - statement: c14_t10_s4
+                    evidence: c14_medical_kit
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 他答应替你结房贷，是因为他刚领了两支氯化钾。急救箱 23:02 少两支，
+                          领用登记被撕，箱盖有他的指纹，现场空瓶与箱内药管同批号 KCL-240404。
+                      - type: narration
+                        text: >-
+                          急救箱与现场空瓶对照投影：清单两支氯化钾，箱内卡位全空；
+                          领用登记 23:02 被撕，残痕“领用人：邬”；箱盖邬讼左手拇指指纹；
+                          现场空瓶与箱内同批号药管“KCL-240404”一致。
+                      - type: dialogue
+                        speaker: yizheng
+                        emotion: sad
+                        text: 氯化钾静推几分钟就会心跳骤停……我明明知道，却替他写成“情绪激动”。
+                          审判长，我愿意作废初检并接受调查。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：医正承认受邬讼电话指使及利益许诺，将氯化钾注射致死伪报为心梗。证词更新在案。
+                    wrongText: 急救箱 23:02 少两支氯化钾，领用残痕“领用人：邬”，箱盖有邬讼指纹，与现场空瓶同批号，印证其取药杀人并收买医正。用急救箱击穿新证言。
+                    penalty: 1
+          - statement: c14_t10_s2
+            evidence: c14_autopsy_k
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 蚊虫叮咬？正式尸检报告：右手虎口针尖大刺入伤，深度约 3 厘米；
+                  心血钾 9.8 mmol/L，心脏无急性梗死；死亡时间 23:09:10，符合氯化钾静脉注射致死！
+              - type: narration
+                text: >-
+                  《贺解尸检报告》投影：右手虎口针尖大刺入伤，深度约 3 厘米；
+                  心血钾 9.8 mmol/L；心脏无梗死；胃内容物毒物筛查阴性；死亡时间 23:09:10；
+                  死因符合氯化钾静脉注射后急性高钾血症致心脏骤停。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 血钾 9.8，心脏没有梗死……我连抽血都没做，只凭肉眼就写了心梗。
+                  我当了一辈子医生，最后把听诊器借给了权力。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解虎口刺入伤深约 3 厘米，血钾 9.8，心脏无梗死，系氯化钾注射致死。证人继续。
+            wrongText: 正式尸检示虎口 3 厘米刺入伤、血钾 9.8、心脏无梗死，死亡 23:09:10，系氯化钾注射致死。用尸检报告击穿“蚊虫叮咬”。
+            penalty: 1
+          - statement: c14_t10_s3
+            evidence: c14_medical_kit
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 少两支也正常？急救箱 23:02 的领用登记整页被撕，残留“领用人：邬”，
+                  箱盖有邬讼左手拇指指纹；箱内同批号药管与 3 号舱现场空瓶批号完全一致！
+              - type: narration
+                text: >-
+                  急救箱勘验投影：清单列“10% 氯化钾注射液 10ml × 2”，两个卡位空；
+                  23:02 领用登记被撕，残痕“领用人：邬”；箱盖邬讼左手拇指指纹；
+                  箱内剩余同批号药管与现场空瓶同批“KCL-240404”。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 同批号……那现场空瓶就是从急救箱拿的。我、我还替他写“没有发现药瓶”。
+              - type: dialogue
+                speaker: chenmo
+                text: 不是没发现，是不敢发现。医正，你替凶手遮住的不是药瓶，是死因。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：急救箱缺失两支氯化钾，领用残痕及指纹指向邬讼，与现场空瓶同批号。证人继续。
+            wrongText: 急救箱 23:02 少两支氯化钾，领用登记残痕“领用人：邬”，箱盖有邬讼指纹，空瓶与箱内药管同批号。用急救箱击穿“少两支也正常”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我当庭认错。是我把“他杀”写成“心梗”，我愿意承担全部执业与法律责任。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传记录员小录，就后台操作与预录素材接受补充询问。
+      - type: narration
+        text: >-
+          小录把硬盘接上法庭主屏，屏幕上先跳出“握手云后台镜像”，又跳出一段文件属性：
+          文件名里“通用素材”四个字被他用红框圈了起来。
+      - type: testimony
+        id: c14_t11
+        title: 小录的更新证言 · U-00 不会自己按鼠标
+        speaker: xiaolu
+        health: 4
+        consult: 小录仍说 U-00 只是管理员登录、强制握手可能是机器故障、预录视频是现场抓拍。门禁记录、后台日志、预录素材都能拆。
+        statements:
+          - id: c14_t11_s1
+            speaker: xiaolu
+            text: 后台日志只能证明系统自检，U-00 只是管理员登录，不代表邬主任本人操作。
+            hint: U-00 最高权限仅谁持有？23:05:10 谁持卡进了中控室？03 号台登录时间持续多久？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: U-00 是系统管理员账号，可能自动后台运行，不一定有人在操作。
+              - type: dialogue
+                speaker: chenmo
+                text: 自动后台运行会挑在 23:07 到 23:08，连续三次调压力？小录，系统没这么勤快。
+          - id: c14_t11_s2
+            speaker: xiaolu
+            text: 强制握手记录最多说明机器故障，不可能证明有人故意调压力。
+            hint: 三次强制握手的时间与压力分别是多少？操作终端定位在哪里？前两次为什么没成功？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 机器故障时压力乱跳很正常。25N、35N、42N，看着就像传感器漂移。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 漂移会漂得这么整齐？一次比一次高，前两次没接触，第三次握满十二秒。
+          - id: c14_t11_s3
+            speaker: xiaolu
+            text: 预录握手视频是现场抓拍，不然怎么会有“握手成功”和情绪指数 98？
+            hint: 这段视频的原文件名是什么？创建时间几点？画面里的手有真实指纹吗？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 画面里的手、手套、屏幕都对得上，音轨还有情绪指数，怎么看都是现场生成的。
+              - type: dialogue
+                speaker: chenmo
+                text: 对得上，是因为模板就是照着验收流程做的。小录，看创建时间。
+        rules:
+          - statement: c14_t11_s1
+            evidence: c14_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 不代表本人操作？U-00 最高权限仅邬讼持有。门禁记录显示 23:05:10 他本人持卡进入中控室，
+                  23:05:20—23:12:30 03 号台持续 U-00 在线，23:12:40 离开。不是远程，是人就在现场！
+              - type: narration
+                text: >-
+                  门禁与中控记录投影：U-00 最高权限仅邬讼持有；23:05:10 邬讼持 U-00 入中控室；
+                  23:05:20—23:12:30 03 号台 U-00 在线；23:07:50—23:08:47 强制握手三次；
+                  23:12:40 离开；23:14 缓存被清。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 七分半钟，一直是同一个终端在线……不是后台自动，是有人坐在 03 号台前操作。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：U-00 为邬讼专属，23:05:10—23:12:40 其人及账号均在中控室 03 号台。证人继续。
+            wrongText: U-00 仅邬讼持有，门禁显示其 23:05:10 进中控室、23:12:40 离开，03 号台持续 U-00 在线。用门禁记录击穿“只是管理员登录”。
+            penalty: 1
+          - statement: c14_t11_s2
+            evidence: c14_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 机器故障会一次调得比一次准？23:07:50 强制握手 25N 未接触，23:07:58 调到 35N，
+                  23:08:47 调到 42N，成功握手十二秒！操作终端就是中控室 03 号台！
+              - type: narration
+                text: >-
+                  《握手云后台日志》投影：23:07:50 U-00 第 1 次强制握手 25N，未完成接触；
+                  23:07:58 第 2 次 35N；23:08:47 第 3 次 42N，记录“成功握手/12 秒/情绪指数 98”；
+                  三次操作终端 IP 均定位中控室 03 号台。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 不是漂移……是人在试压力，前两次没握成，第三次才握满十二秒。
+                  他像调机器参数一样，把杀人的力度一点点调准。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 二十五、三十五、四十二。这不是故障曲线，是凶手在调他的手劲。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：U-00 于 23:07—23:08 三次主动强制握手，压力逐次上调至 42N，非机器故障。证人继续。
+            wrongText: 后台日志显示 U-00 连续三次强制握手，压力 25N→35N→42N，第三次成功持续 12 秒，终端为中控室 03 号台。用后台日志击穿“机器故障”。
+            penalty: 1
+          - statement: c14_t11_s3
+            evidence: c14_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 现场抓拍？文件原名《验收演示-握手成功-通用素材.mp4》，创建时间 22:30，
+                  比贺解进舱早二十五分钟！画面两只手都是通用手套，没有指纹，音轨是合成配音！
+              - type: narration
+                text: >-
+                  预录素材文件属性投影：原名“验收演示-握手成功-通用素材.mp4”；
+                  创建时间 22:30；两只手戴同款黑色礼仪手套、无真实指纹；
+                  音轨“握手成功，情绪指数 98”为合成配音；23:08:47 被插入验收记录及第 0 号协议附件。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 22:30 就创建好了……那会儿贺解还没进 3 号舱。
+                  我以为系统落后，原来是有人提前把“成功”录好了。
+              - type: dialogue
+                speaker: chenmo
+                text: 先录好成功，再让活人去死。小录，这不是系统落后，是有人把造假流程化。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：预录握手视频系 22:30 创建的通用合成素材，非 22:40 或 23:08 现场抓拍。证人继续。
+            wrongText: 素材原名“通用素材.mp4”，22:30 创建，无真实指纹、合成配音，23:08:47 被插入验收记录。用预录素材击穿“现场抓拍”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，镜像和原始素材我都封存好了。这一次，创建时间、修改时间，一个都不会丢。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传本案被告、共享调解中心负责人邬讼。
+      - type: mechanism
+        id: m_c14_perception
+        kind: perception
+        prompt: 【B7 看穿】邬讼每次说到“系统故障”时都会重复同一个小动作。指出它。
+        rounds:
+          - prompt: 哪一个动作在邬讼把“谋杀”说成“意外”时反复出现？
+            correct: [p_cuff]
+            hint: 注意他每次说到“领导责任”或“系统故障”时，左手放在哪里。
+            targets:
+              - { id: p_cuff, name: 左手反复抚平右腕袖口并遮住腕表, desc: 出现 4 次，均在“系统故障/领导责任”前后 }
+              - { id: p_badge, name: 用食指敲“握手主任”金徽章, desc: 出现 1 次，在强调身份时 }
+              - { id: p_glass, name: 推一下金丝眼镜, desc: 出现 1 次，在刚上证人席时 }
+            success:
+              - type: narration
+                text: >-
+                  看穿成功：邬讼每次说“系统故障”都会抚平袖口遮住腕表——他在遮掩 23:05—23:12
+                  那段被门禁和操作台记录钉死的时间。错误指认不扣血。
+      - type: mechanism
+        id: m_c14_mood
+        kind: mood_matrix
+        prompt: 【B8 心理分析】邬讼在验收会上大谈“零判决”，在法庭上却频频失态。指出情绪矩阵中哪句话在“镇定”下掩盖了“恐惧”。
+        rounds:
+          - prompt: 哪一句的“镇定”底下压着最强烈的恐惧？
+            correct: [e3]
+            targets:
+              - { id: e1, name: “我对贺解的不幸深表痛心”, emotion: sad, desc: 发布会标准开场，真实悲伤值很低 }
+              - { id: e2, name: “握手即和是全市最透明的调解系统”, emotion: joy, desc: 产品宣传语，不是真实情绪爆发 }
+              - { id: e3, name: “就算系统强制握了手，也是贺解自己坐在椅子上触发的，顶多算意外”, emotion: fear, desc: 说到“意外”时眼神瞟向胸针，手指反复遮腕表，恐惧值远高于表面镇定 }
+              - { id: e4, name: “请审判长体谅我的处境”, emotion: sad, desc: 程序性求情，不是主要情绪矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  矛盾命中：邬讼嘴上把一切推给“系统故障”，真正让他失控的是贺解胸前那枚封条完整的记录仪。
+                  他恐惧的不是机器出错，而是自己 23:08:51 那句“握手成功，零判决，验收通过”被原样放出来。
+      - type: narration
+        text: >-
+          邬讼走上证人席，抬手整理了一下袖口，又顺势把腕表往里推了推。他扫了一眼旁听席上
+          “别替我握”的纸牌，嘴角仍挂着笑，手背却已经绷起青筋。
+      - type: testimony
+        id: c14_t12
+        title: 邬讼的证言 · 我只是来验收一名优秀调解员
+        speaker: wusong
+        health: 4
+        consult: 邬讼称与 2.4 亿元合同无私人利益、贺解举报只是草稿、U-00 可能被复制、强制握手是贺解自己触发。采购合同、直播排期、U-00 卡套、说明书都能拆。
+        statements:
+          - id: c14_t12_s1
+            speaker: wusong
+            text: 我和“无讼城市”2.4 亿元合同没有私人利益，100% 握手率只是宣传口号，验收成不成与我无关。
+            hint: 采购合同总额多少？“上市对赌协议”对握手率、追加投资和个人股权奖励怎么约定？验收失败会怎样？
+            press:
+              - type: dialogue
+                speaker: wusong
+                emotion: normal
+                text: 我是公职人员，拿的是固定工资。项目合同是政府和企业的正常采购，我只是负责协调，
+                  个人既不持股也不分红。律师不要把公益项目说成生意。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不持股不分红，那协议里“项目负责人邬讼个人获追加部分 30%”是写的谁？
+                  邬主任，公益项目可不会把 1500 万写成“个人奖励”。
+          - id: c14_t12_s2
+            speaker: wusong
+            text: 贺解的举报信只是草稿，验收直播流程早已改由我演示，他拆不了椅子，也没人会看他的直播。
+            hint: 举报信草稿安排何时拆椅？验收直播排期几点改演示人、备注怎么处理“拆机”？预约人数多少？
+            press:
+              - type: dialogue
+                speaker: wusong
+                emotion: smug
+                text: 一份没盖章的草稿，连举报编号都没有。零点直播由我主持，流程我定的，贺解能翻出什么浪？
+              - type: dialogue
+                speaker: chenmo
+                text: 流程是你定的，所以 22:10 你把演示人改成自己，还加了一句“如下拆机切备用预录”。
+                  邬主任，你这不是主持，是提前盖盖子。
+          - id: c14_t12_s3
+            speaker: wusong
+            text: 我 23:00 以后一直在办公室，U-00 卡可能被黑客复制，中控室的操作与我无关。
+            hint: U-00 最高权限仅谁持有？23:05:10 谁持卡进入中控室、几点离开？03 号台何时登录？
+            press:
+              - type: dialogue
+                speaker: wusong
+                emotion: sweat
+                text: 我的卡一直放在办公室抽屉里！中控室的人那么多，谁知道谁拿了我的卡？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 卡在抽屉，人却在门禁里。邬主任，你的抽屉还会自己长脚走进中控室？
+          - id: c14_t12_s4
+            speaker: wusong
+            text: 就算系统强制握了手，也是贺解自己坐在椅子上触发的，手套没问题，顶多算意外。
+            hint: 说明书原装采血针多长？U-00 能做什么？手套实际被改成了什么？警告栏怎么写？
+            press:
+              - type: dialogue
+                speaker: wusong
+                emotion: normal
+                text: 贺解是成年人，自己走进 3 号舱、自己坐下。系统只是执行夜间验收，怎么能怪到我头上？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他自己坐下，可针不是他自己装的，压力不是他自己调的，氯化钾也不是他自己打进虎口的。
+        rules:
+          - statement: c14_t12_s1
+            evidence: c14_contract_heshou
+            turnabout: C-R69
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没有私人利益？“无讼城市”采购合同总额 2.4 亿元，按握手成功且零判决每件补贴 600 元；
+                  《上市对赌协议》约定 4 月 5 日 00:00 验收前握手率 100%、零判决，追加投资 5000 万元，
+                  你个人拿追加部分 30% 就是 1500 万元股权奖励！验收失败按 0 元回购并追责！
+              - type: narration
+                text: >-
+                  《“无讼城市”采购合同与对赌协议》逐页投影：3 年服务费总额 2.4 亿元，
+                  握手成功且零判决每件补贴 600 元；验收直播前须达 100% 握手率、零判决；
+                  追加投资 5000 万元，项目负责人邬讼个人获 30%（1500 万元）股权奖励；
+                  验收失败按 0 元回购并追责。签署日期 4 月 1 日，验收直播 4 月 5 日 00:00。
+              - type: dialogue
+                speaker: wusong
+                emotion: shock
+                text: 1500 万……不，那是对赌条款，只要 00:00 验收顺利通过，我就能拿到股权，谁会在乎一个贺解！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 贺解要在 3.8 万人面前拆开 3 号握手椅，展示 13 份无人自动握手协议。他一拆，
+                  你的“100% 握手率、零判决”就变成“100% 造假、零信任”，2.4 亿合同和 1500 万股权一起归零。
+                  所以你必须在验收前让他闭嘴。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：邬讼个人因验收达标可获 1500 万元股权奖励，验收失败则合同 0 元回购并追责，杀人动机明确。证人继续。
+            wrongText: 采购合同 2.4 亿元，对赌要求验收前 100% 握手率、零判决，追加 5000 万的 30% 即 1500 万股权归邬讼；贺解直播拆椅将使合同 0 元回购。用采购合同击穿“没有私人利益”。
+            penalty: 1
+          - statement: c14_t12_s2
+            evidence: c14_live_schedule
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人看？贺解的实名举报信草稿写明 4 月 5 日 00:00 验收直播现场当众拆开 3 号握手椅，
+                  公开强制握手记录、空白第 0 号协议与“无人调解”后台，已通知市检察院和 3.8 万预约市民！
+                  排期表还写着：4 月 4 日 22:10 你把演示人由贺解改成自己，备注“贺解如拆机，切备用预录握手画面”！
+              - type: narration
+                text: >-
+                  《实名举报信（草稿）》与《验收直播排期表》投影：举报人贺解，拟于 4 月 5 日 00:00
+                  直播拆开 3 号握手椅，公开自动强制握手记录、空白第 0 号协议；已通知市检察院、媒体及 3.8 万预约市民。
+                  排期表演示人原定贺解，4 月 4 日 22:10 改为邬讼；备注“贺解如提出拆机，直接切备用预录握手画面”。
+              - type: dialogue
+                speaker: wusong
+                emotion: sweat
+                text: 3.8 万……不可能，我明明让公关把预约页面压下去了！
+              - type: dialogue
+                speaker: chenmo
+                text: 你压下的是热搜，压不下小录手里的后台截图。邬主任，3.8 万人都在等贺解拆椅子。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解已安排 00:00 直播拆椅并通知 3.8 万预约市民，邬讼 22:10 改演示人并预备切换预录画面。证人继续。
+            wrongText: 举报信草稿与排期表显示贺解 00:00 直播拆椅、3.8 万人预约，邬讼 22:10 改演示人并备注拆机切预录。用排期表击穿“只是草稿没人看”。
+            penalty: 1
+          - statement: c14_t12_s3
+            evidence: c14_override_card
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 卡被复制？U-00 最高权限仅你持有，卡套缓存三次 3 号舱强制握手；门禁显示 23:05:10
+                  你本人持 U-00 进入中控室，03 号台 23:07—23:09 以 U-00 登录，23:12:40 才离开！
+              - type: narration
+                text: >-
+                  U-00 卡套与门禁、中控记录并排投影：卡套标签“无讼办主任邬讼专用”，
+                  缓存在 3 号舱强制握手 ×3、验收模式确认 ×1；外壳有邬讼右手拇指指纹；
+                  23:05:10 邬讼持卡入中控室，03 号台 23:07—23:09 U-00 在线，23:12:40 离开。
+              - type: dialogue
+                speaker: wusong
+                emotion: shock
+                text: 我……我只是去中控室检查设备！对，例行检查系统，难道检查也有罪？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 例行检查需要 23:02 领氯化钾？需要把压力从 25N 调到 42N？需要 23:12 走后两分钟清缓存？
+                  邬主任，你检查的不是设备，是贺解还有没有气。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：邬讼 23:05:10 持 U-00 进入中控室，03 号台于 23:07—23:09 强制握手，23:12:40 离开。证人继续。
+            wrongText: U-00 仅邬讼持有，卡套缓存三次 3 号舱强制握手，门禁与 03 号台记录证明其 23:05—23:12 在中控室操作。用 U-00 卡套击穿“卡被复制、与我无关”。
+            penalty: 1
+          - statement: c14_t12_s4
+            evidence: c14_handshake_manual
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 手套没问题？说明书原装采血针只有 0.1 厘米、只取指尖一滴血，须双人确认；
+                  U-00 可远程“强制握手”，正常上限 3 次；警告栏明确“严禁改装针头长度或接入注射药管”！
+                  实际手套被换成 3 厘米注射针并接氯化钾药管，内衬还有你的指纹！
+              - type: narration
+                text: >-
+                  《自动握手椅说明书》与手套检测投影：原装采血针 0.1 厘米、只取指尖一滴血；
+                  U-00 可远程强制握手，正常上限 3 次；警告栏“严禁改装针头长度或接入注射药管”；
+                  实测针头 3 厘米、接药管卡槽并残留氯化钾，手套内衬邬讼指纹。
+              - type: dialogue
+                speaker: wusong
+                emotion: shock
+                text: 我、我只是想让她握得紧一点……贺解非要在直播上拆椅子，我只是想让他握不了手！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你想让他“握不了手”，所以把采血针换成 3 厘米针，把氯化钾接进药管槽。
+                  邬主任，这不是意外，是你亲手把“握手”改成了注射器。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：U-00 可远程强制握手，手套被违规改装为 3 厘米注射针并接氯化钾，与说明书完全背离。证人继续。
+            wrongText: 说明书写明原装仅 0.1 厘米采血、U-00 可强制握手且严禁改装针头或接药管；实测 3 厘米针头接氯化钾药管，内衬有邬讼指纹。用说明书击穿“手套没问题、只是意外”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: wusong
+            emotion: angry
+            text: 我抗议！我做了十五年调解工作，把回声市纠纷率降到全市最低！没有我，无讼城市根本建不起来！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 驳回。传签约员戚约与社区调解员郝婆，就急救箱、案卷与第 0 号握手作最后陈述。
+      - type: narration
+        text: >-
+          戚约和郝婆再次一同站上证人席。法庭主屏亮起 3 号舱的运行曲线，中央证物台上摆着改装手套、
+          氯化钾空瓶、第 0 号协议与贺解那枚封条完整的调解记录仪胸针。旁听席安静下来，
+          小柯把贺解的旧调解员徽章握在掌心。
+      - type: testimony
+        id: c14_t13
+        title: 戚约与郝婆的证言 · 空白协议是贺解自己打印的
+        speaker: qiyue
+        health: 4
+        consult: 戚约说氯化钾一支没少、没签过领用；郝婆说空白协议是贺解自己打印；戚约说手套除了贺解没人碰过。急救箱记录、第 0 号案卷、改装手套都能拆。
+        witnesses:
+          - { id: qiyue, name: 戚约 }
+          - { id: haopo, name: 郝婆 }
+        statements:
+          - id: c14_t13_s1
+            speaker: qiyue
+            witness: qiyue
+            text: 急救箱里的氯化钾一支都没少，我也从没替邬主任签过什么领用登记。
+            hint: 急救箱清单与实存相差几支？23:02 领用登记残痕写着什么？箱盖有谁的指纹？
+            reactions:
+              - { speaker: haopo, text: 戚约，你昨天不是说箱子没少吗？怎么今天又…… }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sweat
+                text: 我真的没签过！是邬主任自己拿的，他让我把登记本递过去，我哪敢看他写了什么……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不敢看，却敢替他记成“盘点完好”。戚约，你替他遮的不是一页纸，是两条人命。
+          - id: c14_t13_s2
+            speaker: haopo
+            witness: haopo
+            text: 第 0 号案卷里那些空白协议，是贺解自己打印的，跟邬主任和系统没关系。
+            hint: 13 份协议签名栏是什么状态？贺解在案卷上写了什么批注？这些协议是谁生成的？
+            reactions:
+              - { speaker: qiyue, text: 郝婆，贺老师都不在了，你就别替他揽了…… }
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 贺解是调解员，他自己也会用打印机。说不定他就是想造几份空白协议，好去举报……
+              - type: dialogue
+                speaker: chenmo
+                text: 郝婆，伪造协议对贺解有什么好处？他一个举报人，需要自己造 13 份空协议再自己拆穿？
+          - id: c14_t13_s3
+            speaker: qiyue
+            witness: qiyue
+            text: 3 号舱的手套一直锁在舱里，除了贺解没人能碰到，更不可能有人提前改装。
+            hint: 手套内衬有谁的指纹？采血针被换成什么？针座药管卡槽残留什么？
+            reactions:
+              - { speaker: haopo, text: 手套锁在舱里，钥匙不是只有包队长和调解员有吗？ }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 手套是 3 号舱专用，只有贺老师能打开舱内设备柜，我们签约员都碰不到。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你碰不到，不代表邬主任碰不到。他手里的 U-00，连人工确认都能关，何况一个设备柜。
+        rules:
+          - statement: c14_t13_s1
+            evidence: c14_medical_kit
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 一支没少？急救箱清单写明两支 10% 氯化钾，箱内两个卡位全空！
+                  23:02 领用登记被撕，残痕“领用人：邬”，箱盖有邬讼左手拇指指纹，现场空瓶与箱内剩余药管同批号！
+              - type: narration
+                text: >-
+                  急救箱勘验投影：清单 2 支、实存 0 支；23:02 领用登记被撕，残痕“领用人：邬”；
+                  箱盖邬讼左手拇指指纹；箱内同批号药管与 3 号舱现场空瓶“KCL-240404”一致。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: 又是邬主任……他让我递登记本的时候，已经把药拿走了。我替他撒了一次谎，
+                  就得替他撒第二次。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：急救箱缺失两支氯化钾，领用残痕及指纹指向邬讼，戚约所谓“没少、没签过”不成立。证人继续。
+            wrongText: 急救箱 23:02 少两支氯化钾，领用登记残痕“领用人：邬”，箱盖有邬讼指纹，现场空瓶与箱内药管同批号。用急救箱击穿“一支没少、没签过”。
+            penalty: 1
+          - statement: c14_t13_s2
+            evidence: c14_zero_case_file
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 贺解自己打印？第 0 号案卷夹层有 13 份自动生成的“握手成功”协议，
+                  签名栏为空或复制粘贴，时间集中在 22:58—23:10，地点全是 3 号舱！
+                  贺解逐页批注“无人到场，椅子自己握手；验收直播必须当场拆椅”！
+              - type: narration
+                text: >-
+                  《第 0 号案卷》投影：13 份“握手成功”协议，当事人签名栏空白或复制粘贴；
+                  第 0 号当事人栏空白，握手时间 23:08:50；生成时间均在夜间自动验收模式开启后；
+                  贺解逐页批注“无人到场，椅子自己握手；验收直播必须当场拆椅”。
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 我……我是怕贺解死了还被人说成造假，才想把协议推到他身上。是我糊涂。
+                  他明明是那个要把椅子拆给大家看的人。
+              - type: dialogue
+                speaker: chenmo
+                text: 造假的人不会把假协议留在自己柜子里，还一页页写批注。贺解是在替全城留证据。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 份空白协议系系统在夜间验收模式下自动生成，非贺解打印伪造。证人继续。
+            wrongText: 第 0 号案卷内 13 份协议签名栏空白或复制粘贴，时间集中在 22:58—23:10，贺解批注“无人到场，椅子自己握手”。用案卷击穿“贺解自己打印”。
+            penalty: 1
+          - statement: c14_t13_s3
+            evidence: c14_glove_needle
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 没人能碰？手套检测：原装 0.1 厘米采血针被换成 3 厘米注射针，针座接药管槽残留氯化钾；
+                  缝线二次缝合；内衬提取到邬讼右手拇指指纹！
+              - type: narration
+                text: >-
+                  手套检测报告投影：采血针被换成 3 厘米不锈钢注射针；针座连接透明软管与药管卡槽，
+                  残留 10% 氯化钾；缝线有人工拆改；内衬有邬讼右手拇指指纹；
+                  与贺解虎口 3 厘米刺入伤完全吻合。
+              - type: dialogue
+                speaker: qiyue
+                emotion: sad
+                text: 手套里有邬主任的指纹……他不仅碰过，还亲手改过。我们都被他当成“系统自动”的一部分。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：3 号舱手套由邬讼改装，针头长 3 厘米并接氯化钾药管，内衬有其指纹。证人继续。
+            wrongText: 手套被换成 3 厘米注射针并接氯化钾药管，缝线拆改，内衬有邬讼右手拇指指纹，与贺解虎口伤吻合。用改装手套击穿“除了贺解没人碰过”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: haopo
+            emotion: normal
+            text: 审判长，我郝婆今天把话说清楚：那些空白协议不是贺解造的，是机器造的，是有人拿机器害人。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传戚约与郝婆，就第 0 号握手的最后 1.5 秒作最后陈述。
+      - type: narration
+        text: >-
+          戚约和郝婆没有下证人席。法警把 3 号舱的运行曲线放大到主屏，又把贺解那枚调解记录仪胸针
+          接上离线读取器。胸针封条完整，读取进度条停在“1.5 秒”。
+      - type: testimony
+        id: c14_t14
+        title: 戚约与郝婆的证言 · 第 0 号握手的最后 1.5 秒
+        speaker: qiyue
+        health: 4
+        consult: 戚约说舱内广播只有预录提示音、胸针录不到最后半秒；郝婆说贺解被握住时已没气、没留话。预录素材、运行日志、调解记录仪胸针都能拆。
+        witnesses:
+          - { id: qiyue, name: 戚约 }
+          - { id: haopo, name: 郝婆 }
+        statements:
+          - id: c14_t14_s1
+            speaker: qiyue
+            witness: qiyue
+            text: 3 号舱广播里只会播放预录的“握手成功，情绪指数 98”，绝不会有邬主任实时喊话，更不会说“零判决”。
+            hint: 调解记录仪胸针录到 23:08:51 的男声说了什么？声纹比对是谁？中控日志何时开启实时广播？
+            reactions:
+              - { speaker: haopo, text: 广播里不就是那句“握手成功”吗？哪有什么零判决…… }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: sweat
+                text: 预录提示音都是标准女声，内容是“握手成功，情绪指数 98”。不可能有男声，更不会提判决。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 标准女声不会说“验收通过”。戚约，广播里那段男声，声纹已经比对出来了。
+          - id: c14_t14_s2
+            speaker: haopo
+            witness: haopo
+            text: 贺解被握手椅握住时已经没气了，什么都没来得及做，更不可能留下什么最后的话。
+            hint: 3 号舱日志几点完成握手、几点生命体征报警？中间相隔多久？
+            reactions:
+              - { speaker: qiyue, text: 对，23:09:10 报警时人已经不行了，之前应该早就没意识了…… }
+            press:
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 我进去时他都没气了。被椅子握了那么久，肯定早就昏过去了，哪还能说话。
+              - type: dialogue
+                speaker: chenmo
+                text: 握了十二秒，报警在二十三秒后。郝婆，这二十三秒里，他未必没有意识。
+          - id: c14_t14_s3
+            speaker: qiyue
+            witness: qiyue
+            text: 就算贺解戴着调解记录胸针，那东西也录不到最后半秒，更不可能录到邬讼说“握手成功，零判决”。
+            hint: 胸针背面刻着什么？封条是否完整？离线缓存能录多久？录音里 23:08:51 是谁的声音、说了什么？
+            reactions:
+              - { speaker: haopo, text: 胸针？不就是个奖章吗？怎么还能录音…… }
+            press:
+              - type: dialogue
+                speaker: qiyue
+                emotion: normal
+                text: 胸针是颁奖纪念品，就算有录音也早该没电了。而且贺老师倒下时，胸针又没对着广播。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没对着广播，却贴着他的胸口。戚约，最后 1.5 秒不是用耳朵“对着”录的。
+        rules:
+          - statement: c14_t14_s1
+            evidence: c14_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 预录提示音是女声？素材库里预录文件音轨确实是合成配音，可 23:08:51 中控日志
+                  显示 3 号舱实时广播开启十五秒；贺解胸针录到的男声说“握手成功，零判决，验收通过”！
+              - type: narration
+                text: >-
+                  预录素材音轨与胸针录音对照投影：预录素材为合成配音“握手成功，情绪指数 98”；
+                  中控日志 23:08:51“3 号舱舱内广播·实时开启 15 秒”；
+                  胸针录音 23:08:51 男声“握手成功，零判决，验收通过”，声纹比对邬讼。
+              - type: dialogue
+                speaker: qiyue
+                emotion: shock
+                text: 实时广播十五秒……所以我听到的“握手成功”后面，还有邬主任的“零判决”？
+                  难怪他 23:12 让我统一口径，说手套的事一个字都别提。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:08:51 邬讼通过中控实时广播说出“握手成功，零判决，验收通过”，声纹比对一致。证人继续。
+            wrongText: 预录素材是合成女声，但中控日志 23:08:51 开启实时广播 15 秒，胸针录到邬讼男声“握手成功，零判决，验收通过”。用预录素材与录音对照击穿“只有预录提示音”。
+            penalty: 1
+          - statement: c14_t14_s2
+            evidence: c14_mediation_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 早就没气？运行日志：23:08:47 第三次握手完成，23:09:10 才报警“脉搏骤停”，
+                  中间隔了 23 秒！贺解在 23:08:47 到 23:08:52 之间仍有感知，虎口被刺入时他还活着！
+              - type: narration
+                text: >-
+                  3 号舱运行日志投影：23:08:47 握手椅自动合拢完成握手；
+                  23:08:49 药管卡槽机械推注；23:08:51 舱内实时广播；23:09:10 生命体征报警“脉搏骤停”。
+                  从握手完成到报警共 23 秒，贺解并非在握手前已死亡。
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 原来他是在被握着的时候……被打了那一针。我还说他早就没气了，
+                  我是怕别人说他留下的话不算数……
+              - type: dialogue
+                speaker: chenmo
+                text: 留下的不是“话”，是机器记录。贺解活着感受到的最后 1.5 秒，现在由胸针替他说。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：贺解于 23:08:47—23:08:51 被握手并注射时仍有生命体征，23:09:10 死亡。证人继续。
+            wrongText: 运行日志显示 23:08:47 完成握手、23:09:10 才报脉搏骤停，间隔 23 秒，贺解被注射时仍活着。用运行日志击穿“握住时已没气”。
+            penalty: 1
+          - statement: c14_t14_s3
+            evidence: c14_mediator_mic
+            turnabout: C-R70
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 录不到最后半秒？胸针背面刻着“调解记录仪·离线缓存最后 1.5 秒”，封条完整未拆！
+                  23:08:47 手套合拢；23:08:49 三厘米针刺入虎口、药管推注；23:08:51 邬讼声音：
+                  “握手成功，零判决，验收通过。”声纹比对就是邬讼本人！
+              - type: narration
+                text: >-
+                  贺解调解记录仪胸针音频与声纹鉴定投影：封条完整，离线缓存最后 1.5 秒；
+                  23:08:47 手套自动合拢“咔哒”；23:08:49 3 厘米针刺入虎口，药管卡槽机械推注；
+                  23:08:51 邬讼声音“握手成功，零判决，验收通过”，声纹匹配邬讼；
+                  同步记录薄荷烟草味、旧机油味、清咽含片苦味等五感数据。
+              - type: dialogue
+                speaker: qiyue
+                emotion: sad
+                text: 是邬主任的声音……他一边看着贺老师被针扎，一边对着广播说“验收通过”。
+                  就为了 00:00 那场直播，就为了 1500 万股权。
+              - type: dialogue
+                speaker: haopo
+                emotion: sad
+                text: 贺解最后留下的不是“没事”，是“零判决”。他到死都在替我们记着这三个字。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：胸针最后 1.5 秒完整记录强制握手、针头推注及邬讼“握手成功，零判决，验收通过”的声纹。证词更新在案。
+            wrongText: 胸针封条完整，离线缓存最后 1.5 秒：23:08:49 针头推注，23:08:51 邬讼声纹“握手成功，零判决，验收通过”。用记录仪胸针击穿“录不到最后半秒”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: haopo
+            emotion: normal
+            text: 审判长，贺解最后 1.5 秒我听见了。他说得很清楚：零判决。不是零犯罪。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。现在，请被告方对贺解的调解记录仪胸针进行最后 1.5 秒重建。
+      - type: breakdown
+        speaker: wusong
+        text: 不可能！我明明只说了“验收通过”……那枚胸针怎么会在录音？！贺解明明已经死了！
+          一个死人的胸针，怎么能比我这个活人还说得多！！
+      - type: narration
+        text: >-
+          邬讼双手撑在证人台上失控大喊，胸前的“握手主任”金徽章崩开别针，掉在地上滚到小柯脚边。
+          旁听席上，小柯弯腰捡起徽章，放在贺解的旧调解员胸针旁边。技术席将记录仪接上法庭主屏，
+          屏幕跳出五组未剪辑的感官记录，标着“视觉、听觉、触觉、嗅觉、味觉”。
+          麦秆戴上耳机，把音量旋钮推到最大：“贺解，现在轮到你作证。”
+      - type: mechanism
+        id: m_c14_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感重建贺解调解记录仪里最后 1.5 秒，别让任何人替他改口。
+        consult: 线索都在证物里：手套翻开的 3 厘米针头与药管、机械臂合拢声与“握手成功，零判决”、虎口刺痛与药液冰凉、邬讼袖口的薄荷烟草味、熬夜含的清咽含片苦味。
+        rounds:
+          - prompt: 视觉：贺解最后 1.5 秒看见的是什么？
+            sense: 视觉
+            correct: [v_glove]
+            hint: 他当时右手被什么握住？手套掌心翻过来露出什么？舱门玻璃映出谁？
+            targets:
+              - { id: v_glove, name: 黑色手套掌心翻开，3 厘米针头闪着冷光，透明软管连着半空药管，舱门玻璃映出邬讼按住广播键的影子, desc: 与手套检测、药管残留及中控广播记录吻合 }
+              - { id: v_ceiling, name: 3 号舱天花板上的“握手即和”灯牌, desc: 灯牌一直亮着，但不是最后 1.5 秒的关键 }
+              - { id: v_chair, name: 对面空着的第二把握手椅, desc: 3 号舱只有贺解一人，对面没有椅子 }
+              - { id: v_window, name: 窗外广场舞队正在排练, desc: 3 号舱无外窗，且时值深夜 }
+            success:
+              - type: narration
+                text: 视觉重建：贺解看见右手被黑色手套握住，掌心翻开处露出 3 厘米注射针与药管；舱门玻璃上映出邬讼按住广播键的影子——那不是系统，是人。
+          - prompt: 听觉：针头刺入前后，贺解听见了什么？
+            sense: 听觉
+            correct: [a_voice]
+            hint: 手套机械臂合拢时有什么声音？广播里邬讼说了哪三个词？
+            targets:
+              - { id: a_voice, name: 机械臂“咔哒”合拢、针头刺入的轻响，随后广播里邬讼说“握手成功，零判决，验收通过”, desc: 与胸针录音及声纹鉴定一致 }
+              - { id: a_music, name: 调解中心大厅播放《握手即和》主题曲, desc: 3 号舱广播当时为实时喊话，未播放主题曲 }
+              - { id: a_bell, name: 调解中心整点报时钟声, desc: 23:08 并非整点 }
+              - { id: a_choir, name: 旁听市民齐声鼓掌, desc: 当时 3 号舱无人旁听 }
+            success:
+              - type: narration
+                text: 听觉重建：先是手套机械臂“咔哒”合拢、针头刺入虎口的轻响，紧接着广播里响起邬讼的声音：“握手成功，零判决，验收通过。”
+          - prompt: 触觉：针头刺入后，贺解身体感到什么？
+            sense: 触觉
+            correct: [t_hand]
+            hint: 针扎在哪里？氯化钾推入后心脏会有什么反应？手套有什么变化？
+            targets:
+              - { id: t_hand, name: 右手虎口一阵锐痛，冰凉药液沿静脉上行，胸口突然灼烧、心跳失控，手套越收越紧, desc: 与虎口 3 厘米针眼、血钾 9.8 及手套 42N 强制握手吻合 }
+              - { id: t_wrist, name: 手腕被绳子勒住, desc: 尸检无束缚伤 }
+              - { id: t_back, name: 后背撞上墙壁, desc: 现场无碰撞痕迹 }
+              - { id: t_burn, name: 手指碰到滚烫蒸汽管, desc: 3 号舱无蒸汽管 }
+            success:
+              - type: narration
+                text: 触觉重建：虎口一阵锐痛，冰凉药液沿静脉上行；胸口骤然灼烧，心跳像被一只手攥停。黑手套仍以 42N 力度收拢，十二秒没有松开。
+          - prompt: 嗅觉：贺解倒下前闻到什么气味？
+            sense: 嗅觉
+            correct: [s_tobacco]
+            hint: 邬讼隔着广播麦克风靠近时，身上带着什么味道？胸针还录到了旧机油味。
+            targets:
+              - { id: s_tobacco, name: 邬讼袖口传来的薄荷烟草味，混着广播麦克风的旧机油味, desc: 与记录仪五感数据一致 }
+              - { id: s_bread, name: 奶油泡芙的甜腻香味, desc: 3 号舱不允许带食物 }
+              - { id: s_gas, name: 浓烈煤气味, desc: 现场无燃气设备 }
+              - { id: s_flower, name: 调解中心花篮的花香味, desc: 3 号舱密闭无花篮 }
+            success:
+              - type: narration
+                text: 嗅觉重建：一股薄荷烟草味从广播麦克风方向压下来，混着旧机油的金属气——邬讼凑近麦克风说话时，味道先一步进了 3 号舱。
+          - prompt: 味觉：贺解口腔里最后残留着什么味道？
+            sense: 味觉
+            correct: [g_lozenge]
+            hint: 他熬夜守夜时含了什么？胸针五感记录里的苦味来自哪里？
+            targets:
+              - { id: g_lozenge, name: 清咽含片的苦味，混着虎口注射后泛上来的铁锈般药味, desc: 与现场桌上清咽含片及记录仪五感数据一致 }
+              - { id: g_coffee, name: 浓咖啡的焦苦味, desc: 桌上只有清咽含片，没有咖啡 }
+              - { id: g_wine, name: 烈酒的辛辣味, desc: 现场无酒瓶，毒物筛查阴性 }
+              - { id: g_milk, name: 奶油泡芙的奶香味, desc: 贺解当晚没有进食泡芙 }
+            success:
+              - type: narration
+                text: >-
+                  味觉重建：清咽含片的苦味里泛起一丝铁锈般的药味——他还含着含片，想着零点直播拆椅。
+                  1.5 秒结束，胸针录音停止，屏幕上最后定格的是翻开的黑手套、3 厘米针头与邬讼按着广播键的手。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：23:08:47 握手椅第三次强制合拢；23:08:49 3 厘米针刺入虎口并推注氯化钾；
+              23:08:51 邬讼广播“握手成功，零判决，验收通过”；23:09:10 贺解死亡。
+              最后 1.5 秒里没有心梗，只有被调到 42N 的握手、冰凉的氯化钾和那句冷酷的“零判决”。
+      - type: narration
+        text: >-
+          五感画面定格在“握手成功，零判决，验收通过”上。旁听席上，小柯把贺解的旧调解员徽章贴在胸口；
+          戚约低下头，郝婆抬手抹了一把眼睛。麦秆把透明证物袋逐一放回证物台：
+          第 0 号协议、改装手套、U-00 卡套、急救箱记录、预录素材硬盘、贺解记录仪胸针与“无讼城市”采购合同。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许被告方进行最终辩论。本庭设市民观察团十二席，请被告方用证据回答：
+          贺解之死，是系统故障、管理疏忽，还是谋杀。
+      - type: mechanism
+        id: m_c14_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】观察团十二席仍有人相信“系统故障、邬讼只是管理疏忽”。指出六组矛盾，翻转全部 12 票。
+        votes: 12
+        consult: 六组矛盾：2.4 亿元合同与 1500 万股权动机、U-00 行动轨迹、改装手套氯化钾与尸检、第 0 号协议与预录视频、三证人翻供与记录仪闭环、贺解最后 1.5 秒。
+        rounds:
+          - prompt: 第一组矛盾：邬讼只是项目负责人，有杀贺解的动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: “无讼城市”合同总额 2.4 亿元，验收前须 100% 握手率、零判决；追加 5000 万的 30% 即 1500 万股权归邬讼；贺解 00:00 直播拆椅将致合同 0 元回购并追责 }
+              - { id: d2, name: 邬讼只拿固定工资，项目验收与个人收益无关 }
+              - { id: d3, name: 贺解的举报信只是草稿，3.8 万人直播不足为虑 }
+            success:
+              - type: narration
+                text: 翻转 2 票：贺解 00:00 直播拆椅将公开第 0 号协议与自动握手，直接毁掉 100% 握手率对赌，邬讼的 2.4 亿合同与 1500 万股权归零，杀人动机明确。
+          - prompt: 第二组矛盾：邬讼 23:00 以后一直在办公室吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 23:02 从急救箱取两支氯化钾；23:05:10 持 U-00 进中控室；03 号台 23:07—23:08 三次强制握手 25N→35N→42N；23:12:40 离开；23:14 清缓存 }
+              - { id: d5, name: U-00 卡被黑客复制，邬讼一直在办公室写总结 }
+              - { id: d6, name: 3 号舱门反锁没人进去，所以中控室不可能远程操作 }
+            success:
+              - type: narration
+                text: 翻转 2 票：门禁、U-00 卡套与 03 号台日志构成 23:02—23:12 完整轨迹；门锁拦住的是人，拦不住 U-00 远程强制握手。
+          - prompt: 第三组矛盾：贺解死于情绪激动心梗，还是改装手套注射氯化钾？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 尸检示虎口 3 厘米刺入伤、血钾 9.8、心脏无梗死、死亡 23:09:10；手套采血针被换成 3 厘米注射针并接氯化钾药管，内衬邬讼指纹；初检“心梗”系 23:15 邬讼来电后伪造 }
+              - { id: d8, name: 初检记录写“情绪激动诱发心源性猝死”，说明贺解是自然死亡 }
+              - { id: d9, name: 虎口红点只是蚊虫叮咬，氯化钾少两支与本案无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：初检“心梗”系医正受邬讼电话及利益许诺伪造；尸检高钾、虎口针眼、改装手套氯化钾与急救箱指纹完全咬合。
+          - prompt: 第四组矛盾：第 0 号协议是现场签署，握手抓拍是真的吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 老K、王老板 22:45:20 已离开；第 0 号协议水印生成于 23:08:50；握手视频原名“通用素材.mp4”创建于 22:30，无真实指纹、合成配音；第 0 号案卷有 13 份空白签名自动协议 }
+              - { id: d11, name: 老K与王老板 22:40 亲手握手，抓拍里就是他们的手 }
+              - { id: d12, name: 空白协议是贺解自己打印，用来栽赃系统 }
+            success:
+              - type: narration
+                text: 翻转 2 票：当事人离开 23 分钟后协议才生成，抓拍来自提前创建的通用素材；13 份空白签名协议证明系统在无人到场时批量“握手”。
+          - prompt: 第五组矛盾：戚约、郝婆、医正的翻供只是记错，还是受到指使与压力？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 戚约 23:00 短信被邬讼指使切夜间模式并统一口径；郝婆记录本 22:50 记贺解托付第 0 号案卷；医正 23:15 接邬讼电话改心梗；包打听 23:20 开门见手套针眼 }
+              - { id: d14, name: 三人只是年纪大或记性差，证言不可信 }
+              - { id: d15, name: 邬讼从未指使任何人，戚约、医正是自愿帮忙 }
+            success:
+              - type: narration
+                text: 翻转 2 票：短信、记录本、初检备注、门禁与急救箱记录层层印证，翻供不是记错，而是被物证逼回事实。
+          - prompt: 第六组矛盾：没有目击者，能证明是邬讼亲手杀死贺解吗？
+            correct: [d16]
+            votes: 2
+            targets:
+              - { id: d16, name: 贺解调解记录仪胸针封条完整，最后 1.5 秒五感：黑手套翻开 3 厘米针头与药管、机械合拢声与邬讼广播“握手成功，零判决，验收通过”、虎口锐痛、薄荷烟草味；与日志、尸检、声纹全部吻合 }
+              - { id: d17, name: 胸针录音可能被剪辑，不能作为死者最后记忆 }
+              - { id: d18, name: 贺解在握手前已昏迷，胸针只录到环境杂音 }
+            success:
+              - type: narration
+                text: 翻转 2 票：胸针封条完整、离线录音 1.5 秒，五感重建与运行日志、尸检、声纹、中控广播闭环，锁定邬讼为直接凶手。
+        success:
+          - type: narration
+            text: >-
+              十二票全部翻转。观察团席上，一位社区调解员代表站起来，把“零判决”纸牌翻到背面，
+              上面手写着一行字：“握手要两只手都愿意。”
+              “我们十二个人，没多出一票，也没少一票。十二票说：贺解不是心梗，是被一把被改装的椅子握死的；
+              第 0 号协议不是和解，是有人提前替所有人说了‘同意’。零判决不是政绩，是有人替我们把嘴捂上。”
+      - type: verdict
+        result: guilty
+        title: 邬讼故意杀人、伪造证据、破坏计算机信息系统与诈骗罪名成立；无讼城市“握手即和”系统废止
+        text: >-
+          本庭宣判：一、被告邬讼犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，
+          数罪并罚，移交司法机关执行；二、撤销“无讼城市·握手即和共享调解”2.4 亿元采购合同与上市对赌协议，
+          追缴邬讼违法所得，并按合同 0 元回购条款处理；三、“握手即和”自动调解系统即刻废止，
+          已生成的 13 份自动握手协议与第 0 号协议全部作废，老K与王老板的纠纷按 22:40 真实调解笔录重新处理；
+          四、医正初检造假、戚约违规切换夜间模式并统一口径、包打听失职等行为，依各自责任另案处理，
+          主动交代者依法从轻；五、第 0 号协议、改装握手手套、U-00 卡套、预录通用素材与贺解记录仪胸针
+          作为本案永久证物封存。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：握手是为了让人言和，不是为了让机器替人点头；调解可以追求零判决，不能追求零活人。闭庭。
+        effect: shake
+      - type: dialogue
+        speaker: wusong
+        emotion: sad
+        text: 我调解了十五年纠纷，最后却输给一枚胸针，和一把自己改过的椅子……
+      - type: dialogue
+        speaker: haopo
+        emotion: normal
+        text: 邬主任，握手要两只手都愿意。你只伸了一只手，另一只，是机器替你硬按上去的。
+      - type: dialogue
+        speaker: qiyue
+        emotion: sad
+        text: 我会去作证，把签约员守则改掉。夜间模式不该关掉人工确认，账号也不该替人签字。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 走吧，小柯。天亮了——“无讼城市”的横幅可以摘了，但贺解最后 1.5 秒，我们替他留住了。
+      - type: goto
+        scene: c14_epilogue
+  - id: c14_epilogue
+    title: 第十四章·尾声：握手要两只手都愿意
+    background: bg_c9_final_court
+    day: 30
+    location: 回声市·无讼仲裁法庭
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】宣判次日清晨，共享调解中心门口那排自动握手椅被逐一拆下，搬进仓库。
+          大厅的巨幅“零判决”横幅换成了两行朴素的字：“握手要两只手都愿意，调解要每一句都听得见。”
+          3 号握手舱门口，郝婆带着社区街坊重新贴了一张告示：
+          “本调解室只提供椅子、热水和耳朵，不提供会自动握手的手套。”
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 本庭记录：邬讼犯故意杀人、伪造证据、破坏计算机信息系统与诈骗罪，数罪并罚，已移送司法机关；
+          “无讼城市”2.4 亿元采购合同与对赌协议撤销，自动握手系统永久废止，13 份自动握手协议与第 0 号协议全部作废。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 监督检察官补充记录：老K与王老板的纠纷按 22:40 真实调解笔录重新处理；医正初检造假、
+          戚约违规操作、包打听失职另案处理；第 0 号协议、改装手套、U-00 卡套、预录素材与贺解记录仪胸针永久封存。
+      - type: narration
+        text: >-
+          老K和王老板在调解中心门口重新握了一次手，这次没有黑手套，也没有协议打印机。
+          王老板带了一袋新烤的奶油泡芙，老K捏着鼻子收下，说“奶油香勉强算舞台效果”。
+          包打听换回普通保安制服，站在门口提醒每位来调解的市民：先看清对面是谁，再决定握不握。
+          戚约把夜间模式操作流程改成“必须双人在场”，在每一页末尾手写“人工确认不得关闭”。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从第一章的租鸽小票，到今天的《贺解调解记录仪胸针》，我们一共收了 255 件证物。
+          拆过会说话的死者、失窃的月亮、十二个陪审员、十三票的假陪审团，也拆过一把会自己握手的椅子。
+          这一次，我们终于把“第 0 号握手”从系统记录里还原成了一个人。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: smile
+        text: 我把贺解的胸针正式编目了，编号 14-001；第 0 号案卷也做了原件封存。
+          档案库新加的规矩是：所有自动生成的协议必须标注“无人到场”，谁再想替当事人握手，先过我这一关。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 社区喜剧班今晚照常开课。新段子叫《自动握手》：椅子替人握手，握完还问“情绪指数 98，您满意吗？”
+          台下观众齐声回它：满意个啥，我手都没伸！
+      - type: dialogue
+        speaker: haopo
+        emotion: smile
+        text: 我回社区调解队了。以后谁再吵架，我先让他们自己倒杯茶、自己坐稳，谁也不许替谁点头。
+      - type: narration
+        text: >-
+          小柯把贺解的旧调解员徽章和那枚封条完整的记录仪胸针并排放进证物柜，
+          柜门内侧贴着新守则：“不替活人签字，不替死人握手，不替任何人说‘我同意’。”
+          窗外，回声市法院的晨钟敲响十二下，一下不多，一下不少；社区调解中心门口，两只真正的手握在一起，
+          没有打印协议，也没有“零判决”的横幅。阳光落在掌纹上，温热而清楚。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 贺叔叔，你听见了吗？第 0 号协议作废了，十三份空协议也作废了。
+          你最后 1.5 秒没说完的话，我们替你完整地说完了。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 调解可以没有判决，但不能没有真相；系统可以提高效率，但不能替任何人提前握手。
+          本庭最后确认：第十三章与第十四章的每一份协议、每一段录音，都以完整面目入卷。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，走吧。下一场案子还长着呢——但只要有人想让椅子替人握手，我们就把那只手套翻过来给全城看。
+      - type: narration
+        text: >-
+          无讼仲裁法庭的大门缓缓打开，阳光落在“握手要两只手都愿意”的新木牌上。
+          贺解的记录仪胸针与第 0 号协议并排封存，证物柜标签写着“不得代签、不得自动握手、不得关闭人工确认”。
+          回声市的调解中心第一次不再数握手次数：两只手伸出来，两个人都点头，才叫握手；
+          一个人没伸手，另一只，不能由机器替他按下去。
       - type: end
-        title: 第十三章完成 · 十二人十二票，一票也不多
+        title: 第十四章完成 · 握手要两只手都愿意
         ending: true_end
         text: >-
-          盲审复诵庭宣判：祁声犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
-          “无人陪审·齐声复诵系统”3 亿元采购合同与上市对赌协议撤销，系统永久废止，全部第 13 票作废。
-          首例盲审“毒奶油案”因投票程序被操纵，阿满无罪释放；医正、阿代、包打听等依责任另案处理。
-          第 13 票预录母带、U-01 最高权限密钥卡套、聂断复诵扣与唱票机作为永久证物封存，
-          聂断的复核报告收入未剪辑原片阅览室，编号 13-001。回声市确立“陪审团不得代投、录音不得合成、票数不得补位”的司法守则，
-          十二人十二票成为此后每一场盲审庭审的起点。
+          无讼仲裁庭宣判：邬讼犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
+          “无讼城市·握手即和共享调解”2.4 亿元采购合同与上市对赌协议撤销，自动握手系统永久废止，
+          13 份自动握手协议与第 0 号协议全部作废。老K与王老板的纠纷按真实笔录重新处理；
+          医正、戚约、包打听等依责任另案处理。第 0 号协议、改装握手手套、U-00 卡套、预录通用素材与
+          贺解调解记录仪胸针作为永久证物封存，胸针编入未剪辑原片阅览室编号 14-001。
+          回声市确立“不得代签、不得自动握手、不得关闭人工确认”的调解守则，
+          握手要两只手都愿意，成为此后每一场调解的起点。

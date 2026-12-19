@@ -4,8 +4,8 @@
  * 输入：stories/line-{a,b,c}/story.yaml
  * 输出：assets/evidence/line-a|b|c/、assets/portraits/line-a|b|c/、assets/backgrounds/line-a|b|c/、
  *       assets/story-manifest.json、assets/preview-story.html
- * 说明：证物 id 与 story.yaml 一一对应；立绘复用 W-05 高精度 rig（Round 11：12 表情 / 416+ path / 46 渐变 / 三档差异 ≥0.90 / 立绘表情与姿态微差分精修 / 表情微差分）；
- *       背景含五级景深层与 Round 11 纵深层次增强，调查段追加第 11 级深层证物聚焦。
+ * 说明：证物 id 与 story.yaml 一一对应；立绘复用 W-05 高精度 rig（Round 12：12 表情 / 432+ path / 50 渐变 / 三档差异 ≥0.92 / 立绘表情与姿态微差分精修 / 表情微差分）；
+ *       背景含五级景深层与 Round 12 纵深层次增强，调查段追加第 12 级深层证物聚焦。
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -34,28 +34,28 @@ for (const cat of ["evidence", "portraits", "backgrounds"]) {
 
 const manifest = {
   generator: "tools/gen-story-assets.mjs",
-  version: 11,
+  version: 12,
   criteria: {
     evidencePerLineMin: 25,
     charactersPerLineMin: 12,
     emotionsPerCharacter: 12,
     portraitViewBox: "960x1280",
-    portraitMinPaths: 416,
-    portraitMinGradients: 46,
+    portraitMinPaths: 432,
+    portraitMinGradients: 50,
     portraitMinFilters: 9,
     tierDifferentiation: ["normal", "tense", "breakdown"],
     expressionVariants: ["normal", "smile", "angry", "shock", "sweat", "sad", "smug", "think", "doubt", "determined", "tense", "breakdown"],
     poseVariants: "4 court roles × 12 moods",
-    poseMicroDetail: "pose-micro-r7 + pose-micro-r8 + pose-micro-r9 + pose-micro-r10 + pose-micro-r11 (22 gesture micro paths + court-specific shoulder/sleeve/finger/weight trails + mood motion trail)",
-    tierDifferentiationMin: 0.90,
-    tierSignatureDetail: "tier-signature-r8 + tier-signature-r9 + tier-signature-r10 + tier-signature-r11",
-    backgroundDepthDetail: "depth-r7 + depth-r8 + depth-r9 + depth-r10 + depth-r11",
+    poseMicroDetail: "pose-micro-r7 + pose-micro-r8 + pose-micro-r9 + pose-micro-r10 + pose-micro-r11 + pose-micro-r12 (24 gesture micro paths + court-specific shoulder/sleeve/finger/weight trails + mood motion trail)",
+    tierDifferentiationMin: 0.92,
+    tierSignatureDetail: "tier-signature-r8 + tier-signature-r9 + tier-signature-r10 + tier-signature-r11 + tier-signature-r12",
+    backgroundDepthDetail: "depth-r7 + depth-r8 + depth-r9 + depth-r10 + depth-r11 + depth-r12",
     costumeLayers: ["robe", "coat", "apron", "skirt", "suit"],
     backgroundDepth: 5,
     backgroundLayers: ["depth-atmo", "depth-sky", "depth-far", "depth-mid", "depth-near", "depth-fore"],
     investigationFocus: true,
-    investigationFocusDepth: 11,
-    investigationClueDetail: "clue-r7 + clue-r8 + clue-r9 + clue-r10 + clue-r11",
+    investigationFocusDepth: 12,
+    investigationClueDetail: "clue-r7 + clue-r8 + clue-r9 + clue-r10 + clue-r11 + clue-r12",
     investigationBackgrounds: "every investigation scene must map to a declared background"
   },
   lines: []
@@ -154,11 +154,11 @@ function previewHtml(data) {
     '.moods{display:grid;grid-template-columns:repeat(6,1fr);gap:2px;background:#0a0807;border-radius:6px;overflow:hidden}.moods img{width:100%;height:auto;display:block}' +
     '.char h4{margin:8px 0 2px;font-size:13px;color:#f0e6d2}.char p{margin:0;font-size:11px;color:#a89d88}' +
     'nav a{color:#e8c878;margin-right:14px;text-decoration:none}a:hover{text-decoration:underline}</style></head><body>' +
-    '<header><h1>gavel-echo · 剧情线素材包（W-06 assets v8 · Round 11 高精度立绘、立绘表情与姿态微差分精修与深层证物聚焦）</h1>' +
+    '<header><h1>gavel-echo · 剧情线素材包（W-06 assets v8 · Round 12 高精度立绘、立绘表情与姿态微差分精修与深层证物聚焦）</h1>' +
     '<p>生成入口 <code>node tools/gen-story-assets.mjs</code> · 自检 <code>node tools/check-story-assets.mjs</code> · 全部 SVG 代码绘制、无外部位图/字体。</p>' +
     '<p><nav><a href="#summary">覆盖率总览</a><a href="#line-a">A 线</a><a href="#line-b">B 线</a><a href="#line-c">C 线</a></nav></p></header><main>' +
     '<section id="summary"><h2>覆盖率总览</h2><table><thead><tr><th>线</th><th>标题</th><th>证物</th><th>人物</th><th>立绘文件</th><th>背景</th><th>调查段</th></tr></thead><tbody>' +
-    rows + '</tbody></table><p class="meta">立绘：960×1280，单角色 12 表情（normal / tense / breakdown 三档核心 + smile / angry / shock / sweat / sad / smug / think / doubt / determined），每份 ≥416 path、46 渐变、9 滤镜；4 类法庭身份 × 12 种姿态变体、5 种服装 build Round 11 服装细节与法庭表情微差分升级，新增 `pose-micro-r11` 立绘姿态微差分精修层与三档 `tier-signature-r11` 结构签名精修层（Jaccard 差异 ≥0.90）。背景：1280×720，data-depth=5 五级景深（大气透视/天光远景剪影/体积光束/浮尘散景/地面光池倒影/双层虚化前景，六层容器）+ `depth-r7` / `depth-r8` / `depth-r9` / `depth-r10` / `depth-r11` 纵深层次增强，调查段追加 investigation-focus Round 11 第 11 级深层证物聚焦（多层放大镜/现场标尺/物证卡/线索连线/扫描网格/指纹弧线/条码标签/对焦框/法证对焦环/物证封签/证据链定位点/紫外取样斑/证物标签/弹道比对尺/痕迹取样夹/微距景深条/鲁米诺痕迹/物证封装袋/指印比对框/微距比例尺/纤维取样签/证物编号条码/血迹喷溅图谱/足迹石膏模/弹壳标记/物证链二维码/微距景深标尺/纤维采样刷）。证物：480×360，id 与 story.yaml 一一对应。</p></section>' +
+    rows + '</tbody></table><p class="meta">立绘：960×1280，单角色 12 表情（normal / tense / breakdown 三档核心 + smile / angry / shock / sweat / sad / smug / think / doubt / determined），每份 ≥432 path、50 渐变、9 滤镜；4 类法庭身份 × 12 种姿态变体、5 种服装 build Round 12 服装细节与法庭表情微差分升级，新增 `pose-micro-r12` 立绘姿态微差分精修层与三档 `tier-signature-r12` 结构签名精修层（Jaccard 差异 ≥0.92）。背景：1280×720，data-depth=5 五级景深（大气透视/天光远景剪影/体积光束/浮尘散景/地面光池倒影/双层虚化前景，六层容器）+ `depth-r7` / `depth-r8` / `depth-r9` / `depth-r10` / `depth-r11` / `depth-r12` 纵深层次增强，调查段追加 investigation-focus Round 12 第 12 级深层证物聚焦（多层放大镜/现场标尺/物证卡/线索连线/扫描网格/指纹弧线/条码标签/对焦框/法证对焦环/物证封签/证据链定位点/紫外取样斑/证物标签/弹道比对尺/痕迹取样夹/微距景深条/鲁米诺痕迹/物证封装袋/指印比对框/微距比例尺/纤维取样签/证物编号条码/血迹喷溅图谱/足迹石膏模/弹壳标记/物证链二维码/微距景深标尺/纤维采样刷/DNA 双螺旋标尺/微量物证采样盘/现场重建坐标网格/指纹比对刻度/时间轴物证链/弹道角度扇形）。证物：480×360，id 与 story.yaml 一一对应。</p></section>' +
     sections + '</main></body></html>\n'
   );
 }

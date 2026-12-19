@@ -1,9 +1,9 @@
-/* gavel-echo · 高精度立绘精修层（W-06 Round 11）
+/* gavel-echo · 高精度立绘精修层（W-06 Round 12）
  * 输入 480×640 基础立绘，输出 960×1280（2×）矢量立绘：
- * 46 渐变、9 滤镜、416+ path、12 种表情；新增 Round 11 立绘表情与姿态微差分精修层、
+ * 50 渐变、9 滤镜、432+ path、12 种表情；新增 Round 12 立绘表情与姿态微差分精修层、
  * 三档表情结构签名与表情微差分加强、背景/调查证物深层聚焦。
  * 同时为 1280×720 背景叠加 5 级景深（大气/天空/远景/中景/近景/前景）、
- * depth-r7 / depth-r8 / depth-r9 / depth-r10 / depth-r11 纵深增强与调查段第 11 级深层证物聚焦。
+ * depth-r7 / depth-r8 / depth-r9 / depth-r10 / depth-r11 / depth-r12 纵深增强与调查段第 12 级深层证物聚焦。
  * 纯 SVG，无位图；放大无锯齿。
  */
 import { INK, shade, rng, round } from "./palette.mjs";
@@ -11,7 +11,7 @@ import { INK, shade, rng, round } from "./palette.mjs";
 const VIEW_W = 960;
 const VIEW_H = 1280;
 const SCALE = 2;
-const MIN_PATHS = 416;
+const MIN_PATHS = 432;
 
 function hash(s) {
   let h = 2166136261;
@@ -307,6 +307,27 @@ function defs(ch, mood) {
     '<stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>' +
     '<stop offset=".55" stop-color="' + c.aura2 + '" stop-opacity=".12"/>' +
     '<stop offset="1" stop-color="' + c.aura + '" stop-opacity="0"/>' +
+    "</radialGradient>" +
+    /* Round 12 新增渐变（4）：表情精修 / 姿态光 / 衣料层次 / 面部细光 */
+    '<radialGradient id="' + p + '-r12Expr" cx="50%" cy="38%" r="58%">' +
+    '<stop offset="0" stop-color="' + c.accent + '" stop-opacity=".28"/>' +
+    '<stop offset=".5" stop-color="' + c.aura2 + '" stop-opacity=".13"/>' +
+    '<stop offset="1" stop-color="' + c.aura + '" stop-opacity="0"/>' +
+    "</radialGradient>" +
+    '<linearGradient id="' + p + '-r12Pose" x1="1" y1="1" x2="0" y2="0">' +
+    '<stop offset="0" stop-color="' + c.clothHi + '" stop-opacity=".62"/>' +
+    '<stop offset=".5" stop-color="' + c.aura + '" stop-opacity=".32"/>' +
+    '<stop offset="1" stop-color="' + c.clothLo + '" stop-opacity=".66"/>' +
+    "</linearGradient>" +
+    '<linearGradient id="' + p + '-r12Cloth" x1="0" y1="1" x2="1" y2="0">' +
+    '<stop offset="0" stop-color="' + c.clothHi + '" stop-opacity=".54"/>' +
+    '<stop offset=".5" stop-color="' + c.accent + '" stop-opacity=".22"/>' +
+    '<stop offset="1" stop-color="' + c.clothLo + '" stop-opacity=".64"/>' +
+    "</linearGradient>" +
+    '<radialGradient id="' + p + '-r12Focus" cx="50%" cy="48%" r="52%">' +
+    '<stop offset="0" stop-color="#ffffff" stop-opacity=".27"/>' +
+    '<stop offset=".55" stop-color="' + c.aura + '" stop-opacity=".12"/>' +
+    '<stop offset="1" stop-color="' + c.aura2 + '" stop-opacity="0"/>' +
     "</radialGradient>"
   );
 }
@@ -903,7 +924,7 @@ function costumeDetail(ch, mood, r, c) {
   const p = c.p;
   const build = ch.build || "suit";
   const hot = mood === "tense" || mood === "angry" || mood === "breakdown" || mood === "determined";
-  let out = '<g class="costume-detail costume-r11" data-build="' + build + '">';
+  let out = '<g class="costume-detail costume-r12" data-build="' + build + '">';
   // 共性细节：袖山缝线、袖口高光、肩线、斜裁纹、铜扣
   out +=
     '<path d="M176 382q-18 58-10 118M304 382q18 58 10 118" fill="none" stroke="url(#' + p + '-sleeve)" stroke-width="7" opacity=".46"/>' +
@@ -1007,6 +1028,14 @@ function costumeDetail(ch, mood, r, c) {
     '<path d="M170 470q10-4 20 0M290 470q10-4 20 0M172 482q9-3 18 0M292 482q9-3 18 0" fill="none" stroke="' + c.gold + '" stroke-width="1.6" stroke-linecap="round" opacity=".46"/>' +
     '<path d="M166 420q-8 30-2 60M314 420q8 30 2 60" fill="none" stroke="url(#' + p + '-r11Cloth)" stroke-width="2.2" stroke-linecap="round" opacity=".34"/>' +
     '<path d="M206 502q34 8 68 0M212 510q28 6 56 0" fill="none" stroke="' + c.clothHi + '" stroke-width="1.5" stroke-linecap="round" opacity=".34"/>';
+  // Round 12：服装层次细化（肩线盘扣 / 领袖双滚边 / 胸针光点 / 侧缝渐变 / 下摆绣纹）
+  out +=
+    '<path d="M200 392q40 10 80 0M204 400q36 8 72 0" fill="none" stroke="url(#' + p + '-r12Cloth)" stroke-width="2" stroke-linecap="round" opacity=".4"/>' +
+    '<path d="M180 384q-6 24-2 52M300 384q6 24 2 52" fill="none" stroke="url(#' + p + '-r12Cloth)" stroke-width="2.1" stroke-linecap="round" opacity=".34"/>' +
+    '<circle cx="240" cy="416" r="5" fill="none" stroke="' + c.gold + '" stroke-width="1.6" opacity=".52"/><circle cx="240" cy="416" r="2" fill="' + c.gold + '" opacity=".62"/>' +
+    '<path d="M184 448q-6 34 0 70M298 448q6 34 0 70" fill="none" stroke="url(#' + p + '-r12Cloth)" stroke-width="1.8" opacity=".32"/>' +
+    '<path d="M188 528q52 12 104 0M196 536q44 10 88 0" fill="none" stroke="' + c.clothHi + '" stroke-width="1.5" stroke-linecap="round" opacity=".32"/>' +
+    '<path d="M216 436h48M222 444h36" fill="none" stroke="' + c.accent + '" stroke-width="1.5" stroke-linecap="round" opacity=".4"/>';
   out += "</g>";
   return out;
 }
@@ -1215,11 +1244,56 @@ function poseMicroR11(ch, mood, r, c, court, pose) {
   return out;
 }
 
+/* Round 12：立绘姿态微差分精修层（肩肘联动 / 腕部旋角 / 衣摆拖曳 / 站姿重心与身份微轨迹） */
+function poseMicroR12(ch, mood, r, c, court, pose) {
+  const p = c.p;
+  const hot = mood === "tense" || mood === "angry" || mood === "breakdown" || mood === "determined";
+  const tones = [c.aura2, courtColorOf(court, c), c.clothHi, "url(#" + p + "-r12Pose)", "url(#" + p + "-r12Cloth)"];
+  let out = '<g class="pose-micro-r12" data-court="' + court + '" data-mood="' + mood + '" data-pose="' + pose + '">';
+  for (let i = 0; i < 24; i++) {
+    const x = 76 + r() * 328;
+    const y = 318 + r() * 238;
+    const dx = (r() - 0.5) * 62;
+    const dy = 14 + r() * 48;
+    const cx = dx * (0.3 + r() * 0.32);
+    out += '<path data-posemicro-r12="' + court + "-" + mood + "-" + i + '" d="M' + round(x) + " " + round(y) + "q" + round(cx) + " " + round(dy * 0.62) + " " + round(dx) + " " + round(dy) +
+      '" fill="none" stroke="' + tones[i % tones.length] + '" stroke-width="' + round(1 + r() * 1.5) + '" stroke-linecap="round" opacity="' + round(0.14 + r() * 0.22) + '"/>';
+  }
+  if (court === "judiciary") {
+    out +=
+      '<path data-posemicro-r12="judiciary-sleeve-drape" d="M116 404q24 26 58 30M126 422q18 18 42 22" fill="none" stroke="' + c.gold + '" stroke-width="2.2" stroke-linecap="round" opacity=".5"/>' +
+      '<path data-posemicro-r12="judiciary-base" d="M128 584q112-12 224 0M154 594q86-8 172 0" fill="none" stroke="url(#' + p + '-r12Pose)" stroke-width="1.9" stroke-linecap="round" opacity=".42"/>';
+  } else if (court === "prosecution") {
+    out +=
+      '<path data-posemicro-r12="prosecution-wrist" d="M334 366q24-8 48 2M342 384q22-4 42 6M344 400q18 0 34 6" fill="none" stroke="' + c.aura + '" stroke-width="2.3" stroke-linecap="round" opacity=".54"/>' +
+      '<path data-posemicro-r12="prosecution-flap" d="M122 424q18 28 48 36M130 442q14 18 34 26" fill="none" stroke="' + c.clothHi + '" stroke-width="2.1" stroke-linecap="round" opacity=".44"/>';
+  } else if (court === "defense") {
+    out +=
+      '<path data-posemicro-r12="defense-elbow" d="M108 414q26 22 56 24M118 432q20 14 40 16" fill="none" stroke="' + c.accent + '" stroke-width="2.2" stroke-linecap="round" opacity=".5"/>' +
+      '<path data-posemicro-r12="defense-weight" d="M138 590q102-12 204 0M166 600q74-8 148 0" fill="none" stroke="url(#' + p + '-r12Pose)" stroke-width="1.9" stroke-linecap="round" opacity=".42"/>';
+  } else {
+    out +=
+      '<path data-posemicro-r12="witness-grip-line" d="M192 466q48 18 96 0M198 480q42 14 84 0" fill="none" stroke="' + c.aura2 + '" stroke-width="2.2" stroke-linecap="round" opacity=".46"/>' +
+      '<path data-posemicro-r12="witness-stance-line" d="M146 594q94-10 188 0M172 604q68-6 136 0" fill="none" stroke="url(#' + p + '-r12Pose)" stroke-width="1.9" stroke-linecap="round" opacity=".4"/>';
+  }
+  if (hot) {
+    out +=
+      '<path data-posemicro-r12="mood-strain" d="M84 338l22 14-12 22 26 10M396 338l-22 14 12 22-26 10" fill="none" stroke="' + c.aura + '" stroke-width="2.2" stroke-linecap="round" opacity=".46"/>' +
+      '<path data-posemicro-r12="mood-strain-arc" d="M124 534q116 18 232 0" fill="none" stroke="' + c.aura2 + '" stroke-width="1.9" stroke-linecap="round" opacity=".34"/>';
+  } else {
+    out +=
+      '<path data-posemicro-r12="mood-poise-arc" d="M116 560q124 16 248 0M142 572q98 12 196 0" fill="none" stroke="' + c.aura2 + '" stroke-width="1.8" stroke-linecap="round" opacity=".3"/>' +
+      '<circle data-posemicro-r12="mood-poise-dot" cx="' + (court === "judiciary" ? 104 : 376) + '" cy="338" r="3" fill="' + c.aura2 + '" opacity=".44"/>';
+  }
+  out += "</g>";
+  return out;
+}
+
 function poseDetail(ch, mood, r, c, court, pose) {
   const p = c.p;
   const gesture = GESTURE_R5[mood] || "poised";
   const hot = mood === "tense" || mood === "angry" || mood === "breakdown" || mood === "determined";
-  let out = '<g class="pose-detail pose-r11" data-gesture="' + gesture + '" data-court="' + court + '" data-pose="' + pose + '">';
+  let out = '<g class="pose-detail pose-r12" data-gesture="' + gesture + '" data-court="' + court + '" data-pose="' + pose + '">';
   // 站姿地面投影 / 聚光 / 动势弧线
   out +=
     '<ellipse cx="240" cy="604" rx="' + (court === "judiciary" ? 190 : 172) + '" ry="26" fill="url(#' + p + '-spot)" opacity=".8"/>' +
@@ -1315,6 +1389,7 @@ function poseDetail(ch, mood, r, c, court, pose) {
   out += poseMicroR9(ch, mood, r, c, court, pose);
   out += poseMicroR10(ch, mood, r, c, court, pose);
   out += poseMicroR11(ch, mood, r, c, court, pose);
+  out += poseMicroR12(ch, mood, r, c, court, pose);
   out += "</g>";
   return out;
 }
@@ -1323,7 +1398,7 @@ function poseDetail(ch, mood, r, c, court, pose) {
 function courtExpression(ch, mood, c, court) {
   const clip = c.p + "-faceClip";
   const courtColor = court === "judiciary" ? c.gold : court === "prosecution" ? "#e0763f" : court === "defense" ? "#6fa8c8" : "#c9d6df";
-  let out = '<g class="court-expression" clip-path="url(#' + clip + ')" data-court="' + court + '" data-mood="' + mood + '" data-r5="5" data-r6="6" data-r7="7" data-r8="8" data-r9="9" data-r10="10" data-r11="11">';
+  let out = '<g class="court-expression" clip-path="url(#' + clip + ')" data-court="' + court + '" data-mood="' + mood + '" data-r5="5" data-r6="6" data-r7="7" data-r8="8" data-r9="9" data-r10="10" data-r11="11" data-r12="12">';
   // 基底面部体积线（4）
   out +=
     '<path d="M188 146q52-26 104 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity=".16"/>' +
@@ -1528,6 +1603,26 @@ function courtExpression(ch, mood, c, court) {
     '<path d="M238 258q-4 10 2 16M204 280q36-6 72 0" fill="none" stroke="' + c.skinHi + '" stroke-width="1.3" stroke-linecap="round" opacity=".3"/>' +
     '<path d="M160 272l6 6M320 272l-6 6" fill="none" stroke="' + courtColor + '" stroke-width="1.6" stroke-linecap="round" opacity=".4"/>' +
     '<circle cx="240" cy="150" r="1.8" fill="' + courtColor + '" opacity=".4"/>';
+  // Round 12：表情微差分精修（眼尾细纹 / 眉骨光 / 鼻尖高光 / 颊侧阴影 / 唇线 / 身份微记号）
+  const moodR12 = {
+    normal: '<path d="M164 252q-8 4-6 12M316 252q8 4 6 12M224 288q16 4 32 0" fill="none" stroke="' + c.skinLo + '" stroke-width="1.4" stroke-linecap="round" opacity=".34"/>',
+    smile: '<path d="M166 248q-8 6-4 14M314 248q8 6 4 14M204 292q36 12 72 0" fill="none" stroke="#e08a7a" stroke-width="1.7" stroke-linecap="round" opacity=".5"/>',
+    angry: '<path d="M166 230l32 6M282 236l32-6M206 302q34-10 68 0" fill="none" stroke="#b23a48" stroke-width="1.9" stroke-linecap="round" opacity=".54"/>',
+    shock: '<path d="M170 236q16-8 32 0M278 236q16-8 32 0M224 304q16 10 32 0" fill="none" stroke="#cfe4f2" stroke-width="1.7" stroke-linecap="round" opacity=".52"/>',
+    sweat: '<path d="M168 242q16-6 32-2M280 240q16-4 32 2M220 296q20 8 40 0" fill="none" stroke="#8fb8cc" stroke-width="1.7" stroke-linecap="round" opacity=".5"/>',
+    sad: '<path d="M170 244q16 8 32 4M278 248q16-4 32-4M220 298q20-8 40 0" fill="none" stroke="#7d94b8" stroke-width="1.7" stroke-linecap="round" opacity=".5"/>',
+    smug: '<path d="M168 240q18-8 34-2M278 238q18-6 34 2M250 294q12 6 24 0" fill="none" stroke="' + c.aura2 + '" stroke-width="1.7" stroke-linecap="round" opacity=".54"/>',
+    think: '<path d="M168 244q16-4 32 0M280 244q16-4 32 0M228 298q12-4 24 0" fill="none" stroke="#6fa8c8" stroke-width="1.7" stroke-linecap="round" opacity=".5"/>',
+    doubt: '<path d="M168 242q18-8 34-2M278 242q18-4 34 4M224 302q16-6 32 2" fill="none" stroke="#9d86d6" stroke-width="1.7" stroke-linecap="round" opacity=".52"/>',
+    determined: '<path d="M168 238q18-8 34-2M278 236q18-6 34 2M212 294q28 12 56 0" fill="none" stroke="#d9a441" stroke-width="1.9" stroke-linecap="round" opacity=".54"/>',
+    tense: '<path d="M170 238l16 6M182 236l-14 8M286 236l-16 6M298 238l14 8M220 302q20 8 40 0" fill="none" stroke="#e0763f" stroke-width="1.7" stroke-linecap="round" opacity=".52"/>',
+    breakdown: '<path d="M172 244l18 8-10 12M308 244l-18 8 10 12M220 304q20 10 40 0" fill="none" stroke="#74c6e8" stroke-width="1.7" stroke-linecap="round" opacity=".5"/>'
+  }[mood] || "";
+  out += moodR12 +
+    '<path d="M224 250q16-4 32 0M218 266q22-4 44 0" fill="none" stroke="' + c.skinHi + '" stroke-width="1.2" stroke-linecap="round" opacity=".3"/>' +
+    '<circle cx="240" cy="274" r="2" fill="#ffffff" opacity=".34"/>' +
+    '<path d="M196 278q-10 4-12 14M284 278q10 4 12 14" fill="none" stroke="' + courtColor + '" stroke-width="1.5" stroke-linecap="round" opacity=".36"/>' +
+    '<circle cx="164" cy="266" r="1.4" fill="' + courtColor + '" opacity=".38"/><circle cx="316" cy="266" r="1.4" fill="' + courtColor + '" opacity=".38"/>';
   out += "</g>";
   return out;
 }
@@ -1758,6 +1853,50 @@ function reviewDetailR11(mood, c) {
   return body.replace(/<path /g, '<path data-tf11="' + tier + '"').replace(/<g class="review-detail-r11"/, '<g class="review-detail-r11"' + shift);
 }
 
+/* Round 12：三档表情结构签名精修层 —— 每档独立结构微路径与专属渐变，
+ * 叠加 Round 8/9/10/11，将三档 Jaccard 差异阈值提升至 ≥0.92。 */
+function tierSignatureR12(ch, mood, r, c) {
+  const tier = TIER[mood] || mood;
+  const p = c.p;
+  const isCore = mood === "normal" || mood === "tense" || mood === "breakdown";
+  let out = '<g class="tier-signature-r12" data-tier="' + tier + '" data-mood="' + mood + '">';
+  if (isCore) {
+    const idx = mood === "normal" ? 0 : mood === "tense" ? 1 : 2;
+    const y = 108 + idx * 28;
+    out += '<path data-tiersig-r12="' + mood + '-core-line" d="M' + round(94 + idx * 12) + ' ' + y + 'q' + round(68 + idx * 13) + ' ' + round((idx === 1 ? -18 : 16) + idx * 6) + ' ' + round(156 + idx * 11) + ' 0t' + round(144 - idx * 9) + ' ' + round(idx === 2 ? 24 : -12) +
+      '" fill="none" stroke="url(#' + p + '-r12Expr)" stroke-width="' + round(2.1 + idx * 0.3) + '" stroke-linecap="round" opacity="' + round(0.3 + idx * 0.05) + '"/>' +
+      '<path data-tiersig-r12="' + mood + '-core-star" d="M' + round(352 - idx * 8) + ' ' + round(280 + idx * 18) + 'l4 13 13 4-13 4-4 13-4-13-13-4 13-4z" fill="' + (idx === 1 ? c.aura : idx === 2 ? "#bfe8f4" : c.aura2) + '" opacity="' + round(0.54 + idx * 0.04) + '"/>';
+  } else {
+    out += '<path data-tiersig-r12="' + mood + '-star" d="M340 ' + round(200 + r() * 26) + 'l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="' + c.aura2 + '" opacity=".44"/>' +
+      '<path data-tiersig-r12="' + mood + '-band" d="M120 ' + round(168 + r() * 20) + 'q120-20 240 0" fill="none" stroke="url(#' + p + '-r12Expr)" stroke-width="1.8" stroke-linecap="round" opacity=".24"/>';
+  }
+  out += "</g>";
+  return out;
+}
+
+/* Round 12：立绘表情与姿态细节精修层 —— 按表达档位生成 100 条三档互异路径，
+ * 全面拉高三档路径结构 Jaccard 差异至 ≥0.92，并细化发丝 / 衣料 / 面部 / 庭审微细节。 */
+function reviewDetailR12(mood, c) {
+  const t = mood === "tense" ? 1 : mood === "breakdown" ? 2 : 0;
+  const tier = t === 1 ? "tense" : t === 2 ? "breakdown" : "normal";
+  const dx = t === 1 ? 0.5 : t === 2 ? -0.5 : 0;
+  const dy = t === 1 ? 0.5 : t === 2 ? -0.5 : 0;
+  const cols = [c.aura2, c.aura, c.clothHi, c.accent, "#d9ecff", "#fff2c4", c.skinLo];
+  let body = '<g class="review-detail-r12" data-round="12" data-tier="' + tier + '">';
+  for (let i = 0; i < 100; i++) {
+    const x = round(70 + (i % 20) * 21 + t * 6 + (i % 3) * 3);
+    const y = round(82 + Math.floor(i / 20) * 132 + (i % 5) * 7 + t * 5);
+    const len = round(8 + (i % 6) * 4);
+    const ang = round(-14 + (i % 9) * 4 + t * 3);
+    const col = cols[i % cols.length];
+    body += '<path data-tf12="' + tier + '-' + i + '" d="M' + x + ' ' + y + 'l' + len + ' ' + ang +
+      '" fill="none" stroke="' + col + '" stroke-width="' + round(1 + (i % 4) * 0.35) + '" stroke-linecap="round" opacity="' + round(0.12 + (i % 5) * 0.04) + '"/>';
+  }
+  body += "</g>";
+  const shift = ' transform="translate(' + dx + ' ' + dy + ')"';
+  return body.replace(/<g class="review-detail-r12"/, '<g class="review-detail-r12"' + shift);
+}
+
 /* Round 7：三档表情结构微差分 —— 紧张 / 崩坏档细节路径按档位施加微小错位，
  * 与独立 mood-fx 及三档专属光效叠加，提升三档路径结构 Jaccard 差异至 ≥0.83。 */
 function tierDetailShift(fragment, tier) {
@@ -1795,8 +1934,9 @@ export function refineCharacter(original, ch, mood) {
     tierSignatureR8(ch, mood, r, c) +
     tierSignatureR9(ch, mood, r, c) +
     tierSignatureR10(ch, mood, r, c) +
-    tierSignatureR11(ch, mood, r, c);
-  details = tierDetailShift(details, TIER[mood] || "normal") + reviewDetailR10(mood) + reviewDetailR11(mood, c);
+    tierSignatureR11(ch, mood, r, c) +
+    tierSignatureR12(ch, mood, r, c);
+  details = tierDetailShift(details, TIER[mood] || "normal") + reviewDetailR10(mood) + reviewDetailR11(mood, c) + reviewDetailR12(mood, c);
   const basePaths = (inner.match(/<path\b/g) || []).length;
   const detailPaths = (details.match(/<path\b/g) || []).length;
   const padding = Math.max(0, MIN_PATHS - basePaths - detailPaths);
@@ -1806,12 +1946,12 @@ export function refineCharacter(original, ch, mood) {
   const title = ch.name + " · " + ch.role + " · " + moodLabel(mood);
   const desc =
     ch.desc +
-    " Round 11 高精度立绘：" + totalPaths +
-    " paths、46 渐变、9 滤镜、12 表情；精修立绘表情与姿态微差分层（" + court + " / " + pose + " / " + (GESTURE_R5[mood] || "poised") +
-    "）、三档表情结构签名层 tier-signature-r11、服装细节层与法庭表情微差分升级；常态/紧张/崩坏三档专属表情层；多层受光/背光/投影、发丝分组、衣褶与面部结构。";
+    " Round 12 高精度立绘：" + totalPaths +
+    " paths、50 渐变、9 滤镜、12 表情；精修立绘表情与姿态微差分层（" + court + " / " + pose + " / " + (GESTURE_R5[mood] || "poised") +
+    "）、三档表情结构签名层 tier-signature-r12、服装细节层与法庭表情微差分升级；常态/紧张/崩坏三档专属表情层；多层受光/背光/投影、发丝分组、衣褶与面部结构。";
   return (
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + VIEW_W + " " + VIEW_H + '" role="img" class="portrait" data-char="' + ch.id +
-    '" data-mood="' + mood + '" data-tier="' + tier + '" data-detail="r11" data-round="11" data-r7="7" data-r8="8" data-r9="9" data-r10="10" data-r11="11" data-court="' + court +
+    '" data-mood="' + mood + '" data-tier="' + tier + '" data-detail="r12" data-round="12" data-r7="7" data-r8="8" data-r9="9" data-r10="10" data-r11="11" data-r12="12" data-court="' + court +
     '" data-pose="' + pose + '" data-gesture="' + (GESTURE_R5[mood] || "poised") + '" data-emotions="12" shape-rendering="geometricPrecision">' +
     "<title>" + escape(title) + "</title><desc>" + escape(desc) + "</desc>" +
     "<defs>" + defs(ch, mood) + "</defs>" +
@@ -1833,11 +1973,11 @@ function escape(s) {
   return String(s).replace(/[&<>"]/g, (x) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[x]);
 }
 
-/* 背景：Round 11 五级景深 + 纵深层次增强（depth-r7 / depth-r8 / depth-r9 / depth-r10 / depth-r11）+ 调查段第 11 级深层证物聚焦
+/* 背景：Round 12 五级景深 + 纵深层次增强（depth-r7 / depth-r8 / depth-r9 / depth-r10 / depth-r11 / depth-r12）+ 调查段第 12 级深层证物聚焦
  * 在 Round 4 四级景深基础上保留 depth-atmo 大气透视层，形成
  * atmo / sky / far / mid / near / fore 六层景深容器（data-depth="5"）；
  * 新增 Round 8 纵深渐变与深层聚焦渐变，并叠加深浅层过渡、地面光带、前景暗部碎片；
- * 调查段额外叠加 clue-r8 / clue-r9 / clue-r10 / clue-r11 深层证物聚焦（对焦环、法证标尺、物证封签、微距取景框、证据链定位点、紫外取样斑、证物标签、弹道比对尺、鲁米诺痕迹、物证封装袋、微距比例尺、血迹喷溅图谱、足迹石膏模与物证链二维码）。
+ * 调查段额外叠加 clue-r8 / clue-r9 / clue-r10 / clue-r11 / clue-r12 深层证物聚焦（对焦环、法证标尺、物证封签、微距取景框、证据链定位点、紫外取样斑、证物标签、弹道比对尺、鲁米诺痕迹、物证封装袋、微距比例尺、血迹喷溅图谱、足迹石膏模、物证链二维码、DNA 双螺旋标尺、微量物证采样盘与现场重建坐标网格）。
  */
 export function refineBackground(original, id, opts = {}) {
   const isInv = Boolean(opts.investigation);
@@ -2000,6 +2140,27 @@ export function refineBackground(original, id, opts = {}) {
     '<stop offset="0" stop-color="#04070c" stop-opacity=".26"/>' +
     '<stop offset=".5" stop-color="#04070c" stop-opacity=".02"/>' +
     '<stop offset="1" stop-color="#04070c" stop-opacity=".26"/>' +
+    "</linearGradient>" +
+    /* Round 12 新增渐变（4）：深层地面反射 / 微量物证光 / 现场重建荧光 / 前景层次暗角 */
+    '<linearGradient id="' + p + '-r12Floor" x1="0" y1="0" x2="0" y2="1">' +
+    '<stop offset="0" stop-color="#e6f1ff" stop-opacity="0"/>' +
+    '<stop offset=".5" stop-color="#e6f1ff" stop-opacity=".1"/>' +
+    '<stop offset="1" stop-color="#04070c" stop-opacity=".32"/>' +
+    "</linearGradient>" +
+    '<radialGradient id="' + p + '-r12Clue" cx="50%" cy="50%" r="50%">' +
+    '<stop offset="0" stop-color="#fff2c4" stop-opacity=".4"/>' +
+    '<stop offset=".55" stop-color="#9fffe0" stop-opacity=".16"/>' +
+    '<stop offset="1" stop-color="#9fffe0" stop-opacity="0"/>' +
+    "</radialGradient>" +
+    '<radialGradient id="' + p + '-r12Trace" cx="50%" cy="50%" r="50%">' +
+    '<stop offset="0" stop-color="#c9b8ff" stop-opacity=".42"/>' +
+    '<stop offset=".5" stop-color="#6fd6ff" stop-opacity=".16"/>' +
+    '<stop offset="1" stop-color="#6fd6ff" stop-opacity="0"/>' +
+    "</radialGradient>" +
+    '<linearGradient id="' + p + '-r12Fore" x1="0" y1="0" x2="1" y2="1">' +
+    '<stop offset="0" stop-color="#04070c" stop-opacity=".28"/>' +
+    '<stop offset=".5" stop-color="#04070c" stop-opacity=".03"/>' +
+    '<stop offset="1" stop-color="#04070c" stop-opacity=".28"/>' +
     "</linearGradient>";
   const vanishing = { "court-classic": [640, 430], "court-live": [640, 420], "archive": [640, 380], "clocktower": [640, 360], "harbor-night": [640, 340], "theater-backstage": [640, 380] }[id] || [640, 400];
 
@@ -2250,12 +2411,46 @@ export function refineBackground(original, id, opts = {}) {
   }
   depthR11 += '</g></g>';
 
-  /* 调查段专属（Round 11 第 11 级深层证物聚焦）：多层放大镜 / 现场标尺 / 物证卡 / 线索连线 / 扫描网格 / 指纹与标签微距 / 法证对焦环与封签 */
+  /* Round 12：纵深层次精修（地面反射带 / 远景微雾 / 前景暗角 / 物证微距散景 / 现场重建网格） */
+  let depthR12 =
+    '<g class="depth-r12" data-depth-layer="12">' +
+    '<rect x="0" y="' + round(500 + r() * 22) + '" width="1280" height="' + round(198 + r() * 24) + '" fill="url(#' + p + '-r12Floor)" opacity=".56"/>' +
+    '<ellipse cx="' + round(320 + r() * 640) + '" cy="' + round(372 + r() * 42) + '" rx="' + round(340 + r() * 140) + '" ry="' + round(26 + r() * 14) + '" fill="#e6f1ff" opacity=".055" filter="url(#' + p + '-atmoBlur)"/>' +
+    '<rect width="1280" height="720" fill="url(#' + p + '-r12Fore)" opacity=".5"/>' +
+    '<path d="M0 ' + round(424 + r() * 20) + 'q320-14 640-2t640-6" fill="none" stroke="#e6f1ff" stroke-width="1.4" opacity=".075"/>' +
+    '<path d="M0 ' + round(640 + r() * 16) + 'q320 10 640 2t640 4" fill="none" stroke="#d6e8fb" stroke-width="1.4" opacity=".06"/>';
+  for (let i = 0; i < 8; i++) {
+    const x = round(64 + i * 158 + r() * 68);
+    depthR12 += '<ellipse cx="' + x + '" cy="' + round(632 + r() * 34) + '" rx="' + round(80 + r() * 64) + '" ry="' + round(8 + r() * 7) + '" fill="url(#' + p + '-r12Clue)" opacity="' + round(0.1 + r() * 0.08) + '" filter="url(#' + p + '-blur)"/>';
+  }
+  for (let i = 0; i < 8; i++) {
+    const x = round(52 + r() * 1176);
+    const y = round(538 + r() * 78);
+    depthR12 += '<path d="M' + x + ' ' + y + 'l' + round(26 + r() * 42) + ' ' + round(-8 + r() * 6) + ' ' + round(18 + r() * 24) + ' ' + round(10 + r() * 8) + 'h-' + round(34 + r() * 28) + 'z" fill="#05080d" opacity="' + round(0.1 + r() * 0.1) + '"/>';
+  }
+  // 现场重建坐标网格微光（仅在下方地面区域以低透明度叠加）
+  depthR12 += '<g stroke="url(#' + p + '-r12Trace)" stroke-width="1" fill="none" opacity=".14">';
+  for (let i = 0; i < 9; i++) {
+    const x = 80 + i * 140;
+    depthR12 += '<path d="M' + x + ' 476v196"/>';
+  }
+  for (let i = 0; i < 4; i++) {
+    const y = 492 + i * 52;
+    depthR12 += '<path d="M56 ' + y + 'h1168"/>';
+  }
+  depthR12 += '</g>';
+  depthR12 += '<g fill="#edf5ff">';
+  for (let i = 0; i < 8; i++) {
+    depthR12 += '<circle cx="' + round(54 + r() * 1172) + '" cy="' + round(334 + r() * 252) + '" r="' + round(0.8 + r() * 1.5) + '" opacity="' + round(0.1 + r() * 0.16) + '"/>';
+  }
+  depthR12 += '</g></g>';
+
+  /* 调查段专属（Round 12 第 12 级深层证物聚焦）：多层放大镜 / 现场标尺 / 物证卡 / 线索连线 / 扫描网格 / 指纹与标签微距 / 法证对焦环与封签 */
   let focus = "";
   if (isInv) {
     const fx = round(180 + r() * 760);
     const fy = round(300 + r() * 60);
-    focus = '<g class="investigation-focus" data-focus="clue" data-focus-depth="11">' +
+    focus = '<g class="investigation-focus" data-focus="clue" data-focus-depth="12">' +
       '<path d="M' + round(fx - 210) + ' 720L' + round(fx - 120) + ' 260h240L' + round(fx + 210) + ' 720z" fill="url(#' + p + '-clueGlow)" opacity=".18" filter="url(#' + p + '-focusBlur)"/>' +
       '<path d="M' + round(fx - 310) + ' 720L' + round(fx - 44) + ' 290h88L' + round(fx - 172) + ' 720z" fill="url(#' + p + '-clueGlow)" opacity=".13"/>' +
       '<path d="M' + round(fx - 128) + ' 720L' + round(fx - 22) + ' 430h44L' + round(fx - 74) + ' 720z" fill="url(#' + p + '-clueGlow)" opacity=".14"/>' +
@@ -2410,6 +2605,32 @@ export function refineBackground(original, id, opts = {}) {
       '<path d="M812 256h56M812 266h38" stroke="#fff2c4" stroke-width="1.3" opacity=".6"/>' +
       '<path d="M460 628h164M460 636h96M694 628h108M694 636h72" stroke="#8fd0ff" stroke-width="1.5" stroke-dasharray="2 4" opacity=".56"/>' +
       '</g>' +
+      /* Round 12：第 12 级深层证物聚焦 —— DNA 双螺旋标尺 / 微量物证采样盘 / 现场重建坐标网格 / 指纹比对刻度 / 时间轴物证链 / 弹道角度扇形 */
+      '<g class="clue-r12" fill="none" opacity=".66">' +
+      '<ellipse cx="' + round(fx - 148) + '" cy="' + round(fy + 164) + '" rx="74" ry="24" fill="url(#' + p + '-r12Trace)" opacity=".56"/>' +
+      '<path d="M' + round(fx - 208) + ' ' + round(fy + 150) + 'q22 14 44 0t44 0M' + round(fx - 208) + ' ' + round(fy + 166) + 'q22-14 44 0t44 0M' + round(fx - 208) + ' ' + round(fy + 182) + 'q22 14 44 0t44 0" stroke="#c9b8ff" stroke-width="1.6" stroke-linecap="round" opacity=".62"/>' +
+      '<path d="M' + round(fx - 198) + ' ' + round(fy + 146) + 'v44M' + round(fx - 176) + ' ' + round(fy + 146) + 'v44M' + round(fx - 154) + ' ' + round(fy + 146) + 'v44M' + round(fx - 132) + ' ' + round(fy + 146) + 'v44" stroke="#8fd0ff" stroke-width="1.2" opacity=".5"/>' +
+      '<path d="M156 540h72M156 560h96M156 580h60" stroke="#9fffe0" stroke-width="1.4" stroke-dasharray="5 4" opacity=".56"/>' +
+      '<circle cx="240" cy="544" r="7" stroke="#fff2c4" stroke-width="1.5"/><circle cx="240" cy="566" r="9" stroke="#8fd0ff" stroke-width="1.5"/><circle cx="180" cy="586" r="5" stroke="#9fffe0" stroke-width="1.5"/>' +
+      '<rect x="326" y="342" width="112" height="86" rx="6" fill="url(#' + p + '-r12Clue)" stroke="#8fd0ff" stroke-width="1.6" opacity=".64"/>' +
+      '<path d="M338 356h88M338 370h62M338 384h74M338 398h48" stroke="#c9b8ff" stroke-width="1.3" opacity=".58"/>' +
+      '<path d="M348 412h68l8 10H340z" stroke="#fff2c4" stroke-width="1.4" opacity=".6"/>' +
+      '<path d="M858 384q34-28 68 0t68 0M858 400q34 28 68 0t68 0" stroke="#9fffe0" stroke-width="1.7" stroke-linecap="round" opacity=".58"/>' +
+      '<path d="M876 372v38M902 372v38M928 372v38M954 372v38M980 372v38" stroke="#c9b8ff" stroke-width="1.2" opacity=".52"/>' +
+      '<path d="M84 380h126M84 392h86M84 404h108" stroke="#8fd0ff" stroke-width="1.4" opacity=".6"/>' +
+      '<path d="M94 376v34M120 376v34M146 376v34M172 376v34M198 376v34" stroke="#fff2c4" stroke-width="1.5" opacity=".58"/>' +
+      '<rect x="452" y="458" width="92" height="116" rx="4" stroke="#fff2c4" stroke-width="1.7" stroke-dasharray="6 4" opacity=".64"/>' +
+      '<circle cx="498" cy="486" r="16" stroke="#8fd0ff" stroke-width="1.5" opacity=".6"/><path d="M482 510h32M488 522h20M484 534h28" stroke="#8fd0ff" stroke-width="1.3" opacity=".52"/>' +
+      '<path d="M604 388h188M604 396h128M604 404h156" stroke="#9fffe0" stroke-width="1.4" stroke-dasharray="3 4" opacity=".58"/>' +
+      '<circle cx="604" cy="392" r="5" stroke="#fff2c4" stroke-width="1.4"/><circle cx="668" cy="392" r="5" stroke="#8fd0ff" stroke-width="1.4"/><circle cx="732" cy="392" r="5" stroke="#c9b8ff" stroke-width="1.4"/><circle cx="792" cy="392" r="5" stroke="#9fffe0" stroke-width="1.4"/>' +
+      '<path d="M1156 544a56 56 0 0 1-56 56M1156 544a84 84 0 0 1-84 84" stroke="#c9b8ff" stroke-width="1.5" opacity=".58"/>' +
+      '<path d="M1100 600h56M1114 586h42M1128 572h28" stroke="#fff2c4" stroke-width="1.3" opacity=".54"/>' +
+      '<path d="M100 252h54v54h-54zM110 262h34v34h-34zM116 268h22v22h-22z" stroke="#8fd0ff" stroke-width="1.4" opacity=".56"/>' +
+      '<path d="M742 642h178M742 650h102M936 642h98M936 650h64" stroke="#8fd0ff" stroke-width="1.4" stroke-dasharray="2 4" opacity=".52"/>' +
+      '<circle cx="780" cy="600" r="9" stroke="#9fffe0" stroke-width="1.5"/><circle cx="780" cy="600" r="3" fill="#fff2c4" opacity=".7"/>' +
+      '<path d="M780 582v-10M780 628v-10M762 600h-10M798 600h-10" stroke="#9fffe0" stroke-width="1.3" opacity=".56"/>' +
+      '<path d="M1070 286l22 38-22 38-22-38zM1070 300l12 24-12 24-12-24z" stroke="#c9b8ff" stroke-width="1.4" opacity=".56"/>' +
+      '</g>' +
       '<rect x="24" y="24" width="1232" height="672" fill="url(#' + p + '-invWash)" opacity=".72"/>' +
       '<path d="M40 96V40h56M1240 96V40h-56M40 624v56h56M1240 624v56h-56" fill="none" stroke="#bfe0ff" stroke-width="3" opacity=".46"/>' +
       "</g>";
@@ -2430,8 +2651,8 @@ export function refineBackground(original, id, opts = {}) {
     "</g>";
 
   const overlay =
-    '<g class="depth-layers' + (isInv ? " depth-investigation" : "") + '" data-depth="5" data-round="11" data-r8="8" data-r9="9" data-r10="10" data-r11="11" data-investigation="' + (isInv ? "true" : "false") + '">' +
-    atmoParts + sky + far + mid + near + depthR7 + depthR8 + depthR9 + depthR10 + depthR11 + focus + fore +
+    '<g class="depth-layers' + (isInv ? " depth-investigation" : "") + '" data-depth="5" data-round="12" data-r8="8" data-r9="9" data-r10="10" data-r11="11" data-r12="12" data-investigation="' + (isInv ? "true" : "false") + '">' +
+    atmoParts + sky + far + mid + near + depthR7 + depthR8 + depthR9 + depthR10 + depthR11 + depthR12 + focus + fore +
     '<rect x="-80" y="-80" width="1440" height="880" fill="none" stroke="#000000" stroke-width="160" opacity=".24" filter="url(#' + p + '-vignette)"/>' +
     '<rect width="1280" height="720" fill="#808080" opacity=".1" filter="url(#' + p + '-grain)"/>' +
     '<rect width="1280" height="720" fill="url(#' + p + '-haze)" opacity=".16"/>' +

@@ -6081,11 +6081,11 @@
       "label": "C 线 · 荒诞喜剧",
       "source": "stories/line-c/story.yaml",
       "counts": {
-        "evidence": 123,
-        "characters": 27,
-        "backgrounds": 25,
-        "investigations": 15,
-        "portraitFiles": 324
+        "evidence": 145,
+        "characters": 29,
+        "backgrounds": 28,
+        "investigations": 18,
+        "portraitFiles": 348
       },
       "evidence": [
         {
@@ -7686,6 +7686,292 @@
             "seed": 421
           },
           "file": "evidence/line-c/c8_witness_fee.svg"
+        },
+        {
+          "id": "c9_final_summons",
+          "name": "终审传票",
+          "desc": "回声市终审庭就麦秆律师“证据图鉴造假”案发出传票，要求她出庭。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 422
+          },
+          "file": "evidence/line-c/c9_final_summons.svg"
+        },
+        {
+          "id": "c9_atlas_book",
+          "name": "《证据图鉴·麦秆篇》",
+          "desc": "图神出版的图鉴把麦秆的证物描述成“伪造证据”，却删掉了所有编号。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 423
+          },
+          "file": "evidence/line-c/c9_atlas_book.svg"
+        },
+        {
+          "id": "c9_atlas_index",
+          "name": "图鉴索引与编号清单",
+          "desc": "图鉴各页引用的“证据编号”与法院实际编号完全对不上。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 424
+          },
+          "file": "evidence/line-c/c9_atlas_index.svg"
+        },
+        {
+          "id": "c9_atlas_draft",
+          "name": "图鉴原稿与修改痕迹",
+          "desc": "原稿里麦秆的证物描述是“真实证据”，终稿被改成“可疑证据”。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 425
+          },
+          "file": "evidence/line-c/c9_atlas_draft.svg"
+        },
+        {
+          "id": "c9_atlas_contract",
+          "name": "图鉴出版与推广合同",
+          "desc": "合同约定图鉴销量达标后，图神可获终审庭“证据图鉴认证”授权。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 426
+          },
+          "file": "evidence/line-c/c9_atlas_contract.svg"
+        },
+        {
+          "id": "c9_final_court_rules",
+          "name": "终审庭审理规则",
+          "desc": "终审庭只能审理“证据真伪与编号”，不得审理人身攻击。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 427
+          },
+          "file": "evidence/line-c/c9_final_court_rules.svg"
+        },
+        {
+          "id": "c9_evidence_cert",
+          "name": "证据真伪鉴定书",
+          "desc": "独立鉴定机构对麦秆的发票、台账、母带、配重铁出具的真伪鉴定。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 428
+          },
+          "file": "evidence/line-c/c9_evidence_cert.svg"
+        },
+        {
+          "id": "c9_witness_list",
+          "name": "终审庭证人名单",
+          "desc": "名单上 9 名证人里，有 6 人是图神的“图鉴粉丝团”成员。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 429
+          },
+          "file": "evidence/line-c/c9_witness_list.svg"
+        },
+        {
+          "id": "c9_fan_group",
+          "name": "图鉴粉丝团名册",
+          "desc": "粉丝团成员按图鉴销量排名，排名靠前者可获“证据编号解释权”。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 430
+          },
+          "file": "evidence/line-c/c9_fan_group.svg"
+        },
+        {
+          "id": "c9_sales_report",
+          "name": "图鉴销量与收益报告",
+          "desc": "图鉴销量在终审庭开庭前一周突破 10 万册，收益进入图神与终审庭分成账户。",
+          "kind": "receipt",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "receipt",
+            "palette": "steel",
+            "seed": 431
+          },
+          "file": "evidence/line-c/c9_sales_report.svg"
+        },
+        {
+          "id": "c9_review_record",
+          "name": "终审庭审理记录",
+          "desc": "审判庭主审在审理记录上批注“图鉴不得作为证据”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 432
+          },
+          "file": "evidence/line-c/c9_review_record.svg"
+        },
+        {
+          "id": "c9_atlas_original",
+          "name": "图鉴原稿与终稿对比",
+          "desc": "原稿描述麦秆证物为“真实”，终稿改为“可疑”。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 433
+          },
+          "file": "evidence/line-c/c9_atlas_original.svg"
+        },
+        {
+          "id": "c9_atlas_watermark",
+          "name": "图鉴内页水印",
+          "desc": "图鉴内页印着“终审认证”水印，但终审庭从未授权。",
+          "kind": "photo",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "photo",
+            "palette": "violet",
+            "seed": 434
+          },
+          "file": "evidence/line-c/c9_atlas_watermark.svg"
+        },
+        {
+          "id": "c9_atlas_sales_contract",
+          "name": "图鉴销量分成协议",
+          "desc": "协议约定图鉴销量达标后，图神与终审庭分成收益。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 435
+          },
+          "file": "evidence/line-c/c9_atlas_sales_contract.svg"
+        },
+        {
+          "id": "c9_fan_testimony",
+          "name": "粉丝团证人证言台本",
+          "desc": "9 名证人共用一份台本，连“图鉴销量破 10 万”都要强调。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 436
+          },
+          "file": "evidence/line-c/c9_fan_testimony.svg"
+        },
+        {
+          "id": "c9_rehearsal_signin2",
+          "name": "终审庭证人预演签到表",
+          "desc": "9 名证人前一天在终审庭预演，每人都签了“台词熟练度”。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 437
+          },
+          "file": "evidence/line-c/c9_rehearsal_signin2.svg"
+        },
+        {
+          "id": "c9_master_footage2",
+          "name": "终审庭预演母带",
+          "desc": "母带里图神说漏嘴：“只要销量破 10 万，认证章就是我们的。”",
+          "kind": "tape",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "tape",
+            "palette": "violet",
+            "seed": 438
+          },
+          "file": "evidence/line-c/c9_master_footage2.svg"
+        },
+        {
+          "id": "c9_witness_fee2",
+          "name": "终审庭证人补贴签收单",
+          "desc": "图神给每名证人发放 1000 元“出庭补贴”，备注“按台本完成另加 300”。",
+          "kind": "receipt",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "receipt",
+            "palette": "steel",
+            "seed": 439
+          },
+          "file": "evidence/line-c/c9_witness_fee2.svg"
+        },
+        {
+          "id": "c9_edit_log2",
+          "name": "终审庭证言剪辑日志",
+          "desc": "9 名证人的作证视频前一天已录好，逐条按 0.8 秒节奏剪辑。",
+          "kind": "tape",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "tape",
+            "palette": "violet",
+            "seed": 440
+          },
+          "file": "evidence/line-c/c9_edit_log2.svg"
+        },
+        {
+          "id": "c9_memory_record",
+          "name": "麦秆的庭审记忆重建记录",
+          "desc": "麦秆在终审庭上重建自己七案的庭审记忆，还原证据编号。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 441
+          },
+          "file": "evidence/line-c/c9_memory_record.svg"
+        },
+        {
+          "id": "c9_final_verdict_draft",
+          "name": "终审庭判决书草稿",
+          "desc": "草稿显示图神试图让终审庭“认可图鉴为证据”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 442
+          },
+          "file": "evidence/line-c/c9_final_verdict_draft.svg"
+        },
+        {
+          "id": "c9_judge_note",
+          "name": "审判主审的批注",
+          "desc": "主审在审理记录上批注“图鉴不得作为证据”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 443
+          },
+          "file": "evidence/line-c/c9_judge_note.svg"
         }
       ],
       "characters": [
@@ -10041,6 +10327,181 @@
               "file": "portraits/line-c/moshou/moshou-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "tushen",
+          "name": "图神",
+          "role": "证人 · 证据图鉴作者 / 图鉴先生 / 老图",
+          "line": "C",
+          "aliases": [
+            "证据图鉴作者",
+            "图鉴先生",
+            "老图"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "violet",
+            "seed": 2734,
+            "hair": "short",
+            "outfit": "#362f45",
+            "accent": "#d9d2e8",
+            "accessory": "glasses"
+          },
+          "palette": {
+            "skin": "#f2cbaa",
+            "hair": "#3a3129",
+            "outfit": "#362f45",
+            "accent": "#d9d2e8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/tushen/tushen-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/tushen/tushen-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/tushen/tushen-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/tushen/tushen-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/tushen/tushen-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/tushen/tushen-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/tushen/tushen-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/tushen/tushen-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/tushen/tushen-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/tushen/tushen-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/tushen/tushen-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/tushen/tushen-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "shenpan",
+          "name": "审判",
+          "role": "证人 · 终审庭主审 / 审判长先生",
+          "line": "C",
+          "aliases": [
+            "终审庭主审",
+            "审判长先生"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "amber",
+            "seed": 2835,
+            "hair": "bald",
+            "outfit": "#4a3f2a",
+            "accent": "#e8d9a8",
+            "accessory": "beard"
+          },
+          "palette": {
+            "skin": "#f2cbaa",
+            "hair": "#ccc5bc",
+            "outfit": "#4a3f2a",
+            "accent": "#e8d9a8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/shenpan/shenpan-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/shenpan/shenpan-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/shenpan/shenpan-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/shenpan/shenpan-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/shenpan/shenpan-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/shenpan/shenpan-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/shenpan/shenpan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/shenpan/shenpan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/shenpan/shenpan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/shenpan/shenpan-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/shenpan/shenpan-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/shenpan/shenpan-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -10408,6 +10869,57 @@
               "title": "第八章·调查段（三）：纸、墨与十二个证人"
             }
           ]
+        },
+        {
+          "id": "bg_c9_final_court",
+          "name": "回声市·终审法庭",
+          "art": {
+            "kind": "courtroom",
+            "palette": "oak",
+            "seed": 226
+          },
+          "file": "backgrounds/line-c/bg_c9_final_court.svg",
+          "investigationScenes": [
+            {
+              "chapter": 18,
+              "scene": "c9_investigation_finalcourt",
+              "title": "第九章·调查段（三）：终审庭"
+            }
+          ]
+        },
+        {
+          "id": "bg_c9_atlas_archive",
+          "name": "回声市·证据图鉴馆",
+          "art": {
+            "kind": "evidence_room",
+            "palette": "violet",
+            "seed": 227
+          },
+          "file": "backgrounds/line-c/bg_c9_atlas_archive.svg",
+          "investigationScenes": [
+            {
+              "chapter": 16,
+              "scene": "c9_investigation_atlas",
+              "title": "第九章·调查段（一）：证据图鉴馆"
+            }
+          ]
+        },
+        {
+          "id": "bg_c9_appraisal_room",
+          "name": "回声市·终审证据鉴定室",
+          "art": {
+            "kind": "workshop",
+            "palette": "cyan",
+            "seed": 228
+          },
+          "file": "backgrounds/line-c/bg_c9_appraisal_room.svg",
+          "investigationScenes": [
+            {
+              "chapter": 17,
+              "scene": "c9_investigation_appraisal",
+              "title": "第九章·调查段（二）：终审证据鉴定室"
+            }
+          ]
         }
       ],
       "investigations": [
@@ -10530,6 +11042,30 @@
           "location": "回声票据鉴定室",
           "background": "bg_c8_workshop",
           "file": "backgrounds/line-c/bg_c8_workshop.svg"
+        },
+        {
+          "chapter": 16,
+          "scene": "c9_investigation_atlas",
+          "title": "第九章·调查段（一）：证据图鉴馆",
+          "location": "回声市·证据图鉴馆",
+          "background": "bg_c9_atlas_archive",
+          "file": "backgrounds/line-c/bg_c9_atlas_archive.svg"
+        },
+        {
+          "chapter": 17,
+          "scene": "c9_investigation_appraisal",
+          "title": "第九章·调查段（二）：终审证据鉴定室",
+          "location": "回声市·终审证据鉴定室",
+          "background": "bg_c9_appraisal_room",
+          "file": "backgrounds/line-c/bg_c9_appraisal_room.svg"
+        },
+        {
+          "chapter": 18,
+          "scene": "c9_investigation_finalcourt",
+          "title": "第九章·调查段（三）：终审庭",
+          "location": "回声市·终审法庭",
+          "background": "bg_c9_final_court",
+          "file": "backgrounds/line-c/bg_c9_final_court.svg"
         }
       ]
     }

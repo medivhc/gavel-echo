@@ -16,9 +16,9 @@
 |---|---|---|---:|---|---:|---:|---|
 | line-a | 《钟塔回声》 | 63 / ≥25 ✅ | 63/63 | 27 / ≥12 ✅ | 324 | 5 | 8/8 ✅ |
 | line-b | 《潮退之后》 | 49 / ≥25 ✅ | 49/49 | 23 / ≥12 ✅ | 276 | 11 | 7/7 ✅ |
-| line-c | 《法槌回声：荒诞喜剧线》 | 123 / ≥25 ✅ | 123/123 | 27 / ≥12 ✅ | 324 | 25 | 15/15 ✅ |
+| line-c | 《法槌回声：荒诞喜剧线》 | 145 / ≥25 ✅ | 145/145 | 29 / ≥12 ✅ | 348 | 28 | 18/18 ✅ |
 
-合计：证物 **235** 件 · 人物 **77** 人 · 立绘 **924** 份 · 背景 **41** 张 · 调查段 **30** 章 · SVG 总计 **1200** 个。
+合计：证物 **257** 件 · 人物 **79** 人 · 立绘 **948** 份 · 背景 **44** 张 · 调查段 **33** 章 · SVG 总计 **1249** 个。
 
 基线对照：Round 5 起始基线（`da74bf9`，已含 ch6 / ch7 新增内容）为证物 **43 / 39 / 101**、人物 **21 / 19 / 25**、背景 **5 / 11 / 22**、调查段 **6 / 6 / 12**，全部保持不退；因每角色由 10 表情扩充到 12 表情（新增 `doubt` 质疑 / `determined` 坚定），立绘文件由 210 / 190 / 250 提升为 **252 / 228 / 300**。
 
@@ -26,21 +26,21 @@
 
 | 指标 | Round 3 基线 | Round 4 基线 | Round 5 实测 | 相比 Round 4 |
 |---|---|---|---:|---:|
-| 立绘画布 viewBox | 960×1280 | 960×1280 | **960×1280**（全量 924 份） | 保持 |
+| 立绘画布 viewBox | 960×1280 | 960×1280 | **960×1280**（全量 948 份） | 保持 |
 | 单角色 path 数 | 156 | 224 | 最小 **288** / 平均 **288.0** / 最大 **288** | **+28.6%（最小）** |
 | 渐变 / 份 | 16 | 23 | **31**（min/avg/max = 31/31.0/31） | **+34.8%** |
 | 滤镜 / 份 | 5 | 7 | **9**（min/avg/max = 9/9.0/9） | **+28.6%** |
 | 表情差分 / 角色 | 8 | 10 | **12**（新增 `doubt` 质疑 / `determined` 坚定；12 表情哈希全部互异） | **+20%** |
-| 姿态变体 / 角色 | 8 种情绪摆位 | 4 类法庭身份 × 10 种姿态 | **4 类法庭身份 × 12 种姿态**（每角色 12 种 `data-pose`，共 924 个角色-姿态组合；新增 `pose-detail` 动态层与 `data-gesture` 手势动势） | 新增 8 种法庭专属姿态 + 姿态动态层 |
+| 姿态变体 / 角色 | 8 种情绪摆位 | 4 类法庭身份 × 10 种姿态 | **4 类法庭身份 × 12 种姿态**（每角色 12 种 `data-pose`，共 948 个角色-姿态组合；新增 `pose-detail` 动态层与 `data-gesture` 手势动势） | 新增 8 种法庭专属姿态 + 姿态动态层 |
 | 服装层次 | 通用衣褶 / 袖口 | 5 种 build `costume-layers`（内搭/翻领/缝线/金属扣/下摆/配饰） | **`costume-layers` + `costume-detail` 双层**（法袍刺绣 / 风衣肩章皮革 / 围裙工具 / 裙摆蕾丝 / 西装胸袋，含袖山袖口与身份饰品） | 新增 5 build 细节层与 8 个渐变 / 2 个滤镜 |
 | 法庭表情差异 | 仅三档 `mood-fx` | 10 表情 × 4 法庭身份 `court-expression` | **12 表情 × 4 法庭身份 `court-expression` 升级**（新增质疑 / 坚定分支 + 每种身份 2 项 Round 5 专属记号，`data-r5="5"`）+ 三档核心独立 `mood-fx` | 微差分覆盖扩至 12 表情并加强身份记号 |
 | 立绘平均体积 | 约 34.5 KB | 约 35.0 KB | 约 **44.5 KB** | **+30.1%** |
 | 三档表情结构差异 | Jaccard 平均 0.445 | Jaccard 平均 0.818（min 0.802） | 独立 `mood-fx` 层 + 三档专属光效渐变；Jaccard 差异平均 **0.833**（min 0.820） | 三档阈值保持 ≥0.25 |
 | 背景景深层 | `data-depth="3"` | `data-depth="4"`（sky/far/mid/near/fore） | **`data-depth="5"`**（新增 `depth-atmo` 大气透视层，形成 atmo/sky/far/mid/near/fore 六层；新增大气颗粒、远景点光、景深光斑、前景栏杆剪影） | +1 景深容器层 |
-| 调查段背景聚焦 | 仅复用通用景深 | `investigation-focus` 证物高光 / 放大镜 / 扫描网格 / 线索标记 | **深层证物聚焦 `data-focus-depth="5"`**：多层放大镜 + 现场标尺 + 物证卡 + 线索连线 + 扫描网格 + 四角取景框；覆盖 **24** 张调查背景 / **30** 个调查段场景 | 调查聚焦升级至第 5 级 |
-| 背景图形元素（最小） | 120 | 228 | **304**（avg 460.6 / max 1132） | **+33.3%** |
+| 调查段背景聚焦 | 仅复用通用景深 | `investigation-focus` 证物高光 / 放大镜 / 扫描网格 / 线索标记 | **深层证物聚焦 `data-focus-depth="5"`**：多层放大镜 + 现场标尺 + 物证卡 + 线索连线 + 扫描网格 + 四角取景框；覆盖 **27** 张调查背景 / **33** 个调查段场景 | 调查聚焦升级至第 5 级 |
+| 背景图形元素（最小） | 120 | 228 | **304**（avg 457.7 / max 1132） | **+33.3%** |
 | 背景渐变 / 滤镜（最小） | 10 / 4 | 15 / 7 | **19 / 10** | **+26.7% / +42.9%** |
-| 无外部素材 | 全量通过 | 全量通过 | 全量 1200 个 SVG 通过，重复 id 0、缺失 `url(#id)` 0 | 保持 |
+| 无外部素材 | 全量通过 | 全量通过 | 全量 1249 个 SVG 通过，重复 id 0、缺失 `url(#id)` 0 | 保持 |
 
 ## 3. 分线立绘精度明细
 
@@ -48,7 +48,7 @@
 |---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
 | line-a | 27 | 324 | 960×1280 | 288 / 288.0 / 288 | 31 | 9 | 44.6 KB | 12 | 27/27 | 27/27 | 0.833（min 0.827） | 4 / 9 / 10 |
 | line-b | 23 | 276 | 960×1280 | 288 / 288.0 / 288 | 31 | 9 | 44.4 KB | 12 | 23/23 | 23/23 | 0.834（min 0.822） | 4 / 9 / 10 |
-| line-c | 27 | 324 | 960×1280 | 288 / 288.0 / 288 | 31 | 9 | 44.4 KB | 12 | 27/27 | 27/27 | 0.832（min 0.820） | 4 / 9 / 10 |
+| line-c | 29 | 348 | 960×1280 | 288 / 288.0 / 288 | 31 | 9 | 44.4 KB | 12 | 29/29 | 29/29 | 0.832（min 0.820） | 4 / 9 / 10 |
 
 说明：每份立绘均含 `costume-layers` + `costume-detail` 服装双层细节、`pose-layer` + `pose-detail` 法庭姿态动态（`data-gesture`）、`court-expression` 法庭表情微差分（`data-r5="5"`）、`data-court`（judiciary / prosecution / defense / witness）与 `data-pose`（12 种/角色）；常态 / 紧张 / 崩坏三档均带 `<g class="mood-fx mood-{tier}" data-tier="{tier}">` 独立表情层与 `{id}-{mood}-moodAura` 专属光效渐变；三档路径结构 Jaccard 差异阈值 ≥0.25。
 
@@ -58,7 +58,7 @@
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | line-a | 5 | 8/8 ✅ | 4 | 5 | 384 / 412.2 / 460 | 19 / 19.6 / 21 | 10 / 10.8 / 11 | 41.0 KB |
 | line-b | 11 | 7/7 ✅ | 5 | 5 | 304 / 392.0 / 508 | 19 / 20.2 / 21 | 10 / 10.5 / 11 | 39.1 KB |
-| line-c | 25 | 15/15 ✅ | 15 | 5 | 312 / 500.5 / 1132 | 19 / 20.8 / 22 | 10 / 10.2 / 11 | 47.5 KB |
+| line-c | 28 | 18/18 ✅ | 18 | 5 | 312 / 491.6 / 1132 | 19 / 20.8 / 22 | 10 / 10.3 / 11 | 47.0 KB |
 
 说明：每张背景包含 `depth-layers` 容器与 `depth-atmo` / `depth-sky` / `depth-far` / `depth-mid` / `depth-near` / `depth-fore` 六层景深结构（`data-depth="5"`）；调查段背景额外带 `depth-investigation`、`data-investigation="true"`、`data-focus-depth="5"` 与 `investigation-focus` 深层证物聚焦层（`clue-magnifier` / `clue-grid` / `clue-tags` / `clue-cards` / `clue-strings` / `clue-marks`）。
 
@@ -96,6 +96,9 @@
 | line-c | 第 13 章 | `c8_investigation_review` | 第八章·调查段（一）：律师执照复审 | `bg_c8_review_hall` | `backgrounds/line-c/bg_c8_review_hall.svg` |
 | line-c | 第 14 章 | `c8_investigation_archive` | 第八章·调查段（二）：旧票据库的原始台账 | `bg_c8_archive` | `backgrounds/line-c/bg_c8_archive.svg` |
 | line-c | 第 15 章 | `c8_investigation_workshop` | 第八章·调查段（三）：纸、墨与十二个证人 | `bg_c8_workshop` | `backgrounds/line-c/bg_c8_workshop.svg` |
+| line-c | 第 16 章 | `c9_investigation_atlas` | 第九章·调查段（一）：证据图鉴馆 | `bg_c9_atlas_archive` | `backgrounds/line-c/bg_c9_atlas_archive.svg` |
+| line-c | 第 17 章 | `c9_investigation_appraisal` | 第九章·调查段（二）：终审证据鉴定室 | `bg_c9_appraisal_room` | `backgrounds/line-c/bg_c9_appraisal_room.svg` |
+| line-c | 第 18 章 | `c9_investigation_finalcourt` | 第九章·调查段（三）：终审庭 | `bg_c9_final_court` | `backgrounds/line-c/bg_c9_final_court.svg` |
 
 ## 6. 生成器改动
 
@@ -109,7 +112,7 @@
 ## 7. 复现方式
 
 ```bash
-node tools/gen-story-assets.mjs      # 全量重生成 1200 个 SVG + manifest + preview
+node tools/gen-story-assets.mjs      # 全量重生成 1249 个 SVG + manifest + preview
 node tools/check-story-assets.mjs    # 覆盖率 / 精度红线自检，刷新本报告
 node tools/validate-story.mjs stories/line-a/story.yaml stories/line-b/story.yaml stories/line-c/story.yaml
 node tests/validate-stories.js

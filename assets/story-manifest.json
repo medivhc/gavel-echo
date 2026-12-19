@@ -1,14 +1,14 @@
 {
   "generator": "tools/gen-story-assets.mjs",
-  "version": 4,
+  "version": 5,
   "criteria": {
     "evidencePerLineMin": 25,
     "charactersPerLineMin": 12,
-    "emotionsPerCharacter": 10,
+    "emotionsPerCharacter": 12,
     "portraitViewBox": "960x1280",
-    "portraitMinPaths": 224,
-    "portraitMinGradients": 23,
-    "portraitMinFilters": 7,
+    "portraitMinPaths": 288,
+    "portraitMinGradients": 31,
+    "portraitMinFilters": 9,
     "tierDifferentiation": [
       "normal",
       "tense",
@@ -23,12 +23,30 @@
       "sad",
       "smug",
       "think",
+      "doubt",
+      "determined",
       "tense",
       "breakdown"
     ],
-    "poseVariants": "4 court roles × 10 moods",
-    "backgroundDepth": 4,
+    "poseVariants": "4 court roles × 12 moods",
+    "costumeLayers": [
+      "robe",
+      "coat",
+      "apron",
+      "skirt",
+      "suit"
+    ],
+    "backgroundDepth": 5,
+    "backgroundLayers": [
+      "depth-atmo",
+      "depth-sky",
+      "depth-far",
+      "depth-mid",
+      "depth-near",
+      "depth-fore"
+    ],
     "investigationFocus": true,
+    "investigationFocusDepth": 5,
     "investigationBackgrounds": "every investigation scene must map to a declared background"
   },
   "lines": [
@@ -43,7 +61,7 @@
         "characters": 21,
         "backgrounds": 5,
         "investigations": 6,
-        "portraitFiles": 210
+        "portraitFiles": 252
       },
       "evidence": [
         {
@@ -628,6 +646,16 @@
               "file": "portraits/line-a/suye/suye-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/suye/suye-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/suye/suye-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/suye/suye-tense.svg"
@@ -703,6 +731,16 @@
               "file": "portraits/line-a/shenqing/shenqing-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/shenqing/shenqing-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/shenqing/shenqing-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/shenqing/shenqing-tense.svg"
@@ -775,6 +813,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/yanduo/yanduo-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/yanduo/yanduo-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/yanduo/yanduo-determined.svg"
             },
             {
               "id": "tense",
@@ -852,6 +900,16 @@
               "file": "portraits/line-a/baichuan/baichuan-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/baichuan/baichuan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/baichuan/baichuan-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/baichuan/baichuan-tense.svg"
@@ -927,6 +985,16 @@
               "file": "portraits/line-a/guchengye/guchengye-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/guchengye/guchengye-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/guchengye/guchengye-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/guchengye/guchengye-tense.svg"
@@ -1000,6 +1068,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/judge/judge-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/judge/judge-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/judge/judge-determined.svg"
             },
             {
               "id": "tense",
@@ -1078,6 +1156,16 @@
               "file": "portraits/line-a/guard/guard-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/guard/guard-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/guard/guard-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/guard/guard-tense.svg"
@@ -1150,6 +1238,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/medical/medical-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/medical/medical-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/medical/medical-determined.svg"
             },
             {
               "id": "tense",
@@ -1227,6 +1325,16 @@
               "file": "portraits/line-a/secretary/secretary-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/secretary/secretary-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/secretary/secretary-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/secretary/secretary-tense.svg"
@@ -1302,6 +1410,16 @@
               "file": "portraits/line-a/zhou_heming/zhou_heming-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/zhou_heming/zhou_heming-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/zhou_heming/zhou_heming-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/zhou_heming/zhou_heming-tense.svg"
@@ -1375,6 +1493,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/shen_yan/shen_yan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/shen_yan/shen_yan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/shen_yan/shen_yan-determined.svg"
             },
             {
               "id": "tense",
@@ -1453,6 +1581,16 @@
               "file": "portraits/line-a/fang_qiming/fang_qiming-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/fang_qiming/fang_qiming-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/fang_qiming/fang_qiming-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/fang_qiming/fang_qiming-tense.svg"
@@ -1527,6 +1665,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/archivist/archivist-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/archivist/archivist-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/archivist/archivist-determined.svg"
             },
             {
               "id": "tense",
@@ -1605,6 +1753,16 @@
               "file": "portraits/line-a/watchmaker/watchmaker-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/watchmaker/watchmaker-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/watchmaker/watchmaker-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/watchmaker/watchmaker-tense.svg"
@@ -1679,6 +1837,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/fireman/fireman-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/fireman/fireman-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/fireman/fireman-determined.svg"
             },
             {
               "id": "tense",
@@ -1758,6 +1926,16 @@
               "file": "portraits/line-a/xu_qinglan/xu_qinglan-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/xu_qinglan/xu_qinglan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/xu_qinglan/xu_qinglan-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/xu_qinglan/xu_qinglan-tense.svg"
@@ -1833,6 +2011,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/fang_zhiwei/fang_zhiwei-determined.svg"
             },
             {
               "id": "tense",
@@ -1912,6 +2100,16 @@
               "file": "portraits/line-a/qin_shouyi/qin_shouyi-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/qin_shouyi/qin_shouyi-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/qin_shouyi/qin_shouyi-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/qin_shouyi/qin_shouyi-tense.svg"
@@ -1987,6 +2185,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-determined.svg"
             },
             {
               "id": "tense",
@@ -2065,6 +2273,16 @@
               "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-tense.svg"
@@ -2140,6 +2358,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-a/shao_huaijin/shao_huaijin-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-determined.svg"
             },
             {
               "id": "tense",
@@ -2301,7 +2529,7 @@
         "characters": 19,
         "backgrounds": 11,
         "investigations": 6,
-        "portraitFiles": 190
+        "portraitFiles": 228
       },
       "evidence": [
         {
@@ -2838,6 +3066,16 @@
               "file": "portraits/line-b/linche/linche-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/linche/linche-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/linche/linche-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/linche/linche-tense.svg"
@@ -2911,6 +3149,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/sumu/sumu-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/sumu/sumu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/sumu/sumu-determined.svg"
             },
             {
               "id": "tense",
@@ -2989,6 +3237,16 @@
               "file": "portraits/line-b/shenzhiwei/shenzhiwei-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/shenzhiwei/shenzhiwei-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/shenzhiwei/shenzhiwei-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/shenzhiwei/shenzhiwei-tense.svg"
@@ -3064,6 +3322,16 @@
               "file": "portraits/line-b/lu/lu-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/lu/lu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/lu/lu-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/lu/lu-tense.svg"
@@ -3136,6 +3404,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/han/han-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/han/han-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/han/han-determined.svg"
             },
             {
               "id": "tense",
@@ -3213,6 +3491,16 @@
               "file": "portraits/line-b/zheng/zheng-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/zheng/zheng-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/zheng/zheng-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/zheng/zheng-tense.svg"
@@ -3285,6 +3573,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/ji/ji-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/ji/ji-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/ji/ji-determined.svg"
             },
             {
               "id": "tense",
@@ -3361,6 +3659,16 @@
               "file": "portraits/line-b/ye/ye-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/ye/ye-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/ye/ye-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/ye/ye-tense.svg"
@@ -3433,6 +3741,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/bai/bai-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/bai/bai-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/bai/bai-determined.svg"
             },
             {
               "id": "tense",
@@ -3509,6 +3827,16 @@
               "file": "portraits/line-b/he/he-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/he/he-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/he/he-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/he/he-tense.svg"
@@ -3581,6 +3909,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/du/du-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/du/du-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/du/du-determined.svg"
             },
             {
               "id": "tense",
@@ -3656,6 +3994,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/laoya/laoya-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/laoya/laoya-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/laoya/laoya-determined.svg"
             },
             {
               "id": "tense",
@@ -3734,6 +4082,16 @@
               "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/zhou_bingkun/zhou_bingkun-tense.svg"
@@ -3810,6 +4168,16 @@
               "file": "portraits/line-b/chenbo/chenbo-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/chenbo/chenbo-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/chenbo/chenbo-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/chenbo/chenbo-tense.svg"
@@ -3883,6 +4251,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/shen_yulan/shen_yulan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/shen_yulan/shen_yulan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/shen_yulan/shen_yulan-determined.svg"
             },
             {
               "id": "tense",
@@ -3961,6 +4339,16 @@
               "file": "portraits/line-b/guqing/guqing-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/guqing/guqing-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/guqing/guqing-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/guqing/guqing-tense.svg"
@@ -4034,6 +4422,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/xu_jing/xu_jing-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/xu_jing/xu_jing-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/xu_jing/xu_jing-determined.svg"
             },
             {
               "id": "tense",
@@ -4111,6 +4509,16 @@
               "file": "portraits/line-b/luo_qiming/luo_qiming-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-b/luo_qiming/luo_qiming-tense.svg"
@@ -4183,6 +4591,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-b/fang_lan/fang_lan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/fang_lan/fang_lan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/fang_lan/fang_lan-determined.svg"
             },
             {
               "id": "tense",
@@ -4406,7 +4824,7 @@
         "characters": 25,
         "backgrounds": 22,
         "investigations": 12,
-        "portraitFiles": 250
+        "portraitFiles": 300
       },
       "evidence": [
         {
@@ -5790,6 +6208,16 @@
               "file": "portraits/line-c/maigan/maigan-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/maigan/maigan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/maigan/maigan-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/maigan/maigan-tense.svg"
@@ -5865,6 +6293,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/ahui/ahui-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/ahui/ahui-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/ahui/ahui-determined.svg"
             },
             {
               "id": "tense",
@@ -5944,6 +6382,16 @@
               "file": "portraits/line-c/bailu/bailu-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/bailu/bailu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/bailu/bailu-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/bailu/bailu-tense.svg"
@@ -6019,6 +6467,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/yansi/yansi-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/yansi/yansi-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/yansi/yansi-determined.svg"
             },
             {
               "id": "tense",
@@ -6098,6 +6556,16 @@
               "file": "portraits/line-c/chenmo/chenmo-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/chenmo/chenmo-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/chenmo/chenmo-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/chenmo/chenmo-tense.svg"
@@ -6173,6 +6641,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/xiaoke/xiaoke-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/xiaoke/xiaoke-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/xiaoke/xiaoke-determined.svg"
             },
             {
               "id": "tense",
@@ -6252,6 +6730,16 @@
               "file": "portraits/line-c/ageng/ageng-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/ageng/ageng-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/ageng/ageng-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/ageng/ageng-tense.svg"
@@ -6326,6 +6814,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/baodating/baodating-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/baodating/baodating-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/baodating/baodating-determined.svg"
             },
             {
               "id": "tense",
@@ -6405,6 +6903,16 @@
               "file": "portraits/line-c/aman/aman-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/aman/aman-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/aman/aman-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/aman/aman-tense.svg"
@@ -6480,6 +6988,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/suanpan/suanpan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/suanpan/suanpan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/suanpan/suanpan-determined.svg"
             },
             {
               "id": "tense",
@@ -6559,6 +7077,16 @@
               "file": "portraits/line-c/wanglaoban/wanglaoban-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/wanglaoban/wanglaoban-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/wanglaoban/wanglaoban-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/wanglaoban/wanglaoban-tense.svg"
@@ -6634,6 +7162,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/laoqian/laoqian-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/laoqian/laoqian-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/laoqian/laoqian-determined.svg"
             },
             {
               "id": "tense",
@@ -6713,6 +7251,16 @@
               "file": "portraits/line-c/xiaolu/xiaolu-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/xiaolu/xiaolu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/xiaolu/xiaolu-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/xiaolu/xiaolu-tense.svg"
@@ -6788,6 +7336,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/tiemian/tiemian-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/tiemian/tiemian-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/tiemian/tiemian-determined.svg"
             },
             {
               "id": "tense",
@@ -6867,6 +7425,16 @@
               "file": "portraits/line-c/laotong/laotong-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/laotong/laotong-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/laotong/laotong-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/laotong/laotong-tense.svg"
@@ -6942,6 +7510,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/echo_ai/echo_ai-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/echo_ai/echo_ai-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/echo_ai/echo_ai-determined.svg"
             },
             {
               "id": "tense",
@@ -7021,6 +7599,16 @@
               "file": "portraits/line-c/editor/editor-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/editor/editor-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/editor/editor-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/editor/editor-tense.svg"
@@ -7096,6 +7684,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/laopiao/laopiao-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/laopiao/laopiao-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/laopiao/laopiao-determined.svg"
             },
             {
               "id": "tense",
@@ -7175,6 +7773,16 @@
               "file": "portraits/line-c/xiaopiao/xiaopiao-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/xiaopiao/xiaopiao-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/xiaopiao/xiaopiao-tense.svg"
@@ -7250,6 +7858,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/zhenhao/zhenhao-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/zhenhao/zhenhao-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/zhenhao/zhenhao-determined.svg"
             },
             {
               "id": "tense",
@@ -7329,6 +7947,16 @@
               "file": "portraits/line-c/abo/abo-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/abo/abo-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/abo/abo-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/abo/abo-tense.svg"
@@ -7404,6 +8032,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/jinzhu/jinzhu-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/jinzhu/jinzhu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/jinzhu/jinzhu-determined.svg"
             },
             {
               "id": "tense",
@@ -7484,6 +8122,16 @@
               "file": "portraits/line-c/laozhong/laozhong-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/laozhong/laozhong-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/laozhong/laozhong-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/laozhong/laozhong-tense.svg"
@@ -7562,6 +8210,16 @@
               "file": "portraits/line-c/xiaoling/xiaoling-think.svg"
             },
             {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/xiaoling/xiaoling-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/xiaoling/xiaoling-determined.svg"
+            },
+            {
               "id": "tense",
               "label": "紧张",
               "file": "portraits/line-c/xiaoling/xiaoling-tense.svg"
@@ -7638,6 +8296,16 @@
               "id": "think",
               "label": "沉思",
               "file": "portraits/line-c/anjing/anjing-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/anjing/anjing-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/anjing/anjing-determined.svg"
             },
             {
               "id": "tense",

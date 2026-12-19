@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 十章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井十层反转，50 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40/45/50 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 十一章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟十一层反转，55 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45/50/55 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至十章 · 回声钟楼密室
+  subtitle: 第一至十一章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 7
+  version: 8
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -22,7 +22,8 @@ meta:
     第七章古钟机芯被调包，守钟人死在融冰延时的钟声里，被借走的半小时终于归还；
     第八章伪证链浮出水面，书记员的笔录与证人签名在交叉质证下全部翻供；
     第九章证物保管员死在证物库，陪审员的临终指认与十二票判决，都源于被药物和谎言改写的记忆；
-    第十章钟楼重建夜，特派复核官倒在配重井下，二十年前的验收单、定时落锤与十五票复核听证，敲响最后一记回声。
+    第十章钟楼重建夜，特派复核官倒在配重井下，二十年前的验收单、定时落锤与十五票复核听证，敲响最后一记回声；
+    第十一章潮汐钟揭幕前夜，遗产审计官溺死在虹吸放水的钟室，倒走的钟针、双层钟铭与九票遗产听证，揭开纪氏代管渔会公产的最后回声。
 
 characters:
   - id: suye
@@ -272,6 +273,68 @@ characters:
     - 唐师傅
     - 唐晚真
     - 晚真
+
+  - id: pei_wanzhou
+    name: 遗产审计官裴晚舟
+    color: '#c7a6d9'
+    side: center
+    art:
+      kind: portrait
+      hair: bob
+      accessory: glasses
+      outfit: '#3b3348'
+      accent: '#c7a6d9'
+      skin: '#e6c3a0'
+    aliases:
+      - 裴审计官
+      - 裴晚舟
+      - 裴审计
+  - id: gu_nanxing
+    name: 潮汐钟修复师顾南星
+    color: '#8fc9c2'
+    side: left
+    art:
+      kind: portrait
+      hair: long
+      accessory: cap
+      outfit: '#2f4548'
+      accent: '#8fc9c2'
+      skin: '#f0c9a8'
+    aliases:
+      - 顾修复师
+      - 顾南星
+      - 南星
+      - 被告顾
+  - id: lu_tingchao
+    name: 老潮汐钟匠陆听潮
+    color: '#d0b47a'
+    side: right
+    art:
+      kind: portrait
+      hair: bald
+      accessory: beard
+      outfit: '#403a30'
+      accent: '#d0b47a'
+      skin: '#d9ae86'
+    aliases:
+      - 陆师傅
+      - 陆听潮
+      - 老陆
+  - id: ji_huaishuang
+    name: 基金会理事长纪怀霜
+    color: '#b8909b'
+    side: right
+    art:
+      kind: portrait
+      hair: bun
+      accessory: glasses
+      outfit: '#3e3440'
+      accent: '#b8909b'
+      skin: '#e6c3a0'
+    aliases:
+      - 纪理事长
+      - 纪怀霜
+      - 纪理事
 
 backgrounds:
   - id: courtroom
@@ -1056,6 +1119,161 @@ evidence:
       kind: document
       palette: '#a0784f'
 
+  - id: p91_tide_chamber_photo
+    name: 潮汐钟室现场照片
+    desc: 裴晚舟倒在干涸的潮汐池边，外套表层湿透；水位痕迹只到地砖以上 1.2 米，钟室有两串方向相反的湿脚印。
+    detail: '现场：旧法院钟楼地宫潮汐钟室，死者倒在虹吸池边，右手抓着半张湿纸。
+
+      水位：池壁水痕显示虹吸放水后最高 1.2 米，地漏开启后正在退水；案发时池底原本干涸。
+
+      脚印：一串基金会礼仪鞋印由暗渠通向钟室，另一串修复靴印由正门进入，方向相反。'
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p92_wet_coat
+    name: 湿透的外套与虹吸管
+    desc: 外套只在表层湿透，袖口沾青铜锈粉而非池底水藻；虹吸管无堵塞，地漏正常。
+    detail: '外套：水分集中于肩背表层，内袋防水记录器干燥完好；袖口检出青铜锈粉。
+
+      虹吸管：管口通畅，无杂物堵塞，地漏开启正常，排除“意外堵塞致水位暴涨”。
+
+      结论：死者落水前已遭重击，湿衣是事后虹吸放水漫过所致。'
+    art:
+      kind: document
+      palette: '#8a8f96'
+  - id: p93_autopsy_tide
+    name: 法医补充尸检报告
+    desc: 肺内无溺液，颅骨后枕部呈向下砸压粉碎骨折，伤口嵌青铜锈与铭文阳文印痕；死亡时间 22:40—22:46。
+    detail: '呼吸系统：气管与肺内无溺液、无硅藻，不是溺亡；衣着湿透属于死后浸水。
+
+      创口：后枕部凹陷性粉碎骨折，受力由上向下，嵌青铜锈与阳文铭文压痕。
+
+      时间：胃内容、尸僵与体温推定 22:40—22:46；23:00 时早已死亡。'
+    art:
+      kind: document
+      palette: '#74a6a6'
+  - id: p94_inscription_bar
+    name: 青铜钟铭压条
+    desc: 藏于暗渠工具箱的 2kg 钟铭压条，沾死者血迹、头发与基金会礼仪手套暗红纤维；柄部有顾南星旧指纹。
+    detail: '压条：青铜材质，重 2kg，是校铭时压平铭文的专用工具，边缘带阳文铭文棱角。
+
+      附着物：死者血迹、头发与颅骨组织；柄端夹着基金会礼仪手套的暗红纤维。
+
+      指纹：柄部有顾南星日常使用留下的旧指纹，握持处被擦净，无新鲜喷溅。'
+    art:
+      kind: wrench
+      palette: '#6f7478'
+  - id: p95_siphon_valve
+    name: 虹吸水闸定时阀
+    desc: 22:58 自动开阀放水，22:31 由账号 ji_huaishuang 在基金会维护系统设定；手动轮被擦净，无顾南星指纹。
+    detail: '定时记录：22:31:08 账号 ji_huaishuang 设定 22:58 自动开启虹吸阀，23:02 地漏自动排水。
+
+      手动轮：表面擦净无指纹，无撬痕，机械手轮未被人现场转动。
+
+      权限：修复师账号只能校准钟针，不能设置虹吸放水。'
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: p96_tide_clock_log
+    name: 潮汐钟运行日志
+    desc: 退潮主轮倒走，22:43:12 因横向冲击停摆；23:00 钟声由独立报时发条敲响。22:31 账号 ji_huaishuang 设定虹吸，顾南星账号无此权限。
+    detail: '主轮：潮汐钟退潮刻度倒走，22:43:12 遭横向冲击后停摆，日志时间与标准时间误差不足两秒。
+
+      报时：23:00 钟声由独立报时发条驱动，主轮停摆后仍会敲响，不能证明机芯或死者状态。
+
+      操作：22:31:08 账号 ji_huaishuang 设定 22:58 虹吸放水；账号 gu_nanxing 仅于 21:50 做退潮校准。'
+    art:
+      kind: register
+      palette: '#9a8f7a'
+  - id: p97_victim_recorder
+    name: 裴晚舟的防水记录器
+    desc: 内袋记录器连续录至 22:42:50，记下“纪理事长，原铭写的是渔会公产”“今晚过后没人会看见原铭”和一声重击，随后静默。
+    detail: '录音：22:35 男声“纪理事长，原铭写的是渔会公产，纪氏只是代管”；22:41 女声“今晚过后没人会看见原铭”。
+
+      终止：22:42:50 金属重击与倒地声，随后静默；内部时钟与标准时间误差不足一秒。
+
+      保存：记录器在死者内袋，防水完好，未被潮水损坏。'
+    art:
+      kind: tape
+      palette: '#8b7f6a'
+  - id: p98_voiceprint_ji
+    name: 声纹比对报告
+    desc: 22:41 女声与纪怀霜会议录音吻合度 98.4%：“今晚过后没人会看见原铭。”
+    detail: '样本：防水记录器 22:41 女声，与纪怀霜基金会例会录音比对。
+
+      结果：声纹吻合度 98.4%，语速、共振峰与口头停顿一致。
+
+      内容：“裴审计官，今晚过后没人会看见原铭，纪氏捐建才是定稿。”'
+    art:
+      kind: document
+      palette: '#9fb3c8'
+  - id: p99_inscription_rubbing
+    name: 被撕的钟铭拓片
+    desc: 死者手中的半张拓片写“海雾渔会公产，纪氏代管”，断口新鲜并夹着基金会礼仪手套暗红纤维。
+    detail: '拓片：残存“海雾渔会公产，纪氏代管”与旧历落款，笔迹与初代契约一致。
+
+      断口：撕裂时间在案发当晚；断口夹着基金会礼仪手套暗红纤维，顾南星从不佩戴礼仪手套。
+
+      来源：修复师许青岚 22:35 前交给裴晚舟核验的拓片残页。'
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: p100_original_contract
+    name: 初代建钟契约
+    desc: 契约写明潮汐钟由海雾渔会公产出资，纪氏仅代管；基金会提交的“纪氏捐建”文本是改抄本。
+    detail: '契约：海雾渔会公产出资铸造潮汐钟，产权归渔会；纪氏世代代管，不得转让或改铭。
+
+      日期：建钟当年由商会、渔会与法院三方签押；附页检测回执与旧钟铭铜料记录一致。
+
+      比对：基金会存档的“纪氏捐建”契约删去了“渔会公产、纪氏代管”八字，纸龄不符。'
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: p101_conservation_fund
+    name: 修缮基金与钟铭拨款流水
+    desc: 基金会以“纪氏捐建”申领 800 万文化遗产修缮基金，其中 120 万拨付修复联合体；原铭一旦公开将追回拨款并追责。
+    detail: '拨款：海雾镇文化遗产基金向纪氏基金会拨付 800 万，合同载明钟铭须为“纪氏家族捐建”。
+
+      用途：120 万拨付修复联合体，许青岚工作室合同可由基金会单方终止。
+
+      违约：若钟铭权属不实，基金会须三倍返还并承担伪造申报责任。'
+    art:
+      kind: document
+      palette: '#b9a98c'
+  - id: p102_hidden_drain_key
+    name: 暗渠钥匙与门禁记录
+    desc: 暗渠 F-07 唯一主钥匙及指纹均属纪怀霜：22:28 进、22:46 出；顾南星 22:52 才从正门入钟室。
+    detail: 'F-07 暗渠门：唯一实体主钥匙由基金会理事长纪怀霜保管，22:28 刷主钥匙并验本人指纹进入，22:46 以同一钥匙与指纹离开。
+
+      顾南星：22:52 刷正门维修卡进入钟室，此前无入室记录，23:04 拉响警铃。
+
+      裴晚舟：22:20 从正门入钟室进行钟铭核验。'
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p103_ceremony_ledger
+    name: 揭幕流程册与钟铭调包清单
+    desc: 纪怀霜签署的流程册夹带“揭幕后回收原铭”清单，并注明 22:30—22:45 为理事长独自复查钟铭时段。
+    detail: '流程册：潮汐钟揭幕仪式流程，23:00 基金会理事长致辞，22:30—22:45 为“独自复查钟铭”。
+
+      夹页：钟铭调包清单，写“揭幕后回收原铭，表层纪氏捐建，底层磨除”；签名纪怀霜。
+
+      附记：基金会向礼仪公司租借暗红礼仪手套两副，案发当晚签收。'
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: p104_inscription_original
+    name: 原铸钟铭铜牌
+    desc: 暗渠工具箱中查获的双层铜牌：表层“纪氏捐建”，底层原刻“海雾渔会公产，纪氏代管”，带新鲜锉磨痕。
+    detail: '形制：潮汐钟原铸青铜铭牌，双层压铸，表层可覆盖重铸铭文。
+
+      底层：刮开表层后可见“海雾渔会公产，纪氏代管”及旧历落款，与初代契约一致。
+
+      痕迹：边缘有新鲜锉磨痕与纪怀霜礼仪手套纤维，藏在暗渠工具箱底层。'
+    art:
+      kind: document
+      palette: '#a0784f'
+
 turnabouts:
   - id: A01
     scene: trial1
@@ -1508,6 +1726,119 @@ turnabouts:
     mechanism: [A5, A10, B9, B10]
     hintRefs: [evidence:p75_bellpit_photo, evidence:p76_bloody_cable, evidence:p77_counterweight, evidence:p78_autopsy_crush, evidence:p79_trial_timer, evidence:p80_hoist_log, evidence:p81_review_recorder, evidence:p82_voiceprint_wen, evidence:p83_paint_rust, evidence:p84_old_acceptance, evidence:p85_safety_bypass, evidence:p86_bribe_transfer, evidence:p87_review_report_draft, evidence:p88_cloud_backup, evidence:p89_access_log, evidence:p90_shen_note, statement:t60-s5]
     setupRefs: [scene:investigation10, evidence:p81_review_recorder, evidence:p84_old_acceptance, evidence:p88_cloud_backup]
+
+  - id: A51
+    scene: trial11
+    type: evidence
+    level: segment
+    title: 凶器不是虹吸阀门
+    description: 裴晚舟肺内无溺液，颅骨呈向下砸压粉碎骨折，伤口嵌青铜锈与铭文阳文印痕；真正凶器是钟铭压条，虹吸放水只是死后伪装溺亡。
+    mechanism:
+      - B7
+      - A7
+    hintRefs:
+      - evidence:p91_tide_chamber_photo
+      - evidence:p92_wet_coat
+      - evidence:p93_autopsy_tide
+      - evidence:p94_inscription_bar
+      - statement:t61-s1
+      - statement:t61-s2
+    setupRefs:
+      - scene:investigation11
+      - evidence:p93_autopsy_tide
+      - evidence:p94_inscription_bar
+  - id: A52
+    scene: trial11
+    type: testimony
+    level: segment
+    title: 倒走指针停在 22:43
+    description: 潮汐钟退潮主轮倒走，22:43:12 因横向冲击停摆，与记录器 22:42:50 重击、尸检 22:40—22:46 吻合；22:58 放水与 23:00 钟声都是预设，不是死亡时间。
+    mechanism:
+      - B3
+      - B7
+      - A10
+    hintRefs:
+      - evidence:p93_autopsy_tide
+      - evidence:p95_siphon_valve
+      - evidence:p96_tide_clock_log
+      - evidence:p97_victim_recorder
+      - statement:t63-s2
+      - statement:t64-s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:p96_tide_clock_log
+      - evidence:p97_victim_recorder
+  - id: A53
+    scene: trial11
+    type: identity
+    level: segment
+    title: 基金会理事长不是遗产守护人
+    description: 纪怀霜掌控暗渠唯一主钥匙与基金会维护账号；初代契约写明潮汐钟是海雾渔会公产、纪氏仅代管，基金会所谓“纪氏捐建”是为申领 800 万修缮基金改抄的假契约。
+    mechanism:
+      - B4
+      - A4
+    hintRefs:
+      - evidence:p100_original_contract
+      - evidence:p102_hidden_drain_key
+      - evidence:p103_ceremony_ledger
+      - evidence:p104_inscription_original
+      - statement:t69-s1
+    setupRefs:
+      - scene:investigation11
+      - evidence:p100_original_contract
+      - evidence:p102_hidden_drain_key
+  - id: A54
+    scene: trial11
+    type: motive
+    level: segment
+    title: 800 万修缮基金与换掉的钟铭
+    description: 基金会以“纪氏捐建”申领 800 万文化遗产基金，原铭一旦公开将三倍返还并追责；纪怀霜 22:31 预设 22:58 虹吸放水，22:42 用钟铭压条击杀裴晚舟灭口。
+    mechanism:
+      - B12
+      - B7
+    hintRefs:
+      - evidence:p99_inscription_rubbing
+      - evidence:p100_original_contract
+      - evidence:p101_conservation_fund
+      - evidence:p103_ceremony_ledger
+      - evidence:p104_inscription_original
+      - statement:t69-s4
+    setupRefs:
+      - scene:investigation11
+      - evidence:p101_conservation_fund
+      - evidence:p103_ceremony_ledger
+  - id: A55
+    scene: trial11
+    type: cognition
+    level: chapter
+    title: 倒走的潮汐钟与九票
+    description: 纪怀霜 22:28 经暗渠进入钟室，22:31 预设虹吸，22:42 以钟铭压条击杀裴晚舟，22:46 离开；顾南星 22:52 才从正门入室救人。死者记忆重建与九票最终辩论还原全程，双层的原铸钟铭归还渔会后代。
+    mechanism:
+      - A5
+      - A10
+      - B9
+      - B10
+    hintRefs:
+      - evidence:p91_tide_chamber_photo
+      - evidence:p92_wet_coat
+      - evidence:p93_autopsy_tide
+      - evidence:p94_inscription_bar
+      - evidence:p95_siphon_valve
+      - evidence:p96_tide_clock_log
+      - evidence:p97_victim_recorder
+      - evidence:p98_voiceprint_ji
+      - evidence:p99_inscription_rubbing
+      - evidence:p100_original_contract
+      - evidence:p101_conservation_fund
+      - evidence:p102_hidden_drain_key
+      - evidence:p103_ceremony_ledger
+      - evidence:p104_inscription_original
+      - statement:t76-s4
+    setupRefs:
+      - scene:investigation11
+      - evidence:p97_victim_recorder
+      - evidence:p100_original_contract
+      - evidence:p104_inscription_original
 
 scenes:
   - id: prologue
@@ -9109,45 +9440,1922 @@ scenes:
       - type: goto
         scene: epilogue
 
+  - id: investigation11
+    title: 调查 · 倒走的潮汐钟
+    music: investigation
+    background: tower_night
+    day: 23
+    location: 旧法院钟楼地宫 / 潮汐钟室
+    steps:
+      - type: narration
+        text: 潮汐钟揭幕前夜，钟楼地宫的虹吸闸突然放水。遗产审计官裴晚舟倒在潮汐钟室，潮汐钟修复师顾南星浑身湿透站在齐腰深的水里；22:58 的虹吸自动放水，让检方认定她在 23:00 开闸溺死裴晚舟。
+      - type: dialogue
+        speaker: yanduo
+        text: 顾南星 22:52 入室，23:00 开虹吸将裴晚舟溺毙；她身上的水、钟铭压条上的指纹和揭幕前夜的争执都是铁证。
+      - type: dialogue
+        speaker: suye
+        text: 可裴晚舟的肺里没有溺液，潮汐钟的退潮指针停在 22:43；顾南星 22:52 才入室，她到的时候水还没漫过脚踝。
+      - type: investigation
+        prompt: 检查钟室现场、尸检、潮汐钟与虹吸定时、防水记录器、暗渠凶器、旧契约拓片、修缮基金与门禁，还原第十一钟的回声。
+        required:
+          - scene
+          - autopsy
+          - clock
+          - recorder
+          - drain
+          - archive
+          - fund
+        spots:
+          - id: scene
+            name: 潮汐钟室现场
+            desc: 裴晚舟倒在干涸池边，外套表层湿透；池壁有 1.2 米水痕，两串相反方向的湿脚印。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。23:04 顾南星拉响警铃，我进去时潮汐池已经漫水，裴审计官倒在池边，她浑身湿透站在水里。
+              - type: add_profile
+                profile: pei_wanzhou
+              - type: add_profile
+                profile: gu_nanxing
+              - type: add_evidence
+                evidence: p91_tide_chamber_photo
+              - type: dialogue
+                speaker: suye
+                text: 照片里池壁最高水痕只到 1.2 米，鞋印一串从暗渠通向钟室，一串从正门进入；裴晚舟的外套只是表层湿，袖口沾的是青铜锈粉，不是池底水藻。
+              - type: add_evidence
+                evidence: p92_wet_coat
+          - id: autopsy
+            name: 法医检验台
+            desc: 肺内无溺液，后枕部凹陷性粉碎骨折，伤口嵌青铜锈与铭文阳文；死亡时间 22:40—22:46。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我是法医韩青。死者气管和肺里没有一滴溺液，也没有硅藻，根本不是溺亡；他是后枕部被带阳文棱角的青铜重物向下砸中，颅骨粉碎性骨折。
+              - type: add_evidence
+                evidence: p93_autopsy_tide
+              - type: dialogue
+                speaker: medical
+                text: 伤口里嵌着青铜锈和铭文阳文印痕；死亡时间推定 22:40 到 22:46，23:00 虹吸放水时他早已死亡。
+              - type: dialogue
+                speaker: suye
+                text: 所以水是为了洗掉血迹、伪装溺亡而事后放的；真正的凶器是一件带铭文的青铜工具。
+          - id: clock
+            name: 潮汐钟与虹吸阀
+            desc: 退潮主轮倒走，22:43:12 遭横向冲击停摆；22:31 账号 ji_huaishuang 设定 22:58 虹吸放水。
+            steps:
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 我是老潮汐钟匠陆听潮。潮汐钟的退潮刻度故意倒走，用来显示还剩多少时间退潮；日志显示主轮在 22:43:12 遭横向冲击停摆，不是正常关机。
+              - type: add_profile
+                profile: lu_tingchao
+              - type: add_evidence
+                evidence: p96_tide_clock_log
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 23:00 的钟声是独立报时发条敲的，主轮停了它照样响，不能证明钟室当时没事。虹吸阀在 22:31 就被账号 ji_huaishuang 设成 22:58 自动放水。
+              - type: add_evidence
+                evidence: p95_siphon_valve
+              - type: dialogue
+                speaker: suye
+                text: 手动轮被擦净、没有顾南星指纹；她的维修账号只能校准钟针，根本没有设置虹吸的权限。
+          - id: recorder
+            name: 防水记录器与声纹
+            desc: 记录器连续录至 22:42:50：22:35 提到渔会公产，22:41 纪怀霜说“今晚过后没人会看见原铭”，随后重击静默。
+            steps:
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我是修复师许青岚。裴晚舟内袋里的防水记录器保存完好，一直录到 22:42:50；22:35 他说“原铭写的是渔会公产，纪氏只是代管”，22:41 一个女声说“今晚过后没人会看见原铭”，22:42:50 一声金属重击后彻底静默。
+              - type: add_evidence
+                evidence: p97_victim_recorder
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我把 22:41 女声和纪怀霜基金例会录音比对，声纹吻合度 98.4%，就是纪怀霜本人。
+              - type: add_evidence
+                evidence: p98_voiceprint_ji
+          - id: drain
+            name: 暗渠与凶器
+            desc: 暗渠 F-07 主钥匙与指纹属纪怀霜，22:28 进、22:46 出；顾南星 22:52 才从正门入。工具箱里查获钟铭压条与双层原铭铜牌。
+            steps:
+              - type: dialogue
+                speaker: shenqing
+                text: 我是沈青。我和老赵沿暗渠排查，在工具箱底层找到 2kg 青铜钟铭压条和一块双层铜牌；压条上有血和暗红手套纤维，铜牌表层写纪氏捐建，刮开底层却是海雾渔会公产、纪氏代管。
+              - type: add_evidence
+                evidence: p94_inscription_bar
+              - type: add_evidence
+                evidence: p104_inscription_original
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 只有纪怀霜一把实体主钥匙，还要验她本人指纹；门禁记录她 22:28 进、22:46 出，而顾南星 22:52 才刷正门维修卡入室。
+              - type: add_evidence
+                evidence: p102_hidden_drain_key
+          - id: archive
+            name: 初代契约与揭幕流程册
+            desc: 初代契约写明潮汐钟是渔会公产、纪氏代管；流程册夹带“揭幕后回收原铭”清单，签收暗红礼仪手套。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。初代建钟契约写明潮汐钟由海雾渔会公产出资，纪氏世代代管，不得转让或改铭；基金会存档的“纪氏捐建”文本删掉了这八个字。
+              - type: add_evidence
+                evidence: p100_original_contract
+              - type: dialogue
+                speaker: archivist
+                text: 裴晚舟手里的半张拓片写“海雾渔会公产，纪氏代管”，断口夹着基金会礼仪手套的暗红纤维；流程册里还夹着纪怀霜签名的换铭清单，写着揭幕后回收原铭、磨除底层。
+              - type: add_profile
+                profile: ji_huaishuang
+              - type: add_evidence
+                evidence: p99_inscription_rubbing
+              - type: add_evidence
+                evidence: p103_ceremony_ledger
+          - id: fund
+            name: 修缮基金流水
+            desc: 基金会以“纪氏捐建”申领 800 万文化遗产基金；原铭公开将三倍返还并追责。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是方知微。基金流水显示纪氏基金会以“纪氏捐建”申领 800 万文化遗产修缮基金，还向修复联合体拨了 120 万。合同写明钟铭权属不实要三倍返还并追责。
+              - type: add_evidence
+                evidence: p101_conservation_fund
+              - type: dialogue
+                speaker: suye
+                text: 一旦裴晚舟公开原铭，800 万要被追回，纪氏基金会和纪怀霜本人都会被追责；她 22:31 设好虹吸，22:42 用压条灭口。
+      - type: dialogue
+        speaker: suye
+        text: 纪怀霜 22:28 从暗渠进入钟室，22:31 预设 22:58 放水，22:42 用钟铭压条击倒裴晚舟，22:46 从暗渠离开；22:52 顾南星从正门入室救人，却被当成了开闸溺人的凶手。
+      - type: gate
+        text: 终审前还缺关键证物。再把现场、尸检、潮汐钟日志、记录器、暗渠凶器、旧契约、基金流水查一遍。
+        fallback: investigation11
+        requiresEvidence:
+          - p91_tide_chamber_photo
+          - p92_wet_coat
+          - p93_autopsy_tide
+          - p94_inscription_bar
+          - p95_siphon_valve
+          - p96_tide_clock_log
+          - p97_victim_recorder
+          - p98_voiceprint_ji
+          - p99_inscription_rubbing
+          - p100_original_contract
+          - p101_conservation_fund
+          - p102_hidden_drain_key
+          - p103_ceremony_ledger
+          - p104_inscription_original
+        requiresProfiles:
+          - pei_wanzhou
+          - gu_nanxing
+          - lu_tingchao
+          - ji_huaishuang
+      - type: goto
+        scene: trial11
+
+  - id: trial11
+    title: 终审 · 倒走的潮汐钟与九票
+    music: turnabout
+    background: courtroom
+    day: 24
+    location: 海雾镇旧法院 · 遗产听证庭
+    turnabout: A55
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。潮汐钟揭幕前夜，遗产审计官裴晚舟死在钟室虹吸池边，顾南星被控故意杀人。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 顾南星 22:52 入室，因修复权限争执，23:00 打开虹吸将裴晚舟溺毙；她浑身湿透、钟铭压条上有她的指纹，铁证如山。
+      - type: dialogue
+        speaker: suye
+        text: 检方把 23:00 当成死亡时间，可裴晚舟肺内没有溺液，尸检死亡窗口是 22:40 到 22:46；顾南星 22:52 才入室，她到的时候潮汐钟早已停摆。
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，请依序发问。
+      - type: narration
+        text: 苏叶请求法庭准许对被害人裴晚舟最后的感官记忆进行重建。审判长准许后，防水记录器、尸检报告、钟铭压条与声纹报告依次摆上证物台。
+      - type: mechanism
+        id: m_c11_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用防水记录器、尸检报告、钟铭压条与声纹报告，修正裴晚舟最后的视觉、听觉、触觉与味觉，锁定 22:42 的钟铭压条。
+        rounds:
+          - prompt: 视觉：裴晚舟最后看见的是顾南星，还是被撕碎的钟铭拓片？
+            sense: 视觉
+            correct:
+              - v_rubbing11
+            hint: 顾南星 22:52 才入室，裴晚舟 22:42:50 已遭重击；死者手中攥着半张“渔会公产，纪氏代管”拓片。
+            targets:
+              - id: v_rubbing11
+                name: 被撕碎的钟铭拓片与“渔会公产”字样
+                desc: 22:35 核验拓片，22:41 纪怀霜撕毁残页
+              - id: v_gu11
+                name: 顾南星提着修复工具箱跑来的身影
+                desc: 她 22:52 才从正门入室，记录器已静默
+              - id: v_water11
+                name: 虹吸池漫上来的潮水
+                desc: 22:58 才自动放水，晚于重击 15 分钟
+            success:
+              - type: narration
+                text: 视觉修正：裴晚舟最后看见的是纪怀霜撕碎的钟铭拓片，以及倒走的退潮指针；顾南星的修复靴印出现在 22:52 之后。
+          - prompt: 听觉：22:42 与裴晚舟争执的女声是谁？
+            sense: 听觉
+            correct:
+              - a_ji11
+            hint: 记录器 22:41 女声“今晚过后没人会看见原铭”与纪怀霜基金例会录音吻合度 98.4%。
+            targets:
+              - id: a_ji11
+                name: 纪怀霜“今晚过后没人会看见原铭”
+                desc: 声纹吻合 98.4%，22:41 在钟室争执
+              - id: a_gu11
+                name: 顾南星在工坊喊“退潮轮卡住了”
+                desc: 顾南星 22:52 才入室，记录器未录到她
+              - id: a_bell11
+                name: 23:00 潮汐钟自动报时声
+                desc: 独立报时发条在重击后才响，不是案发声
+            success:
+              - type: narration
+                text: 听觉修正：22:41 与裴晚舟争执的是纪怀霜；22:42:50 金属重击后记录器静默，22:43:12 潮汐钟主轮被冲击震停。
+          - prompt: 触觉：裴晚舟最后抓住的冰冷金属是什么？
+            sense: 触觉
+            correct:
+              - h_bar11
+            hint: 伤口嵌青铜锈与阳文铭文印痕；暗渠工具箱查到沾血、头发和暗红手套纤维的钟铭压条。
+            targets:
+              - id: h_bar11
+                name: 钟铭压条的阳文棱角
+                desc: 2kg 青铜压条，沾死者血迹、头发与纪怀霜礼仪手套纤维
+              - id: h_hand11
+                name: 顾南星伸来的手
+                desc: 顾南星 22:52 才入室，那时裴晚舟已无呼吸
+              - id: h_valve11
+                name: 虹吸闸手动轮
+                desc: 手动轮被擦净无指纹，22:58 由定时阀自动开启
+            success:
+              - type: narration
+                text: 触觉修正：裴晚舟最后抓住的是钟铭压条的阳文棱角；压条上的血与纪怀霜手套纤维锁定真正凶器，顾南星柄部旧指纹只是日常工具痕迹。
+          - prompt: 味觉：裴晚舟倒下前满口的苦涩铁味来自什么？
+            sense: 味觉
+            correct:
+              - t_rust11
+            hint: 22:58 之前虹吸池底干涸；伤口与压条都检出青铜锈，死者内袋记录器干燥完好。
+            targets:
+              - id: t_rust11
+                name: 颅骨破裂后的血腥与青铜锈粉
+                desc: 重击造成后枕骨折，青铜锈进入口腔与伤口
+              - id: t_water11
+                name: 虹吸池的咸涩潮水
+                desc: 22:58 才放水，重击时池底仍干涸
+              - id: t_tea11
+                name: 顾南星递来的苦茶
+                desc: 现场无茶杯，顾南星 22:52 才入室
+            success:
+              - type: narration
+                text: 味觉修正：苦涩铁味来自颅骨破裂后的血腥与青铜锈粉。五感重建还原时间线——22:28 纪怀霜入暗渠，22:31 设虹吸，22:35 争执，22:42:50 重击，22:43:12 钟停，22:52 顾南星入室，22:58 放水。
+      - type: testimony
+        id: t61
+        title: 法医韩青复审 · 溺亡假象与颅骨创口
+        speaker: medical
+        health: 5
+        consult: 死者是否溺亡、后脑创口如何形成，以及死亡时间是否在顾南星入室之后。
+        intro:
+          - type: narration
+            text: 韩法医把裴晚舟的尸检照片、外套与钟铭压条并排放在证物台上，水痕与青铜锈在灯下格外刺眼。
+        statements:
+          - id: t61-s1
+            speaker: medical
+            text: 死者肺里充满溺液，是被虹吸放水活活淹死的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检报告写明气管与肺内没有一滴溺液，也没有硅藻，23:00 放水时他早已死亡。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我、我只看了衣着湿透，没核对肺部……确实不是溺亡。
+          - id: t61-s2
+            speaker: medical
+            text: 后脑创口是摔倒时撞上潮汐钟底座形成。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 创口是向下砸压的凹陷性骨折，嵌着青铜锈与阳文铭文印痕；钟座是平面铸铁，压不出字。
+              - type: dialogue
+                speaker: medical
+                emotion: shock
+                text: 伤口形状像铭文棱角……凶器是带阳文的青铜压条。
+          - id: t61-s3
+            speaker: medical
+            text: 死亡时间在 23:00 前后，正好是顾南星在钟室里的时间。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡窗口是 22:40 到 22:46；记录器 22:42:50 录到重击静默，潮汐钟 22:43:12 停摆。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 三条时间都指向 22:43……我按旧初稿写了 23:00。
+          - id: t61-s4
+            speaker: medical
+            text: 死者指甲里有池底水藻，说明他在水里挣扎过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检报告明确指甲无水藻；外套只是表层湿透，袖口只有青铜锈粉，连内袋记录器都是干的。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 指甲确实干净……他没在水里挣扎过。
+        rules:
+          - statement: t61-s1
+            evidence: p93_autopsy_tide
+            turnabout: A51
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！尸检报告写明气管与肺内无溺液、无硅藻，死者不是溺亡；湿衣只是死后虹吸放水漫过。
+              - type: dialogue
+                speaker: suye
+                text: 后枕部凹陷性粉碎骨折，伤口嵌青铜锈与铭文阳文；真正死因是 22:42 被钟铭压条重击。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我确认：死亡原因不是溺亡，而是带铭文棱角的青铜重物向下砸压。
+              - type: dialogue
+                speaker: judge
+                text: 溺亡结论不成立，记录在案。
+          - statement: t61-s2
+            evidence: p94_inscription_bar
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠工具箱里的 2kg 钟铭压条沾着死者血迹、头发与颅骨组织，边缘阳文与伤口印痕完全一致。
+              - type: dialogue
+                speaker: medical
+                text: 凶器就是钟铭压条，不是钟座。
+          - statement: t61-s3
+            evidence: p97_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 防水记录器 22:42:50 录到金属重击后彻底静默；潮汐钟日志 22:43:12 因横向冲击停摆，顾南星 22:52 才从正门入室。
+              - type: dialogue
+                speaker: medical
+                text: 死亡时间锁定 22:40 到 22:46，顾南星入室时他已经死亡。
+          - statement: t61-s4
+            evidence: p92_wet_coat
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 外套只在肩背表层湿透，袖口沾青铜锈粉而非水藻；内袋防水记录器干燥完好，说明入水前已遭重击。
+              - type: dialogue
+                speaker: medical
+                text: 我撤回挣扎溺亡的说法。
+      - type: testimony
+        id: t62
+        title: 被告顾南星 · 潮汐钟修复与湿衣
+        speaker: gu_nanxing
+        health: 5
+        consult: 入室时间、救人经过、钟铭压条指纹与警铃——还原顾南星在 22:52 后的六分钟。
+        intro:
+          - type: narration
+            text: 顾南星穿着还没干透的修复工装站上被告席，袖口留着被池水与青铜锈共同染出的暗色。
+        statements:
+          - id: t62-s1
+            speaker: gu_nanxing
+            text: 我 22:52 才刷卡进钟室，在此之前一直在工坊清理退潮齿轮。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 正门维修卡记录确实是 22:52 入室，此前没有任何入室记录；暗渠门与她无关。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我进门时池底还是干的，只有裴审计官倒在池边。
+          - id: t62-s2
+            speaker: gu_nanxing
+            text: 我拉他时水已经漫到腰，所以外套和袖子都湿透了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸日志 22:58 才自动开阀，22:52 入室后到 22:58 前池底是干的；外套也只是表层湿。
+              - type: dialogue
+                speaker: gu_nanxing
+                emotion: sweat
+                text: 我 22:58 听见水声才去拉他……袖子是那时湿的。
+          - id: t62-s3
+            speaker: gu_nanxing
+            text: 钟铭压条上的指纹是我的，我平时校铭都用它。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 指纹在柄部旧位置，握持处被擦净；压条还沾着基金会礼仪手套暗红纤维，你从不戴那种手套。
+              - type: dialogue
+                speaker: gu_nanxing
+                emotion: shock
+                text: 礼仪手套……我根本不会戴着手套校铭。
+          - id: t62-s4
+            speaker: gu_nanxing
+            text: 22:58 虹吸自己打开，我 23:04 才腾出手拉响警铃。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 定时阀 22:58 自动开启，顾南星 23:04 于正门内侧拉响警铃，记录与供水铃声吻合。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我喊门卫时水已经到腰，根本关不上手动轮。
+        rules:
+          - statement: t62-s1
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示你 22:52 才刷正门维修卡入室；暗渠主钥匙和指纹都属于纪怀霜，她 22:28 进、22:46 出。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 所以我到的时候，凶手已经离开了。
+          - statement: t62-s2
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 潮汐钟日志显示虹吸阀 22:58 自动开启；你 22:52 入室时池底仍干，救人才弄湿袖口。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我听见水声才去拉他。
+          - statement: t62-s3
+            evidence: p94_inscription_bar
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 压条柄部是你日常使用留下的旧指纹，握持处被擦净；柄端夹着纪怀霜礼仪手套的暗红纤维。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我下午校铭后就把压条放回工具箱，再没碰过。
+          - statement: t62-s4
+            evidence: p95_siphon_valve
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸阀 22:31 由账号 ji_huaishuang 设定 22:58 自动放水，手动轮被擦净无指纹；你是 23:04 拉响警铃的人。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 所以开阀的从来不是我。
+      - type: testimony
+        id: t63
+        title: 老潮汐钟匠陆听潮 · 倒走指针与虹吸
+        speaker: lu_tingchao
+        health: 5
+        consult: 潮汐钟指针方向、22:43 停摆、23:00 钟声与虹吸阀能否定时。
+        intro:
+          - type: narration
+            text: 陆听潮用放大镜照着潮汐钟的退潮轮，铜齿上停着一道新鲜撞击痕，指针还停在倒走的刻度。
+        statements:
+          - id: t63-s1
+            speaker: lu_tingchao
+            text: 潮汐钟的指针向来正走，绝不可能倒走。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 退潮刻度本来就是倒走的，指向距退潮还剩多少时间；日志显示主轮 22:43:12 遭冲击停摆。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: sweat
+                text: 我老糊涂了……退潮针确实倒走，停摆刻度换算过来正是 22:43。
+          - id: t63-s2
+            speaker: lu_tingchao
+            text: 23:00 钟声正常响起，说明潮汐钟机芯一直运转到 23:00。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志写明主轮 22:43:12 已因横向冲击停摆；23:00 的钟声由独立报时发条驱动，主轮停了照样会响。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 报时发条是独立的……钟声响不等于机芯还在走。
+          - id: t63-s3
+            speaker: lu_tingchao
+            text: 虹吸阀必须有人站在池边手动开，绝不可能定时。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 定时日志显示 22:31 账号 ji_huaishuang 设定 22:58 自动开阀；手动轮擦净无指纹。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: sweat
+                text: 系统有定时功能……是我没看维护账号。
+          - id: t63-s4
+            speaker: lu_tingchao
+            text: 池壁水痕那么高，钟声响起时水一定早已漫过钟室。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片池壁最高水痕只到 1.2 米，地漏 23:02 自动排水；虹吸 22:58 才启动，案发时池底干涸。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 水是后来才放的……22:43 时钟室根本还没进水。
+        rules:
+          - statement: t63-s1
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 退潮刻度倒走，日志记录主轮 22:43:12 遭横向冲击停摆，与记录器 22:42:50 重击相隔 22 秒。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 换算无误，停摆就是 22:43。
+          - statement: t63-s2
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 日志写明 23:00 钟声由独立报时发条驱动，主轮停摆后仍会敲响，不能证明 23:00 机芯正常。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 钟声只是预定的报时，不是机芯还活着。
+          - statement: t63-s3
+            evidence: p95_siphon_valve
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 定时阀记录 22:31 账号 ji_huaishuang 设定 22:58 自动开启；手动轮被擦净，没有任何现场操作指纹。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 虹吸是提前设好的。
+          - statement: t63-s4
+            evidence: p91_tide_chamber_photo
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场水痕最高 1.2 米，地漏 23:02 已自动排水；虹吸 22:58 才启动，池底原本干涸。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 水确实是后来才漫上来的。
+      - type: testimony
+        id: t64
+        title: 校时员祁刻 · 倒走日志与维护账号
+        speaker: qi_ke
+        health: 5
+        consult: 潮汐钟日志是否被改、22:31 指令归属、23:00 钟声来源与暗渠权限。
+        intro:
+          - type: narration
+            text: 祁刻把潮汐钟日志平板放在证人席上，退潮刻度与标准时间的两列数字彼此错开，像两条倒行的路。
+        statements:
+          - id: t64-s1
+            speaker: qi_ke
+            text: 潮汐钟日志时间被顾南星改过，22:43 停摆记录是伪造的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志校验哈希完整，内部时钟与标准时间误差不到两秒，停摆时刻 22:43:12 与记录器重击时间吻合。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 我、我以为退潮刻度倒走就是时间被改……日志是真的。
+          - id: t64-s2
+            speaker: qi_ke
+            text: 22:31 的虹吸定时指令不可能来自基金会账号，系统只认修复师账号。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志操作栏清楚写着账号 ji_huaishuang 在 22:31:08 设定 22:58 放水；顾南星账号没有虹吸权限。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 基金会理事长也有最高维护权限……我漏看了账号名。
+          - id: t64-s3
+            speaker: qi_ke
+            text: 22:43 主轮停摆后潮汐钟不可能在 23:00 敲响，那钟声一定是录音。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志与陆师傅都确认 23:00 钟声由独立报时发条驱动，不是录音；钟声不能反证死者活着。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: shock
+                text: 报时发条独立……所以钟声只是自动报时，不是命案时刻。
+          - id: t64-s4
+            speaker: qi_ke
+            text: 顾南星的维修卡可以打开暗渠门，她完全可能 22:28 从暗渠潜入。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 只有纪怀霜一把主钥匙且验本人指纹：22:28 进、22:46 出；顾南星 22:52 才刷正门入室。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 维修卡没有暗渠权限……是我记错权限表了。
+        rules:
+          - statement: t64-s1
+            evidence: p96_tide_clock_log
+            turnabout: A52
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！潮汐钟日志哈希完整、时钟误差不足两秒；主轮 22:43:12 因横向冲击停摆，记录器 22:42:50 重击就在同一时间线。
+              - type: dialogue
+                speaker: suye
+                text: 退潮刻度是倒走设计，不是日志被改；23:00 钟声由独立报时发条驱动，不能把死亡时间拖到 23:00。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 日志没有被改，22:43:12 就是潮汐钟停摆的真实时间。
+              - type: dialogue
+                speaker: judge
+                text: 倒走日志与 22:43 停摆记录在案。
+          - statement: t64-s2
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 操作记录明确显示账号 ji_huaishuang 于 22:31:08 设定 22:58 虹吸放水；顾南星账号只能校准钟针。
+              - type: dialogue
+                speaker: qi_ke
+                text: 定时指令确实来自基金会账号。
+          - statement: t64-s3
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 日志写明 23:00 报时由独立发条完成，主轮停摆后仍会敲响；它不是录音，也不证明机芯仍在运转。
+              - type: dialogue
+                speaker: qi_ke
+                text: 我撤回钟声是录音的说法。
+          - statement: t64-s4
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 唯一主钥匙及指纹都属于纪怀霜，记录 22:28 进、22:46 出；顾南星 22:52 才从正门进入。
+              - type: dialogue
+                speaker: qi_ke
+                text: 顾南星没有暗渠权限，进入时间也对不上。
+      - type: testimony
+        id: t65
+        title: 修缮夜班工唐晚真 · 暗渠水声与湿脚印
+        speaker: tang_wanzhen
+        health: 5
+        consult: 22:30 的黑影、钟室脚印方向、23:00 水位与暗渠钥匙归属。
+        intro:
+          - type: narration
+            text: 唐晚真把夜班记录本翻到案发当晚，纸页上还沾着暗渠边蹭到的湿泥。
+        statements:
+          - id: t65-s1
+            speaker: tang_wanzhen
+            text: 22:30 我看见顾南星从暗渠方向跑出来，鞋上全是水。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示顾南星 22:52 才刷正门入室；暗渠 22:28 进、22:46 出的是纪怀霜主钥匙。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 我只看见一个穿深色外套的女人……也许不是顾南星。
+          - id: t65-s2
+            speaker: tang_wanzhen
+            text: 钟室门口只有一串湿脚印，是顾南星留下的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片有两串相反方向的脚印：一串基金会礼仪鞋印从暗渠通向钟室，一串修复靴印从正门进入。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 我没细看鞋印种类……确实有两串。
+          - id: t65-s3
+            speaker: tang_wanzhen
+            text: 23:00 我听见钟声时，水已经漫到钟室门口。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 潮汐钟日志显示虹吸 22:58 才自动开启、23:02 才排水；钟声一响水才刚冲出来。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: shock
+                text: 水是钟声前后才涌出的，我先前看到的是地沟积水。
+          - id: t65-s4
+            speaker: tang_wanzhen
+            text: 暗渠平时锁着，只有顾南星修钟时才有钥匙。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 主钥匙属于基金会理事长纪怀霜，还要验她本人指纹；顾南星的维修卡打不开。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: shock
+                text: 原来暗渠钥匙一直在基金会手里……
+        rules:
+          - statement: t65-s1
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠门禁显示 22:28 纪怀霜主钥匙与本人指纹进入、22:46 同一钥匙离开；顾南星 22:52 才从正门入室。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 那 22:30 我看见的是纪怀霜。
+          - statement: t65-s2
+            evidence: p91_tide_chamber_photo
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片清楚拍到两串方向相反的脚印：基金会礼仪鞋印从暗渠通向钟室，修复靴印从正门进入。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 是我看漏了另一串脚印。
+          - statement: t65-s3
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟道日志记录虹吸 22:58 自动开启，地漏 23:02 排水；23:00 钟声由独立发条驱动，水不可能提前到腰。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 水确实是在 22:58 后才冲出来的。
+          - statement: t65-s4
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 唯一主钥匙由纪怀霜保管，22:28 与 22:46 两次刷卡都验她本人指纹；顾南星没有暗渠权限。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 我撤回顾南星有暗渠钥匙的说法。
+      - type: testimony
+        id: t66
+        title: 修复师许青岚 · 被撕碎的钟铭拓片
+        speaker: xu_qinglan
+        health: 5
+        consult: 拓片文字、断口纤维、原铭真伪与谁提前知道拓片内容。
+        intro:
+          - type: narration
+            text: 许青岚戴着白手套，把半张拓片封在透明证物袋里；断口处夹着的暗红纤维像一道细小伤口。
+        statements:
+          - id: t66-s1
+            speaker: xu_qinglan
+            text: 裴晚舟手里的半张拓片只是普通装饰纸，证明不了钟铭写了什么。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 拓片残页清楚写着“海雾渔会公产，纪氏代管”与旧历落款，笔迹与初代契约一致。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sweat
+                text: 我、我没展开看文字……它确实与原契约一致。
+          - id: t66-s2
+            speaker: xu_qinglan
+            text: 拓片断口夹着顾南星修复手套的纤维，是她撕碎的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 断口夹的是基金会礼仪手套暗红纤维；顾南星从不佩戴礼仪手套，基金会当晚签收了两副。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: shock
+                text: 暗红纤维……那是基金会礼仪手套，不是修复手套。
+          - id: t66-s3
+            speaker: xu_qinglan
+            text: 原铸钟铭早就不存在，基金会说潮汐钟是纪氏捐建。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠工具箱查获双层原铸铜牌，表层写纪氏捐建，刮开底层就是海雾渔会公产、纪氏代管；初代契约也写明纪氏仅代管。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: shock
+                text: 原铭一直被藏在暗渠……基金会说的捐建是改抄的。
+          - id: t66-s4
+            speaker: xu_qinglan
+            text: 我从没把拓片内容告诉裴晚舟，更没交给他核验。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:35 裴晚舟已说出拓片“渔会公产、纪氏代管”；你 22:10 交给他后，纪怀霜才在 22:28 进暗渠。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 我 22:10 把拓片交给裴审计官核验……对不起，我怕被牵连。
+        rules:
+          - statement: t66-s1
+            evidence: p99_inscription_rubbing
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 拓片残页写明“海雾渔会公产，纪氏代管”与旧历落款，文字与初代建钟契约笔迹一致。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 拓片文字是真的。
+          - statement: t66-s2
+            evidence: p99_inscription_rubbing
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 拓片断口夹着基金会礼仪手套的暗红纤维；顾南星不戴礼仪手套，基金会当晚签收两副暗红手套。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 撕拓片的人戴着基金会礼仪手套。
+          - statement: t66-s3
+            evidence: p104_inscription_original
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠工具箱的原铸铜牌是双层压铸：表层纪氏捐建，底层海雾渔会公产、纪氏代管，与初代契约一致。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 原铭一直都在，基金会所谓捐建是假的。
+          - statement: t66-s4
+            evidence: p97_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 防水记录器 22:35 录到裴晚舟说“原铭写的是渔会公产，纪氏只是代管”，时间早于纪怀霜 22:28 入暗渠前的交接。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 我确实提前把拓片交给了裴晚舟。
+      - type: testimony
+        id: t67
+        title: 档案员林墨 · 初代建钟契约
+        speaker: archivist
+        health: 5
+        consult: 潮汐钟产权、契约真伪、揭幕流程册与暗渠使用记录。
+        intro:
+          - type: narration
+            text: 林墨把初代建钟契约原件摊开，泛黄纸页上的三方签押与基金会改抄本并排放在一起。
+        statements:
+          - id: t67-s1
+            speaker: archivist
+            text: 潮汐钟是纪氏家族捐建，契约和钟铭都写得清清楚楚。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约写明潮汐钟由海雾渔会公产出资，纪氏世代代管，不得转让或改铭；基金会文本删掉了这八个字。
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 基金会交来存档的是改抄本……原件一直写着渔会公产、纪氏代管。
+          - id: t67-s2
+            speaker: archivist
+            text: 二十年前火灾后钟权已归纪氏，原契约不存在了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原始契约就在档案室密柜，纸龄、三方签押与附页检测回执全部吻合；基金会送来的只是删改抄本。
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 原件一直在密柜，我不该照基金会抄本登记。
+          - id: t67-s3
+            speaker: archivist
+            text: 揭幕流程册里没有更换钟铭的步骤，基金会只负责剪彩。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 流程册夹页写明“揭幕后回收原铭，表层纪氏捐建，底层磨除”，还有纪怀霜签名。
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 夹页就压在流程册里……我检查时漏了。
+          - id: t67-s4
+            speaker: archivist
+            text: 暗渠早已废弃，基金会从未申请使用或领取钥匙。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 主钥匙由纪怀霜保管并绑定本人指纹，门禁记录 22:28 进、22:46 出。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 基金会领用过暗渠维护钥匙……登记表上写的是纪怀霜。
+        rules:
+          - statement: t67-s1
+            evidence: p100_original_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 契约写明海雾渔会公产出资铸钟、纪氏仅代管不得改铭；基金会存档文本删去了“渔会公产、纪氏代管”。
+              - type: dialogue
+                speaker: archivist
+                text: 契约原件确认潮汐钟属于渔会公产。
+          - statement: t67-s2
+            evidence: p100_original_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约原件保存在档案室密柜，三方签押、纸龄与检测回执吻合；基金会抄本纸龄不符。
+              - type: dialogue
+                speaker: archivist
+                text: 原契约没有被销毁。
+          - statement: t67-s3
+            evidence: p103_ceremony_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 流程册夹页的钟铭调包清单写“揭幕后回收原铭，表层纪氏捐建，底层磨除”，签名纪怀霜。
+              - type: dialogue
+                speaker: archivist
+                text: 流程册里确实藏着换铭清单。
+          - statement: t67-s4
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 主钥匙由纪怀霜保管并验本人指纹，22:28 进入、22:46 离开。
+              - type: dialogue
+                speaker: archivist
+                text: 暗渠钥匙登记在纪怀霜名下。
+      - type: testimony
+        id: t68
+        title: 多证人同席 · 祁刻与陆听潮的潮汐钟时间
+        speaker: qi_ke
+        witnesses:
+          - id: qi_ke
+            name: 校时员祁刻
+          - id: lu_tingchao
+            name: 老潮汐钟匠陆听潮
+        health: 5
+        consult: 22:43 停摆、22:31 定时、23:00 钟声与停摆原因——同席核对潮汐钟的每一秒。
+        intro:
+          - type: narration
+            text: 祁刻与陆听潮被同时传回证人席：祁刻拿着日志平板，陆听潮用粉笔在桌面画出退潮轮的倒走刻度。
+        statements:
+          - id: t68-s1
+            speaker: qi_ke
+            witness: qi_ke
+            text: 潮汐钟齿轮日志停在 23:00，不是 22:43。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志写着 22:43:12 主轮停摆；你看的是退潮刻度倒走后的读数，换算成标准时间正是 22:43。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 我把退潮刻度当成标准时间……确实停在 22:43:12。
+          - id: t68-s2
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 22:43 停摆是因为顾南星维修时正常关机。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志记录停摆前有横向冲击脉冲，不是正常关机；记录器 22:42:50 正好录到金属重击。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: sweat
+                text: 那是撞击震停，不是关机……
+          - id: t68-s3
+            speaker: qi_ke
+            witness: qi_ke
+            text: 22:31 系统只有顾南星的维修账号在线，定时阀一定是她设的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 22:31:08 写入定时指令的账号是 ji_huaishuang；顾南星账号当晚只在 21:50 做过退潮校准。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 基金会账号当时在线……我漏看了管理员记录。
+          - id: t68-s4
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 23:00 钟声由主轮带动，主轮停摆后绝不可能响。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 日志写明报时发条独立于主轮，22:43 停摆后仍会在 23:00 敲响；钟声不是机芯仍运转的证据。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 独立发条……钟声确实和主轮无关。
+        rules:
+          - statement: t68-s1
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 日志标准时间栏写明主轮 22:43:12 停摆；退潮刻度倒走，不能直接当标准时间读。
+              - type: dialogue
+                speaker: qi_ke
+                text: 我确认停摆时间就是 22:43:12。
+          - statement: t68-s2
+            evidence: p97_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:42:50 录到金属重击与倒地声，随后静默；潮汐钟在 22 秒后因横向冲击震停，与挣扎撞击吻合。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 停摆是撞击造成，不是维修关机。
+          - statement: t68-s3
+            evidence: p95_siphon_valve
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 定时阀操作记录 22:31:08 的账号是 ji_huaishuang；顾南星 22:52 才入室，维修账号无虹吸权限。
+              - type: dialogue
+                speaker: qi_ke
+                text: 定时指令来自纪怀霜账号。
+          - statement: t68-s4
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 日志写明 23:00 钟声由独立报时发条驱动，主轮停摆后仍会敲响，不能证明死亡时间或机芯状态。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 钟声与主轮无关。
+      - type: testimony
+        id: t69
+        title: 基金会理事长纪怀霜 · 修缮基金与揭幕流程
+        speaker: ji_huaishuang
+        health: 5
+        consult: 基金会与钟楼产权、22:30 行踪、钟铭真伪与 22:31 虹吸定时指令。
+        intro:
+          - type: narration
+            text: 纪怀霜穿着深色套装坐进证人席，礼仪手套不见踪影；她回答每个问题前都先扶正胸前的基金会徽章。
+        statements:
+          - id: t69-s1
+            speaker: ji_huaishuang
+            text: 基金会只是代管钟楼，潮汐钟的产权和修缮基金都与纪氏无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约写明潮汐钟是海雾渔会公产、纪氏仅代管；基金会却用改抄的“纪氏捐建”契约申领 800 万修缮基金。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 那、那是基金会历史资料整理有误，不代表我个人知情。
+          - id: t69-s2
+            speaker: ji_huaishuang
+            text: 22:30 我在酒店和赞助人视频会议，22:46 前没有离开房间。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 门禁显示 22:28 刷你的主钥匙与本人指纹进入，22:46 同一钥匙离开；你根本不在酒店。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 钥匙可以借给助理……对，我确实去过暗渠，只是检查渗水。
+          - id: t69-s3
+            speaker: ji_huaishuang
+            text: 原钟铭本来就是纪氏捐建，裴晚舟拿的拓片是伪造的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠查获的原铸铜牌是双层压铸：表层纪氏捐建，底层原刻海雾渔会公产、纪氏代管；拓片与初代契约一致。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: 双层……那是旧稿，不能算数。
+          - id: t69-s4
+            speaker: ji_huaishuang
+            text: 22:31 我账号的虹吸定时指令是秘书误操作，为明早清洗钟室。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水写明基金会以“纪氏捐建”申领 800 万，权属不实要三倍返还并追责；22:58 放水正是为了冲掉血迹和原铭。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 洗钟室……需要设成 22:58 吗？
+        rules:
+          - statement: t69-s1
+            evidence: p100_original_contract
+            turnabout: A53
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！初代契约写明潮汐钟由海雾渔会公产出资、纪氏仅代管不得改铭；基金会存档文本删去这八个字，改抄成“纪氏捐建”申领 800 万基金。
+              - type: dialogue
+                speaker: suye
+                text: 你不仅掌控暗渠主钥匙与维护账号，还是改抄契约的直接受益人；你不是遗产守护人，而是侵占渔会公产的人。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: angry
+                text: 纪氏守了钟一百年，难道不该归纪氏吗！
+              - type: dialogue
+                speaker: judge
+                text: 基金会改抄契约、纪怀霜保管暗渠主钥匙与维护账号，记录在案。
+          - statement: t69-s2
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 只有你一把实体主钥匙且验本人指纹：22:28 进入、22:46 离开；视频会议在酒店，不可能同时刷开地宫暗渠。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 我承认我进过暗渠……只是检查渗水。
+          - statement: t69-s3
+            evidence: p104_inscription_original
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原铸铜牌双层压铸，刮开表层“纪氏捐建”就能看见底层“海雾渔会公产，纪氏代管”，与拓片和初代契约完全一致。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: ……那只是旧稿。
+          - statement: t69-s4
+            evidence: p101_conservation_fund
+            turnabout: A54
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水写明 800 万修缮拨款以“纪氏捐建”为条件，钟铭权属不实须三倍返还；原铭公开，基金会与你个人都要被追责。
+              - type: dialogue
+                speaker: suye
+                text: 所以 22:31 你预设 22:58 虹吸放水，不是洗钟室，而是洗掉你杀人的现场。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: angry
+                text: 那只是清洗钟室的程序……我没有杀他！
+              - type: dialogue
+                speaker: judge
+                text: 800 万修缮基金与 22:58 定时放水的关联记录在案。
+      - type: testimony
+        id: t70
+        title: 鉴定所前所长罗文昭复审 · 钟铭铜料检测
+        speaker: luo_wenzhao
+        health: 5
+        consult: 二十年前钟铭检测回执、镀层工艺、检测费来源与双层铭文是否可能。
+        intro:
+          - type: narration
+            text: 罗文昭穿着囚服被带回证人席，他盯着原铸铜牌的双层断面，喉结动了一下，终于低下头。
+        statements:
+          - id: t70-s1
+            speaker: luo_wenzhao
+            text: 我没检测过潮汐钟钟铭，二十年前的检测回执与它无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约附页检测回执编号与你鉴定所卷宗一致，合金含锡 12% 与铜牌完全吻合；你当年替纪家把原铭“渔会公产”四字磨去重铸。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 我、我是按纪家要求做的……回执确实是我出的。
+          - id: t70-s2
+            speaker: luo_wenzhao
+            text: 顾南星曾找我伪造原铭报告，说想证明潮汐钟是她修的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水显示钟铭重铸检测费由纪氏基金会支付，顾南星没有任何付款或委托记录；你替谁办事很清楚。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 是纪怀霜付的钱……顾南星从没找过我。
+          - id: t70-s3
+            speaker: luo_wenzhao
+            text: 原铸钟铭上的字早已磨平，不可能再读出海雾渔会公产。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原铸铜牌是双层压铸，底层原刻“海雾渔会公产，纪氏代管”；你磨掉的只是表层纪氏捐建，底层一直在。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: shock
+                text: 双层工艺……我当年只处理了表层。
+          - id: t70-s4
+            speaker: luo_wenzhao
+            text: 我愿意当庭指认，是纪怀霜让我出具假的钟铭鉴定。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你在狱中愿意作证，检测回执、契约附页与双层铜牌能互相印证吗？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sad
+                text: 能，回执编号和合金比例都对得上。
+        rules:
+          - statement: t70-s1
+            evidence: p100_original_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 契约附页检测回执编号与鉴定所卷宗一致，铜牌合金含锡 12%；你当年受纪家委托磨去底层原铭。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sad
+                text: 是我出的回执，纪家让我把原字磨掉。
+          - statement: t70-s2
+            evidence: p101_conservation_fund
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟铭重铸检测费由纪氏基金会账户支付，顾南星没有付款记录；你收的是纪怀霜的钱。
+              - type: dialogue
+                speaker: luo_wenzhao
+                text: 是纪怀霜找我做的，顾南星没找过我。
+          - statement: t70-s3
+            evidence: p104_inscription_original
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原铸铜牌双层压铸，刮开表层就能看见底层“海雾渔会公产，纪氏代管”，字迹与旧历落款完整。
+              - type: dialogue
+                speaker: luo_wenzhao
+                text: 底层原字一直都在。
+      - type: testimony
+        id: t71
+        title: 许青岚当庭翻供 · 拓片是谁撕的
+        speaker: xu_qinglan
+        health: 5
+        consult: 拓片交付时间、断口纤维、纪怀霜在档案室门口与基金会的施压——修复师当庭改口。
+        intro:
+          - type: narration
+            text: 许青岚再次走上证人席，摘下白手套放在台面上；她看了一眼旁听席里的基金会代表，深吸了一口气。
+        statements:
+          - id: t71-s1
+            speaker: xu_qinglan
+            text: 我先前说拓片是顾南星撕的，是假话；我现在当庭翻供。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 为什么现在才改口？拓片断口到底夹着什么？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 基金会说只要我指认顾南星，就保留修复合同；可断口夹的是基金会礼仪手套纤维，我不能再害她。
+          - id: t71-s2
+            speaker: xu_qinglan
+            text: 撕碎拓片的人戴着基金会礼仪手套，暗红纤维就是她的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 拓片断口的暗红纤维与基金会当晚签收的礼仪手套一致；顾南星从不戴礼仪手套。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 是纪怀霜撕的……我在档案室门口看见她戴着那副手套。
+          - id: t71-s3
+            speaker: xu_qinglan
+            text: 我 22:35 才把拓片交给裴晚舟，纪怀霜不可能提前知道内容。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:35 已录到裴晚舟提到拓片内容，而纪怀霜 22:28 就从暗渠进入钟室；你更早交给了裴晚舟。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sweat
+                text: 我 22:10 就交给裴审计官了……纪怀霜在档案室门口看见过拓片。
+          - id: t71-s4
+            speaker: xu_qinglan
+            text: 基金会从没威胁我，也没用修复合同逼我作伪证。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水显示 120 万拨付修复联合体，许青岚工作室合同可由基金会单方终止；你敢当庭再说一遍没有施压？
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 他们拿合同逼我……我承认先前证言是假的。
+        rules:
+          - statement: t71-s1
+            evidence: p99_inscription_rubbing
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 拓片断口夹着基金会礼仪手套暗红纤维，与顾南星日常修复手套不符；你先前指认顾南星与物证矛盾。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我确认，撕拓片的不是顾南星。
+          - statement: t71-s2
+            evidence: p103_ceremony_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 流程册附记写明基金会当晚签收暗红礼仪手套两副；拓片断口纤维正是同款暗红纤维。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 那副手套就在纪怀霜手上。
+          - statement: t71-s3
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠门禁显示纪怀霜 22:28 已进入钟室，早于你声称的 22:35；你在 22:10 交拓片时她就在档案室门口。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我改口：我是 22:10 交的拓片。
+          - statement: t71-s4
+            evidence: p101_conservation_fund
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水载明 120 万拨付修复联合体，许青岚工作室合同可由基金会单方终止；基金会确有施压手段。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sad
+                text: 是基金会逼我作伪证，我当庭翻供。
+      - type: testimony
+        id: t72
+        title: 委员江听澜 · 九人遗产听证团
+        speaker: jiang_tinglan
+        health: 5
+        consult: 听证材料是否完整、摘要里的死亡时间、纪怀霜身份与最终辩论请求。
+        intro:
+          - type: narration
+            text: 江听澜作为九人遗产听证团成员走上证人席，手里攥着九份相同的检方摘要，封面上只印着现场照片与口供节录。
+        statements:
+          - id: t72-s1
+            speaker: jiang_tinglan
+            text: 听证团收到的检方摘要完整无缺，九名委员都准备投有罪票。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 摘要里没有防水记录器、潮汐钟日志、暗渠门禁和原铭拓片，只有现场照片与口供节录，这叫完整？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: sweat
+                text: 记录器、潮汐钟日志和暗渠记录都不在摘要里……我们确实没看到。
+          - id: t72-s2
+            speaker: jiang_tinglan
+            text: 摘要写顾南星 22:52 入室，23:00 开虹吸溺死裴晚舟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡窗口是 22:40 到 22:46，记录器 22:42:50 重击静默；23:00 时裴晚舟已死十几分钟。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 22:43 就死了……摘要为什么把死亡时间写成 23:00？
+          - id: t72-s3
+            speaker: jiang_tinglan
+            text: 听证团不知道纪怀霜是基金会理事长，也不知道暗渠钥匙在她手里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她是基金会理事长、暗渠唯一主钥匙持有人、22:31 虹吸定时指令的账号人，摘要却只写“基金会代表配合调查”。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 摘要里只写基金会代表……我们完全不知道她是嫌疑人。
+          - id: t72-s4
+            speaker: jiang_tinglan
+            text: 如果证据完整，我请求让九名委员在最终辩论前重新听取全部证据。
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 本庭准许。最终辩论前，九名听证委员不得再接触检方单方摘要。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 请让九票重新面对证据。
+        rules:
+          - statement: t72-s1
+            evidence: p97_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 摘要删去了防水记录器、潮汐钟日志、暗渠门禁与原铭拓片；记录器完整保存重击时刻，是摘要刻意隐去的核心证据。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 原来我们看到的只是被裁剪过的卷宗。
+          - statement: t72-s2
+            evidence: p93_autopsy_tide
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告写明死亡时间 22:40 至 22:46，肺内无溺液；顾南星 22:52 入室时，裴晚舟早已遇害。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 23:00 开闸溺人的时间线根本不成立。
+          - statement: t72-s3
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 唯一主钥匙及指纹均属纪怀霜，她 22:28 进、22:46 出；摘要却把她写成普通基金会代表。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 摘要故意隐去了她的真实身份。
+      - type: testimony
+        id: t73
+        title: 唐晚真复审 · 湿脚印方向反了
+        speaker: tang_wanzhen
+        health: 5
+        consult: 22:30 黑影身份、脚印方向、23:00 水位与顾南星衣服干湿——夜班工复审改口。
+        intro:
+          - type: narration
+            text: 唐晚真把夜班记录本翻到鞋印那一页，手指从“暗渠”二字慢慢移到“钟室”，脸色越来越白。
+        statements:
+          - id: t73-s1
+            speaker: tang_wanzhen
+            text: 我先前说 22:30 看见顾南星从暗渠跑出来，现在看记录是我看错了；那是基金会礼仪鞋印。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片确实有两串鞋印：基金会礼仪鞋印由暗渠通向钟室，修复靴印由正门进入。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 我看见的是深色外套和礼仪鞋……不是顾南星。
+          - id: t73-s2
+            speaker: tang_wanzhen
+            text: 暗渠门上的湿脚印是从暗渠往钟室方向，说明有人从暗渠潜入杀人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录与鞋印方向显示那人 22:28 进、22:46 从钟室往暗渠离开；22:46 正是纪怀霜主钥匙的出门时间。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: shock
+                text: 是往暗渠方向的……她是杀完人从暗渠走的。
+          - id: t73-s3
+            speaker: tang_wanzhen
+            text: 钟室里的水在 23:00 前已经到腰，顾南星站在水里很久。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸日志 22:58 才自动开阀、23:02 排水；水不可能在 22:58 前涨到腰。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 水是 22:58 后才涌出来的，我先前记成钟响前了。
+          - id: t73-s4
+            speaker: tang_wanzhen
+            text: 顾南星 22:52 入室时浑身湿透，肯定刚从暗渠潜水过来。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场外套只表层湿透，袖口是青铜锈粉；顾南星是在 22:58 虹吸放水后拉人才弄湿袖口。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sad
+                text: 她入室时衣服是干的……湿的是后来救人沾上的水。
+        rules:
+          - statement: t73-s1
+            evidence: p91_tide_chamber_photo
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片清楚拍到两串不同鞋印：基金会礼仪鞋印从暗渠通向钟室，修复靴印从正门进入。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 我看见的是礼仪鞋印，不是顾南星。
+          - statement: t73-s2
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠门禁显示纪怀霜 22:28 进入、22:46 离开；鞋印方向从钟室指向暗渠，正是离开的轨迹。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 她是离开时留下的脚印。
+          - statement: t73-s3
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 潮汐钟日志记录虹吸 22:58 自动开启、地漏 23:02 排水；23:00 钟声由独立发条驱动，水不会提前到腰。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 我撤回到腰积水的说法。
+          - statement: t73-s4
+            evidence: p92_wet_coat
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 外套仅肩背表层湿透，内袋记录器干燥，袖口只有青铜锈粉；顾南星入室时衣服是干的。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 她确实是后来救人时才湿的。
+      - type: testimony
+        id: t74
+        title: 纪怀霜当庭翻供 · 暗渠主钥匙与定时指令
+        speaker: ji_huaishuang
+        health: 5
+        consult: 暗渠主钥匙、22:28—22:46 行踪、虹吸定时目的、钟铭压条与拓片——理事长当庭翻供后的最后辩解。
+        intro:
+          - type: narration
+            text: 纪怀霜再次站上证人席，胸前的基金会徽章已经摘下；她盯着原铸铜牌底层的旧字，嘴唇发白。
+        statements:
+          - id: t74-s1
+            speaker: ji_huaishuang
+            text: 暗渠 F-07 主钥匙确实在我手里，但 22:28 刷卡的是秘书。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 主钥匙是唯一实体钥匙，22:28 与 22:46 都验了你本人指纹；秘书没有你的指纹。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 是我刷的……我承认 22:28 进了暗渠。
+          - id: t74-s2
+            speaker: ji_huaishuang
+            text: 我 22:28 进暗渠只是检查渗水，没有进钟室。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 防水记录器 22:41 录到你“今晚过后没人会看见原铭”；你 22:46 才从暗渠离开，中间就在钟室。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 我进去劝他别公开……我没想杀他。
+          - id: t74-s3
+            speaker: ji_huaishuang
+            text: 我 22:31 设置虹吸放水是为了冲洗暗渠，不是为了毁尸。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸阀对准的是钟室池底，22:58 放水会淹没现场；清洗暗渠不需要把钟室灌到 1.2 米。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 我只是想冲走拓片和血迹……
+          - id: t74-s4
+            speaker: ji_huaishuang
+            text: 我没碰过钟铭压条，也没撕拓片，更没杀裴晚舟！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 压条沾着裴晚舟的血、头发与颅骨组织，柄端夹着你的暗红礼仪手套纤维；拓片断口也有同款纤维。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: 手套……纤维……
+          - id: t74-s5
+            speaker: ji_huaishuang
+            text: 我承认我设了 22:58 的虹吸，也进了钟室；但我只是想让水冲走拓片，没想杀他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:42:50 录到金属重击，裴晚舟当场倒下；你 22:46 离开后原铭仍藏在暗渠工具箱。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sad
+                text: 他要把原铭公开，800 万要追回，纪氏一百年的名声全完了……我只是想让他闭嘴。
+        rules:
+          - statement: t74-s1
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 主钥匙是唯一实体钥匙，22:28 进入与 22:46 离开都验证纪怀霜本人指纹，秘书无法代替。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: ……是我刷的。
+          - statement: t74-s2
+            evidence: p97_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 防水记录器 22:35 至 22:42:50 连续录下你在钟室与裴晚舟争执，22:41 你说“今晚过后没人会看见原铭”。
+              - type: dialogue
+                speaker: ji_huaishuang
+                text: 我确实进了钟室。
+          - statement: t74-s3
+            evidence: p95_siphon_valve
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸阀定时记录显示 22:31:08 由你账号设定 22:58 自动开启；22:58 会在钟室灌入 1.2 米积水，不是冲洗暗渠。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 我是为了冲掉拓片和血迹。
+          - statement: t74-s4
+            evidence: p94_inscription_bar
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钟铭压条沾满死者血迹、头发与颅骨组织，柄端夹着基金会礼仪手套暗红纤维；拓片断口与流程册签收记录也指向同一副手套。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: 我碰过压条……
+          - statement: t74-s5
+            evidence: p100_original_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约写明潮汐钟是海雾渔会公产、纪氏仅代管；原铭一旦公开，800 万基金三倍返还，纪氏百年名声与你的理事长位置一起崩塌。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: angry
+                text: 我守了这么多年的钟……凭什么要还给渔会后代！
+      - type: testimony
+        id: t75
+        title: 被告顾南星终审 · 钟室救人经过
+        speaker: gu_nanxing
+        health: 5
+        consult: 入室时现场状态、压条指纹、22:58 虹吸启动与 23:04 警铃——还原顾南星的救人经过。
+        intro:
+          - type: narration
+            text: 顾南星换上干净的修复工装站上被告席，她把沾过池水的旧手套叠好放在台边，神情比第一次平静。
+        statements:
+          - id: t75-s1
+            speaker: gu_nanxing
+            text: 我 22:52 入室时裴审计官已经倒在地上，我碰过钟铭压条只是想移开它查看伤口。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 压条柄部只有你日常留下的旧指纹，握持处被擦净；伤口与压条血痕显示他 22:42 已遭重击。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我摸到他时已经没有呼吸，压条就压在他手边。
+          - id: t75-s2
+            speaker: gu_nanxing
+            text: 我听到 22:58 虹吸启动，水从地沟涌出，我拉他时湿了外套。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸日志 22:58 自动开阀，外套只在肩背表层湿透，内袋记录器干燥，与你的救人经过一致。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 水来得很快，我拖不动他，只能跑去拉警铃。
+          - id: t75-s3
+            speaker: gu_nanxing
+            text: 我按 23:04 警铃前没有离开钟室，正门门禁可以作证。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 正门记录 22:52 入室后无外出，23:04 警铃由内侧拉响，直到门卫抵达。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我没有从暗渠离开过，也没有暗渠钥匙。
+          - id: t75-s4
+            speaker: gu_nanxing
+            text: 真正的原铭写着海雾渔会公产，纪氏只是代管；这才是基金会要淹掉的东西。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原铸铜牌底层与拓片、初代契约三份一致；基金会改抄成“纪氏捐建”申领了 800 万基金。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 所以他们淹的不是钟室，是原铭。
+        rules:
+          - statement: t75-s1
+            evidence: p94_inscription_bar
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 压条柄部是你的旧指纹，握持处擦净无新鲜喷溅；死者血迹、头发与纪怀霜礼仪手套纤维证明它才是凶器。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我只是想移开压条查看他的伤。
+          - statement: t75-s2
+            evidence: p96_tide_clock_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 潮汐钟日志写明虹吸 22:58 自动开启；你 22:52 入室时池底干涸，外套表层湿与拉人经过一致。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 水是 22:58 才涌出来的。
+          - statement: t75-s3
+            evidence: p102_hidden_drain_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门门禁显示你 22:52 入室后无外出，23:04 在内侧拉响警铃；暗渠主钥匙和指纹都属于纪怀霜。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 我根本打不开暗渠。
+          - statement: t75-s4
+            evidence: p104_inscription_original
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原铸铜牌双层压铸，底层原刻“海雾渔会公产，纪氏代管”，与拓片及初代契约一致；基金会所谓纪氏捐建是改抄伪造。
+              - type: dialogue
+                speaker: gu_nanxing
+                text: 原铭才是他们真正要淹掉的东西。
+      - type: testimony
+        id: t76
+        title: 纪怀霜终审 · 暗渠与九票
+        speaker: ji_huaishuang
+        health: 5
+        consult: 双层钟铭真伪、虹吸定时目的、22:46 前裴晚舟是否存活与顾南星是否可能先杀人——理事长最后的防线。
+        intro:
+          - type: narration
+            text: 纪怀霜第三次站上证人席，发髻散下一缕；她不再看九名听证委员，只盯着证物台上的双层铜牌。
+        statements:
+          - id: t76-s1
+            speaker: ji_huaishuang
+            text: 原钟铭底层就算有字，也只是旧稿，不能证明基金会伪造产权。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约原件写明潮汐钟由渔会公产出资、纪氏仅代管不得改铭；底层原字与契约、拓片三方完全一致。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 那是百年前的旧稿……
+          - id: t76-s2
+            speaker: ji_huaishuang
+            text: 22:31 的虹吸定时只是清洗钟室，和裴晚舟的死无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸阀 22:58 放水淹到 1.2 米，早不洗晚不洗，偏偏在记录器 22:42:50 静默后启动；流程册还写着揭幕后回收原铭。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 我只是想冲掉血迹和拓片……
+          - id: t76-s3
+            speaker: ji_huaishuang
+            text: 裴晚舟 22:35 还活着，我 22:46 离开时他仍在钟室，之后只有顾南星进去。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:42:50 录到重击后静默，尸检死亡窗口 22:40 到 22:46；顾南星 22:52 才入室，你 22:46 离开时他早已死亡。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: 22:46……他那时已经倒下了？
+          - id: t76-s4
+            speaker: ji_huaishuang
+            text: 就算压条上有我的手套纤维，也不能证明我 22:43 在钟室；我 22:46 早已离开，顾南星完全可能先杀人再报警。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 暗渠 F-07 主钥匙与本人指纹记录你 22:28 进入、22:46 离开；顾南星 22:52 才刷正门入室，22:42 重击时她根本不在钟室。
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:41 录到你的声音，压条有你的手套纤维和死者脑组织，拓片断口同样有你的纤维；从 22:28 到 22:46，只有你在场。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: ……原来我算漏了那把暗渠钥匙，也漏了那块双层钟铭。
+              - type: dialogue
+                speaker: judge
+                text: 完整时间线成立。现在进入最终辩论。
+        rules:
+          - statement: t76-s1
+            evidence: p100_original_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 初代契约原件写明渔会公产出资、纪氏仅代管并不得改铭；原铭底层、拓片与契约三方文字一致，不是旧稿。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sad
+                text: ……契约上确实是渔会公产。
+          - statement: t76-s2
+            evidence: p95_siphon_valve
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 虹吸阀 22:31 由你账号设定 22:58 自动放水，22:58 灌入 1.2 米积水；时间正落在重击静默之后，清洗只是毁尸灭证的借口。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: sweat
+                text: 我只是想冲掉拓片和血迹。
+          - statement: t76-s3
+            evidence: p97_victim_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:42:50 录到重击后彻底静默，尸检死亡窗口 22:40—22:46；你 22:46 离开时裴晚舟早已死亡。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: 他那时已经死了……
+          - statement: t76-s4
+            evidence: p102_hidden_drain_key
+            turnabout: A55
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！暗渠 F-07 唯一主钥匙及本人指纹记录你 22:28 进入、22:46 离开；顾南星 22:52 才刷正门入室，22:42 重击时她不在钟室。
+              - type: dialogue
+                speaker: suye
+                text: 记录器 22:41 录到你的声音，压条沾死者的血与你的礼仪手套纤维，拓片断口也有同款纤维；22:28 到 22:46，钟室里只有你。
+              - type: dialogue
+                speaker: suye
+                text: 你用钟铭压条击杀裴晚舟，再预设 22:58 虹吸放水伪装溺亡，把 22:52 入室救人的顾南星当成替罪羊。
+              - type: dialogue
+                speaker: ji_huaishuang
+                emotion: shock
+                text: 不……我守了纪氏一百年的钟声，不能让一块铜牌毁掉……
+              - type: dialogue
+                speaker: judge
+                text: 暗渠门禁、记录器、凶器纤维与 22:42 时间线形成完整闭环，记录在案。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行最终辩论。九名遗产听证委员仍被“23:00 开阀溺死、钟铭压条是顾南星工具、基金会不知情”的摘要影响，请让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。本次遗产听证团共九票，请辩护方开始最终辩论。
+      - type: mechanism
+        id: m_c11_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】九名遗产听证委员仍相信“顾南星 23:00 开闸溺死裴晚舟、凶器是虹吸阀门、纪怀霜只是基金会代表”。指出三组矛盾，翻转全部 9 票。
+        votes: 9
+        consult: 三组矛盾：死亡时间与溺液、虹吸与钟铭压条、暗渠主钥匙与 22:31 定时账号。
+        rounds:
+          - prompt: 第一组矛盾：裴晚舟真的是 23:00 被虹吸放水溺死的吗？
+            correct:
+              - c11_d1
+            votes: 3
+            targets:
+              - id: c11_d1
+                name: 肺内无溺液、颅骨向下砸压骨折；记录器 22:42:50 重击静默；潮汐钟 22:43:12 停摆；虹吸 22:58 才放水
+              - id: c11_d2
+                name: 顾南星 22:52 入室，23:00 开虹吸将裴晚舟淹死
+              - id: c11_d3
+                name: 22:58 自动放水只是清洗钟室，与死亡无关
+            success:
+              - type: narration
+                text: 翻转 3 票：裴晚舟 22:40—22:46 已遭重击死亡，23:00 虹吸放水只是死后伪装溺亡。
+          - prompt: 第二组矛盾：凶器是虹吸阀门，还是钟铭压条？
+            correct:
+              - c11_d4
+            votes: 3
+            targets:
+              - id: c11_d4
+                name: 压条沾死者血迹、头发与纪怀霜礼仪手套纤维；伤口嵌铭文阳文；顾南星指纹仅是柄部旧痕；虹吸手动轮无指纹
+              - id: c11_d5
+                name: 顾南星徒手转动虹吸手动轮，将裴晚舟按入池中
+              - id: c11_d6
+                name: 裴晚舟撞上潮汐钟座后溺水
+            success:
+              - type: narration
+                text: 翻转 3 票：颅骨创口与钟铭压条阳文完全吻合，压条上的血与纪怀霜手套纤维锁定真正凶器，虹吸只是延时毁尸装置。
+          - prompt: 第三组矛盾：谁能在 22:43 进入钟室并预设 22:58 放水？
+            correct:
+              - c11_d7
+            votes: 3
+            targets:
+              - id: c11_d7
+                name: 暗渠 F-07 22:28—22:46 纪怀霜主钥匙与本人指纹；22:31 账号 ji_huaishuang 设虹吸；顾南星 22:52 才从正门入；800 万修缮基金与假钟铭动机
+              - id: c11_d8
+                name: 顾南星 22:20 从暗渠潜入，持维修卡伪造正门记录
+              - id: c11_d9
+                name: 纪怀霜在酒店视频会议，不可能进入钟室
+            success:
+              - type: narration
+                text: 翻转 3 票：暗渠主钥匙、22:31 定时账号、记录器声纹与 800 万基金动机全部指向纪怀霜；顾南星 22:52 才从正门入室救人。
+        success:
+          - type: narration
+            text: 九票全部翻转。听证席上，九份被删节的检方摘要被依次合上；防水记录器、暗渠门禁、双层原铭与潮汐钟日志成为最终复核依据。
+      - type: verdict
+        result: not_guilty
+        title: 顾南星无罪，纪怀霜故意杀人、伪造钟铭与侵占渔会公产并案追诉
+        text: 本庭宣判：一、被告顾南星无罪，当庭释放；二、纪怀霜犯故意杀人罪、伪造契约与钟铭罪、侵占公共文化遗产罪，移交检察机关并案追诉，撤销其基金会理事长职务；三、纪氏基金会以“纪氏捐建”名义申领的 800 万修缮基金及 120 万拨付合同依法撤销并追缴，原铸双层钟铭归还海雾渔会后裔；四、罗文昭就二十年前磨改原铭、出具虚假检测回执另案追加起诉；五、许青岚当庭翻供、受胁迫作伪证部分继续另案处理。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 钟针可以倒走，钟声可以预设，但死者最后听见的话与每一份没被磨掉的原铭，都会在真相面前回到原位。闭庭。
+      - type: dialogue
+        speaker: ji_huaishuang
+        emotion: shock
+        text: 我守了纪氏一百年的钟……怎么会漏掉那块双层铜牌……
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对顾南星的起诉……九票不是形式，连一百年的钟铭也不能代替证据。
+      - type: dialogue
+        speaker: gu_nanxing
+        emotion: sad
+        text: 我只想把退潮轮修好，却在池边看见裴审计官最后的血……谢谢你让原铭重新说话。
+      - type: dialogue
+        speaker: suye
+        text: 你拉住了他，也保住了记录器。钟声不是谁家的私产，真相也不是；原铭上写的每一个字，都该回到它真正的主人手里。
+      - type: goto
+        scene: epilogue
+
   - id: epilogue
-    title: 尾声 · 第十钟的回声
+    title: 尾声 · 归还的钟铭
     music: victory
     background: bellroom
-    day: 22
+    day: 25
     location: 钟楼 · 清晨
     steps:
       - type: narration
-        text: 清晨的钟楼没有钟声。沈青把修复好的旧图纸放回钟楼展柜，纸页上还留着宋知行用铅笔标出的验收日期。
+        text: 清晨的钟楼没有钟声。潮汐钟的退潮指针重新开始倒走，陆听潮把刮去表层、露出“海雾渔会公产，纪氏代管”的原铸铜牌挂回钟室展柜。
       - type: dialogue
         speaker: shenqing
-        text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。
+        text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。现在连倒走的钟针，也终于只走自己的时间了。
       - type: dialogue
         speaker: suye
-        text: 现在它真的响了。旧案、假钟、机芯、伪证链、十二票和第十钟，每一记回声都找到了源头。
+        text: 旧案、假钟、机芯、伪证链、十二票、第十钟和倒走的潮汐钟，每一记回声都找到了源头。
       - type: dialogue
         speaker: archivist
-        text: 宋复核官的云端报告、旧验收单和复核记录仪，会一起收进档案室。被删掉的摘要，也附在卷宗最后。
+        text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；九份被删节的摘要也附在卷宗最后。
       - type: dialogue
-        speaker: ling_xiaoman
-        text: 新钟会重新开炉。梁师傅教我的配比，我一克都不会改；钟楼的配重井也会按新标准重造。
+        speaker: lu_tingchao
+        text: 退潮轮修好了。潮汐钟以后只按潮水走，不再替任何人预设钟声。
+      - type: dialogue
+        speaker: gu_nanxing
+        text: 我也会把暗渠封成展厅。以后每一个进入钟室的人，都能从正门看见原铭，而不是从暗渠看见被磨掉的字。
       - type: dialogue
         speaker: judge
-        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案与钟楼配重井案都已宣判。下一次钟响，会是真正的铜声。
+        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案、钟楼配重井案与潮汐钟原铭案都已宣判。下一次钟响，会是真正的铜声。
       - type: dialogue
-        speaker: fang_zhiwei
-        text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室，也留给所有不肯被改写的记录。
+        speaker: ling_xiaoman
+        text: 新钟会重新开炉，钟楼地宫的虹吸池会按新标准封存；梁师傅教我的配比，我一克都不会改。
       - type: dialogue
         speaker: qi_ke
-        text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人，也不再被程序预设。
+        text: 古钟和潮汐钟的机芯都校准了。从今天起，报时由我亲手核对，不再借给任何人，也不再被任何账号预设。
       - type: dialogue
         speaker: jiang_tinglan
-        text: 陪审团和复核听证团都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪，都会有人替他们保存。
+        text: 陪审团、复核听证团和遗产听证团都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪、裴审计官的防水记录器，都会有人替他们保存。
       - type: dialogue
         speaker: archivist
-        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希，都会一起保存。被改写的记忆，也终于有了原件。
+        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希、裴审计官的钟铭拓片，都会一起保存。被改写和被磨掉的记忆，也终于有了原件。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至十章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至十一章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
-        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。温书禾、邱明远与二十年前的验收黑幕被并案追诉，沈青无罪。剧情线 A《钟塔回声》第一至十章 完。
+        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。剧情线 A《钟塔回声》第一至十一章 完。

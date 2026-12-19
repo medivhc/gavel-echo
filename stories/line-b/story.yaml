@@ -1,11 +1,12 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 六章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层
-# 30 段反转全部登记；第 5/10/15/20/25/30 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 七章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声
+# 35 段反转全部登记；第 5/10/15/20/25/30/35 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
-# 第六章补入 A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B8 心理分析 / B10 最终辩论。
+# 第六章补入 A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B8 心理分析 / B10 最终辩论；
+# 第七章补入 A5 心灵枷锁 / A7 科学勘查 / A9 逻辑整合 / B6 多证人同席 / B7 看穿 / B10 最终辩论 / B13 法官提问。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -14,7 +15,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 3
+  version: 4
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -25,6 +26,9 @@ meta:
     第六章另案审理周秉坤：22:08 的预案修订、03:40 的值班电话、
     210 万元“安全整改专项”与 2011 年《善后处置模板 v1.0》的创建记录，
     把“按老办法办”还原成一个署名作者的责任切割工具。
+    第七章再查 2024 年北堤泵站事故：安泰把《善后处置模板》改造成付费的
+    “应急善后服务手册 v2.0”，复位毒气报警、调包尸检报告、用 60 万元
+    补助换取家属放弃取样；模板从一个人的批示变成了一门可复制的事故改写生意。
 
 characters:
   - id: linche
@@ -141,6 +145,30 @@ characters:
     side: right
     art: { kind: portrait, hair: bun, outfit: "#4a3340", accent: "#d6b3c4", skin: "#f0c9a8" }
     aliases: [方总监]
+  - id: tang_li
+    name: 唐丽
+    color: "#c49a9a"
+    side: right
+    art: { kind: portrait, hair: bun, outfit: "#4a3a3a", accent: "#d8c0b0", skin: "#e6c3a0" }
+    aliases: [孟川家属, 唐女士]
+  - id: he_mingchuan
+    name: 贺明川
+    color: "#8f9f8a"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#2f3b35", accent: "#b7c9b2", skin: "#e6c3a0" }
+    aliases: [贺总, 安泰总经理]
+  - id: shao_min
+    name: 邵敏
+    color: "#9aa8b8"
+    side: right
+    art: { kind: portrait, hair: bob, outfit: "#394450", accent: "#c2ccd6", skin: "#f0c9a8" }
+    aliases: [邵经理, 邵调度]
+  - id: meng_hai
+    name: 孟海
+    color: "#a8a08a"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#3f3a30", accent: "#cfc5ad", skin: "#e6c3a0" }
+    aliases: [孟川弟弟, 孟师傅]
 
 backgrounds:
   - id: north_dike
@@ -496,6 +524,90 @@ evidence:
       两笔内部科目备注均为“处置成本”；2026-09-18 22:20 方岚邮件：“按老办法，走安全整改专项。”
       两笔审批账号均为周秉坤办公室 Z-01。
     art: { kind: document, palette: "#c9b27a" }
+  - id: e40_template_v2_manual
+    name: 《应急善后服务手册 v2.0》
+    desc: 安泰公司 2024 年 3 月修订的付费善后服务包，四步流程与模板 v1.0 同构。
+    detail: |
+      蓝色封皮，编制人贺明川，2024 年 3 月修订，封底印服务编号 AT-YJ-2024-07。
+      目录四步：一、先定性为个人违规或意外；二、先封后报，不得取样拍照；
+      三、补助从企业“安全整改专项”代缴；四、统一口径“注意影响”。
+      内页附客户确认页，盖有三家公司与两个镇街公章。
+    art: { kind: document, palette: "#6d7d8c" }
+  - id: e41_pump_gas_log
+    name: 泵站 3 号井中控原始记录
+    desc: 2024-07-18 08:10 H2S 180ppm 一级报警；09:20 账号 shao_min 复位为“未检出”。
+    detail: |
+      北堤潮汐泵站 3 号集水井中控本地存储未被覆盖：
+      08:10 硫化氢 180ppm，一级报警；08:14 工作群语音“先封井，别取样，按 v2.0 走”；
+      09:20 账号 shao_min 执行复位，状态改为“未检出”，备注“设备故障”；
+      09:25 才拨打 120。官方事故卷宗只附了 09:25 之后的打印页。
+    art: { kind: document, palette: "#8a9a7a" }
+  - id: e42_pump_report_2024
+    name: 2024 年孟川原始检测报告
+    desc: 原始报告检出硫化氢中毒与化学性肺炎；官方卷宗第 3 页被换成“溺水”。
+    detail: |
+      原始检测报告：孟川血液硫化物浓度超标，肺水肿、化学性肺炎，符合硫化氢吸入中毒。
+      报告背面有杜衡签名与 2024-07-21 收样章。
+      官方卷宗第 3 页写“肺部大量积水，符合溺水”，页码与骑缝章错位，骑缝章被裁掉。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e43_meng_60w_nda
+    name: 北堤泵站事故补助协议
+    desc: 60 万元“人道补助”附第 3 条不得取样追责、第 5 条不得对外披露。
+    detail: |
+      《北堤泵站事故人道补助协议书》，金额 60 万元。
+      第 3 条：家属不得再申请取样、鉴定或追究任何第三方责任；
+      第 5 条：不得向媒体披露。
+      纸张为 2024 年 7 月批次，压痕与“不得取样”条款同版印刷。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e44_antai_invoice_chain
+    name: 安泰应急发票链
+    desc: 2024 年 60 万“演练服务费”与 2026 年 120 万封管合同同乙方、同模板编号 AT-YJ。
+    detail: |
+      2024-07-22 安泰开具“应急演练服务费”60 万元；
+      2026-09-19 开具“北堤暗管应急封管服务”120 万元。
+      两张发票乙方均为鹭港安泰应急服务公司，模板编号均为 AT-YJ，
+      付款方均为鹭港化工“安全整改专项”，内部备注“处置成本”。
+    art: { kind: document, palette: "#b7a98a" }
+  - id: e45_antai_client_list
+    name: 安泰《模板服务客户名单》
+    desc: 2022 临港仓储、2023 东湾渔船、2024 北堤泵站、2026 北堤暗管四起“已结项”。
+    detail: |
+      客户名单逐行列明：2022 临港仓储“意外坠落”、2023 东湾渔船“电路起火”、
+      2024 北堤泵站“个人违规”、2026 北堤暗管“应急封管”，状态全部“已结项”。
+      每一行均附着相同四步流程与“注意影响”口径，并盖有政府项目验收章。
+    art: { kind: register, palette: "#8a9a7a" }
+  - id: e46_worker_roster_2024
+    name: 2024 泵站清淤排班表
+    desc: 孟川 08:00 被临时调往 3 号井，培训签名代签；孟海同组并领“安静费”。
+    detail: |
+      2024-07-18 泵站清淤排班：孟川原在 1 号井，08:00 被临时调往 3 号井，现场负责人邵敏；
+      孟海当天亦在 3 号井班组。安全培训签到表上孟川签名笔迹与工资表不符，系他人代签。
+      2024-08 起孟海岗位津贴每月增加 2000 元，备注“安静费”。
+    art: { kind: register, palette: "#8a9a8a" }
+  - id: e47_meng_hai_medical
+    name: 孟海急诊病历
+    desc: 2024-07-18 10:05 就诊，硫化氢吸入、化学性肺炎，医嘱“现场未通风即下井”。
+    detail: |
+      市二院急诊病历：孟海，硫化氢吸入、化学性肺炎；
+      医嘱“现场未通风即下井”，就诊时间 2024-07-18 10:05。
+      病历记录：08:16 孟川倒地，08:18 孟海下井拉人，09:25 才拨打 120。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: e48_shao_voice_note
+    name: 08:14 工作群语音备份
+    desc: 邵敏语音命令“先封井，别取样，按 v2.0 走，孟川先顶一下”。
+    detail: |
+      安泰应急工作群语音备份，2024-07-18 08:14，发送人邵敏：
+      “先封井，别取样，按 v2.0 走，孟川先顶一下。”
+      背景有井口风机停转后的滴水声；08:16 孟川倒地。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e49_2024_relief_voucher
+    name: 2024 年善后补助银行回单
+    desc: 付款方为鹭港化工“安全整改专项”，附言“代发北堤泵站善后补助”，方岚审批。
+    detail: |
+      银行回单：2024-07-22，付款方鹭港化工“安全整改专项”，
+      附言“代发北堤泵站善后补助”，金额 60 万元，审批人方岚，备注“处置成本”。
+      同日安泰开具“应急演练服务费”60 万元发票，两笔金额互相冲平。
+    art: { kind: document, palette: "#c9b27a" }
 
 turnabouts:
   - id: B-R01
@@ -768,6 +880,51 @@ turnabouts:
     mechanism: [B3, B8, B10, B16]
     hintRefs: [evidence:e37_template_2011_draft, evidence:e31_zhou_work_note, statement:t6_zhou_s2]
     setupRefs: [scene:investigation5, evidence:e31_zhou_work_note, scene:investigation6, evidence:e37_template_2011_draft]
+  - id: B-R31
+    scene: trial7_day1
+    type: evidence
+    level: segment
+    title: 09:20 的复位：泵站不是没有毒气
+    description: 中控原始记录 08:10 已达 H2S 180ppm，09:20 被邵敏账号复位为“未检出”，官方卷宗只附复位后的打印页。
+    mechanism: [A7, A9, B3, B6]
+    hintRefs: [evidence:e41_pump_gas_log, evidence:e48_shao_voice_note, statement:t7_he1_s2]
+    setupRefs: [scene:investigation7, evidence:e41_pump_gas_log]
+  - id: B-R32
+    scene: trial7_day1
+    type: motive
+    level: segment
+    title: 六十万不是补助，是不得取样的封口预算
+    description: 补助协议第 3 条禁止取样追责、第 5 条禁止披露，钱由“安全整改专项”代发，与 2011、2026 同科目。
+    mechanism: [A7, B3, B4]
+    hintRefs: [evidence:e43_meng_60w_nda, evidence:e49_2024_relief_voucher, statement:t7_tang_s2]
+    setupRefs: [scene:investigation7, evidence:e43_meng_60w_nda]
+  - id: B-R33
+    scene: trial7_day1
+    type: evidence
+    level: segment
+    title: 2024 年尸检报告被调包成溺水
+    description: 旧检材室保留的原始报告写明硫化氢中毒，官方卷宗第 3 页的页码与骑缝章错位。
+    mechanism: [A7, B3, B15]
+    hintRefs: [evidence:e42_pump_report_2024, evidence:e41_pump_gas_log, statement:t7_du1_s3]
+    setupRefs: [scene:investigation7, evidence:e42_pump_report_2024]
+  - id: B-R34
+    scene: trial7_day2
+    type: identity
+    level: segment
+    title: v2.0 不是培训材料，是明码标价的善后服务包
+    description: 手册封底服务编号、客户确认页与四步收费流程证明安泰把周秉坤的模板改造成对外产品，贺明川是编制人。
+    mechanism: [A5, B3, B6, B7]
+    hintRefs: [evidence:e40_template_v2_manual, evidence:e44_antai_invoice_chain, statement:t7_shao2_s2]
+    setupRefs: [scene:investigation7, evidence:e40_template_v2_manual]
+  - id: B-R35
+    scene: trial7_day2
+    type: cognition
+    level: chapter
+    title: 模板不是批示，是一门可复制的事故改写生意
+    description: 客户名单与四起已结项项目证明模板服务被卖给多家单位；四步流程把每起事故写成“个人违规”或“意外”。
+    mechanism: [A9, B3, B6, B10, B16]
+    hintRefs: [evidence:e45_antai_client_list, evidence:e40_template_v2_manual, evidence:e44_antai_invoice_chain, statement:t7_fang2_s3]
+    setupRefs: [scene:investigation7, evidence:e45_antai_client_list, scene:trial7_day1, statement:t7_he1_s2]
 
 scenes:
   - id: prologue
@@ -3351,13 +3508,1440 @@ scenes:
         emotion: normal
         text: 爸，这次连那张让你认罪的纸，也不再是“老办法”了。
       - type: goto
+        scene: investigation7
+
+  - id: investigation7
+    title: 第七章·调查 · 模板的回声
+    music: investigation
+    background: bg_c5_archive
+    day: 13
+    location: 北堤潮汐泵站 / 安泰应急公司 / 唐丽家 / 市局法医中心
+    steps:
+      - type: narration
+        text: >-
+          【第七章·调查】周秉坤案判决生效后第十天，一个叫唐丽的女人抱着一只旧铁盒走进法援中心。
+          她丈夫孟川两年前死在北堤潮汐泵站的集水井里，官方结论是“违规下井、个人溺亡”。
+          铁盒里有一份 60 万元“补助”协议，和一张被退回的样本送检单。
+      - type: dialogue
+        speaker: tang_li
+        emotion: sad
+        text: 林律师，我不是来多要钱的。我只是想问一句：如果那天井里没有毒气，为什么安泰的人要先封井、不让我们取样？
+      - type: dialogue
+        speaker: linche
+        text: 先在井口贴封条，再谈补助，最后统一口径——这套流程我见过。它叫“模板”。
+      - type: dialogue
+        speaker: ji
+        text: 市检察院已经对安泰应急公司和贺明川立案，方岚、罗启明并案处理。明天开庭，你们查到的每一份材料都要能对上 2024 年 7 月 18 日的时间线。
+      - type: investigation
+        prompt: 调查安泰公司、北堤潮汐泵站、唐丽家与市局旧检材室，把模板 v2.0 的第二次使用查清。
+        required: [manual, gaslog, forensic, family, survivor, invoice, roster]
+        spots:
+          - id: manual
+            name: 安泰应急 · 培训档案室
+            desc: 《应急善后服务手册 v2.0》把“按老办法办”改成了四步付费服务包。
+            steps:
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: normal
+                text: 那本手册只是员工培训材料，教大家遇到事故不要慌、按流程上报。你们不要把一个内部小册子当成什么商业产品。
+              - type: narration
+                text: >-
+                  蓝色封皮《应急善后服务手册 v2.0》，编制人：贺明川，2024 年 3 月修订。
+                  目录四步：一、先定性为个人违规或意外；二、先封后报，不得取样拍照；
+                  三、补助从企业“安全整改专项”代缴；四、统一口径“注意影响”。
+                  封底印着服务编号 AT-YJ-2024-07，内页夹着一张客户确认页。
+              - type: add_evidence
+                evidence: e40_template_v2_manual
+              - type: add_profile
+                profile: he_mingchuan
+          - id: gaslog
+            name: 北堤潮汐泵站 · 3 号集水井中控室
+            desc: 2024-07-18 原始气体记录：H2S 180ppm；09:20 被邵敏账号复位为“未检出”。
+            steps:
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 中控室记录……那天检测仪坏了，显示的是乱码。我按键复位，是为了让机器恢复正常。
+              - type: narration
+                text: >-
+                  中控室本地存储未被覆盖：2024-07-18 08:10，3 号集水井硫化氢 180ppm，一级报警。
+                  08:14，工作群语音里邵敏说“先封井，别取样，按 v2.0 走”。
+                  09:20，账号 shao_min 将记录复位为“未检出”，操作备注“设备故障”。
+                  官方事故卷宗只附了 09:25 之后的打印页。
+              - type: add_evidence
+                evidence: e41_pump_gas_log
+              - type: add_profile
+                profile: shao_min
+          - id: forensic
+            name: 市局法医中心 · 旧检材室
+            desc: 2024 年原始检测报告检出硫化氢中毒与肺水肿；官方卷宗版却写成“溺水”。
+            steps:
+              - type: dialogue
+                speaker: du
+                emotion: sad
+                text: 2024 年那份报告是我签的。原始检材里有硫化物，肺组织是化学性损伤；后来有人把第 3 页换成了“溺水”。
+              - type: narration
+                text: >-
+                  原始检测报告：孟川血液硫化物浓度超标，肺水肿、化学性肺炎，符合硫化氢吸入中毒。
+                  官方卷宗第 3 页却写“肺部大量积水，符合溺水”，页码与骑缝章错位。
+                  原始报告背面有杜衡签名与 2024-07-21 收样章。
+              - type: add_evidence
+                evidence: e42_pump_report_2024
+          - id: family
+            name: 唐丽家 · 客厅
+            desc: 60 万“补助”协议要求不得追责、不得取样、不得对外；银行回单显示钱来自安全整改专项。
+            steps:
+              - type: narration
+                text: >-
+                  协议标题《北堤泵站事故人道补助协议书》，金额 60 万元。
+                  第 3 条：家属不得再申请取样、鉴定或追究任何第三方责任；第 5 条：不得向媒体披露。
+                  银行回单付款方：鹭港化工“安全整改专项”，附言“代发善后补助”。
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 他们说不签就一分钱也拿不到，孟川的丧葬费还欠着。我签了，可那张送检单他们连收都不收。
+              - type: add_evidence
+                evidence: e43_meng_60w_nda
+              - type: add_evidence
+                evidence: e49_2024_relief_voucher
+              - type: add_profile
+                profile: tang_li
+          - id: survivor
+            name: 孟海租住屋
+            desc: 孟海急诊病历记录硫化氢吸入；手机里留着邵敏“先封井、按 v2.0 走”的语音。
+            steps:
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sweat
+                text: 那天我就在井口。邵经理让我们先别报警，说按公司手册处理；我下去拉我哥，吸了一口就什么都不知道了。
+              - type: narration
+                text: >-
+                  市二院急诊病历：孟海，硫化氢吸入、化学性肺炎，医嘱“现场未通风即下井”。
+                  手机工作群语音备份：2024-07-18 08:14，邵敏：“先封井，别取样，按 v2.0 走，孟川先顶一下。”
+                  08:16 孟川倒地；09:05 安泰封锁泵站；09:25 才拨打 120。
+              - type: add_evidence
+                evidence: e47_meng_hai_medical
+              - type: add_evidence
+                evidence: e48_shao_voice_note
+              - type: add_profile
+                profile: meng_hai
+          - id: invoice
+            name: 安泰应急 · 财务室
+            desc: 2024 年 60 万“演练服务费”与 2026 年 120 万封管合同同一乙方；客户名单列出四起“已结项”。
+            steps:
+              - type: narration
+                text: >-
+                  发票链：2024-07-22 安泰开具“应急演练服务费”60 万元；2026-09-19 开具“北堤暗管应急封管服务”120 万元。
+                  两张发票使用同一服务模板编号 AT-YJ，付款方均为“安全整改专项”。
+                  客户名单：2022 临港仓储“意外坠落”、2023 东湾渔船“电路起火”、2024 北堤泵站“个人违规”、2026 北堤暗管“应急封管”，状态全部“已结项”。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 这些只是服务合同……安泰有发票、有验收单，我们财务按合同付款。
+              - type: add_evidence
+                evidence: e44_antai_invoice_chain
+              - type: add_evidence
+                evidence: e45_antai_client_list
+          - id: roster
+            name: 安泰应急 · 项目档案柜
+            desc: 2024 年排班表显示孟川被临时调往 3 号井，安全培训签名代签；孟海工资含“安静费”。
+            steps:
+              - type: narration
+                text: >-
+                  2024-07-18 泵站清淤排班：孟川原在 1 号井，08:00 被临时调往 3 号井，现场负责人邵敏。
+                  安全培训签到表上孟川的签名笔迹与工资表签名不符，系他人代签。
+                  2024-08 起孟海岗位津贴增加 2000 元/月，备注“安静费”。
+              - type: dialogue
+                speaker: laoya
+                text: 人还没下井，名字已经替他把责任签好了。这套路数，和望潮村那张“儿童证词”一模一样。
+              - type: add_evidence
+                evidence: e46_worker_roster_2024
+      - type: mechanism
+        id: m_c7_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】用工具检查 2024 气体检测原稿与 60 万补助协议。
+        rounds:
+          - prompt: 选择两种工具，确认泵站事故的真实毒因与协议的签署时间。
+            select: 2
+            correct: [t_toxin, t_xray]
+            hint: 毒物检测看硫化氢；X 光看协议纸张水印与复写压痕。
+            targets:
+              - { id: t_toxin, name: 毒物检测, tool: toxin, desc: 检测气体检测原稿附着的硫化物试纸与孟海病历样本 }
+              - { id: t_xray, name: X 光透视, tool: xray, desc: 看穿 60 万协议纸张内 2024-07 批次水印与复写压痕 }
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 检查血迹，与毒气事故无关 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 在泵站井盖找金属碎片，不能证明毒因 }
+            success:
+              - type: narration
+                text: >-
+                  毒物检测确认原稿附着硫化物试纸反应，与孟海病历的硫化氢吸入一致；
+                  X 光显示协议纸张为 2024 年 7 月批次，压痕与“不得取样”条款同版印刷。
+                  这不是溺水意外，而是有毒气体事故后被模板改写的“个人违规”。
+      - type: mechanism
+        id: m_c7_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把 08:14 的工作群语音和 09:20 的检测记录复位连起来。
+        consult: 语音在前，复位在后；中间隔着一个小时。
+        rounds:
+          - prompt: 选择两条事实，连成一条掩盖链。
+            select: 2
+            correct: [f_voice, f_reset]
+            hint: 08:14 邵敏说“按 v2.0 走”；09:20 气体记录被复位。
+            targets:
+              - { id: f_voice, name: 08:14 邵敏语音：先封井、别取样、按 v2.0 走 }
+              - { id: f_reset, name: 09:20 账号 shao_min 将 H2S 记录复位为未检出 }
+              - { id: f_rescue, name: 09:25 救护车抵达泵站 }
+              - { id: f_weather, name: 当天鹭港有小雨 }
+            success:
+              - type: narration
+                text: >-
+                  逻辑链闭合：先下令封井、别取样，再把 180ppm 的报警记录复位成“未检出”，
+                  最后在 09:25 才叫救护车。程序不是用来救人，是用来把事故写成“个人违规”。
+      - type: mechanism
+        id: m_c7_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】邵敏心里锁着两件事：一件是删掉的复位记录，一件是她不敢承认的“按下去的手”。
+        locks:
+          - id: c7_lock_red
+            level: red
+            text: 她亲手用 shao_min 账号复位了 08:10 的气体报警记录。
+            evidence: e41_pump_gas_log
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。邵敏承认：08:14 她按贺明川的口头要求封井，09:20 又亲手把 H2S 记录复位，
+                  因为“模板第二步写着先封后报，不得取样拍照”。
+          - id: c7_lock_black
+            level: black
+            text: 她真正怕的不是贺明川，是自己按复位键时听见井里孟川的敲击声。
+        rounds:
+          - prompt: 黑锁不能强解，选择继续听邵敏说。
+            correct: [listen]
+            targets:
+              - { id: listen, name: 听邵敏说完 }
+              - { id: force, name: 强行撬开黑锁, desc: 黑锁不可用证物强解 }
+            success:
+              - type: narration
+                text: 邵敏低声说：“那天井里有人在敲管壁。我按了复位键，声音就听不见了。”
+        success:
+          - type: narration
+            text: 红锁解开，黑锁松了一道缝。邵敏愿意在法庭上说明 2024 年 7 月 18 日的真实顺序。
+      - type: topics
+        prompt: 开庭前，还有什么要问唐丽的？
+        character: tang_li
+        exitText: 问完了
+        topics:
+          - id: tp_c7_nda
+            name: 关于 60 万协议
+            desc: 为什么签了协议还留着铁盒？
+            once: true
+            requiresEvidence: e43_meng_60w_nda
+            steps:
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 他们说签了就能领钱，不签就什么都没有。可协议上写着“不得取样”，我丈夫连血都没验过，我咽不下这口气。
+              - type: dialogue
+                speaker: linche
+                text: 你没签掉真相，只签了一张收据。
+          - id: tp_c7_meng
+            name: 关于孟海
+            desc: 孟海为什么一直不敢开口？
+            once: true
+            requiresEvidence: e47_meng_hai_medical
+            steps:
+              - type: dialogue
+                speaker: tang_li
+                text: 他吸了毒气，住了半个月院。出院后安泰给他涨了两千块“安静费”，他就再也不敢提那口井。
+              - type: dialogue
+                speaker: linche
+                text: 那两千块，不是工资，是封口费。
+      - type: gate
+        text: 第七章的关键证物或人物档案还不齐，先把泵站、安泰、唐丽家与旧检材室再查一遍。
+        fallback: investigation7
+        requiresEvidence: [e40_template_v2_manual, e41_pump_gas_log, e42_pump_report_2024, e43_meng_60w_nda, e44_antai_invoice_chain, e45_antai_client_list, e46_worker_roster_2024, e47_meng_hai_medical, e48_shao_voice_note, e49_2024_relief_voucher]
+        requiresProfiles: [he_mingchuan, shao_min, meng_hai, tang_li]
+      - type: dialogue
+        speaker: linche
+        text: 材料齐了。明天开庭，我们把 2024 年泵站事故和 2026 年北堤封管放在同一张模板上对照。
+      - type: goto
+        scene: trial7_day1
+
+  - id: trial7_day1
+    title: 第七章·庭审第 1 天 · 模板的第二次使用
+    music: trial_tension
+    background: court
+    day: 14
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R31
+    steps:
+      - type: narration
+        text: >-
+          【第七章·庭审第 1 天】周秉坤案判决生效后，鹭港中院刑一庭继续审理安泰应急公司关联案。
+          被告席上坐着安泰总经理贺明川、项目经理邵敏，以及并案处理的方岚、罗启明。
+          旁听席第一排，唐丽把孟川的工牌放在膝上；孟海坐在她身边，一直低着头。
+      - type: dialogue
+        speaker: guqing
+        text: 现在开庭。先由公诉人宣读起诉要点。
+      - type: dialogue
+        speaker: ji
+        text: 检察方将证明：2024 年 7 月 18 日北堤泵站 3 号集水井事故，安泰不仅瞒报有毒气体，还用一套称为“模板 v2.0”的善后流程，把孟川之死写成“个人违规”。
+      - type: dialogue
+        speaker: he_mingchuan
+        text: 我尊重法庭。但安泰只是按合同做清淤，孟川的事是一起普通工伤意外，公司已经足额补助。
+      - type: testimony
+        id: t7_he1
+        title: 贺明川、邵敏的证言 · 2024 泵站事故只是工人违规
+        speaker: he_mingchuan
+        health: 5
+        consult: 中控室记录在 09:20 被复位过；先看 08:10 到 09:25 之间发生了什么。
+        witnesses:
+          - { id: he_mingchuan, name: 贺明川 }
+          - { id: shao_min, name: 邵敏 }
+        intro:
+          - type: narration
+            text: 贺明川走上证人席，西装口袋里露出安泰公司的蓝色徽章。邵敏跟在他身后，手里攥着一张中控室门禁卡。
+        statements:
+          - id: t7_he1_s1
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 2024 年 7 月 18 日，北堤泵站 3 号井清淤由孟川擅自下井；公司按规程先通风检测，没有任何违规。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 规程要求谁确认气体检测合格？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: normal
+                text: 现场负责人确认。那天是邵敏负责，她说检测仪没有报警。
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 我、我以为机器没响就是合格……
+          - id: t7_he1_s2
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 当天中控室的气体检测记录显示“未检出”，现场没有有毒气体，孟川是溺水死亡。
+            reactions:
+              - speaker: meng_hai
+                emotion: angry
+                text: 他在撒谎！井口臭得像臭鸡蛋，我下去拉我哥，一口就倒了！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你亲眼看过中控室原始记录吗？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: normal
+                text: 公司提交给调查组的就是原始打印页，不可能有别的版本。
+          - id: t7_he1_s3
+            witness: shao_min
+            speaker: shao_min
+            text: 我是现场调度。当天孟川不听劝阻强行下井，我为没有拦住他道歉。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你当时站在井口，为什么没有切断通风机电源？
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 通风机……那天根本还没来得及接电。
+          - id: t7_he1_s4
+            witness: shao_min
+            speaker: shao_min
+            text: 事故后是我按公司流程封井，我没有让人改动检测记录，也没有说过什么“模板”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 08:14 你在工作群里说了什么？
+              - type: dialogue
+                speaker: shao_min
+                emotion: shock
+                text: 工作群……那么久以前的语音，怎么还会在？
+        rules:
+          - statement: t7_he1_s2
+            evidence: e41_pump_gas_log
+            turnabout: B-R31
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！中控室原始记录显示：2024-07-18 08:10，3 号集水井硫化氢 180ppm，已触发一级报警！
+              - type: narration
+                text: >-
+                  投影分出两栏：左栏是 08:10 原始记录，H2S 180ppm；
+                  右栏是 09:20 账号 shao_min 的复位记录，状态改成“未检出”，备注“设备故障”。
+                  官方卷宗只提交了 09:25 之后的打印页。
+              - type: dialogue
+                speaker: linche
+                text: 不是没有毒气，是报警后一小时被复位了。08:14 邵敏还在语音里说“先封井，别取样，按 v2.0 走”。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: shock
+                text: 邵敏，你不是说原始记录已经处理干净了吗？！
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 我按了复位键……是你说按手册第二步做的！
+              - type: dialogue
+                speaker: guqing
+                text: 书记官记录：气体记录在 09:20 被复位。证人贺明川，请继续。
+            wrongText: 贺明川说记录显示“未检出”；中控室原始记录里 08:10 的报警与 09:20 的复位都能对上。
+            penalty: 1
+          - statement: t7_he1_s4
+            evidence: e48_shao_voice_note
+            reply:
+              - type: narration
+                text: >-
+                  语音备份播放：08:14，邵敏的声音压得很低：“先封井，别取样，按 v2.0 走，孟川先顶一下。”
+                  背景里有井口风机停转后的滴水声。
+              - type: dialogue
+                speaker: shao_min
+                emotion: shock
+                text: 我只是照着贺总给的手册念……他说出事就按 v2.0 走，先封井，不要留样本。
+            wrongText: 邵敏说没提过“模板”；工作群语音备份里她命令“先封井、按 v2.0 走”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭采信原始气体记录。传孟海、唐丽到庭。
+      - type: testimony
+        id: t7_shao1
+        title: 邵敏、孟海的证言 · 现场按规程先通风后下井
+        speaker: shao_min
+        health: 5
+        consult: 孟海当天在 3 号井排班表上；先看排班和急诊病历。
+        witnesses:
+          - { id: shao_min, name: 邵敏 }
+          - { id: meng_hai, name: 孟海 }
+        intro:
+          - type: narration
+            text: 邵敏回到证人席，孟海从旁听席被带上来。他右手一直按着胸口，像还在喘那口井里的气。
+        statements:
+          - id: t7_shao1_s1
+            witness: shao_min
+            speaker: shao_min
+            text: 当天 08:05 我们到场，先开了通风机，08:10 才让工人靠近井口。
+            reactions:
+              - speaker: meng_hai
+                emotion: angry
+                text: 通风机没接电，插头还在我脚边！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 通风机电源接在哪里？
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 接在临时配电箱……可能插头松了。
+          - id: t7_shao1_s2
+            witness: shao_min
+            speaker: shao_min
+            text: 气体检测仪一直正常，孟川下井前没有报警，也没有人逼他下去。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 孟海当天在哪里？
+              - type: dialogue
+                speaker: shao_min
+                emotion: normal
+                text: 孟海那天休息，不在现场。
+          - id: t7_shao1_s3
+            witness: meng_hai
+            speaker: meng_hai
+            text: 我那天没下井，什么都不知道，只听说我哥自己违规下去。
+            reactions:
+              - speaker: shao_min
+                emotion: shock
+                text: 孟师傅，你忘了公司还给你留着岗位？
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你急诊病历上写着“现场未通风即下井”，也是听说的？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sweat
+                text: 我……我不记得了。
+          - id: t7_shao1_s4
+            witness: meng_hai
+            speaker: meng_hai
+            text: 事故后邵经理让我们统一说“孟川自己下井”，谁乱说就不给结工资。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你工资里多出来的两千块是什么？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sad
+                text: 工资条写“安静费”。她说只要我安静，就一直是安泰的人。
+        rules:
+          - statement: t7_shao1_s2
+            evidence: e47_meng_hai_medical
+            reply:
+              - type: narration
+                text: >-
+                  市二院急诊病历：孟海，硫化氢吸入、化学性肺炎，医嘱“现场未通风即下井”。
+                  08:16 孟川倒地，08:18 孟海下井拉人；09:25 才拨打 120。
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sad
+                text: 我下去的时候我哥已经不动了。井口全是臭鸡蛋味，哪有什么通风。
+            wrongText: 邵敏说孟海当天不在场；急诊病历记录孟海因现场未通风下井而硫化氢吸入。
+            penalty: 1
+          - statement: t7_shao1_s3
+            evidence: e46_worker_roster_2024
+            reply:
+              - type: narration
+                text: >-
+                  2024-07-18 排班表：孟川原在 1 号井，08:00 被临时调往 3 号井；孟海当天也在 3 号井班组。
+                  安全培训签到表上孟川的签名系他人代签；邵敏是现场负责人。
+              - type: dialogue
+                speaker: meng_hai
+                emotion: shock
+                text: 我记起来了……邵经理说 3 号井临时缺人，让我哥先顶一下。我根本没休息。
+            wrongText: 孟海说自己在休息；排班表上他当天就在 3 号井班组，孟川还被临时调班。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：08:16 孟川倒地，09:25 才呼叫救护车。传唐丽、孟海。
+          - type: dialogue
+            speaker: ji
+            text: 审判长，检察方申请出示 2024 年补助协议，询问家属。
+      - type: testimony
+        id: t7_tang
+        title: 唐丽、孟海的证言 · 六十万只是人道补助
+        speaker: tang_li
+        health: 4
+        consult: 协议第 3 条和第 5 条写了什么？再看银行回单的付款方。
+        witnesses:
+          - { id: tang_li, name: 唐丽 }
+          - { id: meng_hai, name: 孟海 }
+        intro:
+          - type: narration
+            text: 唐丽走到证人席，从布袋里拿出那份折了四折的协议。孟海站在她侧后方，不敢看贺明川。
+        statements:
+          - id: t7_tang_s1
+            witness: tang_li
+            speaker: tang_li
+            text: 孟川出事后，安泰给了 60 万人道补助，是我自愿签的协议，没有封口条件。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 协议一共几页？你签的时候有人解释条款吗？
+              - type: dialogue
+                speaker: tang_li
+                emotion: sweat
+                text: 就一页，他们翻到最后一页让我签字，说都是格式条款。
+          - id: t7_tang_s2
+            witness: tang_li
+            speaker: tang_li
+            text: 协议只是收据，没有要求我不追责、不取样、不对外说。
+            reactions:
+              - speaker: meng_hai
+                emotion: sad
+                text: 嫂子签完那天，回家哭了一整夜。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 如果你不签，会怎么样？
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 他们说孟川的丧葬费就没人管，连骨灰盒都领不走。
+          - id: t7_tang_s3
+            witness: tang_li
+            speaker: tang_li
+            text: 这 60 万是安泰公司自己出的，和政府、和鹭港化工都没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 银行回单上的付款方是谁？
+              - type: dialogue
+                speaker: tang_li
+                emotion: normal
+                text: 我只看见“代发善后补助”几个字，没注意前面的户名。
+          - id: t7_tang_s4
+            witness: meng_hai
+            speaker: meng_hai
+            text: 嫂子签协议那天我在场，协议真的只有一页纸，没有保密条款。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你确定背面也没有字？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sweat
+                text: 背面……好像有字，他们不让我们翻。
+        rules:
+          - statement: t7_tang_s2
+            evidence: e43_meng_60w_nda
+            turnabout: B-R32
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！协议第 3 条写明：家属不得再申请取样、鉴定或追究任何第三方责任；第 5 条禁止向媒体披露！
+              - type: narration
+                text: >-
+                  协议投影在法庭屏幕上：60 万元，付款方鹭港化工“安全整改专项”，
+                  附言“代发善后补助”；第 3 条、第 5 条正是“不得追责、不得取样、不得对外”。
+              - type: dialogue
+                speaker: linche
+                text: 这不是人道补助，是把“不得取样”写成家属签字同意的善后预算。
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 我签的时候只知道是领钱……我不知道背面还有这些字。
+              - type: dialogue
+                speaker: guqing
+                text: 本庭确认：协议包含禁止取样与追责条款。证人唐丽，你保存的银行回单呢？
+            wrongText: 唐丽说协议没有封口条件；协议第 3 条和第 5 条写明不得取样、追责或对外披露。
+            penalty: 1
+          - statement: t7_tang_s3
+            evidence: e49_2024_relief_voucher
+            reply:
+              - type: narration
+                text: >-
+                  银行回单付款方为鹭港化工“安全整改专项”，附言“代发北堤泵站善后补助”；
+                  2024 年 7 月 22 日由方岚审批，备注“处置成本”。
+              - type: dialogue
+                speaker: tang_li
+                emotion: shock
+                text: 原来是鹭港化工的钱……安泰只是替他们发给我。
+            wrongText: 唐丽说钱是安泰自己的；回单付款方是鹭港化工“安全整改专项”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传第三组证人，方岚、罗启明。
+      - type: testimony
+        id: t7_fang1
+        title: 方岚、罗启明的证言 · 安泰只是普通外包商
+        speaker: fang_lan
+        health: 4
+        consult: 安泰的“演练服务费”和 2026 年封管合同是不是同一套编号？客户名单里有没有泵站事故？
+        witnesses:
+          - { id: fang_lan, name: 方岚 }
+          - { id: luo_qiming, name: 罗启明 }
+        intro:
+          - type: narration
+            text: 方岚和罗启明并排坐在证人席上。方岚把一叠发票按边角对齐，罗启明低头看着自己的袖扣。
+        statements:
+          - id: t7_fang1_s1
+            witness: fang_lan
+            speaker: fang_lan
+            text: 安全整改专项只做公益捐赠，2024 年没有向安泰支付过任何与泵站事故有关的款项。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2024 年 7 月 22 日那笔 60 万“应急演练服务费”是什么？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那是……年度应急演练采购，和孟川的补助是两回事。
+          - id: t7_fang1_s2
+            witness: fang_lan
+            speaker: fang_lan
+            text: 安泰的“演练服务费”是正常培训采购，没有善后费用，也没有和封管合同混在一起。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 两张发票的模板编号为什么一样？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 编号……可能是财务系统自动生成的。
+          - id: t7_fang1_s3
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 2024 年泵站清淤不在应急中心监管范围，安泰只是国企的正常外包商，和 2026 年封管无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 安泰客户名单上为什么把 2024 泵站事故和 2026 封管列在同一页？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: normal
+                text: 那是安泰自己印的宣传材料，应急中心不认可。
+          - id: t7_fang1_s4
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 安泰公司和我们没有任何特殊关系，我们只认合同和发票。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同是谁指定的乙方？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 是……是市府办推荐的应急服务商名单。
+        rules:
+          - statement: t7_fang1_s2
+            evidence: e44_antai_invoice_chain
+            reply:
+              - type: narration
+                text: >-
+                  两张发票并排投影：2024-07-22“应急演练服务费”60 万元；2026-09-19“北堤暗管应急封管服务”120 万元。
+                  乙方均为鹭港安泰应急服务公司，模板编号均为 AT-YJ，付款方均为“安全整改专项”。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 这两笔都走同一个项目编号……我以为分开做账就不会被看出来。
+            wrongText: 方岚说演练费和封管合同无关；两张发票同一乙方、同一模板编号、同一专项付款。
+            penalty: 1
+          - statement: t7_fang1_s3
+            evidence: e45_antai_client_list
+            reply:
+              - type: narration
+                text: >-
+                  安泰《模板服务客户名单》投影：2022 临港仓储“意外坠落”、2023 东湾渔船“电路起火”、
+                  2024 北堤泵站“个人违规”、2026 北堤暗管“应急封管”，状态全部“已结项”。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 我……我不知道他们还服务过别的镇街。我们只签了 2026 年那一单。
+            wrongText: 罗启明说安泰与 2024 泵站无关；客户名单把泵站事故列为已结项模板服务。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：2024 与 2026 两笔款项同出安全整改专项。传法医杜衡与孟海。
+      - type: testimony
+        id: t7_du1
+        title: 杜衡、孟海的证言 · 2024 年尸检结论是溺水
+        speaker: du
+        health: 4
+        consult: 2024 年原始报告和卷宗第 3 页的页码、骑缝章对得上吗？
+        witnesses:
+          - { id: du, name: 杜衡 }
+          - { id: meng_hai, name: 孟海 }
+        intro:
+          - type: narration
+            text: 杜衡走上证人席时没有带公文包，只拿了一张对折的旧报告纸。孟海看见他，手下意识攥紧了衣角。
+        statements:
+          - id: t7_du1_s1
+            witness: du
+            speaker: du
+            text: 2024 年孟川尸检是我做的，肺部大量积水，结论是溺水死亡。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始检材有没有做毒物检测？
+              - type: dialogue
+                speaker: du
+                emotion: sweat
+                text: 做了……但检材保存条件有限，结果不能作为依据。
+          - id: t7_du1_s2
+            witness: du
+            speaker: du
+            text: 现场没有有毒气体，尸体也没有硫化氢中毒特征。
+            reactions:
+              - speaker: meng_hai
+                emotion: angry
+                text: 他脸都青了，嘴里全是臭鸡蛋味！我拉他上来的时候手都是抖的！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你到过现场吗？
+              - type: dialogue
+                speaker: du
+                emotion: sweat
+                text: 我到的时候井口已经封了，是安泰的人把检材送到法医中心的。
+          - id: t7_du1_s3
+            witness: du
+            speaker: du
+            text: 我没有调包任何检测报告，2024 年卷宗里的结论就是原始结论。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始报告第 3 页的页码和骑缝章在哪里？
+              - type: dialogue
+                speaker: du
+                emotion: sad
+                text: 第 3 页……被换过一次。我签了字，因为贺明川说只是“统一表述”。
+          - id: t7_du1_s4
+            witness: meng_hai
+            speaker: meng_hai
+            text: 我哥哥从小在江边长大，水性很好，不可能在齐腰深的井里溺死。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你被拉上来时，医生怎么说的？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sad
+                text: 医生说是硫化氢中毒，再晚两分钟我也没了。
+        rules:
+          - statement: t7_du1_s3
+            evidence: e42_pump_report_2024
+            turnabout: B-R33
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！原始检测报告写明：孟川血液硫化物超标、肺水肿、化学性肺炎，符合硫化氢吸入中毒！
+              - type: narration
+                text: >-
+                  投影对比：原始报告第 3 页有杜衡签名与 2024-07-21 收样章；
+                  官方卷宗第 3 页却写“肺部大量积水，符合溺水”，页码与骑缝章错位。
+                  背面还留着“统一表述”的铅笔批注。
+              - type: dialogue
+                speaker: du
+                emotion: shock
+                text: 是贺明川让我换的！他说只要写成溺水，家属签了补助协议，就不会有人再查井里的气体。
+              - type: dialogue
+                speaker: guqing
+                text: 书记官记录：2024 年事故原始检测系硫化氢中毒，卷宗第 3 页被调包。休庭。
+            wrongText: 杜衡说卷宗就是原始结论；原始报告与卷宗第 3 页的页码、骑缝章和结论都对不上。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 今天庭审到此。明天上午继续审理安泰“模板 v2.0”的来源与使用范围。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 现在休庭。
+      - type: goto
+        scene: trial7_day2
+
+  - id: trial7_day2
+    title: 第七章·庭审第 2 天 · 模板的回声
+    music: turnabout
+    background: court
+    day: 15
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R35
+    steps:
+      - type: narration
+        text: >-
+          【第七章·庭审第 2 天】法庭窗外又下起小雨。唐丽和孟海坐在旁听席第一排，
+          方岚、罗启明的家属坐在另一侧。顾清敲下法槌，书记员把安泰《应急善后服务手册 v2.0》放上证据台。
+      - type: dialogue
+        speaker: guqing
+        text: 继续开庭。今天先审理《应急善后服务手册 v2.0》的性质，以及安泰与各被告之间的责任分工。传贺明川、邵敏。
+      - type: testimony
+        id: t7_shao2
+        title: 邵敏、贺明川的证言 · v2.0 只是内部培训材料
+        speaker: shao_min
+        health: 5
+        consult: 手册封底有服务编号和客户确认页；客户名单里不止一家客户。
+        witnesses:
+          - { id: shao_min, name: 邵敏 }
+          - { id: he_mingchuan, name: 贺明川 }
+        intro:
+          - type: narration
+            text: 邵敏和贺明川再次同席。贺明川把手册推到邵敏面前，邵敏却没有伸手去接。
+        statements:
+          - id: t7_shao2_s1
+            witness: shao_min
+            speaker: shao_min
+            text: 《应急善后服务手册 v2.0》只是员工安全培训材料，从不对外提供。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 培训材料为什么印着服务编号和客户确认页？
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 那是……内部印刷编号，不是收费项目。
+          - id: t7_shao2_s2
+            witness: shao_min
+            speaker: shao_min
+            text: 手册里的“先定性、先封后报、专项代缴、统一口径”只是培训案例，不是操作流程。
+            reactions:
+              - speaker: he_mingchuan
+                emotion: angry
+                text: 邵敏，说话注意分寸。公司手册只是内部规范。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2024 年 7 月 18 日，你为什么让现场“按 v2.0 走”？
+              - type: dialogue
+                speaker: shao_min
+                emotion: shock
+                text: 我……我只是按手册上的四步做。
+          - id: t7_shao2_s3
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 安泰是应急服务公司，只提供清淤和封管劳务，从不提供“善后服务”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那 2024 年 60 万“演练服务费”和 2026 年 120 万封管费，为什么都进了安泰？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sweat
+                text: 那是正常的应急服务收入，不是善后费用。
+          - id: t7_shao2_s4
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 我作为总经理从不知道什么“模板”，所有现场决定都是邵敏做的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 手册编制人一栏写的是谁？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: angry
+                text: 挂名！公司所有制度都挂总经理的名字，难道都要我负责？
+        rules:
+          - statement: t7_shao2_s2
+            evidence: e40_template_v2_manual
+            turnabout: B-R34
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！手册封底印着服务编号 AT-YJ-2024-07，目录就是四步付费善后服务包！
+              - type: narration
+                text: >-
+                  投影展开手册：编制人贺明川，2024 年 3 月修订；
+                  第一步先定性为个人违规或意外，第二步先封后报不得取样拍照，
+                  第三步补助从企业“安全整改专项”代缴，第四步统一口径“注意影响”。
+                  内页客户确认页盖着三家公司与两个镇街的公章。
+              - type: dialogue
+                speaker: linche
+                text: 这不是培训案例，这是把周秉坤的责任切割模板做成商品，按项目收费。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: shock
+                text: 那只是……给客户看的流程说明，具体执行是下面的人！
+              - type: dialogue
+                speaker: shao_min
+                emotion: sad
+                text: 他说每单收 30 万到 120 万，善后做完再收尾款。我只是照着做。
+              - type: dialogue
+                speaker: guqing
+                text: 书记官记录：手册 v2.0 系安泰对外提供的付费善后服务产品。证人，请继续。
+            wrongText: 邵敏说四步只是培训案例；手册服务编号、客户确认页和收费记录都指向付费服务包。
+            penalty: 1
+          - statement: t7_shao2_s3
+            evidence: e44_antai_invoice_chain
+            reply:
+              - type: narration
+                text: >-
+                  两张发票：2024-07-22“应急演练服务费”60 万元，2026-09-19“应急封管服务”120 万元，
+                  乙方均为安泰，模板编号均为 AT-YJ，付款方均为安全整改专项；客户确认页上还有“善后完成”签收栏。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sweat
+                text: 发票是按合同开的……“演练”只是财务科目，你们不能只看名字。
+            wrongText: 贺明川说安泰从不提供善后服务；发票链与客户确认页证明两笔费用同属模板服务。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传孟海、唐丽。
+      - type: testimony
+        id: t7_meng
+        title: 孟海、唐丽的证言 · 现场没人让我签保密协议
+        speaker: meng_hai
+        health: 4
+        consult: 孟海当天在不在 3 号井班组？他的急诊病历写了什么？
+        witnesses:
+          - { id: meng_hai, name: 孟海 }
+          - { id: tang_li, name: 唐丽 }
+        intro:
+          - type: narration
+            text: 孟海站到证人席上，唐丽站在他旁边。孟海的手不再按着胸口，而是紧紧扶着证人席的栏杆。
+        statements:
+          - id: t7_meng_s1
+            witness: meng_hai
+            speaker: meng_hai
+            text: 2024 年 7 月 18 日我没有下井，是孟川自己不听指挥下去的。
+            reactions:
+              - speaker: tang_li
+                emotion: sad
+                text: 小海，你哥是替你顶班才去的 3 号井。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你当天的排班在哪一口井？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sweat
+                text: 我……我记不清了，反正是休息。
+          - id: t7_meng_s2
+            witness: meng_hai
+            speaker: meng_hai
+            text: 我当天没去医院，不知道什么硫化氢中毒。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你的急诊病历为什么写着“现场未通风即下井”？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: shock
+                text: 那是……那是我后来感冒去看的病。
+          - id: t7_meng_s3
+            witness: meng_hai
+            speaker: meng_hai
+            text: 事故后我还在安泰上班，公司没让我签过任何保密协议，也没给过我额外的钱。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你工资条里每月两千元“安静费”是什么？
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sad
+                text: 邵经理说，只要我不乱说话，那两千块就一直发。
+          - id: t7_meng_s4
+            witness: tang_li
+            speaker: tang_li
+            text: 孟海后来被调去看仓库，工资涨了，是公司照顾他。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 他原来在哪个岗位？
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 原来在清淤班。出了事以后，他们不让他再靠近井口。
+        rules:
+          - statement: t7_meng_s1
+            evidence: e46_worker_roster_2024
+            reply:
+              - type: narration
+                text: >-
+                  2024-07-18 排班表：孟海在 3 号井班组；孟川原在 1 号井，08:00 被临时调往 3 号井。
+                  签到表上孟川签名系代签，现场负责人为邵敏。
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sad
+                text: 是我……我那天发烧，哥说替我下去一趟。邵经理说临时调班不用改记录。
+            wrongText: 孟海说自己没下井；排班表上他当天就在 3 号井班组，孟川被临时调班。
+            penalty: 1
+          - statement: t7_meng_s2
+            evidence: e47_meng_hai_medical
+            reply:
+              - type: narration
+                text: >-
+                  市二院急诊病历：孟海，硫化氢吸入、化学性肺炎，医嘱“现场未通风即下井”。
+                  就诊时间 2024-07-18 10:05，与泵站事故同一上午。
+              - type: dialogue
+                speaker: meng_hai
+                emotion: sad
+                text: 我下去拉我哥，吸了一口就倒了。医生说我再晚两分钟也没了。
+            wrongText: 孟海说没去医院；急诊病历记录他当天上午因硫化氢吸入就诊。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：孟海当天在 3 号井班组并因硫化氢吸入就诊。传方岚、罗启明。
+      - type: testimony
+        id: t7_fang2
+        title: 方岚、罗启明的证言 · 安泰的“善后服务费”都有发票
+        speaker: fang_lan
+        health: 4
+        consult: 安泰只做过一次服务吗？客户名单里还有谁？
+        witnesses:
+          - { id: fang_lan, name: 方岚 }
+          - { id: luo_qiming, name: 罗启明 }
+        intro:
+          - type: narration
+            text: 方岚和罗启明再次同席。方岚的发票夹已经合上，罗启明则一直看着被告席上的贺明川。
+        statements:
+          - id: t7_fang2_s1
+            witness: fang_lan
+            speaker: fang_lan
+            text: 2024 年那 60 万是安泰先垫付、后走“应急演练服务费”结算，属于正常采购。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 正常采购为什么会让企业专项代发家属补助？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那……那是为了方便家属，不走财政流程。
+          - id: t7_fang2_s2
+            witness: fang_lan
+            speaker: fang_lan
+            text: 安泰只给我们做过一次演练服务，没有长期合作，也没有替我们处理过任何事故。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2026 年北堤暗管封管合同的乙方是谁？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 也是安泰……但那是应急中心签的，不是我们财务指定的。
+          - id: t7_fang2_s3
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 我们应急中心从来没有把“善后”外包，安泰只做封管施工，客户名单是安泰自己编的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 客户名单上 2022、2023、2024、2026 四个项目，为什么都有政府验收章？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 验收章……那是项目章，不代表我们认可什么模板。
+          - id: t7_fang2_s4
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 周秉坤案已经判了，我们只是按合同办事，不知道什么模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 不知道模板，为什么合同第 4 条和手册第二步一字不差？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: angry
+                text: 合同是市府办发的格式文本，我们不签就换人！
+        rules:
+          - statement: t7_fang2_s2
+            evidence: e44_antai_invoice_chain
+            reply:
+              - type: narration
+                text: >-
+                  发票链显示 2024 与 2026 两笔款均支付给安泰，且模板编号同为 AT-YJ；
+                  2026 年 120 万付款方仍是安全整改专项，审批签名流经 Z-01。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 两笔都是同一个专项出的……我以为分开年度的账就查不到一起。
+            wrongText: 方岚说安泰只做过一次服务；2024 与 2026 两笔发票同一乙方、同一模板编号。
+            penalty: 1
+          - statement: t7_fang2_s3
+            evidence: e45_antai_client_list
+            turnabout: B-R35
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！客户名单上四起事故全部盖着政府项目验收章，模板服务已经成了一门生意！
+              - type: narration
+                text: >-
+                  投影上，客户名单逐行展开：2022 临港仓储“意外坠落”、2023 东湾渔船“电路起火”、
+                  2024 北堤泵站“个人违规”、2026 北堤暗管“应急封管”，状态均为“已结项”。
+                  每一行后面都附着同样的四步流程与“注意影响”口径。
+              - type: dialogue
+                speaker: linche
+                text: 安泰卖的不是应急劳务，是让事故变成“个人违规”的善后服务。每卖一次，模板就多一个买家。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: shock
+                text: 我签验收单的时候只看了封管和清淤……我不知道他们还替别的项目写事故结论。
+              - type: dialogue
+                speaker: guqing
+                text: 书记官记录：模板 v2.0 已被安泰对外提供至少四次服务。继续质证。
+            wrongText: 罗启明说安泰只做封管施工；客户名单与政府验收章显示模板服务覆盖四起事故。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 传最后一组证人，杜衡、邵敏。
+      - type: testimony
+        id: t7_du2
+        title: 杜衡、邵敏的证言 · 2024 年检测样本没有保存
+        speaker: du
+        health: 4
+        consult: 2024 年医疗记录、气体原稿和邵敏的复位操作是否一致？
+        witnesses:
+          - { id: du, name: 杜衡 }
+          - { id: shao_min, name: 邵敏 }
+        intro:
+          - type: narration
+            text: 杜衡和邵敏同席。杜衡把双手放在膝上，邵敏则一直盯着法庭地板，像在数地砖的缝。
+        statements:
+          - id: t7_du2_s1
+            witness: du
+            speaker: du
+            text: 2024 年孟川的血液和肺组织样本按程序保存了，不可能检不出硫化氢。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 样本编号和保存温度记录在哪里？
+              - type: dialogue
+                speaker: du
+                emotion: sweat
+                text: 保存记录……在旧检材室的冰箱里，可能受潮了。
+          - id: t7_du2_s2
+            witness: du
+            speaker: du
+            text: 当年我签的鉴定页写的是“溺水”，没有第二份报告，也没有人让我改结论。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始报告第 3 页的骑缝章呢？
+              - type: dialogue
+                speaker: du
+                emotion: sad
+                text: 骑缝章被裁掉了。我签的时候知道不对，但贺明川说责任由公司承担。
+          - id: t7_du2_s3
+            witness: shao_min
+            speaker: shao_min
+            text: 2024 年检测记录是我签字封存的，原始数据没有删除，也没有复位。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 09:20 的复位操作是谁做的？
+              - type: dialogue
+                speaker: shao_min
+                emotion: shock
+                text: 我……我只是按了复位键，记录应该还在……吧？
+          - id: t7_du2_s4
+            witness: shao_min
+            speaker: shao_min
+            text: 是杜法医让我把原始记录交给他的，我只是配合调查，不知道他换了页。
+            reactions:
+              - speaker: du
+                emotion: shock
+                text: 我根本没见过她来法医中心！
+            press:
+              - type: dialogue
+                speaker: shao_min
+                emotion: sweat
+                text: 是贺总说，检测记录给谁都要先“处理一下”。
+        rules:
+          - statement: t7_du2_s2
+            evidence: e42_pump_report_2024
+            reply:
+              - type: narration
+                text: >-
+                  原始报告第 3 页写“硫化氢吸入中毒、化学性肺炎”，有杜衡签名和收样章；
+                  与官方卷宗第 3 页“溺水”并列，骑缝章位置明显错位。
+              - type: dialogue
+                speaker: du
+                emotion: shock
+                text: 原始报告还在……我以为旧检材室早就把它销毁了。
+            wrongText: 杜衡说没有第二份报告；旧检材室保留了硫化氢中毒的原始报告。
+            penalty: 1
+          - statement: t7_du2_s3
+            evidence: e41_pump_gas_log
+            reply:
+              - type: narration
+                text: >-
+                  中控室日志显示 09:20 账号 shao_min 执行复位，状态由“H2S 180ppm”变为“未检出”。
+                  操作备注“设备故障”；08:14 的工作群语音命令先封井、别取样。
+              - type: dialogue
+                speaker: shao_min
+                emotion: sad
+                text: 我按了复位键……按下去以后，屏幕上就什么都没有了。
+            wrongText: 邵敏说没有复位；中控室日志里 09:20 的复位操作账号就是 shao_min。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：原始报告与中控室日志均已采信。传贺明川、方岚，作最后陈述。
+      - type: testimony
+        id: t7_he2
+        title: 贺明川、方岚的证言 · 安泰与政府只是正常采购
+        speaker: he_mingchuan
+        health: 4
+        consult: 120 万封管费从哪里出？合同第 4 条写了什么？
+        witnesses:
+          - { id: he_mingchuan, name: 贺明川 }
+          - { id: fang_lan, name: 方岚 }
+        intro:
+          - type: narration
+            text: 贺明川和方岚再次同席。贺明川整理了一下领带，先开口承认“管理有漏洞”，但否认所有刑事指控。
+        statements:
+          - id: t7_he2_s1
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 安泰和鹭港化工从没有资金往来，2026 年封管合同是应急中心公开招标。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同付款方是谁？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: normal
+                text: 合同写的是应急中心，至于财政内部怎么走账，我们不关心。
+          - id: t7_he2_s2
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 120 万封管费是正常工程款，合同里没有“不得取样拍照”这种奇怪条款。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 4 条原文是什么？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: sweat
+                text: 第 4 条……应该是安全施工要求，具体我记不清了。
+          - id: t7_he2_s3
+            witness: fang_lan
+            speaker: fang_lan
+            text: 鹭港化工只是见证方，没有替应急中心付过一分钱，安全整改专项也与安泰无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 专项总账里 2024 年 60 万和 2026 年 120 万为什么都写着“处置成本”？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 那是……那是周办要求的科目，我只是照做。
+          - id: t7_he2_s4
+            witness: he_mingchuan
+            speaker: he_mingchuan
+            text: 就算用了什么模板，也是员工个人行为，公司不知情，更没有从中获利。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 手册编制人是你，客户确认页盖的是安泰公章，利润进了谁的账户？
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: angry
+                text: 公司是独立法人！员工拿模板去接活，不能都算到我头上！
+        rules:
+          - statement: t7_he2_s2
+            evidence: e36_plug_service_contract
+            reply:
+              - type: narration
+                text: >-
+                  合同第 4 条：“乙方封堵后不得取样、不得拍照，现场交由甲方验收。”
+                  电子签批 2026-09-19 00:30 经周秉坤办公室账号 Z-01，付款科目为安全整改专项。
+              - type: dialogue
+                speaker: he_mingchuan
+                emotion: shock
+                text: 合同……合同是市府办发来的格式文本，我们只是照着签！
+            wrongText: 贺明川说合同没有奇怪条款；第 4 条明确写着不得取样、不得拍照。
+            penalty: 1
+          - statement: t7_he2_s3
+            evidence: e39_safety_fund_ledger
+            reply:
+              - type: narration
+                text: >-
+                  安全整改专项总账：2011 年 90 万、2024 年 60 万、2026 年 120 万，三笔备注均为“处置成本”，
+                  付款对象分别对应望潮村善后、北堤泵站善后与北堤暗管封管。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sad
+                text: 我以为只是把三笔旧账分开记……原来它们从一开始就是同一种钱。
+            wrongText: 方岚说专项与安泰无关；总账中 2024 年 60 万和 2026 年 120 万都由专项支付。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 证人可以退席。本庭现对安泰应急公司、贺明川、方岚、罗启明、邵敏一案进行最后辩论。
+      - type: mechanism
+        id: m_c7_perceive
+        kind: perception
+        prompt: 【B7 看穿】贺明川每次说“公司不知情”都会摸一下领带夹。放慢画面，指认他真正的小动作。
+        penalty: 0
+        rounds:
+          - prompt: 哪一个动作在他说“员工个人行为”时重复出现？
+            correct: [p_tie]
+            hint: 他每次把责任推给邵敏时，拇指都会压一下领带夹。
+            targets:
+              - { id: p_tie, name: 拇指压领带夹, desc: 领带夹背面刻着安泰“优秀管理者”编号 AT-001 }
+              - { id: p_cuff, name: 整理袖口, desc: 只在开场出现一次 }
+              - { id: p_pen, name: 转笔, desc: 与证词无关 }
+            success:
+              - type: narration
+                text: 看穿成功：领带夹是安泰 2024 年“模板服务”项目纪念品。他不是不知情，他一直在数这项业务带来的利润。
+      - type: choice
+        prompt: 【B13 法官提问】审判长问：哪一份证据最直接证明安泰把“模板”变成了对外收费的善后服务？
+        penalty: 1
+        options:
+          - text: 印有服务编号与客户确认页的《应急善后服务手册 v2.0》及客户名单
+            correct: true
+            steps:
+              - type: dialogue
+                speaker: guqing
+                text: 正确。手册的付费服务编号、客户确认页与四起已结项项目相互印证。
+          - text: 2024 年孟海急诊病历
+            correct: false
+            wrongText: 病历证明孟海硫化氢中毒，不能单独证明安泰对外销售模板服务。
+          - text: 2026 年北堤暗管封管施工单
+            correct: false
+            wrongText: 施工单证明 2026 年封管执行链，不能单独证明安泰的模板服务产品化。
+      - type: mechanism
+        id: m_c7_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】陪审团中仍有人相信“安泰只是执行合同的劳务公司”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾依次是：泵站气体记录、60 万补助与专户、调包尸检、模板 v2.0、四起客户名单。
+        rounds:
+          - prompt: 第一组：2024 泵站事故是“工人违规”吗？
+            votes: 2
+            correct: [d1]
+            targets:
+              - { id: d1, name: 08:10 H2S 180ppm，09:20 shao_min 账号复位为未检出，09:25 才叫救护车 }
+              - { id: d2, name: 孟川擅自下井，现场检测仪一直显示未检出 }
+              - { id: d3, name: 当天没有有毒气体，孟川是溺水死亡 }
+            success:
+              - type: narration
+                text: 翻转 2 票：泵站事故不是工人违规，而是报警记录被复位后的有毒气体事故。
+          - prompt: 第二组：60 万“人道补助”是什么钱？
+            votes: 2
+            correct: [d4]
+            targets:
+              - { id: d4, name: 鹭港化工安全整改专项代发，协议要求不得取样、不追责、不对外 }
+              - { id: d5, name: 安泰公司自有资金，无条件人道捐赠 }
+              - { id: d6, name: 市财政抚恤金，与鹭港化工无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：60 万是安全整改专项支付的封口预算，与 2011、2026 两笔同科目。
+          - prompt: 第三组：2024 年孟川到底死于什么？
+            votes: 2
+            correct: [d7]
+            targets:
+              - { id: d7, name: 原始报告检出硫化氢中毒，官方卷宗第 3 页被换成“溺水” }
+              - { id: d8, name: 原始报告与卷宗一致，都是溺水 }
+              - { id: d9, name: 没有做任何毒物检测，无法判断死因 }
+            success:
+              - type: narration
+                text: 翻转 2 票：杜衡调包了第二份尸检报告，把硫化氢中毒写成溺水。
+          - prompt: 第四组：模板 v2.0 只是内部培训材料吗？
+            votes: 2
+            correct: [d10]
+            targets:
+              - { id: d10, name: 手册印服务编号 AT-YJ 与客户确认页，按项目收费并盖安泰公章 }
+              - { id: d11, name: 手册只发给内部员工，没有任何客户或收费 }
+              - { id: d12, name: 手册是周秉坤 2011 年原稿，安泰从未修改 }
+            success:
+              - type: narration
+                text: 翻转 2 票：模板 v2.0 是安泰商业化改造后的付费善后服务包，贺明川是编制人。
+          - prompt: 第五组：安泰只服务过北堤一处吗？
+            votes: 2
+            correct: [d13]
+            targets:
+              - { id: d13, name: 客户名单列 2022 临港仓储、2023 东湾渔船、2024 泵站、2026 暗管四起“已结项” }
+              - { id: d14, name: 安泰只做过 2026 年北堤封管一次工程 }
+              - { id: d15, name: 客户名单是伪造的，没有任何政府验收章 }
+            success:
+              - type: narration
+                text: 翻转 2 票：模板成了可复制的商品，每一起事故都能被写成“个人违规”或“意外”。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。唐丽把孟川的工牌举到胸前；孟海第一次抬起头，看向被告席。
+              顾清让书记员把“模板服务产品化”六个字写进庭审笔录。
+      - type: verdict
+        result: guilty
+        title: 贺明川及安泰公司罪名成立，“模板服务”写入判决
+        text: >-
+          本庭宣判：被告单位鹭港安泰应急服务公司犯重大责任事故罪、帮助毁灭证据罪，判处罚金三百万元；
+          被告人贺明川犯重大责任事故罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十二年，并处罚金；
+          被告人方岚犯帮助毁灭证据罪，判处有期徒刑六年；被告人罗启明犯滥用职权罪，判处有期徒刑五年；
+          被告人邵敏犯重大责任事故罪，鉴于其当庭如实供述，判处有期徒刑三年，缓刑四年。
+          2024 年北堤泵站事故恢复原始结论：孟川系硫化氢中毒死亡，安泰与相关责任人承担赔偿责任。
+          判决书写明：以“善后服务”“应急演练”等名义买卖事故处理模板，按共同犯罪处理。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 闭庭。模板可以复制，事故不能重写。退庭。
+      - type: dialogue
+        speaker: linche
+        emotion: normal
+        text: 从望潮村到北堤泵站，他们卖的不是劳务，是让责任消失的方法。今天，这门生意也写进了判决。
+      - type: dialogue
+        speaker: tang_li
+        emotion: sad
+        text: 孟川，你不用再被写成“违规下井”了。今天判决书里，终于写的是井里的毒气。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 12
+    day: 16
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -3378,6 +4962,9 @@ scenes:
       - type: dialogue
         speaker: linche
         text: 周秉坤在判决书上签了字。这一次，签字的不再是“集体决定”，而是一个有名字的被告人。
+      - type: dialogue
+        speaker: linche
+        text: 唐丽把孟川的工牌留在了旁听席上。判决书写明，他死于硫化氢中毒，不是“违规下井”。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”
       - type: end
@@ -3385,5 +4972,6 @@ scenes:
         ending: true_end
         text: >-
           再审宣判：苏望山无罪，望潮村九名死者的名字写回判决书正文。
+          北堤泵站事故恢复原始结论：孟川系硫化氢中毒死亡，安泰“模板服务”被写入判决。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至五章 完。
+          剧情线 B《潮退之后》第一至七章 完。

@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 九章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆九层反转，45 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40/45 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 十章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井十层反转，50 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45/50 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至九章 · 回声钟楼密室
+  subtitle: 第一至十章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 6
+  version: 7
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -21,7 +21,8 @@ meta:
     第六章新钟揭幕前，铸钟师死在铁胎假钟下，不会存在的第十三响指向铜料差价与真凶；
     第七章古钟机芯被调包，守钟人死在融冰延时的钟声里，被借走的半小时终于归还；
     第八章伪证链浮出水面，书记员的笔录与证人签名在交叉质证下全部翻供；
-    第九章证物保管员死在证物库，陪审员的临终指认与十二票判决，都源于被药物和谎言改写的记忆。
+    第九章证物保管员死在证物库，陪审员的临终指认与十二票判决，都源于被药物和谎言改写的记忆；
+    第十章钟楼重建夜，特派复核官倒在配重井下，二十年前的验收单、定时落锤与十五票复核听证，敲响最后一记回声。
 
 characters:
   - id: suye
@@ -211,6 +212,66 @@ characters:
     side: right
     art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2e3640", accent: "#c9a227", skin: "#d9ae86" }
     aliases: [罗所长, 罗文昭, 罗鉴定]
+
+  - id: song_zhixing
+    name: 特派复核官宋知行
+    color: '#c8b273'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3b3f4a'
+      accent: '#c8b273'
+      skin: '#e2bd94'
+    aliases:
+    - 宋复核官
+    - 宋知行
+    - 复核官
+  - id: wen_shuhe
+    name: 结构工程师温书禾
+    color: '#8fb7a8'
+    side: right
+    art:
+      kind: portrait
+      hair: bun
+      accessory: glasses
+      outfit: '#3f4a48'
+      accent: '#8fb7a8'
+      skin: '#f0c9a8'
+    aliases:
+    - 温工程师
+    - 温书禾
+    - 温工
+  - id: qiu_mingyuan
+    name: 重建项目主任邱明远
+    color: '#b28a62'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#4a4038'
+      accent: '#b28a62'
+      skin: '#d9ae86'
+    aliases:
+    - 邱主任
+    - 邱明远
+    - 邱项目
+  - id: tang_wanzhen
+    name: 修缮夜班工唐晚真
+    color: '#9a9f8a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3e433b'
+      accent: '#9a9f8a'
+      skin: '#d9ae86'
+    aliases:
+    - 唐师傅
+    - 唐晚真
+    - 晚真
 
 backgrounds:
   - id: courtroom
@@ -818,6 +879,183 @@ evidence:
       夹页：转账清单与 12 名陪审员姓名一致；稿纸茶渍与评议簿一致。
     art: { kind: document, palette: "#a0784f" }
 
+  - id: p75_bellpit_photo
+    name: 钟井现场照片
+    desc: 宋知行倒在配重井底，右手缠着带血吊装钢索；井口配重铁块悬在六米高处。
+    detail: '现场：钟楼旧翼配重井底，死者头朝井壁，右手缠着半截吊装钢索。
+
+      井口：30kg 铸铁配重悬在六米高处，底面朝下，被临时防尘布半遮。
+
+      初判：检方认为死者被推落井底，钢索是凶器。'
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p76_bloody_cable
+    name: 带血吊装钢索
+    desc: 血迹只是接触性附着，无喷溅和勒痕；沈青指纹位于外段，不是凶器。
+    detail: '钢索：直径 12mm，外段有沈青指纹，血迹集中在手握处。
+
+      血迹形态：接触性附着，无高速喷溅，无皮屑与组织，死者颈部无勒痕。
+
+      结论：有人握住钢索拉拽伤者时沾血，钢索不是致命凶器。'
+    art:
+      kind: document
+      palette: '#8a8f96'
+  - id: p77_counterweight
+    name: 钟楼配重铁块
+    desc: 30kg 铸铁配重底面沾着死者血迹、头发与颅骨组织，与后脑创口吻合。
+    detail: '配重：30kg 铸铁，悬于井口六米高处，底部有新鲜撞击擦痕。
+
+      附着物：死者血迹、头发与颅骨组织，集中在底面中央。
+
+      异常：底面有防锈底漆与铁锈，与死者伤口嵌入物一致。'
+    art:
+      kind: wrench
+      palette: '#6f7478'
+  - id: p78_autopsy_crush
+    name: 法医补充尸检报告
+    desc: 颅骨向下砸压粉碎骨折，伤口嵌铁锈与防锈漆；死亡时间 21:28—21:32，不是高坠。
+    detail: '创口：头顶至后枕部凹陷性粉碎骨折，受力方向由上向下。
+
+      嵌入物：铁锈、防锈底漆碎屑；四肢无坠落骨折，颅内无对冲伤。
+
+      死亡时间：胃内容、尸僵与体温推定 21:28—21:32；22:40 早已死亡。'
+    art:
+      kind: document
+      palette: '#74a6a6'
+  - id: p79_trial_timer
+    name: 试钟定时器
+    desc: 20:50 由账号 wen_shuhe 修改程序：21:30 释放配重，21:31 自动回卷复位。
+    detail: '程序：钟楼试重任务，21:30:00 释放配重，21:31:00 自动回卷复位。
+
+      操作日志：20:50:17 由账号 wen_shuhe 修改并启用，此前无试钟计划。
+
+      权限：修改任务需结构工程师账号与控制室工程师卡双重确认。'
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: p80_hoist_log
+    name: 卷扬机运行日志
+    desc: 21:30:04 下放配重，21:30:09 撞击停机，21:31:10 自动回卷；手动按钮无指纹。
+    detail: '运行记录：21:30:04 卷扬机启动下放，21:30:09 负载骤降并触发停机。
+
+      复位：21:31:10 自动回卷至井口，速度与程序设定一致。
+
+      手动按钮：无指纹，控制箱无撬痕；日志时钟已与标准时间校准。'
+    art:
+      kind: register
+      palette: '#9a8f7a'
+  - id: p81_review_recorder
+    name: 宋知行的复核记录仪
+    desc: 连续记录至 21:30:09；21:05 女声争执、21:28 解锁声、21:30 撞击后静默，时钟误差不足一秒。
+    detail: '设备：宋知行随身复核记录仪，含骨传导拾音、姿态与时钟记录。
+
+      录音：21:05 女声争执“验收单是我签的，你查不到”；21:28 机械解锁声。
+
+      终止：21:30:09 重击与姿态骤降，随后静默；内部时钟误差不足 1 秒。'
+    art:
+      kind: tape
+      palette: '#8b7f6a'
+  - id: p82_voiceprint_wen
+    name: 声纹比对报告
+    desc: 21:05 女声与温书禾工程例会录音吻合度 98.7%：“二十年前的验收单是我签的，你查不到。”
+    detail: '样本：复核记录仪 21:05 女声，与温书禾工程例会录音比对。
+
+      结果：声纹吻合度 98.7%，语速、共振峰与口头停顿一致。
+
+      内容：“二十年前的验收单是我签的，你查到火灾前三天也没用。”'
+    art:
+      kind: document
+      palette: '#9fb3c8'
+  - id: p83_paint_rust
+    name: 配重底面附着物化验
+    desc: 检出铁锈与 3 号防锈底漆，与死者伤口嵌入物一致；漆桶签收人温书禾。
+    detail: '配重底面：铁锈、3 号防锈底漆碎片、死者血迹与颅骨组织。
+
+      伤口比对：死者颅骨创口嵌入物与配重底面成分一致。
+
+      领用记录：重建工程 3 号防锈漆三桶，签收人温书禾，用途“井架与配重维护”。'
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: p84_old_acceptance
+    name: 二十年前结构验收单
+    desc: “钟楼旧翼加固验收合格”签字人温书禾，日期在火灾前三天；附图把消防通道改成配重井。
+    detail: '验收单：钟楼旧翼结构加固验收，结论“合格”，签字人温书禾，工程师编号 JG-0417。
+
+      日期：二十年前火灾前三天；附页由海雾司法鉴定所检测回执，经办人罗文昭。
+
+      附图：旧翼消防通道被改建为配重井，未见消防审批签字。'
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: p85_safety_bypass
+    name: 安全联锁旁路记录
+    desc: 21:10 配重井防坠联锁被切到“检修旁路”，控制室刷卡记录：温书禾 21:08 进、21:12 出。
+    detail: '联锁日志：21:10:22 配重井防坠联锁由“自动”切到“检修旁路”。
+
+      门禁：控制室 21:08 刷温书禾工程师卡进入，21:12 刷卡离开。
+
+      旁路效果：定时器释放配重时，防坠挡板不会弹出，配重可直落井底。'
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: p86_bribe_transfer
+    name: 邱明远工程回扣流水
+    desc: 海雾建工向邱明远亲属账户分三笔转入 120 万元，备注“钟楼加固咨询费”。
+    detail: '付款方：海雾建工有限公司账户；收款方：邱明远亲属个人账户。
+
+      金额：分三笔各 40 万，合计 120 万元，备注“钟楼加固咨询费”。
+
+      时间：重建工程中标后一个月内；海雾建工无任何咨询成果交付记录。'
+    art:
+      kind: document
+      palette: '#b9a98c'
+  - id: p87_review_report_draft
+    name: 被撕坏的复核报告草稿
+    desc: 宋知行行李中的报告草稿，末页被撕；骑缝章与云端备份哈希一致，认定温书禾伪造验收、邱明远受贿。
+    detail: '纸稿：宋知行行李夹层中的复核报告，末页被撕走，骑缝章与页码完整。
+
+      内容要点：温书禾伪造二十年前加固验收，邱明远收受海雾建工 120 万。
+
+      校验：纸稿哈希与 20:40 云端备份一致，撕口新鲜，发生在案发之后。'
+    art:
+      kind: document
+      palette: '#a0784f'
+  - id: p88_cloud_backup
+    name: 复核报告云端备份
+    desc: 宋知行 20:40 上传完整报告与录音哈希，早于案发 50 分钟；报告点名温书禾、邱明远及 120 万回扣。
+    detail: '上传时间：案发当日晚 20:40:12，由宋知行实名账号上传，服务器时间不可改。
+
+      内容：完整复核报告，附旧验收单扫描、120 万流水、现场录音哈希。
+
+      结论：建议撤销钟楼重建验收、追查温书禾与邱明远刑事责任，次日听证会公开。'
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p89_access_log
+    name: 钟楼门禁与控制室记录
+    desc: 温书禾 20:35 入塔、21:12 离塔；沈青 21:42 才入塔、21:48 报警；控制室 21:08—21:12 刷温书禾卡。
+    detail: '温书禾：20:35 刷工程师卡入塔，21:08 刷控制室，21:12 离塔。
+
+      沈青：21:42 刷临时通行卡入塔，21:48 与门卫老赵一同出塔报警。
+
+      唐晚真：21:00 接班巡查；门房登记与电子门禁一致。'
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p90_shen_note
+    name: 宋知行的约见短信
+    desc: 20:20 宋知行手机发给沈青：“21:40 到钟楼配重井，带梁师傅旧图纸来。”20:40 又上传复核报告。
+    detail: '短信：20:20:33 由宋知行实名手机发出，内容“21:40 到钟楼配重井，带梁师傅旧图纸来”。
+
+      基站：发送时位于复核官驻地，签收基站覆盖沈青住处；沈青 21:42 入塔。
+
+      关联：20:40 宋知行上传复核报告，说明他约沈青是为交接旧图纸与复核材料。'
+    art:
+      kind: document
+      palette: '#a0784f'
+
 turnabouts:
   - id: A01
     scene: trial1
@@ -1224,6 +1462,52 @@ turnabouts:
     mechanism: [A5, A10, B9, B10]
     hintRefs: [evidence:p63_vault_seal, evidence:p66_memory_recorder, evidence:p67_sound_spectrogram, evidence:p68_glass_fragment, evidence:p69_jury_ledger, evidence:p70_jury_payment, evidence:p71_keycard_log, evidence:p72_cleanroom_camera, evidence:p73_autopsy_toxic, evidence:p74_confession_draft, statement:t42-s4]
     setupRefs: [scene:investigation9, evidence:p66_memory_recorder, evidence:p74_confession_draft]
+
+  - id: A46
+    scene: trial10
+    type: evidence
+    level: segment
+    title: 凶器不是染血钢索
+    description: 颅骨是向下砸压的粉碎骨折，伤口嵌铁锈与防锈漆；真正凶器是从六米高处落下的 30kg 配重铁块，钢索只是沈青救人时沾血。
+    mechanism: [B7, A7]
+    hintRefs: [evidence:p75_bellpit_photo, evidence:p76_bloody_cable, evidence:p77_counterweight, evidence:p78_autopsy_crush, evidence:p83_paint_rust, statement:t43-s1]
+    setupRefs: [scene:investigation10, evidence:p77_counterweight]
+  - id: A47
+    scene: trial10
+    type: testimony
+    level: segment
+    title: 配重井的定时落锤
+    description: 试钟定时器 20:50 被温书禾账号改为 21:30 释放、21:31 回卷；卷扬机与复核记录仪均锁定 21:30:09，沈青 21:42 才入塔。
+    mechanism: [B3, B7, A10]
+    hintRefs: [evidence:p79_trial_timer, evidence:p80_hoist_log, evidence:p81_review_recorder, evidence:p89_access_log, statement:t46-s1]
+    setupRefs: [scene:investigation10, evidence:p79_trial_timer, evidence:p80_hoist_log]
+  - id: A48
+    scene: trial10
+    type: identity
+    level: segment
+    title: 结构工程师不是普通证人
+    description: 温书禾不仅是外聘工程师，还是二十年前旧翼加固验收单签字人、3 号防锈漆签收人和控制室工程师卡持有人。
+    mechanism: [B4, A4]
+    hintRefs: [evidence:p84_old_acceptance, evidence:p83_paint_rust, evidence:p85_safety_bypass, evidence:p82_voiceprint_wen, statement:t45-s1]
+    setupRefs: [scene:investigation10, evidence:p84_old_acceptance]
+  - id: A49
+    scene: trial10
+    type: motive
+    level: segment
+    title: 复核报告与 120 万回扣
+    description: 宋知行 20:40 上传的复核报告认定温书禾伪造验收、邱明远收受 120 万回扣，并将在次日听证会公开；温书禾为阻止报告公开而灭口。
+    mechanism: [B12, B7]
+    hintRefs: [evidence:p84_old_acceptance, evidence:p86_bribe_transfer, evidence:p87_review_report_draft, evidence:p88_cloud_backup, statement:t60-s4]
+    setupRefs: [scene:investigation10, evidence:p88_cloud_backup]
+  - id: A50
+    scene: trial10
+    type: cognition
+    level: chapter
+    title: 第十钟的回声
+    description: 温书禾 20:50 设定 21:30 定时落锤并旁路防坠联锁，21:12 离塔制造视频会议不在场证明；她再以沈青约见短信为替罪羊。死者记忆重建与十五票最终辩论还原全程。
+    mechanism: [A5, A10, B9, B10]
+    hintRefs: [evidence:p75_bellpit_photo, evidence:p76_bloody_cable, evidence:p77_counterweight, evidence:p78_autopsy_crush, evidence:p79_trial_timer, evidence:p80_hoist_log, evidence:p81_review_recorder, evidence:p82_voiceprint_wen, evidence:p83_paint_rust, evidence:p84_old_acceptance, evidence:p85_safety_bypass, evidence:p86_bribe_transfer, evidence:p87_review_report_draft, evidence:p88_cloud_backup, evidence:p89_access_log, evidence:p90_shen_note, statement:t60-s5]
+    setupRefs: [scene:investigation10, evidence:p81_review_recorder, evidence:p84_old_acceptance, evidence:p88_cloud_backup]
 
 scenes:
   - id: prologue
@@ -6753,51 +7037,2117 @@ scenes:
       - type: goto
         scene: epilogue
 
+  - id: investigation10
+    title: 调查 · 第十钟的回声
+    music: investigation
+    background: tower_night
+    day: 20
+    location: 钟楼旧翼重建工地 / 配重井
+    steps:
+      - type: narration
+        text: 伪证链与证物库案审结后的第三天，钟楼旧翼重建工地重新点灯。特派复核官宋知行在复核听证前夜，被发现倒在钟楼配重井底；沈青满手是血站在井口，右手还缠着半截吊装钢索。
+      - type: dialogue
+        speaker: yanduo
+        text: 沈青 21:42 进塔，21:45 因旧案复核争执将宋知行推下配重井；井底钢索沾满死者血迹，她手上的血就是证据。
+      - type: dialogue
+        speaker: suye
+        text: 可宋知行 21:30 就再没出声，沈青 21:42 才进塔；她手中的钢索血迹没有喷溅，悬在井口的配重底面却沾着死者组织。
+      - type: investigation
+        prompt: 检查钟井现场与配重、尸检、试钟定时器、复核记录仪、防锈漆、旧验收单、工程回扣与门禁短信，还原第十钟的回声。
+        required:
+          - scene
+          - shaft
+          - timer
+          - recorder
+          - paint
+          - oldcase
+          - money
+          - access
+        spots:
+          - id: scene
+            name: 钟楼配重井现场
+            desc: 宋知行倒在井底，右手缠着带血钢索；井口 30kg 配重悬在六米高处。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。21:42 沈青拿临时通行卡进塔，21:48 她满手是血跑出来喊“人掉进配重井了”。我进去时宋复核官倒在井底，右手缠着钢索，井口配重悬在六米高。
+              - type: add_profile
+                profile: song_zhixing
+              - type: add_evidence
+                evidence: p75_bellpit_photo
+              - type: dialogue
+                speaker: suye
+                text: 钢索血迹只是接触性附着，无喷溅也无勒痕；沈青的指纹位于钢索外段，是她拉人时留下的，不是凶器。
+              - type: add_evidence
+                evidence: p76_bloody_cable
+          - id: shaft
+            name: 法医检验台
+            desc: 颅骨向下砸压粉碎骨折，伤口嵌铁锈与防锈漆；死亡时间 21:28—21:32。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我是法医韩青。死者头顶至后枕部凹陷性粉碎骨折，受力由上向下，伤口里嵌着铁锈和防锈漆；四肢没有坠落骨折，不是高坠。
+              - type: add_evidence
+                evidence: p78_autopsy_crush
+              - type: dialogue
+                speaker: medical
+                text: 我检查了井口悬着的配重：30kg 铸铁底面沾着死者血迹、头发和颅骨组织，与创口完全吻合。
+              - type: dialogue
+                speaker: suye
+                text: 死亡时间锁定 21:28 到 21:32；沈青 21:42 才入塔，她到的时候宋知行已经遇害。
+              - type: add_evidence
+                evidence: p77_counterweight
+          - id: timer
+            name: 试钟定时器与卷扬机
+            desc: 20:50 账号 wen_shuhe 设定 21:30 落锤、21:31 回卷；卷扬机 21:30:09 撞击停机。
+            steps:
+              - type: dialogue
+                speaker: qi_ke
+                text: 我是校时员祁刻。试钟定时器 20:50 被账号 wen_shuhe 修改：21:30:00 释放配重，21:31:00 自动回卷；之前根本没有试钟计划。
+              - type: add_profile
+                profile: wen_shuhe
+              - type: add_evidence
+                evidence: p79_trial_timer
+              - type: dialogue
+                speaker: qi_ke
+                text: 卷扬机日志显示 21:30:04 下放、21:30:09 撞击停机、21:31:10 自动回卷，手动按钮没有指纹。
+              - type: add_evidence
+                evidence: p80_hoist_log
+          - id: recorder
+            name: 宋知行的复核记录仪
+            desc: 记录至 21:30:09；21:05 温书禾女声争执，21:28 解锁，21:30 撞击后静默。
+            steps:
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我是修复师许青岚。宋知行的复核记录仪一直录到 21:30:09：21:05 有个女声说“二十年前的验收单是我签的”，21:28 有机械解锁声，21:30 撞击后彻底静默。
+              - type: add_evidence
+                evidence: p81_review_recorder
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我把 21:05 女声与温书禾工程例会录音比对，声纹吻合度 98.7%，就是温书禾。
+              - type: add_evidence
+                evidence: p82_voiceprint_wen
+          - id: paint
+            name: 配重底面附着物
+            desc: 铁锈与 3 号防锈底漆与伤口一致；漆桶签收人温书禾。
+            steps:
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 我是铸钟学徒凌小满。配重底面的附着物有铁锈和 3 号防锈底漆，和死者伤口里嵌的东西一样；3 号漆三桶都是温工签收的，她说用来涂井架和配重。
+              - type: add_evidence
+                evidence: p83_paint_rust
+          - id: oldcase
+            name: 二十年前的验收单
+            desc: 温书禾在火灾前三天签字验收，附图把消防通道改成配重井；联锁在 21:10 被旁路。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。宋复核官三天前从城建档案馆调出二十年前旧翼加固验收单：签字人温书禾，日期在火灾前三天，附图把消防通道改成了配重井。
+              - type: add_evidence
+                evidence: p84_old_acceptance
+              - type: dialogue
+                speaker: archivist
+                text: 验收单附页还有海雾司法鉴定所检测回执，经办人罗文昭；消防通道变更没有消防审批。
+              - type: dialogue
+                speaker: suye
+                text: 安全联锁日志显示 21:10 防坠联锁被切到检修旁路；控制室刷卡记录温书禾 21:08 进、21:12 出，她走之前把一切都设好了。
+              - type: add_evidence
+                evidence: p85_safety_bypass
+          - id: money
+            name: 复核报告与工程回扣
+            desc: 海雾建工向邱明远亲属账户转 120 万；宋知行 20:40 已上传完整复核报告。
+            steps:
+              - type: dialogue
+                speaker: qiu_mingyuan
+                text: 我是重建项目主任邱明远。120 万只是给专家的正常咨询费，和回扣无关。
+              - type: add_profile
+                profile: qiu_mingyuan
+              - type: dialogue
+                speaker: suye
+                text: 银行流水写明海雾建工分三笔各 40 万转入你亲属账户，备注钟楼加固咨询费，却没有任何咨询成果。
+              - type: add_evidence
+                evidence: p86_bribe_transfer
+              - type: dialogue
+                speaker: archivist
+                text: 宋知行行李里的复核报告草稿末页被撕，但骑缝章和哈希与 20:40 上传的云端备份一致；报告认定温书禾伪造验收、你收 120 万回扣。
+              - type: add_evidence
+                evidence: p87_review_report_draft
+              - type: add_evidence
+                evidence: p88_cloud_backup
+          - id: access
+            name: 门禁、夜班工与约见短信
+            desc: 温书禾 20:35 入塔、21:12 离塔；沈青 21:42 入塔、21:48 报警；短信约 21:40 取旧图纸。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 门禁记录不会错：温书禾 20:35 入塔、21:12 离塔；沈青 21:42 才入塔、21:48 和我一起出塔报警。
+              - type: add_evidence
+                evidence: p89_access_log
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 我是夜班修缮工唐晚真。21:00 接班时看见温工在控制室，21:30 配重井里“咣”一声闷响，那时沈青还没来；21:35 温工已经不在塔里。
+              - type: add_profile
+                profile: tang_wanzhen
+              - type: dialogue
+                speaker: suye
+                text: 宋知行的约见短信 20:20 发出，约沈青 21:40 来取梁师傅旧图纸；20:40 他又上传复核报告，说明他早知道自己会有危险。
+              - type: add_evidence
+                evidence: p90_shen_note
+      - type: dialogue
+        speaker: suye
+        text: 20:50 温书禾设好 21:30 落锤与 21:31 回卷，21:08 刷卡进控制室旁路联锁，21:12 离塔去酒店上线开会；21:30 配重砸死宋知行，21:42 沈青被短信引来成了替罪羊。
+      - type: gate
+        text: 终审复核还缺关键证物。再把现场、配重、尸检、定时器、记录仪、漆屑、旧验收单、回扣流水、门禁和短信查一遍。
+        fallback: investigation10
+        requiresEvidence:
+          - p75_bellpit_photo
+          - p76_bloody_cable
+          - p77_counterweight
+          - p78_autopsy_crush
+          - p79_trial_timer
+          - p80_hoist_log
+          - p81_review_recorder
+          - p82_voiceprint_wen
+          - p83_paint_rust
+          - p84_old_acceptance
+          - p85_safety_bypass
+          - p86_bribe_transfer
+          - p87_review_report_draft
+          - p88_cloud_backup
+          - p89_access_log
+          - p90_shen_note
+        requiresProfiles:
+          - song_zhixing
+          - wen_shuhe
+          - qiu_mingyuan
+          - tang_wanzhen
+      - type: goto
+        scene: trial10
+  - id: trial10
+    title: 终审 · 第十钟的回声
+    music: turnabout
+    background: courtroom
+    day: 21
+    location: 海雾镇旧法院 · 司法复核庭
+    turnabout: A50
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。钟楼重建项目特派复核官宋知行昨夜倒在配重井底，沈青被控故意杀人。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 沈青 21:42 入塔，因二十年前旧案复核与宋知行争执，21:45 将他推下配重井；井底带血钢索与满手血迹就是铁证。
+      - type: dialogue
+        speaker: suye
+        text: 检方把 21:45 当成死亡时间，可宋知行的复核记录仪 21:30:09 就已静默；沈青 21:42 才入塔，她到的时候井底已经没有回声。
+      - type: dialogue
+        speaker: judge
+        text: 辩护人，请依序发问。
+      - type: narration
+        text: 苏叶请求法庭准许对被害人宋知行最后的感官记忆进行重建。审判长准许后，复核记录仪、尸检报告、配重化验与声纹报告依次摆上证物台。
+      - type: mechanism
+        id: m_c10_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用复核记录仪、尸检报告、配重化验与声纹报告，修正宋知行最后的视觉、听觉、味觉与触觉，锁定 21:30 的落锤。
+        rounds:
+          - prompt: 视觉：宋知行最后看见的是沈青，还是从井口落下的配重？
+            sense: 视觉
+            correct:
+              - v_weight
+            hint: 配重底面沾着死者血迹、颅骨组织与 3 号防锈漆；沈青 21:42 才入塔。
+            targets:
+              - id: v_weight
+                name: 井口下落的 30kg 配重铁块
+                desc: 底面铁锈与防锈漆反光，21:30 砸向井底
+              - id: v_shen
+                name: 沈青拿着旧图纸跑来的身影
+                desc: 她 21:42 才入塔，那时记录仪已静默
+              - id: v_report
+                name: 飘落的复核报告纸页
+                desc: 报告 20:40 已上传，纸稿在行李中
+            success:
+              - type: narration
+                text: 视觉修正：宋知行最后看见的是井口上方落下的配重铁块，不是沈青。死亡时间锁定 21:30。
+          - prompt: 听觉：21:05 与宋知行争执的女声是谁？
+            sense: 听觉
+            correct:
+              - a_wen
+            hint: 声纹与温书禾工程例会录音吻合度 98.7%，她说“二十年前的验收单是我签的”。
+            targets:
+              - id: a_wen
+                name: 21:05 温书禾的女声“验收单是我签的，你查不到”
+                desc: 声纹吻合 98.7%，早于落锤 25 分钟
+              - id: a_shen
+                name: 21:42 沈青喊“宋复核官”的声音
+                desc: 记录仪 21:30:09 已静默，未录到沈青
+              - id: a_qiu
+                name: 邱明远在视频会议里的声音
+                desc: 邱明远 21:30 在酒店上线，不在塔内
+            success:
+              - type: narration
+                text: 听觉修正：21:05 与宋知行争执的是温书禾；21:28 机械解锁声后，21:30:09 重击与静默，沈青的声音从未出现在记录仪里。
+          - prompt: 味觉：宋知行倒下前口中尝到的苦涩铁味来自什么？
+            sense: 味觉
+            correct:
+              - t_paint
+            hint: 伤口与配重底面都检出铁锈和 3 号防锈底漆。
+            targets:
+              - id: t_paint
+                name: 配重底面落下的铁锈与防锈漆粉尘
+                desc: 与颅骨伤口嵌入物一致，来源 3 号漆桶
+              - id: t_tea
+                name: 沈青带来的茶
+                desc: 现场无茶杯，沈青 21:42 才到
+              - id: t_blood
+                name: 死者咬破舌尖的血
+                desc: 口腔无咬伤，创口在头顶
+            success:
+              - type: narration
+                text: 味觉修正：苦涩铁味来自配重底面落下的铁锈与防锈漆粉尘，证实凶器是从上方砸落的配重铁块。
+          - prompt: 触觉：宋知行最后抓住的冰冷金属是什么？
+            sense: 触觉
+            correct:
+              - h_cable
+            hint: 钢索上有沈青指纹与接触血迹，但无喷溅、无勒痕；宋知行伤口有铁锈与漆屑。
+            targets:
+              - id: h_cable
+                name: 井壁吊装钢索上的铁锈
+                desc: 宋知行倒地时抓住井壁钢索，掌心沾铁锈；钢索非凶器
+              - id: h_shen
+                name: 沈青伸来的手
+                desc: 沈青 21:42 才到，记录仪已停止
+              - id: h_button
+                name: 手动落锤按钮
+                desc: 按钮无指纹，定时器 20:50 已设自动程序
+            success:
+              - type: narration
+                text: 触觉修正：宋知行最后抓住的是井壁吊装钢索，不是沈青的手。五感重建还原时间线——20:50 设定时器，21:05 温书禾争执，21:30 配重落下，21:42 沈青被短信引来。
+      - type: testimony
+        id: t43
+        title: 法医韩青证言 · 颅骨创口与死亡时间
+        speaker: medical
+        health: 5
+        consult: 颅骨创口、死亡时间、伤口附着物与钢索血迹——先确认宋知行到底是怎么死的。
+        intro:
+          - type: narration
+            text: 韩法医把宋知行的尸检照片、带血钢索和配重底面照片并排放在证物台上，金属与骨头在灯下泛着冷光。
+        statements:
+          - id: t43-s1
+            speaker: medical
+            text: 死者是高处坠落，四肢骨折和颅内对冲伤都是坠楼特征。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检报告写的是颅骨向下砸压的凹陷性骨折，四肢没有坠落骨折，对吗？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我、我还没比对配重底面，只看了井底深度。
+          - id: t43-s2
+            speaker: medical
+            text: 死亡时间是 21:45 前后，正好是沈青在井底被发现的时候。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 复核记录仪 21:30:09 就静默了，尸检推定 21:28 到 21:32，为什么写成 21:45？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我按初稿抄错了时间……重新推算，21:32 前已经死亡。
+          - id: t43-s3
+            speaker: medical
+            text: 伤口里的铁锈和漆屑来自井底旧铁梯，是坠落时擦伤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 创口受力和嵌入方向都是由上向下，漆屑与 30kg 配重底面一致，不是井底铁梯。
+              - type: dialogue
+                speaker: medical
+                emotion: shock
+                text: 确实与配重底面的 3 号防锈漆一致……是高处的配重砸中头顶。
+          - id: t43-s4
+            speaker: medical
+            text: 死者手中钢索有血，说明他被钢索勒过或打成重伤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 颈部没有勒痕，钢索血迹只是接触性附着，没有喷溅和组织。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 钢索不是凶器……血迹是有人握住钢索拉人时沾上的。
+        rules:
+          - statement: t43-s1
+            evidence: p78_autopsy_crush
+            turnabout: A46
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！颅骨呈向下砸压的凹陷性粉碎骨折，四肢无坠落骨折；死者不是高坠，是被从上方落下的重物砸中。
+              - type: dialogue
+                speaker: suye
+                text: 伤口嵌着铁锈与 3 号防锈底漆，与悬在井口的 30kg 配重底面完全吻合。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我重新比对确认：真正凶器是配重铁块，不是井底地面，也不是钢索。
+              - type: dialogue
+                speaker: judge
+                text: 高坠结论不成立，记录在案。
+          - statement: t43-s2
+            evidence: p78_autopsy_crush
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告写明死亡时间 21:28 至 21:32；21:30:09 复核记录仪已经静默，21:45 的说法不成立。
+              - type: dialogue
+                speaker: medical
+                text: 对，21:45 时他已经死亡十几分钟。
+          - statement: t43-s3
+            evidence: p83_paint_rust
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 配重底面与伤口都检出铁锈和 3 号防锈底漆，3 号漆桶签收人正是温书禾。
+              - type: dialogue
+                speaker: medical
+                text: 伤口附着物来自配重底面，不是井底铁梯。
+          - statement: t43-s4
+            evidence: p76_bloody_cable
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钢索血迹只在手握处接触附着，无高速喷溅，颈部也无勒痕；它不是致命凶器。
+              - type: dialogue
+                speaker: medical
+                text: 我确认，钢索只是沈青拉人时沾血。
+      - type: testimony
+        id: t44
+        title: 修缮夜班工唐晚真证言 · 21:30 的闷响
+        speaker: tang_wanzhen
+        health: 5
+        consult: 配重井闷响、控制室人影、沈青到井边的时间与配重新位置——核对夜班工人听见和看见的一切。
+        intro:
+          - type: narration
+            text: 唐晚真把沾着铁锈的夜班记录本放在证人席上，手指在“21:30”那一行来回摩挲。
+        statements:
+          - id: t44-s1
+            speaker: tang_wanzhen
+            text: 21:30 我只听见配重井里“咣”一声闷响，以为是配重铁块例行试吊。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 当晚根本没有试吊计划；定时器日志显示 20:50 被账号 wen_shuhe 改成自动释放，对吗？
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 对，值班表上没有试吊，我也没看见有人按按钮。
+          - id: t44-s2
+            speaker: tang_wanzhen
+            text: 控制室 21:10 以后没人进去，温工程师早就走了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 控制室门禁记录温书禾 21:08 进、21:12 出，防坠联锁 21:10 被切到检修旁路。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 我 21:00 接班时她还在控制室……是我看漏了。
+          - id: t44-s3
+            speaker: tang_wanzhen
+            text: 沈青 21:50 左右到井边，我亲眼看见她把宋复核官推下井。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录沈青 21:42 入塔；尸检死亡时间 21:28 到 21:32，她进去时宋知行已经遇害。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: shock
+                text: 我、我看见她伸手拉井里的人……不是推？
+          - id: t44-s4
+            speaker: tang_wanzhen
+            text: 井口配重铁块一直悬着没人动，卷扬机也没响过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 卷扬机日志显示 21:30:04 下放、21:30:09 撞击停机、21:31:10 自动回卷，不需要人在井口。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sweat
+                text: 自动回卷……我只听见那一声闷响，没听见卷扬机转。
+        rules:
+          - statement: t44-s1
+            evidence: p79_trial_timer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 试钟定时器 20:50 被温书禾账号修改：21:30 释放配重、21:31 自动回卷，这不是试吊，是预设杀人机关。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 难怪没有试吊通知……原来是定时器自己动的。
+          - statement: t44-s2
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 控制室刷卡记录温书禾 21:08 进入、21:12 离开；21:10 防坠联锁被切换到检修旁路。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 她进去过控制室，还关了防坠联锁……
+          - statement: t44-s3
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示沈青 21:42 才入塔，21:48 报警；宋知行 21:30 已遭落锤，沈青不可能在 21:30 推人。
+              - type: dialogue
+                speaker: tang_wanzhen
+                emotion: sad
+                text: 我到井边时只看见她拉钢索……我把救人看成了推人。
+          - statement: t44-s4
+            evidence: p80_hoist_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卷扬机日志写明 21:30:04 下放、21:30:09 撞击停机、21:31:10 自动回卷，手动按钮没有指纹。
+              - type: dialogue
+                speaker: tang_wanzhen
+                text: 配重确实自己落下又回去了。
+      - type: testimony
+        id: t45
+        title: 结构工程师温书禾证言 · 重建工程与配重井
+        speaker: wen_shuhe
+        health: 5
+        consult: 外聘身份、试钟程序、21:00 后的行踪与系统权限——核对温书禾在工程中的真实位置。
+        intro:
+          - type: narration
+            text: 温书禾穿着熨得平整的工装，把工程师证放在证人席上；她回答每个问题前都先看一眼邱明远。
+        statements:
+          - id: t45-s1
+            speaker: wen_shuhe
+            text: 我只是个普通外聘结构工程师，只负责图纸复核，不碰设备也不签验收。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 二十年前旧翼加固验收单的签字人就是你，3 号防锈漆三桶也由你签收，这叫只负责图纸？
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 那、那是二十年前的旧格式签字，不代表我负责施工。
+          - id: t45-s2
+            speaker: wen_shuhe
+            text: 配重井的落锤系统只能手动启动，21:30 绝不可能自动释放。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 定时器日志显示 20:50 账号 wen_shuhe 修改了 21:30 释放、21:31 回卷任务，怎么解释？
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我、我白天测试留下过模板，可能误触了启用。
+          - id: t45-s3
+            speaker: wen_shuhe
+            text: 21:00 我已经离开钟楼回到酒店，整晚没再进塔。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示你 21:12 才离塔，21:08 还刷开了控制室，这又是什么？
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我只是回去拿图纸……对，我 21:12 才走。
+          - id: t45-s4
+            speaker: wen_shuhe
+            text: 沈青熟悉钟楼旧图纸，只有她能设置试钟程序，账号一定是她偷用的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 操作账号是 wen_shuhe，控制室刷的是你的工程师卡，21:10 旁路联锁也要工程师卡。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: angry
+                text: 账号可能泄露！卡也可能被人拿走！
+        rules:
+          - statement: t45-s1
+            evidence: p84_old_acceptance
+            turnabout: A48
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: hold_it
+                text: 你不是普通外聘工程师：二十年前旧翼加固验收单签字人就是温书禾，工程师编号 JG-0417 与你今日证件一致。
+              - type: dialogue
+                speaker: suye
+                text: 你签收的 3 号防锈漆涂在配重底面，消防通道被你验收成配重井；你一直在工程责任链的核心。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: 那只是二十年前的验收……和这次案子无关。
+              - type: dialogue
+                speaker: judge
+                text: 证人身份与验收责任记录在案。
+          - statement: t45-s2
+            evidence: p79_trial_timer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 定时器 20:50 由账号 wen_shuhe 修改并启用，任务写明 21:30 释放、21:31 回卷；这不是误触，是预设。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我……我只是测试程序。
+          - statement: t45-s3
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录你 20:35 入塔、21:12 离塔；21:08 到 21:12 你就在控制室。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: angry
+                text: 我承认我 21:12 才离开，可我没杀他！
+          - statement: t45-s4
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 控制室 21:08 刷的是温书禾工程师卡，21:10 防坠联锁切到检修旁路，只有工程师卡能操作。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: ……卡一直在我身上。
+      - type: testimony
+        id: t46
+        title: 校时员祁刻证言 · 被预设的试钟程序
+        speaker: qi_ke
+        health: 5
+        consult: 定时器权限、卷扬机时钟、自动回卷与账号登录——核对 21:30 的落锤究竟是不是自动程序。
+        intro:
+          - type: narration
+            text: 祁刻把试钟定时器和卷扬机日志并排放在证人席上，两条时间线都停在 21:30:09。
+        statements:
+          - id: t46-s1
+            speaker: qi_ke
+            text: 旧钟试钟定时器只能手动按键，不能预设 21:30 自动释放。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 程序日志 20:50 由账号 wen_shuhe 修改任务：21:30 释放、21:31 自动回卷，你检查过定时任务页吗？
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 我、我只看了手动面板……定时任务确实已经启用。
+          - id: t46-s2
+            speaker: qi_ke
+            text: 卷扬机日志时间被调快过，不能证明 21:30 落锤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 卷扬机日志与复核记录仪 21:30:09 撞击停机、尸检 21:28 到 21:32 三条时间一致，误差不到两秒。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 三条独立时钟一致……日志没有被调过。
+          - id: t46-s3
+            speaker: qi_ke
+            text: 配重铁块不可能自己复位，一定有人案发后在井口手动操作。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:31:10 卷扬机自动回卷，手动按钮没有指纹；程序本来就包含复位步骤。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: shock
+                text: 自动回卷……所以凶手根本不需要留在现场。
+          - id: t46-s4
+            speaker: qi_ke
+            text: 温工程师的账号不可能登录试钟系统，她没有系统权限。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:50 修改记录的账号就是 wen_shuhe；温书禾是结构工程师，也是系统管理员之一。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 对，项目部给了她最高权限。
+        rules:
+          - statement: t46-s1
+            evidence: p79_trial_timer
+            turnabout: A47
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！定时器 20:50 被账号 wen_shuhe 修改并启用：21:30 释放配重，21:31 自动回卷；这就是预设落锤。
+              - type: dialogue
+                speaker: suye
+                text: 程序在 20:50 就设好，温书禾 21:12 离塔照样能在 21:30 杀人。
+              - type: dialogue
+                speaker: qi_ke
+                emotion: sweat
+                text: 我确认，定时任务不是误触，是精确到秒的释放程序。
+              - type: dialogue
+                speaker: judge
+                text: 试钟定时器记录 21:30 释放配重，记录在案。
+          - statement: t46-s2
+            evidence: p81_review_recorder
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 复核记录仪 21:30:09 录到重击与姿态骤降，内部时钟误差不足一秒，与卷扬机停机同一秒吻合。
+              - type: dialogue
+                speaker: qi_ke
+                text: 三条时间线闭环，21:30:09 就是落锤时刻。
+          - statement: t46-s3
+            evidence: p80_hoist_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卷扬机日志写明 21:30:04 下放、21:30:09 撞击停机、21:31:10 自动回卷，手动按钮无指纹。
+              - type: dialogue
+                speaker: qi_ke
+                text: 卷扬机自己完成了下放与复位。
+          - statement: t46-s4
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 21:08 温书禾工程师卡刷开控制室，21:10 防坠联锁被旁路；只有工程师卡能操作。
+              - type: dialogue
+                speaker: qi_ke
+                text: 账号和卡都在她手里，没有第二个人。
+      - type: testimony
+        id: t47
+        title: 修复师许青岚证言 · 被撕坏的复核报告
+        speaker: xu_qinglan
+        health: 5
+        consult: 纸稿与云端哈希、报告结论、签名真伪与上传时间——核对宋知行留下的最后一封报告。
+        intro:
+          - type: narration
+            text: 许青岚戴着白手套，把被撕坏的纸稿与平板里的云端备份并排放在证物台上。
+        statements:
+          - id: t47-s1
+            speaker: xu_qinglan
+            text: 宋知行行李里的复核报告只是草稿，不能作为认定报告。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 纸稿骑缝章、页码与 20:40 上传的云端备份哈希一致，它明明就是定稿打印件。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sweat
+                text: 对……哈希完全一致，纸稿只是打印出来的那一份。
+          - id: t47-s2
+            speaker: xu_qinglan
+            text: 报告末页被撕掉，无法证明宋知行认定了温书禾和邱明远。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份完整无缺，第 7 页明确写温书禾伪造验收、邱明远收 120 万回扣。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: shock
+                text: 云端第 7 页写得很清楚……两人名字都有。
+          - id: t47-s3
+            speaker: xu_qinglan
+            text: 报告上的签名是伪造的，宋知行不会那样签名。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 纸稿、云端哈希和宋知行笔迹样本三份一致，签名不是伪造。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我核对过三次，签名和哈希都对得上，是本人。
+          - id: t47-s4
+            speaker: xu_qinglan
+            text: 云端文件上传时间是案发后补传的，是有人栽赃。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 上传时间 20:40:12，案发在 21:30，服务器时间不可改；补传说法不成立。
+              - type: dialogue
+                speaker: xu_qinglan
+                emotion: sweat
+                text: 20:40 比案发早 50 分钟……不可能事后补传。
+        rules:
+          - statement: t47-s1
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份 20:40 上传，完整报告带哈希；纸稿骑缝章与哈希一致，纸稿不是草稿。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 我确认，纸稿与云端是同一份定稿。
+          - statement: t47-s2
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端报告第 7 页明确写温书禾伪造验收、邱明远收受 120 万，并计划在次日听证会公开。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 末页被撕反而说明有人想毁掉纸稿，但云端已经完整保存。
+          - statement: t47-s3
+            evidence: p87_review_report_draft
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 纸稿骑缝章、云端哈希与笔迹样本一致，说明纸稿就是宋知行签发的报告。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 没错，签名和纸稿都是真的。
+          - statement: t47-s4
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 服务器记录 20:40:12 由宋知行实名账号上传，早于 21:30 案发近 50 分钟。
+              - type: dialogue
+                speaker: xu_qinglan
+                text: 上传时间不可能被改，报告不是案发后伪造。
+      - type: testimony
+        id: t48
+        title: 档案员林墨证言 · 二十年前的验收单
+        speaker: archivist
+        health: 5
+        consult: 旧验收单真伪、签字人资格、消防通道改配重井与调档记录——核对二十年前的隐患如何被合法化。
+        intro:
+          - type: narration
+            text: 林墨把泛黄的验收单原件摊在证人席上，附页的配重井平面图让旁听席发出低低惊呼。
+        statements:
+          - id: t48-s1
+            speaker: archivist
+            text: 二十年前钟楼旧翼加固验收单早已销毁，档案室没有副本。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 宋知行从城建档案馆调出的验收单原件，签字人温书禾，日期在火灾前三天，这算销毁了吗？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 这是城建档案馆转来的原件……档案室确实有一份调档复印件。
+          - id: t48-s2
+            speaker: archivist
+            text: 验收单上温书禾只是实习记录员，不负责签字。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 签字栏写的是结构工程师温书禾，工程师编号 JG-0417，和今天证件一致，不是实习记录。
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 签字栏是工程师本人签名，编号也对得上。
+          - id: t48-s3
+            speaker: archivist
+            text: 消防通道改配重井是合法设计变更，有完整消防审批。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 验收单附页只有温书禾签字，没有消防审批签字；火灾时旧翼逃生口被封死。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 附页确实没有消防审批……只有温书禾的工程师签字。
+          - id: t48-s4
+            speaker: archivist
+            text: 宋知行从未调阅火灾旧档，报告内容只是猜测。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 调档登记显示宋知行三天前调走全部旧翼结构档案，并拍照写入云端报告。
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 我亲手办的调档……他调走了验收单、附图和检测回执。
+        rules:
+          - statement: t48-s1
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 验收单原件保存在城建档案馆，宋知行三天前调档；签字温书禾，日期火灾前三天，附页消防通道改成配重井。
+              - type: dialogue
+                speaker: archivist
+                text: 对，档案室留存复印件，原件没有被销毁。
+          - statement: t48-s2
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 签字栏是结构工程师温书禾，编号 JG-0417，与今日证件一致，不是实习记录员。
+              - type: dialogue
+                speaker: archivist
+                text: 她是正式签字工程师，不是实习记录。
+          - statement: t48-s3
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 附页设计变更只有温书禾签字，没有消防审批；消防通道被封成配重井。
+              - type: dialogue
+                speaker: archivist
+                text: 所以二十年前的事故不是意外，是验收时就埋下的。
+          - statement: t48-s4
+            evidence: p87_review_report_draft
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 宋知行调档后把验收单扫描件附进复核报告，纸稿骑缝章与云端备份一致。
+              - type: dialogue
+                speaker: archivist
+                text: 他确实调阅过，报告不是凭空猜测。
+      - type: testimony
+        id: t49
+        title: 重建项目主任邱明远证言 · 120 万与项目权限
+        speaker: qiu_mingyuan
+        health: 5
+        consult: 咨询费与回扣、温书禾资质、报告真伪与 21:30 视频会议——核对项目部在案子里的角色。
+        intro:
+          - type: narration
+            text: 邱明远把项目合同抱在胸前，坐进证人席时还在整理领带，额角却已经见汗。
+        statements:
+          - id: t49-s1
+            speaker: qiu_mingyuan
+            text: 海雾建工和钟楼重建项目没有关系，120 万只是正常咨询费。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 银行流水显示海雾建工分三笔各 40 万转入你亲属账户，备注“钟楼加固咨询费”，没有成果文件。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 那、那是亲属之间的借款……备注是财务写错了。
+          - id: t49-s2
+            speaker: qiu_mingyuan
+            text: 温书禾只是外聘工程师，项目部不知道她二十年前签过验收单。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 项目招标资质附件里就有那份旧验收单，签字人温书禾，你亲自收的附件。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 我、我没细看签名……附件是下面人整理的。
+          - id: t49-s3
+            speaker: qiu_mingyuan
+            text: 宋知行的复核报告是匿名伪造，不能说明工程有问题。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 云端 20:40 由宋知行实名账号上传，哈希与纸稿一致，还引用只有调查组见过的档案编号。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: shock
+                text: 20:40 就上传了……那确实不是案发后补的。
+          - id: t49-s4
+            speaker: qiu_mingyuan
+            text: 21:30 我在酒店和温书禾视频开会，她不可能在钟楼设机关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示温书禾 20:35 入塔、21:12 离塔；定时器 20:50 已经设好，21:30 她只需在酒店上线。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: shock
+                text: 20:50……她那时还在塔里！
+        rules:
+          - statement: t49-s1
+            evidence: p86_bribe_transfer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 海雾建工分三笔各 40 万转入你亲属个人账户，合计 120 万，备注钟楼加固咨询费，却无任何咨询成果。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sad
+                text: 是、是海雾建工让我以咨询费名义收的……我承认拿了钱。
+          - statement: t49-s2
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 招标资质附件就是二十年前验收单，签字温书禾、编号 JG-0417，附页把消防通道改成配重井。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 我收了附件却没核签字……是温书禾把旧验收单塞进资质包的。
+          - statement: t49-s3
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份 20:40:12 上传，完整报告附旧验收单扫描与 120 万流水，早于案发 50 分钟。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: shock
+                text: 报告是真的……温书禾看过吗？
+          - statement: t49-s4
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁与卷扬机日志显示温书禾 20:35 入塔、21:12 离塔，定时器 20:50 已设 21:30 自动落锤。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: shock
+                text: 她 21:15 到酒店，21:30 上线开会，但那时机关早就设好了！
+      - type: testimony
+        id: t50
+        title: 铸钟学徒凌小满证言 · 3 号漆与配重
+        speaker: ling_xiaoman
+        health: 5
+        consult: 配重底面血迹、3 号防锈漆、试钟权限与 21:30 声响——核对配重为何沾着漆与血。
+        intro:
+          - type: narration
+            text: 凌小满抱着一桶 3 号防锈漆的领用单，罐口还沾着没干透的灰蓝色漆皮。
+        statements:
+          - id: t50-s1
+            speaker: ling_xiaoman
+            text: 配重铁块只是普通配重，底面没有血迹，不可能是凶器。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 井口悬着的配重底面检出死者血迹、头发和颅骨组织，与后脑创口一致。
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sweat
+                text: 底面有血？我、我只看了侧面，没敢翻看底面……
+          - id: t50-s2
+            speaker: ling_xiaoman
+            text: 3 号防锈漆只给新钟外壳用，从没涂过配重。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 配重底面检出 3 号防锈底漆，与死者伤口一致；领用单三桶都签收在温书禾名下。
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sweat
+                text: 是温工说涂井架和配重……我按她的单子发的货。
+          - id: t50-s3
+            speaker: ling_xiaoman
+            text: 试钟程序只有我能启动，温工程师不会操作。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:50 修改任务是账号 wen_shuhe，21:08 控制室刷的是她工程师卡，她也有系统权限。
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: shock
+                text: 项目部给了温工最高权限，她还借走我的培训手册。
+          - id: t50-s4
+            speaker: ling_xiaoman
+            text: 21:30 我在工棚睡觉，什么也没听见。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 唐晚真听见配重井闷响，卷扬机日志 21:30:09 撞击停机，你当时在工棚吗？
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sad
+                text: 我听见“咣”的一声，以为是风没敢出去……
+        rules:
+          - statement: t50-s1
+            evidence: p77_counterweight
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 配重底面检出死者血迹、头发与颅骨组织，与颅骨创口吻合；它就是落下砸死宋知行的凶器。
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: sweat
+                text: 配重底面真的沾着那些东西……
+          - statement: t50-s2
+            evidence: p83_paint_rust
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 配重底面与伤口都有 3 号防锈底漆，3 号漆三桶由温书禾签收，用途写明井架与配重。
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 对，是温工领的漆。
+          - statement: t50-s3
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 控制室 21:08 刷温书禾工程师卡，21:10 联锁被旁路，之后定时器才能直落井底。
+              - type: dialogue
+                speaker: ling_xiaoman
+                text: 她有工程师卡和账号，能设定时器。
+          - statement: t50-s4
+            evidence: p80_hoist_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 卷扬机日志 21:30:04 下放、21:30:09 撞击停机、21:31:10 自动回卷。
+              - type: dialogue
+                speaker: ling_xiaoman
+                emotion: shock
+                text: 那声闷响就是配重砸下去……
+      - type: testimony
+        id: t51
+        title: 陪审员江听澜证言 · 十五人复核听证团
+        speaker: jiang_tinglan
+        health: 5
+        consult: 听证团收到的摘要、21:45 推人版本、温书禾的角色与最终辩论请求——核对十五票为何仍被误导。
+        intro:
+          - type: narration
+            text: 江听澜作为复核听证团成员走上证人席，手里攥着十五份相同的检方摘要。
+        statements:
+          - id: t51-s1
+            speaker: jiang_tinglan
+            text: 听证团收到的检方摘要完整无缺，十五名委员都准备投有罪票。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 摘要里没有定时器日志、云端报告和二十年前验收单，只有现场照片和尸检初稿，这叫完整？
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: sweat
+                text: 我们没看到定时器日志……摘要里确实只附了现场照片和初稿。
+          - id: t51-s2
+            speaker: jiang_tinglan
+            text: 摘要写沈青 21:42 入塔，21:45 把宋复核官推下配重井。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡时间 21:28 到 21:32，记录仪 21:30:09 静默；21:45 宋知行已经死亡十五分钟。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 21:30 就死了……那摘要为什么写 21:45？
+          - id: t51-s3
+            speaker: jiang_tinglan
+            text: 听证团不知道温书禾在二十年前验收单上签过字，她只是配合调查的工程师。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她是旧验收单签字人、3 号漆签收人、控制室工程师卡持有人，摘要却把她写成普通证人。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: sweat
+                text: 摘要里只写“项目工程师温某配合调查”……
+          - id: t51-s4
+            speaker: jiang_tinglan
+            text: 如果证据完整，我请求让十五名听证委员在最终辩论前重新听取全部证据。
+            press:
+              - type: dialogue
+                speaker: judge
+                text: 本庭准许。最终辩论前，十五名听证委员不得再接触检方单方摘要。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 请让十五票重新面对证据。
+        rules:
+          - statement: t51-s1
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份 20:40 已上传完整复核报告、旧验收单扫描和 120 万流水；检方摘要刻意删掉了这些。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 所以听证团只看到了被裁剪过的真相……
+          - statement: t51-s2
+            evidence: p78_autopsy_crush
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告写明死亡时间 21:28 至 21:32；21:42 沈青入塔时，宋知行早已遇害。
+              - type: dialogue
+                speaker: jiang_tinglan
+                text: 21:45 推人的时间线根本不成立。
+          - statement: t51-s3
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 二十年前验收单签字人温书禾，编号 JG-0417，附图把消防通道改成配重井。
+              - type: dialogue
+                speaker: jiang_tinglan
+                emotion: shock
+                text: 摘要故意隐去了她的名字和签字……
+      - type: testimony
+        id: t52
+        title: 司法鉴定人顾文博复审 · 血迹与配重
+        speaker: gu_wenbo
+        health: 5
+        consult: 钢索血迹、坠井创口、配重底面附着物与安全联锁——复审现场鉴定意见。
+        intro:
+          - type: narration
+            text: 顾文博再次站上证人席，把新出具的配重检验报告放在桌上，左手一直压着封皮。
+        statements:
+          - id: t52-s1
+            speaker: gu_wenbo
+            text: 钢索上的血是高速喷溅，说明沈青用钢索击打死者。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钢索血迹只在手握处接触附着，无喷溅无组织，颈部也无勒痕；这不是打击形成。
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sweat
+                text: 我重新看了血迹形态……只是接触血迹，不是打击喷溅。
+          - id: t52-s2
+            speaker: gu_wenbo
+            text: 死者后脑创口是坠落撞击井底地面形成。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 伤口受力由上向下，嵌着铁锈与防锈漆，井底地面没有这种成分；是被悬在上方的配重砸中。
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: shock
+                text: 确实是上方落物砸压，不是地面撞击。
+          - id: t52-s3
+            speaker: gu_wenbo
+            text: 配重铁块底面干净，没有死者痕迹。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 配重底面检出死者血迹、头发与颅骨组织，与伤口完全吻合，你漏检了底面。
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: sweat
+                text: 我只检查了侧面……底面确实有死者组织。
+          - id: t52-s4
+            speaker: gu_wenbo
+            text: 配重井防坠联锁正常，定时器绝不可能让配重直落井底。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 联锁日志 21:10 被切到检修旁路，控制室刷卡记录温书禾 21:08 进入、21:12 离开。
+              - type: dialogue
+                speaker: gu_wenbo
+                emotion: shock
+                text: 联锁被旁路……那定时器就能直接释放配重。
+        rules:
+          - statement: t52-s1
+            evidence: p76_bloody_cable
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钢索血迹是接触性附着，无喷溅、无组织，颈部无勒痕；沈青指纹在钢索外段，她只是拉人。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 我确认，钢索不是致命凶器。
+          - statement: t52-s2
+            evidence: p78_autopsy_crush
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 创口呈向下砸压的粉碎骨折，嵌铁锈与防锈漆，四肢无坠落骨折；不是高坠。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 死因是上方落物砸压，不是井底撞击。
+          - statement: t52-s3
+            evidence: p77_counterweight
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 30kg 配重底面沾着死者血迹、头发与颅骨组织，与创口一致。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 凶器就是配重铁块，我漏检了底面。
+          - statement: t52-s4
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 21:10 防坠联锁被切到检修旁路，21:08 到 21:12 温书禾工程师卡刷开控制室。
+              - type: dialogue
+                speaker: gu_wenbo
+                text: 联锁被旁路后，配重可以直落井底。
+      - type: testimony
+        id: t53
+        title: 前律师段思育证言 · 120 万回扣链
+        speaker: duan_siyu
+        health: 5
+        consult: 120 万流水、温书禾是否知情、复核报告与灭口动机——核对工程回扣与复核报告的联系。
+        intro:
+          - type: narration
+            text: 段思育穿着囚服被带上证人席，她看了一眼邱明远，把转账流水翻到亲属账户那一页。
+        statements:
+          - id: t53-s1
+            speaker: duan_siyu
+            text: 120 万是我个人向邱主任借的，和海雾建工无关。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 三笔转账都从海雾建工账户支出，备注“钟楼加固咨询费”，你个人能决定公司账？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sweat
+                text: 是邱主任让我走海雾建工的账……他说这样查不到。
+          - id: t53-s2
+            speaker: duan_siyu
+            text: 温书禾不知道回扣，她只负责技术。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 邱明远说 20:50 温书禾还在塔里；她若不知道回扣，为什么 20:40 报告上传后立刻设落锤？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: shock
+                text: 温书禾要我们帮她压下复核报告，说宋知行查到二十年前的验收单。
+          - id: t53-s3
+            speaker: duan_siyu
+            text: 复核报告只是宋知行个人猜测，没有证据。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 云端 20:40 上传完整报告，附旧验收单扫描与 120 万流水，哈希与纸稿一致。
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sweat
+                text: 报告里连转账流水都附了……那确实不是猜测。
+          - id: t53-s4
+            speaker: duan_siyu
+            text: 我从没把复核报告的事告诉温书禾。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那 20:50 温书禾为什么恰好修改试钟定时器？
+              - type: dialogue
+                speaker: duan_siyu
+                emotion: sad
+                text: 她知道宋知行查旧验收单……我什么都不知道。
+        rules:
+          - statement: t53-s1
+            evidence: p86_bribe_transfer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 海雾建工分三笔各 40 万转入邱明远亲属账户，合计 120 万，备注钟楼加固咨询费。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 是邱主任让我走的公司账，我承认。
+          - statement: t53-s2
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 温书禾就是二十年前验收单签字人，宋知行的复核报告已经认定她伪造验收，她有灭口动机。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 她怕报告公开，连邱主任也一起拉下水。
+          - statement: t53-s3
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份 20:40 上传，附旧验收单扫描、120 万流水和录音哈希，报告完整无缺。
+              - type: dialogue
+                speaker: duan_siyu
+                text: 报告是真的，温书禾必须阻止它公开。
+      - type: testimony
+        id: t54
+        title: 书记员陈静默证言 · 听证摘要换页
+        speaker: chen_jingmo
+        health: 5
+        consult: 听证摘要完整性、21:45 死亡时间来源、删改指令与当庭承认——复核书记员经手的摘要为何只剩单方说法。
+        intro:
+          - type: narration
+            text: 陈静默被法警带上证人席，她低头看着手里的十五份摘要，最上面那份还夹着替换页。
+        statements:
+          - id: t54-s1
+            speaker: chen_jingmo
+            text: 听证团收到的检方摘要是完整档案，没有删节。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 摘要没有定时器日志、云端报告和旧验收单，只有现场照片与尸检初稿；这些是谁让你删的？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 是邱主任让我只附现场照片和初稿……他说其余材料听证会前不必公开。
+          - id: t54-s2
+            speaker: chen_jingmo
+            text: 摘要里“沈青 21:45 推人”是法医初稿原话，没有改写。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 法医补充尸检报告已把死亡时间改为 21:28 到 21:32，摘要为什么还用旧时间？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 我按初稿抄的，没换新报告……死亡时间不该是 21:45。
+          - id: t54-s3
+            speaker: chen_jingmo
+            text: 我没有收任何人的钱改记录，都是按流程办事。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 按流程会把温书禾的名字删掉，只写成“项目工程师温某配合调查”？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sad
+                text: 我、我只是按邱主任的批注重排了摘要……
+          - id: t54-s4
+            speaker: chen_jingmo
+            text: 我承认按邱明远要求删掉了温书禾的验收单与控制室记录，把死亡时间写成 21:45。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 摘要删改直接影响十五名听证委员的判断，这一次你愿意当庭说明吗？
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sad
+                text: 我愿意当庭说明，摘要不是完整证据。
+        rules:
+          - statement: t54-s1
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份 20:40 上传完整复核报告、旧验收单与 120 万流水，检方摘要却全部删去。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sweat
+                text: 是邱主任让我删的，我承认摘要被删节。
+          - statement: t54-s2
+            evidence: p78_autopsy_crush
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 法医补充尸检报告写明死亡时间 21:28 至 21:32，21:45 旧时间与记录仪 21:30:09 静默矛盾。
+              - type: dialogue
+                speaker: chen_jingmo
+                text: 我按旧初稿抄的，正确死亡时间是 21:28 到 21:32。
+          - statement: t54-s4
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 听证摘要删掉了温书禾的旧验收单签字与控制室记录，只保留对沈青不利的现场照片。
+              - type: dialogue
+                speaker: chen_jingmo
+                emotion: sad
+                text: 我承认删改摘要，温书禾的名字是我按邱主任要求划掉的。
+      - type: testimony
+        id: t55
+        title: 鉴定所前所长罗文昭复审 · 二十年前的检测回执
+        speaker: luo_wenzhao
+        health: 5
+        consult: 二十年前检测回执、温书禾签字资格、旧验收单与复核报告——核对旧案隐患如何被鉴定所背书。
+        intro:
+          - type: narration
+            text: 罗文昭穿着囚服被带回证人席，他看了一眼旧验收单附页的检测回执，肩膀明显垮了下去。
+        statements:
+          - id: t55-s1
+            speaker: luo_wenzhao
+            text: 二十年前我只负责数据录入，没看过验收单，也没改过检测数据。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 验收单附页检测回执经办人是你罗文昭，混凝土强度被改成合格，是谁让你改的？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 是温书禾……她说只要把强度写成合格，验收就能过。
+          - id: t55-s2
+            speaker: luo_wenzhao
+            text: 温书禾当年只是实习工程师，不可能在验收单上签字。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 验收单签字栏工程师编号 JG-0417 就是温书禾，她挂靠正式资格签字，不是实习记录。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sweat
+                text: 她确实是签字工程师……我只是配合她改数据。
+          - id: t55-s3
+            speaker: luo_wenzhao
+            text: 这次重建工程，温书禾从没向我打听过旧验收单。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 宋知行 20:40 上传报告，20:50 定时器就被温书禾改掉；报告里附的正是你当年签的回执。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: shock
+                text: 她一定看到了旧回执，知道我保不住她……
+          - id: t55-s4
+            speaker: luo_wenzhao
+            text: 我愿意指认，二十年前温书禾伪造消防通道变更验收，我只改了混凝土强度数据。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你在狱中愿意作证，旧验收单和检测回执能够互相印证吗？
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sad
+                text: 能，签字和回执都是真的。
+        rules:
+          - statement: t55-s1
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 验收单附页检测回执经办人罗文昭，混凝土强度被改为合格；旧验收单原件与回执同档保存。
+              - type: dialogue
+                speaker: luo_wenzhao
+                emotion: sad
+                text: 是我改的数据，温书禾签的字。
+          - statement: t55-s2
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 验收单签字栏是结构工程师温书禾，编号 JG-0417，日期火灾前三天。
+              - type: dialogue
+                speaker: luo_wenzhao
+                text: 她是正式签字人，不是实习记录员。
+      - type: testimony
+        id: t56
+        title: 项目主任邱明远复审 · 回扣与摘要删改
+        speaker: qiu_mingyuan
+        health: 5
+        consult: 120 万性质、摘要删改指令、温书禾视频会议时间与旧验收单知情——拆解邱明远的每一句辩解。
+        intro:
+          - type: narration
+            text: 邱明远再次站上证人席，领带已经歪了；他不停看向旁听席，却不敢看温书禾。
+        statements:
+          - id: t56-s1
+            speaker: qiu_mingyuan
+            text: 120 万是海雾建工支付给鉴定所的检测费，不是回扣。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 收款账户是你亲属个人，分三笔各 40 万，海雾建工没有任何检测交付记录。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 那、那是给专家的咨询费……我承认走了私人账户。
+          - id: t56-s2
+            speaker: qiu_mingyuan
+            text: 我从没让陈静默删掉温书禾的名字，也没改过听证摘要。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 陈静默当庭证言与你批注的替换页都在，摘要删掉温书禾验收单、控制室记录，还把死亡时间写成 21:45。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 我只说摘要精简一点……是她自己理解错了。
+          - id: t56-s3
+            speaker: qiu_mingyuan
+            text: 温书禾 21:30 在酒店和我视频，不可能操作配重杀人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示温书禾 20:35 入塔、21:12 离塔；定时器 20:50 已设好，21:30 她只需在酒店上线。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: shock
+                text: 她 21:15 到酒店，21:30 上线……但她 20:50 还在塔里，我以为她只是加班。
+          - id: t56-s4
+            speaker: qiu_mingyuan
+            text: 我不知道二十年前消防通道被改成配重井，那时我还没入行。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 招标资质附件和 120 万回扣流水都在你手里，你至少知道验收单有问题。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sad
+                text: 我、我收钱时看过验收单……没想到会死人。
+        rules:
+          - statement: t56-s1
+            evidence: p86_bribe_transfer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 海雾建工分三笔各 40 万转入你亲属私人账户，合计 120 万，备注钟楼加固咨询费，没有成果文件。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sad
+                text: 我承认收了 120 万回扣。
+          - statement: t56-s2
+            evidence: p88_cloud_backup
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 云端备份 20:40 上传完整报告，而听证摘要删去定时器日志、报告与验收单；陈静默已当庭指认你。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 摘要是我让她删的……我怕报告公开查出回扣。
+          - statement: t56-s3
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 温书禾 20:35 入塔、21:12 离塔，20:50 修改定时器，21:08 进控制室；21:30 落锤时她已在酒店。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                text: 所以她根本不需要 21:30 在塔里……
+      - type: testimony
+        id: t57
+        title: 门卫老赵证言 · 21:42 入塔与 21:48 报警
+        speaker: guard
+        health: 5
+        consult: 温书禾离塔时间、沈青约见短信、报警时间与 21:30 门房视线——核对沈青进塔后的六分钟。
+        intro:
+          - type: narration
+            text: 老赵把门禁登记簿摊在证人席上，21:42 和 21:48 两行被红笔圈了出来。
+        statements:
+          - id: t57-s1
+            speaker: guard
+            text: 当晚只有温书禾和沈青进过钟楼，温工程师 20:45 就离开了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录温书禾 20:35 入塔、21:12 离塔，21:08 还进了控制室；她不是 20:45 走的。
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 我记错了，温工 21:12 才离塔。
+          - id: t57-s2
+            speaker: guard
+            text: 沈青 21:42 入塔时神色慌张，手里攥着旧图纸，肯定是去杀人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 宋知行 20:20 发短信约沈青 21:40 来取梁师傅旧图纸；她按约而来，不是预谋。
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 原来是宋复核官约她来的……我还以为她心虚。
+          - id: t57-s3
+            speaker: guard
+            text: 21:48 沈青跑出来喊“人掉进井里了”，我进去看见宋复核官已经没气了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 死亡时间 21:28 到 21:32，沈青 21:42 才进去，六分钟后就报警；她怎么在 21:45 推人？
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 21:45？那会儿沈青刚进塔三分钟，21:48 她就跑出来喊我，我一直和她在一起。
+          - id: t57-s4
+            speaker: guard
+            text: 唐晚真 21:30 听见闷响时，我正好在门房，没看见有人进出。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 控制室有独立侧门，工程师卡可以刷进，门房只登记正门。
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 对，控制室侧门不归门房管……工程师卡能直接进。
+        rules:
+          - statement: t57-s1
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁写明温书禾 20:35 入塔、21:12 离塔；沈青 21:42 才入塔、21:48 报警。
+              - type: dialogue
+                speaker: guard
+                text: 我确认，温工 21:12 才离开。
+          - statement: t57-s2
+            evidence: p90_shen_note
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 宋知行 20:20 发短信约沈青 21:40 到配重井，带梁师傅旧图纸；她是应约而来。
+              - type: dialogue
+                speaker: guard
+                text: 沈青手里那卷旧图纸就是宋复核官要的。
+          - statement: t57-s3
+            evidence: p78_autopsy_crush
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡时间 21:28 至 21:32，沈青 21:42 才入塔，她到的时候宋知行已遇害。
+              - type: dialogue
+                speaker: guard
+                text: 沈青进去不到六分钟就喊人，不可能杀人。
+          - statement: t57-s4
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 温书禾 21:08 刷工程师卡从控制室侧门进入，21:10 旁路联锁，21:12 离开。
+              - type: dialogue
+                speaker: guard
+                text: 侧门确实不用经过门房……
+      - type: testimony
+        id: t58
+        title: 多证人同席 · 温书禾与邱明远的视频会议
+        speaker: wen_shuhe
+        witnesses:
+          - id: wen_shuhe
+            name: 温书禾
+          - id: qiu_mingyuan
+            name: 邱明远
+        health: 5
+        consult: 视频会议时间、手机上线、定时器权限、工程师卡与 20:50 行踪——同席核对两人的不在场证明。
+        intro:
+          - type: narration
+            text: 温书禾与邱明远被同时传回证人席：温书禾把手机放在桌上，邱明远却一直没敢碰自己的手机。
+        statements:
+          - id: t58-s1
+            speaker: qiu_mingyuan
+            witness: qiu_mingyuan
+            text: 21:30 视频会议我和温工全程在线，她一步也没离开酒店。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 会议只要求 21:30 上线；门禁显示温书禾 21:12 离塔，21:15 到酒店，21:30 上线。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 她 21:15 到酒店，21:30 上线……中间确实没离开，但 20:50 她还在塔里。
+          - id: t58-s2
+            speaker: wen_shuhe
+            witness: wen_shuhe
+            text: 21:30 我在酒店房间用手机上线，房间摄像头能证明我没出去。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 21:30 你确实在酒店，可 20:50 修改定时器、21:08 刷控制室、21:10 旁路联锁都发生在你离塔之前。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我、我 20:50 只是在测试试钟程序。
+          - id: t58-s3
+            speaker: qiu_mingyuan
+            witness: qiu_mingyuan
+            text: 定时器程序只有祁刻会改，温工只负责图纸。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:50 修改日志账号 wen_shuhe，21:08 控制室刷温书禾工程师卡，21:10 联锁被旁路。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                emotion: sweat
+                text: 工程师卡在温工手里……
+          - id: t58-s4
+            speaker: wen_shuhe
+            witness: wen_shuhe
+            text: 我 20:50 已经离开控制室，不可能修改定时器。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示你 21:12 才离塔，20:50 你还在塔内；定时器日志账号就是 wen_shuhe。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: 我……我回去拿图纸时顺手点了确认。
+        rules:
+          - statement: t58-s1
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁显示温书禾 20:35 入塔、21:12 离塔；21:30 上线只证明她不在现场，不证明她没设机关。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                text: 对，她 21:12 才离开……
+          - statement: t58-s2
+            evidence: p79_trial_timer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 试钟定时器 20:50 由账号 wen_shuhe 修改为 21:30 释放、21:31 回卷；她设好程序才去酒店上线。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我只是……测试程序。
+          - statement: t58-s3
+            evidence: p85_safety_bypass
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 控制室 21:08 刷温书禾工程师卡进入、21:12 离开；21:10 防坠联锁切到检修旁路。
+              - type: dialogue
+                speaker: qiu_mingyuan
+                text: 卡一直在温工身上……
+          - statement: t58-s4
+            evidence: p89_access_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁记录温书禾 21:12 才离塔，20:50 仍在塔内；账号与工程师卡都在她手里。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sad
+                text: 我承认 20:50 我还在塔里。
+      - type: testimony
+        id: t59
+        title: 被告沈青证言 · 约见短信与井底救人
+        speaker: shenqing
+        health: 5
+        consult: 约见短信、救人经过、试钟程序与配重滴血——还原沈青 21:42 入塔后的六分钟。
+        intro:
+          - type: narration
+            text: 沈青站上被告席，手上的血迹已经洗净，袖口还留着井壁铁锈擦出的暗红。
+        statements:
+          - id: t59-s1
+            speaker: shenqing
+            text: 我 21:42 按宋复核官短信到钟楼，他说要给我看梁师傅旧图纸，不是我去杀他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 短信 20:20 发出、约 21:40 到配重井；门禁 21:42 入塔，完全对得上。
+              - type: dialogue
+                speaker: shenqing
+                text: 我进门就听见井里有响动，跑过去看见宋复核官倒在井底。
+          - id: t59-s2
+            speaker: shenqing
+            text: 我下到井底想拉他上来，手上和钢索才沾了血；我没有推他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钢索血迹只是接触性附着，无喷溅无勒痕；创口是上方落锤砸压，和你的救人经过一致。
+              - type: dialogue
+                speaker: shenqing
+                text: 我摸到他时已经没有呼吸，头顶配重还在轻轻晃。
+          - id: t59-s3
+            speaker: shenqing
+            text: 我根本不会操作试钟定时器，也不知道什么云端复核报告。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:40 报告已上传，20:50 定时器被温书禾账号修改，你 21:42 才进塔，所有操作都早于你。
+              - type: dialogue
+                speaker: shenqing
+                text: 我进塔时配重井已经自动回卷，井口挂着“检修中”。
+          - id: t59-s4
+            speaker: shenqing
+            text: 我在井底抬头看见悬在井口的配重底面滴血，才明白是它掉下来砸了人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么不碰配重？
+              - type: dialogue
+                speaker: shenqing
+                emotion: sad
+                text: 它悬在六米高，我够不到，只敢拉钢索。
+        rules:
+          - statement: t59-s1
+            evidence: p90_shen_note
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 宋知行 20:20 发短信约沈青 21:40 到配重井取旧图纸，沈青 21:42 入塔，她是应约而来。
+              - type: dialogue
+                speaker: shenqing
+                text: 短信还在我手机里，是宋复核官约我来的。
+          - statement: t59-s2
+            evidence: p76_bloody_cable
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钢索血迹接触性附着，无喷溅无勒痕；沈青指纹在钢索外段，是拉人留下的。
+              - type: dialogue
+                speaker: shenqing
+                text: 我真的只是想拉他上来。
+          - statement: t59-s3
+            evidence: p79_trial_timer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 定时器 20:50 被温书禾账号改好，沈青 21:42 才入塔，不可能操作。
+              - type: dialogue
+                speaker: shenqing
+                text: 我什么程序都不会。
+          - statement: t59-s4
+            evidence: p77_counterweight
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 配重底面检出死者血迹、头发与颅骨组织，与创口吻合，沈青抬头看见的血滴来自配重。
+              - type: dialogue
+                speaker: shenqing
+                emotion: shock
+                text: 所以我看到的是凶器在滴血……
+      - type: testimony
+        id: t60
+        title: 结构工程师温书禾终审 · 验收单与落锤复位
+        speaker: wen_shuhe
+        health: 5
+        consult: 旧验收单签名、配重血迹、21:30 不在场与复核报告动机——拆解温书禾最后的防线。
+        intro:
+          - type: narration
+            text: 温书禾再次站上证人席，工程师证已经被证物袋封住；她盯着地面，双手交握到指节发白。
+        statements:
+          - id: t60-s1
+            speaker: wen_shuhe
+            text: 二十年前验收单上的签字是伪造的，我从没签过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 签字栏编号 JG-0417 与你今日证件一致，罗文昭当庭指认你签字，并承认配合改数据。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我……我当年只是挂靠资格签字，没想到消防通道会封死。
+          - id: t60-s2
+            speaker: wen_shuhe
+            text: 配重底面血迹是死者坠井时溅上去的，不是落锤造成。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检是向下砸压骨折，伤口嵌铁锈漆屑；记录仪 21:30:09 撞击后静默，配重底面还有颅骨组织。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: 那是他撞到悬在井口的配重……不是我放的！
+          - id: t60-s3
+            speaker: wen_shuhe
+            text: 21:30 我在酒店视频会议，定时器只是白天测试留下的自动任务。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:50 账号 wen_shuhe 修改任务并启用 21:30 释放；21:08 刷控制室，21:10 旁路联锁，21:12 离塔。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 我只是想测试新钟……我没想杀他。
+          - id: t60-s4
+            speaker: wen_shuhe
+            text: 宋知行的复核报告只是草稿，我没有动机杀他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:40 云端报告认定你伪造验收、点名你和 120 万回扣，次日听证会公开；你 20:50 就设了落锤。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: 报告公开我就完了……项目、资格、二十年前的事全都会翻出来。
+          - id: t60-s5
+            speaker: wen_shuhe
+            text: 我承认定时器是我设的，但沈青也进了塔，凭什么只抓我！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 沈青 21:42 才入塔，宋知行 21:30 已遭落锤；你 20:50 设程序、21:08 旁路联锁、21:12 离塔，约见短信只是你利用的替罪羊。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: ……我明明算好了每一步。
+        rules:
+          - statement: t60-s1
+            evidence: p84_old_acceptance
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 验收单签字人温书禾，编号 JG-0417 与今日证件一致；罗文昭指认你让他改混凝土强度。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sad
+                text: 签字……是我签的。
+          - statement: t60-s2
+            evidence: p78_autopsy_crush
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 创口是向下砸压粉碎骨折，嵌铁锈与 3 号防锈漆；配重底面沾着死者颅骨组织，是落锤不是坠井。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sad
+                text: 我只是想让他闭嘴……
+          - statement: t60-s3
+            evidence: p79_trial_timer
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 20:50 账号 wen_shuhe 修改定时器：21:30 释放、21:31 回卷；21:10 联锁被旁路，21:12 你才离塔。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: sweat
+                text: 程序是我设的……
+          - statement: t60-s4
+            evidence: p88_cloud_backup
+            turnabout: A49
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！云端报告 20:40 已上传，完整认定你伪造二十年前验收、邱明远收 120 万回扣，并将在次日听证会公开。
+              - type: dialogue
+                speaker: suye
+                text: 你 20:50 就改了定时器，20:55 又确认报告无法撤回；杀宋知行不是争执，是灭口。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: 他要把二十年前的事全翻出来……我好不容易才爬到今天！
+              - type: dialogue
+                speaker: judge
+                text: 复核报告、旧验收单与 120 万回扣形成灭口动机，记录在案。
+          - statement: t60-s5
+            evidence: p81_review_recorder
+            turnabout: A50
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！记录仪 21:30:09 撞击后静默，沈青 21:42 才入塔；你 20:50 设落锤、21:08 旁路联锁、21:12 离塔去酒店上线，用短信把沈青引来当替罪羊。
+              - type: dialogue
+                speaker: suye
+                text: 20:50 定时器、21:05 争执录音、21:08 工程师卡、21:10 联锁旁路、21:30 落锤、21:31 回卷、21:42 沈青入塔、21:48 报警——每一步都有证据。
+              - type: dialogue
+                speaker: wen_shuhe
+                emotion: shock
+                text: 不……我算好了 21:30 在酒店，谁也不会查到我……
+              - type: dialogue
+                speaker: judge
+                text: 完整时间线成立。现在进入最终辩论。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行最终辩论。十五名听证委员仍被“21:45 推人、钢索凶器、意外坠井”的摘要影响，请让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。本次复核听证团共十五票，请辩护方开始最终辩论。
+      - type: mechanism
+        id: m_c10_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】复核听证团十五票仍相信“沈青 21:45 推人、钢索是凶器、配重意外坠落”。指出五组矛盾，翻转全部 15 票。
+        votes: 15
+        consult: 五组矛盾：死亡时间与入塔记录、钢索与配重创口、定时器与卷扬机、温书禾真实身份、复核报告与 120 万动机。
+        rounds:
+          - prompt: 第一组矛盾：沈青真的能在 21:45 推人吗？
+            correct:
+              - d1
+            votes: 3
+            targets:
+              - id: d1
+                name: 沈青 21:42 才入塔；尸检死亡 21:28—21:32；记录仪 21:30:09 静默；21:48 已报警
+              - id: d2
+                name: 沈青 21:42 入塔后与宋知行争执到 21:45 才推人
+              - id: d3
+                name: 门卫 21:45 看见沈青站在井口
+            success:
+              - type: narration
+                text: 翻转 3 票：宋知行 21:30 已遭落锤，沈青 21:42 才入塔、21:48 报警，21:45 推人完全不成立。
+          - prompt: 第二组矛盾：凶器是染血钢索，还是悬在井口的配重？
+            correct:
+              - d4
+            votes: 3
+            targets:
+              - id: d4
+                name: 颅骨向下砸压骨折、嵌铁锈与 3 号漆；配重底面有死者血迹与颅骨组织；钢索仅接触血、无勒痕
+              - id: d5
+                name: 钢索沾血所以是凶器，死者被勒颈后推下井
+              - id: d6
+                name: 死者高坠撞击井底，四肢骨折
+            success:
+              - type: narration
+                text: 翻转 3 票：创口与配重底面吻合，钢索只是沈青救人时沾血；死因是 30kg 配重从六米高处落下。
+          - prompt: 第三组矛盾：配重为什么会自动落下又复位？
+            correct:
+              - d7
+            votes: 3
+            targets:
+              - id: d7
+                name: 20:50 温书禾账号设 21:30 释放、21:31 回卷；21:08 刷控制室；21:10 旁路联锁；21:12 离塔
+              - id: d8
+                name: 沈青在井口手动按下落锤按钮
+              - id: d9
+                name: 旧钟自己报时，配重意外坠落
+            success:
+              - type: narration
+                text: 翻转 3 票：定时器、控制室刷卡、联锁旁路与卷扬机日志全部指向温书禾，她在 21:12 离塔前设好 21:30 的自动化落锤。
+          - prompt: 第四组矛盾：温书禾只是普通外聘工程师吗？
+            correct:
+              - d10
+            votes: 3
+            targets:
+              - id: d10
+                name: 二十年前验收单签字人 JG-0417；3 号漆签收人；复核记录仪 21:05 声纹吻合 98.7%
+              - id: d11
+                name: 温书禾只负责图纸，没签过验收单也没进控制室
+              - id: d12
+                name: 21:05 争执是沈青的声音，温书禾在酒店
+            success:
+              - type: narration
+                text: 翻转 3 票：温书禾是旧验收单签字人、3 号漆签收人、控制室工程师卡持有人，21:05 争执声纹就是她。
+          - prompt: 第五组矛盾：宋知行的复核报告与 120 万回扣，能否证明灭口动机？
+            correct:
+              - d13
+            votes: 3
+            targets:
+              - id: d13
+                name: 20:40 云端报告完整，认定温书禾伪造验收、邱明远收 120 万，次日听证会公开；20:50 定时器被改
+              - id: d14
+                name: 复核报告是案发后伪造的匿名材料
+              - id: d15
+                name: 温书禾与工程款无关，没有杀人动机
+            success:
+              - type: narration
+                text: 翻转 3 票：报告早于案发 50 分钟上传，附旧验收单与 120 万流水；报告一旦公开，温书禾的资格、工程与二十年前旧案全部崩塌。
+        success:
+          - type: narration
+            text: 十五票全部翻转。听证席上，十五份被删节的检方摘要被依次合上；宋知行的复核报告与配重井时间线成为最终复核依据。
+      - type: verdict
+        result: not_guilty
+        title: 沈青无罪，温书禾伪造验收、故意杀人与邱明远受贿并案追诉
+        text: 本庭宣判：一、被告沈青无罪，当庭释放；二、温书禾犯故意杀人罪、伪造工程验收文件罪，移交检察机关并案追诉，撤销其结构工程师执业资格；三、邱明远收受海雾建工 120 万元回扣、指使删改复核听证摘要，以受贿罪、妨害作证罪并案追诉；四、海雾建工 120 万元回扣依法追缴，钟楼旧翼重建工程停工复核；五、罗文昭就二十年前检测数据造假另案追加起诉，陈静默、段思育、顾文博伪证行为继续另案处理。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 时间可以被预设，摘要可以被删节，但死者的最后感官与每一份原始证据，都会在钟声落下前把真相留下来。闭庭。
+      - type: dialogue
+        speaker: wen_shuhe
+        emotion: shock
+        text: 我算好了 21:30 在酒店……怎么会漏掉他手里的记录仪……
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对沈青的起诉……十五票我原以为只是形式，原来每一票都要重新面对证据。
+      - type: dialogue
+        speaker: shenqing
+        emotion: sad
+        text: 宋复核官约我来取梁师傅的旧图纸，我却只来得及看见配重底面的血……
+      - type: dialogue
+        speaker: suye
+        text: 你拉住了那根钢索，也替宋知行留住了 21:30 的回声。真相不是第十口钟，是每一份没被改写的记录。
+      - type: goto
+        scene: epilogue
+
   - id: epilogue
-    title: 尾声 · 被归还的记忆
+    title: 尾声 · 第十钟的回声
     music: victory
     background: bellroom
-    day: 19
+    day: 22
     location: 钟楼 · 清晨
     steps:
       - type: narration
-        text: 清晨的钟楼没有钟声。沈青把旧时针放回钟面，指针重新开始走动。
+        text: 清晨的钟楼没有钟声。沈青把修复好的旧图纸放回钟楼展柜，纸页上还留着宋知行用铅笔标出的验收日期。
       - type: dialogue
         speaker: shenqing
         text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。
       - type: dialogue
         speaker: suye
-        text: 现在它真的响了。这一次，是新的时间。
+        text: 现在它真的响了。旧案、假钟、机芯、伪证链、十二票和第十钟，每一记回声都找到了源头。
       - type: dialogue
         speaker: archivist
-        text: 档案室会重新清点缺页。那卷蜡筒，也会作为证物保存下去。
+        text: 宋复核官的云端报告、旧验收单和复核记录仪，会一起收进档案室。被删掉的摘要，也附在卷宗最后。
       - type: dialogue
         speaker: ling_xiaoman
-        text: 新钟会重新开炉。梁师傅教我的配比，我一克都不会改。
+        text: 新钟会重新开炉。梁师傅教我的配比，我一克都不会改；钟楼的配重井也会按新标准重造。
       - type: dialogue
         speaker: judge
-        text: 二十年前的旧案、假钟、古钟机芯、伪证链与证物库命案都已宣判。下一次钟响，会是真正的铜声。
+        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案与钟楼配重井案都已宣判。下一次钟响，会是真正的铜声。
       - type: dialogue
         speaker: fang_zhiwei
-        text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室。
+        text: 旧翼会重建。那块写着“第五页”的修复板，我想留给法院档案室，也留给所有不肯被改写的记录。
       - type: dialogue
         speaker: qi_ke
-        text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人。
+        text: 古钟的机芯重新校准了。从今天起，23:00 的那一声由我亲手敲，不再借给任何人，也不再被程序预设。
       - type: dialogue
         speaker: jiang_tinglan
-        text: 陪审团的评议记录恢复了原页，乔师傅的助听记录器也会收进档案室。他最后听见的话，终于有人替他说完。
+        text: 陪审团和复核听证团都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪，都会有人替他们保存。
       - type: dialogue
         speaker: archivist
-        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录，都会一起保存。被改写的记忆，也终于有了原件。
+        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希，都会一起保存。被改写的记忆，也终于有了原件。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至九章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至十章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
-        text: >-
-          清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；
-          第五页复写纸被收进法院档案室，钟楼旧翼开始重建。
-          铁胎假钟、融冰延时与伪证链案相继审结，闻守时的原装摆陀归还钟楼。
-          证物保管员乔振的临终记忆经五感重建得以还原，罗文昭伪造评议记录、收买陪审团并杀人，被并案追诉；
-          陪审团十二票在最终辩论中全部翻转，江听澜无罪。
-          剧情线 A《钟塔回声》第一至九章 完。
+        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。温书禾、邱明远与二十年前的验收黑幕被并案追诉，沈青无罪。剧情线 A《钟塔回声》第一至十章 完。

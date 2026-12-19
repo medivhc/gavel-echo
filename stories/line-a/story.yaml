@@ -15548,6 +15548,7 @@ scenes:
                 text: 那是合法商业收入，你们没有证据证明我杀人！
       - type: dialogue
         speaker: judge
+        fx: gavel
         text: 第一日庭审到此结束。明日继续审理仿铸凸轮来源、石青手套纤维与闰日基金去向。
       - type: goto
         scene: trial13_day2

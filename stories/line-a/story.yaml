@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 十二章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响十二层反转，60 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40/45/50/55/60 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 十三章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响 / 闰日十三响十三层反转，65 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45/50/55/60/65 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至十二章 · 回声钟楼密室
+  subtitle: 第一至十三章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 9
+  version: 10
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -24,7 +24,8 @@ meta:
     第九章证物保管员死在证物库，陪审员的临终指认与十二票判决，都源于被药物和谎言改写的记忆；
     第十章钟楼重建夜，特派复核官倒在配重井下，二十年前的验收单、定时落锤与十五票复核听证，敲响最后一记回声；
     第十一章潮汐钟揭幕前夜，遗产审计官溺死在虹吸放水的钟室，倒走的钟针、双层钟铭与九票遗产听证，揭开纪氏代管渔会公产的最后回声；
-    第十二章百年守夜礼零点，守夜礼总监死在守夜钟室，零点广播的十二响、被拆下的第十二响凸轮与 22:17 彩排带，牵出 300 万钟声版权费与十二票最终辩论。
+    第十二章百年守夜礼零点，守夜礼总监死在守夜钟室，零点广播的十二响、被拆下的第十二响凸轮与 22:17 彩排带，牵出 300 万钟声版权费与十二票最终辩论；
+    第十三章闰日零点，历钟馆长死在报时锤下，两处后脑伤、停摆怀表与仿铸第 366 齿凸轮，牵出 400 万修复基金、私铸纪念章与十三票最终辩论。
 
 characters:
   - id: suye
@@ -426,6 +427,94 @@ characters:
       - 罗岐
       - 夜巡罗
 
+  - id: ji_heng
+    name: 历钟馆长季衡
+    color: '#c8b06a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3b382f'
+      accent: '#c8b06a'
+      skin: '#d9ae86'
+    aliases:
+      - 季馆长
+      - 季衡
+      - 季总监
+  - id: yu_zhou
+    name: 历钟学徒俞舟
+    color: '#8fc0c8'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#3c4a52'
+      accent: '#8fc0c8'
+      skin: '#f0c9a8'
+    aliases:
+      - 俞舟
+      - 小俞
+      - 被告俞
+  - id: qin_shu
+    name: 史料部主任秦疏
+    color: '#b696c8'
+    side: right
+    art:
+      kind: portrait
+      hair: bun
+      accessory: glasses
+      outfit: '#383242'
+      accent: '#b696c8'
+      skin: '#e6c3a0'
+    aliases:
+      - 秦主任
+      - 秦疏
+      - 秦编目
+  - id: wen_chi
+    name: 天文历算师温池
+    color: '#9fb8d0'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#2f3c4a'
+      accent: '#9fb8d0'
+      skin: '#e6c3a0'
+    aliases:
+      - 温历算
+      - 温池
+      - 温老师
+  - id: shi_yan
+    name: 铜字修复师石岩
+    color: '#c49a6c'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: beard
+      outfit: '#423a32'
+      accent: '#c49a6c'
+      skin: '#d9ae86'
+    aliases:
+      - 石师傅
+      - 石岩
+      - 铜字修复师
+  - id: yao_ling
+    name: 司钟生姚铃
+    color: '#d0b08a'
+    side: left
+    art:
+      kind: portrait
+      hair: long
+      outfit: '#45404a'
+      accent: '#d0b08a'
+      skin: '#f0c9a8'
+    aliases:
+      - 姚铃
+      - 小姚
+      - 司钟生
 backgrounds:
   - id: courtroom
     name: 海雾镇旧法院 · 第三法庭
@@ -1477,6 +1566,118 @@ evidence:
       kind: document
       palette: '#a0784f'
 
+  - id: p121_leap_scene
+    name: 天历钟室现场照片
+    desc: 季衡倒在第十三响报时锤下，后脑有两处方向不同的伤痕；十三齿锁轮滚在俞舟膝边，史料部侧门虚掩。
+    detail: "位置：钟楼地下天历钟室北侧，季衡头朝报时锤基座倒伏；报时锤停在下落位，锤面平阔直径 12 厘米。\n伤痕：后枕左侧有一处直径 5 厘米的弧形凹陷，边缘呈十三齿咬合状；后枕右侧另有一处宽 12 厘米的浅平面压痕。\n血迹：弧形伤口周围有大片生活性出血；平面压痕边缘几乎无出血，仅见少量死后渗染。\n人物：俞舟跪在尸体旁，手上沾血，十三齿锁轮滚在她膝边；工具袋与历钟校准尺在门边未打开。\n门：史料部侧门虚掩，门内地面有新鲜青铜屑与石青色绒布纤维。"
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: p122_autopsy_leap
+    name: 季衡尸检补充报告
+    desc: 死亡窗口 23:12—23:28，最可能 23:20；致命伤为十三齿弧形凹陷，00:00 平面压痕完全无生活反应，系死后形成。
+    detail: "死亡时间：依尸斑、胃排空、血凝块与怀表停摆，推定 23:12—23:28，最可能 23:20。\n致命伤：后枕弧形凹陷伴十三处齿状压痕，颅骨粉碎、脑组织挫伤并大量出血，系 2.1 公斤十三齿青铜锁轮猛击形成，伤后迅速丧失意识。\n第二次伤痕：后枕偏右宽 12 厘米浅平面压痕，骨裂边缘无出血、无白细胞浸润，是死后受到报时锤下落撞击形成，不构成死因。\n附着物：衣领与伤口周围粘有石青色绒毛纤维、青铜屑与煤油清洗剂残留。"
+    art:
+      kind: document
+      palette: '#74a6a6'
+  - id: p123_leap_lock_wheel
+    name: 十三齿闰日锁轮
+    desc: 2.1 公斤青铜锁轮，轮缘十三齿与致命伤完全咬合；轮缘有死者血迹，手柄被擦净并沾石青绒纤维。
+    detail: "形制：天历钟闰日锁轮盘，直径 14 厘米，厚 3 厘米，重 2.1 公斤；轮缘均匀分布十三枚梯形锁齿。\n血迹：第三至第五齿间嵌有季衡血迹、毛发与脑组织，与弧形伤口十三处压痕逐一吻合。\n指纹：手柄中段被煤油擦拭干净，无新鲜指纹；轮缘有俞舟在发现尸体后搬动时留下的指纹，仅限轮盘外缘。\n附着物：手柄擦拭痕粘有石青色绒毛纤维与煤油清洗剂，与史料部编目手套材质一致。"
+    art:
+      kind: wrench
+      palette: '#c8a24c'
+  - id: p124_hammer_mark
+    name: 报时锤二次撞击鉴定
+    desc: 00:00 第十三响报时锤按程序下落，平面锤面只造成死后浅压痕，无出血；死者在此之前已死于十三齿锁轮。
+    detail: "报时锤：重 6.5 公斤，平面圆盘直径 12 厘米，只在闰年闰日 00:00 第十三响时下落击钟。\n程序：机芯记录 00:00 第十三响完整完成，锤击位置比正常击钟位低 18 厘米，正落在已倒伏的季衡后脑。\n鉴定：锤面沾有季衡头发与少量死后渗血，无喷溅、无血凝块，与尸检“无生活反应”一致。\n结论：00:00 报时锤不是死因；凶手把死者移到锤下落位并拔去保险销，意图伪装成闰日机关事故。"
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p125_victim_watch
+    name: 季衡的怀表
+    desc: 怀表停在 23:20:14，表壳侧有撞击凹痕，齿轮卡死在摆轮处；与尸检推定死亡时刻吻合。
+    detail: "外观：黄铜猎壳怀表，表壳左侧有新撞击凹痕，表镜未碎。\n停摆：指针停在 23:20:14，摆轮轴受横向冲击卡死；机芯鉴定为外力撞击瞬间停摆，非发条耗尽。\n位置：季衡马甲内袋，表链仍扣在扣眼；凹痕方向与他向后倒向报时锤基座的方向一致。\n对照：天历钟机芯日志 23:20 无报时动作，怀表时间与尸检死亡窗口吻合。"
+    art:
+      kind: clock
+      palette: '#c8a24c'
+  - id: p126_clock_cycle_log
+    name: 天历钟机芯运行日志
+    desc: 23:22:08 有人手动拔除“闰日锤保险销”；00:00 第十三响正常完成；23:12—23:31 校准模式由史料部侧门钥匙开启。
+    detail: "23:10 季衡开启校准模式，记录正常。\n23:22:08 闰日锤保险销由手动旋钮拔出，旋钮位于历钟室内部北侧，需在机芯旁操作；日志状态“保险解除”。\n23:31 校准模式由史料部侧门钥匙关闭。\n00:00:00 第十三响报时程序完成：闰日凸轮触发，报时锤下落一次；机芯无故障、无录音回放模块。\n备注：俞舟的主门维修卡 00:01:25 才首次刷入，未操作过保险销。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p127_leap_cam_366
+    name: 第366齿闰日凸轮（仿铸）
+    desc: 天历钟上装的是仿铸凸轮：只有 365 齿，材质含锡过高、无原铸印记，边缘毛刺与季衡指甲划痕。
+    detail: "外观：黄铜圆盘直径 9 厘米，外缘刻度标“366”，实际清点仅 365 齿，缺一枚闰日触发齿。\n材质：锡含量超标，硬度低于原铸件，齿面有机器冲压毛刺，无“海雾铸钟所·闰”阴文印记。\n发现：已装在闰日轴上，由机芯日志 00:00 仍能触发说明此前被人用备用连杆强改；季衡工作台放大镜下留有他新近刮下的锡铜屑。\n对照：仿铸编号与“海雾仿古工艺厂”订单一致。"
+    art:
+      kind: clock
+      palette: '#9aa6b2'
+  - id: p128_original_leap_cam
+    name: 原铸闰日凸轮
+    desc: 真品 366 齿，带“海雾铸钟所·闰”印记，藏在秦疏史料部档案柜暗格；齿面有百年磨损与真品编号。
+    detail: "形制：原铸青铜闰日凸轮，直径 9 厘米，366 齿齐全，第十二与第一齿之间多一枚闰日触发齿。\n印记：内圈阴刻“海雾铸钟所·闰”与编号 366-01，铜色深沉，齿面百年运行磨痕自然。\n发现：史料部档案柜“民国二十三年编目”暗格，柜钥匙由秦疏保管；暗格内还垫着石青色编目绒布。\n价值：博物馆定级为百年历钟核心原件，修复专项基金 400 万即围绕其复制与保护拨付。"
+    art:
+      kind: wrench
+      palette: '#c8a24c'
+  - id: p129_foundry_order
+    name: 仿铸订单与铜料单
+    desc: “海雾仿古工艺厂”承制十二枚仿铸闰日凸轮，联系人秦疏，定金由秦疏个人账户支付；铜料含锡超标。
+    detail: "订单：仿铸闰日凸轮 12 枚，要求“外观做旧、不刻原铸印记、齿数按图样”，交期 20 天前。\n联系人：秦疏（史料部主任），送货地址为史料部编目室；定金 6 万元由秦疏个人银行卡支付。\n铜料单：锡铅黄铜锭，硬度低于原铸青铜；余料与天历钟上仿铸凸轮成分一致。\n备注：季衡 23:05 通告草稿写明“已确认馆藏原件被调换，仿件来源待查”。"
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: p130_fund_ledger
+    name: 400万历钟修复基金流水
+    desc: 400 万专项基金分三笔拨给“疏影文化”，无修复成果；另有闰日纪念章预售款 180 万进入秦疏关联账户。
+    detail: "拨款：市文化遗产专项 400 万元分三笔拨付“疏影文化发展有限公司”，合同约定用于原铸闰日凸轮保护与天历钟数字化。\n实际控制人：疏影文化股东与法定代表人虽为他人，银行授权与收款 U 盾均由秦疏保管。\n凭证：所谓修复成果照片系翻拍旧档案，发票金额与铜料单、工时单不符。\n预售：百年闰日纪念铜章预售 3000 枚，单价 600 元，预售款 180 万进入同一关联账户。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p131_side_door_log
+    name: 史料部侧门与历钟室门禁
+    desc: 秦疏持史料部侧门钥匙 23:12:40 进入历钟室、23:31:10 离开；俞舟主门维修卡 00:01:25 才刷入；期间无第三人。
+    detail: "侧门（史料部—历钟室）：23:12:40 秦疏钥匙芯片进入，23:31:10 离开；侧门内侧地面检出新鲜青铜屑与石青绒布纤维。\n正门：俞舟维修卡 00:01:25 进入，00:05 与门卫一同离开；此前整晚无正门记录。\n机芯校准模式：23:10—23:31，由季衡开启、秦疏侧门钥匙关闭，与侧门时间一致。\n结论：23:12—23:31 历钟室内除季衡外只有秦疏。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p132_audit_notice
+    name: 季衡拟发的文物鉴定通告
+    desc: 23:06 完稿：停止发行仿铸闰日凸轮与纪念章、冻结 400 万基金、00:05 公布鉴定并移交检方；附仿件与真品照片。
+    detail: "落款：天历钟馆长季衡，23:06 电子稿与手写签名均在同一文档。\n内容：一、馆藏原铸闰日凸轮被调换为仅 365 齿的仿铸件；二、400 万修复基金流向“疏影文化”无实际修复；三、停止销售“百年闰日纪念铜章”并报检方。\n附注：“00:05 闰日钟声后发布。若我未能发布，请将本通告交辩护律师与档案室林墨。”\n发现：历钟室工作台电脑未关闭文档，打印稿压在季衡手边。"
+    art:
+      kind: document
+      palette: '#a0784f'
+  - id: p133_shift_roster
+    name: 闰日值守与舞台排班表
+    desc: 秦疏原定 23:00—00:10 在广场主持倒计时，但 23:10—23:34 舞台记录由讲解员代班；俞舟被季衡批注“23:55 待命，00:05 再入室”。
+    detail: "广场舞台：秦疏名义主持 23:00—00:10；舞台监督手写备注“23:10 秦主任说去取纪念章样盒，23:34 才回台”，期间由讲解员代念流程。\n历钟室：季衡手写批注“俞舟 23:55 到岗待命，00:05 听钟声后再入室取校准尺”，并签名。\n史料部：秦疏 23:10 领走“民国编目”档案柜钥匙与石青编目手套一副。"
+    art:
+      kind: register
+      palette: '#b9a98c'
+  - id: p134_wipe_cloth
+    name: 工具托盘擦拭布
+    desc: 藏在工具托盘底的石青绒布，沾青铜屑、煤油清洗剂与季衡血迹；用于擦拭十三齿锁轮手柄。
+    detail: "发现：历钟室北侧工具托盘底层，折叠成小方块，边缘有新鲜剪切缺口。\n检验：布面沾青铜屑、煤油清洗剂、季衡血迹与石青色绒毛；纤维与史料部编目手套同批。\n位置：托盘距十三齿锁轮滚落点不足半米，季衡工作时不会把沾血布塞进托盘底层。\n对照：锁轮手柄擦拭痕的煤油与布面一致，俞舟的工装口袋与工具袋无此布。"
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: p135_fiber_glove
+    name: 石青编目手套纤维鉴定
+    desc: 石青绒毛纤维来自史料部编目手套，与锁轮手柄、擦拭布及侧门地面一致；秦疏手套右袖口有新剪缺口与煤油渍。
+    detail: "纤维：石青色特殊绒面棉，表面经淀粉浆处理，仅供史料部编目手套使用，馆内库存登记 6 副。\n比对：十三齿锁轮手柄擦痕、擦拭布、历钟室侧门地面与报时锤基座旁的绒毛，全部与同批编目手套一致。\n秦疏物品：其办公室衣柜内编目手套右袖口被剪去一条，袖口残留煤油清洗剂与微量青铜屑。\n排除：俞舟配发深蓝帆布劳保手套，纤维粗硬无绒面，不含淀粉浆。"
+    art:
+      kind: document
+      palette: '#8d99a6'
+  - id: p136_leap_medal
+    name: 百年闰日纪念铜章
+    desc: 秦疏办公室查获 2800 枚私铸纪念章，铜料与仿铸凸轮同批；宣传册印“限量 3000 枚，史料部监制”。
+    detail: "外观：镀金铜章，正面“百年闰日·天历钟纪念”，背面刻错误历法日期“2月30日”，铜胎含锡比例与仿铸凸轮一致。\n数量：秦疏办公室储物间 2800 枚，快递单 3000 枚已预售；预售款进入疏影文化关联账户。\n宣传册：冒用天历钟与博物馆名义，标注“史料部主任秦疏监制”。\n关联：季衡通告草稿第一条即要求停止发行该纪念章并报检方。"
+    art:
+      kind: ticket
+      palette: '#c9a227'
 turnabouts:
   - id: A01
     scene: trial1
@@ -2146,6 +2347,111 @@ turnabouts:
       - evidence:p117_victim_recorder
       - evidence:p120_contract_audit
 
+  - id: A61
+    scene: trial13_day1
+    type: evidence
+    level: segment
+    title: 报时锤下有两处伤
+    description: 季衡真正死因是 23:20 被十三齿锁轮击中，00:00 报时锤只造成无生活反应的死后平面压痕；怀表停在 23:20:14，午夜第十三响不能证明凶手在零点行凶。
+    mechanism: [A7, B3, B12]
+    hintRefs:
+      - evidence:p121_leap_scene
+      - evidence:p122_autopsy_leap
+      - evidence:p123_leap_lock_wheel
+      - evidence:p124_hammer_mark
+      - evidence:p125_victim_watch
+      - statement:t96-s2
+      - statement:t104-s2
+    setupRefs:
+      - scene:investigation13
+      - evidence:p122_autopsy_leap
+      - evidence:p125_victim_watch
+  - id: A62
+    scene: trial13_day1
+    type: testimony
+    level: segment
+    title: 23:22 被拔掉的保险销
+    description: 天历钟 00:00 的第十三响是真机械报时，但闰日锤保险销 23:22:08 已被人手动拔除；校准模式 23:10—23:31 只有季衡与持史料部侧门钥匙的人在场，俞舟 00:01:25 才刷入正门。
+    mechanism: [B3, B5, A7]
+    hintRefs:
+      - evidence:p124_hammer_mark
+      - evidence:p126_clock_cycle_log
+      - evidence:p131_side_door_log
+      - evidence:p133_shift_roster
+      - statement:t98-s2
+      - statement:t98-s4
+    setupRefs:
+      - scene:investigation13
+      - evidence:p126_clock_cycle_log
+      - evidence:p131_side_door_log
+  - id: A63
+    scene: trial13_day2
+    type: motive
+    level: segment
+    title: 400 万修复基金与私铸闰日章
+    description: 秦疏实控“疏影文化”套取 400 万历钟修复基金，又私铸 3000 枚“百年闰日纪念铜章”预售 180 万；季衡 23:06 拟好通告，要在 00:05 公布仿铸真相、冻结基金并移交检方。
+    mechanism: [B4, A4, B12]
+    hintRefs:
+      - evidence:p130_fund_ledger
+      - evidence:p132_audit_notice
+      - evidence:p136_leap_medal
+      - evidence:p129_foundry_order
+      - statement:t102-s3
+      - statement:t105-s4
+    setupRefs:
+      - scene:investigation13
+      - evidence:p130_fund_ledger
+      - evidence:p132_audit_notice
+  - id: A64
+    scene: trial13_day2
+    type: identity
+    level: segment
+    title: 石青编目手套锁定的史料部主任
+    description: 锁轮手柄擦痕、擦拭布、侧门地面的石青绒毛均来自史料部编目手套；秦疏右袖口有新鲜剪口、煤油与青铜屑，侧门记录她 23:12—23:31 在历钟室，而她声称在舞台主持的 23:10—23:34 实际由讲解员代班。
+    mechanism: [B3, B4, B6, A7]
+    hintRefs:
+      - evidence:p123_leap_lock_wheel
+      - evidence:p131_side_door_log
+      - evidence:p133_shift_roster
+      - evidence:p134_wipe_cloth
+      - evidence:p135_fiber_glove
+      - statement:t101-s3
+      - statement:t106-s2
+    setupRefs:
+      - scene:investigation13
+      - evidence:p134_wipe_cloth
+      - evidence:p135_fiber_glove
+  - id: A65
+    scene: trial13_day2
+    type: cognition
+    level: chapter
+    title: 第十三响下的闰日归零
+    description: 秦疏为掩盖仿铸第 366 齿凸轮、套取 400 万基金与私铸纪念章，23:12 从史料部侧门进入历钟室，23:20 用十三齿锁轮击杀季衡，23:22 拔掉闰日锤保险销，把尸体移到锤下落位，23:31 离开；00:00 真第十三响落下只造成死后压痕，俞舟 00:01 入室被当成凶手。死者记忆重建与十三票最终辩论还原全程。
+    mechanism: [A5, A7, B6, B9, B10]
+    hintRefs:
+      - evidence:p121_leap_scene
+      - evidence:p122_autopsy_leap
+      - evidence:p123_leap_lock_wheel
+      - evidence:p124_hammer_mark
+      - evidence:p125_victim_watch
+      - evidence:p126_clock_cycle_log
+      - evidence:p127_leap_cam_366
+      - evidence:p128_original_leap_cam
+      - evidence:p129_foundry_order
+      - evidence:p130_fund_ledger
+      - evidence:p131_side_door_log
+      - evidence:p132_audit_notice
+      - evidence:p133_shift_roster
+      - evidence:p134_wipe_cloth
+      - evidence:p135_fiber_glove
+      - evidence:p136_leap_medal
+      - statement:t108-s4
+    setupRefs:
+      - scene:investigation13
+      - evidence:p123_leap_lock_wheel
+      - evidence:p126_clock_cycle_log
+      - evidence:p128_original_leap_cam
+      - evidence:p132_audit_notice
 scenes:
   - id: prologue
     title: 序章 · 停摆的钟
@@ -13978,11 +14284,2371 @@ scenes:
       - type: goto
         scene: investigation12
 
+  - id: investigation13
+    title: 调查 · 闰日第十三响与两处伤口
+    music: investigation
+    background: bellroom
+    day: 30
+    location: 旧法院钟楼地下 · 天历钟室
+    steps:
+      - type: narration
+        text: 闰年 2 月 28 日深夜，海雾镇百年天历钟准备在零点翻入 2 月 29 日并敲响闰日“第十三响”。零点三分钟后，门卫与历钟学徒俞舟在第十三响报时锤下发现历钟馆长季衡的尸体；锤面压在他后脑，十三齿锁轮滚在俞舟膝边。
+      - type: dialogue
+        speaker: yanduo
+        text: 俞舟 00:01 进入历钟室，因仿铸闰日凸轮与季衡争执，用十三齿锁轮击杀馆长，又拔掉报时锤保险销、把尸体放到锤下，想伪装成闰日机关事故。
+      - type: dialogue
+        speaker: suye
+        text: 可尸检照片里，后脑有一处出血的弧形齿痕，还有一处几乎不流血的平面压痕；零点落下的报时锤若是致命伤，为什么没有生活反应？
+      - type: investigation
+        prompt: 检查天历钟室现场、两处后脑伤、十三齿锁轮、报时锤与机芯日志、仿铸凸轮、原件暗格、侧门门禁、400 万基金与纪念章。
+        required:
+          - scene
+          - autopsy
+          - weapon
+          - clock
+          - archive
+          - access
+          - fund
+        spots:
+          - id: scene
+            name: 天历钟室现场
+            desc: 季衡倒在报时锤下；后脑左侧弧形齿痕出血，右侧平面压痕无出血；怀表停 23:20:14，锁轮滚在俞舟膝边。
+            steps:
+              - type: dialogue
+                speaker: yao_ling
+                text: 我是司钟生姚铃。零点整我听见天历钟敲完正常的十二响后，又落下第十三响；可钟声后还有一声很闷的“咚”，不像钟锤击钟，倒像砸在软物上。
+              - type: add_profile
+                profile: ji_heng
+              - type: add_profile
+                profile: yu_zhou
+              - type: add_profile
+                profile: yao_ling
+              - type: add_evidence
+                evidence: p121_leap_scene
+              - type: dialogue
+                speaker: suye
+                text: 照片里报时锤是平面圆盘，尸体后脑右侧也是平面压痕；但左侧还有一处十三齿弧形凹陷，出血多得多，那才是致命伤。
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。季馆长批注俞舟 23:55 待命、00:05 再入室，可 00:01 正门就被她的维修卡刷开了；我同她进去时，锤子停在落下位，她跪在尸体旁，锁轮滚在她膝边。
+              - type: add_evidence
+                evidence: p133_shift_roster
+          - id: autopsy
+            name: 尸检与伤情对照
+            desc: 死亡窗口 23:12—23:28，最可能 23:20；致命伤为十三齿锁轮弧形凹陷，00:00 报时锤平面压痕无生活反应。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我是法医韩青。季衡死亡窗口是 23:12 到 23:28，最可能 23:20；后枕左侧弧形凹陷带十三处齿状压痕，颅骨粉碎、大量出血，是致命伤。
+              - type: add_evidence
+                evidence: p122_autopsy_leap
+              - type: dialogue
+                speaker: medical
+                text: 右侧那处 12 厘米宽平面压痕没有血凝块、没有白细胞浸润，是死后受到报时锤平面撞击形成的，只造成少量死后渗染。
+              - type: add_evidence
+                evidence: p124_hammer_mark
+              - type: dialogue
+                speaker: medical
+                text: 他马甲内袋的怀表停在 23:20:14，表壳侧有撞击凹痕、摆轮卡死；那是受击倒下瞬间停摆的时间，不是零点。
+              - type: add_evidence
+                evidence: p125_victim_watch
+          - id: weapon
+            name: 十三齿锁轮与擦拭布
+            desc: 2.1 公斤青铜锁轮轮缘十三齿与致命伤吻合；手柄被煤油擦净，沾石青绒纤维；工具托盘藏同款沾血擦布。
+            steps:
+              - type: dialogue
+                speaker: shi_yan
+                text: 我是铜字修复师石岩。十三齿锁轮重 2.1 公斤，轮缘齿距和深度与季馆长左侧弧形伤口完全咬合；第三到第五齿间还有他的血、毛发和脑组织。
+              - type: add_profile
+                profile: shi_yan
+              - type: add_evidence
+                evidence: p123_leap_lock_wheel
+              - type: dialogue
+                speaker: shi_yan
+                text: 轮缘只有俞舟搬动时留下的指纹，手柄中段却被煤油擦得发亮；擦拭布塞在北侧工具托盘底层，沾血、青铜屑和石青色绒毛。
+              - type: add_evidence
+                evidence: p134_wipe_cloth
+              - type: dialogue
+                speaker: suye
+                text: 俞舟的工具袋在门边没打开，配发的是深蓝帆布劳保手套；这种石青绒面纤维来自哪里？
+              - type: add_evidence
+                evidence: p135_fiber_glove
+          - id: clock
+            name: 天历钟机芯与闰日凸轮
+            desc: 23:22:08 闰日锤保险销被手动拔出；00:00 真第十三响正常完成；机上第366齿凸轮仅 365 齿，是仿铸件。
+            steps:
+              - type: dialogue
+                speaker: wen_chi
+                text: 我是天文历算师温池。天历钟每四年在 2 月 29 日零点多敲一记闰日第十三响；机芯日志显示 00:00 程序完整正常，没有故障也没有录音模块。
+              - type: add_profile
+                profile: wen_chi
+              - type: add_evidence
+                evidence: p126_clock_cycle_log
+              - type: dialogue
+                speaker: wen_chi
+                text: 但 23:22:08 有人手动旋出闰日锤保险销，旋钮就在历钟室北侧机芯旁；23:10 到 23:31 是季馆长的校准模式，只有他的侧门钥匙能开合。
+              - type: dialogue
+                speaker: wen_chi
+                text: 闰日轴上这枚标“366”的凸轮实际只有 365 齿，材质含锡过高、没有“海雾铸钟所·闰”原印记，是仿铸件。
+              - type: add_evidence
+                evidence: p127_leap_cam_366
+          - id: archive
+            name: 史料部档案柜与仿铸订单
+            desc: 真品 366 齿原铸凸轮藏在史料部暗格；仿古厂承制 12 枚仿件，联系人秦疏、定金出自秦疏个人账户。
+            steps:
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。史料部档案柜“民国二十三年编目”暗格里找到原铸闰日凸轮，366 齿齐全，带“海雾铸钟所·闰”印记，柜钥匙由史料部主任秦疏保管。
+              - type: add_evidence
+                evidence: p128_original_leap_cam
+              - type: dialogue
+                speaker: archivist
+                text: 档案里还有海雾仿古工艺厂订单：仿铸闰日凸轮 12 枚，要求不刻原印记、齿数按图样；联系人秦疏，定金 6 万从秦疏个人卡支付。
+              - type: add_evidence
+                evidence: p129_foundry_order
+          - id: access
+            name: 史料部侧门与门禁记录
+            desc: 秦疏 23:12:40 从史料部侧门进历钟室、23:31:10 离开；俞舟正门维修卡 00:01:25 才刷入；侧门内有青铜屑与石青绒纤维。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。历钟室正门整晚只有俞舟 00:01:25 刷维修卡进入；但史料部通往历钟室的侧门，23:12:40 被秦疏主任的钥匙卡刷开，23:31:10 才关上。
+              - type: add_profile
+                profile: qin_shu
+              - type: add_evidence
+                evidence: p131_side_door_log
+              - type: dialogue
+                speaker: suye
+                text: 侧门地面有新鲜青铜屑和石青绒纤维；秦疏说 23:10 到 23:34 一直在广场舞台主持倒计时，可舞台记录写着她中途离开、由讲解员代班。
+              - type: add_evidence
+                evidence: p133_shift_roster
+          - id: fund
+            name: 400 万基金、鉴定通告与纪念章
+            desc: 400 万专项基金流入秦疏实控的“疏影文化”；季衡 23:06 拟通告停止仿铸、冻结基金并报检方；秦疏处查获 2800 枚私铸纪念章。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是财政监理方知微。400 万历钟修复专项基金分三笔拨给“疏影文化”，实际控制人是秦疏；所谓修复照片都是翻拍旧档案，没有一件真实成果。
+              - type: add_evidence
+                evidence: p130_fund_ledger
+              - type: dialogue
+                speaker: archivist
+                text: 季馆长 23:06 已拟好文物鉴定通告：00:05 闰日钟声后公布仿铸凸轮和 400 万基金问题，停止发行纪念章并移交检方；若他未能发布，副本交苏律师和我。
+              - type: add_evidence
+                evidence: p132_audit_notice
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 秦疏办公室查获 2800 枚“百年闰日纪念铜章”，铜料与仿铸凸轮同批，宣传册冒用博物馆名义写“史料部主任秦疏监制”，预售款 180 万进了关联账户。
+              - type: add_evidence
+                evidence: p136_leap_medal
+      - type: dialogue
+        speaker: suye
+        text: 秦疏 23:12 从史料部侧门进入，23:20 用十三齿锁轮击杀季衡，23:22 拔掉报时锤保险销并把尸体移到锤下落位，23:31 离开；00:00 真闰日第十三响落下，只在他后脑留下无生活反应的死后压痕。俞舟 00:01 才进门，被当成了凶手。
+      - type: gate
+        text: 两日终审前还缺关键证物。请把现场、两处伤与怀表、锁轮与擦布、机芯日志、仿铸与原件、侧门记录、基金与纪念章再查一遍。
+        fallback: investigation13
+        requiresEvidence:
+          - p121_leap_scene
+          - p122_autopsy_leap
+          - p123_leap_lock_wheel
+          - p124_hammer_mark
+          - p125_victim_watch
+          - p126_clock_cycle_log
+          - p127_leap_cam_366
+          - p128_original_leap_cam
+          - p129_foundry_order
+          - p130_fund_ledger
+          - p131_side_door_log
+          - p132_audit_notice
+          - p133_shift_roster
+          - p134_wipe_cloth
+          - p135_fiber_glove
+          - p136_leap_medal
+        requiresProfiles:
+          - ji_heng
+          - yu_zhou
+          - qin_shu
+          - wen_chi
+          - shi_yan
+          - yao_ling
+      - type: goto
+        scene: trial13_day1
+
+  - id: trial13_day1
+    title: 终审第一日 · 闰日第十三响
+    music: turnabout
+    background: courtroom
+    day: 31
+    location: 海雾镇旧法院 · 百年历钟特别法庭
+    turnabout: A61
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。闰年 2 月 29 日零点，天历钟敲响闰日第十三响后，历钟馆长季衡死在报时锤下，历钟学徒俞舟被控故意杀人并破坏百年历钟。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 俞舟 00:01 进入历钟室，因仿铸闰日凸轮被季衡发现而起意杀人；她用十三齿锁轮击倒馆长，拔掉报时锤保险销把尸体放到锤下，伪造闰日机关事故。
+      - type: dialogue
+        speaker: suye
+        text: 检方把零点报时锤当成行凶工具，可两处伤口一死一生前、一在死后；真正致命的是 23:20 的十三齿锁轮，零点报时锤只是凶手用来遮住真相的第二幕。请准许重建季衡最后的记忆。
+      - type: dialogue
+        speaker: judge
+        text: 准许。先进行死者记忆重建，再传召第一日证人。
+      - type: mechanism
+        id: m_c13_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用两处伤情、怀表、十三齿锁轮、机芯日志与织物纤维，修正季衡最后的视觉、听觉、触觉与嗅觉，锁定 23:20 的锁轮与 23:22 的保险销。
+        rounds:
+          - prompt: 视觉：季衡最后看见的是谁，手里拿着什么？
+            sense: 视觉
+            correct:
+              - v_wen13
+            hint: 侧门日志显示秦疏 23:12—23:31 在历钟室；她袖口有石青编目手套剪口与青铜屑。
+            targets:
+              - id: v_wen13
+                name: 戴着石青编目手套、拿着仿铸凸轮的秦疏
+                desc: 23:12 从史料部侧门进入，手持第366齿仿件
+              - id: v_yu13
+                name: 提着工具袋跑来的俞舟
+                desc: 俞舟正门维修卡 00:01:25 才刷卡，季衡已死亡
+              - id: v_hammer13
+                name: 零点落下的闰日第十三响报时锤
+                desc: 00:00 只造成死后平面压痕，无生活反应
+            success:
+              - type: narration
+                text: 视觉修正：季衡最后看见的是戴着石青编目手套的秦疏，拿着那枚只有 365 齿的仿铸闰日凸轮。俞舟 00:01 才入室，那时季衡已死去四十分钟。
+          - prompt: 听觉：23:20 季衡在历钟室听见的争执是什么？
+            sense: 听觉
+            correct:
+              - a_audit13
+            hint: 季衡 23:06 拟好鉴定通告，00:05 要公布仿铸、冻结 400 万基金；秦疏侧门记录从 23:12 开始。
+            targets:
+              - id: a_audit13
+                name: 秦疏“原齿换成仿品的事不能见光，通告发出去大家都完了”
+                desc: 23:12 秦疏进室劝阻销毁通告，23:20 争执升级
+              - id: a_chime13
+                name: 零点广场的第十三响与闷响
+                desc: 00:00 才发生，晚于死亡四十分钟
+              - id: a_yu13
+                name: 俞舟在工坊喊“校准尺还没送”
+                desc: 俞舟当时在工坊，正门记录 00:01 才入室
+            success:
+              - type: narration
+                text: 听觉修正：23:12 秦疏从史料部侧门进入，劝季衡压下鉴定通告，争执从仿铸凸轮升级到 400 万基金；23:20 她被拒绝后抓起十三齿锁轮。
+          - prompt: 触觉：击倒季衡的致命凶器是什么形状？
+            sense: 触觉
+            correct:
+              - h_wheel13
+            hint: 后脑左侧弧形凹陷带十三处齿状压痕，与 2.1 公斤十三齿锁轮轮缘完全咬合。
+            targets:
+              - id: h_wheel13
+                name: 十三齿青铜锁轮的弧形轮缘
+                desc: 2.1 公斤，轮缘十三齿与伤口咬合，嵌死者血迹与脑组织
+              - id: h_hammer13
+                name: 00:00 报时锤的 12 厘米平面圆盘
+                desc: 只留下无生活反应的死后浅压痕
+              - id: h_cam13
+                name: 第366齿仿铸凸轮
+                desc: 直径仅 9 厘米，齿数 365，无法形成 5 厘米弧形凹陷
+            success:
+              - type: narration
+                text: 触觉修正：季衡后枕左侧被十三齿青铜锁轮重击，轮缘齿形在颅骨留下十三处咬合压痕；零点报时锤的平面压痕没有血凝块，是死后撞击。
+          - prompt: 嗅觉：凶器手柄与现场留下什么清洗气味？
+            sense: 嗅觉
+            correct:
+              - s_kerosene13
+            hint: 锁轮手柄被煤油擦净，工具托盘底层擦布沾煤油、石青绒纤维与死者血迹。
+            targets:
+              - id: s_kerosene13
+                name: 煤油清洗剂、青铜屑与石青绒布浆味
+                desc: 锁轮手柄、擦布与侧门地面检出同款石青绒毛纤维
+              - id: s_incense13
+                name: 广场倒计时台的檀香
+                desc: 舞台在钟楼外，无法沾到历钟室托盘底层擦布
+              - id: s_brass13
+                name: 单纯的钟油与蜡烛烟
+                desc: 现场还有煤油与石青染料，非钟室日常用剂
+            success:
+              - type: narration
+                text: 嗅觉修正：季衡闻到秦疏袖口的煤油与石青编目手套绒布味。五感重建锁定 23:12 秦疏入室、23:20 锁轮击杀、23:22 拔保险销、23:31 离开、00:00 真第十三响落下。
+      - type: testimony
+        id: t93
+        title: 门卫老赵与司钟生姚铃 · 第十三响与第二声闷响
+        speaker: yao_ling
+        health: 5
+        consult: 零点第十三响的真伪、钟声后的闷响、00:01 谁进入历钟室。
+        witnesses:
+          - id: yao_ling
+            name: 司钟生姚铃
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 姚铃抱着司钟记录本，老赵拿着正门登记夹；两人都记得零点第十三响之后，还有一声不太对劲的闷响。
+        statements:
+          - id: t93-s1
+            speaker: yao_ling
+            witness: yao_ling
+            text: 零点整我亲耳听见天历钟敲完十二响后又响第十三响，声音正常，说明闰日凸轮一直在正常工作。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 我在楼下也听见了十三响，一下不少。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 第十三响之后，你有没有听见别的声音？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: think
+                text: 响完不到一秒，有一声很闷的“咚”，比钟声短促。
+          - id: t93-s2
+            speaker: guard
+            witness: guard
+            text: 00:01 俞舟刷维修卡进历钟室，我紧跟进去；她跪在尸体旁，十三齿锁轮滚在她膝边，一定是她刚杀完人。
+            reactions:
+              - speaker: yao_ling
+                emotion: shock
+                text: 可 00:00 第十三响时，我在钟室下层听见报时锤落下的闷响，那时俞舟还在楼下问我借手电。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 00:00 响第十三响时，你亲眼看见俞舟在哪里？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: normal
+                text: 她在楼梯口，离历钟室正门还有半层；00:01 才跑上去刷卡。
+          - id: t93-s3
+            speaker: yao_ling
+            witness: yao_ling
+            text: 天历钟只有在闰年 2 月 29 日零点才会多敲一记，平时从不会响十三下；今年正常得不能再正常。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 广场大屏也显示 2 月 29 日 00:00。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志是否记录过 23:22 有人动过保险销？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 保险销？我只知道零点锤会自己落下，不知道有人能提前拔销。
+          - id: t93-s4
+            speaker: guard
+            witness: guard
+            text: 历钟室正门整晚只有俞舟的维修卡记录，没有别人进出，所以她一定是唯一能行凶的人。
+            reactions:
+              - speaker: yao_ling
+                emotion: think
+                text: 史料部办公室那边好像有一扇侧门通历钟室。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 正门没有记录，侧门呢？侧门钥匙在谁手里？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 侧门归史料部管，我……我没有查侧门日志。
+        rules:
+          - statement: t93-s1
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志证实 00:00 第十三响确实由闰日凸轮正常完成，天历钟没有故障也没有录音模块；但这只能证明钟在零点响了，不能证明季衡那时还活着。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: normal
+                text: 对，钟声是真的，人未必还活着……
+          - statement: t93-s2
+            evidence: p125_victim_watch
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 季衡怀表停在 23:20:14，尸检死亡窗口 23:12—23:28；俞舟 00:01:25 才刷正门，她跪下时季衡已经死去四十分钟。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 他 23:20 就……我一直以为零点锤落下才死的。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 难怪锁轮滚在膝边，她根本没握住它。
+          - statement: t93-s3
+            evidence: p124_hammer_mark
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报时锤二次撞击鉴定显示 00:00 锤面只留下无生活反应的死后平面压痕，真正的致命伤是 23:20 的十三齿弧形凹陷。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 零点那声闷响，是锤子砸在已经去世的馆长身上……
+          - statement: t93-s4
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 史料部侧门日志显示秦疏 23:12:40 进入历钟室、23:31:10 离开，期间正门无人；她才是 23:12—23:31 唯一和季衡同在历钟室的人。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 侧门……秦主任的钥匙卡在 23:12 就进去了？
+      - type: testimony
+        id: t94
+        title: 天文历算师温池与司钟生姚铃复审 · 闰日第十三响不是故障
+        speaker: wen_chi
+        health: 5
+        consult: 闰日第十三响的历法原理、00:00 报时锤如何触发、仿铸凸轮与故障的区别。
+        witnesses:
+          - id: wen_chi
+            name: 天文历算师温池
+          - id: yao_ling
+            name: 司钟生姚铃
+        intro:
+          - type: narration
+            text: 温池把天历钟历法图挂在证物板上，姚铃翻开司钟日志；两人要纠正庭上“第十三响是故障或伪造”的猜测。
+        statements:
+          - id: t94-s1
+            speaker: wen_chi
+            witness: wen_chi
+            text: 我先前也怀疑第十三响是仿铸凸轮卡齿造成的异响，现在核对机芯日志后我更正：这是正常的闰日历法报时。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 每年闰日都会多响一下，只是今年闹出了命案。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 仿铸凸轮只有 365 齿，为什么还能触发闰日？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: think
+                text: 有人用备用连杆强改了触发位，所以机芯日志 00:00 仍能完成，但原设计并不是这样。
+          - id: t94-s2
+            speaker: yao_ling
+            witness: yao_ling
+            text: 零点第十三响之前，报时锤一直锁在保险位；只有机芯自动程序能释放它，人不可能提前动手脚。
+            reactions:
+              - speaker: wen_chi
+                emotion: shock
+                text: 机芯日志不是这样写的，23:22:08 有人手动拔了保险销。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 保险销的旋钮在历钟室什么位置？谁能碰到？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 就在机芯北侧，站在校准位伸手可及；23:10—23:31 校准模式只允许侧门钥匙和馆长开启。
+          - id: t94-s3
+            speaker: wen_chi
+            witness: wen_chi
+            text: 仿铸凸轮少一枚齿、材质含锡过高，最多只能当装饰件，根本不能维持百年天历钟的走时精度。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 可它确实装在闰日轴上。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 仿铸凸轮是谁装上去的？真品又在哪里？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 机芯上没有留下拆卸记录；真品应该还在馆藏某处，不会凭空消失。
+          - id: t94-s4
+            speaker: wen_chi
+            witness: wen_chi
+            text: 闰日锤只应在零点击钟一次，不可能在 23:22 或别的时刻提前动作。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 我 23:20 左右确实没有听见锤声。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果 23:22 只是拔掉保险销，锤会在什么时候落下？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 仍然等到 00:00 第十三响程序才会落下；保险销只是防止误落。
+        rules:
+          - statement: t94-s1
+            evidence: p127_leap_cam_366
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机上这枚标“366”的凸轮实际只有 365 齿、含锡过高、无海雾铸钟所原印记，是仿铸件；00:00 的第十三响靠备用连杆强改触发，并不正常。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: sweat
+                text: 我重新确认，机上的是仿铸件，确实有人用连杆强改了触发位。
+          - statement: t94-s2
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志写明 23:22:08 闰日锤保险销由手动旋钮拔出；校准模式从 23:10 到 23:31，旋钮就在北侧机芯旁，并非自动程序。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 23:22 有人在校准位拔了保险销？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: shock
+                text: 是手动拔的，不是钟自己。
+          - statement: t94-s3
+            evidence: p128_original_leap_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 真品原铸闰日凸轮在史料部档案柜暗格找到，366 齿齐全、带“海雾铸钟所·闰”印记和百年磨痕；仿件才被装到钟上。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: shock
+                text: 原件被换走藏在史料部……谁有档案柜钥匙？
+          - statement: t94-s4
+            evidence: p124_hammer_mark
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报时锤二次撞击鉴定证实 00:00 锤正常落下，但只造成死后平面压痕；真正致命的是 23:20 的十三齿锁轮，零点锤响与死亡无关。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: sad
+                text: 所以第十三响是真的，只是被凶手拿来遮住了更早的死亡。
+      - type: testimony
+        id: t95
+        title: 历钟学徒俞舟与铜字修复师石岩 · 00:01 的发现
+        speaker: yu_zhou
+        health: 5
+        consult: 俞舟 00:01 入室经过、十三齿锁轮为何在膝边、厂修工具与指纹位置。
+        witnesses:
+          - id: yu_zhou
+            name: 历钟学徒俞舟
+          - id: shi_yan
+            name: 铜字修复师石岩
+        intro:
+          - type: narration
+            text: 俞舟攥着没打开的校准尺袋，眼圈发红；石岩把锁轮证物袋放在台前，轮缘指纹与手柄擦拭区域分得很清楚。
+        statements:
+          - id: t95-s1
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 季馆长批注我 23:55 待命、00:05 再入室；我 00:01 听见楼上闷响才提前跑上来，刷开正门就看见他倒在报时锤下。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 正门记录 00:01:25 吻合，她手里还攥着没拆的校准尺袋。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你进门时十三齿锁轮在哪里？你有没有拿起过它？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: sad
+                text: 锁轮滚在他膝边，我想查看伤口，碰了一下轮缘让它滚开了，柄我没碰。
+          - id: t95-s2
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 我碰锁轮时手上沾到血，可手柄是干净的；我的工具袋都没打开，也不可能用煤油擦过它。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 轮缘指纹确实只有俞舟搬动时留下的，手柄中段被擦净无指纹。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你配发的手套是什么颜色和材质？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: normal
+                text: 深蓝帆布劳保手套，粗线，没有绒面，也没有石青色。
+          - id: t95-s3
+            speaker: shi_yan
+            witness: shi_yan
+            text: 手柄擦痕上的石青绒纤维来自史料部编目手套，馆里只有六副，平时只有编目和档案人员领用。
+            reactions:
+              - speaker: yu_zhou
+                emotion: think
+                text: 秦主任搬档案时总戴那种手套。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这种手套最近有人领用或损坏吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 史料部上周领了两副，库存少了一副，领用本上是秦疏签字。
+          - id: t95-s4
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 我进历钟室时报时锤已经停在落下位，天历钟也敲完了第十三响；我以为锤子坏了才砸到馆长。
+            reactions:
+              - speaker: shi_yan
+                emotion: sad
+                text: 可锤面只压出死后浅痕，真正的伤口在侧面。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你看到报时锤保险销的位置了吗？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: shock
+                text: 旋钮是拔出来的，旁边还有一小摊青铜屑。
+        rules:
+          - statement: t95-s1
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门记录俞舟 00:01:25 进入，而史料部侧门 23:12:40—23:31:10 刷的是秦疏钥匙卡；季衡 23:20 已遇害。
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: sad
+                text: 我提前上来时，凶手已经走了。
+          - statement: t95-s2
+            evidence: p123_leap_lock_wheel
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 十三齿锁轮轮缘只有俞舟发现尸体后的指纹，手柄中段被煤油擦净无指纹，并沾石青绒纤维；她只碰了轮缘。
+              - type: dialogue
+                speaker: shi_yan
+                text: 指纹位置与证词完全一致，她不是握柄行凶的人。
+          - statement: t95-s3
+            evidence: p135_fiber_glove
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 纤维鉴定确认石青绒纤维来自史料部编目手套，与锁轮手柄擦痕、擦拭布、侧门地面一致；俞舟的深蓝帆布手套不符。
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: shock
+                text: 真的是秦主任的编目手套……
+          - statement: t95-s4
+            evidence: p124_hammer_mark
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报时锤二次撞击鉴定证明平面锤面只造成死后浅压痕、没有生活反应；季衡在锤落下前四十分钟已死于十三齿锁轮。
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: sad
+                text: 我以为锤子砸死了他……原来他早就……
+      - type: testimony
+        id: t96
+        title: 法医韩青与铜字修复师石岩复审 · 两处后脑伤
+        speaker: medical
+        health: 5
+        consult: 两处后脑伤的生活反应、真正死因、怀表停摆时间与凶器对应。
+        witnesses:
+          - id: medical
+            name: 法医韩青
+          - id: shi_yan
+            name: 铜字修复师石岩
+        intro:
+          - type: narration
+            text: 韩青把尸检照片分成左右两张，石岩把锁轮齿形拓片覆在左侧伤口上；两张图的轮廓几乎重合。
+        statements:
+          - id: t96-s1
+            speaker: medical
+            witness: medical
+            text: 我最初按现场报时锤落下，把死因写成零点锤击；复查后我当庭更正：致命伤是 23:20 左右的弧形凹陷。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 那零点平面压痕是死后形成的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么在初检时漏掉了两处伤的区别？
+              - type: dialogue
+                speaker: medical
+                emotion: sad
+                text: 报时锤正好压在右侧浅痕上，我先入为主当成了单一致命锤击，是我的疏漏。
+          - id: t96-s2
+            speaker: medical
+            witness: medical
+            text: 左侧弧形凹陷有大片生活性出血、血凝块和脑组织挫伤；右侧平面压痕边缘无血、无白细胞浸润，完全是死后伤。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 齿形和锁轮轮缘完全咬合，13 处压痕一个不少。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果零点锤击发生在活人头上，会出现什么？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 会有喷溅、血凝块和明显生活反应；这里全都没有。
+          - id: t96-s3
+            speaker: shi_yan
+            witness: shi_yan
+            text: 十三齿锁轮重 2.1 公斤，第三到第五齿间嵌着死者血迹和脑组织，轮缘能一次造成左侧全部弧形伤口。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 凶器与伤口完全吻合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 报时锤的平面能造成同样的齿痕吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 不可能，锤面是直径 12 厘米的光滑圆盘，没有齿。
+          - id: t96-s4
+            speaker: medical
+            witness: medical
+            text: 季衡怀表停在 23:20:14，表壳侧面有倒地撞击凹痕；死亡窗口 23:12—23:28 与 23:20 的锁轮伤一致。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 怀表是被撞击瞬间卡死的，不是发条走完。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 怀表停摆能不能被凶手事后调快或调慢？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 指针停在被撞击的机械瞬间，表壳凹痕方向与向后倒下一致，不能事后调改。
+        rules:
+          - statement: t96-s1
+            evidence: p122_autopsy_leap
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检补充报告确认死亡窗口 23:12—23:28、最可能 23:20；致命伤是左侧十三齿弧形凹陷，00:00 报时锤只造成死后平面压痕。
+              - type: dialogue
+                speaker: medical
+                text: 我确认当庭更正后的死因与死亡时间。
+          - statement: t96-s2
+            evidence: p124_hammer_mark
+            turnabout: A61
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！报时锤二次撞击鉴定写明 00:00 锤面只留下无血凝块、无生活反应的死后浅压痕；真正致命的是 23:20 十三齿锁轮造成的弧形凹陷，零点第十三响与死亡无关。
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 两处伤一前一后，生活反应截然不同。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 所以锤子落下时，季馆长已经去世四十分钟。
+          - statement: t96-s3
+            evidence: p123_leap_lock_wheel
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 十三齿锁轮重 2.1 公斤，轮缘第三至第五齿嵌有季衡血迹与脑组织，十三处齿痕与左侧弧形伤口逐一咬合。
+              - type: dialogue
+                speaker: shi_yan
+                text: 凶器就是这枚锁轮，不是报时锤。
+          - statement: t96-s4
+            evidence: p125_victim_watch
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 季衡怀表停在 23:20:14，表壳侧面凹痕与向后倒地撞击一致，摆轮受横向冲击卡死，时间不能事后调改。
+              - type: dialogue
+                speaker: medical
+                text: 怀表、尸检与伤口都锁定 23:20。
+      - type: testimony
+        id: t97
+        title: 铜字修复师石岩与历算师温池复审 · 第 366 齿
+        speaker: shi_yan
+        health: 5
+        consult: 仿铸凸轮为何是假、真品藏在哪里、仿铸订单与铜料成分。
+        witnesses:
+          - id: shi_yan
+            name: 铜字修复师石岩
+          - id: wen_chi
+            name: 天文历算师温池
+        intro:
+          - type: narration
+            text: 石岩把两枚凸轮并排放在放大镜下，一枚编号 366-01 齿面温润，一枚标“366”却只有 365 齿，锡光发白。
+        statements:
+          - id: t97-s1
+            speaker: shi_yan
+            witness: shi_yan
+            text: 机上这枚凸轮虽有“366”刻度，实际只有 365 齿，铜色发白含锡过高，边缘还有机器冲压毛刺。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 原铸件齿面有百年运行磨痕，铜色深沉。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 两者在尺寸与印记上还有什么区别？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 仿件直径只有 9 厘米、无“海雾铸钟所·闰”阴文，还有季馆长用指甲划下的检验痕。
+          - id: t97-s2
+            speaker: shi_yan
+            witness: shi_yan
+            text: 真品 366 齿齐全、编号 366-01，藏在史料部档案柜暗格，柜钥匙由秦疏保管；暗格里垫着编目绒布。
+            reactions:
+              - speaker: wen_chi
+                emotion: shock
+                text: 真品怎么会在史料部，不是应该在钟室保险柜吗？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 原铸凸轮的价值有多大？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 博物馆定级为百年历钟核心原件，400 万修复基金就是围绕它拨付的。
+          - id: t97-s3
+            speaker: wen_chi
+            witness: wen_chi
+            text: 仿铸凸轮齿数少一枚，如果不改连杆，天历钟在闰日零点根本不会多敲第十三响。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 机芯日志显示有人改过触发连杆。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这枚仿件能卖多少钱？谁会买仿铸凸轮？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 仿件本身不值钱，值钱的是把原件藏起来后套取的修复基金和纪念章。
+          - id: t97-s4
+            speaker: shi_yan
+            witness: shi_yan
+            text: 海雾仿古工艺厂订单承制 12 枚仿铸凸轮，联系人秦疏，定金 6 万从她个人卡支付，铜料含锡超标。
+            reactions:
+              - speaker: wen_chi
+                emotion: shock
+                text: 秦主任订的？那她为什么说从没见过仿件？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 订单要求刻原印记了吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 没有，明确要求“不刻原铸印记、齿数按图样”，就是怕被当成真品追查。
+        rules:
+          - statement: t97-s1
+            evidence: p127_leap_cam_366
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机上凸轮鉴定只有 365 齿、含锡过高、无原铸印记且有冲压毛刺，是仿铸件，并非百年原件。
+              - type: dialogue
+                speaker: shi_yan
+                text: 我确认机上这枚是仿件。
+          - statement: t97-s2
+            evidence: p128_original_leap_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原铸闰日凸轮 366 齿、带“海雾铸钟所·闰”印记与编号 366-01，藏在史料部档案柜暗格，柜钥匙登记在秦疏名下。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: shock
+                text: 原件真在秦疏能打开的柜子里。
+          - statement: t97-s3
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志显示 00:00 程序完成且触发连杆被强改；仿件少一枚齿，不改连杆根本不会在闰日多敲第十三响。
+              - type: dialogue
+                speaker: wen_chi
+                text: 所以机芯和仿件都被人动过手脚。
+          - statement: t97-s4
+            evidence: p129_foundry_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 仿古工艺厂订单写明承制 12 枚仿铸凸轮、不刻原印记，联系人秦疏，6 万定金从她个人账户支付，铜料与机上仿件一致。
+              - type: dialogue
+                speaker: shi_yan
+                text: 订单、铜料和仿件三方对得上。
+      - type: testimony
+        id: t98
+        title: 司钟生姚铃与门卫老赵复审 · 23:22 被拔掉的保险销
+        speaker: yao_ling
+        health: 5
+        consult: 保险销何时被拔、校准模式谁能进入、为什么 00:00 锤仍会落下。
+        witnesses:
+          - id: yao_ling
+            name: 司钟生姚铃
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 姚铃把机芯日志的 23:22 一行用红笔圈出，老赵翻出侧门门禁；两人第一次把零点锤声与凶手动作分开。
+        statements:
+          - id: t98-s1
+            speaker: yao_ling
+            witness: yao_ling
+            text: 23:22 我在广场帮忙摆灯，没听见历钟室里有任何动静，保险销应该没人动过。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 机芯是自动的，我守正门也没见人进去。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果 23:22 有人在校准位拔销，正门没记录也可能吗？
+              - type: dialogue
+                speaker: guard
+                emotion: think
+                text: 档案柜那边……侧门确实只通史料部。
+          - id: t98-s2
+            speaker: yao_ling
+            witness: yao_ling
+            text: 机芯日志写明 23:22:08 闰日锤保险销由手动旋钮拔出，23:10 到 23:31 处于校准模式。
+            reactions:
+              - speaker: guard
+                emotion: shock
+                text: 手动拔的？那只能是当时在历钟室里的人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 校准模式如何关闭？侧门钥匙记录是什么时间？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: normal
+                text: 校准模式由史料部侧门钥匙 23:31 关闭，与侧门离开时间一致。
+          - id: t98-s3
+            speaker: guard
+            witness: guard
+            text: 23:12 到 23:31 我一直在正门，没见任何人从正门进出，所以历钟室里只有季馆长一个人。
+            reactions:
+              - speaker: yao_ling
+                emotion: think
+                text: 可侧门记录显示秦主任进去了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么不看侧门日志？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 侧门属于史料部内部通道，平时不归门卫登记，我忽略了。
+          - id: t98-s4
+            speaker: yao_ling
+            witness: yao_ling
+            text: 就算 23:22 有人拔了保险销，锤子也不会动，直到 00:00 第十三响程序才落下。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 所以零点那声闷响确实是锤子落在尸体上。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 如果凶手想伪造零点机关杀人，为什么还要先手动杀人？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: sad
+                text: 因为零点锤落下时她要在广场上，有不在场证明。
+        rules:
+          - statement: t98-s1
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 侧门门禁显示秦疏 23:12:40—23:31:10 在历钟室；保险销旋钮就在北侧校准位，她无需走正门。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 她从侧门进去，我们正门当然看不见。
+          - statement: t98-s2
+            evidence: p126_clock_cycle_log
+            turnabout: A62
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！机芯日志 23:22:08 记录保险销由手动旋钮拔出，23:10—23:31 校准模式由史料部侧门钥匙开启和关闭，俞舟 00:01:25 才刷正门，拔销者只能是秦疏。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 23:22 拔销的就是当时在室内的秦主任。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 她提前四十分钟就布置好了零点锤落。
+          - statement: t98-s3
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门无记录不代表室内无人；侧门日志清楚记录秦疏 23:12:40 进入、23:31:10 离开，23:12—23:31 历钟室里只有季衡和她。
+              - type: dialogue
+                speaker: guard
+                text: 我不该只看正门记录。
+          - statement: t98-s4
+            evidence: p124_hammer_mark
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定证实 00:00 报时锤正常下落但只造成死后浅压痕；凶手拔销是为了让零点锤响成为公开“事故时间”，掩盖 23:20 的真正死因。
+              - type: dialogue
+                speaker: yao_ling
+                text: 她想用真钟声替自己制造零点不在场。
+      - type: testimony
+        id: t99
+        title: 历钟学徒俞舟与历算师温池 · 十三齿锁轮与擦拭布
+        speaker: yu_zhou
+        health: 5
+        consult: 锁轮为何在俞舟膝边、工具托盘擦布、俞舟指纹与煤油擦拭。
+        witnesses:
+          - id: yu_zhou
+            name: 历钟学徒俞舟
+          - id: wen_chi
+            name: 天文历算师温池
+        intro:
+          - type: narration
+            text: 俞舟把工具袋完整摊开，里面校准尺、棉纱和记录本都在；温池拿起托盘擦布，煤油味仍未散尽。
+        statements:
+          - id: t99-s1
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 我进历钟室时工具袋还封着，锁轮滚在尸体膝边，我只碰了轮缘想挪开看伤口，绝没握过手柄。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 证物袋里的轮缘指纹确实只有外缘几枚。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你的工具袋里有没有煤油或擦拭布？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: sad
+                text: 只有干棉纱和校准尺，煤油在史料部编目室才用。
+          - id: t99-s2
+            speaker: wen_chi
+            witness: wen_chi
+            text: 锁轮手柄中段被煤油擦净，擦拭布塞在工具托盘底层，布上沾血、青铜屑和石青色绒毛。
+            reactions:
+              - speaker: yu_zhou
+                emotion: shock
+                text: 托盘我平时不敢乱翻，那是放馆长精密工具的地方。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 擦布为什么在托盘底层而不是明面？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 明显是行凶后藏起来的，布边还有新鲜剪切缺口。
+          - id: t99-s3
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 历钟室北侧校准位要扳动保险销，只有站在机芯旁才够得着，我在门口根本碰不到。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 校准位到正门约六米，中间还隔着报时锤基座。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 从正门走到校准位需要经过什么？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: normal
+                text: 要绕过报时锤基座和工具托盘，必然会看见倒地的馆长。
+          - id: t99-s4
+            speaker: wen_chi
+            witness: wen_chi
+            text: 锁轮原本挂在北侧机芯旁作闰日锁盘，普通人不会拆它；只有熟悉天历钟和史料编目的人知道它能当重物。
+            reactions:
+              - speaker: yu_zhou
+                emotion: normal
+                text: 秦主任上个月来拍过历钟档案，还问过锁轮重量。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 她问锁轮重量做什么？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: think
+                text: 她说要做展陈说明，我当时没多想。
+        rules:
+          - statement: t99-s1
+            evidence: p123_leap_lock_wheel
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 锁轮外缘只有俞舟发现尸体后挪动留下的指纹，手柄中段擦净无指纹；她工具袋未打开，也没有煤油擦拭布。
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: normal
+                text: 我只碰了轮缘，没碰过手柄。
+          - statement: t99-s2
+            evidence: p134_wipe_cloth
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 工具托盘底层擦布沾有季衡血迹、青铜屑、煤油与石青绒毛，是用来擦净锁轮手柄的；布边新鲜剪切缺口与秦疏手套剪口对应。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: shock
+                text: 擦布上的血和纤维证明凶手擦完手柄后把布藏进了托盘。
+          - statement: t99-s3
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志显示保险销在 23:22 由北侧校准位手动拔出；俞舟 00:01 才从正门进入，且到校准位必须绕过尸体与工具托盘。
+              - type: dialogue
+                speaker: yu_zhou
+                text: 我进门时尸体已经倒在锤下，根本走不到北侧。
+          - statement: t99-s4
+            evidence: p135_fiber_glove
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 锁轮、擦布、侧门地面的石青绒毛都来自史料部编目手套；秦疏上周领用并签字，其右袖口有新鲜剪口和青铜屑。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: shock
+                text: 秦主任戴的编目手套和这把锁轮完全对上了。
+      - type: testimony
+        id: t100
+        title: 史料部主任秦疏初审 · 倒计时台上的不在场
+        speaker: qin_shu
+        health: 5
+        consult: 秦疏 23:00—00:10 在广场舞台的行踪、是否进入历钟室、与季衡关系。
+        witnesses:
+          - id: qin_shu
+            name: 史料部主任秦疏
+          - id: yao_ling
+            name: 司钟生姚铃
+        intro:
+          - type: narration
+            text: 秦疏穿着整齐的石青色史料部制服走上证人席，右手戴着新手套；她先向审判长鞠躬，语气温和。
+        statements:
+          - id: t100-s1
+            speaker: qin_shu
+            witness: qin_shu
+            text: 23:00 到 00:10 我一直在广场倒计时舞台主持流程，几千观众都能作证，我没离开过。
+            reactions:
+              - speaker: yao_ling
+                emotion: think
+                text: 舞台监督好像提过有人代班，但我在钟楼没看清台上。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:10 到 23:34 这段时间，你具体在台上做了什么？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: normal
+                text: 我在台上念流程、抽奖、介绍闰日纪念章……
+          - id: t100-s2
+            speaker: qin_shu
+            witness: qin_shu
+            text: 我和季馆长只是学术分歧；他要把仿铸凸轮的事公开，我劝他等纪念活动结束再说。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 他们最近在办公室吵过两次。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:12 你从史料部侧门进入历钟室，也是“劝他”吗？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 我……我只是回去拿纪念章样盒，没去历钟室。
+          - id: t100-s3
+            speaker: qin_shu
+            witness: qin_shu
+            text: 石青编目手套馆里谁都能领，绒毛纤维说明不了什么；锁轮上又没有我的指纹。
+            reactions:
+              - speaker: yao_ling
+                emotion: think
+                text: 她手上现在戴的也是石青色手套。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你右手手套为什么换了一只新的？原来那副呢？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 旧的……旧的被档案柜夹破了，我扔在史料部了。
+          - id: t100-s4
+            speaker: qin_shu
+            witness: qin_shu
+            text: 400 万修复基金是正常文化拨款，纪念章也是宣传项目；季衡想公开只是为了争馆长权威。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 可季馆长通告里说要停止发行纪念章。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: “疏影文化”的实际控制人是谁？纪念章预售款又进了哪个账户？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: angry
+                text: 公司运作是商业秘密，和季衡的死无关！
+        rules:
+          - statement: t100-s1
+            evidence: p133_shift_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 闰日值守与舞台排班表写着：舞台监督手写备注秦疏 23:10 说去取纪念章样盒，23:34 才回台，期间由讲解员代念流程。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 只离开了二十多分钟，取东西也算离开吗？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 原来台上代班的不是秦主任本人。
+          - statement: t100-s2
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 史料部侧门日志记录你的钥匙卡 23:12:40 进入历钟室、23:31:10 离开，正好覆盖季衡死亡窗口；你不是回办公室，而是进了案发现场。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 侧门……侧门卡可能被旁人拿错了。
+          - statement: t100-s3
+            evidence: p135_fiber_glove
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 石青编目手套领用登记只有六副，你上周签领两副；你右袖口剪去一条，残留煤油与青铜屑，剪下布条与托盘擦布缺口吻合。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 袖口……袖口是勾破的。
+          - statement: t100-s4
+            evidence: p130_fund_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水显示 400 万专项基金分三笔流入你实控的“疏影文化”，无一项真实修复成果；纪念章预售款 180 万也进入同一关联账户。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: angry
+                text: 那是合法商业收入，你们没有证据证明我杀人！
+      - type: dialogue
+        speaker: judge
+        text: 第一日庭审到此结束。明日继续审理仿铸凸轮来源、石青手套纤维与闰日基金去向。
+      - type: goto
+        scene: trial13_day2
+
+  - id: trial13_day2
+    title: 终审第二日 · 闰日归零与十三票
+    music: turnabout
+    background: courtroom
+    day: 32
+    location: 海雾镇旧法院 · 百年历钟特别法庭
+    turnabout: A65
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 继续开庭。第一日已确认季衡死于 23:20 左右的十三齿锁轮，零点报时锤只造成死后压痕；检方仍指俞舟预谋破坏历钟，请双方继续举证。
+      - type: dialogue
+        speaker: yanduo
+        text: 即使死亡在 23:20，俞舟熟悉历钟、能碰锁轮和保险销；秦疏在广场主持倒计时，不可能跑去历钟室杀人。
+      - type: dialogue
+        speaker: suye
+        text: 那就请法庭看两样东西：舞台排班表上 23:10—23:34 的代班备注，以及史料部侧门 23:12—23:31 的刷卡记录。秦疏不在台上，她在历钟室。
+      - type: dialogue
+        speaker: judge
+        text: 传召第二日证人。先由史料部主任秦疏复审。
+      - type: testimony
+        id: t101
+        title: 史料部主任秦疏与门卫老赵复审 · 侧门与石青手套
+        speaker: qin_shu
+        health: 5
+        consult: 秦疏为何走侧门、23:17 与 23:31 的矛盾、石青手套与托盘擦布、锁轮手柄纤维。
+        witnesses:
+          - id: qin_shu
+            name: 史料部主任秦疏
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 秦疏换了新的石青手套，却把右手藏在卷宗后；老赵把侧门门禁单举到她面前，时间一栏格外清楚。
+        statements:
+          - id: t101-s1
+            speaker: qin_shu
+            witness: qin_shu
+            text: 我承认 23:12 从侧门进过历钟室，只是取历钟蓝图；23:17 我就离开了，季馆长当时还坐着和我说话。
+            reactions:
+              - speaker: guard
+                emotion: think
+                text: 可侧门记录上 23:31 才再次刷开。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你 23:17 离开时为什么没有刷侧门卡？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 我……侧门虚掩着，我直接推门走了。
+          - id: t101-s2
+            speaker: qin_shu
+            witness: qin_shu
+            text: 托盘里的擦布和锁轮纤维，编目室共用布料都会沾到，不能证明是我握过锁轮行凶。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 侧门地面也有一路石青绒毛。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你的手套右袖口为什么被剪掉一条？剪下的布条在哪里？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 勾破了，我剪掉收在办公室，和案子无关。
+          - id: t101-s3
+            speaker: guard
+            witness: guard
+            text: 侧门门禁记录得很清楚：23:12:40 进、23:31:10 出，都是秦主任的史料部钥匙卡，期间没有第二次开门。
+            reactions:
+              - speaker: qin_shu
+                emotion: shock
+                text: 门禁……门禁是不是把锁门时间也算成离开了？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 也就是说，你说 23:17 离开并不成立？
+              - type: dialogue
+                speaker: guard
+                emotion: normal
+                text: 刷卡只有进和出两次，中间门没开过。
+          - id: t101-s4
+            speaker: qin_shu
+            witness: qin_shu
+            text: 我和季馆长没有深仇，办公经费和纪念章都是正常程序；我根本没碰过十三齿锁轮。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 可锁轮手柄被煤油擦过，擦布还藏在历钟室托盘底层。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 锁轮上的血和擦布上的纤维，是谁的？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: angry
+                text: 是有人想栽赃我！
+        rules:
+          - statement: t101-s1
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 侧门门禁记录 23:12:40 入、23:31:10 出，中间无第二次开门；你 23:17 离开的说法不成立，季衡 23:20 遇害时你就在室内。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 我记错时间了……可能多待了一会儿。
+              - type: dialogue
+                speaker: guard
+                text: 侧门记录没有记错。
+          - statement: t101-s2
+            evidence: p135_fiber_glove
+            turnabout: A64
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！石青绒纤维只来自史料部六副编目手套，锁轮手柄、托盘擦布、侧门地面全部一致；你右袖口剪去的布条与擦布缺口吻合，袖口还留有煤油与青铜屑。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 袖口……那只是做档案时蹭到的！
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 她 23:12 走进侧门时，我就看见她右手戴着新的编目手套。
+          - statement: t101-s3
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 门禁有且仅有进、出两次刷卡，没有你声称的 23:17 开门记录；23:12—23:31 你一直留在历钟室。
+              - type: dialogue
+                speaker: guard
+                text: 我确认侧门记录完整无缺。
+          - statement: t101-s4
+            evidence: p134_wipe_cloth
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 托盘底层擦布沾有季衡血迹、青铜屑、煤油与石青绒毛，是用来擦净锁轮手柄的；擦布边缘新鲜剪切痕正对你手套缺口。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 擦布……你们连托盘底都查了？
+      - type: testimony
+        id: t102
+        title: 财政监理方知微与档案员林墨复审 · 400 万基金与私铸纪念章
+        speaker: fang_zhiwei
+        health: 5
+        consult: 400 万基金流向、仿铸订单定金、2800 枚私铸纪念章与季衡 23:06 通告。
+        witnesses:
+          - id: fang_zhiwei
+            name: 财政监理方知微
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 方知微把三笔 400 万拨款凭证排开，林墨抱来从秦疏办公室查获的纪念章纸箱和快递单。
+        statements:
+          - id: t102-s1
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 400 万修复专项基金分三笔拨给“疏影文化”，合同齐全、有修复成果照片，属于正常文化拨款。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 可照片好像是翻拍的旧档案。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: “疏影文化”的实际控制人和收款 U 盾在谁手里？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: normal
+                text: 银行授权与 U 盾都由秦疏保管，公司股东只是挂名。
+          - id: t102-s2
+            speaker: archivist
+            witness: archivist
+            text: 纪念铜章只是普通文创，秦主任说预售款都用于百年闰日宣传，没有进入个人账户。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: shock
+                text: 流水显示 180 万预售款进了疏影文化关联账户。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 纪念章铜料和哪批仿铸凸轮一致？背面刻的历法日期对不对？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 铜料与仿古厂订单同批，背面还刻着不存在的“2 月 30 日”。
+          - id: t102-s3
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 季衡 23:06 拟的通告只是学术意见，不会冻结基金，也不影响纪念章继续销售。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 通告第一条就是停止发行仿铸凸轮与纪念章，并报检方。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 通告要求追回多少基金？什么时候发布？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 400 万全部冻结，00:05 闰日钟声后公布，并移交检方。
+          - id: t102-s4
+            speaker: archivist
+            witness: archivist
+            text: 秦主任说她从不知道海雾仿古工艺厂和仿铸订单，也没签过任何仿件采购单。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: normal
+                text: 订单联系人写的就是秦疏。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 定金 6 万从谁的账户支付？送货地址是哪里？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 从秦疏个人银行卡支付，送到史料部编目室。
+        rules:
+          - statement: t102-s1
+            evidence: p130_fund_ledger
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 基金流水显示 400 万全部拨入秦疏实控的“疏影文化”，所谓成果照片是翻拍旧档、无真实修复，180 万纪念章预售款也进入同一关联账户。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我重新核对，确属套取专项基金。
+          - statement: t102-s2
+            evidence: p136_leap_medal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 秦疏办公室查获 2800 枚私铸“百年闰日纪念铜章”，铜料与仿铸凸轮同批，宣传册冒用博物馆名义写“秦疏监制”，预售款 180 万。
+              - type: dialogue
+                speaker: archivist
+                text: 这绝不是普通文创，是冒名私铸。
+          - statement: t102-s3
+            evidence: p132_audit_notice
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 季衡 23:06 通告写明停止发行仿铸凸轮与纪念章、冻结 400 万基金、00:05 公布鉴定并移交检方；一旦发布，秦疏的资金与名誉都会崩盘。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 通告会让她失去全部遮掩空间……
+          - statement: t102-s4
+            evidence: p129_foundry_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 仿古厂订单联系人秦疏，承制 12 枚仿铸闰日凸轮，定金 6 万从她个人卡支付，送货到史料部编目室。
+              - type: dialogue
+                speaker: archivist
+                text: 订单、付款与送货地址都指向她本人。
+      - type: testimony
+        id: t103
+        title: 历算师温池与老匠陆听潮复审 · 仿铸凸轮与原铸
+        speaker: wen_chi
+        health: 5
+        consult: 仿件为何能触发闰日、原铸件是否真品、谁改过连杆与订货。
+        witnesses:
+          - id: wen_chi
+            name: 天文历算师温池
+          - id: lu_tingchao
+            name: 老钟匠陆听潮
+        intro:
+          - type: narration
+            text: 温池和陆听潮把两枚凸轮与机芯连杆图铺在证物台上；老匠拿放大镜看了许久，才指出原铸印记的位置。
+        statements:
+          - id: t103-s1
+            speaker: wen_chi
+            witness: wen_chi
+            text: 机上仿铸凸轮虽然少一枚齿，但改过连杆后照样能触发闰日第十三响，并不影响天历钟走时。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: normal
+                text: 少齿的仿件只能靠强改连杆顶替。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 既然不影响走时，为什么仿件含锡量不对、还没原铸印记？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: sweat
+                text: 因为它本来就不是用于长期走时的真件，只是仿品。
+          - id: t103-s2
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 我记得原铸闰日凸轮几十年前就遗失，馆里一直用修配件，所以仿件不算稀奇。
+            reactions:
+              - speaker: wen_chi
+                emotion: shock
+                text: 可证物台上明明有两枚不同材质的凸轮。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 这一枚 366 齿、带“海雾铸钟所·闰”印记的是修配件吗？
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 这印记……是原铸真品才有的，我年轻时见过一次。
+          - id: t103-s3
+            speaker: wen_chi
+            witness: wen_chi
+            text: 机芯日志只记录到正常校准和零点报时，没有任何人改动连杆或拔保险销。
+            reactions:
+              - speaker: lu_tingchao
+                emotion: think
+                text: 日志里 23:22 那一行写的是什么？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:22:08 是什么操作？需要什么位置？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: sweat
+                text: 手动旋钮拔出保险销，必须在北侧校准位。
+          - id: t103-s4
+            speaker: lu_tingchao
+            witness: lu_tingchao
+            text: 仿古工艺厂的人我不认识，订货的事应该和钟楼内部人员无关。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 订单上有内部联系人。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 订单联系人和付款人是谁？
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 秦疏……定金还是她个人账户，那她怎么能说不知道？
+        rules:
+          - statement: t103-s1
+            evidence: p127_leap_cam_366
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机上凸轮实际只有 365 齿、含锡过高、无原铸印记并有冲压毛刺；它能触发只是因为连杆被强改，不是合格原件。
+              - type: dialogue
+                speaker: wen_chi
+                text: 我确认机上的是仿铸件。
+          - statement: t103-s2
+            evidence: p128_original_leap_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原铸闰日凸轮 366 齿齐全，阴刻“海雾铸钟所·闰”与编号 366-01，藏在秦疏保管的史料部档案柜暗格，并非遗失。
+              - type: dialogue
+                speaker: lu_tingchao
+                emotion: shock
+                text: 真品一直藏在她手里……
+          - statement: t103-s3
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志清楚记录 23:22:08 手动拔出保险销，23:10—23:31 校准模式由史料部侧门钥匙开关；这正是凶手为午夜锤落做的准备。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: sweat
+                text: 我重新核对，日志确实有手动拔销和校准模式记录。
+          - statement: t103-s4
+            evidence: p129_foundry_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 仿古工艺厂订单联系人秦疏，承制 12 枚不刻原印记的仿铸凸轮，定金 6 万从她个人账户支付。
+              - type: dialogue
+                speaker: lu_tingchao
+                text: 订单和付款都绕不开她。
+      - type: testimony
+        id: t104
+        title: 铜字修复师石岩与司钟生姚铃复审 · 十三齿咬痕与锁轮
+        speaker: shi_yan
+        health: 5
+        consult: 两处伤口是否来自同一凶器、锁轮十三齿与血迹、零点报时锤为何不是死因。
+        witnesses:
+          - id: shi_yan
+            name: 铜字修复师石岩
+          - id: yao_ling
+            name: 司钟生姚铃
+        intro:
+          - type: narration
+            text: 石岩把锁轮齿形拓片再次展开，姚铃翻着零点司钟日志；两人把 23:20 与 00:00 彻底分开。
+        statements:
+          - id: t104-s1
+            speaker: shi_yan
+            witness: shi_yan
+            text: 两处后脑伤都可能是报时锤在不同角度造成的，锁轮只是碰巧滚到尸体旁边。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 可报时锤是平面圆盘，造不出弧形齿痕。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 报时锤直径和形状是多少？能打出 13 处齿状压痕吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sweat
+                text: 锤面直径 12 厘米平面，没有齿；15 克的小齿痕都留不下。
+          - id: t104-s2
+            speaker: shi_yan
+            witness: shi_yan
+            text: 十三齿锁轮轮缘第三到第五齿间嵌有季衡血迹与脑组织，与左侧弧形凹陷 13 处咬合一致。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 那锁轮就是真正的凶器。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 锁轮手柄上有没有握持指纹？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 手柄中段被擦净，只剩石青绒毛与煤油；轮缘才有俞舟移动尸体的指纹。
+          - id: t104-s3
+            speaker: yao_ling
+            witness: yao_ling
+            text: 零点我听见报时锤落下后还有闷响，所以报时锤一定是砸在活着的季馆长头上。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 声音顺序不能证明生活反应。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 第十三响是什么时候正常完成的？机芯程序是否受损？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: normal
+                text: 00:00 完整完成，日志没有故障。
+          - id: t104-s4
+            speaker: shi_yan
+            witness: shi_yan
+            text: 托盘底擦布上的血是擦拭时蹭到的，可能与锁轮无关，更不可能指向特定手套。
+            reactions:
+              - speaker: yao_ling
+                emotion: think
+                text: 可擦布上还有青铜屑和石青绒毛。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 擦布上的青铜屑与锁轮轮缘磨屑成分一致吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 一致，还沾着煤油和死者的血。
+        rules:
+          - statement: t104-s1
+            evidence: p124_hammer_mark
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报时锤二次撞击鉴定明确：平面圆盘只造成无生活反应、无血凝块的死后浅压痕，造不出左侧十三齿弧形凹陷。
+              - type: dialogue
+                speaker: shi_yan
+                text: 我确认报时锤不是致命凶器。
+          - statement: t104-s2
+            evidence: p123_leap_lock_wheel
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 十三齿锁轮轮缘第三至第五齿嵌有季衡血迹、毛发和脑组织，齿距与伤口十三处压痕完全咬合，手柄被擦净。
+              - type: dialogue
+                speaker: yao_ling
+                text: 真正的致命凶器是锁轮。
+          - statement: t104-s3
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志证实 00:00 闰日第十三响程序正常完成，而 23:22:08 保险销已被人手动拔出；钟声正常不代表锤下的人还活着。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: sad
+                text: 零点那声闷响只是锤子砸在遗体上。
+          - statement: t104-s4
+            evidence: p134_wipe_cloth
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 托盘擦布沾有季衡血迹、青铜屑、煤油和石青编目手套绒毛，布边新鲜剪口与秦疏手套缺口一致，就是擦锁轮手柄的布。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 矿物、血迹与纤维全对上了，不是无关擦拭布。
+      - type: testimony
+        id: t105
+        title: 史料部主任秦疏当庭翻供 · 从侧门取蓝图到 23:20
+        speaker: qin_shu
+        health: 5
+        consult: 秦疏翻供后的 23:20 经过、是否拔保险销、舞台代班与通告动机。
+        witnesses:
+          - id: qin_shu
+            name: 史料部主任秦疏
+          - id: yao_ling
+            name: 司钟生姚铃
+        intro:
+          - type: narration
+            text: 秦疏终于垂下肩，承认自己与季衡争执；她扶着证人台边缘，试图把 23:20 说成自卫。
+        statements:
+          - id: t105-s1
+            speaker: qin_shu
+            witness: qin_shu
+            text: 我改口：23:12 我进历钟室劝季衡别发通告，23:20 他抓起锁轮砸我，我夺下失手打中他后脑。
+            reactions:
+              - speaker: yao_ling
+                emotion: shock
+                text: 她承认 23:20 在历钟室了！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你说他先抓锁轮，那他为什么后脑左侧有十三处齿痕，而手柄没有他的指纹？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 他手上有血……可能握滑了。
+          - id: t105-s2
+            speaker: qin_shu
+            witness: qin_shu
+            text: 他倒下后我吓坏了，只想跑回广场，根本没碰过报时锤保险销，零点锤落与我无关。
+            reactions:
+              - speaker: yao_ling
+                emotion: think
+                text: 机芯日志却在 23:22 记了拔销。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那你解释一下，23:22:08 校准模式里是谁拔出保险销？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 也许……也许是他摔倒时撞到了旋钮。
+          - id: t105-s3
+            speaker: qin_shu
+            witness: qin_shu
+            text: 我 23:20 后马上回广场舞台，00:00 时我和观众一起听第十三响，所以锤子落下不可能是我安排。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 可舞台监督记录你 23:34 才回台。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 23:10 到 23:34 舞台上的声音是谁的？
+              - type: dialogue
+                speaker: yao_ling
+                emotion: normal
+                text: 是讲解员代念流程，秦主任说去取纪念章样盒。
+          - id: t105-s4
+            speaker: qin_shu
+            witness: qin_shu
+            text: 季衡的通告会害死很多人，但我没想杀他；纪念章和基金只是普通文化项目，我不知道会闹出命案。
+            reactions:
+              - speaker: yao_ling
+                emotion: normal
+                text: 通告冻结 400 万基金并报检方，怎么会是小事？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 通告 00:05 发布后，你的公司、纪念章和主任职位会怎样？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: angry
+                text: 那只是季衡的威胁，他根本还没公布！
+        rules:
+          - statement: t105-s1
+            evidence: p123_leap_lock_wheel
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 锁轮轮缘第三至第五齿嵌有季衡血迹和脑组织，形成十三处弧形压痕；手柄被煤油擦净，只有你编目手套的石青绒毛，不是夺轮自卫。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 我……也许我握得太用力。
+          - statement: t105-s2
+            evidence: p126_clock_cycle_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机芯日志记录 23:22:08 由手动旋钮拔出保险销，旋钮在北侧机芯旁，必须刻意旋转；摔倒撞到不会恰好解除保险，而且当时只有你在校准位。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 手动旋钮……那一下确实是我转的。
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 她连拔销都承认了。
+          - statement: t105-s3
+            evidence: p133_shift_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 舞台排班表手写备注你 23:10 离开、23:34 才回台，期间由讲解员代班；你 00:00 根本不在台上，所谓舞台不在场不存在。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 监督连这个都记了……
+          - statement: t105-s4
+            evidence: p132_audit_notice
+            turnabout: A63
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！季衡 23:06 通告写明 00:05 公布仿铸凸轮与纪念章真相、冻结 400 万基金并移交检方；你套取基金、私铸 2800 枚纪念章，一旦发布就全完了。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: angry
+                text: 我没了基金和公司还怎么活！他只是个死脑筋的馆长！
+              - type: dialogue
+                speaker: yao_ling
+                emotion: shock
+                text: 所以她是为了掩盖基金和纪念章才杀人。
+      - type: testimony
+        id: t106
+        title: 历钟学徒俞舟与门卫老赵复审 · 00:01 的钥匙与值班表
+        speaker: yu_zhou
+        health: 5
+        consult: 俞舟为何 00:01 入室、值班表批注、正门与侧门权限、她是否可能拔保险销。
+        witnesses:
+          - id: yu_zhou
+            name: 历钟学徒俞舟
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 俞舟把季衡的手写批注原件交给法庭，老赵拿着两套门禁权限表；两人的时间完全对上了。
+        statements:
+          - id: t106-s1
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 我 23:55 到钟楼待命，本应在 00:05 听钟声后再进历钟室取校准尺，绝对不可能在 23:20 进去行凶。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 她 00:01 才刷正门，之前一直在楼下值班室。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么提前到 00:01 就上去？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: sad
+                text: 我在楼下听见第十三响后还有一声闷响，怕钟锤出事才跑上去。
+          - id: t106-s2
+            speaker: guard
+            witness: guard
+            text: 正门维修卡只有俞舟有，正门记录没有第三人，所以凶器只能是她带进去的。
+            reactions:
+              - speaker: yu_zhou
+                emotion: angry
+                text: 我只借了正门卡，史料部侧门根本不归我管。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 侧门钥匙卡的权限登记在谁名下？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 侧门卡登记在史料部主任秦疏名下，正门记录当然看不到。
+          - id: t106-s3
+            speaker: yu_zhou
+            witness: yu_zhou
+            text: 我的工具袋只有校准尺和棉纱，没有煤油，也没有石青色绒布。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 我检查过她的工具袋，确实没打开过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你配发的手套是什么材质？和擦布上的纤维一样吗？
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: normal
+                text: 深蓝帆布劳保手套，粗线，没有绒面。
+          - id: t106-s4
+            speaker: guard
+            witness: guard
+            text: 00:03 我和俞舟进钟室时，报时锤停在落下位，锁轮滚在尸体旁，我们没动过任何机芯旋钮。
+            reactions:
+              - speaker: yu_zhou
+                emotion: sad
+                text: 我只碰了锁轮轮缘看他伤口，没碰保险销。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你们进室时保险销是什么状态？
+              - type: dialogue
+                speaker: guard
+                emotion: think
+                text: 旋钮是拔出的，旁边还有青铜屑，我当时不知道那是什么。
+        rules:
+          - statement: t106-s1
+            evidence: p133_shift_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 值班表上季衡亲笔批注“俞舟 23:55 待命，00:05 听钟声后再入室取校准尺”，她 00:01 是因闷响提前上楼，23:20 不在场。
+              - type: dialogue
+                speaker: yu_zhou
+                text: 季馆长本来让我听完第十三响再进去。
+          - statement: t106-s2
+            evidence: p131_side_door_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 侧门门禁记录 23:12:40—23:31:10 刷的是秦疏的史料部钥匙卡，正门记录只证明俞舟 00:01:25 才进入；两套权限不能混为一谈。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 对，侧门记录我先前根本没看。
+          - statement: t106-s3
+            evidence: p135_fiber_glove
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 俞舟配发深蓝帆布手套，粗硬无绒面；锁轮手柄、擦布和侧门的石青绒纤维只与秦疏的史料部编目手套一致。
+              - type: dialogue
+                speaker: yu_zhou
+                emotion: sad
+                text: 那种手套只有秦主任搬档案时戴。
+          - statement: t106-s4
+            evidence: p121_leap_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片显示报时锤停在落下位、保险销旋钮拔出、旁边有青铜屑；锁轮滚在俞舟膝边而非握在手中，她双手血迹也没有挥击喷溅。
+              - type: dialogue
+                speaker: guard
+                text: 我可以作证，进室时锁轮确实在地上。
+      - type: testimony
+        id: t107
+        title: 史料部主任秦疏与历算师温池 · 第 366 齿交易与纪念章
+        speaker: qin_shu
+        health: 5
+        consult: 原铸凸轮为何在秦疏柜中、仿件与纪念章的关系、订单与定金。
+        witnesses:
+          - id: qin_shu
+            name: 史料部主任秦疏
+          - id: wen_chi
+            name: 天文历算师温池
+        intro:
+          - type: narration
+            text: 温池把原铸凸轮与私铸纪念章并排举到灯下，秦疏盯着那枚带百年磨痕的真品，嘴唇抿成一条线。
+        statements:
+          - id: t107-s1
+            speaker: qin_shu
+            witness: qin_shu
+            text: 原铸凸轮几十年前遗失，我柜里的那枚只是我按旧图做的纪念复制品，不算盗窃文物。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 可它带着原铸印记和 366-01 编号。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 复制品为什么会有“海雾铸钟所·闰”百年阴文和运行磨痕？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 也许……别人做好放进我柜子的。
+          - id: t107-s2
+            speaker: wen_chi
+            witness: wen_chi
+            text: 柜中凸轮 366 齿齐全、铜质与历史档案一致，是原铸真品；机上那枚只有 365 齿、含锡过高，是仿件。
+            reactions:
+              - speaker: qin_shu
+                emotion: shock
+                text: 齿数……你们连齿都数了？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 是谁把真品换下、仿件装到天历钟上？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 只有能接触历钟室和档案柜的人，且能拿走真品藏进史料部暗格。
+          - id: t107-s3
+            speaker: qin_shu
+            witness: qin_shu
+            text: 纪念章是博物馆批准的百年闰日文创，预售款和修复基金都用于钟楼宣传，与季衡阻拦无关。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 可纪念章背面刻着不存在的“2 月 30 日”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 2800 枚纪念章为什么藏在你的办公室储物间？预售款进了哪个账户？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 那是公司暂存，预售款进了疏影文化，都是正常营收。
+          - id: t107-s4
+            speaker: wen_chi
+            witness: wen_chi
+            text: 仿古工艺厂订单是别人冒用秦主任名义下的，铜料单和定金不该算在她头上。
+            reactions:
+              - speaker: qin_shu
+                emotion: angry
+                text: 对，一定是有人冒名！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 定金的银行卡和签名是谁的？送货地址又写哪里？
+              - type: dialogue
+                speaker: wen_chi
+                emotion: normal
+                text: 秦疏个人银行卡支付 6 万，送货地址是史料部编目室。
+        rules:
+          - statement: t107-s1
+            evidence: p128_original_leap_cam
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 原铸闰日凸轮 366 齿齐全、带“海雾铸钟所·闰”印记、编号 366-01 和百年运行磨痕，是博物馆定级原件，不是复制品。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 那……只是我保管不当。
+          - statement: t107-s2
+            evidence: p127_leap_cam_366
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 机上凸轮仅 365 齿、含锡过高、无原铸印记和编号，是仿铸件；其铜料与仿古厂订单、私铸纪念章完全同批。
+              - type: dialogue
+                speaker: wen_chi
+                text: 真品与仿件的区别是铁证，无法伪造。
+          - statement: t107-s3
+            evidence: p136_leap_medal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 秦疏办公室查获 2800 枚私铸纪念章，背面历法日期错误，宣传册冒用博物馆名义写“秦疏监制”，预售款 180 万进入关联账户。
+              - type: dialogue
+                speaker: wen_chi
+                emotion: shock
+                text: 这和博物馆批准的正规文创毫无关系。
+          - statement: t107-s4
+            evidence: p129_foundry_order
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 仿古工艺厂订单联系人秦疏、12 枚仿铸不刻印记凸轮、定金 6 万由秦疏个人银行卡支付并送货到史料部编目室，不存在冒名。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 订单……他们连付款记录都调出来了？
+      - type: testimony
+        id: t108
+        title: 史料部主任秦疏终审对质 · 闰日锤下的两处伤
+        speaker: qin_shu
+        health: 5
+        consult: 23:20 锁轮击杀、23:22 拔销移尸、23:31 离开与 00:00 锤落的完整过程。
+        witnesses:
+          - id: qin_shu
+            name: 史料部主任秦疏
+          - id: wen_chi
+            name: 天文历算师温池
+        intro:
+          - type: narration
+            text: 秦疏第三次站上证人席，石青手套已经摘下；她望着证物台上的十三齿锁轮和报时锤鉴定，呼吸明显变快。
+        statements:
+          - id: t108-s1
+            speaker: qin_shu
+            witness: qin_shu
+            text: 就算我 23:20 用锁轮打了他，那也是他先看到我拆保险销才扑过来，我是自卫。
+            reactions:
+              - speaker: wen_chi
+                emotion: shock
+                text: 可保险销是 23:22 才被拔的，在他受击之后两分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 伤口在左侧后枕，出血量显示当场失去意识；这像是面对面对扑的自卫吗？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 他转身时我打偏了……我记不清。
+          - id: t108-s2
+            speaker: qin_shu
+            witness: qin_shu
+            text: 手套纤维和擦布一定是别人事后放进我办公室栽赃，我 23:20 后没再碰过任何东西。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 侧门记录到 23:31 才刷出，你留在里面十一分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 谁能在 23:22 进历钟室拔销、擦净手柄、把擦布塞入托盘底，再在 23:31 从侧门离开？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 我……我只是想把现场收拾干净。
+          - id: t108-s3
+            speaker: qin_shu
+            witness: qin_shu
+            text: 00:00 第十三响时我在广场舞台上和几千人一起倒计时，锤子落下时我根本不在钟室。
+            reactions:
+              - speaker: wen_chi
+                emotion: normal
+                text: 舞台记录写明 23:10 到 23:34 是讲解员代班。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你为什么要选 00:00 让锤子落下？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sad
+                text: 因为零点我有几千个证人……大家只会以为是闰日机关故障。
+          - id: t108-s4
+            speaker: qin_shu
+            witness: qin_shu
+            text: 我认罪……我 23:20 用十三齿锁轮打死了季衡，23:22 拔掉闰日锤保险销，把他挪到锤下落位；我只想让零点那声闷响替我制造不在场，没想到你们能从伤口的出血分辨生死。
+            reactions:
+              - speaker: wen_chi
+                emotion: shock
+                text: 你连真正的第十三响都拿来当不在场工具……
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 季衡 23:06 通告一旦在 00:05 发布，你私铸凸轮、套取基金的事就全完了，对吗？
+              - type: dialogue
+                speaker: qin_shu
+                emotion: angry
+                text: 我管了半辈子史料，凭什么让一个死脑筋馆长一份通告毁掉！
+        rules:
+          - statement: t108-s1
+            evidence: p122_autopsy_leap
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检显示致命伤在左侧后枕，一击导致颅骨粉碎、大量出血并立即失去意识；保险销是 23:22 在他倒下后才被拔，所谓他扑过来拆销纯属编造。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sweat
+                text: 他确实……没能再站起来。
+          - statement: t108-s2
+            evidence: p135_fiber_glove
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 石青编目手套纤维来自你领用并剪去右袖口的那副，锁轮手柄、擦布、侧门地面处处一致；你 23:12—23:31 一直在历钟室，没有栽赃时间。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: shock
+                text: 袖口剪掉的布条……还留在办公室。
+          - statement: t108-s3
+            evidence: p133_shift_roster
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 舞台监督记录你 23:10 离台、23:34 回台，讲解员代班；零点你并不在台上，只是让真钟声和代班记录替你制造假象。
+              - type: dialogue
+                speaker: qin_shu
+                emotion: sad
+                text: 我提前回舞台，就是想让人以为我一直没离开……
+          - statement: t108-s4
+            evidence: p126_clock_cycle_log
+            turnabout: A65
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！机芯日志记录 23:22:08 你手动拔掉闰日锤保险销，侧门记录你 23:12—23:31 在历钟室；23:20 你用十三齿锁轮击杀季衡，00:00 真第十三响落下只造成无生活反应的死后压痕。
+              - type: dialogue
+                speaker: suye
+                text: 你为保住 400 万基金、仿铸 366 齿凸轮与 2800 枚私铸纪念章，把季衡挪到锤下，用百年闰日的真钟声替他伪造零点死亡、替自己制造舞台不在场。
+              - type: breakdown
+                speaker: qin_shu
+                text: 我算准了闰日、算准了第十三响、算准了零点锤落……却算漏了活人出血和死者会留下两处伤……
+              - type: dialogue
+                speaker: judge
+                text: 两处伤的生活反应、怀表、机芯日志、侧门记录、织物纤维与基金账目全部吻合，记录在案。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行最终辩论。十三名历法评议员仍被“零点报时锤砸死季衡、俞舟拆销伪造事故、秦疏一直在舞台”的检方摘要误导，请让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。本次百年闰日评议团共十三票，请辩护方开始最终辩论。
+      - type: mechanism
+        id: m_c13_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】十三名历法评议员仍相信“零点第十三响报时锤砸死季衡、俞舟拔销制造事故、秦疏全程在舞台”。指出四组矛盾，翻转全部 13 票。
+        votes: 13
+        consult: 四组矛盾：两处伤与死亡时间、真第十三响与 23:22 拔销、第 366 齿仿铸与基金、石青手套与舞台代班。
+        rounds:
+          - prompt: 第一组矛盾：季衡是零点被报时锤砸死的，还是 23:20 被十三齿锁轮打死的？
+            correct:
+              - c13_d1
+            votes: 4
+            targets:
+              - id: c13_d1
+                name: 23:20 十三齿锁轮造成出血性弧形凹陷，怀表停 23:20:14；00:00 报时锤只造成无生活反应死后平面压痕
+              - id: c13_d2
+                name: 00:00 第十三响报时锤砸中活着的季衡，颅骨粉碎
+              - id: c13_d3
+                name: 俞舟 00:01 用锁轮补击，造成所有后脑伤
+            success:
+              - type: narration
+                text: 翻转 4 票：致命伤是 23:20 十三齿锁轮造成的生活性出血弧形凹陷；零点报时锤平面压痕无血凝块、无生活反应，是死后形成。
+          - prompt: 第二组矛盾：闰日第十三响是伪造故障，还是真钟被凶手利用？
+            correct:
+              - c13_d4
+            votes: 3
+            targets:
+              - id: c13_d4
+                name: 00:00 第十三响由机芯正常完成；23:22:08 手动拔保险销，00:00 锤落只砸中已死亡遗体
+              - id: c13_d5
+                name: 俞舟拆掉仿铸凸轮并拔销，让零点锤击杀死季衡
+              - id: c13_d6
+                name: 第十三响是录音或故障，与天历钟机芯无关
+            success:
+              - type: narration
+                text: 翻转 3 票：天历钟 00:00 正常完成第十三响；23:22:08 保险销由手动旋钮拔出，凶手要让零点真钟声替遗体制造事故时间。
+          - prompt: 第三组矛盾：仿铸第 366 齿凸轮、400 万基金与纪念章，究竟指向谁？
+            correct:
+              - c13_d7
+            votes: 3
+            targets:
+              - id: c13_d7
+                name: 机上仿件仅 365 齿、含锡过高；原铸 366 齿真品藏秦疏柜中；订单联系人与 6 万定金属秦疏；400 万流入其公司，2800 枚私铸章冒名预售
+              - id: c13_d8
+                name: 俞舟为倒卖仿件偷换真品，并挪用 400 万基金
+              - id: c13_d9
+                name: 季衡自导自演仿铸事件以争馆长权威
+            success:
+              - type: narration
+                text: 翻转 3 票：订单、定金、铜料、真品暗格、基金流水、私铸纪念章与季衡 23:06 通告全部指向史料部主任秦疏。
+          - prompt: 第四组矛盾：23:20 前后谁在历钟室？谁在零点舞台？
+            correct:
+              - c13_d10
+            votes: 3
+            targets:
+              - id: c13_d10
+                name: 秦疏侧门 23:12:40—23:31:10 在历钟室；锁轮、擦布、侧门石青编目手套纤维一致；舞台 23:10—23:34 由讲解员代班；俞舟 00:01:25 才进正门
+              - id: c13_d11
+                name: 秦疏全程在广场舞台主持，没有离开过
+              - id: c13_d12
+                name: 俞舟 23:20 提前进历钟室行凶，00:01 再伪装发现尸体
+            success:
+              - type: narration
+                text: 翻转 3 票：侧门记录、舞台排班与石青手套纤维证明秦疏 23:12—23:31 在历钟室，俞舟 00:01 才入室；23:20 致命一击只能由秦疏实施。
+        success:
+          - type: narration
+            text: 十三票全部翻转。历法评议席上，十三份删去死后伤、23:22 拔销、侧门记录与石青纤维的检方摘要被依次合上；闰日第十三响下的真相归零重写。
+      - type: verdict
+        result: not_guilty
+        title: 俞舟无罪，秦疏故意杀人、诈骗专项基金、伪造调换馆藏文物与私铸纪念章并案追诉
+        text: 本庭宣判：一、被告俞舟无罪，当庭释放；二、秦疏犯故意杀人罪、诈骗罪、职务侵占罪、伪造文物罪，移交检察机关并案追诉，撤销史料部主任职务；三、追缴“疏影文化”套取的 400 万元历钟修复专项基金及 180 万元纪念章预售款，停止发行并召回 2800 枚私铸“百年闰日纪念铜章”；四、原铸第 366 齿闰日凸轮归还天历钟，季衡 23:06 鉴定通告即刻生效。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 钟声可以准时，闰日可以计算，但活人的血会凝、死者的伤不会说谎。把真钟声当作掩盖罪行的工具，终究要面对每一处伤口与每一根纤维。闭庭。
+      - type: dialogue
+        speaker: qin_shu
+        emotion: shock
+        text: 我编了半辈子史料，最后却想用一口真钟改写一个人的死亡时间……原来最不该伪造的，是已经发生的事。
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对俞舟的起诉。第十三响是真的，可我们只盯着钟声，漏看了两处伤口的生死之别……这次是我输了。
+      - type: dialogue
+        speaker: yu_zhou
+        emotion: sad
+        text: 我只想守好季馆长教我的每一枚齿轮，却在锤下看见他最后的血……谢谢你，苏律师。
+      - type: dialogue
+        speaker: suye
+        text: 你没有拆凸轮，也没有拔保险销；你只是听见闷响后第一个跑上楼的人。闰日的钟声归天历钟，真相归每一个受伤的人。
+      - type: goto
+        scene: investigation13
+
   - id: epilogue
-    title: 尾声 · 归零后的钟声
+    title: 尾声 · 十三响后的清晨
     music: victory
     background: bellroom
-    day: 29
+    day: 33
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -13992,31 +16658,31 @@ scenes:
         text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。现在连倒走的钟针，也终于只走自己的时间了。
       - type: dialogue
         speaker: suye
-        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟和零点被偷换的十二响，每一记回声都找到了源头。
+        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟、零点被偷换的十二响和闰日锤下的两处伤，每一记回声都找到了源头。
       - type: dialogue
         speaker: archivist
-        text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；岑鹤年总监的录音笔、第十二响凸轮和 22:17 彩排带也会归零归档。
+        text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；岑鹤年总监的录音笔、第十二响凸轮、22:17 彩排带与季衡 23:06 鉴定通告也会归零归档。
       - type: dialogue
         speaker: lu_tingchao
-        text: 退潮轮修好了。守夜钟的第十二响凸轮也装回去了，以后每一记钟声都只按钟锤的行程响，不再替任何人播放带子。
+        text: 退潮轮修好了。守夜钟的第十二响凸轮和天历钟的原铸 366 齿闰日凸轮都装回去了，以后每一记钟声都只按钟锤的行程响，不再替任何人播放带子或伪装事故。
       - type: dialogue
         speaker: gu_nanxing
         text: 我也会把暗渠封成展厅。以后每一个进入钟室的人，都能从正门看见原铭，而不是从暗渠看见被磨掉的字。
       - type: dialogue
         speaker: judge
-        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案、钟楼配重井案、潮汐钟原铭案与零点十二响案都已宣判。下一次钟响，会是真正的铜声。
+        text: 二十年前的旧案、假钟、古钟机芯、伪证链、证物库命案、钟楼配重井案、潮汐钟原铭案、零点十二响案与闰日十三响案都已宣判。下一次钟响，会是真正的铜声。
       - type: dialogue
         speaker: ling_xiaoman
         text: 新钟会重新开炉，钟楼地宫的虹吸池会按新标准封存；梁师傅教我的配比，我一克都不会改。
       - type: dialogue
         speaker: qi_ke
-        text: 古钟、潮汐钟和守夜钟的机芯都校准了。从今天起，报时由我亲手核对，不再借给任何人，也不再被任何账号预设或录音替代。
+        text: 古钟、潮汐钟、守夜钟和天历钟的机芯都校准了。从今天起，报时由我亲手核对，不再借给任何人，也不再被任何账号预设、录音替代或拿来伪造死亡时间。
       - type: dialogue
         speaker: jiang_tinglan
-        text: 陪审团、复核听证团、遗产听证团和十二人守夜评议会都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪、裴审计官的防水记录器和岑总监的录音笔，都会有人替他们保存。
+        text: 陪审团、复核听证团、遗产听证团、十二人守夜评议会和十三人历法评议团都恢复了完整卷宗。乔师傅的助听记录器、宋复核官的记录仪、裴审计官的防水记录器、岑总监的录音笔与季馆长的怀表，都会有人替他们保存。
       - type: dialogue
         speaker: archivist
-        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希、裴审计官的钟铭拓片与岑总监录音笔里的 23:33 争执，都会一起保存。被改写、被磨掉和被回放的记忆，也终于有了原件。
+        text: 闻师傅的手记、原装摆陀的编号、乔师傅的五感记录、宋复核官的云端哈希、裴审计官的钟铭拓片、岑总监录音笔里的 23:33 争执与季馆长怀表停在的 23:20:14，都会一起保存。被改写、被磨掉、被回放和被伪造成事故的记忆，也终于有了原件。
       - type: dialogue
         speaker: ruan_tong
         text: 苏律师，我把守夜钟的十二枚凸轮重新编号了。以后零点响起十二声，没有人能再拿一卷带子把第十二声偷走。
@@ -14026,9 +16692,18 @@ scenes:
       - type: dialogue
         speaker: luo_qi
         text: 夜巡路线也改了，钟室、机房和钟绳柜每半小时核对一次门禁；十一声就是十一声，不会再让广播里的十二声骗过记录。
+      - type: dialogue
+        speaker: yu_zhou
+        text: 苏律师，原铸的闰日凸轮已经装回天历钟，我重新数过，366 齿一枚不少；保险销也换成双人确认的新旋钮。
+      - type: dialogue
+        speaker: wen_chi
+        text: 仿铸的 365 齿凸轮和私铸纪念章都封存进证物库。下一次闰日零点，天历钟会自己走完第十三响，不再靠备用连杆强改，也不会再有人拿它替遗体伪造事故时间。
+      - type: dialogue
+        speaker: lu_tingchao
+        text: 我教了半辈子钟匠，最该记住的不是零点会多响一声，而是活人的血会凝、死后的伤不会出血。第十三响归天历钟，死亡时间归尸检与怀表。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至十二章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至十三章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
-        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。剧情线 A《钟塔回声》第一至十二章 完。
+        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。第十三章，史料部主任秦疏为掩盖仿铸第 366 齿闰日凸轮、套取 400 万修复基金与私铸 2800 枚纪念章，23:20 用十三齿锁轮击杀历钟馆长季衡，23:22 拔掉闰日锤保险销并移尸锤下，让 00:00 真第十三响只留下死后压痕；两处伤情、停摆怀表 23:20:14、死者记忆重建、石青编目手套纤维与十三票最终辩论还原全程，俞舟无罪，原铸闰日凸轮归还天历钟。剧情线 A《钟塔回声》第一至十三章 完。

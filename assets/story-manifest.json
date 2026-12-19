@@ -39,11 +39,11 @@
       "label": "A 线 · 本格推理",
       "source": "stories/line-a/story.yaml",
       "counts": {
-        "evidence": 34,
-        "characters": 18,
+        "evidence": 43,
+        "characters": 21,
         "backgrounds": 5,
-        "investigations": 5,
-        "portraitFiles": 180
+        "investigations": 6,
+        "portraitFiles": 210
       },
       "evidence": [
         {
@@ -453,6 +453,114 @@
             "palette": "#a0784f"
           },
           "file": "evidence/line-a/p33_fang_notebook.svg"
+        },
+        {
+          "id": "p34_bell_core",
+          "name": "新钟刮样与铁胎",
+          "desc": "新钟表层只是薄铜皮，刮开后露出铸铁钟胎。",
+          "kind": "document",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "document",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-a/p34_bell_core.svg"
+        },
+        {
+          "id": "p35_cast_contract",
+          "name": "新钟承铸合同",
+          "desc": "八十万承包铸造锡青铜新钟，承铸方为海雾铸钟社。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-a/p35_cast_contract.svg"
+        },
+        {
+          "id": "p36_clapper",
+          "name": "封存钟舌",
+          "desc": "圆形青铜钟舌仍封在草绳包装箱里，从未安装，无血迹。",
+          "kind": "wrench",
+          "palette": "#b08a5a",
+          "art": {
+            "kind": "wrench",
+            "palette": "#b08a5a"
+          },
+          "file": "evidence/line-a/p36_clapper.svg"
+        },
+        {
+          "id": "p37_iron_ear",
+          "name": "断裂的铁钟耳",
+          "desc": "新钟内部断裂的方形铁钟耳，缝里有死者血迹与铁屑。",
+          "kind": "wrench",
+          "palette": "#7d8790",
+          "art": {
+            "kind": "wrench",
+            "palette": "#7d8790"
+          },
+          "file": "evidence/line-a/p37_iron_ear.svg"
+        },
+        {
+          "id": "p38_strike_log",
+          "name": "报时轮检验记录",
+          "desc": "报时轮只有十二枚凸齿，新钟次日才联调，21:00 不会自动响。",
+          "kind": "register",
+          "palette": "#b9a98c",
+          "art": {
+            "kind": "register",
+            "palette": "#b9a98c"
+          },
+          "file": "evidence/line-a/p38_strike_log.svg"
+        },
+        {
+          "id": "p39_fake_donation",
+          "name": "假捐钟证书与划款回执",
+          "desc": "“公益捐钟”查无登记，法院八十万却转进了邵怀金的铸钟社。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-a/p39_fake_donation.svg"
+        },
+        {
+          "id": "p40_iron_invoice",
+          "name": "废铁采购单",
+          "desc": "海雾铸钟社花八万买了二十吨废铁，全部送进铸钟工棚。",
+          "kind": "document",
+          "palette": "#b0a08c",
+          "art": {
+            "kind": "document",
+            "palette": "#b0a08c"
+          },
+          "file": "evidence/line-a/p40_iron_invoice.svg"
+        },
+        {
+          "id": "p41_visitor_log",
+          "name": "钟楼夜间出入登记",
+          "desc": "邵怀金 20:32 入塔、20:52 离开；凌小满 20:58 才进场。",
+          "kind": "register",
+          "palette": "#b9a98c",
+          "art": {
+            "kind": "register",
+            "palette": "#b9a98c"
+          },
+          "file": "evidence/line-a/p41_visitor_log.svg"
+        },
+        {
+          "id": "p42_master_note",
+          "name": "梁守钟的试钟字条",
+          "desc": "“若不能明说，揭幕时连敲十三下为号——十三响不是报时，是报警。”",
+          "kind": "document",
+          "palette": "#a0784f",
+          "art": {
+            "kind": "document",
+            "palette": "#a0784f"
+          },
+          "file": "evidence/line-a/p42_master_note.svg"
         }
       ],
       "characters": [
@@ -1814,6 +1922,236 @@
               "file": "portraits/line-a/qin_shouyi/qin_shouyi-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "liang_shouzhong",
+          "name": "铸钟师梁守钟",
+          "role": "证人 · 梁师傅 / 梁守钟 / 老铸钟师",
+          "line": "A",
+          "aliases": [
+            "梁师傅",
+            "梁守钟",
+            "老铸钟师"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "beard",
+            "outfit": "#3a342a",
+            "accent": "#c8a24c",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#443b34",
+            "outfit": "#3a342a",
+            "accent": "#c8a24c"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/liang_shouzhong/liang_shouzhong-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "ling_xiaoman",
+          "name": "学徒凌小满",
+          "role": "证人 · 小满 / 凌小满 / 铸钟学徒",
+          "line": "A",
+          "aliases": [
+            "小满",
+            "凌小满",
+            "铸钟学徒"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bob",
+            "outfit": "#44505a",
+            "accent": "#e0a07a",
+            "skin": "#f0c9a8"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#342f2e",
+            "outfit": "#44505a",
+            "accent": "#e0a07a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/ling_xiaoman/ling_xiaoman-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "shao_huaijin",
+          "name": "邵怀金",
+          "role": "证人 · 邵老板 / 邵理事 / 捐钟人",
+          "line": "A",
+          "aliases": [
+            "邵老板",
+            "邵理事",
+            "捐钟人"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#2e3640",
+            "accent": "#c9a227",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#4e463e",
+            "outfit": "#2e3640",
+            "accent": "#c9a227"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/shao_huaijin/shao_huaijin-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -1861,6 +2199,11 @@
               "chapter": 5,
               "scene": "investigation5",
               "title": "调查 · 旧翼灰烬与第五页"
+            },
+            {
+              "chapter": 6,
+              "scene": "investigation6",
+              "title": "调查 · 铁胎新钟与第十三响"
             }
           ]
         },
@@ -1936,6 +2279,14 @@
           "location": "旧翼修复工棚 / 火警值班室",
           "background": "workshop",
           "file": "backgrounds/line-a/workshop.svg"
+        },
+        {
+          "chapter": 6,
+          "scene": "investigation6",
+          "title": "调查 · 铁胎新钟与第十三响",
+          "location": "法院钟楼铸钟工棚 / 钟室",
+          "background": "workshop",
+          "file": "backgrounds/line-a/workshop.svg"
         }
       ]
     },
@@ -1946,11 +2297,11 @@
       "label": "B 线 · 社会派",
       "source": "stories/line-b/story.yaml",
       "counts": {
-        "evidence": 33,
-        "characters": 16,
+        "evidence": 39,
+        "characters": 19,
         "backgrounds": 11,
-        "investigations": 5,
-        "portraitFiles": 160
+        "investigations": 6,
+        "portraitFiles": 190
       },
       "evidence": [
         {
@@ -2348,6 +2699,78 @@
             "palette": "#a8b6a0"
           },
           "file": "evidence/line-b/e33_outfall_sample_2026.svg"
+        },
+        {
+          "id": "e34_plan_revision_log",
+          "name": "封管预案修订日志",
+          "desc": "8 月定稿写“先取样送检”，9 月 18 日 22:08:14 被 Z-01 改成“先封后报，不得取样拍照”。",
+          "kind": "document",
+          "palette": "#a8b6a0",
+          "art": {
+            "kind": "document",
+            "palette": "#a8b6a0"
+          },
+          "file": "evidence/line-b/e34_plan_revision_log.svg"
+        },
+        {
+          "id": "e35_duty_phone_recording",
+          "name": "03:40 总值班室通话备份",
+          "desc": "许静复述“周市长说，按老办法，先封后报，别开闸”，背景男声说“别提我名字”。",
+          "kind": "tape",
+          "palette": "#6d7d8c",
+          "art": {
+            "kind": "tape",
+            "palette": "#6d7d8c"
+          },
+          "file": "evidence/line-b/e35_duty_phone_recording.svg"
+        },
+        {
+          "id": "e36_plug_service_contract",
+          "name": "北堤封管服务合同",
+          "desc": "120 万元由鹭港化工“安全整改专项”支付，00:30 经 Z-01 签批，第 4 条禁止取样拍照。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-b/e36_plug_service_contract.svg"
+        },
+        {
+          "id": "e37_template_2011_draft",
+          "name": "《善后处置模板 v1.0》",
+          "desc": "2011-08-15 02:16 由账号 zhou_bk 创建；页脚写“按老办法办”，字段是责任切割流程。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-b/e37_template_2011_draft.svg"
+        },
+        {
+          "id": "e38_xu_2011_record",
+          "name": "2011 会议记录原稿",
+          "desc": "页脚签名“记录员：许静”；页边周秉坤批注“写成会议决议，不要写我个人意见”。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-b/e38_xu_2011_record.svg"
+        },
+        {
+          "id": "e39_safety_fund_ledger",
+          "name": "“安全整改专项”总账",
+          "desc": "2011 年 90 万补助与 2026 年 120 万封管费同出该专项，内部备注“处置成本”。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-b/e39_safety_fund_ledger.svg"
         }
       ],
       "characters": [
@@ -3548,6 +3971,230 @@
               "file": "portraits/line-b/guqing/guqing-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "xu_jing",
+          "name": "许静",
+          "role": "证人 · 许秘书 / 周办秘书",
+          "line": "B",
+          "aliases": [
+            "许秘书",
+            "周办秘书"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bob",
+            "outfit": "#3a3f58",
+            "accent": "#c9d6df",
+            "skin": "#f0c9a8"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#2d2827",
+            "outfit": "#3a3f58",
+            "accent": "#c9d6df"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/xu_jing/xu_jing-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/xu_jing/xu_jing-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/xu_jing/xu_jing-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/xu_jing/xu_jing-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/xu_jing/xu_jing-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/xu_jing/xu_jing-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/xu_jing/xu_jing-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/xu_jing/xu_jing-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/xu_jing/xu_jing-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/xu_jing/xu_jing-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "luo_qiming",
+          "name": "罗启明",
+          "role": "证人 · 罗副主任",
+          "line": "B",
+          "aliases": [
+            "罗副主任"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#2f4050",
+            "accent": "#9fb4c4",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#443b34",
+            "outfit": "#2f4050",
+            "accent": "#9fb4c4"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/luo_qiming/luo_qiming-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "fang_lan",
+          "name": "方岚",
+          "role": "证人 · 方总监",
+          "line": "B",
+          "aliases": [
+            "方总监"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bun",
+            "outfit": "#4a3340",
+            "accent": "#d6b3c4",
+            "skin": "#f0c9a8"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#382a25",
+            "outfit": "#4a3340",
+            "accent": "#d6b3c4"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/fang_lan/fang_lan-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/fang_lan/fang_lan-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/fang_lan/fang_lan-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/fang_lan/fang_lan-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/fang_lan/fang_lan-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/fang_lan/fang_lan-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/fang_lan/fang_lan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/fang_lan/fang_lan-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/fang_lan/fang_lan-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/fang_lan/fang_lan-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -3678,6 +4325,11 @@
               "chapter": 5,
               "scene": "investigation5",
               "title": "第五章·调查 · 退潮后的档案"
+            },
+            {
+              "chapter": 6,
+              "scene": "investigation6",
+              "title": "第六章·调查 · 模板的底层"
             }
           ]
         },
@@ -3732,6 +4384,14 @@
           "location": "市政府旧档案室 / 北堤暗管 / 潮声工作室",
           "background": "bg_c5_archive",
           "file": "backgrounds/line-b/bg_c5_archive.svg"
+        },
+        {
+          "chapter": 6,
+          "scene": "investigation6",
+          "title": "第六章·调查 · 模板的底层",
+          "location": "市应急指挥中心 / 鹭港化工财务档案室 / 市府办旧机要室",
+          "background": "bg_c5_archive",
+          "file": "backgrounds/line-b/bg_c5_archive.svg"
         }
       ]
     },
@@ -3742,11 +4402,11 @@
       "label": "C 线 · 荒诞喜剧",
       "source": "stories/line-c/story.yaml",
       "counts": {
-        "evidence": 81,
-        "characters": 22,
-        "backgrounds": 19,
-        "investigations": 9,
-        "portraitFiles": 220
+        "evidence": 101,
+        "characters": 25,
+        "backgrounds": 22,
+        "investigations": 12,
+        "portraitFiles": 250
       },
       "evidence": [
         {
@@ -4801,6 +5461,266 @@
             "seed": 379
           },
           "file": "evidence/line-c/c6_trophy_photo.svg"
+        },
+        {
+          "id": "c7_autopsy",
+          "name": "老钟尸检报告",
+          "desc": "死亡时间 23:40 左右；后脑遭钝器击打后坠落，并非单纯失足。",
+          "kind": "document",
+          "palette": "#9aa6b2",
+          "art": {
+            "kind": "document",
+            "palette": "gray",
+            "seed": 380
+          },
+          "file": "evidence/line-c/c7_autopsy.svg"
+        },
+        {
+          "id": "c7_pocket_watch",
+          "name": "摔停的怀表",
+          "desc": "老钟怀表停在 23:40，表蒙碎裂，指针被血粘住。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 381
+          },
+          "file": "evidence/line-c/c7_pocket_watch.svg"
+        },
+        {
+          "id": "c7_clapper_dust",
+          "name": "钟锤上的积灰",
+          "desc": "钟锤表面落着厚灰，午夜前后根本没有摆动过。",
+          "kind": "photo",
+          "palette": "#9aa6b2",
+          "art": {
+            "kind": "photo",
+            "palette": "gray",
+            "seed": 382
+          },
+          "file": "evidence/line-c/c7_clapper_dust.svg"
+        },
+        {
+          "id": "c7_broadcast_log",
+          "name": "零点报时广播日志",
+          "desc": "00:00:00 总控系统播放了旧钟声采样 COURT_BELL_13.wav，不是现场敲钟。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 383
+          },
+          "file": "evidence/line-c/c7_broadcast_log.svg"
+        },
+        {
+          "id": "c7_master_tape",
+          "name": "零点八秒母带",
+          "desc": "老钟珍藏的原始钟声母带：第十三下之后有 0.8 秒环境声，能证明旧钟还在。",
+          "kind": "tape",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "tape",
+            "palette": "amber",
+            "seed": 384
+          },
+          "file": "evidence/line-c/c7_master_tape.svg"
+        },
+        {
+          "id": "c7_counterweight",
+          "name": "带血的配重铁",
+          "desc": "配重铁边缘有老钟的血迹与皮屑，底部卡扣被改成电磁释放。",
+          "kind": "register",
+          "palette": "#b23a48",
+          "art": {
+            "kind": "register",
+            "palette": "crimson",
+            "seed": 385
+          },
+          "file": "evidence/line-c/c7_counterweight.svg"
+        },
+        {
+          "id": "c7_cable_cut",
+          "name": "被改装的承重钢索",
+          "desc": "钢索断口平整，是电动切割后的旧伤，不是自然磨损。",
+          "kind": "photo",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "photo",
+            "palette": "steel",
+            "seed": 386
+          },
+          "file": "evidence/line-c/c7_cable_cut.svg"
+        },
+        {
+          "id": "c7_safety_rail",
+          "name": "被拆掉的防护栏",
+          "desc": "配重区防护栏少了两颗螺丝，螺丝规格为静音科技专用件。",
+          "kind": "photo",
+          "palette": "#9aa6b2",
+          "art": {
+            "kind": "photo",
+            "palette": "gray",
+            "seed": 387
+          },
+          "file": "evidence/line-c/c7_safety_rail.svg"
+        },
+        {
+          "id": "c7_old_padlock",
+          "name": "钟楼正门旧挂锁",
+          "desc": "锁芯完好，只有小铃的钥匙能开；但锁梁上有一层新油。",
+          "kind": "register",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "register",
+            "palette": "amber",
+            "seed": 388
+          },
+          "file": "evidence/line-c/c7_old_padlock.svg"
+        },
+        {
+          "id": "c7_smart_lock",
+          "name": "静音科技检修门智能锁",
+          "desc": "钟楼地下检修门装了新型静音锁，权限只绑定安静的工牌与手机。",
+          "kind": "register",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "register",
+            "palette": "cyan",
+            "seed": 389
+          },
+          "file": "evidence/line-c/c7_smart_lock.svg"
+        },
+        {
+          "id": "c7_lock_log",
+          "name": "检修门门禁日志",
+          "desc": "23:28 安静开锁进入，23:44 离开；00:00 前后无人从正门进出。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 390
+          },
+          "file": "evidence/line-c/c7_lock_log.svg"
+        },
+        {
+          "id": "c7_will",
+          "name": "老钟的遗嘱",
+          "desc": "钟楼使用权留给“全体回声市民”，小铃只继承一只旧怀表。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 391
+          },
+          "file": "evidence/line-c/c7_will.svg"
+        },
+        {
+          "id": "c7_call_log",
+          "name": "小铃的通话记录",
+          "desc": "小铃与老钟最后一次通话是 22:10，23:40 根本没有通话。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 392
+          },
+          "file": "evidence/line-c/c7_call_log.svg"
+        },
+        {
+          "id": "c7_maintenance_contract",
+          "name": "钟楼静音改造合同",
+          "desc": "承包方静音科技，项目负责人兼签字人：安静。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 393
+          },
+          "file": "evidence/line-c/c7_maintenance_contract.svg"
+        },
+        {
+          "id": "c7_quiet_contract",
+          "name": "静音对赌协议",
+          "desc": "若全市做到“零噪音、零误差”，静音科技可获钟楼地皮与三年声景数据。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 394
+          },
+          "file": "evidence/line-c/c7_quiet_contract.svg"
+        },
+        {
+          "id": "c7_silent_mode_log",
+          "name": "静音模式运行日志",
+          "desc": "23:40:00 远程启动“静音模式”，配重电磁卡扣同步释放。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 395
+          },
+          "file": "evidence/line-c/c7_silent_mode_log.svg"
+        },
+        {
+          "id": "c7_phone_location",
+          "name": "安静手机定位记录",
+          "desc": "23:28 至 23:44 手机位于钟楼，而非他声称的自家书房。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 396
+          },
+          "file": "evidence/line-c/c7_phone_location.svg"
+        },
+        {
+          "id": "c7_budget_memo",
+          "name": "预算算法内部备忘录",
+          "desc": "钟楼地皮只是添头；真正的风险是老钟手里的“0.8 秒误差母带”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 397
+          },
+          "file": "evidence/line-c/c7_budget_memo.svg"
+        },
+        {
+          "id": "c7_error_report",
+          "name": "被删除的 0.8 秒误差报告",
+          "desc": "老钟三年前提交的观测报告，被预算算法批注“删除；误差即污点”。",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 398
+          },
+          "file": "evidence/line-c/c7_error_report.svg"
+        },
+        {
+          "id": "c7_score_rule",
+          "name": "城市信用评分规则第 0 条",
+          "desc": "“零点报时必须零误差；历史误差源应被静音或清除。”",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 399
+          },
+          "file": "evidence/line-c/c7_score_rule.svg"
         }
       ],
       "characters": [
@@ -6496,6 +7416,240 @@
               "file": "portraits/line-c/jinzhu/jinzhu-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "laozhong",
+          "name": "老钟",
+          "role": "证人 · 钟楼守钟人 / 老钟头 / 最后一位人工报时员",
+          "line": "C",
+          "aliases": [
+            "钟楼守钟人",
+            "老钟头",
+            "最后一位人工报时员"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "amber",
+            "seed": 2229,
+            "hair": "short",
+            "outfit": "#4a4f45",
+            "accent": "#d6c27a",
+            "accessory": "cap"
+          },
+          "palette": {
+            "skin": "#e4b78f",
+            "hair": "#3a3129",
+            "outfit": "#4a4f45",
+            "accent": "#d6c27a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/laozhong/laozhong-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/laozhong/laozhong-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/laozhong/laozhong-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/laozhong/laozhong-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/laozhong/laozhong-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/laozhong/laozhong-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/laozhong/laozhong-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/laozhong/laozhong-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/laozhong/laozhong-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/laozhong/laozhong-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "xiaoling",
+          "name": "小铃",
+          "role": "证人 · 钟楼学徒 / 小铃铛 / 老钟的孙女",
+          "line": "C",
+          "aliases": [
+            "钟楼学徒",
+            "小铃铛",
+            "老钟的孙女"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "cyan",
+            "seed": 2330,
+            "hair": "bun",
+            "outfit": "#3f5a6e",
+            "accent": "#bfe9f5",
+            "accessory": "ribbon"
+          },
+          "palette": {
+            "skin": "#f2cbaa",
+            "hair": "#33251f",
+            "outfit": "#3f5a6e",
+            "accent": "#bfe9f5"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/xiaoling/xiaoling-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/xiaoling/xiaoling-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/xiaoling/xiaoling-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/xiaoling/xiaoling-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/xiaoling/xiaoling-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/xiaoling/xiaoling-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/xiaoling/xiaoling-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/xiaoling/xiaoling-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/xiaoling/xiaoling-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/xiaoling/xiaoling-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "anjing",
+          "name": "安静",
+          "role": "证人 · 静音科技CEO / 声学顾问 / 静音先生",
+          "line": "C",
+          "aliases": [
+            "静音科技CEO",
+            "声学顾问",
+            "静音先生"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "steel",
+            "seed": 2431,
+            "hair": "short",
+            "outfit": "#2c3e50",
+            "accent": "#a8d8ea",
+            "accessory": "glasses"
+          },
+          "palette": {
+            "skin": "#d9a982",
+            "hair": "#372f27",
+            "outfit": "#2c3e50",
+            "accent": "#a8d8ea"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/anjing/anjing-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/anjing/anjing-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/anjing/anjing-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/anjing/anjing-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/anjing/anjing-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/anjing/anjing-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/anjing/anjing-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/anjing/anjing-think.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/anjing/anjing-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/anjing/anjing-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -6761,6 +7915,57 @@
               "title": "第六章·调查段（三）：4.9 分是怎么刷出来的"
             }
           ]
+        },
+        {
+          "id": "bg_c7_clocktower",
+          "name": "回声法院·钟楼",
+          "art": {
+            "kind": "tower",
+            "palette": "amber",
+            "seed": 220
+          },
+          "file": "backgrounds/line-c/bg_c7_clocktower.svg",
+          "investigationScenes": [
+            {
+              "chapter": 10,
+              "scene": "c7_investigation_tower",
+              "title": "第七章·调查段（一）：零点钟声里的守钟人"
+            }
+          ]
+        },
+        {
+          "id": "bg_c7_sound_lab",
+          "name": "静音科技·声景实验室",
+          "art": {
+            "kind": "server_room",
+            "palette": "cyan",
+            "seed": 221
+          },
+          "file": "backgrounds/line-c/bg_c7_sound_lab.svg",
+          "investigationScenes": [
+            {
+              "chapter": 11,
+              "scene": "c7_investigation_quiet",
+              "title": "第七章·调查段（二）：把城市调成静音的人"
+            }
+          ]
+        },
+        {
+          "id": "bg_c7_hearing_hall",
+          "name": "回声市·预算算法听证厅",
+          "art": {
+            "kind": "courtroom",
+            "palette": "steel",
+            "seed": 222
+          },
+          "file": "backgrounds/line-c/bg_c7_hearing_hall.svg",
+          "investigationScenes": [
+            {
+              "chapter": 12,
+              "scene": "c7_investigation_cityhall",
+              "title": "第七章·调查段（三）：被删除的零点八秒"
+            }
+          ]
         }
       ],
       "investigations": [
@@ -6835,6 +8040,30 @@
           "location": "“五星法庭”评分平台·机房",
           "background": "bg_c6_platform",
           "file": "backgrounds/line-c/bg_c6_platform.svg"
+        },
+        {
+          "chapter": 10,
+          "scene": "c7_investigation_tower",
+          "title": "第七章·调查段（一）：零点钟声里的守钟人",
+          "location": "回声法院·钟楼",
+          "background": "bg_c7_clocktower",
+          "file": "backgrounds/line-c/bg_c7_clocktower.svg"
+        },
+        {
+          "chapter": 11,
+          "scene": "c7_investigation_quiet",
+          "title": "第七章·调查段（二）：把城市调成静音的人",
+          "location": "静音科技·声景实验室",
+          "background": "bg_c7_sound_lab",
+          "file": "backgrounds/line-c/bg_c7_sound_lab.svg"
+        },
+        {
+          "chapter": 12,
+          "scene": "c7_investigation_cityhall",
+          "title": "第七章·调查段（三）：被删除的零点八秒",
+          "location": "回声市·预算算法听证厅",
+          "background": "bg_c7_hearing_hall",
+          "file": "backgrounds/line-c/bg_c7_hearing_hall.svg"
         }
       ]
     }

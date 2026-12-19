@@ -70,6 +70,7 @@
       turnabouts.set(t.id, t);
     });
 
+    const mechIds = new Set();
     const sceneIds = new Set();
     (story.scenes || []).forEach((s) => {
       if (!s.id) err("场景缺少 id", "scenes");
@@ -186,6 +187,8 @@
         }
         case "mechanism": {
           if (!step.id) err("mechanism 缺少 id", path);
+          else if (mechIds.has(step.id)) err("mechanism id 重复：" + step.id, path);
+          if (step.id) mechIds.add(step.id);
           if (MECHANISM_KINDS.indexOf(step.kind) < 0) err("mechanism 未知 kind " + step.kind, path);
           if (!step.prompt) err("mechanism 缺少 prompt", path);
           if (!Array.isArray(step.rounds) || !step.rounds.length) err("mechanism 缺少 rounds", path);

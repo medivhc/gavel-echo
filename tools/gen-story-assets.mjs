@@ -33,11 +33,17 @@ for (const cat of ["evidence", "portraits", "backgrounds"]) {
 
 const manifest = {
   generator: "tools/gen-story-assets.mjs",
-  version: 2,
+  version: 3,
   criteria: {
     evidencePerLineMin: 25,
     charactersPerLineMin: 12,
     emotionsPerCharacter: 8,
+    portraitViewBox: "960x1280",
+    portraitMinPaths: 156,
+    portraitMinGradients: 12,
+    portraitMinFilters: 5,
+    tierDifferentiation: ["normal", "tense", "breakdown"],
+    backgroundDepth: 3,
     investigationBackgrounds: "every investigation scene must map to a declared background"
   },
   lines: []
@@ -137,11 +143,11 @@ function previewHtml(data) {
     '.moods{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#0a0807;border-radius:6px;overflow:hidden}.moods img{width:100%;height:auto;display:block}' +
     '.char h4{margin:8px 0 2px;font-size:13px;color:#f0e6d2}.char p{margin:0;font-size:11px;color:#a89d88}' +
     'nav a{color:#e8c878;margin-right:14px;text-decoration:none}a:hover{text-decoration:underline}</style></head><body>' +
-    '<header><h1>gavel-echo · 剧情线素材包（W-06 assets v2）</h1>' +
+    '<header><h1>gavel-echo · 剧情线素材包（W-06 assets v3 · Round 3 高精度立绘）</h1>' +
     '<p>生成入口 <code>node tools/gen-story-assets.mjs</code> · 自检 <code>node tools/check-story-assets.mjs</code> · 全部 SVG 代码绘制、无外部位图/字体。</p>' +
     '<p><nav><a href="#summary">覆盖率总览</a><a href="#line-a">A 线</a><a href="#line-b">B 线</a><a href="#line-c">C 线</a></nav></p></header><main>' +
     '<section id="summary"><h2>覆盖率总览</h2><table><thead><tr><th>线</th><th>标题</th><th>证物</th><th>人物</th><th>立绘文件</th><th>背景</th><th>调查段</th></tr></thead><tbody>' +
-    rows + '</tbody></table><p class="meta">立绘：720×960，单角色 8 表情（normal / tense / breakdown 三档核心 + smile / angry / shock / sweat / sad）。背景：1280×720，含景深层。证物：480×360，id 与 story.yaml 一一对应。</p></section>' +
+    rows + '</tbody></table><p class="meta">立绘：960×1280，单角色 8 表情（normal / tense / breakdown 三档核心 + smile / angry / shock / sweat / sad），每份 ≥156 path、16+ 渐变、5 滤镜，三档各有专属表情光效层。背景：1280×720，data-depth=3 景深层（远景雾/光束/浮尘散景/倒影/前景剪影）。证物：480×360，id 与 story.yaml 一一对应。</p></section>' +
     sections + '</main></body></html>\n'
   );
 }

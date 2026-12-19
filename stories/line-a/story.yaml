@@ -9744,7 +9744,7 @@ scenes:
         speaker: suye
         text: 你拉住了那根钢索，也替宋知行留住了 21:30 的回声。真相不是第十口钟，是每一份没被改写的记录。
       - type: goto
-        scene: epilogue
+        scene: investigation11
 
   - id: investigation11
     title: 调查 · 倒走的潮汐钟

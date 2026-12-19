@@ -216,7 +216,7 @@ function cardDefs(ev) {
   );
 }
 
-function card(ev, inner) {
+export function card(ev, inner) {
   const p = ev.id;
   const tag = ev.line + " · " + ev.id.toUpperCase();
   return (
@@ -655,7 +655,7 @@ function peanut() {
   );
 }
 
-const RENDER = {
+export const RENDER = {
   photo: photoScene,
   knife,
   hand,

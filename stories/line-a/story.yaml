@@ -73,6 +73,24 @@ characters:
     side: right
     art: { kind: portrait, hair: bun, accessary: glasses, outfit: "#3a3f4a", accent: "#c9d6df", skin: "#dfb894" }
     aliases: [秘书]
+  - id: zhou_heming
+    name: 周鹤鸣
+    color: "#b8a37a"
+    side: center
+    art: { kind: portrait, hair: short, outfit: "#4a4038", accent: "#c8a24c", skin: "#d9ae86" }
+    aliases: [周管理员, 周叔]
+  - id: shen_yan
+    name: 沈砚
+    color: "#8fa0b0"
+    side: center
+    art: { kind: portrait, hair: short, outfit: "#3b4048", accent: "#9aa6b2", skin: "#d9ae86" }
+    aliases: [沈父, 火灾死者]
+  - id: fang_qiming
+    name: 方启明
+    color: "#9c8a6a"
+    side: center
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#4a4438", accent: "#c9b27a", skin: "#e0b890" }
+    aliases: [审计员, 旧案死者]
 
 backgrounds:
   - id: courtroom
@@ -269,6 +287,13 @@ evidence:
       怀表停在 20:40:07，表盖内侧刻“回声”。
       表链上挂着蜡筒盒的小钥匙。
     art: { kind: clock, palette: "#c8a24c" }
+  - id: p25_audit_ledger
+    name: 旧翼审计账册残页
+    desc: 烧剩的账册残页，指向白川经手的工程款。
+    detail: |
+      二十年前旧翼翻修工程款与账册数字对不上。
+      残页边缘留有白川的签批缩写，是纵火灭账的直接动机。
+    art: { kind: document, palette: "#b0a08c" }
 
 turnabouts:
   - id: A01
@@ -968,7 +993,7 @@ scenes:
         text: 火灾档案缺了最后一页，钟室检修口藏着一只蜡筒盒。白川院长提前到了法院。
       - type: investigation
         prompt: 把凶器、旧案与回声管串起来。
-        required: [hand, slip, fire, missing, register, photo, draft, watch]
+        required: [hand, slip, fire, missing, register, photo, draft, watch, audit]
         spots:
           - id: hand
             name: 旧时针
@@ -1045,10 +1070,19 @@ scenes:
                 text: 20:40:07。这就是死亡时间，也是录音开始的时间。
               - type: add_evidence
                 evidence: p24_watch
+          - id: audit
+            name: 烧剩的审计账册
+            desc: 残页上的工程款与白川签批缩写。
+            steps:
+              - type: dialogue
+                speaker: suye
+                text: 白川烧掉旧翼，不只是为了封口，更是为了烧掉这本账。
+              - type: add_evidence
+                evidence: p25_audit_ledger
       - type: gate
         text: 旧案证据链还不完整，再查一遍。
         fallback: investigation3
-        requiresEvidence: [p17_hour_hand, p19_fire_record, p22_missing_page, p23_secretary_draft, p24_watch]
+        requiresEvidence: [p17_hour_hand, p19_fire_record, p22_missing_page, p23_secretary_draft, p24_watch, p25_audit_ledger]
       - type: dialogue
         speaker: suye
         text: 现在，让二十年前的火和今晚的钟声一起说话。

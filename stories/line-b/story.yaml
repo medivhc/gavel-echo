@@ -297,6 +297,13 @@ evidence:
       韩峙女儿国际学校学费由陆鸿年控制的基金会支付。
       转账备注：助学金。
     art: { kind: register, palette: "#b9a98c" }
+  - id: e25_outfall_photo
+    name: 退潮暗管照片
+    desc: 退潮后露出的排污暗管，管壁残留化工废液。
+    detail: |
+      北堤浅水区退潮后露出直径半米的排污暗管。
+      管口漆粒与沈知微肺水中的船底漆、柴油成分一致。
+    art: { kind: photo, palette: "#8b7f6a" }
 
 turnabouts:
   - id: B-R01
@@ -512,7 +519,7 @@ scenes:
     steps:
       - type: investigation
         prompt: 调查北堤现场与修车摊，先拆掉“凶器指纹”。
-        required: [body, flashlight, stall, phone, transfer, raincoat, weather]
+        required: [body, flashlight, stall, phone, transfer, raincoat, weather, outfall]
         spots:
           - id: body
             name: 北堤遗体
@@ -587,10 +594,19 @@ scenes:
             steps:
               - type: add_evidence
                 evidence: e06_weather_log
+          - id: outfall
+            name: 退潮露出的暗管
+            desc: 北堤浅水区退潮后露出一截排污暗管。
+            steps:
+              - type: dialogue
+                speaker: linche
+                text: 沈知微不是在这里溺水，她是被从暗管附近移过来的。
+              - type: add_evidence
+                evidence: e25_outfall_photo
       - type: gate
         text: 关键证据还不齐，再查一遍。
         fallback: investigation1
-        requiresEvidence: [e01_flashlight, e02_autopsy, e03_shen_phone, e04_transfer_200k, e06_weather_log, e07_sumu_raincoat]
+        requiresEvidence: [e01_flashlight, e02_autopsy, e03_shen_phone, e04_transfer_200k, e06_weather_log, e07_sumu_raincoat, e25_outfall_photo]
       - type: goto
         scene: trial1
 

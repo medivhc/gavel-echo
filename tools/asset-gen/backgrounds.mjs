@@ -576,6 +576,8 @@ function theaterBackstage() {
   return wrap(id, "回声大剧院 · 后台化妆间", "C 线调查场景：灯泡化妆镜、双面镜、红幕、服装架、道具桌与鸽笼。暖黄灯泡与品红舞台光。", defs, body);
 }
 
+export { courtClassic, courtLive, harborNight, clocktower, archive, theaterBackstage };
+
 export const BACKGROUNDS = [
   {
     id: "court-classic",

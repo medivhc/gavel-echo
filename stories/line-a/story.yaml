@@ -12901,6 +12901,7 @@ scenes:
                 text: 所以检方说“零点岑总监还活着”完全不成立。
       - type: dialogue
         speaker: judge
+        fx: gavel
         text: 第一日庭审到此结束。零点广播的十二响已确认来自 22:17 彩排带，明日继续审理版权账目与凶手身份。
       - type: goto
         scene: trial12_day2

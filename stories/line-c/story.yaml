@@ -1,13 +1,14 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 十二章 · 60 反转（20 主反转 + 第五至十二章各 5 反转）
+# 十三章 · 65 反转（20 主反转 + 第五至十三章各 5 反转）
 # -----------------------------------------------------------------------------
 # 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十二章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
 # C-R31 ~ C-R35 为第七章，C-R36 ~ C-R40 为第八章，C-R41 ~ C-R45 为第九章，
-# C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷，C-R56 ~ C-R60 为第十二章终局卷；
+# C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷，C-R56 ~ C-R60 为第十二章终局卷，
+# C-R61 ~ C-R65 为第十三章盲审复诵庭卷（章级反转 C-R65）；
 # 第 5/10/15/20/25/30/35/40/45/50/55/60 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
 # 终章 C-R20 及第五至第十二章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60 的 hintRefs 回收前文关键伏笔。
@@ -20,7 +21,7 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 9
+  version: 10
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
@@ -29,7 +30,7 @@ meta:
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
     本文件为 60 反转大纲，十二章结构：会说话的死者 / 月亮失窃案 /
     十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
-    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所（第五至十二章含完整调查与两日庭审台本）。
+    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭（第五至十三章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -269,6 +270,31 @@ characters:
     side: left
     art: { kind: portrait, palette: cyan, seed: 3045, hair: bob, outfit: "#2c4f4a", accent: "#d6f0e6", accessory: none }
     aliases: [首席切片师, 切片师秒切]
+
+  - id: nieduan
+    name: 聂断
+    color: "#4a5d7a"
+    side: center
+    art: { kind: portrait, palette: steel, seed: 3046, hair: short, outfit: "#2f3e55", accent: "#e8d6a8", accessory: glasses }
+    aliases: [陪审团主席, 复核员聂断, 死者聂断]
+  - id: qisheng
+    name: 祁声
+    color: "#6b3f8a"
+    side: right
+    art: { kind: portrait, palette: violet, seed: 3047, hair: short, outfit: "#3a2b4a", accent: "#f0c95a", accessory: glasses }
+    aliases: [复诵科技CEO, 技术总监, 齐声]
+  - id: adaisong
+    name: 阿代
+    color: "#3f8a7a"
+    side: left
+    art: { kind: portrait, palette: teal, seed: 3048, hair: bob, outfit: "#2f5a52", accent: "#d6f0e6", accessory: earring }
+    aliases: [代诵员, 代诵员阿代]
+  - id: peishen
+    name: 裴婶
+    color: "#c97a4a"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 3049, hair: bun, outfit: "#7a4a35", accent: "#ffe0b8", accessory: ribbon }
+    aliases: [陪审员裴婶, 七号陪审员, 广场舞队长]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -2372,6 +2398,186 @@ evidence:
     art: { kind: document, palette: steel, seed: 626 }
     tags: [document, motive]
 
+  - id: c13_case_petition
+    name: 聂断死亡案调查申请书
+    desc: 小柯与麦秆提交的申请书，称陪审团主席聂断在陪审团室“加班猝死”，死前留下“别数票，数第 13 票”。
+    detail: >-
+      《聂断死亡案调查申请书》：申请人小柯、麦秆，请求对回声法院盲审复诵庭陪审团主席聂断的死亡
+      及“齐声复诵系统”投票程序启动调查。附页写明聂断最后行程：3 月 31 日 23:30 给小柯发消息
+      “若我出事，别数票，数第 13 票”，随后回陪审团室检查唱票机；23:55 官方初检称其“加班突发心梗”。
+    art: { kind: document, palette: steel, seed: 627 }
+    tags: [document, motive]
+  - id: c13_jury_roster
+    name: 盲审陪审团名单
+    desc: 12 名陪审员名单，最底下多印一行“13 号席位：SYSTEM（系统自动补位）”。
+    detail: >-
+      《回声法院首例盲审复诵庭陪审团名单》：1 号主席聂断、2 号至 6 号市民陪审员、
+      7 号裴婶、8 号至 12 号市民陪审员，共 12 人；名单最底部多出一行小字
+      “13 号席位：SYSTEM（系统自动补位）”。备注栏写：“盲审全程匿名，手机复诵‘我同意’，
+      系统按声纹自动计票，十二人十二票。”
+    art: { kind: register, palette: amber, seed: 628 }
+    tags: [document, evidence]
+  - id: c13_foreman_note
+    name: 聂断的复核便签
+    desc: “若我出事，别数票，数第 13 票。”“彩排录音只用于系统校准，不得用于正式投票。”
+    detail: >-
+      聂断留在主席位桌面上的两张便签。一张写：“若我出事，别数票，数第 13 票。
+      十二人十二票，多出来的那一票是谁的？”另一张写：“彩排录音只用于系统校准，不得用于正式投票。
+      3 月 20 日彩排样本已交小录封存。”字迹经比对为聂断本人。
+    art: { kind: document, palette: cyan, seed: 629 }
+    tags: [document, evidence]
+  - id: c13_oath_card
+    name: 陪审员宣誓卡
+    desc: “十二人十二票，不多不少，无替补、无代投。”背面有 12 名陪审员签名。
+    detail: >-
+      《盲审复诵庭陪审员宣誓卡》正面印：“我宣誓：独立判断、匿名复诵；
+      十二人十二票，不多不少，无替补、无代投。”背面为 12 名陪审员签名与 7 号裴婶的粉色指印。
+      卡片没有第 13 席，也没有任何“系统替补”条款。
+    art: { kind: document, palette: amber, seed: 630 }
+    tags: [document, evidence]
+  - id: c13_bench_photo
+    name: 陪审团室现场照片
+    desc: 23:42 拍摄：主席位空着，报告合上，扶手有擦拭痕迹，唱票机法槌臂悬在主席位右上方。
+    detail: >-
+      陪审团室现场照片（时间水印 3 月 31 日 23:42）：1 号主席位空着，桌上报告已合上；
+      扶手右侧有擦拭过的暗红色痕迹；盲审唱票机黄铜法槌臂停在主席位右上方，锤头边缘有暗红残留。
+      照片角落可见包打听 23:42 巡楼打卡记录。
+    art: { kind: photo, palette: steel, seed: 631 }
+    tags: [evidence]
+  - id: c13_machine_manual
+    name: 盲审唱票机说明书
+    desc: 默认击打力度 30%，仅用于计票后“象征程序落槌”；U-01 密钥可强制击打至 300%。
+    detail: >-
+      《齐声一号盲审唱票机说明书》：每次计票完成后，法槌机械臂默认以 30% 力度敲击底座，
+      象征“程序落槌”，不接触人体。最高权限密钥 U-01 可强制击打、调整力度至最高 300%，
+      并可由维护口更换缓冲扭簧。警告栏：“300% 力度严禁对人使用。”
+    art: { kind: document, palette: violet, seed: 632 }
+    tags: [document, evidence]
+  - id: c13_machine_log
+    name: 唱票机运行日志
+    desc: 23:47:55 手动强制唱票，操作密钥 U-01，击打力度 300%；原装扭簧被换成加粗三倍钢丝扭簧。
+    detail: >-
+      《唱票机运行日志》：23:00 待机；23:47:52 检修口验证 U-01；23:47:55 “手动强制唱票/力度 300%”；
+      23:48 机械臂复位；此后无任何人工按键。日志备注：“检修口由维护箱内六角扳手开启，
+      原装 30% 缓冲扭簧已更换为加粗三倍钢丝扭簧。”
+    art: { kind: register, palette: violet, seed: 633 }
+    tags: [document, evidence]
+  - id: c13_blood_spatter
+    name: 陪审团室血迹喷溅图
+    desc: 主席位右上方扶手有擦拭后残留甩溅点，锤头边缘同型血痕，鲁米诺显影为自上而下挥击。
+    detail: >-
+      《陪审团室血迹喷溅图》：主席位右上方扶手检出被擦拭后残留的甩溅血迹；
+      唱票机锤头边缘同型血痕，鲁米诺显影轨迹与法槌臂自上而下挥击一致；
+      血迹分布符合右侧颞部受击后即时出血，支持打击为第一现场、非死后搬运。
+    art: { kind: document, palette: crimson, seed: 634 }
+    tags: [document, evidence]
+  - id: c13_toolkit
+    name: 唱票机维护箱
+    desc: 印着“U-01 维护专用”的箱子，内有加粗三倍钢丝扭簧、内六角扳手与预录声卡。
+    detail: >-
+      唱票机维护箱：箱盖喷“FS-Y-001·U-01 维护专用”；内有加粗三倍钢丝扭簧一根、
+      内六角扳手一把（与检修槽螺丝磨损吻合）、预录声卡一块（存有“正式第 13 票-我同意”音频）。
+      箱锁及内六角扳手上提取到祁声指纹。
+    art: { kind: document, palette: steel, seed: 635 }
+    tags: [evidence]
+  - id: c13_vote_log
+    name: 复诵投票日志
+    desc: 共 13 行：11 名陪审员正常投票；聂断票 23:59:59 生成、用彩排样本；第 13 行 SYSTEM-代诵亦 23:59:59 有效。
+    detail: >-
+      《复诵投票日志》：2—12 号陪审员于 23:51—23:54 陆续投票“同意”；
+      1 号主席聂断投票时间 23:59:59，声纹哈希与 3 月 20 日彩排校准样本一致；
+      第 13 行“SYSTEM-代诵”生成时间 23:59:59，声纹来源“齐声合成”，状态“同意/有效票”，文件大小 1.8MB。
+      系统汇总：13 票同意，0 票反对，全票通过。
+    art: { kind: register, palette: cyan, seed: 636 }
+    tags: [document, evidence]
+  - id: c13_voice_capture
+    name: 第 13 票声纹采样报告
+    desc: 第 13 票音轨由 12 段 0.8 秒“我同意”拼接，来源“齐声合成”；聂断段复用 3 月 20 日彩排样本。
+    detail: >-
+      《第 13 票声纹采样报告》：音轨由 12 段 0.8 秒“我同意”环形拼接，对应 12 名陪审员编号；
+      1 号聂断段声纹哈希与 3 月 20 日彩排校准样本完全一致，采样时间早于案发 11 天；
+      第 13 票合成生成时间戳 3 月 31 日 23:59:59，来源栏标注“SYSTEM-代诵/齐声合成”。
+    art: { kind: tape, palette: cyan, seed: 637 }
+    tags: [evidence]
+  - id: c13_foreman_mic
+    name: 聂断的复诵扣徽章
+    desc: 陪审团主席徽章内置“防篡改复诵扣”，封条完整，离线录下最后 1.3 秒；23:47:58 出现祁声“第 13 票，齐声”。
+    detail: >-
+      聂断的陪审团主席徽章，背面刻“防篡改复诵扣·离线录音 1.3 秒”，封条完整。
+      录音内容：23:47:52 唱票机检修口“咔哒”开启；23:47:54 钢丝扭簧绷紧“咔”声；
+      23:47:55 沉重撞击与聂断闷哼；23:47:58 男声压低嗓子“第 13 票，齐声”（声纹比对祁声）；
+      23:48:20 监听频道传来调零“咔哒”声。另含五感记录：300% 锁止销反光、深紫袖口、右侧颞部重击、薄荷鼻烟味、清喉含片苦味。
+    art: { kind: tape, palette: amber, seed: 638 }
+    tags: [evidence, identity]
+  - id: c13_access_log
+    name: 法院门禁与机房记录
+    desc: 23:41:10 U-01 进入陪审团室，23:47:52 验证唱票机，23:49:30 归柜；期间祁声发布会为循环回放。
+    detail: >-
+      《法院门禁与声纹机房记录》：22:50 包打听贴陪审团室封条；23:39:58 祁声指纹开 U-01 密钥柜；
+      23:41:10 U-01 验证进入陪审团室；23:47:52 U-01 验证唱票机检修口；
+      23:49:30 U-01 归还机柜。机房记录显示 U-01 密钥 23:41:10 离柜、23:49:30 归柜。
+      线上发布会后台日志：23:00—23:50 为循环回放/无人值守，23:50 后恢复实时推流。
+    art: { kind: register, palette: steel, seed: 639 }
+    tags: [document, evidence]
+  - id: c13_override_key
+    name: U-01 最高权限密钥卡套
+    desc: 技术总监祁声专用的最高权限密钥，可强制唱票、覆盖票数、修改击打力度；23:39:58 由祁声指纹开柜取走。
+    detail: >-
+      最高权限密钥 U-01 卡套，标签“技术总监祁声专用·陪审团室/唱票机/投票终端通用”。
+      密钥柜 23:39:58 开柜指纹为祁声右手拇指；柜内《使用须知》：“U-01 可强制唱票、覆盖票数、
+      修改击打力度，须双人在场。”当日无第二人在场记录。卡套已空，密钥口有新鲜划痕。
+    art: { kind: document, palette: violet, seed: 640 }
+    tags: [evidence, identity]
+  - id: c13_pre_record
+    name: 第 13 票预录母带
+    desc: 原为“彩排·3 月 20 日·仅校准”录音，3 月 31 日 23:58 改名为“正式第 13 票-我同意-已授权”；含 12 段 0.8 秒“我同意”。
+    detail: >-
+      预录声纹母带文件属性：创建时间 3 月 20 日 15:20，原名“彩排·3 月 20 日·仅校准”；
+      3 月 31 日 23:58 更名为“正式第 13 票-我同意-已授权.wav”。
+      音轨含 12 段 0.8 秒陪审员彩排“我同意”采样（1 号聂断、7 号裴婶等）与系统提示音；
+      与裴婶耳机广播频道 23:59:30—00:00:30 播放记录完全一致。
+    art: { kind: tape, palette: violet, seed: 641 }
+    tags: [evidence]
+  - id: c13_ada_phone
+    name: 阿代的手机
+    desc: 祁声 23:40 短信“门口保安我让去一楼拿咖啡了……第 13 票别出声”，23:49“监听音量调到零，今晚你什么都没听见”。
+    detail: >-
+      阿代的手机短信记录：3 月 31 日 23:40 祁声：“门口保安我让去一楼拿咖啡了，你只管代诵，
+      第 13 票别出声，听到什么都别抬头。”23:49 祁声：“监听音量调到零，明早就说你一直在机房，
+      律师问就装听不见。”短信发送基站定位：复诵科技地下二层声纹机房。
+    art: { kind: document, palette: teal, seed: 642 }
+    tags: [document, evidence]
+  - id: c13_ghost_contract
+    name: “无人陪审”采购合同与对赌协议
+    desc: 合同总额 3 亿元；首季度有罪率 99.9% 对赌，追加 8000 万中祁声个人获 30%（2400 万）股权；违约 0 元回购。
+    detail: >-
+      《“无人陪审·齐声复诵系统”采购合同副本》：甲方市公共提速办公室，乙方复诵科技 CEO 祁声；
+      首期 3 年，每案服务费 1200 元，全市年审 5 万件，合同总额 3 亿元。
+      附《上市对赌协议》：首季度有罪判决率须达 99.9%、零无罪零翻供，投资方追加 8000 万元，
+      祁声个人获追加部分 30%（2400 万元）股权奖励；若出现无罪判决或系统被认定造假，
+      合同按 0 元回购，祁声承担连带赔偿。签署日期 3 月 1 日。
+    art: { kind: document, palette: gold, seed: 643 }
+    tags: [document, motive]
+  - id: c13_report_draft
+    name: 聂断的复核报告草稿
+    desc: 复核意见草稿：第 13 票 SYSTEM-代诵、1 号票晚于死亡时间；拟于 4 月 2 日 00:00 直播拆机，已有 3.2 万人预约。
+    detail: >-
+      《盲审复诵庭首例投票复核报告（草稿）》：前十一页逐条核对票数与录音；
+      第十二页结论“系统可自动补票并预留最高权限强制击打”，拟于 4 月 2 日 00:00 直播拆机、
+      公开原始母带并向市检察院提交复核意见。页脚：“若直播前我出事，请把第 13 票放给所有人听。”
+      小录证言及后台截图确认直播预约人数 3.2 万。
+    art: { kind: document, palette: steel, seed: 644 }
+    tags: [document, motive]
+  - id: c13_autopsy_head
+    name: 聂断尸检报告
+    desc: 右侧颞部凹陷性骨折、硬膜下血肿，死亡时间 23:48，非心梗；初检备注“23:52 祁总来电，先按心梗报”。
+    detail: >-
+      《聂断尸检报告》：右侧颞部凹陷性骨折、硬膜下血肿，符合带棱角金属钝器自上而下击打；
+      心肺无急性梗死，毒物检测阴性，死亡时间 23:48；打击方向与唱票机法槌臂轨迹一致。
+      附页初检记录：“23:55 心源性猝死”，备注栏手写“23:52 祁总来电，先按心梗报，明早再说”，签名医正。
+    art: { kind: document, palette: steel, seed: 645 }
+    tags: [document, evidence]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -3826,6 +4032,134 @@ turnabouts:
       - scene:c12_investigation_slicing
       - scene:c12_investigation_bank
       - scene:c12_trial_day2
+
+  - id: C-R61
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A5, B2, B3, B6, B8, B14]
+    title: 陪审团室连苍蝇都飞不进？门禁说祁声 23:41—23:49 就在里面
+    description: >-
+      玩家以为陪审团室 23:00 后封条完好、没人进得去，祁声一直在机房开线上发布会；
+      其实法院门禁与机房记录显示：23:39:58 祁声指纹打开密钥柜取走 U-01，
+      23:41:10 U-01 验证进入陪审团室，23:47:52 验证唱票机检修口，23:49:30 才归还机柜；
+      同一时段发布会后台为循环回放，包打听被短信安排的“取咖啡”支开十分钟。
+      伏笔：法院门禁与机房记录、U-01 密钥卡套、阿代手机短信。
+      笑点：包打听以为“贴了封条就万事大吉”，结果最高权限连封条带门锁一起刷开。
+    scene: c13_trial_day1
+    hintRefs:
+      - evidence:c13_access_log
+      - evidence:c13_override_key
+      - statement:c13_t1_s1
+    setupRefs:
+      - scene:c13_investigation_jury
+      - scene:c13_investigation_audio
+      - evidence:c13_access_log
+
+  - id: C-R62
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A7, A8, B3, B13, B14]
+    title: 唱票机不是助兴法槌：扭簧加粗三倍，U-01 强制 300% 击打致颅骨骨折
+    description: >-
+      玩家以为聂断是加班心梗，唱票机最多敲一下助兴、绝不会伤人；
+      其实尸检报告写明右侧颞部凹陷性骨折、硬膜下血肿、死亡时间 23:48；
+      唱票机锤头检修口内原装 30% 缓冲扭簧被换成加粗三倍钢丝扭簧，23:47:55 日志记录 U-01 强制击打 300%；
+      血迹喷溅图显示主席位右上方擦拭残留甩溅点与锤头同型血痕，鲁米诺显影为自上而下挥击。
+      伏笔：尸检报告、血迹喷溅图、唱票机运行日志、说明书、维护箱、法槌锤头 3D 痕迹。
+      笑点：默认三十个点连核桃都敲不碎，有人偏把它调到三百个点，还说只是“升级测试”。
+    scene: c13_trial_day1
+    hintRefs:
+      - evidence:c13_autopsy_head
+      - evidence:c13_blood_spatter
+      - evidence:c13_machine_log
+      - evidence:c13_machine_manual
+      - statement:c13_t1_s3
+    setupRefs:
+      - scene:c13_investigation_jury
+      - evidence:c13_machine_log
+
+  - id: C-R63
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B3, B5, B6, B15]
+    title: 十二人投出十三票：1 号主席票是彩排录音，第 13 行 SYSTEM-代诵同秒生成
+    description: >-
+      玩家以为盲审系统只有十二名陪审员、一人一票，第 13 席只是空记录或系统提示位；
+      其实复诵投票日志共 13 行：2—12 号陪审员 23:51—23:54 正常投票，
+      1 号聂断票与第 13 行“SYSTEM-代诵”均在 23:59:59 生成、均被计为有效同意票，系统汇总 13:0 全票通过；
+      聂断票声纹哈希与 3 月 20 日彩排校准样本一致，第 13 票由 12 段 0.8 秒“我同意”拼接合成，
+      其预录母带原名“彩排·3 月 20 日·仅校准”，3 月 31 日 23:58 才改名为“正式第 13 票”。
+      伏笔：复诵投票日志、第 13 票声纹采样、预录母带、陪审团名单、陪审员宣誓卡、复诵扣。
+      笑点：一个死了十一分钟的陪审团主席，不但准时投了票，还顺手多带了一个 SYSTEM 一起说“我同意”。
+    scene: c13_trial_day1
+    hintRefs:
+      - evidence:c13_vote_log
+      - evidence:c13_voice_capture
+      - evidence:c13_pre_record
+      - evidence:c13_jury_roster
+      - statement:c13_t2_s2
+    setupRefs:
+      - scene:c13_investigation_jury
+      - evidence:c13_vote_log
+
+  - id: C-R64
+    type: motive
+    level: segment
+    layer: common_sense
+    mechanism: [A2, A9, A10, A11, B3, B8, B15]
+    title: 99.9% 有罪率对赌：3 亿元合同＋2400 万股权，聂断零点拆机就要 0 元回购
+    description: >-
+      玩家以为祁声只是收软件服务费的技术总监，与“无人陪审”3 亿元采购合同无关，99.9% 有罪率只是营销口号；
+      其实合同乙方签字栏为复诵科技 CEO 祁声，总额 3 亿元、每案 1200 元、全市年审 5 万件；
+      对赌协议约定首季度有罪率 99.9%、零无罪零翻供，投资方追加 8000 万元，祁声个人获 30%（2400 万元）股权奖励，
+      若出现无罪或造假则按 0 元回购并承担连带赔偿。聂断复核报告草稿排定 4 月 2 日 00:00 直播拆机公开母带，
+      预约人数已达 3.2 万；一旦拆穿第 13 票，祁声的合同与股权归零，故必须在零点前杀他。
+      伏笔：“无人陪审”采购合同与对赌协议、聂断复核报告草稿、预录母带、U-01 密钥轨迹。
+      笑点：全市每案收 1200 元，最贵的不是系统，是“零无罪”三个字。
+    scene: c13_trial_day2
+    hintRefs:
+      - evidence:c13_ghost_contract
+      - evidence:c13_report_draft
+      - evidence:c13_ada_phone
+      - statement:c13_t11_s1
+    setupRefs:
+      - scene:c13_investigation_booth
+      - evidence:c13_ghost_contract
+
+  - id: C-R65
+    type: identity
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A7, A8, A9, A10, A11, B3, B5, B6, B7, B8, B9, B10, B13, B15]
+    title: 齐声即祁声：取 U-01 进陪审团室，改扭簧杀聂断，预录十二人拼出第 13 票
+    description: >-
+      玩家以为聂断之死是心梗或设备故障，祁声只是管理疏忽、第 13 票是合法替补；
+      其实祁声是“齐声系统”实际控制人：23:39:58 以指纹取走 U-01，23:41:10 进入陪审团室，
+      将唱票机扭簧换成加粗三倍钢丝扭簧并于 23:47:55 强制以 300% 击打聂断右侧颞部，23:48 聂断死亡，
+      23:49:30 返回机房并让阿代把监听音量调到零；23:59:59 用彩排预录母带 12 段 0.8 秒“我同意”拼接第 13 票，
+      并让死者与 SYSTEM-代诵同时“同意”。阿代与裴婶先后翻供，证实短信、耳机广播与复诵扣中祁声的
+      “第 13 票，齐声”。最后 1.3 秒五感重建与最终辩论十二票全部翻转，祁声故意杀人、伪造证据、
+      破坏计算机信息系统与诈骗罪名成立，盲审复诵系统废止，阿满无罪释放。
+      伏笔：门禁与机房记录、U-01 密钥卡套、唱票机日志与维护箱、尸检报告、血迹喷溅图、
+      复诵投票日志、声纹采样、预录母带、阿代手机、采购合同与对赌协议、复核报告草稿、聂断复诵扣。
+      笑点：祁声想把十二人剪成一声“齐声”，最后被十二名市民用十二票原样数了回去。
+    scene: c13_trial_day2
+    hintRefs:
+      - evidence:c13_override_key
+      - evidence:c13_foreman_mic
+      - evidence:c13_voice_capture
+      - evidence:c13_pre_record
+      - evidence:c13_machine_log
+      - evidence:c13_ada_phone
+      - statement:c13_t12_s3
+    setupRefs:
+      - scene:c13_investigation_jury
+      - scene:c13_investigation_audio
+      - scene:c13_investigation_booth
+      - evidence:c13_foreman_mic
 
 scenes:
   - id: c1_investigation
@@ -22775,13 +23109,2870 @@ scenes:
           原速审法庭的大门缓缓打开，晨光把 “未剪辑的明天” 六个字照得发亮。
           查帧审核记录仪上的最后 0.8 秒被永久封存在证物柜里，计时器停在 00:00，再没有倒计时。
           回声市的法庭第一次不再赶时间：每个人都可以把话说完，每一帧都可以被看见。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，天亮了。未剪辑原片阅览室刚开门，就有人送来一份新的申请书——这回，是十二个陪审员里多出了一票。
+      - type: goto
+        scene: c13_investigation_jury
+  - id: c13_investigation_jury
+    title: 第十三章·调查段（一）：盲审陪审团室
+    background: bg_c3_jury
+    day: 23
+    location: 回声法院·盲审陪审团室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十三章·调查段（一）】4 月 1 日清晨，回声市法院正式上线“盲审复诵庭”：
+          十二名市民随机抽签、全程匿名，只需对着手机复诵一句“我同意”，系统便按声纹自动计票，
+          号称“十二人十二票，不看脸、不受贿、不偏袒”。首例盲审的是满记面包房“毒奶油”案，
+          被告阿满被指在奶油泡芙里下毒，王老板吃完跑了三趟厕所。
+          开庭前夜，陪审团主席聂断倒在陪审团室里，官方初检写“加班突发心梗”；
+          可他 23:30 发给小柯的最后一条消息只有一句：“若我出事，别数票，数第 13 票。”
+      - type: narration
+        text: >-
+          陪审团室门口拉着警戒线，包打听穿着一身崭新的“法院特聘保安队长”制服，胸前工牌歪了半寸；
+          小录抱着一摞未剪辑原片登记册站在门边，眼圈发黑。门内十二把陪审员椅围成半圆，
+          正中央摆着一台披红绸的“盲审唱票机”——一只黄铜法槌造型的机械臂悬在主席位上方。
+          法槌锤头擦得锃亮，边缘却沾着一点已经发暗的暗红色痕迹。
+      - type: add_profile
+        profile: nieduan
+      - type: add_profile
+        profile: qisheng
+      - type: add_profile
+        profile: adaisong
+      - type: add_profile
+        profile: peishen
+      - type: dialogue
+        speaker: baodating
+        emotion: sweat
+        text: 麦律师、小柯，你们可来了！我包打听现在是法院特聘保安队长，昨晚亲自巡楼！
+          陪审团室 23:00 就上了封条，连只苍蝇都飞不进去！聂主席肯定是加班太累，心梗！
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 包打听，你上次在切片交易所也说“连只苍蝇都飞不进”，结果简片刷卡进了中控室。
+          这次封条是谁贴的、谁撕的、谁有最高权限，我们先看记录再听你讲。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: sad
+        text: 麦律师，我是来给陪审团送原始录音母带的。聂主席昨晚还说，今天零点要直播拆开唱票机，
+          让所有人看看“十二人十二票”到底怎么数。他让我把未剪辑母带锁进阅览室，千万别给祁总。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 那就从陪审员席、唱票机、投票终端和聂断的随身包开始。血迹、日志、机械结构，一样都别放过。
+      - type: investigation
+        prompt: 调查盲审陪审团室。查清陪审员席、唱票机、投票终端与聂断的随身包。
+        required: [jury_bench, ballot_machine, vote_terminal, foreman_bag]
+        spots:
+          - id: jury_bench
+            name: 陪审团主席席
+            desc: 十二把陪审员椅围成半圆，正中央主席位的扶手沾着擦过的暗红痕迹，桌上压着名单与宣誓卡。
+            steps:
+              - type: narration
+                text: >-
+                  主席位正对唱票机法槌，椅背贴着“1 号·主席 聂断”。桌面上整齐摆着：
+                  《盲审复诵庭调查申请书》、《盲审陪审团名单》、一张写着“若我出事，别数票，数第 13 票”的复核便签、
+                  《陪审员宣誓卡》与一张陪审团室现场照片。名单上 12 个名字排得满满当当，
+                  最底下却多印了一行小字：“13 号席位：SYSTEM（系统自动补位）”。
+              - type: dialogue
+                speaker: chenmo
+                text: 名单说十二人，系统里却预留了 13 号席位。宣誓卡上写着“十二人十二票，不多不少”，
+                  这台机器怕是连宣誓词都没打算遵守。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 聂断把“别数票，数第 13 票”写在便签上，说明他早就发现票箱里会多出一票。
+                  再看他桌上这张现场照片——法槌手臂原本应该停在主席位右上方。
+              - type: add_evidence
+                evidence: c13_case_petition
+              - type: add_evidence
+                evidence: c13_jury_roster
+              - type: add_evidence
+                evidence: c13_foreman_note
+              - type: add_evidence
+                evidence: c13_oath_card
+              - type: add_evidence
+                evidence: c13_bench_photo
+          - id: ballot_machine
+            name: 盲审唱票机
+            desc: 黄铜法槌造型的机械臂悬在主席位上方，锤头边缘有暗红痕迹；底座塞着说明书、运行日志与维护箱。
+            steps:
+              - type: narration
+                text: >-
+                  唱票机底座铭牌写着“复诵科技·齐声一号”。机器侧面有一条透明检修槽，槽口贴着封条，
+                  封条却被重新粘过；槽内六角螺丝有新鲜拧动痕迹。底座抽屉里放着《盲审唱票机说明书》、
+                  《唱票机运行日志》、一张《陪审团室血迹喷溅图》和一只印着“U-01 维护专用”的工具箱。
+                  日志最后两行格外扎眼：“23:47:55 手动强制唱票，操作密钥 U-01，击打力度 300%。”
+              - type: dialogue
+                speaker: chenmo
+                text: 说明书说击打力度默认 30%，用来在计票完成时敲一下法槌，“象征程序落槌”。
+                  300% 意味着什么？意味着这一下不是象征，是砸。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 血迹喷溅图显示暗红痕迹是被擦掉后残留的甩溅点，第一次击打位置就在主席位右上方。
+                  这不是心梗，是有人把“法槌”改成了凶器。
+              - type: add_evidence
+                evidence: c13_machine_manual
+              - type: add_evidence
+                evidence: c13_machine_log
+              - type: add_evidence
+                evidence: c13_blood_spatter
+              - type: add_evidence
+                evidence: c13_toolkit
+          - id: vote_terminal
+            name: 复诵投票终端
+            desc: 屏幕停在“第 13 票·SYSTEM”一行，旁边声纹播放器里反复响着一句“我同意”。
+            steps:
+              - type: narration
+                text: >-
+                  终端屏幕的本次投票记录共有 13 行：2 号到 12 号陪审员都是 23:51 至 23:54 陆续按下“我同意”；
+                  1 号主席聂断的投票时间却是 23:59:59；最底下第 13 行标着“SYSTEM-代诵”，同样 23:59:59，
+                  声纹来源描述为“齐声合成”。聂断那一行的声纹采样卡显示文件哈希与 3 月 20 日彩排录音一致。
+                  终端旁还压着《复诵投票日志》与第 13 票声纹采样报告。
+              - type: dialogue
+                speaker: chenmo
+                text: 死亡时间 23:48，投票时间 23:59:59。聂断咽气十一分钟后，还准时投了一票——
+                  要么他会分身，要么有人替他“同意”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 而且不是替一票。第 13 行“SYSTEM-代诵”也在同一秒开口。十二人的陪审团，
+                  硬是数出了十三票。
+              - type: add_evidence
+                evidence: c13_vote_log
+              - type: add_evidence
+                evidence: c13_voice_capture
+          - id: foreman_bag
+            name: 聂断的随身包
+            desc: 公文包里有一枚封条完整的陪审团主席徽章，背面嵌着“防篡改复诵扣”。
+            steps:
+              - type: narration
+                text: >-
+                  聂断的公文包夹层里放着一枚陪审团主席徽章，背面刻着“防篡改复诵扣·离线录音 1.3 秒”，
+                  封条完整未拆。徽章旁还有一张便签：“彩排录音只用于系统校准，不得用于正式投票。”
+                  小柯把徽章贴在耳边，低声说：“聂叔叔最后肯定想说什么，他连徽章都一直戴着。”
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 徽章里的复诵扣没被拆过，说明它录下的 1.3 秒货真价实。收好，等上了法庭，
+                  让聂断自己告诉我们那晚发生了什么。
+              - type: add_evidence
+                evidence: c13_foreman_mic
+      - type: mechanism
+        id: m_c13_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】选择三种工具，分别检查唱票机锤头痕迹、血迹喷溅与法槌臂检修槽。
+        rounds:
+          - prompt: 选择三种工具，检查唱票机锤头、主席位血迹与检修槽内螺丝。
+            select: 3
+            correct: [t_luminol, t_finger, t_metal]
+            hint: 鲁米诺查擦过的血迹，指纹查检修槽扳手，金属探测器查锤头内被换过的扭簧。
+            targets:
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 检测主席位与锤头残留血迹 }
+              - { id: t_finger, name: 指纹粉与采样刷, tool: finger, desc: 提取检修槽螺丝与扳手指纹 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 扫描锤头内部是否藏有改装扭簧 }
+              - { id: t_toxin, name: 毒物检测试剂, tool: toxin, desc: 聂断胃内容物毒物检测为阴性 }
+              - { id: t_xray, name: X 光机, tool: xray, desc: 用于查看通知书内页，不适用于金属锤头 }
+            success:
+              - type: narration
+                text: >-
+                  鲁米诺显示主席位扶手与锤头边缘存在被擦拭的人血残留；指纹粉在检修槽螺丝上提取到祁声的右手拇指指纹；
+                  金属探测器在锤头内响了一声——原装缓冲扭簧被换成加粗三倍的钢丝扭簧，击打力度恰为额定的 300%。
+      - type: mechanism
+        id: m_c13_3d
+        kind: evidence3d
+        prompt: 【A8 3D 证物】旋转盲审唱票机的法槌锤头，找出改装痕迹与维护密钥口。
+        rounds:
+          - prompt: 旋转锤头，确认哪两处异常与谋杀有关。
+            select: 2
+            correct: [d_spring, d_port]
+            targets:
+              - { id: d_spring, name: 检修口内的加粗扭簧与 300% 手动锁止销, desc: 原装 30% 缓冲扭簧被替换，需内六角扳手拆装 }
+              - { id: d_port, name: 底座侧面的 U-01 维护密钥口，插孔有新鲜划痕, desc: 最高权限密钥可直接强制击打与覆盖票数 }
+              - { id: d_logo, name: 铭牌上的“齐声一号”金色商标, desc: 商标完整，与致死无关 }
+              - { id: d_polish, name: 锤面日常抛光纹路, desc: 正常保养痕迹，不改变击打力度 }
+              - { id: d_ribbon, name: 揭幕红绸上的“公平”二字, desc: 红绸只是剪彩装饰 }
+            success:
+              - type: narration
+                text: >-
+                  旋转确认：锤头检修口内的缓冲扭簧被人换成加粗三倍钢丝扭簧，旁边锁止销刻着“300%”；
+                  底座侧面 U-01 维护密钥口有新鲜划痕。说明书写明：默认击打 30%，只有 U-01 密钥可强制到 300%。
+      - type: topics
+        prompt: 要问保安队长包打听什么？
+        character: baodating
+        exitText: 问完了
+        topics:
+          - id: tp_c13_night
+            name: 关于夜巡
+            desc: 昨晚陪审团室是谁锁的门？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 23:00 我亲手贴的封条！祁总说盲审要绝对保密，除了他和我，谁都不能靠近陪审团室。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 除了你和他。也就是说，有最高权限的人根本不需要撕封条，他刷卡就能把封条连同门锁一起打开。
+          - id: tp_c13_machine
+            name: 关于唱票机
+            desc: 那台机器平时怎么用？
+            once: true
+            requiresEvidence: c13_machine_manual
+            steps:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 每次投完票，它“咚”地敲一下法槌，告诉大家程序落槌了。声音可响了，我巡楼都能听见！
+              - type: dialogue
+                speaker: chenmo
+                text: 可你刚才说陪审团室一直很安静。一台每次投票都“咚”一声的机器，昨晚 23:48 那声最响的，
+                  你不可能没听见。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我、我那时被祁总叫去一楼拿咖啡了！他说机房要通宵直播……
+          - id: tp_c13_pei
+            name: 关于裴婶
+            desc: 七号陪审员是什么人？
+            once: true
+            requiresEvidence: c13_jury_roster
+            steps:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 裴婶啊，广场舞队长，嗓门大、耳朵背，抽签抽中七号陪审员，高兴得在法院门口跳了一晚上。
+              - type: dialogue
+                speaker: xiaoke
+                text: 耳朵背的陪审员，却说自己零点整听得清清楚楚……裴婶到底是听见了，还是有人放给她听的？
+      - type: ask_evidence
+        prompt: 把证物拿给小录看。
+        character: xiaolu
+        once: true
+        wrongText: 小录翻了翻：这件证物和我手里的原片登记对不上。
+        answers:
+          - ref: evidence:c13_foreman_note
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 这是聂主席的字！他昨天下午还跟我说，如果票数不是 12，而是 13，就说明系统里藏了“代诵席”！
+                  他还说零点直播拆机，就是要把第 13 席拆给全城看！
+              - type: set_flag
+                flag: c13_exposed_note
+          - ref: evidence:c13_machine_log
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 23:47:55……那正是聂主席给我发最后一条消息的前一分钟。他当时一定听见唱票机自己动了，
+                  才赶紧让我把母带锁好。
+              - type: set_flag
+                flag: c13_exposed_machine_log
+      - type: gate
+        text: 陪审团室的关键证物还没集齐。申请书、陪审团名单、复核便签、宣誓卡、现场照片、唱票机说明书、运行日志、血迹图、维护箱、投票日志、声纹采样与复诵扣，一样都不能少。
+        fallback: c13_investigation_jury
+        requiresEvidence: [c13_case_petition, c13_jury_roster, c13_foreman_note, c13_oath_card, c13_bench_photo, c13_machine_manual, c13_machine_log, c13_blood_spatter, c13_toolkit, c13_vote_log, c13_voice_capture, c13_foreman_mic]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 陪审团室看完了。唱票机能被远程强制击打，投票终端能替死人开口，
+          那谁握着最高权限？去复诵科技的声纹机房找阿代问清楚。
+      - type: goto
+        scene: c13_investigation_audio
+  - id: c13_investigation_audio
+    title: 第十三章·调查段（二）：声纹机房
+    background: bg_c4_server
+    day: 23
+    location: 复诵科技·声纹机房
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十三章·调查段（二）】复诵科技在回声法院地下二层租了一整排声纹机房。
+          机柜指示灯像一排排不知疲倦的陪审员，齐刷刷闪着绿光。代诵员阿代缩在操作台前，
+          工牌上印着“代诵员·仅限协助复诵”，耳朵上却戴着一只明显高档得多的黑色监听耳机。
+          机房正中央的主控屏停在“齐声系统·最高权限 U-01”，旁边插着一张空的密钥卡套。
+      - type: dialogue
+        speaker: adaisong
+        emotion: sweat
+        text: 麦、麦律师……我只是个代诵员，专门帮嗓子哑或者不会用手机的陪审员点确认。
+          昨晚我一直在机房值班，祁总也在，我们一步都没出去过！
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 阿代，你的工牌写“仅限协助复诵”，可你耳机上贴着“第 13 席专用”。
+          我们是来查聂断怎么死的，不是来查你嗓门大不大。先把机房的记录和你的手机看清楚。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 门禁、密钥柜、预录母带库、阿代的操作台——四个地方，哪一处都会留下痕迹。
+      - type: investigation
+        prompt: 调查声纹机房。查清门禁记录、最高权限密钥、预录母带库与阿代的手机。
+        required: [server_rack, key_cabinet, ada_desk]
+        spots:
+          - id: server_rack
+            name: 齐声系统机柜
+            desc: 主控屏显示 23:41:10 至 23:49:30 有一条 U-01 密钥离线的记录，母带库同步弹出预录文件。
+            steps:
+              - type: narration
+                text: >-
+                  机柜日志写着：23:41:10，U-01 最高权限密钥从本机房刷卡离柜，23:49:30 归还；
+                  同一时段，陪审团室门禁与唱票机检修口各有一次 U-01 验证。
+                  母带库里另有一份标着“彩排·3 月 20 日·仅校准”的预录文件，文件名却是
+                  “正式第 13 票-我同意-已授权.wav”，修改时间 3 月 31 日 23:58。
+              - type: dialogue
+                speaker: chenmo
+                text: 彩排母带被另存成“正式第 13 票”，还赶在零点计票前两分钟改名。
+                  这不是临时起意，是提前排好的“齐声”。
+              - type: add_evidence
+                evidence: c13_access_log
+              - type: add_evidence
+                evidence: c13_pre_record
+          - id: key_cabinet
+            name: 最高权限密钥柜
+            desc: 柜门虚掩，密钥卡套空空如也，卡套背面贴着“U-01 技术总监 祁声 专用”。
+            steps:
+              - type: narration
+                text: >-
+                  密钥柜里只剩一只空卡套，标签写着“U-01 最高权限·技术总监祁声·陪审团室/唱票机/投票终端通用”。
+                  柜门电子锁记录显示最后一次开柜是 23:39:58，开柜指纹为祁声右手拇指；
+                  柜内还压着一张《最高权限密钥使用须知》：“U-01 可强制唱票、覆盖票数、修改击打力度，须双人在场。”
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 祁声的钥匙，祁声的指纹，23:41 离开机房，23:49 回来。阿代说他们一步没离开过——
+                  这一步，跨了整整八分二十秒。
+              - type: add_evidence
+                evidence: c13_override_key
+          - id: ada_desk
+            name: 阿代的操作台
+            desc: 操作台上压着手机、监听耳机与一张“代诵员禁止发言”的塑封守则，手机屏幕还亮着短信。
+            steps:
+              - type: narration
+                text: >-
+                  阿代的手机停在短信界面。23:40 祁声发来：“今晚你来代诵，第 13 票别出声，听到什么都别抬头。”
+                  23:49 又发来一条：“监听音量调到零，明早就说你一直在机房，律师问就装听不见。”
+                  操作台耳机旁还贴着《代诵员守则》第一条：“代诵员只代系统校准，不得代替陪审员投票。”
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 那、那只是祁总让我做系统测试！第 13 票是系统自动补位的提示音，不算投票！
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 阿代，聂叔叔死了。你听见的那声闷响，可能是他最后一次敲桌子。
+                  你也是被那十二票中的一票吗？还是第十三票？
+              - type: add_evidence
+                evidence: c13_ada_phone
+      - type: mechanism
+        id: m_c13_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把两条事实连起来，确认祁声 23:41—23:49 到底在哪里。
+        rounds:
+          - prompt: 选择两条能推出结论的事实。
+            select: 2
+            correct: [f_access, f_key]
+            hint: 一条说明 U-01 离开了机房，一条说明 U-01 能打开哪里。
+            targets:
+              - { id: f_access, name: 23:41:10 U-01 密钥离柜、23:49:30 归还, desc: 来源：声纹机房机柜日志 }
+              - { id: f_key, name: U-01 可通用验证陪审团室门禁与唱票机, desc: 来源：密钥柜使用须知与门禁记录 }
+              - { id: f_coffee, name: 机房咖啡机 23:45 煮好一壶咖啡, desc: 与行踪无关 }
+              - { id: f_ada, name: 阿代工牌只开通一楼门禁, desc: 阿代无法进入陪审团室 }
+            success:
+              - type: narration
+                text: >-
+                  结论：23:41 至 23:49，能自由出入陪审团室并操作唱票机的只有持有 U-01 的祁声。
+                  阿代留在机房，但他的手机和耳朵都替祁声守住了秘密。
+      - type: mechanism
+        id: m_c13_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把机房里的散乱情报整理成三个必须追问的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_key, q_record, q_ada]
+            hint: 钥匙在谁手里？改名的录音是什么？阿代在怕什么？
+            targets:
+              - { id: q_key, name: U-01 密钥的 23:41—23:49 真空八分钟, desc: 祁声声称一直在机房直播 }
+              - { id: q_record, name: “彩排母带”为何在 23:58 改名为“正式第 13 票”, desc: 预录与合成发生在投票前 }
+              - { id: q_ada, name: 阿代耳机里听见的“闷响”, desc: 祁声短信要求他调零监听音量 }
+              - { id: q_weather, name: 明天会不会下雨, desc: 与案件无关 }
+              - { id: q_cream, name: 王老板的奶油泡芙是什么口味, desc: 乳糖不耐与本案无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条线合并成一条：祁声拿 U-01 进陪审团室 → 强制唱票机击打 → 回到机房用预录母带凑出第 13 票。
+                  剩下的问题只有一个：他为什么非杀聂断不可。
+      - type: mechanism
+        id: m_c13_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】阿代心里锁着两件事：一把红锁锁着“他听见了什么”，一把黑锁锁着“他为什么不敢说”。
+        locks:
+          - id: c13_lock_red
+            level: red
+            text: 他在刻意隐瞒：23:49 祁声回到机房时，他到底听见了什么。
+            evidence: c13_ada_phone
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。阿代承认：23:49 祁声回到机房时，袖口沾着暗红色痕迹，第一句话就是
+                  “监听音量调零，今晚你什么都没听见”。他听见陪审团室方向传来一声法槌落下的闷响。
+              - type: set_flag
+                flag: c13_lock_red_broken
+          - id: c13_lock_black
+            level: black
+            text: 他害怕的不是失业，而是自己也会被算成“第 13 票”随时删除。
+        rounds:
+          - prompt: 黑锁无法用证物强解，选择继续听他说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听他把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  阿代低声说：“祁总说代诵员没有编制，系统一升级我就没了。我替他念过那么多句‘我同意’，
+                  最后连自己那票算不算数都不知道……”黑锁没有碎，但松了一点。
+      - type: topics
+        prompt: 还要问阿代什么？
+        character: adaisong
+        exitText: 问完了
+        topics:
+          - id: tp_c13_ada_duty
+            name: 关于代诵员
+            desc: 代诵到底代什么？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 有的陪审员嗓子哑，有的不会用手机，我就替他们把“我同意”录进系统。守则说不许替他们做决定。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 可 1 号主席的“我同意”和 13 号 SYSTEM 的“我同意”，都不是你替他们录的——
+                  是有人提前录好、到点自动播的。这不叫代诵，这叫替死人投票。
+          - id: tp_c13_ada_ear
+            name: 关于你的耳机
+            desc: 为什么戴两副耳机？
+            once: true
+            requiresEvidence: c13_ada_phone
+            steps:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sad
+                text: 黑色那副是祁总给的，说能听见陪审团室的实时监听。昨晚 23:48 左右，里面忽然传来“咚”的一声，
+                  接着祁总的声音说“第 13 票，齐声”，然后就没声了。
+              - type: dialogue
+                speaker: chenmo
+                text: “第 13 票，齐声”。四个字，把人命说成了音效文件名。
+      - type: ask_evidence
+        prompt: 把证物拿给阿代看。
+        character: adaisong
+        once: true
+        wrongText: 阿代看了一眼：这件东西和机房值班没关系吧。
+        answers:
+          - ref: evidence:c13_override_key
+            steps:
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: U-01 的卡套！祁总说那张卡只是演示用的，平时锁在柜子里。可他昨晚 23:39 确实开过柜子，
+                  我当时还以为他在拿备用电源！
+              - type: set_flag
+                flag: c13_exposed_override
+          - ref: evidence:c13_pre_record
+            steps:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sad
+                text: 这个文件名……3 月 20 日彩排，聂主席确实来录过一句“我同意”，说是校准声纹。
+                  祁总当时让我们都跟着念，说要合成“齐声效果”。原来他早就留了后手。
+              - type: set_flag
+                flag: c13_exposed_prerecord
+      - type: gate
+        text: 声纹机房的关键证物还没集齐。门禁记录、最高权限密钥、预录声纹母带和阿代的手机都要拿到。
+        fallback: c13_investigation_audio
+        requiresEvidence: [c13_access_log, c13_override_key, c13_pre_record, c13_ada_phone]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 机房查清了。还差最后的动机：聂断为什么偏偏在开庭前夜被杀？去未剪辑原片阅览室找他的复核报告。
+      - type: goto
+        scene: c13_investigation_booth
+  - id: c13_investigation_booth
+    title: 第十三章·调查段（三）：未剪辑的复核报告
+    background: bg_c12_memory_bank
+    day: 23
+    location: 庭审记忆银行·未剪辑原片阅览室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十三章·调查段（三）】未剪辑原片阅览室里，第一排架子仍摆着查帧的最后 0.8 秒记录，
+          旁边新增了一排“盲审复诵庭原始录音”。小录打开聂断的临时办公柜：柜门贴着“零点直播拆机”的倒计时便签，
+          柜内只有三样东西——一个贴着封条的尸检报告袋、一份印着“绝密”的采购合同副本，
+          以及一本写到一半的复核报告草稿。草稿最后一页只有一句话：“十二人十二票，多出来的那一票，是谁的？”
+      - type: dialogue
+        speaker: xiaolu
+        emotion: sad
+        text: 麦律师，聂主席昨天下午把这份草稿交给我，说如果零点前他没回来，就让我交给你们。
+          他说这个案子不是毒奶油的事，是有人把陪审团做成了“十三人套餐”。
+      - type: investigation
+        prompt: 调查未剪辑原片阅览室。查清聂断的尸检报告、采购合同与复核报告草稿。
+        required: [report_safe, autopsy_tray, contract_file]
+        spots:
+          - id: report_safe
+            name: 聂断的临时办公柜
+            desc: 柜门贴着“零点拆机直播”便签，里面是一本写到一半的复核报告草稿。
+            steps:
+              - type: narration
+                text: >-
+                  复核报告草稿一共十二页，前十一页逐条核对首例盲审“毒奶油案”的录音与票数；
+                  第十二页写着：“第 13 票声纹来源：SYSTEM-代诵。1 号主席票生成时间晚于其死亡时间。
+                  结论：系统可在无人操作下自动补票，且预留最高权限强制击打。
+                  拟于 4 月 2 日 00:00 直播拆机，公开原始母带，并向市检察院提交复核意见。”
+                  页脚还有一行：“若直播前我出事，请把第 13 票放给所有人听。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 他连零点直播拆机都排好了，就是要把 13 票的秘密当众拆开。有人不想让他活到零点。
+              - type: add_evidence
+                evidence: c13_report_draft
+          - id: autopsy_tray
+            name: 临时尸检台
+            desc: 尸检报告袋已经拆封，结论写着“右侧颞部钝器伤致颅骨骨折”，和“心梗”差了十万八千里。
+            steps:
+              - type: narration
+                text: >-
+                  《聂断尸检报告》：右侧颞部凹陷性骨折、硬膜下血肿，符合带棱角金属钝器自上而下击打；
+                  心肺无急性梗死，毒物检测阴性，死亡时间 23:48；打击方向与唱票机法槌臂运动轨迹一致。
+                  附页是医正的初检记录：“23:55 心源性猝死”，备注栏有一行被擦过又描上的字：
+                  “祁总来电，先按心梗报，明早再说。”
+              - type: dialogue
+                speaker: chenmo
+                text: 尸检不会撒谎，撒谎的是初检记录上那通电话。心梗是给新闻发布会准备的死因，
+                  颅骨骨折才是聂断真正的死因。
+              - type: add_evidence
+                evidence: c13_autopsy_head
+          - id: contract_file
+            name: 绝密合同副本
+            desc: 复诵科技与市公共提速办公室的“无人陪审”采购合同，总额 3 亿元，附 99.9% 有罪率对赌。
+            steps:
+              - type: narration
+                text: >-
+                  《“无人陪审·齐声复诵系统”采购合同副本》：回声市首期采购 3 年、每案服务费 1200 元，
+                  全市年审案件 5 万件，合同总额 3 亿元；附页《上市对赌协议》约定：
+                  系统运行首季度有罪判决率达到 99.9% 且“零翻供、零无罪”，投资方追加 8000 万元，
+                  技术总监祁声个人获得追加部分 30% 的股权奖励；若出现无罪判决或系统被认定造假，
+                  合同自动终止并按 0 元回购，祁声个人承担连带赔偿责任。
+                  合同乙方签字栏：复诵科技 CEO 祁声。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 每案 1200 元，5 万件就是 6000 万，三年 3 亿。为了凑够 99.9% 的“零无罪”，
+                  他在十二名陪审员之外偷偷加了一个永远投有罪的 SYSTEM。聂断要拆机，他就要灭口。
+              - type: add_evidence
+                evidence: c13_ghost_contract
+      - type: mechanism
+        id: m_c13_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建 3 月 31 日 23:39—23:59 的完整时间线。
+        rounds:
+          - prompt: 选出与时间线吻合的四条数据。
+            select: 4
+            correct: [r_key, r_enter, r_strike, r_vote]
+            targets:
+              - { id: r_key, name: 23:39:58 祁声指纹打开密钥柜取走 U-01, desc: 密钥柜电子锁记录 }
+              - { id: r_enter, name: 23:41:10 祁声 U-01 进入陪审团室, desc: 法院门禁与机房离柜记录 }
+              - { id: r_strike, name: 23:47:55 唱票机被 U-01 强制击打，力度 300%，聂断死亡 23:48, desc: 唱票机日志与尸检报告 }
+              - { id: r_vote, name: 23:59:59 第 13 票与聂断票同时自动生成, desc: 复诵投票日志与预录母带 }
+              - { id: r_live, name: 23:41—23:49 祁声一直在机房直播, desc: 与机房离柜及门禁记录矛盾 }
+              - { id: r_heart, name: 23:48 聂断突发心梗自然死亡, desc: 与尸检颅骨骨折结论矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：23:39 取密钥 → 23:41 进陪审团室 → 23:47:55 强制击打 300% → 23:48 聂断死亡
+                  → 23:49 祁声回机房 → 23:59:59 用预录母带和 SYSTEM-代诵补出第 13 票。
+                  每一步都有日志或物证咬合，没有一秒是空的。
+      - type: topics
+        prompt: 还要问小录什么？
+        character: xiaolu
+        exitText: 问完了
+        topics:
+          - id: tp_c13_live
+            name: 关于零点拆机直播
+            desc: 为什么选在零点？
+            once: true
+            requiresEvidence: c13_report_draft
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 聂主席说，零点一到，旧案的最后期限就过了，系统要自动封存首例盲审的票箱。
+                  他必须赶在封存前当众拆开唱票机，把第 13 席的预录母带放给所有人听。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 所以凶手也必须在零点前动手。直播拆机成了聂断的催命符，也成了祁声的倒计时。
+          - id: tp_c13_calibration
+            name: 关于 3 月 20 日彩排
+            desc: 彩排时到底录了什么？
+            once: true
+            requiresEvidence: c13_pre_record
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 那天聂主席来录校准音，就被要求说一句“我同意”。他当时还开玩笑说：
+                  “同一句‘同意’，真人说一次就够了，怎么还要你们齐声合成？”
+              - type: dialogue
+                speaker: chenmo
+                text: 一句玩笑话，昨晚变成了现实。系统把十一个人和一段录音拼成了“齐声”，
+                  让十二人的陪审团投出了十三票。
+      - type: gate
+        text: 阅览室的关键证物还没集齐。聂断的复核报告草稿、尸检报告与“无人陪审”采购合同都要拿到。
+        fallback: c13_investigation_booth
+        requiresEvidence: [c13_report_draft, c13_autopsy_head, c13_ghost_contract]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 阿满的“毒奶油”案明天照常开庭，但被告席旁边还得给祁声留个位置。
+          他喜欢让别人齐声说“我同意”，那明天就让他听听十二个人怎么齐声说“反对”。
+      - type: goto
+        scene: c13_trial_day1
+
+  - id: c13_trial_day1
+    title: 第十三章·盲审复诵庭第 1 天：十二人十三票
+    background: bg_c12_fast_court
+    day: 24
+    location: 回声市·盲审复诵法庭
+    music: court_open
+    turnabout: C-R61
+    steps:
+      - type: narration
+        text: >-
+          【第十三章·盲审复诵庭第 1 天】4 月 2 日 09:00，回声市法院盲审复诵庭首次公开开庭。
+          法庭拆掉了旧速审庭的倒计时牌，换上一面巨大的电子票箱屏：上面用金字写着
+          “十二人十二票，不看脸、不受贿、不偏袒”。旁听席坐得满满当当，十二把陪审员转椅却空着一把——
+          1 号主席位贴着黑纱，椅背上别着聂断的旧工牌。被告席上，阿满抱着围裙坐立不安；
+          技术顾问席上，祁声穿着熨得笔挺的深紫西装，胸前别着“齐声之父”的金色徽章。
+          白鹭站在监督检察官席，把一份尸检报告轻轻放在桌角。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 盲审复诵庭现在开庭。本庭原定审理满记面包房“毒奶油”案，因陪审团主席聂断昨夜在陪审团室死亡，
+          经市检察院申请，本庭合并审理聂断死亡案与盲审复诵系统涉嫌操纵投票案。先由控辩双方陈述。
+      - type: dialogue
+        speaker: aman
+        emotion: sweat
+        text: 审判长，我真没下毒！王老板吃了我的奶油泡芙跑了三趟厕所，可我自己也吃了两个，一点事没有！
+          我怀疑是他自己乳糖不耐，非赖我奶油！
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 阿满的奶油是不是毒，稍后再验。今天先验另一件事：一个号称“十二人十二票”的陪审团，
+          为什么在聂断死后十一分钟，还能准时投出 13 票。
+      - type: dialogue
+        speaker: qisheng
+        emotion: smug
+        text: 麦律师，说话要讲证据。齐声系统是全市最透明的盲审系统，十二名陪审员匿名独立复诵，
+          票票有日志、句句有声纹。聂主席不幸离世，我也很痛心，但这和系统没有半点关系。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 有没有关系，让记录说话。本庭先传保安队长包打听与七号陪审员裴婶。
+      - type: narration
+        text: >-
+          包打听抱着登记板走上证人席，裴婶跟在他身后，手里攥着一只黑色复诵耳机，嗓门比法警的提醒还响。
+          两人刚站定，包打听就抢先举起登记板，把“法院特聘”四个字朝向审判席。
+      - type: testimony
+        id: c13_t1
+        title: 包打听与裴婶的证言 · 陪审团室连只苍蝇都飞不进
+        speaker: baodating
+        health: 4
+        consult: 包打听说 23:00 后没人进陪审团室、唱票机不会伤人，裴婶说零点听见聂主席亲口同意。门禁记录、尸检报告、唱票机日志都能拆。
+        witnesses:
+          - { id: baodating, name: 包打听 }
+          - { id: peishen, name: 裴婶 }
+        statements:
+          - id: c13_t1_s1
+            speaker: baodating
+            witness: baodating
+            text: 昨晚 23:00 以后陪审团室连只苍蝇都飞不进去！祁总一直在机房忙直播，根本没靠近过陪审团室！
+            hint: 法院门禁记录里，23:41:10 谁用 U-01 打开了陪审团室？23:49:30 谁又离开？
+            reactions:
+              - { speaker: peishen, text: 对，祁总那么大的老板，怎么会去我们陪审员待的小屋子！ }
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 封条是我亲手贴的！而且陪审团室是 U-01 最高权限门禁，除了祁总，谁还能开？
+              - type: dialogue
+                speaker: chenmo
+                text: 你刚才说“除了祁总谁还能开”。包队长，你这句话已经替门禁记录省了一半力气。
+          - id: c13_t1_s2
+            speaker: peishen
+            witness: peishen
+            text: 零点整我亲耳听见聂主席在隔壁喊“我同意”，声音洪亮得很，绝对是他本人！
+            hint: 聂断的尸检死亡时间是多少？零点整他还能亲口喊“我同意”吗？
+            reactions:
+              - { speaker: baodating, text: 我也听见了！不对，我、我那时在一楼……反正裴婶耳朵灵！ }
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: angry
+                text: 我耳朵好得很！广场舞十二个音箱一起响我都听得清！聂主席就坐我左边，零点一到就喊“我同意”！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 裴婶，您说他在您左边。可陪审团室座位图里，主席位在整排最右边，您左边是墙。
+              - type: dialogue
+                speaker: peishen
+                emotion: shock
+                text: 那、那可能是我记岔了……反正声音是聂主席的！
+          - id: c13_t1_s3
+            speaker: baodating
+            witness: baodating
+            text: 陪审团室那台唱票机就是按票打印表格的，最多敲一下法槌助兴，绝不会伤人！
+            hint: 唱票机运行日志里，23:47:55 的击打力度是多少？是谁的密钥强制启动？聂断的死因又是什么？
+            reactions:
+              - { speaker: peishen, text: 那机器每次投票都“咚”一声，跟广场舞大鼓似的，哪能打死人？ }
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 说明书上写默认三十个点……三十个点的法槌，连核桃都敲不碎，怎么会敲死人！
+              - type: dialogue
+                speaker: chenmo
+                text: 三十个点敲不碎核桃。那如果有人把它调到三百个点，还专往人太阳穴上敲呢？
+        rules:
+          - statement: c13_t1_s1
+            evidence: c13_access_log
+            turnabout: C-R61
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 包打听，你说没人进得去陪审团室。可法院门禁记录记得清清楚楚：
+                  23:41:10，最高权限密钥 U-01 打开陪审团室门；23:49:30，原卡离开！
+              - type: narration
+                text: >-
+                  《法院门禁与声纹机房记录》投影上屏：22:50 包打听贴封条；23:39:58 祁声指纹打开密钥柜；
+                  23:41:10 U-01 验证进入陪审团室；23:47:52 唱票机检修口再次验证 U-01；23:49:30 U-01 离开；
+                  同一时刻，机房记录显示 U-01 密钥 23:41:10 离柜、23:49:30 归柜。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 不、不可能！祁总那时明明在机房直播，我还看见屏幕里他对着镜头讲“十二人十二票”！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 屏幕里的“直播”是几点录的，我们稍后再算。门禁说的是活人：祁声的密钥，
+                  23:41 进去，23:49 出来，整整八分二十秒都在陪审团室。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:41:10 至 23:49:30，U-01 最高权限密钥在陪审团室内使用，密钥持有人为祁声。证人继续。
+            wrongText: 门禁记录显示 23:41:10 U-01 进入陪审团室、23:49:30 离开，且同一时段密钥从机房离柜。用门禁与机房记录击穿“没人进得去”。
+            penalty: 1
+          - statement: c13_t1_s2
+            evidence: c13_autopsy_head
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 裴婶，您说零点整听见聂主席亲口喊“我同意”。可这份尸检报告写着：
+                  聂断右侧颞部颅骨骨折、硬膜下血肿，死亡时间 23:48——比零点整整早了十二分钟。
+              - type: narration
+                text: >-
+                  尸检报告投影：右侧颞部凹陷性骨折，符合带棱角金属钝器自上而下击打；心肺无梗死，毒物阴性；
+                  死亡时间 23:48。附页初检记录“23:55 心源性猝死”被打上红叉。
+              - type: dialogue
+                speaker: peishen
+                emotion: shock
+                text: 23:48？可我零点明明听见……我、我耳朵背，说不定是听岔了……
+              - type: dialogue
+                speaker: chenmo
+                text: 一个已经去世十二分钟的人，在零点整中气十足地喊“我同意”。裴婶，您听见的恐怕不是活人的嗓子。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：聂断死亡时间为 23:48，死因系颅骨骨折，非心源性猝死。证人继续。
+            wrongText: 尸检报告写明聂断 23:48 死于右侧颞部颅骨骨折，零点整不可能亲口喊“我同意”。用尸检报告击穿“零点亲耳听见”。
+            penalty: 1
+          - statement: c13_t1_s3
+            evidence: c13_machine_log
+            turnabout: C-R62
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 三十个点的法槌敲不碎核桃，那三百个点呢？唱票机运行日志最后一行：
+                  23:47:55，手动强制唱票，操作密钥 U-01，击打力度 300%！
+              - type: narration
+                text: >-
+                  唱票机运行日志与锤头痕迹投影：正常计票击打力度 30%；23:47:55 日志出现“强制唱票/力度 300%”；
+                  锤头检修口内原装缓冲扭簧被换成了加粗三倍钢丝扭簧；血迹喷溅方向与法槌臂自上而下击打主席位一致。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 三百个点……那不是助兴，那是砸人！可、可谁会把扭簧换掉？检修口只有祁总的 U-01 能开啊！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 23:47:55，强制击打；23:48，聂断死亡。法槌落下一次，程序没落槌，人落了气。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：唱票机于 23:47:55 被 U-01 强制以 300% 力度击打，与聂断死亡时间及伤痕吻合。证人继续。
+            wrongText: 唱票机日志显示 23:47:55 使用 U-01 强制击打、力度 300%，扭簧被改装，与聂断 23:48 颅骨骨折死亡吻合。用运行日志击穿“只会打印表格”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我包打听这回真不是编的！我以为封条贴上就万事大吉，谁知道最高权限连封条都能一起刷开！
+              我以后看门先看权限记录，再也不替机房里的屏幕作证了！
+          - type: dialogue
+            speaker: peishen
+            emotion: sweat
+            text: 我、我先下去想想……那声“我同意”到底是从哪儿钻进我耳朵里的。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，代诵员阿代。
+      - type: prosecutor
+        speaker: bailu
+        text: 审判长，检方补充提交唱票机维护箱作为物证。箱内加粗扭簧、内六角扳手与预录声卡均带有复诵科技资产编号。
+        evidence: c13_toolkit
+        reopen: true
+      - type: narration
+        text: >-
+          阿代抱着一台平板电脑走上证人席，工牌上的“代诵员·仅限协助复诵”被他用拇指反复摩挲。
+          他先看了一眼技术顾问席，祁声正低头整理袖扣，连眼皮都没抬。
+      - type: testimony
+        id: c13_t2
+        title: 代诵员阿代的证言 · 我只是替大家点确认
+        speaker: adaisong
+        health: 4
+        consult: 阿代说代诵只是点确认、只有十二票、23:00 后没碰机器。阿代的手机短信、复诵投票日志、聂断的复诵扣都能拆。
+        statements:
+          - id: c13_t2_s1
+            speaker: adaisong
+            text: 代诵只是帮嗓子哑或者不会用手机的陪审员点一下“确认”，我从来不替他们投票。
+            hint: 阿代手机里 23:40 祁声发来的短信写了什么？“第 13 票别出声”是协助确认吗？
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 我、我工牌上写着呢，“仅限协助复诵”！守则第一条也说代诵员不得代替陪审员投票，我背得滚瓜烂熟！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 守则背得熟，短信也收得勤。23:40 祁声让你“今晚你来代诵，第 13 票别出声”——
+                  这可不是协助，这是替系统守口风。
+          - id: c13_t2_s2
+            speaker: adaisong
+            text: 系统里只有十二名陪审员，一人一票，绝不可能多出什么第十三票！
+            hint: 复诵投票日志里一共几行？第 13 行标着什么？时间是多少？
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: normal
+                text: 十二把椅子、十二张宣誓卡、十二个人，投票日志当然只有十二行！我亲手导出的表，不会错！
+              - type: dialogue
+                speaker: chenmo
+                text: 十二把椅子是真的。可系统里预留了 13 号席位，名字叫 SYSTEM。
+          - id: c13_t2_s3
+            speaker: adaisong
+            text: 23:00 以后我没碰过唱票机，陪审团室一直很安静，我什么都没听见！
+            hint: 聂断复诵扣在 23:47:55 录到了什么声音？23:47:58 的男声说了哪四个字？
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 我在机房戴着耳机值班，陪审团室那边安安静静，连椅子挪动的声音都没有！
+              - type: dialogue
+                speaker: chenmo
+                text: 安静到能听见针掉地？那声“咚”和那句“第 13 票，齐声”，是从哪儿来的？
+        rules:
+          - statement: c13_t2_s1
+            evidence: c13_ada_phone
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 协助确认要写“第 13 票别出声”吗？阿代，你手机里 23:40 祁声的短信写得清楚：
+                  “今晚你来代诵，第 13 票别出声，听到什么都别抬头。”
+              - type: narration
+                text: >-
+                  阿代的手机短信投影：23:40 祁声“今晚你来代诵，第 13 票别出声，听到什么都别抬头”；
+                  23:49 “监听音量调到零，明早就说你一直在机房，律师问就装听不见”。
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 那、那是祁总让我做系统测试……第 13 票只是系统提示位，不算投票，真的不算！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：阿代 23:40 收到祁声关于“第 13 票别出声”的指示，23:49 被要求调零监听。证人继续。
+            wrongText: 阿代手机短信显示祁声 23:40 要求“第 13 票别出声，听到什么都别抬头”，23:49 要求监听调零。用短信击穿“只是协助确认”。
+            penalty: 1
+          - statement: c13_t2_s2
+            evidence: c13_vote_log
+            turnabout: C-R63
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 十二名陪审员，一人一票，绝不可能多出第十三票？那你解释一下，
+                  为什么复诵投票日志里有 13 行，第 13 行标着“SYSTEM-代诵”！
+              - type: narration
+                text: >-
+                  复诵投票日志投影：2—12 号陪审员于 23:51—23:54 完成投票；
+                  1 号主席聂断投票时间 23:59:59，声纹哈希与 3 月 20 日彩排样本完全一致；
+                  第 13 行“SYSTEM-代诵”同样在 23:59:59 生成，声纹来源标注为“齐声合成”。
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 我、我只导出过十二行……这一行是什么时候冒出来的？23:59:59，那时候聂主席已经……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 那时候聂主席已经死了十一分钟。可系统不仅替他投了票，还多送了一票 SYSTEM。
+                  十二人的陪审团，硬生生被凑成了十三票“全票同意”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：复诵投票日志共 13 票，其中 1 号主席票与第 13 票 SYSTEM-代诵均生成于 23:59:59，晚于聂断死亡时间。证人继续。
+            wrongText: 复诵投票日志共有 13 行，第 13 行标着 SYSTEM-代诵；聂断票与第 13 票均生成于 23:59:59，晚于其 23:48 死亡。用投票日志击穿“只有十二票”。
+            penalty: 1
+          - statement: c13_t2_s3
+            evidence: c13_foreman_mic
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 你说 23:00 以后没碰过唱票机、陪审团室一直很安静。可聂断徽章里的防篡改复诵扣，
+                  录到了 23:47:55 的一声闷响，以及一个男人的声音：“第 13 票，齐声。”
+              - type: narration
+                text: >-
+                  复诵扣原始音频在法庭播放：先是唱票机扭簧绷紧的“咔”声，接着“咚”的一声沉重撞击，
+                  然后是聂断短促的闷哼，最后是一个男声压低嗓子说：“第 13 票，齐声。”声纹比对指向祁声。
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 这声音……我耳机里也听见了！我以为是我幻听，祁总说那是系统提示音，让我别抬头……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：复诵扣录到 23:47:55 唱票机撞击声及祁声声纹“第 13 票，齐声”。证人继续。
+            wrongText: 聂断复诵扣录到 23:47:55 唱票机撞击声与祁声“第 13 票，齐声”，与阿代“什么都没听见”矛盾。用复诵扣击穿。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: adaisong
+            emotion: sad
+            text: 审判长，我……我确实听见了那声闷响。可祁总说代诵员没有编制，我要是乱说，明天连工牌都没了……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传原片管理员小录。
+      - type: narration
+        text: >-
+          小录抱着未剪辑原片登记册走上证人席，先向主席位的黑纱鞠了一躬，才把登记册放到证人台上。
+          旁听席上，小柯攥紧了聂断工牌的挂绳。
+      - type: testimony
+        id: c13_t3
+        title: 原片管理员小录的证言 · 零点拆机直播
+        speaker: xiaolu
+        health: 4
+        consult: 小录说聂断原定零点拆机、十三票都是真声、初检心梗与机器无关。复核报告草稿、声纹采样、血迹喷溅图都能拆。
+        statements:
+          - id: c13_t3_s1
+            speaker: xiaolu
+            text: 聂主席昨晚只说要准备今天开庭，没提过什么零点直播拆机，更没写过什么复核报告。
+            hint: 小录自己昨晚还说聂断交代“零点直播拆机”；阅览室里的复核报告草稿怎么写的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 我、我怕说出来会被当成共犯……聂主席确实把草稿交给我了，可我没想到他真的会出事。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小录，把你知道的说出来才是帮他。草稿第十二页写得清楚：4 月 2 日 00:00 直播拆机，
+                  公开原始母带，提交复核意见。
+          - id: c13_t3_s2
+            speaker: xiaolu
+            text: 十三票的声纹我都核对过，全部是陪审员现场真声，绝对没有预录或者合成！
+            hint: 第 13 票声纹采样报告的来源栏写的是什么？聂断票的哈希和哪天的录音一致？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 我只看票数，没细看来源栏……系统写着“齐声合成”，我还以为是合成播放的意思！
+          - id: c13_t3_s3
+            speaker: xiaolu
+            text: 初检写“心梗”是医正现场确认的，和唱票机、法槌一点关系都没有。
+            hint: 血迹喷溅图显示了什么？唱票机锤头的暗红痕迹来自哪里？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 现场没有明显血迹，只有主席位扶手擦过……可法槌锤头上明明有一点暗红，我当时没敢说。
+        rules:
+          - statement: c13_t3_s1
+            evidence: c13_report_draft
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没提过零点直播拆机？小录，聂断亲手写的复核报告草稿第十二页：
+                  “拟于 4 月 2 日 00:00 直播拆机，公开原始母带，并向市检察院提交复核意见。”
+              - type: narration
+                text: >-
+                  复核报告草稿投影：前十一页逐条核对首例盲审票数，第十二页写明第 13 票来源为 SYSTEM-代诵、
+                  1 号主席票生成时间晚于死亡时间，并排定 4 月 2 日 00:00 直播拆机。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 对不起……聂主席说如果零点前他没回来，就把草稿交给你们。他说有人把陪审团做成了“十三人套餐”，
+                  他必须当众拆开。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：聂断原定 4 月 2 日 00:00 直播拆机并公开复核报告。证人继续。
+            wrongText: 聂断复核报告草稿第十二页写明零点直播拆机、公开母带并提交复核意见。用复核报告草稿击穿“没提过拆机”。
+            penalty: 1
+          - statement: c13_t3_s2
+            evidence: c13_voice_capture
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 全部是现场真声？那你看这份第 13 票声纹采样：来源栏清清楚楚写着“齐声合成”，
+                  而 1 号主席票的哈希与 3 月 20 日彩排录音一字不差！
+              - type: narration
+                text: >-
+                  声纹采样报告投影：1 号聂断票声纹文件哈希 = 3 月 20 日“彩排校准”样本哈希；
+                  第 13 票音频由多名陪审员的“我同意”片段与聂断彩排样本按 0.8 秒间隔拼接，
+                  合成标记“SYSTEM-代诵”，生成时间 23:59:59。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 彩排录音……聂主席只是在彩排时校准声纹，怎么能拿来当正式投票！他那时候根本不知道！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：聂断票系彩排录音复用，第 13 票系多人声纹拼接合成，非现场投票。证人继续。
+            wrongText: 声纹采样显示聂断票复用 3 月 20 日彩排样本，第 13 票为“齐声合成”。用声纹采样击穿“全是现场真声”。
+            penalty: 1
+          - statement: c13_t3_s3
+            evidence: c13_blood_spatter
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 和唱票机无关？血迹喷溅图显示主席位扶手右上方有被擦拭的甩溅血迹，
+                  法槌锤头边缘残留同型血痕，方向与法槌臂自上而下击打完全吻合！
+              - type: narration
+                text: >-
+                  血迹喷溅图投影：主席位右上方扶手有擦拭后残留的甩溅点，锤头边缘同型血迹；
+                  鲁米诺显影再现向下挥击轨迹，与唱票机 23:47:55 强制击打日志吻合。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 所以锤头上那点暗红……真的是聂主席的血……我、我居然以为只是机器保养的机油。
+              - type: dialogue
+                speaker: chenmo
+                text: 机油不会在鲁米诺下发光，也不会从主席位右上方甩到锤头边缘。这是法槌，也是凶器。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：主席位血迹与唱票机锤头残留血迹一致，记录在案。证人继续。
+            wrongText: 血迹喷溅图显示主席位与锤头残留同型血迹，显影轨迹与唱票机强制击打吻合。用血迹喷溅图击穿“和机器无关”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: sad
+            text: 审判长，我申请把未剪辑母带当庭封存。聂主席说过，原片不剪，才能让人把话说完。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。传七号陪审员裴婶单独作证。
+      - type: narration
+        text: >-
+          裴婶重新走上证人席，这次没再拎着复诵耳机，而是把两只手端端正正放在身前。
+          她看了一眼旁听席上的街坊，挺直腰板，声音却比刚才低了些。
+      - type: testimony
+        id: c13_t4
+        title: 裴婶的证言 · 我亲耳听见聂主席同意
+        speaker: peishen
+        health: 4
+        consult: 裴婶说 23:40 还看见聂断改报告、零点亲眼看见他按键、亲耳听见他同意。现场照片、投票日志、预录母带都能拆。
+        statements:
+          - id: c13_t4_s1
+            speaker: peishen
+            text: 我在陪审席坐了整整一夜，23:40 还看见聂主席坐在主席位上改报告，精神好得很！
+            hint: 陪审团室现场照片里，主席位在 23:40 是什么状态？主席位扶手有什么？
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: normal
+                text: 我虽然耳朵背，眼睛可好使了！聂主席一直在写东西，笔尖沙沙响，我还提醒他早点休息呢！
+              - type: dialogue
+                speaker: chenmo
+                text: 笔尖沙沙响……裴婶，您当时戴着那副复诵耳机，耳机里也能放写字声？
+          - id: c13_t4_s2
+            speaker: peishen
+            text: 零点投票时，聂主席就坐在我左边，我亲眼看见他抬手按了同意键！
+            hint: 陪审团室座位图里主席位在裴婶哪边？唱票机日志在 23:47 已经强制击打了。
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: angry
+                text: 他就坐我左边！我一扭头就看见他抬手了，穿深灰夹克，戴眼镜！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 主席位在您右边，不在左边。而您描述的深灰夹克、眼镜，和遗像上的聂断一模一样。
+          - id: c13_t4_s3
+            speaker: peishen
+            text: 我耳背归耳背，可零点那声“我同意”绝对是从隔壁传过来的真声，不是什么录音！
+            hint: 预录母带库里“正式第 13 票-我同意”的文件是哪天录的？什么时候改名？
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: sweat
+                text: 声音那么真，跟真人在耳边说的一样！我怎么会听错？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 跟真人在耳边说的一样？裴婶，您说这话时，手一直摸着自己的耳朵。
+        rules:
+          - statement: c13_t4_s1
+            evidence: c13_bench_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 23:40 聂断在改报告？可这张现场照片拍于 23:42：
+                  主席位桌面上报告已经合上，椅子是空的，扶手上有擦拭痕迹。《调查申请书》也写明他最后行程是去检查唱票机。
+              - type: narration
+                text: >-
+                  现场照片投影：23:42 主席位空着，报告合上，扶手有擦拭痕迹，唱票机法槌臂停在主席位右上方；
+                  照片角落的时间水印与包打听 23:42 巡楼打卡一致。
+              - type: dialogue
+                speaker: peishen
+                emotion: sweat
+                text: 空的？我明明听见笔尖沙沙响……哦，那声音是从耳机里传出来的，我还以为是隔壁！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:42 主席位无人，裴婶所称“23:40 看见聂断改报告”与现场照片不符。证人继续。
+            wrongText: 23:42 现场照片显示主席位空着、报告已合上、扶手有擦拭痕迹。用现场照片击穿“23:40 还看见他改报告”。
+            penalty: 1
+          - statement: c13_t4_s2
+            evidence: c13_machine_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 零点投票时他坐在您左边按同意键？投票日志写着，聂断的票生成于 23:59:59，
+                  而出票动作来自系统——23:47:55 唱票机已经把他从座位上砸倒，再没记录过任何人工按键！
+              - type: narration
+                text: >-
+                  投票日志与唱票机日志并排投影：23:47:55 强制击打；23:48 死亡；
+                  23:51—23:54 其余 11 名陪审员投票；23:59:59 聂断票与 SYSTEM 票由系统生成，无人工按键记录。
+              - type: dialogue
+                speaker: peishen
+                emotion: shock
+                text: 没有按键？那我看见的……是座位上的影子？还是耳机画面里投出来的？
+              - type: dialogue
+                speaker: chenmo
+                text: 裴婶，您看见的是系统推送的“投票演示”。真正的聂断，早在十二分钟前就被抬出去了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：聂断票生成时无人工按键，系系统自动生成。证人继续。
+            wrongText: 投票日志显示聂断票 23:59:59 由系统生成，无人工按键，且唱票机 23:47:55 已强制击打。用投票日志击穿“亲眼看见按键”。
+            penalty: 1
+          - statement: c13_t4_s3
+            evidence: c13_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 真声？预录母带库里这份“正式第 13 票-我同意”，原文件名是“彩排·3 月 20 日·仅校准”，
+                  3 月 31 日 23:58 才改名。裴婶，您听见的不是隔壁，是有人把彩排录音塞进了您的耳机。
+              - type: narration
+                text: >-
+                  预录母带文件属性投影：创建时间 3 月 20 日 15:20，原名“彩排·3 月 20 日·仅校准”；
+                  3 月 31 日 23:58 更名为“正式第 13 票-我同意-已授权.wav”；
+                  音轨中包含聂断、裴婶等陪审员的彩排“我同意”采样及系统提示音。
+              - type: dialogue
+                speaker: peishen
+                emotion: sad
+                text: 3 月 20 日……那不是祁总让我们录“校准音”的那天吗？他说每人说一句“我同意”，
+                  是为了让机器认嗓子……原来他是在录我们的话，等我们死了、睡了，再放出来替他投票！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 13 票所用“我同意”来自 3 月 20 日彩排录音，非现场真声。证人继续。
+            wrongText: 预录母带原为 3 月 20 日彩排校准录音，3 月 31 日 23:58 改名“正式第 13 票”。用预录母带击穿“听到真声”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: peishen
+            emotion: sweat
+            text: 我、我得把耳机交出来……它昨晚一直在放“我同意”，我还以为是自己耳朵出毛病了……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传技术顾问祁声作证。
+      - type: narration
+        text: >-
+          祁声整了整深紫西装走上证人席，金色徽章在灯下晃了一下。他微笑着向旁听席点头，
+          像在参加一场产品发布会而不是命案庭审。
+      - type: testimony
+        id: c13_t5
+        title: 祁声的证言 · 我一直在机房开线上发布会
+        speaker: qisheng
+        health: 4
+        consult: 祁声说自己在机房直播、U-01 没动过、第 13 席只是提示位、他和采购合同无关。门禁记录、密钥柜证据、投票日志、采购合同都能拆。
+        statements:
+          - id: c13_t5_s1
+            speaker: qisheng
+            text: 昨晚 23:00 到 00:10 我一直在声纹机房开线上发布会，阿代和直播镜头都可以作证。
+            hint: 23:41:10 至 23:49:30，U-01 密钥和祁声本人分别在哪里？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: smug
+                text: 几万名观众看着我讲解“十二人十二票”，我连水都没喝一口，怎么可能分身去陪审团室？
+              - type: dialogue
+                speaker: chenmo
+                text: 观众看见的是镜头里的你。可门禁只认刷卡和指纹，不认直播弹幕。
+          - id: c13_t5_s2
+            speaker: qisheng
+            text: 我的 U-01 最高权限密钥一直锁在机房保险柜，昨晚谁也没动过。
+            hint: 密钥柜开柜记录是谁的指纹？U-01 离柜和归还时间是多少？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: normal
+                text: 密钥柜是双重认证，只有我的指纹能开。可我整晚都在镜头前，指纹总不能自己飞出去吧？
+          - id: c13_t5_s3
+            speaker: qisheng
+            text: 唱票机的第 13 席只是系统提示位，不参与投票，也不会产生任何有法律效力的票。
+            hint: 复诵投票日志第 13 行标着什么？它与聂断票一起被计入了多少票？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: smug
+                text: “SYSTEM-代诵”只是系统的确认回执，方便审计，就像收银小票上的“谢谢惠顾”，不算钱。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一张写着“我同意”、带着合成声纹、和真人票一起计入结果的“谢谢惠顾”？
+                  祁总，你们家小票可真会投票。
+          - id: c13_t5_s4
+            speaker: qisheng
+            text: 我和那份“无人陪审”3 亿元采购合同没有任何关系，复诵科技只是收一点软件服务费。
+            hint: 采购合同乙方签字栏是谁？“上市对赌协议”里个人股权奖励写的是谁？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: normal
+                text: 3 亿元是市里的采购预算，不是装进我口袋的钱。我拿的是正常技术薪酬，合同是法务代签的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 法务代签，那“技术总监祁声个人获得追加部分 30% 股权奖励”也是法务替你拿的？
+        rules:
+          - statement: c13_t5_s1
+            evidence: c13_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 一直在机房？可门禁和机房记录写得清楚：23:39:58 你的指纹打开密钥柜，
+                  23:41:10 U-01 离开机房进入陪审团室，23:49:30 才归还！
+              - type: narration
+                text: >-
+                  门禁与机房记录投影：23:39:58 祁声指纹开密钥柜；23:41:10 U-01 离柜并验证进入陪审团室；
+                  23:47:52 U-01 验证唱票机检修口；23:49:30 U-01 归还机柜。期间线上发布会画面无真人互动，弹幕提问无回应。
+              - type: dialogue
+                speaker: qisheng
+                emotion: sweat
+                text: 那是……那是系统时间同步延迟！门禁记录不能说明我本人离开过机房！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 门禁记录确实只记卡，但密钥柜开柜要指纹，机房离柜要刷工牌，陪审团室门口监控还拍到一个穿深紫西装的人。
+                  祁声，你的“延迟”跨了八分二十秒，还换了三个门。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:41:10 至 23:49:30 祁声离开机房并持 U-01 进入陪审团室。证人继续。
+            wrongText: 门禁与机房记录显示祁声 23:39 取密钥、23:41 进入陪审团室、23:49 归还，期间发布会无真人互动。用记录击穿“一直在机房”。
+            penalty: 1
+          - statement: c13_t5_s2
+            evidence: c13_override_key
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 密钥没动过？密钥柜电子锁记录：23:39:58 开柜指纹是你的右手拇指；
+                  柜里这张 U-01 卡套写着“技术总监祁声专用”，而卡套现在是空的！
+              - type: narration
+                text: >-
+                  密钥柜照片与开柜记录投影：U-01 卡套标签“技术总监祁声专用”；
+                  使用须知“U-01 可强制唱票、覆盖票数、修改击打力度，须双人在场”；
+                  23:39:58 开柜指纹核验为祁声右手拇指，无第二人在场记录。
+              - type: dialogue
+                speaker: qisheng
+                emotion: shock
+                text: 我、我只是拿卡去升级系统！升级需要测试击打功能，三百个点只是测试参数！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 测试参数正好砸在聂断太阳穴上？祁总，你管这叫升级，法医管这叫凶器。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:39:58 祁声本人指纹开启密钥柜并取走 U-01。证人继续。
+            wrongText: 密钥柜记录显示 23:39:58 祁声指纹开柜，U-01 卡套已空，使用须知注明可强制唱票与修改力度。用密钥柜证据击穿“没人动过”。
+            penalty: 1
+          - statement: c13_t5_s3
+            evidence: c13_vote_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 只是提示位？复诵投票日志里，第 13 行“SYSTEM-代诵”白纸黑字标着“我同意”，
+                  和另外十二票一起被系统计为“13:0 全票通过”！
+              - type: narration
+                text: >-
+                  复诵投票日志与庭审大屏计票结果投影：本次投票总计 13 票，
+                  第 13 行 SYSTEM-代诵显示“同意/有效票”，系统汇总栏“13 票同意，0 票反对，全票通过”。
+              - type: dialogue
+                speaker: qisheng
+                emotion: sweat
+                text: 那、那是统计口径问题！多出的一票不影响结果，反正十二个陪审员也都同意！
+              - type: dialogue
+                speaker: chenmo
+                text: 十二个陪审员里，有一个在投票前十一分钟已经死了。剩下十一个人里，
+                  若不是你提前录好他们的声音，谁敢保证个个都“同意”？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 13 票被计为有效同意票，系统汇总为 13:0 全票通过。证人继续。
+            wrongText: 复诵投票日志显示第 13 行 SYSTEM-代诵为有效同意票，系统汇总 13:0 全票通过。用投票日志击穿“只是提示位”。
+            penalty: 1
+          - statement: c13_t5_s4
+            evidence: c13_ghost_contract
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没关系？这份“无人陪审”采购合同副本的乙方签字栏，写的就是你祁声的名字；
+                  上市对赌协议还写明，有罪判决率达到 99.9%，你个人拿追加投资部分的 30%！
+              - type: narration
+                text: >-
+                  采购合同与对赌协议投影：合同总额 3 亿元，每案 1200 元，全市年审 5 万件；
+                  对赌协议要求首季度有罪判决率 99.9%、零无罪零翻供；追加投资 8000 万元，
+                  祁声个人获追加部分 30% 股权奖励；若出现无罪或造假，按 0 元回购并承担连带赔偿。
+              - type: dialogue
+                speaker: qisheng
+                emotion: shock
+                text: 那是……那是商业激励！有罪率高说明市民确实有罪，说明系统稳定！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 为了 99.9% 的“零无罪”，你就在十二人之外塞了一个永远同意的第 13 席。
+                  聂断要拆机，就是要拆掉你的 3 亿元和 30% 股权。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：祁声签署 3 亿元采购合同及 99.9% 有罪率对赌，个人获 30% 股权激励。证人继续。
+            wrongText: 采购合同乙方签名为祁声，3 亿元总额、99.9% 有罪率对赌、个人 30% 股权奖励。用合同击穿“毫无关系”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: qisheng
+            emotion: angry
+            text: 审判长，我抗议！律师拿一堆商业文件歪曲技术流程！我要申请休庭！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 驳回。传值班医生医正与保安队长包打听，就初检报告与夜巡情况补充作证。
+      - type: narration
+        text: >-
+          医正低着头走上证人席，白大褂口袋里露出半截被揉皱的初检单；包打听跟在后面，手里的登记板换成了门禁打印单。
+      - type: testimony
+        id: c13_t6
+        title: 医正与包打听的证言 · 心梗初检与夜巡
+        speaker: yizheng
+        health: 4
+        consult: 医正说现场没外伤、死亡时间 23:55，包打听说 23:45 祁声往机房走。血迹喷溅图、尸检报告、门禁记录都能拆。
+        witnesses:
+          - { id: yizheng, name: 医正 }
+          - { id: baodating, name: 包打听 }
+        statements:
+          - id: c13_t6_s1
+            speaker: yizheng
+            witness: yizheng
+            text: 初检我写“心源性猝死”，是因为现场没有明显外伤、也没有血迹，聂主席走得很安详。
+            hint: 血迹喷溅图显示主席位和锤头有什么？鲁米诺显影出了什么？
+            reactions:
+              - { speaker: baodating, text: 对，我也看见他走得很安详……我是说，我赶到时人已经没气了。 }
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我赶到时主席位扶手已经被人擦过，灯又暗，我只看了一眼就……就按常规写了心梗。
+              - type: dialogue
+                speaker: chenmo
+                text: 擦过的血迹，鲁米诺一喷就会亮。医正，你没喷，还是不敢喷？
+          - id: c13_t6_s2
+            speaker: yizheng
+            witness: yizheng
+            text: 聂主席被送到医务室时大概是 23:55，我按当时的时间填了死亡时间。
+            hint: 正式尸检报告写明的死亡时间是多少？伤势符合什么？
+            reactions:
+              - { speaker: baodating, text: 23:55？我 23:50 巡楼时陪审团室已经没人应声了…… }
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 23:50 就没应声了？可祁总在电话里说 23:55 才发现人不行了，让我按他给的时间写……
+          - id: c13_t6_s3
+            speaker: baodating
+            witness: baodating
+            text: 23:45 我看见祁总往机房方向走，根本没靠近陪审团室！我亲眼看着他进的机房！
+            hint: 门禁记录里 23:45 祁声人在哪里？23:49 才回到哪里？
+            reactions:
+              - { speaker: yizheng, text: 包队长，你刚才还说你 23:42 就巡到陪审团室门口了，怎么又在机房门口看见祁总？ }
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我是说屏幕里！机房走廊有块直播屏，我看见祁总往镜头前走……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 包打听，你又说“往机房方向走”，又说“进的机房”，现在又说屏幕里。
+                  门禁记录只有一个版本，你的眼睛到底几个版本？
+        rules:
+          - statement: c13_t6_s1
+            evidence: c13_blood_spatter
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没有血迹？血迹喷溅图写明主席位右上方扶手有擦拭后残留的甩溅点，
+                  锤头边缘有同型血痕，鲁米诺显影轨迹正是自上而下挥击！
+              - type: narration
+                text: >-
+                  血迹喷溅图与鲁米诺显影报告投影：擦拭后残留甩溅点位于主席位右上方；
+                  唱票机锤头边缘同型血迹；鲁米诺显影显示向下挥击轨迹。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我……我没做鲁米诺显影，只凭肉眼就写了“无外伤”。是我失职，可我没想到是谋杀……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：现场存在被擦拭血迹，初检“无明显外伤”不成立。证人继续。
+            wrongText: 血迹喷溅图与鲁米诺显影显示擦拭血迹、锤头同型血痕与向下挥击轨迹。用血迹图击穿“没有外伤血迹”。
+            penalty: 1
+          - statement: c13_t6_s2
+            evidence: c13_autopsy_head
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 23:55 才死亡？正式尸检报告写得清楚：右侧颞部凹陷性骨折、硬膜下血肿，
+                  死亡时间 23:48，比你的初检记录早了七分钟！
+              - type: narration
+                text: >-
+                  正式尸检报告投影：右侧颞部凹陷性骨折，硬膜下血肿，符合带棱角金属钝器自上而下击打；
+                  心肺无急性梗死，毒物阴性；死亡时间 23:48。附页初检记录：“23:55 心源性猝死”，
+                  备注栏：“祁总来电，先按心梗报，明早再说。”
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 是祁总 23:52 给我打电话，说“今晚先按心梗报，明早开完庭再复核”，还答应替我垫房贷……
+                  我明知尸检结果是颅骨骨折，却在初检单上签了字。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：聂断死亡时间为 23:48，死因系颅底骨折；初检“心梗”系受祁声干预后填写。证人继续。
+            wrongText: 正式尸检写明 23:48 死于右侧颞部颅骨骨折，附页备注祁声来电要求先按心梗报。用尸检报告击穿“23:55 自然死亡”。
+            penalty: 1
+          - statement: c13_t6_s3
+            evidence: c13_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 23:45 你亲眼看见祁声进机房？可门禁记录显示 23:41:10 他进了陪审团室，
+                  23:49:30 才回到机房；23:45 他人在陪审团室，根本不在你眼前！
+              - type: narration
+                text: >-
+                  门禁与机房记录投影：23:41:10 U-01 进入陪审团室；23:47:52 U-01 验证唱票机检修口；
+                  23:49:30 U-01 归还机柜。23:45 无任何祁声进入机房的记录。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我……我是被祁总叫去一楼拿咖啡了，回来只看见机房屏幕里他在讲话，我以为他一直都在……
+                  包打听这张脸，这回真被门禁打肿了！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:45 祁声并无进入机房记录，包打听所见系直播画面。证人继续。
+            wrongText: 门禁记录显示祁声 23:41—23:49 在陪审团室，23:45 无进入机房记录，包打听所见系屏幕画面。用门禁记录击穿“亲眼看见进机房”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我愿当庭交回初检单，并配合市检察院追查“心梗”结论是如何被指定的。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 本庭记录在案。现在，请被告方就聂断死因向法庭作出说明。
+      - type: choice
+        prompt: 【B13 法官提问】法槌已经落下，聂断真正的死因是什么？
+        penalty: 1
+        options:
+          - text: 唱票机法槌臂被 U-01 强制以 300% 力度击打右侧颞部，致颅骨骨折死亡
+            correct: true
+            steps:
+              - type: narration
+                text: >-
+                  回答正确。合议记录：死亡时间 23:48，右侧颞部凹陷性骨折；
+                  23:47:55 唱票机被 U-01 强制以 300% 力度击打；血迹喷溅、扭簧改装与日志三者吻合。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认被告方意见：聂断死于被强制改装的唱票机法槌臂击打，非心源性猝死。
+          - text: 连续加班导致突发心源性猝死
+            correct: false
+            wrongText: 尸检报告显示心肺无梗死，死因是颅骨骨折。再想想那台被调到 300% 的唱票机。
+          - text: 纯氮静音模式导致急性缺氧窒息
+            correct: false
+            wrongText: 毒物与血氧检测正常，尸检明确为右侧颞部颅骨骨折。本案凶器是唱票机法槌臂。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 本庭宣布休庭。明日继续审理：第 13 票究竟由谁生成、祁声的杀人动机，以及聂断留下的最后 1.3 秒。
+      - type: goto
+        scene: c13_trial_day2
+
+  - id: c13_trial_day2
+    title: 第十三章·盲审复诵庭第 2 天：第 13 票是谁的
+    background: bg_c12_fast_court
+    day: 25
+    location: 回声市·盲审复诵法庭
+    music: trial_tension
+    turnabout: C-R65
+    steps:
+      - type: narration
+        text: >-
+          【第十三章·盲审复诵庭第 2 天】4 月 3 日 09:00，盲审复诵庭继续开庭。
+          电子票箱屏上的“12:0 全票通过”已被法警用白布盖住，只露出底下尚未撤下的“齐声系统”商标。
+          旁听席上多了十几位举着“我们要真陪审”纸牌的市民；小柯把聂断的旧工牌放在旁听席第一排，
+          旁边摆着那枚封条完整的复诵扣徽章。祁声仍坐在技术顾问席，眼下第一次出现了黑眼圈。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 现在继续开庭。昨日已确认聂断死于唱票机法槌臂强制击打。
+          今日审理三项：阿代与裴婶的证言变更、第 13 票的真实来源，以及祁声的杀人动机与全部罪责。
+      - type: dialogue
+        speaker: qisheng
+        emotion: sweat
+        text: 审判长，昨天我有些紧张，表达不够准确。但系统流程绝对合法，所有票都经过声纹核验，
+          我最多只是管理疏忽，不构成犯罪。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 管理疏忽不会让 U-01 在 23:41 刷开陪审团室，也不会让法槌自动调到 300%。
+          传代诵员阿代，就昨晚的监听内容重新作证。
+      - type: narration
+        text: >-
+          阿代重新走上证人席，这一次他没有看祁声，而是把黑色监听耳机轻轻放在证人台边。
+      - type: testimony
+        id: c13_t7
+        title: 阿代的更新证言 · 那声闷响我一直听见
+        speaker: adaisong
+        health: 4
+        consult: 阿代仍说 23:40—23:50 和祁声一直在机房、唱票机不发声、自己什么也没听见。门禁记录、复诵扣能与短信一起拆穿，迫使他说出监听里听到的声音。
+        statements:
+          - id: c13_t7_s1
+            speaker: adaisong
+            text: 昨晚 23:40 到 23:50 我一直和祁总在机房，他半步都没离开过，我发誓！
+            hint: 23:41:10 祁声的 U-01 去了哪里？23:49:30 才回到哪里？
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 祁总就坐我旁边！他还让我把监听音量调大一点，说能听见陪审团室的呼吸声……
+              - type: dialogue
+                speaker: chenmo
+                text: 坐你旁边的是直播回放里的祁声，还是活人祁声？机房机柜记录可不会陪人演戏。
+          - id: c13_t7_s2
+            speaker: adaisong
+            text: 唱票机只把票数打印成表格，从来不会发出什么敲击声，更不可能打人。
+            hint: 唱票机日志 23:47:55 的击打力度是多少？扭簧为什么被换成加粗三倍？
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: normal
+                text: 我在机房听了一年多，那机器最多“嘀”一声，哪有什么敲击声……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你听了一年“嘀”声，昨晚 23:47:55 偏偏多了一声“咚”。阿代，别把耳朵借给别人。
+          - id: c13_t7_s3
+            speaker: adaisong
+            text: 我昨晚什么都没听见，陪审团室那边一直很安静，我戴着耳机只听见系统提示音。
+            hint: 聂断复诵扣录到的 23:47:55 是什么声音？男声说了哪四个字？
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 真的只有提示音！就是那种很轻很轻的“叮”，然后祁总让我把音量拧到零……
+              - type: dialogue
+                speaker: chenmo
+                text: 一个人主动把监听音量拧到零，通常不是嫌吵，是怕听见不该听见的。
+        rules:
+          - statement: c13_t7_s1
+            evidence: c13_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 半步没离开？门禁和机房记录：23:41:10 U-01 离开机房进入陪审团室，
+                  23:49:30 才归还！阿代，你守着的那个“一直在机房的祁总”，只是发布会回放！
+              - type: narration
+                text: >-
+                  门禁与机房记录再次投影：23:41:10 离柜进入陪审团室；23:47:52 验证唱票机检修口；
+                  23:49:30 归还。23:41—23:49 机房内无祁声生物认证记录，只有阿代一人值守。
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 我……祁总确实在 23:41 拿了卡出去，让我对着镜头替他念稿子。23:49 他回来时袖口有暗红的东西……
+                  他说那是打印机的红墨水，让我把监听音量调到零，今晚听到什么都说不知道。
+              - type: update_testimony
+                message: 证词已更新：阿代推翻“一直在机房”，请回头复查新的句子。
+                recheck: [c13_t7_s1, c13_t7_s2, c13_t7_s3]
+                replace:
+                  - id: c13_t7_s1
+                    text: 23:41 祁总拿 U-01 离开机房去了陪审团室，让我对着镜头念稿；23:49 他袖口沾着暗红痕迹回来，让我把监听调零。
+                add:
+                  - id: c13_t7_s4
+                    speaker: adaisong
+                    witness: adaisong
+                    text: 祁总回来时耳机监听还没关，我确实听见陪审团室方向传来一声很重的闷响，接着他凑近麦克风说“第 13 票，齐声”。
+                rules:
+                  - statement: c13_t7_s4
+                    evidence: c13_ada_phone
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 你说没有听见，可祁声 23:49 给你发的第二条短信写着：“监听音量调到零，
+                          今晚你什么都没听见。”如果真没有声音，他何必专门让你调零？
+                      - type: narration
+                        text: >-
+                          手机短信再次投影：23:40“今晚你来代诵，第 13 票别出声，听到什么都别抬头”；
+                          23:49“监听音量调到零，明早就说你一直在机房，律师问就装听不见”。
+                          短信发送基站定位：复诵科技地下二层声纹机房。
+                      - type: dialogue
+                        speaker: adaisong
+                        emotion: sad
+                        text: 那声闷响之后我还听见祁总说“第 13 票，齐声”，我以为他说的是系统提示音……
+                          原来他是在对着监听那头确认我已经听见了，好让我替他闭嘴。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：阿代承认听见 23:47:55 闷响及祁声“第 13 票，齐声”，并受祁声短信指使隐瞒。证词更新在案。
+                    wrongText: 阿代手机 23:49 短信要求“监听音量调到零，今晚你什么都没听见”，恰好证明他听见了闷响与祁声话语。用短信击穿新证言。
+                    penalty: 1
+          - statement: c13_t7_s2
+            evidence: c13_machine_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 从来不会敲击？唱票机日志写着 23:47:55 强制唱票、击打力度 300%；
+                  检修口里加粗三倍的钢丝扭簧，就是专门让这一下“咚”得足够致命！
+              - type: narration
+                text: >-
+                  唱票机日志与维护箱投影：原装扭簧额定 30%，箱内加粗三倍钢丝扭簧与日志 300% 完全对应；
+                  维护箱内六角扳手与检修槽螺丝磨损吻合，箱体资产编号“FS-Y-001”。
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 我见过那个箱子！祁总 23:40 前让我从机房工具间搬到陪审团室门口，说里面是新扭簧，要“校准落槌声”……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：唱票机经改装后于 23:47:55 以 300% 力度击打，阿代曾协助搬运维护箱。证词继续。
+            wrongText: 唱票机日志显示 23:47:55 强制击打 300%，维护箱内加粗扭簧与日志吻合。用运行日志击穿“只会打印表格”。
+            penalty: 1
+          - statement: c13_t7_s3
+            evidence: c13_foreman_mic
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 很安静？聂断复诵扣录得清清楚楚：先是扭簧绷紧“咔”一声，接着沉重撞击，
+                  然后是祁声那句“第 13 票，齐声”。这叫安静？
+              - type: narration
+                text: >-
+                  复诵扣原始音频：23:47:54 扭簧“咔”；23:47:55“咚”沉重撞击与聂断短促闷哼；
+                  23:47:58 祁声压低嗓子“第 13 票，齐声”。声纹鉴定为祁声，背景可听见陪审团室挂钟整点前的滴答声。
+              - type: dialogue
+                speaker: adaisong
+                emotion: sad
+                text: 我听见了……我真的听见了。祁总回来以后盯着我说“今晚你什么都没听见”，
+                  我吓得把耳机音量拧到零，可那声闷响一直在耳朵里响。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：复诵扣音频与阿代监听内容相互印证，23:47:55 唱票机击打及祁声话语属实。证词继续。
+            wrongText: 聂断复诵扣录到 23:47:55 闷响与祁声“第 13 票，齐声”，阿代监听同样听见。用复诵扣击穿“什么都没听见”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: adaisong
+            emotion: sad
+            text: 审判长，我承认我调零了监听，也承认我替祁总念了直播稿。我只求一件事——
+             把我听见的那声闷响，原原本本记进笔录。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传七号陪审员裴婶再次作证。
+      - type: mechanism
+        id: m_c13_perception
+        kind: perception
+        prompt: 【B7 看穿】阿代每次说到“我什么都没听见”时都会重复同一个小动作。指出它。
+        rounds:
+          - prompt: 哪一个动作在阿代说谎时反复出现？
+            correct: [p_ear]
+            hint: 注意他每次说“系统提示音”时右手放在哪里。
+            targets:
+              - { id: p_ear, name: 右手捏住黑色监听耳机的耳塞, desc: 出现 3 次，均在“什么都没听见”前后 }
+              - { id: p_badge, name: 用拇指摩挲工牌边缘, desc: 出现 1 次，在提到工牌时 }
+              - { id: p_cuff, name: 拉平衬衫袖口, desc: 出现 1 次，在坐下时 }
+            success:
+              - type: narration
+                text: >-
+                  看穿成功：阿代每次说“什么都没听见”都会捏紧监听耳塞——他怕耳机里的声音漏出来，
+                  更怕自己说漏嘴。错误指认不扣血。
+      - type: narration
+        text: >-
+          裴婶再次走上证人席。她没有带耳机，双手空空，走到证人台前先朝主席位空椅鞠了一躬。
+      - type: testimony
+        id: c13_t8
+        title: 裴婶的更新证言 · 耳机里的“我同意”
+        speaker: peishen
+        health: 4
+        consult: 裴婶坚持零点亲耳听见聂断、亲眼看见按键、陪审团室没响动。尸检报告会迫使她承认耳机录音，再用预录母带、唱票机日志和复诵扣拆穿其余说法。
+        statements:
+          - id: c13_t8_s1
+            speaker: peishen
+            text: 我耳朵好得很，零点整聂主席就在隔壁亲口喊了“我同意”，全陪审团都听见了！
+            hint: 聂断 23:48 已经死亡；裴婶耳朵背，为什么零点听见的声音格外清楚？声音从哪里来？
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: angry
+                text: 我耳朵再背，那么大一个活人喊话还能听错？他中气十足，比广场舞音响还响！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 比音响还响，却只有您一个人听得那么清楚。裴婶，那声音是不是贴着您耳朵响的？
+              - type: dialogue
+                speaker: peishen
+                emotion: sweat
+                text: 是、是戴着耳机……可耳机里放的就是隔壁的实时声音啊！
+          - id: c13_t8_s2
+            speaker: peishen
+            text: 零点投票时我亲眼看见聂主席坐在主席位上按了同意键，他抬手的样子我记得清清楚楚！
+            hint: 投票日志里聂断票有没有人工按键记录？23:47:55 唱票机已经做了什么？
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: normal
+                text: 我还朝他点了点头呢！他也朝我点了点头，眼镜片反着光……
+              - type: dialogue
+                speaker: chenmo
+                text: 你们隔着座位点头。可现场照片里，主席位 23:42 就空了，23:48 之后更不可能有人坐着。
+          - id: c13_t8_s3
+            speaker: peishen
+            text: 昨晚陪审团室安静得很，那台唱票机一声都没响过，我连它平时“咚”的那声都没听见！
+            hint: 复诵扣录到的 23:47:55 是什么声音？裴婶当时有没有戴耳机？
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: sweat
+                text: 我戴着耳机听“实时监听”，耳机里只有祁总说“别摘别摘”，外面什么声音都没听见！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 耳机里祁总让您别摘，所以外面那声闷响被盖住了。可您自己的耳朵，真的没听见吗？
+        rules:
+          - statement: c13_t8_s1
+            evidence: c13_autopsy_head
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 亲口喊？尸检报告写明聂断 23:48 死于颅骨骨折，零点整他已经去世十二分钟，
+                  不可能亲口喊出任何一个字！
+              - type: narration
+                text: >-
+                  尸检报告投影：死亡时间 23:48，右侧颞部颅骨骨折；23:59:59 系统生成聂断票时无任何生命体征支持。
+                  裴婶复诵耳机的通话记录显示：23:59:30 至 00:00:30 处于“系统广播”频道。
+              - type: dialogue
+                speaker: peishen
+                emotion: shock
+                text: 耳机……耳机里放的是广播？我一直以为是监听隔壁！可那声音明明是聂主席的嗓子啊！
+              - type: dialogue
+                speaker: chenmo
+                text: 声音是聂主席的，却不一定是那晚的。您听过彩排录音吗？
+              - type: update_testimony
+                message: 证词已更新：裴婶承认“亲口”来自耳机广播，请回头复查新的句子。
+                recheck: [c13_t8_s1, c13_t8_s2, c13_t8_s3]
+                replace:
+                  - id: c13_t8_s1
+                    text: 我耳朵背，零点听见的那声“我同意”其实是从复诵耳机广播里放出来的，不是聂主席当场亲口说的。
+                add:
+                  - id: c13_t8_s4
+                    speaker: peishen
+                    witness: peishen
+                    text: 投票前祁总给每人发了黑色耳机，说“系统统一提示音，谁也别摘”。我听见的“我同意”就是从那里放的。
+                rules:
+                  - statement: c13_t8_s4
+                    evidence: c13_pre_record
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: angry
+                        fx: take_that
+                        text: 系统统一提示音？可这段“我同意”的原文件是 3 月 20 日彩排录音，
+                          3 月 31 日 23:58 才被改名成“正式第 13 票-我同意-已授权”！
+                      - type: narration
+                        text: >-
+                          预录母带属性与音频波形投影：原名“彩排·3 月 20 日·仅校准”；
+                          3 月 31 日 23:58 更名；音轨里裴婶与聂断的彩排采样被剪成 0.8 秒循环，
+                          与裴婶耳机广播频道 23:59:30—00:00:30 的播放记录完全一致。
+                      - type: dialogue
+                        speaker: peishen
+                        emotion: sad
+                        text: 怪不得……怪不得耳机里的声音一句一顿的，像广场舞伴奏卡了带。原来我们彩排时说的话，
+                          被祁总剪成了投票的“齐声”！
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：裴婶所听“我同意”系彩排预录母带经耳机广播播放，非现场真声。证词更新在案。
+                    wrongText: 预录母带原名“彩排·3 月 20 日·仅校准”，3 月 31 日 23:58 改名为正式第 13 票，与裴婶耳机广播时间吻合。用预录母带击穿新证言。
+                    penalty: 1
+          - statement: c13_t8_s2
+            evidence: c13_machine_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 亲眼看见他按同意键？投票日志里聂断票生成于 23:59:59，无人工按键；
+                  而唱票机 23:47:55 已经强制击打。裴婶，您看见的是 23:42 现场照片里空着的主席位！
+              - type: narration
+                text: >-
+                  现场照片 23:42 主席位空椅、投票日志无人工按键记录、唱票机日志 23:47:55 强制击打三层投影并列：
+                  从 23:42 起主席位再无聂断本人影像记录。
+              - type: dialogue
+                speaker: peishen
+                emotion: sweat
+                text: 我、我看见的可能是耳机里投出来的全息提示画面……它跟真的一样，还朝我点头！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：裴婶所见“按键”系系统提示画面，非聂断本人行为。证词继续。
+            wrongText: 投票日志显示聂断票无人工按键，现场照片显示 23:42 主席位已空，唱票机 23:47:55 已强制击打。用日志与照片击穿“亲眼看见按键”。
+            penalty: 1
+          - statement: c13_t8_s3
+            evidence: c13_foreman_mic
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 唱票机一声都没响？聂断的复诵扣录到 23:47:55 一声沉重撞击，
+                  之后祁声说“第 13 票，齐声”。您没听见，是因为耳机里有人让您“别摘别摘”。
+              - type: narration
+                text: >-
+                  复诵扣音频再次播放：沉重撞击声与祁声“第 13 票，齐声”。
+                  裴婶耳机广播频道日志：23:59:30—00:00:30 播放预录内容；23:47 前后处于“祁声单方面喊话”频道，
+                  内容为“别摘耳机，别抬头，系统测试”。
+              - type: dialogue
+                speaker: peishen
+                emotion: shock
+                text: 对！23:48 前后祁总突然在耳机里喊“别摘！别抬头！”，我吓得闭着眼，
+                  只听见很远的地方“咚”了一下，还以为是法院在装修……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：裴婶 23:47:55 被耳机内祁声指令压制，未能目击撞击，但听到远处闷响。证词继续。
+            wrongText: 复诵扣录到 23:47:55 撞击声及祁声“第 13 票，齐声”，裴婶耳机当时被祁声要求“别摘别抬头”。用复诵扣击穿“什么都没响”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: peishen
+            emotion: sad
+            text: 审判长，我把耳机、彩排录音的事都说了。我这耳朵听不清法庭，可我听清了——
+             有人把我们的声音当票投，把聂主席的命当参数调。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传原片管理员小录与代诵员阿代同席作证，查明第 13 票的生成方式。
+      - type: narration
+        text: >-
+          小录抱着未剪辑母带箱，阿代捧着监听耳机，两人一同站上证人席。
+          电子票箱屏上的白布被法警掀起一角，“第 13 票·SYSTEM”几个字露出来，像一道没擦掉的错字。
+      - type: testimony
+        id: c13_t9
+        title: 小录与阿代的证言 · 第 13 票是谁的声纹
+        speaker: xiaolu
+        health: 4
+        consult: 小录说第 13 票声纹像聂断所以是本人、预录母带没有“我同意”，阿代说第 13 席只是空记录。声纹采样、投票日志、预录母带都能拆。
+        witnesses:
+          - { id: xiaolu, name: 小录 }
+          - { id: adaisong, name: 阿代 }
+        statements:
+          - id: c13_t9_s1
+            speaker: xiaolu
+            witness: xiaolu
+            text: 第 13 票的声纹和聂主席几乎一模一样，说明就是聂主席本人投的，系统没有造假。
+            hint: 声纹采样报告的来源栏写的是什么？第 13 票是怎么拼出来的？
+            reactions:
+              - { speaker: adaisong, text: 对、对啊，声纹一样就是本人，系统不会认错人的……吧？ }
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 声纹比对相似度 99.2%，系统就是靠这个认定人身份的。相似度这么高，怎么会不是本人？
+              - type: dialogue
+                speaker: chenmo
+                text: 99.2% 的相似度，恰好说明它来自同一段录音素材。活人每说一次“同意”，声纹都会有细微不同。
+          - id: c13_t9_s2
+            speaker: adaisong
+            witness: adaisong
+            text: 第 13 席只是系统自动生成的一行空记录，没有声音文件，也没有声纹，更不会被计票。
+            hint: 声纹采样报告里第 13 票的音频来源是什么？投票日志里它被计为有效票了吗？
+            reactions:
+              - { speaker: xiaolu, text: 可投票日志里第 13 行明明有“同意/有效票”的标记…… }
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 那是、那是系统排版占位符！就像表格最后一行“合计”，不是真票！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 合计栏不会带着声纹，也不会在 23:59:59 跟着死者的票一起说“我同意”。
+          - id: c13_t9_s3
+            speaker: xiaolu
+            witness: xiaolu
+            text: 预录母带里只有彩排时的环境杂音，没有一句完整的“我同意”，根本不可能拿来投票。
+            hint: 预录母带文件的波形包含哪些人的“我同意”？原始文件名是什么？
+            reactions:
+              - { speaker: adaisong, text: 母带是我经手的，里面真的只有杂音……祁总是这么说的。 }
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 母带封面上写着“彩排校准”，我、我没敢拆开听，怕违反封存规定……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没拆开听，就知道只有杂音？小录，封条上的签名是祁声，不是聂断。
+        rules:
+          - statement: c13_t9_s1
+            evidence: c13_voice_capture
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 声纹一样就是本人？可这份采样报告的来源栏写着“齐声合成”，
+                  而且把聂断 3 月 20 日彩排的“我同意”剪成了 0.8 秒循环，跟其他陪审员的采样拼在一起！
+              - type: narration
+                text: >-
+                  声纹采样报告投影：第 13 票音轨由 12 段 0.8 秒“我同意”拼接，来源标注“齐声合成”；
+                  其中聂断声纹哈希与 3 月 20 日彩排样本完全一致，非 3 月 31 日现场采集。
+                  合成生成时间戳：3 月 31 日 23:59:59。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 彩排录音被切成了 0.8 秒一块……难怪相似度那么高，它本来就是同一段录音反复贴上去的！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 13 票声纹系彩排录音与多人采样拼接合成，非聂断本人现场投票。证人继续。
+            wrongText: 声纹采样报告显示第 13 票为 12 段 0.8 秒“我同意”拼接合成，聂断部分复用 3 月 20 日彩排样本。用声纹采样击穿“本人投票”。
+            penalty: 1
+          - statement: c13_t9_s2
+            evidence: c13_vote_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 空记录？复诵投票日志第 13 行写得明明白白：“SYSTEM-代诵，声纹来源：齐声合成，
+                  同意，有效票”。系统汇总 13 票同意、0 票反对！
+              - type: narration
+                text: >-
+                  复诵投票日志投影：第 1—12 行对应 12 名陪审员，第 13 行“SYSTEM-代诵”；
+                  第 1 行与第 13 行时间均为 23:59:59；第 13 行状态“同意/有效票”，证据文件 1.8MB。
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 有、有声纹还有有效票标记……我一直以为那只是我耳机里听到的测试音，没想到它真的进了票箱！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 13 票包含独立声纹文件并被计为有效同意票。证人继续。
+            wrongText: 投票日志第 13 行 SYSTEM-代诵标注“同意/有效票”，声纹来源齐声合成，并计入 13:0 汇总。用投票日志击穿“只是空记录”。
+            penalty: 1
+          - statement: c13_t9_s3
+            evidence: c13_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 只有环境杂音？母带波形里清清楚楚有聂断、裴婶等陪审员各说的一句“我同意”，
+                  而且原文件名就叫“彩排·3 月 20 日·仅校准”，哪来的杂音？
+              - type: narration
+                text: >-
+                  预录母带波形投影：12 段独立“我同意”采样依次排列，标注 1 号聂断、7 号裴婶等；
+                  文件创建时间 3 月 20 日 15:20；3 月 31 日 23:58 副本更名“正式第 13 票-我同意-已授权.wav”。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 对不起，我怕担责任，只看了封面没敢拆封。原来他们连彩排时每个人说的“我同意”都留了底，
+                  就等着正式投票时拼成第 13 票。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：预录母带包含完整“我同意”采样并已更名为正式第 13 票文件。证人继续。
+            wrongText: 预录母带波形含 12 段陪审员彩排“我同意”，3 月 31 日 23:58 更名正式第 13 票。用母带击穿“只有杂音”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，我申请将预录母带与未剪辑原片一并封存。这一次，我不会再只看封面。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。传保安队长包打听与值班医生医正，就 23:50 的门口值守与初检经过补充作证。
+      - type: narration
+        text: >-
+          包打听和医正并排站上证人席。包打听手里的门禁打印单已经皱了边，医正把初检单原件放在台面上，
+          像放下一块压了很久的石头。
+      - type: testimony
+        id: c13_t10
+        title: 包打听与医正的证言 · 被支开的门口与被指定的心梗
+        speaker: baodating
+        health: 4
+        consult: 包打听说 23:50 在门口没看见人进去，医正说初检是独立判断。阿代的手机短信和尸检报告附页都能拆。
+        witnesses:
+          - { id: baodating, name: 包打听 }
+          - { id: yizheng, name: 医正 }
+        statements:
+          - id: c13_t10_s1
+            speaker: baodating
+            witness: baodating
+            text: 我 23:50 一直守在陪审团室门口，没看见任何人进去，也没听见里面有任何响动！
+            hint: 阿代手机里祁声 23:40 的短信提到“门口的保安”了吗？祁声是怎么进陪审团室的？
+            reactions:
+              - { speaker: yizheng, text: 包队长，你 23:52 接电话时不是在一楼咖啡机旁边吗？ }
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我就离开了一小会儿！祁总说机房通宵直播要喝咖啡，让我去一楼帮他取一杯……
+              - type: dialogue
+                speaker: chenmo
+                text: “一小会儿”是 23:40 到 23:50。包队长，你不是守门，你是被人用一杯咖啡调走了。
+          - id: c13_t10_s2
+            speaker: yizheng
+            witness: yizheng
+            text: 初检写“心源性猝死”是我独立作出的医学判断，没有受任何人指使，也没有人给我打过电话。
+            hint: 尸检报告附页初检记录备注栏写着什么？“23:52 祁总来电”是谁写的？
+            reactions:
+              - { speaker: baodating, text: 医正，你刚才在走廊还说你 23:52 接了个电话，怎么又没人打给你了？ }
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我是医生，初检凭经验……现场没灯、没外伤、没血迹，按心梗报也合流程。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 合流程的初检单，会在备注栏写“祁总来电，先按心梗报”吗？
+          - id: c13_t10_s3
+            speaker: baodating
+            witness: baodating
+            text: 23:45 我明明看见祁总在机房直播，镜头里他一直在讲话，这总不是我编的吧！
+            hint: 23:45 祁声人在陪审团室，机房“直播”是真的实时互动吗？门禁记录怎么说？
+            reactions:
+              - { speaker: yizheng, text: 包队长，你又说“在机房直播”，可你刚才还说自己去一楼取咖啡了…… }
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我取咖啡路过机房门口，从门缝里看见屏幕上的祁总，他讲得正起劲呢！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 门缝里看见的是屏幕，不是活人。门禁记录会告诉你，真正的祁声那时在陪审团室。
+        rules:
+          - statement: c13_t10_s1
+            evidence: c13_ada_phone
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 你守在门口？可阿代手机里祁声 23:40 的短信写着：
+                  “门口保安我让去一楼拿咖啡了，你只管代诵，别抬头。”包打听，你被一杯咖啡支开了十分钟！
+              - type: narration
+                text: >-
+                  阿代手机短信补充投影：23:40 祁声完整短信“门口保安我让去一楼拿咖啡了，你只管代诵，第 13 票别出声，
+                  听到什么都别抬头。”一楼咖啡机取杯记录：23:41:20，取杯人包打听，纸杯印“法院特聘”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 原来那杯咖啡不是犒劳我，是把我支开！我还在楼下美滋滋地数奶精球，
+                  楼上祁总已经刷卡进了陪审团室！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：包打听 23:41 至 23:49 被祁声以取咖啡为由支离陪审团室门口。证人继续。
+            wrongText: 阿代手机短信写明祁声 23:40 已安排“门口保安去一楼拿咖啡”，一楼取杯记录印证包打听被支开。用短信击穿“一直守在门口”。
+            penalty: 1
+          - statement: c13_t10_s2
+            evidence: c13_autopsy_head
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 独立判断？尸检报告附页初检记录备注栏写着：“23:52 祁总来电，先按心梗报，明早再说。”
+                  医正，你亲笔写在初检单上，现在说没人给你打电话？
+              - type: narration
+                text: >-
+                  尸检报告附页与初检单原件投影：初检记录“23:55 心源性猝死”；
+                  备注栏手写“23:52 祁总来电，先按心梗报，明早再说”；
+                  初检单签名“医正”，修改痕迹与备注同一支笔；正式尸检结论“23:48 颅骨骨折”。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 是我写的……祁总说只要先按心梗报，等首例盲审判完，就替我结清房贷，
+                  还说聂主席反正已经没救了。我明知尸检是颅骨骨折，还是签了字。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：医正初检“心梗”结论系受祁声电话干预后作出，与正式尸检不符。证人继续。
+            wrongText: 尸检报告附页初检备注写明“23:52 祁总来电，先按心梗报”，医正签名。用尸检报告击穿“独立判断无人指使”。
+            penalty: 1
+          - statement: c13_t10_s3
+            evidence: c13_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 23:45 在机房直播？门禁记录显示 23:41:10 U-01 进陪审团室，
+                  23:49:30 才回机房；23:45 祁声人在陪审团室，你看见的只是发布会回放！
+              - type: narration
+                text: >-
+                  门禁记录投影：23:41:10—23:49:30 U-01 位于陪审团室区域；
+                  线上发布会后台日志：23:00—23:50 为“循环回放/无人值守”模式，23:50 后才恢复实时推流。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 回放？我还跟屏幕里的祁总挥手呢！怪不得他连我招手都不理，原来是录好的……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:45 祁声位于陪审团室，机房发布会为循环回放。证人继续。
+            wrongText: 门禁记录显示祁声 23:41—23:49 在陪审团室，发布会 23:00—23:50 为循环回放。用门禁记录击穿“在机房直播”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我愿当庭作废初检单，接受执业调查。是我把医生的笔借给了权力。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传技术顾问祁声，就采购合同、密钥使用与第 13 票合法性接受询问。
+      - type: mechanism
+        id: m_c13_mood
+        kind: mood_matrix
+        prompt: 【B8 心理分析】祁声在发布会上谈笑风生，在法庭上却频频失态。指出情绪矩阵中哪句话在“恐惧”下掩盖了“愤怒”。
+        rounds:
+          - prompt: 哪一句的愤怒被包装成了“担心系统”？
+            correct: [e3]
+            targets:
+              - { id: e1, name: “我很痛心聂主席离世”, emotion: sad, desc: 发布会标准开场，真实悲伤值很低 }
+              - { id: e2, name: “十二人十二票是全市最透明系统”, emotion: joy, desc: 产品宣传语，不是真实情绪爆发 }
+              - { id: e3, name: “我只是担心系统被误解，才不得不调高击打参数”, emotion: fear, desc: 说到“击打参数”时愤怒值高于恐惧值，手背青筋暴起 }
+              - { id: e4, name: “请审判长准许休庭”, emotion: fear, desc: 休庭请求是策略，不是主要情绪矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  矛盾命中：祁声嘴上说“担心系统被误解”，真正让他失控的是聂断拆机挑战了他的权威与利益。
+                  他的“恐惧”底下压着对聂断的愤怒——这份愤怒在 23:39 打开密钥柜时就已作出选择。
+      - type: narration
+        text: >-
+          祁声走上证人席，整理西装的手停了一下。他抬头时，旁听席上十几块“我们要真陪审”的纸牌同时举起。
+      - type: testimony
+        id: c13_t11
+        title: 祁声的证言 · 第 13 票只是合法替补
+        speaker: qisheng
+        health: 4
+        consult: 祁声称合同与他无关、只是营销口号，聂断报告只是草稿，U-01 记录是延迟，第 13 票是合法替补。采购合同、复核报告、密钥、宣誓卡都能拆。
+        statements:
+          - id: c13_t11_s1
+            speaker: qisheng
+            text: 我和“无人陪审”3 亿元采购合同没有关系，99.9% 有罪率只是营销口号，从没写进合同。
+            hint: 采购合同乙方签字栏是谁？“上市对赌协议”里有罪率与个人股权奖励怎么写的？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: normal
+                text: 那是市场部对外宣传的说法，合同正文哪有那么具体？律师不要拿宣传稿当证据。
+          - id: c13_t11_s2
+            speaker: qisheng
+            text: 聂断的复核报告只是草稿，零点直播拆机根本没人看，我没有任何必要杀他。
+            hint: 复核报告草稿第十二页安排了什么？一旦拆机公开，3 亿元合同和 30% 股权会怎样？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: smug
+                text: 一份写到一半的草稿，连正式章都没盖。就算他零点直播，谁会信一个陪审团主席的阴谋论？
+          - id: c13_t11_s3
+            speaker: qisheng
+            text: U-01 密钥在 23:41 的开门记录只是系统时间延迟，我本人一直在机房镜头前。
+            hint: 密钥柜 23:39:58 的开柜指是谁？23:47:52 唱票机检修口验证的又是什么？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: sweat
+                text: 门禁系统老化，时间戳经常乱跳！你们不能凭一串数字就认定我离开镜头。
+          - id: c13_t11_s4
+            speaker: qisheng
+            text: 第 13 票是合法的系统替补票，1 号主席死后自动补位，符合盲审程序。
+            hint: 陪审员宣誓卡上写着几人几票？采购合同和说明书里有没有“第 13 席”的合法依据？
+            press:
+              - type: dialogue
+                speaker: qisheng
+                emotion: normal
+                text: “十二人十二票”只是象征性口号，实际系统为了容错一直保留第 13 席，行业惯例都这样。
+        rules:
+          - statement: c13_t11_s1
+            evidence: c13_ghost_contract
+            turnabout: C-R64
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 营销口号？合同副本乙方签字栏写着“复诵科技 CEO 祁声”；
+                  《上市对赌协议》白纸黑字：首季度有罪判决率 99.9%、零无罪零翻供，追加投资 8000 万元，
+                  你个人拿 30% 股权奖励，违约按 0 元回购并承担连带赔偿！
+              - type: narration
+                text: >-
+                  采购合同与对赌协议逐页投影：合同总额 3 亿元，每案 1200 元、年审 5 万件；
+                  对赌要求 99.9% 有罪率；祁声个人 30% 股权奖励；违约 0 元回购及连带赔偿条款。
+                  合同签署日期：3 月 1 日；首例盲审排期：4 月 2 日。
+              - type: dialogue
+                speaker: qisheng
+                emotion: shock
+                text: 那、那只是商业条款！只要首例盲审顺利通过，我就能拿到 2400 万股权，谁会在乎多一票少一票！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 聂断在乎。他零点拆机，拆穿 13 票造假，你的 3 亿元合同和 2400 万股权就会按 0 元回购。
+                  所以你必须让他活不到零点。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：祁声个人因 99.9% 有罪率对赌可获 2400 万元股权奖励，聂断零点拆机将直接触发合同终止。证人继续。
+            wrongText: 采购合同乙方为祁声，3 亿元总额、99.9% 有罪率对赌、追加 8000 万的 30% 即 2400 万股权奖励，拆机将触发终止。用采购合同击穿“只是口号”。
+            penalty: 1
+          - statement: c13_t11_s2
+            evidence: c13_report_draft
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 只是草稿没人看？复核报告草稿第十二页排定 4 月 2 日 00:00 直播拆机，
+                  公开原始母带并提交市检察院。票箱封存截止正是零点，一旦当众拆开，第 13 票就藏不住了！
+              - type: narration
+                text: >-
+                  复核报告草稿投影：第 13 票来源 SYSTEM-代诵、1 号主席票晚于死亡时间、
+                  4 月 2 日 00:00 直播拆机并公开母带；小录证言确认聂断已通知媒体与技术监督员，
+                  直播预约页面显示“已预约 3.2 万人”。
+              - type: dialogue
+                speaker: qisheng
+                emotion: sweat
+                text: 3.2 万人……不可能！我明明让公关部压下了直播预告！
+              - type: dialogue
+                speaker: chenmo
+                text: 你压下的是热搜，压不下小录手里的预约后台截图。祁总，3.2 万人都在等聂断拆机。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：聂断已排定零点直播拆机并预约 3.2 万人观看，直接威胁第 13 票秘密。证人继续。
+            wrongText: 复核报告草稿排定零点直播拆机并将报告交市检察院，预约页显示 3.2 万人。用复核报告击穿“只是没人看的草稿”。
+            penalty: 1
+          - statement: c13_t11_s3
+            evidence: c13_override_key
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 系统延迟？密钥柜 23:39:58 开柜指纹是你的右手拇指；
+                  23:41:10 U-01 离开机房进入陪审团室；23:47:52 U-01 验证唱票机检修口；23:49:30 归还。
+                  这不是时间延迟，是一条完整的行动轨迹！
+              - type: narration
+                text: >-
+                  密钥柜记录、机房离柜记录、陪审团室门禁、唱票机检修口验证四条时间线投影并列：
+                  23:39:58 祁声指纹 → 23:41:10 陪审团室 → 23:47:52 唱票机 → 23:49:30 归还。
+                  发布会后台日志确认 23:00—23:50 为循环回放，23:50 后祁声才恢复实时推流。
+              - type: dialogue
+                speaker: qisheng
+                emotion: shock
+                text: 我……我只是去检查机器！对，技术总监例行检查机器，这有什么错！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 例行检查需要把扭簧换成三百个点？需要把门卫支开？需要让阿代把监听音量调到零？
+                  祁总，你检查的不是机器，是聂断还有没有气。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：祁声持 U-01 于 23:41—23:49 进入陪审团室并操作唱票机，轨迹完整。证人继续。
+            wrongText: 密钥柜指纹 23:39:58、机房离柜 23:41:10、门禁进陪审团室、23:47:52 唱票机验证、23:49:30 归还，发布会为回放。用密钥轨迹击穿“系统延迟”。
+            penalty: 1
+          - statement: c13_t11_s4
+            evidence: c13_oath_card
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 合法替补？陪审员宣誓卡上写着“十二人十二票，不多不少，无替补、无代投”；
+                  名单第 13 行写着“SYSTEM-系统自动补位”，说明书与采购合同里没有任何一条“第 13 席”合法条款！
+              - type: narration
+                text: >-
+                  陪审员宣誓卡投影：正面印“盲审复诵庭陪审员誓词：十二人十二票，不多不少，无替补、无代投”；
+                  名单底部第 13 行“SYSTEM（系统自动补位）”；合同与说明书全文检索“第 13 席”为零结果；
+                  反而是系统后台隐藏指令：“若前 12 票同意率低于 100%，启用第 13 票补足全票通过”。
+              - type: dialogue
+                speaker: qisheng
+                emotion: shock
+                text: 隐、隐藏指令……你们怎么拿到的？那是最高权限里的测试脚本！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 测试脚本专门在同意率不足时补一票“齐声同意”。祁总，这不是替补，这是作弊默认开启。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：盲审程序明定十二人十二票、无替补无代投，第 13 票无合法依据且系系统后台强制补票。证人继续。
+            wrongText: 宣誓卡写明“十二人十二票，无替补无代投”，名单第 13 行 SYSTEM 无合同依据，后台指令在同意率不足时启用第 13 票。用宣誓卡击穿“合法替补”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: qisheng
+            emotion: angry
+            text: 我抗议！这些都是技术细节！我做了十年声纹系统，没有我，回声市的盲审根本跑不起来！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 驳回。传代诵员阿代与陪审员裴婶，就复诵扣最后 1.3 秒之前的监听情况作最后陈述。
+      - type: narration
+        text: >-
+          阿代和裴婶再次一同站上证人席。法庭主屏亮起复诵扣的音频波形，法警把唱票机抬到中央证物台，
+          黄铜法槌在灯下泛着冷光。旁听席安静下来，小柯把聂断的旧工牌握在掌心。
+      - type: testimony
+        id: c13_t12
+        title: 阿代与裴婶的证言 · 第 13 票没有声音
+        speaker: adaisong
+        health: 4
+        consult: 阿代说第 13 票只是提示音、祁声没说过“第 13 票齐声”，裴婶说彩排只录了一句。预录母带、声纹采样、聂断复诵扣都能拆。
+        witnesses:
+          - { id: adaisong, name: 阿代 }
+          - { id: peishen, name: 裴婶 }
+        statements:
+          - id: c13_t12_s1
+            speaker: adaisong
+            witness: adaisong
+            text: 第 13 票只是系统“嘀”的一声提示音，绝对没有人声，更没有谁说“我同意”。
+            hint: 预录母带波形里第 13 票包含什么内容？它的原文件名是什么？
+            reactions:
+              - { speaker: peishen, text: 可我在耳机里明明听见有人喊“我同意”，难道那是“嘀”声？ }
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: sweat
+                text: 系统提示音都这样！有时像“嘀”，有时像人说话，那是语音包做得逼真……
+              - type: dialogue
+                speaker: chenmo
+                text: 逼真到把 12 个人的“我同意”拼成一句？那是拼声，不是逼真。
+          - id: c13_t12_s2
+            speaker: peishen
+            witness: peishen
+            text: 彩排那天我只录了一句“我同意”，后半句什么都没说，祁总也没让我们多说什么。
+            hint: 声纹采样报告显示第 13 票由多少段采样拼接？每段多长？来源栏怎么标？
+            reactions:
+              - { speaker: adaisong, text: 对啊，彩排就是录一句“我同意”，哪有那么多花头。 }
+            press:
+              - type: dialogue
+                speaker: peishen
+                emotion: normal
+                text: 我对着麦克风就喊了一声“我同意”，聂主席还笑我嗓门大，说以后广场舞开场就用这句。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一声“我同意”正好够剪成 0.8 秒。十二个人的一声，就被剪成了十三票的“齐声”。
+          - id: c13_t12_s3
+            speaker: adaisong
+            witness: adaisong
+            text: 祁总从没说过“第 13 票，齐声”这句话，也没让我关监听。我听见的都是自己想象的！
+            hint: 聂断复诵扣在 23:47:58 录到的男声是谁？说了哪四个字？
+            reactions:
+              - { speaker: peishen, text: 阿代，你刚才不是还说祁总让你把监听调到零吗？怎么又成想象了？ }
+            press:
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 我、我记错了！太紧张了，脑子里的声音和耳机里的声音混在一起……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 记错了？复诵扣里的声音可不会紧张。它只会原原本本记下 23:47:58。
+        rules:
+          - statement: c13_t12_s1
+            evidence: c13_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 只是“嘀”一声？预录母带波形里清清楚楚有 12 段人声“我同意”，
+                  原文件名“彩排·3 月 20 日·仅校准”，3 月 31 日 23:58 被改成“正式第 13 票-我同意-已授权”！
+              - type: narration
+                text: >-
+                  预录母带波形与频谱投影：12 段 0.8 秒人声“我同意”依次拼接，标号 1 号聂断、7 号裴婶等；
+                  末段叠加系统提示音“嘀”；文件原名、改名时间与播放记录全部吻合。
+              - type: dialogue
+                speaker: adaisong
+                emotion: shock
+                text: 12 段……我替祁总操作改名的时候，只看见“正式第 13 票”，没敢点开听……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 13 票音频为 12 段人声“我同意”拼接并叠加提示音，非单纯系统提示音。证人继续。
+            wrongText: 预录母带波形包含 12 段人声“我同意”，原名彩排校准，3 月 31 日 23:58 改为正式第 13 票。用预录母带击穿“只是嘀声”。
+            penalty: 1
+          - statement: c13_t12_s2
+            evidence: c13_voice_capture
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 只录了一句？声纹采样报告显示第 13 票由 12 段 0.8 秒“我同意”拼接，
+                  其中聂断那段复用 3 月 20 日彩排样本，来源栏标着“齐声合成”，生成时间 23:59:59！
+              - type: narration
+                text: >-
+                  声纹采样报告投影：12 段 0.8 秒采样环形排列，每段标注陪审员编号；
+                  第 1 段与 3 月 20 日彩排样本哈希一致；合成声纹文件 1.8MB；
+                  生成日志“23:59:59 系统触发：第 13 票补足全票通过”。
+              - type: dialogue
+                speaker: peishen
+                emotion: sad
+                text: 我那一声“我同意”，被剪成了机器里的投票声……我们跳广场舞喊口号都没这么齐过。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 13 票系 12 段彩排采样按 0.8 秒拼接合成，非单句录音。证人继续。
+            wrongText: 声纹采样报告显示第 13 票为 12 段 0.8 秒“我同意”拼接合成，聂断段复用彩排样本，23:59:59 触发补票。用声纹采样击穿“只录一句”。
+            penalty: 1
+          - statement: c13_t12_s3
+            evidence: c13_foreman_mic
+            turnabout: C-R65
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 想象的？聂断复诵扣 23:47:58 录到清清楚楚的男声：
+                  “第 13 票，齐声。”声纹比对与祁声本人一致，背景里还有你阿代调零监听时的“咔哒”声！
+              - type: narration
+                text: >-
+                  复诵扣音频与声纹鉴定报告投影：23:47:58 男声“第 13 票，齐声”，声纹匹配祁声；
+                  23:48:20 监听频道传来阿代调低音量的“咔哒”声；
+                  23:49 祁声回到机房后对阿代所说“今晚你什么都没听见”由机房拾音器同步记录。
+                  三段音频在同一时间轴上首尾相接，构成完整闭环。
+              - type: dialogue
+                speaker: adaisong
+                emotion: sad
+                text: 我认了……祁总回到机房就说“第 13 票，齐声”，还盯着我把监听音量拧到零。
+                  他杀了聂主席，又让我替他闭嘴。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:47:58 祁声在陪审团室说出“第 13 票，齐声”，与强制击打、预录补票形成完整证据链。
+            wrongText: 复诵扣录到 23:47:58 祁声“第 13 票，齐声”，声纹匹配祁声，背景含阿代调零监听声。用复诵扣击穿“从没说过”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: peishen
+            emotion: normal
+            text: 审判长，我裴婶嗓门大，今天就把话喊清楚：十二人就是十二票，多一票都是害人！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。现在，请被告方对聂断的复诵扣进行最后 1.3 秒重建。
+      - type: breakdown
+        speaker: qisheng
+        text: 不可能！十二段采样、0.8 秒拼接，我算过哈希不会重合！你们怎么会拿到彩排母带？！
+          聂断……聂断他明明已经死了！死人怎么还能作证！！
+      - type: narration
+        text: >-
+          祁声双手撑在技术顾问席上失控大喊，胸前的“齐声之父”金色徽章崩开别针，掉在地上滚到小柯脚边。
+          旁听席上，小柯弯腰捡起徽章，放在聂断旧工牌旁边。技术席将复诵扣接入法庭主屏，
+          屏幕上跳出五组未剪辑的感官记录，标着“视觉、听觉、触觉、嗅觉、味觉”。
+          麦秆戴上耳机，把音量旋钮推到最大：“聂断，现在轮到你作证。”
+      - type: mechanism
+        id: m_c13_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感重建聂断复诵扣里最后 1.3 秒，别让任何人替他改口。
+        consult: 线索都在证物里：唱票机法槌臂与 300% 锁止销、扭簧声与“第 13 票齐声”、右侧颞部重击、祁声袖口的薄荷味、彩排含片的苦味。
+        rounds:
+          - prompt: 视觉：聂断最后 1.3 秒看见的是什么？
+            sense: 视觉
+            correct: [v_arm]
+            hint: 他当时正站在主席位旁检查什么？锤头检修口亮着什么？
+            targets:
+              - { id: v_arm, name: 黄铜法槌臂猛然挥下，检修口 300% 锁止销反着冷光，祁声深紫袖口在右上方, desc: 与唱票机日志 300%、现场照片及深紫西装吻合 }
+              - { id: v_fan, name: 陪审团席上的裴婶正在跳广场舞, desc: 当时所有陪审员都不在室内 }
+              - { id: v_judge, name: 审判长在远处敲法槌, desc: 当时并未开庭 }
+              - { id: v_screen, name: 电子票箱屏显示“12:0 全票通过”, desc: 投票尚未开始 }
+            success:
+              - type: narration
+                text: 视觉重建：聂断正俯身查看唱票机检修口，黄铜法槌臂突然自上而下挥来；检修口 300% 锁止销反着冷光，右上方露出祁声深紫西装袖口。
+          - prompt: 听觉：法槌落下前后，聂断听见了什么？
+            sense: 听觉
+            correct: [a_spring]
+            hint: 复诵扣里“咔”的一声来自哪里？随后谁说了哪四个字？
+            targets:
+              - { id: a_spring, name: 加粗三倍钢丝扭簧绷紧的“咔”声，以及祁声压低嗓子说“第 13 票，齐声”, desc: 与复诵扣音频、声纹鉴定一致 }
+              - { id: a_bell, name: 陪审团室挂钟敲了十三下, desc: 挂钟是普通十二点报时，没有十三响 }
+              - { id: a_party, name: 楼下庆功宴的礼炮声, desc: 法院当晚没有庆功宴 }
+              - { id: a_choir, name: 十二名陪审员齐声鼓掌, desc: 其余陪审员已离场，室内只有聂断与祁声 }
+            success:
+              - type: narration
+                text: 听觉重建：先是钢丝扭簧绷紧的“咔”声，紧接着祁声压低嗓子说：“第 13 票，齐声。”——他在等法槌落下，也在等第 13 票“生效”。
+          - prompt: 触觉：重击落在哪里？聂断还摸到了什么？
+            sense: 触觉
+            correct: [t_temple]
+            hint: 尸检报告写明哪一侧颞部凹陷性骨折？他胸前的徽章有什么？
+            targets:
+              - { id: t_temple, name: 右侧颞部被带棱角锤头重击，剧痛与失重同时袭来，胸前复诵扣徽章被撞得发烫, desc: 与尸检右侧颞部凹陷性骨折、徽章离线录音一致 }
+              - { id: t_wrist, name: 手腕被绳子勒住, desc: 尸检无束缚伤 }
+              - { id: t_back, name: 后背被推了一把撞上墙壁, desc: 现场无碰撞痕迹 }
+              - { id: t_burn, name: 手指碰到滚烫的蒸汽管, desc: 陪审团室没有蒸汽管 }
+            success:
+              - type: narration
+                text: 触觉重建：带棱角锤头重重砸在右侧颞部，剧痛与失重同时袭来；胸前复诵扣徽章被撞得发烫，却死死把最后 1.3 秒录了下来。
+          - prompt: 嗅觉：聂断倒下前闻到什么气味？
+            sense: 嗅觉
+            correct: [s_mint]
+            hint: 祁声每次上台前习惯抹什么？他深紫袖口靠近时留下了味道。
+            targets:
+              - { id: s_mint, name: 祁声袖口贴近时带来的刺鼻薄荷鼻烟味, desc: 与祁声发布会随身携带的“齐声牌”薄荷鼻烟一致 }
+              - { id: s_cream, name: 奶油泡芙的甜腻香味, desc: 陪审团室不允许带食物 }
+              - { id: s_gas, name: 浓烈煤气味, desc: 现场无燃气设备 }
+              - { id: s_flower, name: 法庭花篮的花香味, desc: 陪审团室密闭无花篮 }
+            success:
+              - type: narration
+                text: 嗅觉重建：一股刺鼻薄荷鼻烟味从右上方压下来——祁声抹着鼻烟走近时，袖口几乎擦到聂断的额头。这不是系统自动运行，是人站在面前。
+          - prompt: 味觉：聂断口腔里最后残留着什么味道？
+            sense: 味觉
+            correct: [g_lozenge]
+            hint: 他熬夜复核时习惯含什么？尸检胃内容物里有什么？
+            targets:
+              - { id: g_lozenge, name: 清喉含片的苦涩与一丝铁锈血腥味, desc: 尸检胃内容物含清喉含片成分，颅骨骨折致口腔少量出血 }
+              - { id: g_coffee, name: 浓咖啡的焦苦味, desc: 咖啡杯在一楼，聂断当晚只含了含片 }
+              - { id: g_wine, name: 烈酒的辛辣味, desc: 毒物检测阴性 }
+              - { id: g_milk, name: 奶油泡芙的奶香味, desc: 聂断当晚没有进食泡芙 }
+            success:
+              - type: narration
+                text: >-
+                  味觉重建：清喉含片的苦涩里泛起一丝铁锈味——他正含着一片含片，准备零点直播拆机。
+                  1.3 秒结束，复诵扣录音停止，屏幕上最后定格的是祁声的深紫袖口与法槌锤头。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：23:47:52 聂断检查唱票机检修口；23:47:55 扭簧绷紧、法槌挥下；
+              23:47:58 祁声说“第 13 票，齐声”；23:48 聂断死亡。
+              最后 1.3 秒里没有心梗，只有被调到 300% 的法槌、祁声的袖口和那句冷酷的“齐声”。
+      - type: narration
+        text: >-
+          五感画面定格在“第 13 票，齐声”六个字上。旁听席上，小柯把聂断的旧工牌贴在胸口；
+          阿代低下头，裴婶抬手抹了一把眼睛。麦秆把透明证物袋逐一放回证物台：
+          预录母带、U-01 密钥卡套、预录声纹采样、复诵扣、唱票机维护箱与“无人陪审”采购合同。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许被告方进行最终辩论。本庭设市民观察团十二席，请被告方用证据回答：
+          聂断之死，是系统故障、管理疏忽，还是谋杀。
+      - type: mechanism
+        id: m_c13_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】观察团十二席仍有人相信“系统故障、祁声只是管理疏忽”。指出六组矛盾，翻转全部 12 票。
+        votes: 12
+        consult: 六组矛盾：3 亿元合同与股权动机、U-01 行动轨迹、唱票机 300% 击打与尸检、第 13 票预录合成、两证人翻供与声纹闭环、复诵扣最后 1.3 秒。
+        rounds:
+          - prompt: 第一组矛盾：祁声只是技术总监，有杀聂断的动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: “无人陪审”合同总额 3 亿元，99.9% 有罪率对赌，追加 8000 万的 30% 即 2400 万股权归祁声；聂断零点拆机将致合同 0 元回购并追偿 }
+              - { id: d2, name: 祁声只拿固定工资，系统好坏与他个人收入无关 }
+              - { id: d3, name: 聂断的报告只是草稿，拆机直播不足为虑 }
+            success:
+              - type: narration
+                text: 翻转 2 票：聂断零点直播拆机将直接揭穿第 13 票并触发 0 元回购，祁声的 3 亿元合同与 2400 万股权随之归零，杀人动机明确。
+          - prompt: 第二组矛盾：祁声 23:41—23:49 真的一直在机房直播吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 23:39:58 祁声指纹取 U-01，23:41:10 进陪审团室，23:47:52 验证唱票机检修口，23:49:30 归还；发布会 23:00—23:50 为循环回放 }
+              - { id: d5, name: 门禁时间戳延迟，祁声从未离开过镜头 }
+              - { id: d6, name: 包打听一直守在陪审团室门口，可以证明无人进出 }
+            success:
+              - type: narration
+                text: 翻转 2 票：指纹、离柜、门禁、检修口验证构成 23:39—23:49 的完整轨迹；包打听已被咖啡支开，发布会只是回放。
+          - prompt: 第三组矛盾：聂断死于突发心梗，唱票机只是助兴道具吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 尸检示右侧颞部凹陷性骨折、死亡 23:48；唱票机日志 23:47:55 被 U-01 强制击打 300%；扭簧加粗三倍；血迹喷溅与锤头同型血痕吻合 }
+              - { id: d8, name: 初检写 23:55 心源性猝死，说明聂断是自然死亡 }
+              - { id: d9, name: 唱票机默认力度 30%，绝不可能击伤人体 }
+            success:
+              - type: narration
+                text: 翻转 2 票：初检“心梗”系医正受祁声电话干预伪造；尸检骨折、血迹喷溅、改装扭簧与 300% 强制击打日志完全咬合。
+          - prompt: 第四组矛盾：第 13 票是合法替补票，还是拼接伪造的幽灵票？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 宣誓卡明定十二人十二票、无替补无代投；投票日志第 13 行 SYSTEM-代诵为有效票；声纹系 12 段 0.8 秒彩排“我同意”拼接，生成于 23:59:59；预录母带原名彩排校准，23:58 改名正式第 13 票 }
+              - { id: d11, name: 第 13 席是行业通行容错席位，系统自动补位合法 }
+              - { id: d12, name: 第 13 票只是提示音，没有声纹也不计入票数 }
+            success:
+              - type: narration
+                text: 翻转 2 票：第 13 票既无程序依据，又含独立声纹文件并被计为有效票；其声音来自彩排预录母带，是典型的伪造“齐声”。
+          - prompt: 第五组矛盾：阿代与裴婶翻供只是记错，第 13 票和祁声“齐声”无关吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 阿代短信 23:40“第 13 票别出声”、23:49“监听音量调到零”，承认听见闷响；裴婶承认耳机广播预录“我同意”；复诵扣 23:47:58 录到祁声声纹“第 13 票，齐声” }
+              - { id: d14, name: 两位证人耳朵和记忆都不好，证言不可信 }
+              - { id: d15, name: 祁声从未让阿代关监听，也没说过“第 13 票，齐声” }
+            success:
+              - type: narration
+                text: 翻转 2 票：短信、耳机广播记录、复诵扣声纹与机房拾音器互相印证，两证人翻供不是记错，而是被短信和监听记录锁死。
+          - prompt: 第六组矛盾：没有直接目击者，能证明是祁声亲手杀死了聂断吗？
+            correct: [d16]
+            votes: 2
+            targets:
+              - { id: d16, name: 复诵扣最后 1.3 秒五感：法槌臂与 300% 锁止销、扭簧“咔”声与祁声“第 13 票，齐声”、右侧颞部重击、祁声袖口薄荷鼻烟味；与日志、尸检、血迹、声纹全部吻合 }
+              - { id: d17, name: 复诵扣可能被剪辑，不能作为死者记忆 }
+              - { id: d18, name: 聂断当时已昏迷，不可能看见或听见任何东西 }
+            success:
+              - type: narration
+                text: 翻转 2 票：复诵扣封条完整、离线录音 1.3 秒，五感重建与物证、日志、声纹闭环，锁定祁声为直接凶手。
+        success:
+          - type: narration
+            text: >-
+              十二票全部翻转。观察团席上，一位白发市民代表站起来，把纸牌轻轻放在桌上：
+              “我们十二个人，没多出一票，也没少一票。十二票说：第 13 票不是系统提示音，
+              是有人拿别人的声音替死人投票；法槌落下，也不是程序落槌，是杀人。”
+      - type: verdict
+        result: guilty
+        title: 祁声故意杀人、伪造证据、操纵投票与诈骗罪名成立；盲审复诵系统废止
+        text: >-
+          本庭宣判：一、被告祁声犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，
+          数罪并罚，移交司法机关执行；二、撤销“无人陪审·齐声复诵系统”3 亿元采购合同与上市对赌协议，
+          追缴祁声违法所得，并按合同 0 元回购条款处理；三、盲审复诵系统即刻废止，
+          所有已生成的第 13 票作废，首例盲审“毒奶油案”因投票程序被操纵，宣告阿满无罪，当庭释放；
+          四、医正初检造假、包打听失职、阿代协助代诵等行为，依各自责任另案处理，主动交代者依法从轻；
+          五、第 13 票预录母带、U-01 密钥卡套、聂断复诵扣与唱票机作为本案永久证物封存。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：陪审团可以匿名，投票不能代写；法槌可以落声，不能落在人命上。闭庭。
+      - type: dialogue
+        speaker: qisheng
+        emotion: sad
+        text: 我给回声市做了十年声纹系统……最后却输给一个死人的复诵扣，和十二个普普通通的市民。
+      - type: dialogue
+        speaker: peishen
+        emotion: normal
+        text: 祁总，十二个人就是十二票，广场舞队形都数得清，你连这个都数不清？
+      - type: dialogue
+        speaker: adaisong
+        emotion: sad
+        text: 我会去作证，把代诵员守则改掉。代诵不该替任何人说“我同意”。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 走吧，小柯。夜还没到零点——但这一次，再没有人需要替谁数第 13 票了。
+      - type: goto
+        scene: c13_epilogue
+  - id: c13_epilogue
+    title: 第十三章·尾声：十二人十二票
+    background: bg_c12_fast_court
+    day: 26
+    location: 回声市·盲审复诵法庭
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】宣判次日清晨，回声市盲审复诵庭的电子票箱屏被整面拆下，换成一块朴素的木牌：
+          “十二人十二票，不多不少。”十二把陪审员转椅重新刷了漆，1 号主席位不再空着——
+          椅背上钉着聂断留下的那句“若我出事，别数票，数第 13 票”，旁边多了一行小字：
+          “现在不用数了，每一票都看得见人。”
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 本庭记录：祁声犯故意杀人、伪造证据、破坏计算机信息系统与诈骗罪，数罪并罚，已移送司法机关；
+          “无人陪审”3 亿元采购合同与对赌协议撤销，盲审复诵系统永久废止，已生成的第 13 票全部作废。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 监督检察官补充记录：首例盲审“毒奶油案”投票程序被操纵，阿满无罪释放；
+          经检测奶油泡芙仅为乳糖含量偏高，王老板系乳糖不耐，并非中毒。
+          医正初检造假、阿代协助代诵、包打听失职另案处理；预录母带与 U-01 密钥卡套作为永久证物封存。
+      - type: narration
+        text: >-
+          阿满抱着洗干净的围裙站在法院门口，把一袋新烤的奶油泡芙分给来旁听的市民；
+          王老板捏着泡芙站在一旁，嘴巴动了动，到底没好意思伸手。包打听脱下“特聘保安队长”制服，
+          叠得方方正正放在门卫室，说以后只守看得见的门。阿代把黑色监听耳机扔进证物箱，
+          换回一只普通得不能再普通的耳机。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从第一章的租鸽小票，到今天的《第 13 票预录母带》，我们一共收了 235 件证物。
+          拆过会说话的死者、失窃的月亮、十二个陪审员，也拆过 13 票的假陪审团。
+          这一次，我们终于把“第 13 票”从计票器里数了出来。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: smile
+        text: 我把聂主席的复核报告正式编目了，编号 13-001。阅览室新加的规矩是：
+          所有预录“我同意”必须原件封存、不得改名、不得剪辑。谁再想拼一句“齐声”，先过我这关。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 社区喜剧班今晚照常开课。新段子叫《数票》：十二个陪审员投票，投出十三票，
+          多出来那票说“我只是系统提示音”。台下观众齐声回他：提示音也得守法庭纪律！
+      - type: dialogue
+        speaker: peishen
+        emotion: smile
+        text: 我回广场舞队了，新舞曲就叫《十二人十二票》，节奏慢，一拍一票，谁也不许多踩一拍！
+      - type: narration
+        text: >-
+          小柯把聂断的旧工牌和那枚封条完整的复诵扣徽章并排放进证物柜，柜门内侧贴着未剪辑原片阅览室的新守则：
+          “不替活人签名，不替死人投票，不替任何人说‘我同意’。”窗外，回声市法院的晨钟敲响十二下，
+          一下不多，一下不少；盲审复诵庭门口的新木牌在阳光里泛着温润的光。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 聂叔叔，你听见了吗？十二个人，十二票，一票不多，一票不少。你的最后 1.3 秒，我们替你完整地说完了。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 法庭可以匿名投票，但不能隐藏投票的人；程序可以追求效率，但不能替任何人提前说“同意”。
+          本庭最后确认：第十二章与第十三章的每一份原片、每一张选票，都以完整面目入卷。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，走吧。下一场案子还长着呢——但只要有人想把十二人凑成十三票，我们就把第 13 行放大给全城看。
+      - type: narration
+        text: >-
+          盲审复诵庭的大门缓缓打开，阳光落在“十二人十二票”的木牌上。聂断的复诵扣与第 13 票预录母带并排封存，
+          证物柜标签写着“不得剪辑、不得合成、不得代投”。回声市的法庭第一次不再数错票：
+          十二个人坐下，十二个人开口，十二票落在光里，一票不多，一票不少。
       - type: end
-        title: 第十二章完成 · 每一帧都不再被剪掉
+        title: 第十三章完成 · 十二人十二票，一票也不多
         ending: true_end
         text: >-
-          速审法庭宣判：简片犯故意杀人罪、伪造证据罪、篡改档案罪、非法经营罪，数罪并罚，移交司法机关执行；
-          秒看科技“0.8 秒速审系统”永久废止，13 份预写判决书、13 条认罪切片与第 14 号查帧认罪切片全部作废。
-          全国推广意向书终止，上市对赌协议按 0 元回购条款处理；秒切、总编、金主、算盘、图神、阿播、小录、医正等人另案处理。
-          13 条被剪切的原片归还各案当事人并启动再审，庭审记忆银行设立“未剪辑原片阅览室”，
-          查帧审核记录仪芯片与 JP-01 管理员卡作为永久证物封存。查帧最后 0.8 秒以未剪辑原片完整保存，
-          成为回声市“真相不得预写、原片不得剪辑”的第一条司法守则。
+          盲审复诵庭宣判：祁声犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
+          “无人陪审·齐声复诵系统”3 亿元采购合同与上市对赌协议撤销，系统永久废止，全部第 13 票作废。
+          首例盲审“毒奶油案”因投票程序被操纵，阿满无罪释放；医正、阿代、包打听等依责任另案处理。
+          第 13 票预录母带、U-01 最高权限密钥卡套、聂断复诵扣与唱票机作为永久证物封存，
+          聂断的复核报告收入未剪辑原片阅览室，编号 13-001。回声市确立“陪审团不得代投、录音不得合成、票数不得补位”的司法守则，
+          十二人十二票成为此后每一场盲审庭审的起点。

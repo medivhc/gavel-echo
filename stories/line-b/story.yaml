@@ -1,7 +1,7 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 九章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权
-# 61 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 十章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版
+# 75 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
@@ -9,6 +9,7 @@
 # 第七章补入 A5 心灵枷锁 / A7 科学勘查 / A9 逻辑整合 / B6 多证人同席 / B7 看穿 / B10 最终辩论 / B13 法官提问。
 # 第八章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十二组新证言含多证人同席与当庭翻供。
 # 第九章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B9 死者记忆重建 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
+# 第十章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -17,7 +18,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 6
+  version: 7
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -38,6 +39,11 @@ meta:
     乔振邦编写的《应急善后示范文本（试行）》在 2010 年培训班上传给周秉坤、许静，
     再被抄成 2011 年望潮模板与 2024 年安泰手册；魏国安私留的货舱清单残页、
     杜衡被抽离的尸检附注与沈知微最后一卷“东港2010”磁带，把六起事故连成一条模板谱系。
+    第十章再审复审 2025 年东港十二户复审申请不作为与 2026 年《善后处置工作指引》草案：
+    齐明远签发的 2010 年示范文本、省信访维稳考核评分表、善后补助及息访协议书，
+    在 2026 年指引与《国家赔偿与司法救助息访承诺书》样表中换词续写；
+    林小满与六案家属撤回受胁迫签署的息访承诺，法庭废止 2026 年指引草案与国家赔偿息访样表，
+    恢复六起事故家属的复议、诉讼、追责、国家赔偿与受访权利。
 
 characters:
   - id: linche
@@ -234,6 +240,31 @@ characters:
     side: right
     art: { kind: portrait, hair: short, outfit: "#394238", accent: "#c5cfbf", skin: "#e6c3a0" }
     aliases: [林船工, 东港幸存者]
+
+  - id: qi_mingyuan
+    name: 齐明远
+    color: "#b9a58c"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#4a4338", accent: "#d6c6a8", skin: "#e6c3a0" }
+    aliases: [齐厅长, 齐会长, 示范文本签发人]
+  - id: song_yaqin
+    name: 宋雅琴
+    color: "#c8b47a"
+    side: center
+    art: { kind: portrait, hair: bun, accessory: glasses, outfit: "#3f3a42", accent: "#d8c58f", skin: "#e6c3a0" }
+    aliases: [宋处长, 复查复核处长]
+  - id: wen_liping
+    name: 闻立平
+    color: "#9ba9a4"
+    side: right
+    art: { kind: portrait, hair: short, outfit: "#3c4642", accent: "#c2cfc8", skin: "#e6c3a0" }
+    aliases: [闻处长, 政策法规处长]
+  - id: lin_xiaoman
+    name: 林小满
+    color: "#b6c8a8"
+    side: left
+    art: { kind: portrait, hair: long, outfit: "#44503f", accent: "#d2dfc4", skin: "#f0c9a8" }
+    aliases: [小满, 东港十二户联络人]
 
 backgrounds:
   - id: north_dike
@@ -890,6 +921,116 @@ evidence:
       录音末段与潮汐、白鹭号螺旋桨时间线吻合。
     art: { kind: tape, palette: "#65717b" }
 
+  - id: e71_demo_signoff_notice
+    name: 2010 年省应急厅印发《示范文本》通知
+    desc: 省应急厅正式印发，签发人齐明远，要求各市县“参照执行”，未经批准不得取样拍照。
+    detail: |
+      《关于试行〈应急善后示范文本（试行）〉的通知》（省应急办〔2010〕42 号）：
+      “为规范突发事件善后处置，现将《应急善后示范文本（试行）》印发给你们，请各市县参照执行。”
+      第 2 条：“事故现场先定性、先封存，未经工作组批准不得取样、拍照。”
+      签发人：省应急厅副厅长齐明远；印发日期 2010 年 6 月 18 日。
+      页脚批注：“按此文本办，不要留下个人意见。”
+    art: { kind: document, palette: "#b3a585" }
+  - id: e72_review_petition_receipt
+    name: 东港十二户复审申请退回签收单
+    desc: 省信访局 2025-12-03 签收，2025-12-05 批“不予受理，转市府办稳控”。
+    detail: |
+      省信访局来信来访登记单编号 XF-2025-1203：
+      来信人：东港事故遇难者家属十二户（联络人林小满）；事由：申请复审 2010 年东港沉船事故结论并恢复货舱清单。
+      签收日期 2025-12-03；办理意见栏：“事故已终结，不予受理，转鹭港市府办做好稳控。”
+      经办人签名宋雅琴；退回回执寄出日期 2025-12-05；家属签收栏空白。
+    art: { kind: register, palette: "#b9ad91" }
+  - id: e73_petition_suppression_ledger
+    name: 省信访局复审申请退回台账与稳控批示
+    desc: 台账将东港十二户列为“重点稳控对象 12 名”，批注“包保到户、不得进京”。
+    detail: |
+      《复查复核处来信办理台账（2025 年 12 月）》：
+      序号 47：东港十二户复审申请；办理状态“已办结（不予受理）”；稳控等级“重点”。
+      附页《重点人员包保表》：东港十二户 12 名，包保责任人宋雅琴等；备注“包保到户，不得进京赴省，不得接受媒体采访”。
+      页眉有批示：“按息访协议办，注意方式方法。”签名字迹与齐明远一致。
+    art: { kind: register, palette: "#b4a98e" }
+  - id: e74_subsidy_visiting_agreement
+    name: 《东港沉船事故善后补助及息访协议书》
+    desc: 补助 25 万元；第 3 条放弃复议、诉讼，第 5 条不得受访披露；违约退还全部补助。
+    detail: |
+      《东港沉船事故善后补助及息访协议书》标准文本：
+      第 1 条：一次性发放善后补助 25 万元，由东港渔业安全互助金支付。
+      第 3 条：领款人自愿放弃就事故结论申请复议、提起诉讼及要求重新鉴定的权利。
+      第 5 条：领款人及家属不得再提货舱、取样，不得接受媒体采访或披露协议内容。
+      第 6 条：违反本协议，退还全部补助并承担违约金。
+      末尾按有十二户家属手印；模板编号 LH-SH-2010-01。
+    art: { kind: document, palette: "#c0b38f" }
+  - id: e75_stability_scorecard
+    name: 《省信访维稳目标考核评分表（2010—2026）》
+    desc: “进京赴省上访一票否决”；事故“零上访、不立案、不曝光”加分，息访率与专项补助挂钩。
+    detail: |
+      省信访维稳目标考核评分表：
+      第 4 项：“进京赴省上访的，实行一票否决。”
+      第 9 项：“发生安全事故后善后及时、零上访、无立案、无媒体曝光的，加 5 分。”
+      第 12 项：“息访率、协议签订率与下一年度专项资金分配挂钩。”
+      表脚注明“2010 年 6 月修订”，审核人齐明远；与 2010 示范文本同日印发。
+    art: { kind: document, palette: "#b9ad8d" }
+  - id: e76_donggang_mutual_aid_ledger
+    name: 东港渔业安全互助金流水
+    desc: 2010-05 鹭港化工“安全整改专项”转入 300 万元；12 户各 25 万元，另列“息访奖励”18 万元。
+    detail: |
+      东港渔业安全互助金银行流水与收支账：
+      2010-05-11 收款 300 万元，付款方鹭港化工集团，摘要“安全整改专项”。
+      2010-05 至 2011-01 发放东港十二户补助 12×25 万元＝300 万元。
+      另列“维稳工作经费”“息访奖励”18 万元，收款方市信访局维稳专户。
+      账页背面批示：“互助金名义发放，不写企业名。”
+    art: { kind: register, palette: "#b0b09a" }
+  - id: e77_guideline_2026_draft
+    name: 《鹭港市突发事件善后处置工作指引（2026 修订版）》草案
+    desc: 起草人闻立平、审核顾问乔振邦；四步改名却保留“未经批准不得取样拍照、统一发布”。
+    detail: |
+      《鹭港市突发事件善后处置工作指引（2026 修订版）》（征求意见稿）：
+      起草说明：“本指引不沿用 2010 年《应急善后示范文本》，已删除禁止取样条款。”
+      第 6 条：先风险定性；第 9 条：现场管控，未经指挥部批准不得取样、拍照；
+      第 12 条：救助代偿由企业安全生产专项先行垫付；第 14 条：统一发布，未经批准不得接受采访、发布信息。
+      起草人：省应急厅政策法规处处长闻立平；审核顾问：乔振邦（省应急管理学会）。
+      附合法性审查表：审查结论“合法”，经办人同时为闻立平。
+    art: { kind: document, palette: "#b6aa89" }
+  - id: e78_legality_review_2010
+    name: 2010 年《示范文本》合法性审查意见
+    desc: 审查意见指出“禁止取样”无法律依据，齐明远批示“先试行，审查意见不随文下发”。
+    detail: |
+      省应急厅政策法规处《〈应急善后示范文本（试行）〉合法性审查意见》：
+      “第 2 条禁止家属及当事人取样、拍照，与《行政强制法》《生产安全事故报告和调查处理条例》冲突，建议删除。”
+      审查日期 2010-06-12；审查人签名闻立平（时为科员）。
+      齐明远 2010-06-15 批示：“先按试行稿印发，审查意见存档，不随文下发；注意影响。”
+    art: { kind: document, palette: "#b5a88a" }
+  - id: e79_internal_meeting_2026
+    name: 2026 年省应急厅内部会议录音
+    desc: 齐明远原声：“换词不换顺序，只要定性在前，责任就在下面。”宋雅琴：“复审申请先压住。”
+    detail: |
+      2026 年 10 月内部会议录音（闻立平提供）：
+      齐明远：“2010 年那套四步不能丢。换词不换顺序，只要定性在前，责任就在下面。
+      乔老师那边照旧挂审核顾问，新指引出来前，媒体先按统一口径打招呼，每家签通气会纪要，不能提前报；
+      潮声那个叶蓁，新指引出来前不要接触。”
+      宋雅琴：“东港十二户的复审申请先压住，等新指引出来，就没人再提 2010 年了；
+      国家赔偿息访样表也按这思路，一次性化解。”
+      闻立平：“那合法性审查怎么写？”齐明远：“你们法规处自己出，写合法就行。”
+    art: { kind: tape, palette: "#707a80" }
+  - id: e80_revocation_declaration
+    name: 东港十二户及四案家属撤回息访承诺声明
+    desc: 六案家属联名声明：领补助、国家赔偿时被要求签息访承诺，不签不给死亡证明、工牌和骨灰。
+    detail: |
+      《撤回息访承诺及补助协议声明》：
+      “我们十二户及临港、东湾、泵站、望潮家属郑重声明：当年领取补助、工牌、骨灰时，被告知不签息访承诺就不给办理；
+      我们不是自愿放弃复议、诉讼和受访。现撤回所有在胁迫下签署的息访承诺与补助协议，要求恢复调查与追责。”
+      末尾按有六案家属手印；联络人林小满、林秀琴；见证人林海生。
+    art: { kind: document, palette: "#c1b291" }
+  - id: e81_compensation_visiting_form
+    name: 《国家赔偿与司法救助息访承诺书（2026 样表）》
+    desc: 2026 年样表：领取赔偿/救助须承诺撤回再审、不再申请复审、不接受采访，违者退还并追责。
+    detail: |
+      《国家赔偿与司法救助息访承诺书（2026 样表）》：
+      “本人领取国家赔偿、司法救助金后，承诺撤回再审及复审申请，不再就事故结论提出异议，不接受媒体采访。”
+      “违反承诺的，退还全部赔偿、救助金，并追究相关责任。”
+      使用单位：市府办、市信访局；经办人栏印有宋雅琴姓名，审批栏齐明远；用途备注“用于东港十二户及四案家属一次性化解”。
+    art: { kind: document, palette: "#b9ae90" }
+
 turnabouts:
   - id: B-R01
     scene: trial1
@@ -1442,6 +1583,133 @@ turnabouts:
     mechanism: [A9, B3, B4, B10, B16]
     hintRefs: [evidence:e69_template_lineage_map, evidence:e66_evidence_exclusion_order, evidence:e64_qiao_lecture_notes, statement:t9_final_s1]
     setupRefs: [scene:investigation9, evidence:e69_template_lineage_map, evidence:e70_necklace_second_track]
+
+  - id: B-R62
+    scene: trial10_day1
+    type: evidence
+    level: segment
+    title: 2010 示范文本不是内部参考，是省厅正式印发文件
+    description: 省应急办〔2010〕42 号通知由齐明远签发，要求各市县参照执行，并规定未经批准不得取样拍照。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e71_demo_signoff_notice, evidence:e61_donggang_demo_text, statement:t10_qi1_s1]
+    setupRefs: [scene:investigation10, evidence:e71_demo_signoff_notice, scene:investigation9, evidence:e61_donggang_demo_text]
+  - id: B-R63
+    scene: trial10_day1
+    type: evidence
+    level: segment
+    title: 2026 指引不是新形势创新，是 2010 示范文本换词保留四步
+    description: 先定性、先封后报、专项代缴、统一口径被改写成风险定性、现场管控、救助代偿、统一发布，顺序和功能不变。
+    mechanism: [A9, B3, B6]
+    hintRefs: [evidence:e77_guideline_2026_draft, evidence:e61_donggang_demo_text, evidence:e69_template_lineage_map, statement:t10_wen1_s1]
+    setupRefs: [scene:investigation10, evidence:e77_guideline_2026_draft, scene:investigation9, evidence:e69_template_lineage_map]
+  - id: B-R64
+    scene: trial10_day1
+    type: testimony
+    level: segment
+    title: 东港复审申请不是没收到，是省信访局签收后以“不予受理”退回
+    description: 登记单 XF-2025-1203 载明 2025-12-03 签收东港十二户申请，宋雅琴批“不予受理，转市府办稳控”，回执寄出但家属未签收。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e72_review_petition_receipt, evidence:e73_petition_suppression_ledger, statement:t10_song1_s1]
+    setupRefs: [scene:investigation10, evidence:e72_review_petition_receipt, scene:investigation9, evidence:e68_review_petition]
+  - id: B-R65
+    scene: trial10_day1
+    type: cognition
+    level: chapter
+    title: 善后补助不是补助，是换取放弃复议与受访的息访协议
+    description: 《东港沉船事故善后补助及息访协议书》第 3、5、6 条要求领款人放弃复议诉讼、不得受访披露，违约退还全部补助；它把家属变成“零上访”考核指标。
+    mechanism: [B3, B4, B6, B10, B16]
+    hintRefs: [evidence:e74_subsidy_visiting_agreement, evidence:e73_petition_suppression_ledger, evidence:e75_stability_scorecard, statement:t10_lin1_s1]
+    setupRefs: [scene:investigation10, evidence:e74_subsidy_visiting_agreement, scene:investigation9, evidence:e68_review_petition]
+  - id: B-R66
+    scene: trial10_day1
+    type: evidence
+    level: segment
+    title: 2010 年合法性审查已指出禁止取样违法，齐明远批示“先试行、不随文下发”
+    description: 审查意见指出禁止取样拍照与上位法冲突，建议删除；齐明远批示先按试行稿印发，审查意见存档不随文下发。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e78_legality_review_2010, evidence:e71_demo_signoff_notice, evidence:e61_donggang_demo_text, statement:t10_wen2_s1]
+    setupRefs: [scene:investigation10, evidence:e78_legality_review_2010, scene:investigation9, evidence:e61_donggang_demo_text]
+  - id: B-R67
+    scene: trial10_day1
+    type: motive
+    level: segment
+    title: 复审申请不是依法办结，是“零上访”维稳考核与专项奖励压下的
+    description: 考核评分表规定进京赴省上访一票否决，事故零上访、无立案、无曝光可加分，息访率与下年专项资金挂钩；东港十二户被列为重点稳控。
+    mechanism: [B3, B4, B6, B16]
+    hintRefs: [evidence:e75_stability_scorecard, evidence:e73_petition_suppression_ledger, statement:t10_song2_s1]
+    setupRefs: [scene:investigation10, evidence:e75_stability_scorecard, scene:investigation10, evidence:e73_petition_suppression_ledger]
+  - id: B-R68
+    scene: trial10_day1
+    type: motive
+    level: segment
+    title: 东港互助金不是渔业互助，是鹭港化工安全整改专项转入的善后预算
+    description: 互助金流水显示 2010-05-11 鹭港化工安全整改专项转入 300 万元，正好覆盖十二户各 25 万元补助，另列息访奖励 18 万元。
+    mechanism: [A7, B3, B6, B16]
+    hintRefs: [evidence:e76_donggang_mutual_aid_ledger, evidence:e67_donggang_survivor_list, evidence:e74_subsidy_visiting_agreement, statement:t10_fund1_s1]
+    setupRefs: [scene:investigation10, evidence:e76_donggang_mutual_aid_ledger, scene:investigation9, evidence:e67_donggang_survivor_list]
+  - id: B-R69
+    scene: trial10_day2
+    type: testimony
+    level: segment
+    title: 十二户不是自愿签息访承诺，是以死亡证明、补助和骨灰相要挟
+    description: 六案家属撤回声明与林小满当庭陈述：不签息访承诺就不给周海死亡证明、不给工牌和骨灰；2025 年递交复审申请时被带入说理室一天。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e80_revocation_declaration, evidence:e74_subsidy_visiting_agreement, statement:t10_song3_s1]
+    setupRefs: [scene:investigation10, evidence:e80_revocation_declaration, scene:investigation10, evidence:e74_subsidy_visiting_agreement]
+  - id: B-R70
+    scene: trial10_day2
+    type: cognition
+    level: chapter
+    title: 模板没有止于判决：乔振邦仍是 2026 指引审核顾问，2010 四步换词后继续进入政策供给
+    description: 2026 指引草案起草说明称不沿用 2010 文本，却把乔振邦列为审核顾问，四步顺序、禁止取样与统一发布条款原样保留；内部录音显示齐明远要求照 2010 年文本改词。
+    mechanism: [A9, B3, B6, B10, B16]
+    hintRefs: [evidence:e77_guideline_2026_draft, evidence:e79_internal_meeting_2026, evidence:e61_donggang_demo_text, statement:t10_qi2_s1]
+    setupRefs: [scene:investigation10, evidence:e77_guideline_2026_draft, scene:investigation10, evidence:e79_internal_meeting_2026]
+  - id: B-R71
+    scene: trial10_day2
+    type: evidence
+    level: segment
+    title: 2026 指引没有删除禁止取样，只是改成“未经指挥部批准不得取样拍照”
+    description: 草案起草说明谎称已删除禁止取样条款，第 9 条仍规定未经指挥部批准不得取样、拍照；第 14 条统一发布禁止接受采访。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e77_guideline_2026_draft, evidence:e78_legality_review_2010, statement:t10_wen3_s1]
+    setupRefs: [scene:investigation10, evidence:e77_guideline_2026_draft, scene:investigation10, evidence:e78_legality_review_2010]
+  - id: B-R72
+    scene: trial10_day2
+    type: cognition
+    level: segment
+    title: 复审期限不是过期，是货舱清单被“技术处理”期间不应起算
+    description: 2010 年审批单将货舱清单、取样记录与轮机长证言技术处理不入卷，家属直到 2025 年才从沈知微磁带与夹层副本知道货舱清单存在；省信访局却以事故已终结为由不予受理。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e66_evidence_exclusion_order, evidence:e72_review_petition_receipt, evidence:e68_review_petition, statement:t10_song4_s1]
+    setupRefs: [scene:investigation9, evidence:e66_evidence_exclusion_order, scene:investigation10, evidence:e72_review_petition_receipt]
+  - id: B-R73
+    scene: trial10_day2
+    type: evidence
+    level: segment
+    title: 2026 指引不是内部手册，它把“统一口径”升级为未经批准不得接受采访发布信息
+    description: 草案第 14 条规定统一发布，未经指挥部批准不得接受采访、发布信息；第 9 条仍限制取样拍照；内部录音要求媒体按统一口径打招呼并签通气会纪要。
+    mechanism: [A7, B3, B6]
+    hintRefs: [evidence:e77_guideline_2026_draft, evidence:e79_internal_meeting_2026, evidence:e60_donggang_ferry_report, statement:t10_bai2_s1]
+    setupRefs: [scene:investigation10, evidence:e77_guideline_2026_draft, scene:investigation10, evidence:e79_internal_meeting_2026]
+  - id: B-R74
+    scene: trial10_day2
+    type: motive
+    level: segment
+    title: 国家赔偿与司法救助被做成新版息访协议，附条件要求撤回再审、不得受访
+    description: 2026 年样表要求领取国家赔偿、司法救助后撤回再审及复审申请、不再提出异议、不接受采访，违者退还并追责，用于东港十二户及四案家属一次性化解。
+    mechanism: [B3, B4, B6, B16]
+    hintRefs: [evidence:e81_compensation_visiting_form, evidence:e74_subsidy_visiting_agreement, statement:t10_comp_s1]
+    setupRefs: [scene:investigation10, evidence:e81_compensation_visiting_form, scene:investigation10, evidence:e74_subsidy_visiting_agreement]
+  - id: B-R75
+    scene: trial10_day2
+    type: cognition
+    level: chapter
+    title: 模板不是过去时，它正沿着示范文本—考核办法—息访协议—2026 指引继续复制
+    description: 2010 示范文本、2010 维稳考核、2010 息访协议、2026 指引与国家赔偿息访样表共用四步：先定性、限制取证、专项代偿、统一口径；判决必须禁止把善后变成限制取证、复议、诉讼与受访的治理技术。
+    mechanism: [A9, B3, B4, B6, B10, B16]
+    hintRefs: [evidence:e71_demo_signoff_notice, evidence:e74_subsidy_visiting_agreement, evidence:e75_stability_scorecard, evidence:e77_guideline_2026_draft, evidence:e79_internal_meeting_2026, evidence:e81_compensation_visiting_form, statement:t10_final_s1]
+    setupRefs: [scene:investigation10, evidence:e77_guideline_2026_draft, scene:investigation10, evidence:e79_internal_meeting_2026]
 
 scenes:
   - id: prologue
@@ -9067,13 +9335,2093 @@ scenes:
         emotion: normal
         text: 爸，东港的十二个人也回家了。望潮的九个人，东港的十二个人，再也不会被写成“失踪”或“违规”。
       - type: goto
+        scene: investigation10
+
+  - id: investigation10
+    title: 第十章·调查 · 模板的下一版
+    music: investigation
+    background: bg_c5_archive
+    day: 25
+    location: 省信访局旧档案室 / 省应急厅政策法规处 / 东港渔村 / 省应急厅旧会议室
+    steps:
+      - type: narration
+        text: >-
+          【第十章·调查】第九章判决生效后，东港十二户把十二张判决书复印件摆在村校旧墙下。
+          叶蓁在整理沈知微遗物时，发现一只没有寄出的档案袋：里面不是 2010 年的旧材料，
+          而是一份 2026 年 10 月印刷的《鹭港市突发事件善后处置工作指引（2026 修订版）》征求意见稿。
+          封面右下角印着一行小字：“审核顾问：乔振邦。”
+      - type: dialogue
+        speaker: linche
+        text: 第九章判的是 2010 年的源头。可这份 2026 年指引，是在判决前后仍在流转的新文本。模板没有随着判决自动消失。
+      - type: dialogue
+        speaker: ye
+        text: 更麻烦的是东港十二户的复审申请。小满说她们 2025 年年底就去省信访局递过材料，可省里的答复一直是“没有收到”。信访局说没收到，法院说没立案，厅里又说不沿用 2010 年文本。
+      - type: dialogue
+        speaker: ji
+        text: 省检察院已经就东港十二户复审申请不作为、2010 年合法性审查意见被压下、2026 年指引草案涉嫌复制违法条款三件事，向省高院提出监督意见。省高院决定合并再审复审，明天继续由梁素琴审判长审理。
+      - type: dialogue
+        speaker: laoya
+        text: 省信访局旧档案室、省应急厅政策法规处、东港渔村林小满家，还有当年那间旧会议室，四处都还有纸和磁带。闻立平处长答应配合调档，但他说自己“只是个写文件的”。
+      - type: investigation
+        prompt: 调查省信访局旧档案室、省应急厅政策法规处、东港渔村十二户与旧会议室录音，查清 2026 指引草案与复审申请被压下的链条。
+        required: [review_archive, policy_draft, donggang_families, internal_audio]
+        spots:
+          - id: review_archive
+            name: 省信访局旧档案室 · 复查复核处
+            desc: 登记单 XF-2025-1203 显示 2025-12-03 签收东港十二户复审申请；台账把它们列为“重点稳控对象 12 名”。
+            steps:
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: normal
+                text: 东港十二户的复审申请？我们复查复核处没有收到。2010 年的事故早已终结，2025 年才来申请，本来也不符合受理条件。
+              - type: narration
+                text: >-
+                  档案柜最底层有一只写着“2025 年 12 月来信”的牛皮纸袋。袋口封条还是新的，
+                  里面却有一张编号 XF-2025-1203 的来信来访登记单：
+                  来信人东港事故遇难者家属十二户，联络人林小满；签收日期 2025-12-03。
+                  办理意见栏写着：“事故已终结，不予受理，转鹭港市府办做好稳控。”
+                  经办人签名宋雅琴，退回回执寄出日期 2025-12-05，家属签收栏空白。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sweat
+                text: 那……那是按程序转办了。我们没有压件，只是转市府办做稳控。
+              - type: narration
+                text: >-
+                  同柜《复查复核处来信办理台账（2025 年 12 月）》第 47 行：
+                  东港十二户复审申请，办理状态“已办结（不予受理）”，稳控等级“重点”。
+                  附页《重点人员包保表》列东港十二户 12 名，包保责任人宋雅琴等；
+                  备注“包保到户，不得进京赴省，不得接受媒体采访”。
+                  页眉批示：“按息访协议办，注意方式方法。”签名字迹与齐明远一致。
+              - type: narration
+                text: >-
+                  档案袋底部另有一份《国家赔偿与司法救助息访承诺书（2026 样表）》：
+                  “本人领取国家赔偿、司法救助金后，承诺撤回再审及复审申请，不再就事故结论提出异议，不接受媒体采访。”
+                  “违反承诺的，退还全部赔偿、救助金，并追究相关责任。”
+                  使用单位市府办、市信访局；经办人栏印有宋雅琴姓名，审批栏齐明远；
+                  用途备注：“用于东港十二户及四案家属一次性化解。”
+              - type: add_evidence
+                evidence: e72_review_petition_receipt
+              - type: add_evidence
+                evidence: e73_petition_suppression_ledger
+              - type: add_evidence
+                evidence: e81_compensation_visiting_form
+              - type: add_profile
+                profile: song_yaqin
+          - id: policy_draft
+            name: 省应急厅政策法规处 · 2026 年指引草案
+            desc: 草案起草说明称不沿用 2010 文本，却列乔振邦为审核顾问；2010 年合法性审查意见批示“先试行，不随文下发”。
+            steps:
+              - type: dialogue
+                speaker: wen_liping
+                emotion: normal
+                text: 2026 年指引是我按新形势重新起草的，和乔振邦的 2010 年示范文本没有关系。草案里已经删除了“禁止取样”的条款，起草说明写得很清楚。
+              - type: narration
+                text: >-
+                  《鹭港市突发事件善后处置工作指引（2026 修订版）》（征求意见稿）：
+                  起草说明：“本指引不沿用 2010 年《应急善后示范文本》，已删除禁止取样条款。”
+                  第 6 条：先风险定性；第 9 条：现场管控，未经指挥部批准不得取样、拍照；
+                  第 12 条：救助代偿由企业安全生产专项先行垫付；
+                  第 14 条：统一发布，未经批准不得接受采访、发布信息。
+                  起草人：省应急厅政策法规处处长闻立平；审核顾问：乔振邦（省应急管理学会）。
+                  附合法性审查表：审查结论“合法”，经办人同时为闻立平。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sweat
+                text: 四步只是格式……不，是四项工作原则。乔老师只是挂名顾问，厅里没有让他审稿。
+              - type: narration
+                text: >-
+                  政策法规处旧卷中夹着 2010 年《〈应急善后示范文本（试行）〉合法性审查意见》：
+                  “第 2 条禁止家属及当事人取样、拍照，与《行政强制法》《生产安全事故报告和调查处理条例》冲突，建议删除。”
+                  审查日期 2010-06-12；审查人签名闻立平（时为科员）。
+                  齐明远 2010-06-15 批示：“先按试行稿印发，审查意见存档，不随文下发；注意影响。”
+              - type: narration
+                text: >-
+                  同日省应急办〔2010〕42 号印发通知：“现将《应急善后示范文本（试行）》印发给你们，请各市县参照执行。”
+                  第 2 条：“事故现场先定性、先封存，未经工作组批准不得取样、拍照。”
+                  签发人：省应急厅副厅长齐明远；印发日期 2010 年 6 月 18 日。
+                  页脚批注：“按此文本办，不要留下个人意见。”
+              - type: add_evidence
+                evidence: e71_demo_signoff_notice
+              - type: add_evidence
+                evidence: e77_guideline_2026_draft
+              - type: add_evidence
+                evidence: e78_legality_review_2010
+              - type: add_profile
+                profile: qi_mingyuan
+              - type: add_profile
+                profile: wen_liping
+          - id: donggang_families
+            name: 东港渔村 · 林小满家与十二户联名
+            desc: 十二户签的是《善后补助及息访协议书》；互助金 300 万来自鹭港化工安全整改专项；考核表把“零上访”写进加分项。
+            steps:
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 我爸周海死后，我们去领死亡证明，他们说先签一份协议。不签，死亡证明不给，工牌不给，连骨灰都要等。我们签完才知道上面写着放弃复议、不得受访。
+              - type: narration
+                text: >-
+                  《东港沉船事故善后补助及息访协议书》标准文本：
+                  第 1 条：一次性发放善后补助 25 万元，由东港渔业安全互助金支付。
+                  第 3 条：领款人自愿放弃就事故结论申请复议、提起诉讼及要求重新鉴定的权利。
+                  第 5 条：领款人及家属不得再提货舱、取样，不得接受媒体采访或披露协议内容。
+                  第 6 条：违反本协议，退还全部补助并承担违约金。
+                  模板编号 LH-SH-2010-01；末尾按有十二户家属手印。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 他们还说这 25 万是渔民的互助金，跟鹭港化工没有关系，让我们不要再提货舱里的桶。
+              - type: narration
+                text: >-
+                  东港渔业安全互助金银行流水与收支账：
+                  2010-05-11 收款 300 万元，付款方鹭港化工集团，摘要“安全整改专项”。
+                  2010-05 至 2011-01 发放东港十二户补助 12×25 万元＝300 万元。
+                  另列“维稳工作经费”“息访奖励”18 万元，收款方市信访局维稳专户。
+                  账页背面批示：“互助金名义发放，不写企业名。”
+              - type: narration
+                text: >-
+                  省信访维稳目标考核评分表第 4 项：“进京赴省上访的，实行一票否决。”
+                  第 9 项：“发生安全事故后善后及时、零上访、无立案、无媒体曝光的，加 5 分。”
+                  第 12 项：“息访率、协议签订率与下一年度专项资金分配挂钩。”
+                  表脚注明“2010 年 6 月修订”，审核人齐明远；与 2010 示范文本同日印发。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: angry
+                text: 我们十二户已经联名写了撤回声明。当年签的息访承诺不是自愿的，现在我们要撤回，要求恢复调查与追责。
+              - type: narration
+                text: >-
+                  《撤回息访承诺及补助协议声明》：“我们十二户及临港、东湾、泵站、望潮家属郑重声明：
+                  当年领取补助、工牌、骨灰时，被告知不签息访承诺就不给办理；我们不是自愿放弃复议、诉讼和受访。
+                  现撤回所有在胁迫下签署的息访承诺与补助协议，要求恢复调查与追责。”
+                  末尾按有六案家属手印；联络人林小满、林秀琴；见证人林海生。
+              - type: add_evidence
+                evidence: e74_subsidy_visiting_agreement
+              - type: add_evidence
+                evidence: e75_stability_scorecard
+              - type: add_evidence
+                evidence: e76_donggang_mutual_aid_ledger
+              - type: add_evidence
+                evidence: e80_revocation_declaration
+              - type: add_profile
+                profile: lin_xiaoman
+          - id: internal_audio
+            name: 省应急厅旧会议室 · 未销毁的录音
+            desc: 闻立平交出的 2026 年 10 月会议录音：齐明远说“换词不换顺序”，宋雅琴说“复审申请先压住”。
+            steps:
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sweat
+                text: 我不能再说自己只是写文件了。2026 年 10 月的内部会上，齐厅长亲口定调“换词不换顺序”，宋处长说复审申请先压住。录音我一直没敢删。
+              - type: narration
+                text: >-
+                  录音里齐明远原声：“2010 年那套四步不能丢。换词不换顺序，只要定性在前，责任就在下面。
+                  乔老师那边照旧挂审核顾问，新指引出来前，媒体先按统一口径打招呼，每家签通气会纪要，不能提前报；
+                  潮声那个叶蓁，新指引出来前不要接触。”
+                  宋雅琴原声：“东港十二户的复审申请先压住，等新指引出来，就没人再提 2010 年了；
+                  国家赔偿息访样表也按这思路，一次性化解。”
+                  闻立平问：“那合法性审查怎么写？”齐明远答：“你们法规处自己出，写合法就行。”
+              - type: dialogue
+                speaker: linche
+                text: 所以 2026 年指引不是“新形势下的创新”，而是把 2010 年四步换词后装进新封面。复审申请、息访协议、国家赔偿样表，是同一条链条上的三道闸门。
+              - type: add_evidence
+                evidence: e79_internal_meeting_2026
+      - type: mechanism
+        id: m_c10_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】核验 2010 年印发通知纸张印迹与 2010 年合法性审查意见上的批示签名，确认文件同批形成、批示非事后补签。
+        consult: 用 X 光透视检查纸张纤维与骑缝章压痕；用指纹显现提取审查意见批示处的齐明远指纹和闻立平审查签名。
+        rounds:
+          - prompt: 选择两种工具，核对 2010 印发通知、合法性审查意见与批示签名。
+            select: 2
+            correct: [t_xray, t_fingerprint]
+            hint: X 光可看纸张与骑缝章连续；指纹显现可核对批示处齐明远指纹及闻立平签名。
+            targets:
+              - { id: t_xray, name: X 光透视, tool: xray, desc: 检验 2010 年印发通知纸张纤维、印发日期与骑缝章连续，确认与东港卷宗同期形成 }
+              - { id: t_fingerprint, name: 指纹显现, tool: fingerprint, desc: 提取合法性审查意见上齐明远批示指纹及闻立平 2010 年审查签名 }
+              - { id: t_toxin, name: 毒物检测, tool: toxin, desc: 与文件签名和印发时间无关 }
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 纸张陈旧，无法显示血迹反应 }
+            success:
+              - type: narration
+                text: >-
+                  检验成立：2010 年印发通知与东港卷宗纸张同批，骑缝章连续；
+                  合法性审查意见上的齐明远批示指纹与本人一致，闻立平 2010 年审查签名真实。
+                  “先试行、审查意见不随文下发”不是事后补写，而是当年已经作出的决定。
+      - type: mechanism
+        id: m_c10_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把 2010 示范文本、2010 维稳考核、2010 息访协议、2026 指引与 2026 国家赔偿样表连成同一条责任转移链。
+        consult: 先看顺序：四步永远是先定性、限制取证、专项代偿、统一口径；再看工具：考核、补助、复审、国家赔偿只是把同一四步重复使用。
+        rounds:
+          - prompt: 选择两条事实，连成 2010—2026 模板延续链。
+            select: 2
+            correct: [f_demo, f_2026]
+            hint: 2010 示范文本四步与 2026 指引四步只是改名，顺序和功能完全相同。
+            targets:
+              - { id: f_demo, name: 2010 示范文本四步：先定性、先封后报、专项代缴、统一口径 }
+              - { id: f_2026, name: 2026 指引四步改名：风险定性、现场管控、救助代偿、统一发布 }
+              - { id: f_weather, name: 2010 年东港外海当日有东北风 }
+              - { id: f_new, name: 2026 指引已删除全部 2010 年条款并向社会公开全文 }
+            success:
+              - type: narration
+                text: >-
+                  延续链成立：2010 示范文本把“先定性、限制取证、专项代偿、统一口径”写成四步；
+                  2010 年维稳考核、2010 年息访协议、2026 年指引草案、2026 年国家赔偿息访承诺样表，
+                  只是把同样四步换到考核、补助、复审与司法救助四个场景。
+      - type: mechanism
+        id: m_c10_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用复审申请、维稳台账与 2026 内部录音，重建“压住复审—换词发行—一次性化解”的闭环。
+        rounds:
+          - prompt: 第一步：省信访局 2025-12-03 签收东港十二户复审申请后做了什么？
+            select: 2
+            correct: [r_receive, r_suppress]
+            hint: 登记单显示签收与“不予受理”；台账显示“重点稳控对象 12 名”，回执家属签收栏空白。
+            targets:
+              - { id: r_receive, name: 登记签收 XF-2025-1203，填“事故已终结，不予受理” }
+              - { id: r_suppress, name: 转鹭港市府办稳控，将十二户列为重点稳控对象包保到户 }
+              - { id: r_public, name: 依法受理并公开听证，恢复货舱清单与取样记录 }
+              - { id: r_comp, name: 立即发放国家赔偿并撤回原事故结论 }
+            success:
+              - type: narration
+                text: 第一步成立：登记签收、批不予受理、转市府办稳控；台账将十二户列为“重点”，回执未由家属签收。
+          - prompt: 第二步：2026 年内部会议如何安排下一版模板？
+            select: 2
+            correct: [r_rewrite, r_press]
+            hint: 录音里齐明远说“换词不换顺序”“乔老师照旧挂审核顾问”，并要求媒体按统一口径、复审申请先压住。
+            targets:
+              - { id: r_rewrite, name: 把 2010 四步换词写入 2026 指引，乔振邦挂审核顾问，合法性审查由法规处自写“合法” }
+              - { id: r_press, name: 压住东港复审申请，媒体签通气会纪要按统一口径报道，国家赔偿样表用于一次性化解 }
+              - { id: r_open, name: 公开 2010 审查意见，删除禁止取样条款，邀请家属参与修订 }
+              - { id: r_void, name: 废止全部息访协议并主动恢复十二户复议权 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：先压住复审申请，再把 2010 四步换词写进 2026 指引；
+                  乔振邦照旧挂审核顾问，合法性审查自写“合法”，媒体通气会统一口径，
+                  国家赔偿与司法救助样表则把“一次性化解”写进最后一环。
+      - type: topics
+        prompt: 开庭前，还有什么要问林小满的？
+        character: lin_xiaoman
+        exitText: 问完了
+        topics:
+          - id: tp_c10_lin1
+            name: 关于复审申请
+            desc: 你们递申请那天发生了什么？
+            once: true
+            requiresEvidence: e72_review_petition_receipt
+            steps:
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 2025 年 12 月 3 日，我们十二户凌晨四点坐船到省城。窗口收了材料，盖了签收章，让我们回家等。后来寄回来的是一张“不予受理”。我小姨林秀琴不识字，回执上家属签收栏一直是空的。
+              - type: dialogue
+                speaker: linche
+                text: 他们签收了，却把“签收”写成“转办”，再把“转办”写成“稳控”。这不是程序，是故意让你们的申请进不了程序。
+          - id: tp_c10_lin2
+            name: 关于周海
+            desc: 你父亲留下的东西里，最想交给法庭的是什么？
+            once: true
+            requiresEvidence: e80_revocation_declaration
+            steps:
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 不是恨，是他当年写给家里的信。他写“桶有渗漏，船员不得进舱”，可后来我们拿着信去问，他们只让我们签协议，说签了才给死亡证明。
+              - type: dialogue
+                speaker: linche
+                text: 这封信和你的联名声明会一起进卷。你父亲不是“违规船员”，他是最早把真相写下来的人之一。
+      - type: gate
+        text: 第十章的关键证物或人物档案还不齐，先把省信访局旧档案室、省应急厅政策法规处、东港渔村和旧会议室再查一遍。
+        fallback: investigation10
+        requiresEvidence: [e71_demo_signoff_notice, e72_review_petition_receipt, e73_petition_suppression_ledger, e74_subsidy_visiting_agreement, e75_stability_scorecard, e76_donggang_mutual_aid_ledger, e77_guideline_2026_draft, e78_legality_review_2010, e79_internal_meeting_2026, e80_revocation_declaration, e81_compensation_visiting_form]
+        requiresProfiles: [qi_mingyuan, song_yaqin, wen_liping, lin_xiaoman]
+      - type: dialogue
+        speaker: linche
+        text: 第九章让法庭看见了 2010 年的第一页。明天，我们要让法庭看见 2026 年正在印的下一版：模板没有死，它只是换了一个封面。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐留下的档案袋里还有一张便签，上面写：“如果他们改了封面，就把内页也翻出来。”我把这句话交给法庭。
+      - type: goto
+        scene: trial10_day1
+  - id: trial10_day1
+    title: 第十章·庭审第 1 天 · 模板的下一版
+    music: turnabout
+    background: court
+    day: 26
+    location: 省高院 · 再审复审庭
+    turnabout: B-R62
+    steps:
+      - type: narration
+        text: >-
+          【第十章·庭审第 1 天】再审复审庭第一次把 2010 年东港卷宗与 2026 年指引草案并排放在证据台上。
+          旁听席第一排坐着东港十二户家属，林小满把十二张判决书复印件叠在膝上。
+          梁素琴敲下法槌，宣布再审复审开庭。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在开庭。本庭审理东港十二户复审申请不作为、2010 年合法性审查意见被压下及 2026 年善后处置工作指引草案合法性一案。传齐明远、闻立平。
+      - type: testimony
+        id: t10_qi1
+        title: 齐明远、闻立平的证言 · 2010 示范文本只是内部参考
+        speaker: qi_mingyuan
+        health: 5
+        consult: 2010 年省应急办〔2010〕42 号通知由齐明远签发，要求各市县参照执行；2026 指引草案列乔振邦为审核顾问。
+        witnesses:
+          - { id: qi_mingyuan, name: 齐明远 }
+          - { id: wen_liping, name: 闻立平 }
+        intro:
+          - type: narration
+            text: 齐明远穿着深灰色夹克走进法庭，闻立平跟在他身后半步。两人在证人席坐定，齐明远先看了一眼旁听席上的林小满。
+        statements:
+          - id: t10_qi1_s1
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 2010 年《应急善后示范文本》只是省应急厅内部培训参考，不是正式命令，也没有要求各市县执行。
+            reactions:
+              - speaker: wen_liping
+                emotion: normal
+                text: 对，各市县只是参考，不强制。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 省应急办〔2010〕42 号通知上，“请各市县参照执行”和签发人齐明远怎么解释？
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sweat
+                text: 那……那是办公室例行转发。
+          - id: t10_qi1_s2
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 2026 年指引是按新形势重新起草的，四步提法都是新的，和 2010 年示范文本没有关系。
+            reactions:
+              - speaker: wen_liping
+                emotion: normal
+                text: 我起草时参考的是现行法律法规，没有翻 2010 年旧文本。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 风险定性、现场管控、救助代偿、统一发布，这四步和 2010 年文本的顺序、功能逐项对得上。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: angry
+                text: 四步只是工作概括，哪个事故处置不是先定性？
+          - id: t10_qi1_s3
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2010 年合法性审查只是走程序，审查意见没有指出任何违法条款，也没有建议删除什么。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审查意见原文写着“禁止家属及当事人取样、拍照，与上位法冲突，建议删除”，审查人就是你。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: shock
+                text: 我……我当时只是科员，写的是建议。
+        rules:
+          - statement: t10_qi1_s1
+            evidence: e71_demo_signoff_notice
+            turnabout: B-R62
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这不是内部参考，是省应急厅正式印发的规范性文件：省应急办〔2010〕42 号明文要求“各市县参照执行”，第 2 条规定未经工作组批准不得取样、拍照，签发人齐明远！
+              - type: narration
+                text: >-
+                  投影展开印发通知与示范文本：文件抬头省应急厅，文号省应急办〔2010〕42 号；
+                  齐明远签发表格、印发日期 2010-06-18；第 2 条“先定性、先封存，未经批准不得取样、拍照”。
+                  页脚批注“按此文本办，不要留下个人意见”。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: shock
+                text: 文件是正式印发的，可“参照执行”不等于强制……
+              - type: dialogue
+                speaker: linche
+                text: 一份要求各市县参照执行、禁止取样拍照的省厅文件，不能用“内部参考”四个字把责任推给下面抄文件的人。
+            wrongText: 齐明远说示范文本只是内部参考；印发通知由他签发，明文要求各市县参照执行并限制取样拍照。
+            penalty: 1
+          - statement: t10_qi1_s2
+            evidence: e77_guideline_2026_draft
+            reply:
+              - type: narration
+                text: >-
+                  投影并列 2010 示范文本与 2026 指引草案：
+                  2010“先定性、先封后报、专项代缴、统一口径”；
+                  2026“风险定性、现场管控、救助代偿、统一发布”。四步顺序、功能完全对应，只是换了词。
+                  草案起草说明却写“不沿用 2010 文本”。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sweat
+                text: 文字改写是法规处的技术工作……
+              - type: dialogue
+                speaker: linche
+                text: 技术工作改的是词，留下的是同一套责任转移顺序。
+            wrongText: 齐明远说 2026 指引四步都是新提法；草案四步与 2010 示范文本逐项对应，只是换词。
+            penalty: 1
+          - statement: t10_qi1_s3
+            evidence: e78_legality_review_2010
+            reply:
+              - type: narration
+                text: >-
+                  2010-06-12 合法性审查意见：“第 2 条禁止家属及当事人取样、拍照，与《行政强制法》及事故调查条例冲突，建议删除。”
+                  审查人闻立平；齐明远 2010-06-15 批示“先按试行稿印发，审查意见存档，不随文下发”。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 审查意见确实写了“冲突，建议删除”。齐厅长批示先试行，我就把意见存了档。
+              - type: dialogue
+                speaker: linche
+                text: 你写的不是空话，是被批示压下去的那一页。
+            wrongText: 闻立平说审查意见没指出违法条款；审查意见明确写“与上位法冲突，建议删除”，齐明远批示先试行、不随文下发。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传闻立平、齐明远。核对 2026 年指引草案的合法性审查与四步来源。
+      - type: testimony
+        id: t10_wen1
+        title: 闻立平、齐明远的证言 · 2026 指引是新提法
+        speaker: wen_liping
+        health: 5
+        consult: 2026 指引草案四步与 2010 示范文本一一对应；合法性审查表经办人就是闻立平本人。
+        witnesses:
+          - { id: wen_liping, name: 闻立平 }
+          - { id: qi_mingyuan, name: 齐明远 }
+        intro:
+          - type: narration
+            text: 闻立平把 2026 年指引草案放在面前，手指一直压着“起草人”一栏。齐明远靠回椅背，没有再看他。
+        statements:
+          - id: t10_wen1_s1
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2026 年指引的四步是“风险定性、现场管控、救助代偿、统一发布”，属于新提法，没有参照 2010 年示范文本。
+            reactions:
+              - speaker: qi_mingyuan
+                emotion: normal
+                text: 新形势要有新表述，不能老抄旧文件。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 这四步和 2010 年“先定性、先封后报、专项代缴、统一口径”逐项对应，为什么连顺序都不变？
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sweat
+                text: 四步顺序是……是写作习惯。
+          - id: t10_wen1_s2
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 2026 年指引附的合法性审查是独立完成的，不是闻立平自己填的；审查结论是“合法”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合法性审查表的经办人签名就是闻立平，审查意见也只有一句“合法”，没有引用任何上位法。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: angry
+                text: 法规处自己审自己，程序上没问题。
+          - id: t10_wen1_s3
+            witness: wen_liping
+            speaker: wen_liping
+            text: 我 2026 年起草时没看过 2010 年示范文本，也没看过合法性审查意见。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2010 年合法性审查意见上的审查人签名，就是你闻立平。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: shock
+                text: 我……我参与过 2010 年审查，但那时候只是科员。
+        rules:
+          - statement: t10_wen1_s1
+            evidence: e77_guideline_2026_draft
+            turnabout: B-R63
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这不是新提法，是 2010 年示范文本换词：先定性改成风险定性，先封后报改成现场管控，专项代缴改成救助代偿，统一口径改成统一发布；第 9 条、第 14 条仍然限制取样和采访！
+              - type: narration
+                text: >-
+                  投影并列两份文本：《应急善后示范文本（试行）》与《鹭港市突发事件善后处置工作指引（2026 修订版）》。
+                  2010 四步与 2026 四步逐项连线；2026 第 9 条“未经指挥部批准不得取样、拍照”，
+                  第 14 条“未经批准不得接受采访、发布信息”；起草人闻立平，审核顾问乔振邦。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: shock
+                text: 我是按齐厅长要求改的词……他说四步不能丢，只换封面和说法。
+              - type: dialogue
+                speaker: linche
+                text: 换了封面，没换顺序；换了词，没换责任往下传的方向。
+            wrongText: 闻立平说 2026 指引四步是新提法；草案四步与 2010 示范文本逐项对应，仍保留限制取样和统一发布。
+            penalty: 1
+          - statement: t10_wen1_s2
+            evidence: e77_guideline_2026_draft
+            reply:
+              - type: narration
+                text: >-
+                  2026 指引草案所附合法性审查表：审查结论“合法”，经办人闻立平，
+                  审查依据栏空白；草案同时列乔振邦为审核顾问、闻立平为起草人。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sweat
+                text: 法规处人手少，程序简化了一点……
+              - type: dialogue
+                speaker: linche
+                text: 简化的是审查，保留的是限制取样和统一发布的条款。
+            wrongText: 齐明远说合法性审查是独立完成；审查表经办人就是起草人闻立平，依据栏空白。
+            penalty: 1
+          - statement: t10_wen1_s3
+            evidence: e78_legality_review_2010
+            reply:
+              - type: narration
+                text: >-
+                  2010 年合法性审查意见审查人签名闻立平；审查意见明确写“建议删除禁止取样拍照条款”。
+                  齐明远批示“先按试行稿印发，审查意见存档，不随文下发”。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 我看过那份审查意见，也签过字。2010 年我删不掉条款，2026 年我又把它换了个名字写回去。
+              - type: dialogue
+                speaker: linche
+                text: 你不是没看过，你是看过之后仍然把“禁止取样”写进了新版。
+            wrongText: 闻立平说没看过 2010 审查意见；审查人签名就是他本人，意见明确建议删除禁止取样条款。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传宋雅琴、林小满。核对 2025 年 12 月东港十二户复审申请的签收与退回记录。
+      - type: testimony
+        id: t10_song1
+        title: 宋雅琴、林小满的证言 · 省信访局没有收到复审申请
+        speaker: song_yaqin
+        health: 5
+        consult: 登记单 XF-2025-1203 签收日期 2025-12-03，批“不予受理，转市府办稳控”；台账列十二户为重点稳控对象。
+        witnesses:
+          - { id: song_yaqin, name: 宋雅琴 }
+          - { id: lin_xiaoman, name: 林小满 }
+        intro:
+          - type: narration
+            text: 宋雅琴抱着一只蓝色文件夹走上证人席，林小满坐在她右侧。林小满把一张泛黄的周海照片放在台面上。
+        statements:
+          - id: t10_song1_s1
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 省信访局从未收到东港十二户 2025 年的复审申请，也没有寄过什么退回回执。
+            reactions:
+              - speaker: lin_xiaoman
+                emotion: angry
+                text: 我亲手把材料递进窗口的！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 这张编号 XF-2025-1203 的登记单，签收日期 2025-12-03，经办人签名是你宋雅琴。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sweat
+                text: 可能……是窗口收件后没录进系统？
+          - id: t10_song1_s2
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 我们递交的复审申请大概被弄丢了，所以一直没人受理，我们也没拿到任何书面回执。
+            reactions:
+              - speaker: song_yaqin
+                emotion: normal
+                text: 对，应该是寄丢了。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 回执不是丢了：登记单写着 2025-12-05 寄出退回回执，但家属签收栏空白；办理意见写“不予受理，转市府办稳控”。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: shock
+                text: 他们不是没收到，是收到以后直接退回了？
+          - id: t10_song1_s3
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 省信访局没有把东港家属列为重点稳控对象，台账只是普通来信登记。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 附页《重点人员包保表》写着东港十二户 12 名，包保到户，不得进京赴省，不得接受媒体采访。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 那是按上级要求做的包保……
+        rules:
+          - statement: t10_song1_s1
+            evidence: e72_review_petition_receipt
+            turnabout: B-R64
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！登记单编号 XF-2025-1203：2025-12-03 签收东港十二户复审申请，联络人林小满；办理意见“事故已终结，不予受理，转鹭港市府办做好稳控”，经办人宋雅琴，回执 2025-12-05 寄出！
+              - type: narration
+                text: >-
+                  投影展开登记单：来信人十二户；签收日期 2025-12-03；办理意见“不予受理，转市府办稳控”；
+                  经办人宋雅琴；退回回执寄出日期 2025-12-05；家属签收栏空白。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 我收过。可领导说事故已经终结，不能受理，只能转稳控。
+              - type: dialogue
+                speaker: linche
+                text: 你们不是没收到，是收到后把一扇依法打开的门直接关成了“稳控”。
+            wrongText: 宋雅琴说从未收到复审申请；登记单证明 2025-12-03 签收并由她经办批“不予受理，转市府办稳控”。
+            penalty: 1
+          - statement: t10_song1_s2
+            evidence: e72_review_petition_receipt
+            reply:
+              - type: narration
+                text: >-
+                  登记单办理意见栏写明“事故已终结，不予受理，转鹭港市府办做好稳控”；
+                  退回回执寄出日期 2025-12-05，家属签收栏空白。申请不是弄丢，是被签收后决定不受理。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 所以我们等的不是邮包，是一张早就写好的“不予受理”。
+              - type: dialogue
+                speaker: linche
+                text: 不是丢了，是被退回了；而退回的理由，正是把“已结案”当成了拒绝复审的挡箭牌。
+            wrongText: 林小满以为申请被弄丢；登记单显示省信访局签收后批“不予受理，转市府办稳控”，回执家属未签收。
+            penalty: 1
+          - statement: t10_song1_s3
+            evidence: e73_petition_suppression_ledger
+            reply:
+              - type: narration
+                text: >-
+                  《复查复核处来信办理台账（2025 年 12 月）》第 47 行：东港十二户复审申请，办理状态“已办结（不予受理）”，稳控等级“重点”。
+                  附页《重点人员包保表》列东港十二户 12 名，包保责任人宋雅琴等；备注“包保到户，不得进京赴省，不得接受媒体采访”。
+                  页眉批示：“按息访协议办，注意方式方法。”签名字迹与齐明远一致。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 台账上确实写着“重点”。包保表是我签的，批示是齐厅长的。
+              - type: dialogue
+                speaker: linche
+                text: 这不是普通来信登记，这是把十二户依法申请复审的人当成了要被包保的“重点对象”。
+            wrongText: 宋雅琴说台账只是普通来信登记；台账与包保表将东港十二户列为“重点稳控对象 12 名”，要求不得进京赴省。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传林小满、林秀琴。核对东港十二户签署的补助协议与互助金来源。
+      - type: testimony
+        id: t10_lin1
+        title: 林小满、林秀琴的证言 · 我们签的是普通补助协议
+        speaker: lin_xiaoman
+        health: 5
+        consult: 协议书第 3、5、6 条要求放弃复议诉讼、不得受访披露；互助金 300 万来自鹭港化工安全整改专项。
+        witnesses:
+          - { id: lin_xiaoman, name: 林小满 }
+          - { id: lin_xiuqin, name: 林秀琴 }
+        intro:
+          - type: narration
+            text: 林小满把一沓按着红手印的纸放在证人席上，林秀琴坐在她旁边，手里攥着周海留下的旧手帕。
+        statements:
+          - id: t10_lin1_s1
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 我们签的是普通善后补助协议，里面没有放弃复议、诉讼，也没有不得接受采访的条款。
+            reactions:
+              - speaker: lin_xiuqin
+                emotion: sad
+                text: 当时他们只催我们按手印，没念给我们听。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 协议第 3 条写放弃复议、诉讼，第 5 条写不得再提货舱、取样、不得接受采访，第 6 条写违约退还全部补助。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: shock
+                text: 我们按手印时，他们只说是领补助的登记表。
+          - id: t10_lin1_s2
+            witness: lin_xiuqin
+            speaker: lin_xiuqin
+            text: 25 万元是东港渔业安全互助金自己出的，跟鹭港化工和安泰没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 互助金流水显示 2010-05-11 收到鹭港化工“安全整改专项”转入 300 万元，正好覆盖十二户每户 25 万元。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: shock
+                text: 那……那他们为什么说是渔民互助？
+          - id: t10_lin1_s3
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 当年没人要求我们签息访承诺，我们只签了一张领款收据。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 这份联名撤回声明写着：领取补助、工牌、骨灰时，被告知不签息访承诺就不给办理。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 是。死亡证明和骨灰都在他们手里，我们不敢不签。
+        rules:
+          - statement: t10_lin1_s1
+            evidence: e74_subsidy_visiting_agreement
+            turnabout: B-R65
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这不是普通补助协议：第 3 条要求领款人放弃申请复议、提起诉讼及要求重新鉴定的权利；第 5 条禁止再提货舱、取样、接受采访或披露协议；第 6 条违约要退还全部补助并承担违约金！
+              - type: narration
+                text: >-
+                  投影展开《东港沉船事故善后补助及息访协议书》标准文本：
+                  第 1 条补助 25 万元；第 3 条放弃复议诉讼；第 5 条不得受访披露；第 6 条违约退还；
+                  模板编号 LH-SH-2010-01；末尾十二户手印。
+                  与 2010 年维稳考核表第 12 项“息访率、协议签订率与下一年度专项资金分配挂钩”并排展示。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 我们签下的是周海的死亡证明和骨灰，不是放弃追问的权利。
+              - type: dialogue
+                speaker: linche
+                text: 这份协议把“补助”写成了交换条件：领钱就不能复议、不能起诉、不能说话。它不是善后，是息访。
+            wrongText: 林小满说协议没有限制条款；协议第 3、5、6 条要求放弃复议诉讼、不得受访披露，违约退还补助。
+            penalty: 1
+          - statement: t10_lin1_s2
+            evidence: e76_donggang_mutual_aid_ledger
+            reply:
+              - type: narration
+                text: >-
+                  东港渔业安全互助金流水：2010-05-11 收款 300 万元，付款方鹭港化工集团，摘要“安全整改专项”；
+                  2010-05 至 2011-01 发放东港十二户补助 12×25 万元＝300 万元；
+                  账页背面批示“互助金名义发放，不写企业名”。
+              - type: dialogue
+                speaker: lin_xiuqin
+                emotion: sad
+                text: 原来我们领的不是渔民互助，是那家企业的钱。
+              - type: dialogue
+                speaker: linche
+                text: 用互助金的名义发，是为了让十二户以为这钱干净；不写企业名，是为了让企业永远不必承认。
+            wrongText: 林秀琴说 25 万是渔民互助金；流水显示 300 万来自鹭港化工安全整改专项，正好覆盖十二户每户 25 万元。
+            penalty: 1
+          - statement: t10_lin1_s3
+            evidence: e80_revocation_declaration
+            reply:
+              - type: narration
+                text: >-
+                  《撤回息访承诺及补助协议声明》：“当年领取补助、工牌、骨灰时，被告知不签息访承诺就不给办理；
+                  我们不是自愿放弃复议、诉讼和受访。现撤回所有在胁迫下签署的息访承诺与补助协议，要求恢复调查与追责。”
+                  末尾六案家属手印；联络人林小满、林秀琴；见证人林海生。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 我们不是没签过息访承诺，是不签就拿不到死亡证明、工牌和骨灰。
+              - type: dialogue
+                speaker: linche
+                text: 一张领款收据背后，是一份用亲人的死亡证明换来的闭嘴承诺。
+            wrongText: 林小满说只签了领款收据；联名撤回声明写明不签息访承诺就不给死亡证明、工牌和骨灰。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传闻立平、齐明远。核对 2010 年合法性审查意见的下发与批示。
+      - type: testimony
+        id: t10_wen2
+        title: 闻立平、齐明远的证言 · 合法性审查只是内部意见
+        speaker: wen_liping
+        health: 5
+        consult: 2010 年合法性审查意见建议删除禁止取样条款，齐明远批示“先按试行稿印发，审查意见存档，不随文下发”。
+        witnesses:
+          - { id: wen_liping, name: 闻立平 }
+          - { id: qi_mingyuan, name: 齐明远 }
+        intro:
+          - type: narration
+            text: 闻立平再次与齐明远同席。书记员把 2010 年合法性审查意见原件放到投影台上，闻立平看了一眼日期，低下头。
+        statements:
+          - id: t10_wen2_s1
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2010 年合法性审查意见只是内部意见，没有法律效力，不能说明厅里明知“禁止取样”违法。
+            reactions:
+              - speaker: qi_mingyuan
+                emotion: normal
+                text: 内部意见只是参考，最终签发是集体决定。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审查意见明确建议删除“禁止取样拍照”，齐明远批示“先按试行稿印发，审查意见存档，不随文下发”，这不是明知违法仍推行吗？
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sweat
+                text: 我……我当时只负责写意见。
+          - id: t10_wen2_s2
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 我不记得见过这份合法性审查意见，签发 2010 年示范文本只是例行程序。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 这份审查意见上有你 2010-06-15 的批示签名：“先按试行稿印发，审查意见存档，不随文下发；注意影响。”
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: shock
+                text: 那……那是办公室拟的批示，我只签了字。
+          - id: t10_wen2_s3
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2026 年指引起草过程中没有请乔振邦参与，也没有照 2010 年文本改词。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2026 年 10 月内部会议录音里，齐明远说“换词不换顺序”“乔老师那边照旧挂审核顾问”，还让你们法规处自己写“合法”。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 是。我按齐厅长的要求把四步换了词，乔振邦挂审核顾问。
+        rules:
+          - statement: t10_wen2_s1
+            evidence: e78_legality_review_2010
+            turnabout: B-R66
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！审查意见白纸黑字写着“禁止家属及当事人取样、拍照，与《行政强制法》《生产安全事故报告和调查处理条例》冲突，建议删除”；齐明远批示“先按试行稿印发，审查意见存档，不随文下发”——这不是不知情，是明知违法仍决定试行！
+              - type: narration
+                text: >-
+                  投影展开 2010 年合法性审查意见：审查日期 2010-06-12，审查人闻立平；
+                  审查结论“与上位法冲突，建议删除第 2 条禁止取样拍照”。
+                  齐明远 2010-06-15 批示：“先按试行稿印发，审查意见存档，不随文下发；注意影响。”
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 意见是我写的，批示是齐厅长签的。厅里知道条款违法，但还是决定先试行。
+              - type: dialogue
+                speaker: linche
+                text: 所以 2010 年不是不懂法，是把违法条款当成“试行”的效率成本。
+            wrongText: 闻立平说合法性审查只是内部意见；审查意见明确建议删除禁止取样条款，齐明远批示先试行、不随文下发。
+            penalty: 1
+          - statement: t10_wen2_s2
+            evidence: e78_legality_review_2010
+            reply:
+              - type: narration
+                text: >-
+                  审查意见原件的批示栏有齐明远 2010-06-15 签名及批示：“先按试行稿印发，审查意见存档，不随文下发；注意影响。”
+                  笔迹与齐明远 2010 年印发通知签发签名一致。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sweat
+                text: 我签过字。可那是为了尽快稳定家属情绪……
+              - type: dialogue
+                speaker: linche
+                text: 你签下的不是稳定，是把“建议删除”的违法条款继续发给各市县参照执行。
+            wrongText: 齐明远说不记得见过审查意见；审查意见上有他 2010-06-15 的批示签名，要求先试行、审查意见不随文下发。
+            penalty: 1
+          - statement: t10_wen2_s3
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：
+                  齐明远：“2010 年那套四步不能丢。换词不换顺序，只要定性在前，责任就在下面。乔老师那边照旧挂审核顾问……”
+                  宋雅琴：“东港十二户的复审申请先压住，等新指引出来，就没人再提 2010 年了……”
+                  闻立平问合法性审查怎么写，齐明远答：“你们法规处自己出，写合法就行。”
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 录音里的话是真的。我按齐厅长要求改了词，也把乔振邦挂成审核顾问。
+              - type: dialogue
+                speaker: linche
+                text: 所以 2026 年指引不是重新起草，是把 2010 年四步重新包装后再发一次。
+            wrongText: 闻立平说 2026 年起草未请乔振邦、未照 2010 文本改词；内部录音显示齐明远要求换词不换顺序、乔振邦照旧挂审核顾问。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传宋雅琴、齐明远。核对省信访维稳考核评分表与东港复审台账。
+      - type: testimony
+        id: t10_song2
+        title: 宋雅琴、齐明远的证言 · 复审申请按程序办结
+        speaker: song_yaqin
+        health: 5
+        consult: 考核评分表把“进京赴省上访一票否决”和“零上访加分”写进制度；台账将十二户列为重点稳控对象；互助金另列息访奖励 18 万元。
+        witnesses:
+          - { id: song_yaqin, name: 宋雅琴 }
+          - { id: qi_mingyuan, name: 齐明远 }
+        intro:
+          - type: narration
+            text: 宋雅琴把考核评分表放在台面上，齐明远坐在她左侧。书记员展开台账附页，旁听席上的林小满攥紧了手中的照片。
+        statements:
+          - id: t10_song2_s1
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 省信访局处理东港复审申请没有考核压力，不存在什么“零上访”指标。
+            reactions:
+              - speaker: qi_mingyuan
+                emotion: normal
+                text: 信访考核是常规工作，不是针对东港。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 考核评分表第 4 项“进京赴省上访一票否决”，第 9 项“事故零上访、无立案、无曝光加 5 分”，第 12 项“息访率与下一年度专项资金分配挂钩”。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sweat
+                text: 那……那是省里的统一评分表。
+          - id: t10_song2_s2
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 我们只是按已签的息访协议做维稳，不是为了截访，也没有拿过什么专项奖励。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 东港互助金账上另列“维稳工作经费”“息访奖励”18 万元，收款方就是市信访局维稳专户。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sweat
+                text: 那是……互助金自愿支持的维稳经费。
+          - id: t10_song2_s3
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 台账里没有“重点稳控”字样，东港十二户只是普通来信人。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 台账附页《重点人员包保表》写东港十二户 12 名，稳控等级“重点”，包保到户，不得进京赴省、不得接受媒体采访。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 我签了包保表。局里要求重点人员一个都不能进京。
+        rules:
+          - statement: t10_song2_s1
+            evidence: e75_stability_scorecard
+            turnabout: B-R67
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！省信访维稳目标考核评分表白纸黑字：进京赴省上访一票否决；事故善后零上访、无立案、无媒体曝光加 5 分；息访率、协议签订率与下一年度专项资金分配挂钩！你们压住的不是申请，是考核表上的一票否决！
+              - type: narration
+                text: >-
+                  投影展开《省信访维稳目标考核评分表（2010—2026）》：
+                  第 4 项一票否决；第 9 项零上访、无立案、无曝光加 5 分；
+                  第 12 项息访率、协议签订率与专项资金分配挂钩；表脚“2010 年 6 月修订”，审核人齐明远。
+                  与登记单“不予受理，转市府办稳控”、台账“重点”并排展示。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 只要东港十二户进京，我们处一年考核就完了。所以我只能把申请压下来。
+              - type: dialogue
+                speaker: linche
+                text: 这份考核表把“依法受理”变成了“零上访”，把家属的申诉变成了干部的一票否决。
+            wrongText: 宋雅琴说没有考核压力；评分表规定进京赴省上访一票否决，零上访、无立案、无曝光加分，息访率与专项资金挂钩。
+            penalty: 1
+          - statement: t10_song2_s2
+            evidence: e76_donggang_mutual_aid_ledger
+            reply:
+              - type: narration
+                text: >-
+                  东港渔业安全互助金流水另列“维稳工作经费”“息访奖励”18 万元，
+                  收款方市信访局维稳专户；账页背面批示“互助金名义发放，不写企业名”。
+                  与 2010—2026 年维稳考核评分表“息访率与专项资金分配挂钩”对应。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sad
+                text: 那 18 万是考核奖励的一部分，不是我们个人拿的……
+              - type: dialogue
+                speaker: linche
+                text: 不是个人拿的，却让整个部门从“压住申请”里得到经费和考核分数。
+            wrongText: 齐明远说维稳没有专项奖励；互助金账上列支 18 万元维稳工作经费、息访奖励到市信访局维稳专户。
+            penalty: 1
+          - statement: t10_song2_s3
+            evidence: e73_petition_suppression_ledger
+            reply:
+              - type: narration
+                text: >-
+                  台账序号 47：东港十二户复审申请，稳控等级“重点”；
+                  附页《重点人员包保表》列东港十二户 12 名，包保责任人宋雅琴等，
+                  备注“包保到户，不得进京赴省，不得接受媒体采访”；页眉批示“按息访协议办”。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 台账里确实写着“重点”。我签了字，也按包保表做了。
+              - type: dialogue
+                speaker: linche
+                text: 不是普通来信人，是被你们写成“重点”的申请人。申请被压住，你们的考核就保住了。
+            wrongText: 宋雅琴说台账没有“重点稳控”字样；台账与包保表将东港十二户列为重点稳控对象，包保到户、不得进京赴省。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传方岚、林海生。核对东港渔业安全互助金的资金来源与 2010 年安全整改专项支出。
+      - type: testimony
+        id: t10_fund1
+        title: 方岚、林海生的证言 · 互助金是渔民自己的钱
+        speaker: fang_lan
+        health: 5
+        consult: 互助金流水 300 万来自鹭港化工“安全整改专项”，另有 18 万维稳经费、息访奖励流向市信访局维稳专户。
+        witnesses:
+          - { id: fang_lan, name: 方岚 }
+          - { id: lin_haisheng, name: 林海生 }
+        intro:
+          - type: narration
+            text: 方岚穿着旧西装走上证人席，林海生拄着拐杖坐在她右侧。书记员把互助金流水与 2010 年安全整改专项账页并排放在投影台上。
+        statements:
+          - id: t10_fund1_s1
+            witness: fang_lan
+            speaker: fang_lan
+            text: 鹭港化工与东港渔业安全互助金没有任何资金往来，25 万元补助是渔民互助金自己出的。
+            reactions:
+              - speaker: lin_haisheng
+                emotion: normal
+                text: 我们也一直以为是渔民自己凑的钱。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 互助金流水显示 2010-05-11 收款 300 万元，付款方鹭港化工集团，摘要“安全整改专项”，正好覆盖十二户每户 25 万元。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那……那是集团拨付的互助支持款。
+          - id: t10_fund1_s2
+            witness: lin_haisheng
+            speaker: lin_haisheng
+            text: 互助金账上只有发给十二户的 300 万元补助，没有别的支出。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 流水里还列支“维稳工作经费”“息访奖励”18 万元，收款方市信访局维稳专户。
+              - type: dialogue
+                speaker: lin_haisheng
+                emotion: shock
+                text: 原来我们十二户的命，还养出了 18 万息访奖励。
+          - id: t10_fund1_s3
+            witness: fang_lan
+            speaker: fang_lan
+            text: 2010 年公司“安全整改专项”只用于环保设备采购，没有东港善后支出。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 同一本账里，2010-05-11 安全整改专项转出 300 万元到东港渔业安全互助金，摘要就是东港善后补助。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sad
+                text: 科目写着“安全整改专项”，摘要写着“东港善后”。我签过付款审批。
+        rules:
+          - statement: t10_fund1_s1
+            evidence: e76_donggang_mutual_aid_ledger
+            turnabout: B-R68
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！互助金流水第一笔就是 2010-05-11 鹭港化工集团转入 300 万元，摘要“安全整改专项”；随后发放东港十二户 12×25 万元正好 300 万。互助金不是渔民自己凑的，是鹭港化工的善后预算！
+              - type: narration
+                text: >-
+                  投影展开互助金银行流水与收支账：
+                  2010-05-11 收款 300 万元，付款方鹭港化工集团，摘要“安全整改专项”；
+                  2010-05 至 2011-01 发放十二户 12×25 万元＝300 万元；
+                  另列“维稳工作经费”“息访奖励”18 万元至市信访局维稳专户；
+                  账页背面批示“互助金名义发放，不写企业名”。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sad
+                text: 是我经办转的。陆董说用互助金的名义发，家属才不会觉得是封口费。
+              - type: dialogue
+                speaker: linche
+                text: 用渔民互助的名义，把企业的 300 万洗成补助；再从那笔钱里切出 18 万，给压住申请的人发奖励。
+            wrongText: 方岚说鹭港化工与互助金没有资金往来；流水显示 300 万来自鹭港化工安全整改专项，正好发放十二户每户 25 万元。
+            penalty: 1
+          - statement: t10_fund1_s2
+            evidence: e76_donggang_mutual_aid_ledger
+            reply:
+              - type: narration
+                text: >-
+                  互助金流水除十二户 300 万元补助外，另列“维稳工作经费”“息访奖励”18 万元，
+                  收款方市信访局维稳专户；账页背面批示“互助金名义发放，不写企业名”。
+              - type: dialogue
+                speaker: lin_haisheng
+                emotion: sad
+                text: 补助之外还有 18 万维稳奖励。我一直在想，为什么他们那么怕我们再提货舱。
+              - type: dialogue
+                speaker: linche
+                text: 因为你们每提一次货舱，考核表上就少一分，维稳专户里就少一笔。
+            wrongText: 林海生说互助金只有 300 万补助；流水还列支 18 万元维稳工作经费、息访奖励到市信访局维稳专户。
+            penalty: 1
+          - statement: t10_fund1_s3
+            evidence: e76_donggang_mutual_aid_ledger
+            reply:
+              - type: narration
+                text: >-
+                  互助金 2010-05-11 收款摘要“安全整改专项”；付款方鹭港化工集团；
+                  2010-05 至 2011-01 发放东港十二户补助 12×25 万元＝300 万元；
+                  账页背面批示“互助金名义发放，不写企业名”。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sad
+                text: 安全整改专项在账上不只是环保设备。东港那 300 万，摘要写的就是善后补助。
+              - type: dialogue
+                speaker: linche
+                text: 一笔写在“安全整改专项”里的钱，最后变成了十二户的补助、十八万的息访奖励和一份不再追责的协议。
+            wrongText: 方岚说安全整改专项只用于环保采购；同一本账里 2010-05-11 就向互助金转出 300 万元，用于东港善后补助。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 今天庭审到此。明天上午继续审理 2026 年指引草案、内部会议录音、国家赔偿息访样表，并进行最终辩论。
+      - type: dialogue
+        speaker: liang_suqin
+        fx: gavel
+        text: 现在休庭。
+      - type: goto
+        scene: trial10_day2
+  - id: trial10_day2
+    title: 第十章·庭审第 2 天 · 模板的下一页
+    music: turnabout
+    background: court
+    day: 27
+    location: 省高院 · 再审复审庭
+    turnabout: B-R75
+    steps:
+      - type: narration
+        text: >-
+          【第十章·庭审第 2 天】省高院再审复审庭外的台阶上摆着东港十二户的十二张判决书复印件。
+          林小满把一只旧铁盒交给书记员，里面是周海的家书、十二户手印和 2026 年国家赔偿息访样表。
+          梁素琴敲下法槌，宣布进入最后一轮证据调查。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 继续开庭。传宋雅琴、林小满，核对东港十二户签署息访承诺时的真实情况。
+      - type: testimony
+        id: t10_song3
+        title: 宋雅琴、林小满的证言 · 息访承诺是家属自愿签的
+        speaker: song_yaqin
+        health: 5
+        consult: 六案家属联名撤回声明写明：不签息访承诺就不给死亡证明、工牌和骨灰；包保表列十二户 12 名。
+        witnesses:
+          - { id: song_yaqin, name: 宋雅琴 }
+          - { id: lin_xiaoman, name: 林小满 }
+        intro:
+          - type: narration
+            text: 宋雅琴和林小满再次同席。林小满把周海的死亡证明复印件推到台面中央，纸上“补助协议签收”一栏被红笔圈出。
+        statements:
+          - id: t10_song3_s1
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 东港十二户签息访承诺是自愿的，没人拿死亡证明和补助胁迫他们。
+            reactions:
+              - speaker: lin_xiaoman
+                emotion: angry
+                text: 不签就不给死亡证明，这也叫自愿？
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 这份六案家属联名撤回声明写着：领取补助、工牌、骨灰时，被告知不签息访承诺就不给办理。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sweat
+                text: 那是经办人员工作方法简单，不是胁迫。
+          - id: t10_song3_s2
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 签协议时他们念过放弃复议和不得受访的条款，我们是在听明白后自愿按的手印。
+            reactions:
+              - speaker: song_yaqin
+                emotion: normal
+                text: 对，我们是逐条说明的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 联名声明里写的是：当时只被告知不签就不给办理，没人念过第 3 条、第 5 条。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 他们只翻到最后一页让我们按手印。周海的死亡证明压在协议下面。
+          - id: t10_song3_s3
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 省信访局在 2025 年 12 月没有对东港十二户采取包保措施，也没有阻止他们离开。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 《重点人员包保表》写着东港十二户 12 名，包保责任人宋雅琴等，备注“包保到户，不得进京赴省，不得接受媒体采访”。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 包保表是我签的。他们来一趟省城，我们就要被问责一次。
+        rules:
+          - statement: t10_song3_s1
+            evidence: e80_revocation_declaration
+            turnabout: B-R69
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！六案家属联名撤回声明写得清清楚楚：当年领取补助、工牌、骨灰时，被告知不签息访承诺就不给办理；他们不是自愿放弃复议、诉讼和受访，现撤回所有在胁迫下签署的承诺与协议！
+              - type: narration
+                text: >-
+                  投影展开《撤回息访承诺及补助协议声明》：
+                  “不签息访承诺就不给办理；我们不是自愿放弃复议、诉讼和受访。”
+                  末尾六案家属手印，联络人林小满、林秀琴，见证人林海生。
+                  与死亡证明复印件“补助协议签收”红圈并列展示。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 我们确实用死亡证明和骨灰催过签字。协议不签，补助就发不下去，考核也过不了。
+              - type: dialogue
+                speaker: linche
+                text: 把亲人的死亡证明扣在协议下面，让家属按手印，这不是自愿，是拿最后的尊严做交换。
+            wrongText: 宋雅琴说十二户自愿签息访承诺；六案家属撤回声明写明不签就不给死亡证明、工牌和骨灰，签约系受胁迫。
+            penalty: 1
+          - statement: t10_song3_s2
+            evidence: e74_subsidy_visiting_agreement
+            reply:
+              - type: narration
+                text: >-
+                  《东港沉船事故善后补助及息访协议书》第 3 条放弃复议、诉讼及重新鉴定；
+                  第 5 条不得再提货舱、取样，不得接受媒体采访或披露协议内容；第 6 条违约退还全部补助并承担违约金。
+                  模板编号 LH-SH-2010-01，末尾十二户手印。
+                  联名撤回声明则写明：他们按手印时只被告知不签就不给办理。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: sad
+                text: 他们没给我们时间读。死亡证明在桌上，我们只想先把周海领回家。
+              - type: dialogue
+                speaker: linche
+                text: 没有说明的限制条款仍然有效，这样的“自愿”只是把手印当成了盖章。
+            wrongText: 林小满说签协议时听懂了条款；撤回声明和协议模板证明家属只被告知不签不给办理，限制条款未逐条说明。
+            penalty: 1
+          - statement: t10_song3_s3
+            evidence: e73_petition_suppression_ledger
+            reply:
+              - type: narration
+                text: >-
+                  《复查复核处来信办理台账（2025 年 12 月）》附页《重点人员包保表》：
+                  东港十二户 12 名，稳控等级“重点”，包保责任人宋雅琴等；
+                  备注“包保到户，不得进京赴省，不得接受媒体采访”；页眉批示“按息访协议办”。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 我们不是怕他们来省城，是怕他们进京。一进京，处里全年的考核就没了。
+              - type: dialogue
+                speaker: linche
+                text: 于是十二户被写成包保对象，申请被写成稳控任务，法律程序被写成“不得进京”。
+            wrongText: 宋雅琴说没有对十二户采取包保措施；台账附页包保表列十二户 12 名为重点稳控对象，包保到户、不得进京赴省。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传齐明远、闻立平、乔振邦。核对 2026 年指引草案的起草与审核顾问。
+      - type: testimony
+        id: t10_qi2
+        title: 齐明远、闻立平、乔振邦的证言 · 2026 指引与 2010 文本无关
+        speaker: qi_mingyuan
+        health: 5
+        consult: 2026 指引草案把乔振邦列为审核顾问，四步顺序、禁止取样与统一发布条款原样保留；内部录音显示齐明远要求换词不换顺序。
+        witnesses:
+          - { id: qi_mingyuan, name: 齐明远 }
+          - { id: wen_liping, name: 闻立平 }
+          - { id: qiao_zhenbang, name: 乔振邦 }
+        intro:
+          - type: narration
+            text: 齐明远、闻立平与乔振邦三人同席。乔振邦穿着囚服，坐下前看了一眼闻立平，又把目光移向投影台上的 2026 年指引草案。
+        statements:
+          - id: t10_qi2_s1
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2026 指引起草说明写“不沿用 2010 文本”是我个人判断，齐明远没有授意，乔振邦也没有参与。
+            reactions:
+              - speaker: qi_mingyuan
+                emotion: normal
+                text: 起草是法规处的职责，我不干涉具体文字。
+              - speaker: qiao_zhenbang
+                emotion: normal
+                text: 我已经退休多年，和这份新指引没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 草案封面和起草说明写着“审核顾问：乔振邦（省应急管理学会）”，四步顺序与 2010 示范文本完全一致。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sweat
+                text: 挂名……只是挂名。
+          - id: t10_qi2_s2
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 我退休后只在学会挂名，没有参与 2026 指引起草，也没在内部会上定调。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2026 年 10 月内部会议录音里，你的原声说：“2010 年那套四步不能丢，换词不换顺序，只要定性在前，责任就在下面。”
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: shock
+                text: 那……那只是内部讨论，不是正式文件。
+          - id: t10_qi2_s3
+            witness: qiao_zhenbang
+            speaker: qiao_zhenbang
+            text: 2010 年示范文本只是我的内部参考，我没让它变成省厅正式文件。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 省应急办〔2010〕42 号印发通知由齐明远签发，要求各市县参照执行，第 2 条写明未经批准不得取样、拍照。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                emotion: sweat
+                text: 我写了文本，齐厅长签发了通知。我只管写，不管发。
+        rules:
+          - statement: t10_qi2_s1
+            evidence: e77_guideline_2026_draft
+            turnabout: B-R70
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！草案把乔振邦列为审核顾问，起草说明却写“不沿用 2010 文本”；四步顺序一字未改，第 9 条仍限制取样拍照，第 14 条仍限制采访发布。这不是与乔振邦无关，是 2010 模板换封面后继续进入政策供给！
+              - type: narration
+                text: >-
+                  投影展开 2026 年指引草案封面与 2010 年印发通知：
+                  2010 示范文本编写人乔振邦；2026 指引审核顾问乔振邦。
+                  2010 四步与 2026 四步逐项对应；2026 第 9 条“未经指挥部批准不得取样、拍照”，
+                  第 14 条“未经批准不得接受采访、发布信息”；内部录音中齐明远说“换词不换顺序”。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: shock
+                text: 是齐厅长让我把乔振邦挂审核顾问，说他的四步最稳。
+              - type: dialogue
+                speaker: linche
+                text: 第九章判了 2010 年的源头，2026 年这份草案还在把同一个作者请回来当顾问，把同一个四步继续往下发。
+            wrongText: 闻立平说乔振邦未参与、齐明远未授意；草案列乔振邦为审核顾问，四步与 2010 文本对应，录音显示齐明远要求换词不换顺序。
+            penalty: 1
+          - statement: t10_qi2_s2
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：
+                  齐明远原声：“2010 年那套四步不能丢。换词不换顺序，只要定性在前，责任就在下面。
+                  乔老师那边照旧挂审核顾问，新指引出来前，媒体先按统一口径打招呼……潮声那个叶蓁，新指引出来前不要接触。”
+                  宋雅琴原声：“东港十二户的复审申请先压住，等新指引出来，就没人再提 2010 年了……”
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sad
+                text: 录音里是我。我想着只要新指引出来，2010 年的判决就成旧闻了。
+              - type: dialogue
+                speaker: linche
+                text: 你想让时间盖住判决，可时间只会把模板的下一版印得更清楚。
+            wrongText: 齐明远说退休后未参与 2026 指引起草、未在会上定调；内部录音里他原声要求换词不换顺序、乔振邦挂审核顾问、媒体统一口径。
+            penalty: 1
+          - statement: t10_qi2_s3
+            evidence: e71_demo_signoff_notice
+            reply:
+              - type: narration
+                text: >-
+                  省应急办〔2010〕42 号《关于试行〈应急善后示范文本（试行）〉的通知》：
+                  抬头省应急厅，签发人齐明远，日期 2010-06-18；
+                  正文“请各市县参照执行”，第 2 条“未经工作组批准不得取样、拍照”；
+                  页脚批注“按此文本办，不要留下个人意见”。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                emotion: sad
+                text: 我写过很多文件，正式印发的不少。可这一份确实是我一字一句写的。
+              - type: dialogue
+                speaker: linche
+                text: 你说只管写不管发，可你写的每个字都被盖上了省厅公章，发到了六起事故的现场。
+            wrongText: 乔振邦说示范文本只是内部参考；省应急办〔2010〕42 号通知由齐明远正式签发，要求各市县参照执行并限制取样拍照。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传闻立平、齐明远。核对 2026 指引草案第 9 条、第 14 条与所附合法性审查。
+      - type: testimony
+        id: t10_wen3
+        title: 闻立平、齐明远的证言 · 2026 指引已删除禁止取样条款
+        speaker: wen_liping
+        health: 5
+        consult: 2026 指引草案第 9 条仍规定未经指挥部批准不得取样、拍照；合法性审查表由闻立平自填“合法”；录音中齐明远让法规处自己写合法。
+        witnesses:
+          - { id: wen_liping, name: 闻立平 }
+          - { id: qi_mingyuan, name: 齐明远 }
+        intro:
+          - type: narration
+            text: 书记员把 2026 指引草案第 9 条、第 14 条单独放大投影。闻立平低头看着桌上的“合法性审查表”，齐明远把双手压在桌沿。
+        statements:
+          - id: t10_wen3_s1
+            witness: wen_liping
+            speaker: wen_liping
+            text: 2026 年指引草案已经删除“禁止取样”条款，事故家属可以依法申请取样。
+            reactions:
+              - speaker: qi_mingyuan
+                emotion: normal
+                text: 起草说明写得很清楚，已经删除。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 草案第 9 条写着“未经指挥部批准不得取样、拍照”，这算删除吗？
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sweat
+                text: 那……那是现场管控的必要规定。
+          - id: t10_wen3_s2
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 2026 年指引起草前请省司法厅做过独立合法性审查，审查结论是合法。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合法性审查表经办人就是起草人闻立平；内部录音里你说“你们法规处自己出，写合法就行”。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: angry
+                text: 内部讨论不能当证据！
+          - id: t10_wen3_s3
+            witness: wen_liping
+            speaker: wen_liping
+            text: 草案还在内部征求意见，不会对外下发，也不会影响任何家属。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 录音里宋雅琴说“等新指引出来，就没人再提 2010 年了”，齐明远还说“新指引出来前，媒体先按统一口径打招呼”。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 我们已经在准备发文了。只是还没走完程序。
+        rules:
+          - statement: t10_wen3_s1
+            evidence: e77_guideline_2026_draft
+            turnabout: B-R71
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！起草说明谎称删除禁止取样条款，草案第 9 条却写着“现场管控，未经指挥部批准不得取样、拍照”；第 14 条还规定“未经批准不得接受采访、发布信息”。它没有删除，只是把“禁止”改成“未经批准”！
+              - type: narration
+                text: >-
+                  投影展开 2026 年指引草案：
+                  起草说明：“已删除禁止取样条款。”
+                  第 9 条：“现场管控，未经指挥部批准不得取样、拍照。”
+                  第 14 条：“统一发布，未经批准不得接受采访、发布信息。”
+                  第 12 条：“救助代偿由企业安全生产专项先行垫付。”
+                  起草人闻立平，审核顾问乔振邦。
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 我按齐厅长要求改成了“未经批准”。意思没变，只是听起来不那么像禁止。
+              - type: dialogue
+                speaker: linche
+                text: 把“不得”改成“未经批准不得”，删除的是诚实，留下的是同一道闸门。
+            wrongText: 闻立平说已删除禁止取样条款；草案第 9 条仍规定未经指挥部批准不得取样、拍照，第 14 条仍限制采访发布。
+            penalty: 1
+          - statement: t10_wen3_s2
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：
+                  闻立平：“那合法性审查怎么写？”
+                  齐明远：“你们法规处自己出，写合法就行。”
+                  草案所附合法性审查表经办人闻立平，审查依据栏空白，结论“合法”。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: sweat
+                text: 审查表是法规处走的流程，我只是……要求他们抓紧。
+              - type: dialogue
+                speaker: linche
+                text: 你要求的不是抓紧审查，是抓紧写“合法”。
+            wrongText: 齐明远说请省司法厅做过独立合法性审查；录音显示他让法规处自己写“合法”，审查表经办人就是起草人闻立平。
+            penalty: 1
+          - statement: t10_wen3_s3
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：
+                  宋雅琴：“东港十二户的复审申请先压住，等新指引出来，就没人再提 2010 年了；
+                  国家赔偿息访样表也按这思路，一次性化解。”
+                  齐明远：“新指引出来前，媒体先按统一口径打招呼……乔老师那边照旧挂审核顾问。”
+              - type: dialogue
+                speaker: wen_liping
+                emotion: sad
+                text: 我们不是不打算发，是等风头过了就发。发给各镇街、各国企，照样参照执行。
+              - type: dialogue
+                speaker: linche
+                text: 所以它不是一份没有影响的内部草稿，而是一份正在等待下发的下一版模板。
+            wrongText: 闻立平说草案只是内部征求意见不会下发；内部录音显示他们等新指引出来压住复审、统一媒体口径，并已挂乔振邦为审核顾问准备发文。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传宋雅琴、林海生、魏国安。核对事故结案后的复审期限与货舱清单的“技术处理”。
+      - type: testimony
+        id: t10_song4
+        title: 宋雅琴、林海生、魏国安的证言 · 事故已终结，复审超期
+        speaker: song_yaqin
+        health: 5
+        consult: 2010 年审批单将货舱清单、取样记录、轮机长证言技术处理不入卷；家属直到 2025 年才知道清单存在；东港卷宗第 42 页原在夹层不在正卷。
+        witnesses:
+          - { id: song_yaqin, name: 宋雅琴 }
+          - { id: lin_haisheng, name: 林海生 }
+          - { id: wei_guoan, name: 魏国安 }
+        intro:
+          - type: narration
+            text: 宋雅琴、林海生与魏国安同席。林海生把 2010 年幸存者名单放在台面上，魏国安抱着一只灰色档案盒坐在最右侧。
+        statements:
+          - id: t10_song4_s1
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 东港事故 2010 年就结案了，2025 年的复审申请超过法定期限，依法不予受理。
+            reactions:
+              - speaker: lin_haisheng
+                emotion: angry
+                text: 2010 年我们连货舱清单都没见过，怎么申请？
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2010 年审批单将货舱清单、取样记录、轮机长证言全部“技术处理，不入卷”；家属直到 2025 年才知道货舱清单存在，期限能从 2010 年起算吗？
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sweat
+                text: 我们只看案卷写没写“已结案”。
+          - id: t10_song4_s2
+            witness: lin_haisheng
+            speaker: lin_haisheng
+            text: 2010 年调查组把复审权利告知书发给了每个幸存者，大家都知道可以申请复审。
+            reactions:
+              - speaker: wei_guoan
+                emotion: normal
+                text: 卷宗里有告知记录就行。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你签的幸存者名单备注写着“不得再提货舱与取样”，补偿 25 万元；哪来的复审权利告知书？
+              - type: dialogue
+                speaker: lin_haisheng
+                emotion: sad
+                text: 没人给过。他们只让我们签“不得再提货舱”，说签了才给补偿。
+          - id: t10_song4_s3
+            witness: wei_guoan
+            speaker: wei_guoan
+            text: 2010 年东港卷宗完整归档，货舱清单就在正卷里，家属随时可以查阅。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 货舱清单是从卷宗装订线夹层中复原的残页，第 42 页有撕页痕迹；正卷里根本没有它。
+              - type: dialogue
+                speaker: wei_guoan
+                emotion: sad
+                text: 我把清单折进夹层，没敢放回正卷。
+        rules:
+          - statement: t10_song4_s1
+            evidence: e66_evidence_exclusion_order
+            turnabout: B-R72
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！2010 年 4 月 21 日审批单写明：“货舱清单、水样取样记录及轮机长证言，属敏感化工信息，作技术处理，不入卷。”关键证据被你们自己排除，家属直到 2025 年才知道清单存在；被隐瞒期间不应起算复审期限，不能用“已结案”把十二户挡在门外！
+              - type: narration
+                text: >-
+                  投影并列 2010 年审批单、第 42 页撕口与夹层货舱清单残页：
+                  审批单签批“技术处理，不入卷”；清单背面轮机长手写“桶有渗漏，船员不得进舱”；
+                  沈知微 2025 年“东港2010”磁带与魏国安交付副本时间，证明家属 2025 年才知悉被排除的证据。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 我们只看到“事故已终结”四个字。不知道还有一页货舱清单被抽走。
+              - type: dialogue
+                speaker: linche
+                text: 你们用被你们藏起来的真相起算期限，再把超期当成拒绝复审的理由。这不是依法办理，是让证据永远过期。
+            wrongText: 宋雅琴说 2025 年复审申请已超期；2010 年审批单将货舱清单等证据技术处理不入卷，家属 2025 年才知悉，被隐瞒期间不应起算。
+            penalty: 1
+          - statement: t10_song4_s2
+            evidence: e67_donggang_survivor_list
+            reply:
+              - type: narration
+                text: >-
+                  《东港沉船幸存者与遇难者名单》：
+                  林海生编号 04，备注“家属一次性补偿 25 万元，由东港渔业安全互助金支付”“不得再提货舱与取样”；
+                  十二名死者或失踪者仅列编号，未写死因；名单下方另注“不得再提货舱与取样”。
+              - type: dialogue
+                speaker: lin_haisheng
+                emotion: sad
+                text: 没有人告诉过我们什么是复审。只让我们签字，说签了才能拿补偿，不再提货舱。
+              - type: dialogue
+                speaker: linche
+                text: 名单上没有权利告知，只有闭嘴条件；这不是告知权利，是用补偿换沉默。
+            wrongText: 林海生说调查组发过复审权利告知书；幸存者名单备注写的是“不得再提货舱与取样”，并无权利告知记录。
+            penalty: 1
+          - statement: t10_song4_s3
+            evidence: e62_donggang_cargo_manifest
+            reply:
+              - type: narration
+                text: >-
+                  东港卷宗装订线夹层复原的货舱清单残页：
+                  托运人鹭港化工集团，废溶剂 36 只桶，批次 LH-2010-04；
+                  背面林海生签名及手写“桶有渗漏，船员不得进舱”，另有杜衡 2010-04-18 尸检附注“肺水检出苯系物”；
+                  撕口与第 42 页装订线吻合。清单不在正卷，而在夹层。
+              - type: dialogue
+                speaker: wei_guoan
+                emotion: sad
+                text: 正卷里只有两页气象记录和船员笔录。货舱清单是我折进夹层的，不是完整归档在正卷。
+              - type: dialogue
+                speaker: linche
+                text: 如果货舱清单真在正卷里，十二户 2010 年就能看见；它不是归档，是被你们从正卷里抽走又藏在夹层。
+            wrongText: 魏国安说东港卷宗完整归档、货舱清单在正卷；清单是从装订线夹层复原的残页，正卷只有气象记录与船员笔录。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传白晓、叶蓁。核对 2026 年指引“统一发布”条款与媒体通气会要求。
+      - type: testimony
+        id: t10_bai2
+        title: 白晓、叶蓁的证言 · 2026 指引只是内部手册
+        speaker: bai
+        health: 5
+        consult: 2026 指引第 14 条统一发布，未经批准不得接受采访、发布信息；内部录音要求媒体按统一口径并签通气会纪要，不得接触叶蓁。
+        witnesses:
+          - { id: bai, name: 白晓 }
+          - { id: ye, name: 叶蓁 }
+        intro:
+          - type: narration
+            text: 白晓和叶蓁走进法庭。白晓手里没有直播设备，只有一本 2026 年通气会签到本；叶蓁把沈知微留下的“东港2010”磁带放在台面上。
+        statements:
+          - id: t10_bai2_s1
+            witness: bai
+            speaker: bai
+            text: 2026 年指引只是内部应急手册，不涉及媒体报道和采访。
+            reactions:
+              - speaker: ye
+                emotion: normal
+                text: 手册第 14 条可写着统一发布。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 草案第 14 条：“统一发布，未经批准不得接受采访、发布信息。”这算不涉及媒体吗？
+              - type: dialogue
+                speaker: bai
+                emotion: sweat
+                text: 那……可能只是内部口径。
+          - id: t10_bai2_s2
+            witness: ye
+            speaker: ye
+            text: 潮声工作室没有收到任何 2026 指引材料，沈知微的报道已经结束，和我们无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 内部录音里齐明远说：“潮声那个叶蓁，新指引出来前不要接触。”
+              - type: dialogue
+                speaker: ye
+                emotion: sad
+                text: 他们不是忘了潮声，是专门点名不要接触我。
+          - id: t10_bai2_s3
+            witness: bai
+            speaker: bai
+            text: 白晓没被要求按统一口径报道 2026 指引，也没签过任何通气会纪要。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 内部录音要求“新指引出来前，媒体先按统一口径打招呼，每家签通气会纪要，不能提前报”；签到本上也有你的名字。
+              - type: dialogue
+                speaker: bai
+                emotion: sad
+                text: 我签了。签到本第一页就是我的名字。
+        rules:
+          - statement: t10_bai2_s1
+            evidence: e77_guideline_2026_draft
+            turnabout: B-R73
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！2026 指引草案第 14 条“统一发布，未经指挥部批准不得接受采访、发布信息”，第 9 条“未经批准不得取样、拍照”。它不是内部应急手册，是把 2010 年“统一口径”升级成了对采访和取证的双重闸门！
+              - type: narration
+                text: >-
+                  投影展开 2026 指引草案第 9 条、第 14 条与 2010 年示范文本第 2 条、第 6 条并排对比：
+                  2010“未经工作组批准不得取样、拍照”“对外统一口径，注意影响”；
+                  2026“未经指挥部批准不得取样、拍照”“未经批准不得接受采访、发布信息”。
+                  起草人闻立平，审核顾问乔振邦。
+              - type: dialogue
+                speaker: bai
+                emotion: sad
+                text: 如果新指引下发，我们接到事故线索时，先要问指挥部批不批准采访。
+              - type: dialogue
+                speaker: linche
+                text: 当采访需要批准，真相就只能等通报；当取样需要批准，证据就只能等定性。
+            wrongText: 白晓说 2026 指引不涉及媒体；草案第 14 条规定未经批准不得接受采访、发布信息，第 9 条限制取样拍照。
+            penalty: 1
+          - statement: t10_bai2_s2
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：
+                  齐明远：“……新指引出来前，媒体先按统一口径打招呼，每家签通气会纪要，不能提前报；潮声那个叶蓁，新指引出来前不要接触。”
+                  宋雅琴：“东港十二户的复审申请先压住，等新指引出来，就没人再提 2010 年了。”
+              - type: dialogue
+                speaker: ye
+                emotion: sad
+                text: 他们一边压住十二户的复审申请，一边让媒体签通气会纪要。知微姐当年被压稿，十六年后他们还在做同一件事。
+              - type: dialogue
+                speaker: linche
+                text: 沈知微不是局外人。她的磁带、你的工作室，正是他们新指引里“统一发布”要管住的人。
+            wrongText: 叶蓁说潮声工作室与 2026 指引无关；内部录音专门点名叶蓁不得接触，并要求媒体按统一口径签通气会纪要。
+            penalty: 1
+          - statement: t10_bai2_s3
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：齐明远要求“新指引出来前，媒体先按统一口径打招呼，每家签通气会纪要，不能提前报”；
+                  通气会签到本第一页有白晓签名；会议同步安排压住东港十二户复审申请。
+              - type: dialogue
+                speaker: bai
+                emotion: sad
+                text: 我签了通气会纪要。他们说不签以后就没有通稿，也没有采访安排。
+              - type: dialogue
+                speaker: linche
+                text: 2010 年你在风浪通稿上署名，2026 年你在通气会纪要上签名。模板换了一页，你还是被安排在同一个位置。
+            wrongText: 白晓说没被要求按统一口径、没签通气会纪要；录音要求每家媒体签通气会纪要、不能提前报，签到本有白晓签名。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传唐丽、孙梅、林小满。核对 2026 年国家赔偿与司法救助息访承诺样表。
+      - type: testimony
+        id: t10_comp
+        title: 唐丽、孙梅、林小满的证言 · 国家赔偿没有附加条件
+        speaker: tang_li
+        health: 5
+        consult: 2026 年样表要求领取国家赔偿、司法救助后撤回再审及复审申请、不再提出异议、不接受采访，用于东港十二户及四案家属一次性化解。
+        witnesses:
+          - { id: tang_li, name: 唐丽 }
+          - { id: sun_mei, name: 孙梅 }
+          - { id: lin_xiaoman, name: 林小满 }
+        intro:
+          - type: narration
+            text: 唐丽、孙梅、林小满并排坐在证人席。唐丽把孟川的工牌放在台面上，孙梅攥着临港仓储的旧工牌，林小满把十二户联名声明压在中间。
+        statements:
+          - id: t10_comp_s1
+            witness: tang_li
+            speaker: tang_li
+            text: 国家赔偿和司法救助是无条件的，协议里没有要求我们放弃追责、撤回再审或受访。
+            reactions:
+              - speaker: lin_xiaoman
+                emotion: sad
+                text: 他们拿来的样表不是这么写的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2026 年样表写着：领取国家赔偿、司法救助金后，承诺撤回再审及复审申请，不再就事故结论提出异议，不接受媒体采访；违者退还并追责。
+              - type: dialogue
+                speaker: tang_li
+                emotion: shock
+                text: 他们让我们签完才能领钱？
+          - id: t10_comp_s2
+            witness: sun_mei
+            speaker: sun_mei
+            text: 临港、东湾家属领到的救助金没有附加条件，签的只是普通收款收据。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 样表用途备注写明“用于东港十二户及四案家属一次性化解”，使用单位市府办、市信访局，审批栏齐明远，经办栏宋雅琴。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 他们说是新政策，不签就领不到救助金。
+          - id: t10_comp_s3
+            witness: lin_xiaoman
+            speaker: lin_xiaoman
+            text: 东港十二户不会再申请国家赔偿，我们已经签了最终协议，不打算再追了。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你们刚提交的联名撤回声明写明：撤回所有在胁迫下签署的息访承诺与补助协议，要求恢复调查与追责。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: angry
+                text: 那是他们替我们写的“最终”。我们从来没放弃追。
+        rules:
+          - statement: t10_comp_s1
+            evidence: e81_compensation_visiting_form
+            turnabout: B-R74
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！2026 年《国家赔偿与司法救助息访承诺书》样表要求领取赔偿、救助后“撤回再审及复审申请，不再就事故结论提出异议，不接受媒体采访”，违反还要退还全部赔偿并追责！国家赔偿不是新版封口费，司法救助不能附带放弃诉讼与受访权！
+              - type: narration
+                text: >-
+                  投影展开 2026 年样表：
+                  “领取国家赔偿、司法救助金后，承诺撤回再审及复审申请，不再就事故结论提出异议，不接受媒体采访；
+                  违反承诺的，退还全部赔偿、救助金，并追究相关责任。”
+                  使用单位市府办、市信访局；经办人宋雅琴，审批人齐明远；用途“东港十二户及四案家属一次性化解”。
+                  与 2010 年《善后补助及息访协议书》第 3、5 条并排对比。
+              - type: dialogue
+                speaker: tang_li
+                emotion: sad
+                text: 原来补助协议换了名字，变成国家赔偿样表，还是要我们拿亲人的命换闭嘴。
+              - type: dialogue
+                speaker: linche
+                text: 2010 年用 25 万补助换放弃复议，2026 年用国家赔偿换撤回再审。钱的名义变了，条件没变。
+            wrongText: 唐丽说国家赔偿没有附加条件；2026 年样表要求领取赔偿、救助后撤回再审及复审、不得提出异议和接受采访，违者退还并追责。
+            penalty: 1
+          - statement: t10_comp_s2
+            evidence: e81_compensation_visiting_form
+            reply:
+              - type: narration
+                text: >-
+                  2026 年《国家赔偿与司法救助息访承诺书》样表：
+                  使用单位市府办、市信访局；经办人栏宋雅琴，审批栏齐明远；
+                  用途备注“用于东港十二户及四案家属一次性化解”；条款要求撤回再审、不再提出异议、不接受采访。
+              - type: dialogue
+                speaker: sun_mei
+                emotion: sad
+                text: 他们确实拿了这张样表来。说签了才能领救助金，不签就一直等。
+              - type: dialogue
+                speaker: linche
+                text: 这不是普通收据，是 2010 年息访协议的 2026 年版。补助换成赔偿，条款一字未松。
+            wrongText: 孙梅说救助金没有附加条件；2026 年样表适用于四案家属一次性化解，要求撤回再审、不得受访异议。
+            penalty: 1
+          - statement: t10_comp_s3
+            evidence: e80_revocation_declaration
+            reply:
+              - type: narration
+                text: >-
+                  《撤回息访承诺及补助协议声明》：
+                  “现撤回所有在胁迫下签署的息访承诺与补助协议，要求恢复调查与追责。”
+                  末尾六案家属手印；联络人林小满、林秀琴；见证人林海生。
+              - type: dialogue
+                speaker: lin_xiaoman
+                emotion: angry
+                text: 我们不会签“最终”。只要货舱清单还在夹层里一天，我们就要追一天。
+              - type: dialogue
+                speaker: linche
+                text: 十二户从来没有放弃追责，是协议替他们写了“不再追”。
+            wrongText: 林小满说十二户已签最终协议不再追；六案家属联名撤回声明明确撤回受胁迫签署的协议，要求恢复调查与追责。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传最后证人组：齐明远、宋雅琴、乔振邦。核对 2010 示范文本、2010 考核办法、2010 息访协议、2026 指引与国家赔偿样表的完整链条。
+      - type: testimony
+        id: t10_final
+        title: 齐明远、宋雅琴、乔振邦的证言 · 2010 到 2026 只是历史
+        speaker: qi_mingyuan
+        health: 6
+        consult: 2010 示范文本与 2026 指引四步对应；2026 年国家赔偿样表仍附息访条件；乔振邦仍是 2026 指引审核顾问。
+        witnesses:
+          - { id: qi_mingyuan, name: 齐明远 }
+          - { id: song_yaqin, name: 宋雅琴 }
+          - { id: qiao_zhenbang, name: 乔振邦 }
+        intro:
+          - type: narration
+            text: 齐明远、宋雅琴、乔振邦三人同席。旁听席上，东港十二户把十二张判决书复印件并排举起，林小满把周海的照片放在最前面。法庭安静下来。
+        statements:
+          - id: t10_final_s1
+            witness: qi_mingyuan
+            speaker: qi_mingyuan
+            text: 2010 年示范文本已经被第九章判决否定，2026 年指引只是新形势下的正常政策，和模板谱系没有关系。
+            reactions:
+              - speaker: song_yaqin
+                emotion: sad
+                text: 复审申请和息访协议只是历史遗留。
+              - speaker: qiao_zhenbang
+                emotion: normal
+                text: 我已经被判刑，旧文本早已作废。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 如果 2010 示范文本已经作废，为什么 2026 指引草案还把你列为审核顾问，四步顺序一字不改？
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: angry
+                text: 那是挂名！挂名不等于指挥！
+          - id: t10_final_s2
+            witness: song_yaqin
+            speaker: song_yaqin
+            text: 复审申请和息访协议都只是历史遗留，2026 年不会再要求家属签任何息访承诺。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2026 年《国家赔偿与司法救助息访承诺书》样表还写着撤回再审、不再提出异议、不接受采访，用途就是东港十二户及四案家属一次性化解。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sweat
+                text: 那只是样表，还没正式用……
+          - id: t10_final_s3
+            witness: qiao_zhenbang
+            speaker: qiao_zhenbang
+            text: 我已被判刑，2010 年示范文本早已作废，不可能再影响任何文件。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2026 年内部会议录音里，齐明远说“乔老师那边照旧挂审核顾问”；草案封面也印着你的名字。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                emotion: sad
+                text: 我以为判了刑，就到此为止。原来他们还在用我的名字。
+        rules:
+          - statement: t10_final_s1
+            evidence: e77_guideline_2026_draft
+            turnabout: B-R75
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！2010 示范文本、2010 维稳考核、2010 息访协议、2026 指引、2026 国家赔偿息访样表是同一条链条：先定性、限制取证、专项代偿、统一口径。2010 年叫“先定性、先封后报、专项代缴、统一口径”；2026 年改叫“风险定性、现场管控、救助代偿、统一发布”；换的是词，没换的是把责任往下传、把追问往上封！
+              - type: narration
+                text: >-
+                  投影展开 2010—2026 模板谱系：
+                  2010 省应急厅签发《应急善后示范文本》并限制取样、统一口径；
+                  2010 省信访维稳考核评分表以“零上访、无立案、无曝光”加分、息访率挂钩专项资金；
+                  2010 《善后补助及息访协议书》要求放弃复议诉讼、不得受访；
+                  2026 《善后处置工作指引》四步换词保留，乔振邦挂审核顾问；
+                  2026 《国家赔偿与司法救助息访承诺书》要求撤回再审、不得异议受访。
+                  六起事故、四步文本、一条责任转移链。
+              - type: dialogue
+                speaker: qi_mingyuan
+                emotion: shock
+                text: 我……只是想让事故处理得快一点，让家属别再闹……
+              - type: dialogue
+                speaker: linche
+                text: 快一点的办法，是把死者写成失踪，把证据写成技术处理，把家属写成稳控对象，把赔偿写成息访承诺。
+            wrongText: 齐明远说 2026 指引与模板谱系无关；草案四步与 2010 文本对应，乔振邦任审核顾问，考核、息访协议、国家赔偿样表共用同一责任转移逻辑。
+            penalty: 1
+          - statement: t10_final_s2
+            evidence: e81_compensation_visiting_form
+            reply:
+              - type: narration
+                text: >-
+                  2026 年《国家赔偿与司法救助息访承诺书》样表：
+                  “领取国家赔偿、司法救助金后，承诺撤回再审及复审申请，不再就事故结论提出异议，不接受媒体采访。”
+                  “违反承诺的，退还全部赔偿、救助金，并追究相关责任。”
+                  使用单位市府办、市信访局；经办人宋雅琴，审批齐明远；用途“用于东港十二户及四案家属一次性化解”。
+              - type: dialogue
+                speaker: song_yaqin
+                emotion: sad
+                text: 我们把它印出来了。只是还没让家属签。
+              - type: dialogue
+                speaker: linche
+                text: 2010 年的息访协议，2026 年换成了国家赔偿与司法救助承诺书；只要没人制止，它就会从“还没签”变成“必须签”。
+            wrongText: 宋雅琴说 2026 年不会再要求签息访承诺；2026 年国家赔偿与司法救助息访承诺样表仍要求撤回再审、不得异议受访，用于四案家属一次性化解。
+            penalty: 1
+          - statement: t10_final_s3
+            evidence: e79_internal_meeting_2026
+            reply:
+              - type: narration
+                text: >-
+                  2026 年 10 月内部会议录音：齐明远原声“乔老师那边照旧挂审核顾问”；
+                  2026 年指引草案封面与起草说明列“审核顾问：乔振邦（省应急管理学会）”；
+                  草案四步仍与 2010 年示范文本逐项对应。
+              - type: dialogue
+                speaker: qiao_zhenbang
+                emotion: sad
+                text: 我人已经进来了，名字还在外面替他们压着下一版。
+              - type: dialogue
+                speaker: linche
+                text: 你被判刑不是模板的终点；只要还有人拿你的四步去换封面，追责就不能停在 2010 年。
+            wrongText: 乔振邦说判刑后旧文本不再影响任何文件；2026 年内部录音仍称“乔老师照旧挂审核顾问”，草案封面与起草说明也列他为审核顾问。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证据调查结束。现在进行法庭最终辩论。
+      - type: mechanism
+        id: m_c10_final
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团仍有人相信“2010 已判、2026 只是新政策，复审已结案、补助已领、模板已随判决结束”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：2010 正式印发与合法性审查、2026 指引四步换词与审核顾问、复审申请签收与重点稳控、补助协议与国家赔偿样表附条件、模板从 2010 到 2026 的完整链条。
+        rounds:
+          - prompt: 第一组：2010 年《示范文本》真的只是“内部参考”吗？
+            votes: 2
+            correct: [d1]
+            targets:
+              - { id: d1, name: 省应急办〔2010〕42 号通知由齐明远签发、要求各市县参照执行；合法性审查已指出禁止取样违法，齐明远批示先试行、不随文下发 }
+              - { id: d2, name: 示范文本只是内部参考，未经省厅正式印发，也未要求各市县执行 }
+              - { id: d3, name: 2010 年合法性审查同意全部条款，未建议删除禁止取样 }
+            success:
+              - type: narration
+                text: 翻转 2 票：2010 示范文本是省厅正式印发文件，合法性审查已指出违法条款，齐明远仍批示先试行、不随文下发。
+          - prompt: 第二组：2026 年指引起草是全新政策吗？
+            votes: 2
+            correct: [d4]
+            targets:
+              - { id: d4, name: 2026 指引四步与 2010 示范文本逐项对应，仍限制取样拍照与采访发布，乔振邦列审核顾问，内部录音要求换词不换顺序 }
+              - { id: d5, name: 2026 指引已删除全部 2010 条款，并向社会公开征求意见 }
+              - { id: d6, name: 2026 指引只适用于自然灾害，不适用于安全生产事故 }
+            success:
+              - type: narration
+                text: 翻转 2 票：2026 指引不是新政策，是 2010 示范文本换词保留四步，原作者乔振邦仍列审核顾问。
+          - prompt: 第三组：东港十二户复审申请为什么没有进入程序？
+            votes: 2
+            correct: [d7]
+            targets:
+              - { id: d7, name: 省信访局 2025-12-03 签收后批“不予受理，转市府办稳控”，台账列十二户为重点稳控对象；按“零上访”考核压件 }
+              - { id: d8, name: 省信访局从未收到十二户复审申请，申请材料被邮政弄丢 }
+              - { id: d9, name: 复审申请超过法定期限且已依法公开听证，家属自愿撤回 }
+            success:
+              - type: narration
+                text: 翻转 2 票：复审申请被签收后批不予受理并转稳控，十二户被列为重点包保对象，背后是“零上访”考核与息访奖励。
+          - prompt: 第四组：善后补助与国家赔偿是无条件的吗？
+            votes: 2
+            correct: [d10]
+            targets:
+              - { id: d10, name: 2010 补助协议与 2026 国家赔偿样表均附条件：放弃复议诉讼、撤回再审及复审、不得受访异议；不签不给死亡证明、工牌和骨灰 }
+              - { id: d11, name: 补助与救助都是无条件赠与，协议没有放弃复议、诉讼或受访条款 }
+              - { id: d12, name: 家属签了协议就代表永远放弃真相，后来不得反悔或申请追责 }
+            success:
+              - type: narration
+                text: 翻转 2 票：补助协议和 2026 年国家赔偿样表都是附条件息访文本，把领钱变成放弃复议、诉讼、再审与受访。
+          - prompt: 第五组：模板是否随着第九章判决结束了？
+            votes: 2
+            correct: [d13]
+            targets:
+              - { id: d13, name: 没有：2010 示范文本—维稳考核—息访协议—2026 指引—国家赔偿样表共用四步，必须禁止以善后限制取证、复议、诉讼与受访 }
+              - { id: d14, name: 已随乔振邦判刑自动失效，2026 指引只是没有影响的内部草稿 }
+              - { id: d15, name: 模板只存在于应急管理系统，与信访考核、媒体采访和司法救助无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：模板没有随判决结束，它正沿着示范文本、维稳考核、息访协议、2026 指引与国家赔偿样表继续复制；必须用判决切断“善后即封口”的链条。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。旁听席上，东港十二户家属把十二张判决书复印件举到胸前；
+              梁素琴让书记员把“2010 示范文本—2026 指引—息访协议—国家赔偿样表”责任链写进再审复审笔录。
+      - type: verdict
+        result: guilty
+        title: 齐明远、宋雅琴、闻立平责任链罪名成立，2026 指引草案废止，六案家属复议与追责权恢复
+        text: >-
+          本庭再审复审宣判：被告人齐明远犯滥用职权罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十五年，剥夺政治权利四年；
+          被告人宋雅琴犯滥用职权罪、玩忽职守罪，数罪并罚，判处有期徒刑七年；
+          被告人闻立平犯滥用职权罪，因主动交出内部会议录音、如实供述并当庭作证，依法免予刑事处罚；
+          乔振邦在 2026 年指引草案中挂名审核顾问的行为，并入前罪数罪并罚，维持原判。
+          本庭确认：2026 年《鹭港市突发事件善后处置工作指引（2026 修订版）》草案及《国家赔偿与司法救助息访承诺书（2026 样表）》予以废止，不得发布使用；
+          2010 年《应急善后示范文本（试行）》、2011 年望潮模板、2024 年安泰手册、2026 年指引中限制取样、复议、诉讼、采访与发布信息的条款一律无效。
+          东港十二户 2025 年复审申请恢复受理，六起事故家属依法享有的复议、诉讼、追责、国家赔偿与接受采访权利不受任何协议限制；
+          已签善后补助及息访协议中的放弃复议诉讼、不得受访披露、违约退还补助等条款无效，不影响家属已经领取的补助与赔偿。
+          判决书写明：以“善后”“维稳”“息访”“救助”“国家赔偿”等名义限制事故家属取证、复议、诉讼、追责与受访的，属于滥用职权，按共同犯罪或相应责任追究。
+      - type: dialogue
+        speaker: liang_suqin
+        fx: gavel
+        text: 闭庭。善后不是封口，救助不是交易，赔偿不是买卖。退庭。
+      - type: dialogue
+        speaker: linche
+        emotion: normal
+        text: 从 2010 年的示范文本，到 2010 年的考核表、息访协议，再到 2026 年的指引草案和国家赔偿样表，模板换了很多名字。今天，法庭把它的下一页也按住了。
+      - type: dialogue
+        speaker: ye
+        emotion: normal
+        text: 知微姐，你留下的档案袋里写着“如果他们改了封面，就把内页也翻出来”。内页翻出来了，下一版也停印了。
+      - type: dialogue
+        speaker: lin_xiaoman
+        emotion: normal
+        text: 周海，东港十二户的复审申请恢复受理了。你写的“桶有渗漏，船员不得进舱”，以后不用再夹在装订线里。
+      - type: dialogue
+        speaker: sumu
+        emotion: normal
+        text: 爸，望潮的九个人，东港的十二个人，临港、东湾和泵站的人，都不会再被写成“失踪”“违规”或“息访对象”了。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 24
+    day: 28
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -9097,6 +11445,17 @@ scenes:
       - type: dialogue
         speaker: linche
         text: 唐丽把孟川的工牌留在了旁听席上。判决书写明，他死于硫化氢中毒，不是“违规下井”。
+      - type: dialogue
+        speaker: linche
+        text: 再审复审也判了。善后不能变成封口，救助不能变成交易，国家赔偿更不能附条件要求家属撤回再审。
+      - type: dialogue
+        speaker: lin_xiaoman
+        emotion: normal
+        text: 周海，东港十二户的复审申请恢复受理了。你写的那句“桶有渗漏，船员不得进舱”，以后写进判决书，不再夹在装订线里。
+      - type: dialogue
+        speaker: ye
+        emotion: normal
+        text: 知微姐，你留下的最后一盘磁带，不只录下了 2010 年，也录下了模板的下一版。下一版今天停印了。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”
       - type: end
@@ -9109,5 +11468,7 @@ scenes:
           临港仓储与东湾渔船事故恢复原始结论：孙强、周海、陈阿水并非“违规”或“电路老化”死亡。
           2010 年东港沉船事故恢复原始结论：东港二号因货舱废溶剂桶渗漏、遇风浪失衡沉没，12 名死者姓名写回判决书；
           乔振邦编写的《应急善后示范文本（试行）》与 2011 望潮模板、2024 安泰手册构成同一条责任转移链。
+          再审复审确认：齐明远、宋雅琴、闻立平责任链罪名成立，2026 年善后处置工作指引草案与国家赔偿息访承诺样表废止；
+          东港十二户复审申请恢复受理，六起事故家属的复议、诉讼、追责、国家赔偿与受访权利不受协议限制。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至九章 完。
+          剧情线 B《潮退之后》第一至十章 完。

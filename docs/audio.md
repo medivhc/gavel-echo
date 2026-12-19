@@ -48,7 +48,7 @@ scenes:
 - 未声明 `music` 时按背景名回退：`court*` → `court_open`，`tower*/night*` → `suspense`，
   `workshop*/office*/archive*/street*/lab*` → `investigation`；无法判断时沿用当前曲目。
 - 场景切换由 `Game.playScene()` 调用 `UI.setSceneMusic()`，与状态机解耦；
-  返回标题时 `music.stop()` 淡出。
+  返回标题时 `music.play("title")` 切回标题曲。
 
 ## 4. SFX 清单
 
@@ -89,6 +89,7 @@ Gavel.app.sound.setVolume(0.6);   // SFX 总音量
 - BGM 与 SFX 共用 `AudioContext`，但各自有独立 gain，互不影响。
 - 浏览器自动播放策略要求首次用户交互后才能出声；标题按钮已调用 `sound.init()`。
 - 静音状态同时作用于 BGM 与 SFX，刷新后保持。
+- 31 个 SFX 全部有实际触发路径；机制弹窗期间以 `music.stinger("interrogation", 7000, ...)` 临时切入审问曲。
 
 ## 6. 自测
 

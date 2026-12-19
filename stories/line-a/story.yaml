@@ -14283,7 +14283,7 @@ scenes:
         speaker: suye
         text: 你没有拆凸轮，也没有逃避；你只是第一个走进去、想救他的人。钟声的归来，不该由你替别人背罪。
       - type: goto
-        scene: epilogue
+        scene: investigation13
 
   - id: investigation13
     title: 调查 · 闰日第十三响与两处伤口
@@ -16643,7 +16643,7 @@ scenes:
         speaker: suye
         text: 你没有拆凸轮，也没有拔保险销；你只是听见闷响后第一个跑上楼的人。闰日的钟声归天历钟，真相归每一个受伤的人。
       - type: goto
-        scene: investigation13
+        scene: epilogue
 
   - id: epilogue
     title: 尾声 · 十三响后的清晨

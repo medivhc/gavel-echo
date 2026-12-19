@@ -1612,6 +1612,7 @@ scenes:
   - id: c1_investigation
     title: 第一章·调查段：会说话的死者
     background: bg_c1_dressing
+    music: investigation
     steps:
       - type: narration
         text: >-
@@ -1640,6 +1641,7 @@ scenes:
   - id: c1_trial_day1
     title: 第一章·法庭第 1 天：尖叫的时间
     background: bg_c3_court
+    music: court_open
     turnabout: C-R02
     steps:
       - type: narration
@@ -1677,6 +1679,7 @@ scenes:
   - id: c1_trial_day2
     title: 第一章·法庭第 2 天：人偶站起来
     background: bg_c3_court
+    music: trial_tension
     turnabout: C-R05
     steps:
       - type: narration
@@ -1712,6 +1715,7 @@ scenes:
   - id: c2_investigation
     title: 第二章·调查段：月亮失窃案
     background: bg_c2_bakery
+    music: investigation
     steps:
       - type: narration
         text: >-
@@ -1740,6 +1744,7 @@ scenes:
   - id: c2_trial_day1
     title: 第二章·法庭第 1 天：偷月亮的人
     background: bg_c3_court
+    music: court_open
     turnabout: C-R07
     steps:
       - type: narration
@@ -1772,6 +1777,7 @@ scenes:
   - id: c2_trial_day2
     title: 第二章·法庭第 2 天：月亮有律师
     background: bg_c3_court
+    music: trial_tension
     turnabout: C-R10
     steps:
       - type: narration
@@ -1807,6 +1813,7 @@ scenes:
   - id: c3_investigation
     title: 第三章·调查段：十二个陪审员
     background: bg_c3_jury
+    music: investigation
     steps:
       - type: narration
         text: >-
@@ -1839,6 +1846,7 @@ scenes:
   - id: c3_trial_day1
     title: 第三章·法庭第 1 天：十二个我
     background: bg_c3_court
+    music: court_open
     turnabout: C-R13
     steps:
       - type: narration
@@ -1878,6 +1886,7 @@ scenes:
   - id: c3_trial_day2
     title: 第三章·法庭第 2 天：陪审团一致且孤独
     background: bg_c3_court
+    music: trial_tension
     turnabout: C-R15
     steps:
       - type: narration
@@ -1912,6 +1921,7 @@ scenes:
   - id: c4_investigation
     title: 第四章·调查段：审判荒诞
     background: bg_c4_ai_court
+    music: investigation
     steps:
       - type: narration
         text: >-
@@ -1940,6 +1950,7 @@ scenes:
   - id: c4_trial_day1
     title: 第四章·法庭第 1 天：审判荒诞
     background: bg_c4_ai_court
+    music: court_open
     turnabout: C-R17
     steps:
       - type: narration
@@ -1972,6 +1983,7 @@ scenes:
   - id: c4_trial_day2
     title: 第四章·法庭第 2 天：最终发票
     background: bg_c4_ai_court
+    music: trial_tension
     turnabout: C-R20
     steps:
       - type: narration

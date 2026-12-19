@@ -1,7 +1,7 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 十三章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码 → 模板的继承人 → 模板的遗嘱
-# 120 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90/95/100/105/110/115/120 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 十四章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码 → 模板的继承人 → 模板的遗嘱 → 模板的仲裁
+# 135 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90/95/100/105/110/115/120/125/130/135 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
@@ -13,6 +13,7 @@
 # 第十一章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审。
 # 第十二章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审，算法继承模板不能免责。
 # 第十三章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审，数字遗嘱与自动谅解仍在执行 1998—2028 模板。
+# 第十四章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审，事故善后模板延伸为仲裁批量驳回与假庭审笔录。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -21,7 +22,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 10
+  version: 11
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -61,6 +62,15 @@ meta:
     配电箱电热熔痕、代码迁移日志、WILL-01/02 模块、96 万元购买服务合同与 8 家机构 384 万元台账，
     确认善行 1.0 是善后通 3.0 的换名继承，判决顾晚晴无罪，蒋明远、罗佩文、陆行舟责任链罪名成立，
     善行 1.0 停用，数字遗嘱与自动谅解无效，1998—2028 四步模板的遗嘱仍在自动执行。
+    第十四章追查 2028 年 11 月 6 日东港新区海川新材 2 号除尘器爆燃与 17 件劳动仲裁自动驳回：
+    原始点检工单要求立即停机清灰更换泄爆片，却被改成“运行正常”，泄爆口又被 3mm 钢板焊死，
+    维修班长韩德昌 22:39 关阀、开风机并拖出两名包装工；事故后海川用 3 万元困难补助协议要求伤者与家属
+    放弃仲裁受访，17 人拒绝并在时效内申请仲裁，东港新区人社局购买明理数科“衡平 1.0”后，
+    系统在 12 月 14 日凌晨 02:14—02:17 自动生成 17 份驳回裁决、02:18 批量套用电子签章、04:30 送达，
+    还补出 12 月 10 日并不存在的庭审笔录；法庭通过除尘器运行记录、EHS 原始点检工单、
+    3mm 钢板领料单、128 万元合同、结案攻坚会纪要、衡平规则迁移日志与 1998—2028 训练集，
+    确认衡平 1.0 是善后通/善行模板的仲裁继承版，判决韩德昌无罪，邵国栋、裴知行、郭艳玲、阮书仪责任链罪名成立，
+    衡平 1.0 停用，17 份裁决与假庭审笔录无效，模板的仲裁仍在自动生成。
 
 characters:
   - id: linche
@@ -525,6 +535,87 @@ characters:
     aliases:
       - 耿师傅
       - 维修电工
+  - id: fang_liqin
+    name: 方丽琴
+    color: '#d7e4ec'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#4c6572'
+      accent: '#d7e4ec'
+      skin: '#f0c9a8'
+    aliases:
+      - 方姐
+      - 包装工
+      - 申请人
+  - id: han_dechang
+    name: 韩德昌
+    color: '#c5cfbf'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3d4a3c'
+      accent: '#c5cfbf'
+      skin: '#d9ae86'
+    aliases:
+      - 韩师傅
+      - 维修班长
+  - id: pei_zhixing
+    name: 裴知行
+    color: '#c9a227'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#2b3340'
+      accent: '#c9a227'
+      skin: '#e6c3a0'
+    aliases:
+      - 裴总
+      - 明理数科创始人
+  - id: ruan_shuyi
+    name: 阮书仪
+    color: '#d6b0b8'
+    side: center
+    art:
+      kind: portrait
+      hair: bun
+      outfit: '#4a3d48'
+      accent: '#d6b0b8'
+      skin: '#e6c3a0'
+    aliases:
+      - 阮院长
+      - 仲裁院院长
+  - id: shao_guodong
+    name: 邵国栋
+    color: '#b8a58c'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#3a3530'
+      accent: '#b8a58c'
+      skin: '#e6c3a0'
+    aliases:
+      - 邵总
+      - 海川新材总经理
+  - id: guo_yanling
+    name: 郭艳玲
+    color: '#d8b45a'
+    side: center
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#4a3f4f'
+      accent: '#d8b45a'
+      skin: '#e6c3a0'
+    aliases:
+      - 郭局长
+      - 人社局局长
 backgrounds:
   - id: north_dike
     name: 北堤 · 退潮
@@ -590,6 +681,16 @@ backgrounds:
     art:
       kind: workshop
       seed: 217
+  - id: bg_c14_plant
+    name: 海川新材 · 正极材料一车间
+    art:
+      kind: workshop
+      seed: 218
+  - id: bg_c14_lab
+    name: 明理数科 · 衡平机房
+    art:
+      kind: workshop
+      seed: 219
 evidence:
   - id: e01_flashlight
     name: 手电筒
@@ -1959,6 +2060,224 @@ evidence:
     art:
       kind: tape
       palette: '#707a80'
+  - id: e137_plant_explosion_survey
+    name: 海川新材“11·6”除尘器爆燃现场勘查
+    desc: 正极材料一车间除尘器灰斗爆燃，管道内镍钴粉尘长期积聚；泄爆口被 3mm 钢板焊死；无压缩空气吹扫记录、无电气短路；22:39 韩德昌关闭进料阀并拖出两名工友。
+    detail: |-
+      海川新材“11·6”爆燃现场勘查（2028-11-07）：
+      起火点位于一车间除尘器灰斗及进风管道内，管道内壁附着 4—7 厘米镍钴粉尘；灰斗底部有阴燃结块。
+      泄爆口法兰被 3mm 钢板加螺栓封死，原泄爆片锈蚀未更换，爆燃压力无法泄放。
+      车间无压缩空气吹扫粉尘作业记录，电气线路无短路熔痕；现场无违规动火痕迹。
+      中控操作日志：11 月 6 日 22:39 韩德昌关闭除尘器进料阀、启动事故风机，并将两名包装工拖出车间东门。
+      五名遇难者集中在除尘器东侧投料区与包装区。
+    art:
+      kind: photo
+      palette: '#8d7f6f'
+  - id: e138_explosion_autopsy
+    name: 五名遇难者尸检与十二名伤者伤情报告
+    desc: 周春生、许大勇、罗小军、陈阿梅、魏国庆死亡窗口 22:38—22:46；死因为爆燃冲击伤、烧伤与有毒烟气吸入。12 名伤者含方丽琴化学性肺炎、韩德昌 30% 烧伤。
+    detail: |-
+      市医院法医检验与伤情报告（2028-11-08）：
+      五名遇难者：投料工周春生、许大勇、罗小军，包装工陈阿梅、魏国庆；死亡窗口均为 22:38—22:46；死因为爆燃冲击伤、烧伤与有毒烟气吸入，体表附着镍钴粉尘。
+      十二名伤者中，方丽琴为化学性肺炎并肺功能损伤，不能再从事重体力劳动；韩德昌为 30% 烧伤合并吸入性损伤。
+      韩德昌入院记录：22:39 在岗关闭进料阀并拖出两名工友后受伤；无离岗、无违规操作记录。
+      五名遇难者及方丽琴等均在海川新材一车间长期固定排班。
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: e139_ehs_original_ticket
+    name: 2028-10-30 除尘器点检原始工单
+    desc: 08:12 点检：除尘器温度 92℃、压差 1800Pa、泄爆片锈蚀；结论“立即停机清灰、更换泄爆片”，韩德昌签名；背面“邵总要求 11月10日标准化复评后再修，点检表先改正常，不得停机”。
+    detail: |-
+      《正极材料一车间除尘器点检工单》（原始件，编号 HC-WX-2028-1030，韩德昌保存）：
+      日期 2028-10-30 08:12；设备：一车间 2 号除尘器。
+      实测：除尘器出口温度 92℃，进出压差 1800Pa，泄爆片表面锈蚀、法兰变形，灰斗积尘严重。
+      结论：“立即停机清灰、更换泄爆片，复评前不得带病运行。”点检人签名：韩德昌。
+      背面铅笔字：“邵总要求 11 月 10 日安全生产标准化复评后再修；点检表先改‘正常’，不得停机，否则按影响复评扣奖金。”
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e140_ehs_archive_ticket
+    name: 2028-10-30 点检存档“正常”工单
+    desc: 存档点检表结论“运行正常、已清洁”，温度改为 68℃、压差 600Pa；编号相同，韩德昌签名笔迹不符，11 月 1 日二次打印。
+    detail: |-
+      《正极材料一车间除尘器点检表》（存档版，编号 HC-WX-2028-1030）：
+      日期 2028-10-30；温度 68℃，压差 600Pa；结论：“运行正常，已清洁积尘，可继续运行至复评结束。”
+      点检人栏“韩德昌”签名笔迹与本人其他记录不符；页脚有 2028-11-01 二次打印与日期覆盖痕迹。
+      原始“92℃、1800Pa、立即停机清灰更换泄爆片”被删改为“正常”。
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: e141_vent_blind_plate_photo
+    name: 泄爆口 3mm 钢板盲板照片与领料单
+    desc: 2028-11-02 维修班领用 3mm 钢板、M16 螺栓，领料单由邵国栋签批；泄爆口被钢板焊死，原泄爆片未更换。
+    detail: |-
+      现场照片与领料记录：
+      一车间 2 号除尘器泄爆口法兰外覆 3mm 钢板，四周 M16 螺栓焊死，原锈蚀泄爆片被压在钢板内侧。
+      《维修领料单》：2028-11-02 领用 3mm 钢板 1 块、M16 螺栓 16 套、焊条 2 包；用途栏“除尘器检修封堵”；签批人：邵国栋。
+      维修工笔录：邵总要求“复评前不能有粉尘外泄，泄爆口先封死，等复评完再拆”；11 月 6 日 22:38 爆燃时钢板阻止泄压。
+    art:
+      kind: photo
+      palette: '#7f8a86'
+  - id: e142_hengping_contract
+    name: 东港新区人社局“衡平 1.0”购买服务合同
+    desc: 合同 128 万元/年，覆盖 6 个仲裁庭；第 4 条系统自动生成裁决书、庭审笔录与送达回证并套用电子签章；第 7 条批量案件核心结论系统统一生成，仲裁庭不得自行更改。
+    detail: |-
+      《东港新区劳动人事争议智能仲裁辅助系统服务合同》（DG-RS-2028-10-15）：
+      甲方：东港新区人力资源和社会保障局（郭艳玲签字）；乙方：明理数科；服务费 128 万元/年，覆盖全区 6 个仲裁庭。
+      第 4 条：乙方系统根据申请要素、企业标签与类案模板自动生成仲裁裁决书、庭审笔录、送达回证，并可按仲裁员授权套用电子签章。
+      第 7 条：批量案件的标准结论由系统统一生成，仲裁庭不得自行更改核心认定（包括批量维权定性、时效认定与按补偿协议驳回）。
+      第 8 条：年度结案率、调解率与群体性案件稳控情况纳入验收。
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e143_auto_award_log
+    name: “衡平 1.0”17 份裁决自动生成与批量套签日志
+    desc: 2028-12-14 02:14:07—02:17:49 自动生成 17 份裁决，全部驳回；02:18 套用阮书仪电子签章，04:30 批量送达；无排期、无庭审录音、无合议记录。
+    detail: |-
+      “衡平 1.0”模型决策审计日志（只读副本）：
+      2028-12-14 02:14:07—02:17:49 系统对海川新材 17 件仲裁申请连续生成 17 份《仲裁裁决书》，结论均为“驳回申请人仲裁请求”；理由标签：超过仲裁时效、已签一次性困难补助协议、证据不足、批量重复维权。
+      02:18:03 系统批量套用仲裁员“阮书仪”电子签章 17 次，无逐份确认记录。
+      04:30:12 批量生成送达回证并推送电子送达。
+      2028-12-10 无任何排庭、门禁、录音录像或合议记录；系统未调取海川新材原始点检工单，未生成职业病诊断委托记录。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e144_fabricated_hearing_transcript
+    name: 17 份自动生成庭审笔录与送达回证
+    desc: 笔录称 12 月 10 日三名仲裁员分别开庭、双方到庭无异议；当日无排庭、无门禁、无录音；17 份笔录文字完全相同，均把“仲裁员”写成“审判员”。
+    detail: |-
+      17 份《庭审笔录》与《送达回证》（系统导出）：
+      每份均记载 2028-12-10 09:00—16:20 由三名仲裁员分别开庭审理，双方当事人到庭，对证据无异议，同意按一次性困难补助协议处理。
+      调查核对：12 月 10 日仲裁院无排庭记录；大厅门禁无 17 名申请人及海川新材人员进入记录；无庭审录音录像；笔录第 3 页均出现同一错字，将“仲裁员”写成“审判员”，17 份文字完全一致。
+      送达回证上的申请人签名为模板套用，方丽琴等表示从未签收。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e145_hengping_code_transfer_log
+    name: 明理数科代码迁移与授权日志
+    desc: 2028-09-18 裴知行从善行 1.0/善后通 3.0 备份导出规则库，改名 hengping_rule_v1，保留 TEMPLATE-01—05 四模块，新增 LAW-01—04；内部邮件称“法院、仲裁比养老院更安静”。
+    detail: |-
+      明理数科代码仓库迁移日志（裴知行账号 MZ-ADMIN）：
+      2028-09-18 02:14 从清算备份与离职工程师处取得 shanxing_core_v1（内含 shanhoutong_core_v3）规则库，重命名 hengping_rule_v1；保留 TEMPLATE-01—05 与风险定性、现场管控、补偿代偿、统一口径四模块，新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一口径批量送达。
+      2028-09-19 内部邮件：“善行停了，规则还在；仲裁比养老院更安静，劳动者不会写代码，也请不起鉴定。”
+      2028-10-15 与东港新区人社局签订 128 万元/年合同。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e146_dust_collection_log
+    name: 一车间 2 号除尘器运行、清灰与温压记录
+    desc: 2028-10-30 后除尘器未停机清灰、未更换泄爆片，11-01 至 11-06 压差由 620Pa 升至 1850Pa、出口温度升至 96℃，22:38 报警；无压缩空气吹扫记录、无电气短路。
+    detail: |-
+      海川新材正极材料一车间 2 号除尘器运行与清灰记录（2028-10-30—11-06）：
+      10-30 原始点检：温度 92℃、压差 1800Pa，要求立即停机清灰、更换泄爆片；当日存档件改为“正常”。
+      10-31 至 11-06 22:38 除尘器持续满负荷运行，无停机清灰记录，无压缩空气吹扫粉尘作业记录。
+      11-01 压差 620Pa、出口温度 70℃；11-04 压差 1180Pa、温度 83℃；11-06 22:36 压差 1850Pa、温度 96℃，灰斗内积尘 4—7 厘米。
+      22:38:20 灰斗温度与压差同时报警；22:39:10 进料阀关闭、事故风机启动；22:39:40 爆燃。电气线路检验无短路熔痕，现场无违规动火记录。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e147_han_dechang_phone
+    name: 韩德昌 22:39—22:40 通话录音与救援、伤情记录
+    desc: 22:39 韩德昌向邵国栋报告灰斗温度爆表、泄爆口被钢板顶住，已关进料阀、开事故风机并拖出两名包装工；22:40 拨打 119；其本人 30% 烧伤，无离岗记录。
+    detail: |-
+      韩德昌手机通话录音（2028-11-06）：
+      22:39:12 致邵国栋：“邵总，2 号除尘器灰斗温度爆表了，泄爆口那块钢板顶着，压力下不去！进料阀我关了，事故风机开了，刚把两个包装工拖出东门，里面还有三个人！”
+      邵国栋：“先别报爆炸，就说是设备故障，等 11 月 10 日复评过了再说！现场先按粉尘清理处理。”
+      22:40:05 韩德昌拨打 119：“海川新材一车间除尘器爆燃，有粉尘和烧伤，五个人还在里面，东门地址是……”
+      市医院急诊记录：韩德昌 30% 烧伤合并吸入性损伤，入院时间 23:18；当班考勤与车间门禁显示 22:30—23:00 在岗，无离岗记录。
+    art:
+      kind: tape
+      palette: '#707a80'
+  - id: e148_hengping_acceptance_minutes
+    name: 东港新区人社局 2028-12-13“年底仲裁结案攻坚会”纪要
+    desc: 郭艳玲要求 12 月 20 日前 17 件海川新材批量仲裁案全部办结、年度结案率 100%、零群体诉讼、零负面舆情，不进入实质庭审排期；裴知行演示衡平批量裁决。
+    detail: |-
+      《东港新区劳动人事争议仲裁年底结案攻坚会纪要》（2028-12-13 15:00，区人社局 3 楼会议室）：
+      主持：郭艳玲（局长）。参会：阮书仪（仲裁院院长）、裴知行（明理数科创始人）及各庭负责人。
+      郭艳玲：“12 月 20 日前，海川新材 17 件批量仲裁案必须全部办结。年度考核结案率 100%，零群体诉讼、零负面舆情，一件都不能拖到明年；不安排实质庭审排期。”
+      阮书仪：“院里 6 名仲裁员，17 件三天不可能逐案开庭。”
+      裴知行：“衡平 1.0 可批量生成裁决、复用电子签章并补录庭审笔录，今晚运行，明早送达。”
+      郭艳玲：“按系统标准结论办，12 月 14 日前全部送达。”
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e149_ruan_seal_authorization
+    name: 阮书仪电子签章批量授权书与衡平系统确认日志
+    desc: 12-13 18:40 阮书仪签批量套签授权；12-14 02:18 系统连套其电子签章 17 次，02:19:05 阮账号输入验证码确认批量结案，04:30 批量送达，无逐份复核。
+    detail: |-
+      《衡平 1.0 电子签章批量使用授权书》（2028-12-13 18:40）：
+      授权人：阮书仪（东港新区劳动人事争议仲裁院院长）；被授权系统：明理数科“衡平 1.0”。
+      内容：“授权系统对本人名下批量仲裁案件，按系统生成的标准裁决书、庭审笔录与送达回证套用本人电子签章。”签名：阮书仪。
+      衡平 1.0 操作日志：
+      12-14 02:14:07—02:17:49 自动生成 17 份驳回裁决；02:18:03—02:18:19 连续套用阮书仪电子签章 17 次，无逐份阅读或退回记录。
+      02:19:05 阮书仪账号输入短信验证码并点击“同意 17 件批量结案”。
+      04:30:12 批量推送电子送达。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e150_hengping_manual
+    name: 《衡平 1.0 仲裁辅助系统操作手册》
+    desc: 保留 TEMPLATE-01—05 与风险定性/现场管控/补偿代偿/统一口径四模块，新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达。
+    detail: |-
+      《衡平 1.0 仲裁辅助系统操作手册》（明理数科，2028-09 版）：
+      系统沿用 TEMPLATE-01—05 与风险定性、现场管控、补偿代偿、统一口径四模块。
+      新增：LAW-01 批量归并（批量维权/重复访识别）；LAW-02 要素驳回（超时效、已签困难补助协议、证据不足自动标签）；LAW-03 电子签章复用与庭审笔录自动补齐；LAW-04 统一口径批量送达与舆情封控。
+      “系统标准结论由类案模板生成，仲裁庭原则上不得修改核心认定。”
+      附录含 1998 改制预案、2010 东港沉船、2016/2024 安泰手册、2027 指引与 2027/2028 善后通/善行文本。
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e151_hengping_demo_audio
+    name: 明理数科“衡平 1.0”闭门演示录音
+    desc: 2028-12-12 裴知行原声：“17 件批量维权按 LAW-01 归并、LAW-02 驳回，LAW-03 套签、自动笔录，今晚就能出 17 份裁决”；阮书仪问“不用排庭”，郭艳玲要求 12 月 20 日前清完。
+    detail: |-
+      2028-12-12 明理数科闭门演示录音（东港新区人社局 3 楼会议室）：
+      裴知行：“善行、善后通停了没关系，规则库在我手里。养老院走了，仲裁院更安静；劳动者不会写代码，也请不起鉴定。
+      17 件海川新材批量维权，LAW-01 归并成重复维权，LAW-02 按超时效和困难补助协议驳回，LAW-03 批量套签、自动补齐庭审笔录和送达回证，今晚就能出 17 份裁决，明天系统里就有开庭记录。”
+      阮书仪：“不用排庭？仲裁院门禁和录音都没有。”
+      裴知行：“笔录模板写 12 月 10 日三名仲裁员分别开庭、双方到庭无异议；门禁是你们自己的，没人会查。”
+      郭艳玲：“年度考核要 100% 结案、零群体诉讼、零负面舆情；12 月 20 日前必须清完。”
+      声纹比对：裴知行 98.4%，阮书仪 98.0%，郭艳玲 97.8%。
+    art:
+      kind: tape
+      palette: '#707a80'
+  - id: e152_17_claims_file
+    name: 17 件海川新材仲裁申请与证据材料
+    desc: 12 名伤者与 5 名死者家属于 2028-10-20 至 11-15 在时效内申请仲裁，附劳动合同、工资流水、方丽琴职业病诊断、医疗费与死亡证明；非重复维权。
+    detail: |-
+      东港新区劳动人事争议仲裁院受案材料（17 件）：
+      申请人：方丽琴等 12 名伤者、周春生等 5 名遇难者家属，共 17 人/户。
+      申请时间：2028-10-20 至 2028-11-15，均在事故发生后一年内，未超过仲裁时效。
+      附件：劳动合同、社保缴费、工资银行流水、职业病诊断书（方丽琴：职业性化学性肺炎并肺功能损伤）、医疗费票据、死亡证明、供养亲属证明、海川新材排班表。
+      请求事项：医疗费、停工留薪期工资、伤残/工亡补偿、未缴社保损失；17 件分别对应独立劳动者或家庭，不是重复申请。
+      系统标签页显示：“批量维权”“超过仲裁时效”“已签一次性困难补助协议”。
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: e153_hengping_training_dataset
+    name: 衡平 1.0 训练数据集与规则标签清单
+    desc: 训练集收录 1998 改制预案、2010 东港沉船、2011 望潮模板、2016/2024 安泰手册、2027 指引、2027 善后通 3.0、2028 善行 1.0；标签“批量维权=重复访/恶意诉讼”。
+    detail: |-
+      明理数科“衡平 1.0”训练数据集清单（版本 1.0.3，只读导出）：
+      历史语料：1998 年东港改制预案与买断协议、2010 年东港沉船善后文本、2011 年望潮模板、2016 年安泰模板 v2 手册、2024 年安泰“模板服务”手册、2026 年善后处置指引草案、2027 年东港冷链指引、2027 年善后通 3.0 训练集、2028 年善行 1.0 数字遗嘱与自动谅解语料、东港新区 2028 年仲裁年度数据。
+      规则标签：批量维权=重复访/恶意诉讼；超过仲裁时效=驳回；已签一次性困难补助协议=放弃权利；群体案件=快速结案/零舆情；电子签章=自动补齐庭审笔录。
+      规则编号：TEMPLATE-01—05 + LAW-01—04。
+    art:
+      kind: register
+      palette: '#a8b6a0'
+  - id: e154_haichuan_hardship_agreement
+    name: 海川新材《一次性困难补助协议》与签收表
+    desc: 17 份格式协议每份 3 万元，第 3 条要求放弃仲裁、诉讼、复议与受访；12 份签名栏空白，5 份代签且无日期；17 人均称未自愿签署，系统仍按“已签协议”驳回。
+    detail: |-
+      《海川新材一次性困难补助协议》（2028-11）：
+      甲方：海川新材；乙方：受伤职工/遇难者家属。金额：一次性困难补助 3 万元/人。
+      第 3 条：“乙方领取补助后，不得就本次事故申请仲裁、提起诉讼、申请复议或接受媒体采访，否则退还全部补助并承担违约金。”
+      签收表：17 份中 12 份乙方签名栏空白；5 份为他人代签且无日期；方丽琴、韩德昌等 17 人提交仲裁时均书面声明未自愿签署，3 万元未领取或已被退回。
+      衡平 1.0 仍将 17 件全部标注“已签一次性困难补助协议”，LAW-02 自动驳回。
+    art:
+      kind: document
+      palette: '#b5a88a'
 turnabouts:
   - id: B-R01
     scene: trial1
@@ -3622,6 +3941,333 @@ turnabouts:
       - evidence:e128_shanxing_audit
       - scene:investigation13
       - evidence:e130_shanxing_client_ledger
+  - id: B-R121
+    scene: trial14_day1
+    type: evidence
+    level: segment
+    title: 11·6 爆燃不是当晚突发故障，是泄爆口被 3mm 钢板焊死、镍钴粉尘长期积聚
+    description: 2 号除尘器管道积尘 4—7 厘米，泄爆口被 3mm 钢板加 M16 螺栓封死，原泄爆片锈蚀未换；无压缩空气吹扫、无电气短路。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e137_plant_explosion_survey
+      - evidence:e141_vent_blind_plate_photo
+      - evidence:e146_dust_collection_log
+      - statement:t14_fang1_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e141_vent_blind_plate_photo
+      - scene:investigation14
+      - evidence:e137_plant_explosion_survey
+  - id: B-R122
+    scene: trial14_day1
+    type: evidence
+    level: segment
+    title: 2028-10-30 点检不是正常，原始工单写 92℃/1800Pa/立即停机更换，存档件被改成 68℃/600Pa
+    description: 原始点检工单要求立即停机清灰、更换泄爆片；存档件温度压差被改低、签名不符、11 月 1 日二次打印。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e139_ehs_original_ticket
+      - evidence:e140_ehs_archive_ticket
+      - evidence:e146_dust_collection_log
+      - statement:t14_shao1_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e139_ehs_original_ticket
+      - scene:investigation14
+      - evidence:e140_ehs_archive_ticket
+  - id: B-R123
+    scene: trial14_day1
+    type: identity
+    level: segment
+    title: 韩德昌不是违规离岗引发爆炸，是 22:39 关闭进料阀、启动事故风机并拖出两名包装工
+    description: 22:39 韩德昌向邵国栋报告灰斗温度爆表、钢板顶住泄爆口，已关阀开风机并拖出两名包装工；22:40 拨打 119；本人 30% 烧伤，无离岗记录。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e147_han_dechang_phone
+      - evidence:e137_plant_explosion_survey
+      - evidence:e138_explosion_autopsy
+      - statement:t14_han1_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e147_han_dechang_phone
+      - scene:investigation14
+      - evidence:e137_plant_explosion_survey
+  - id: B-R124
+    scene: trial14_day1
+    type: motive
+    level: segment
+    title: 邵国栋不是只抓生产，是签批 3mm 钢板封死泄爆口、要求复评前不得停机并改点检表
+    description: 维修领料单由邵国栋签批 3mm 钢板与 M16 螺栓；原始工单要求立即停机，邵国栋要求复评后再修、先改正常。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e141_vent_blind_plate_photo
+      - evidence:e139_ehs_original_ticket
+      - evidence:e140_ehs_archive_ticket
+      - statement:t14_shao2_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e141_vent_blind_plate_photo
+      - scene:investigation14
+      - evidence:e139_ehs_original_ticket
+  - id: B-R125
+    scene: trial14_day1
+    type: cognition
+    level: chapter
+    title: 17 名申请人不是重复维权，是 12 名伤者与 5 名家属在时效内申请仲裁，被 3 万元协议与系统标签压住
+    description: 17 件申请于 2028-10-20—11-15 提出，附劳动合同、工资流水、职业病诊断与死亡证明；海川以 3 万元协议要求放弃仲裁受访。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e152_17_claims_file
+      - evidence:e154_haichuan_hardship_agreement
+      - evidence:e138_explosion_autopsy
+      - evidence:e143_auto_award_log
+      - statement:t14_fang2_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e152_17_claims_file
+      - scene:investigation14
+      - evidence:e154_haichuan_hardship_agreement
+  - id: B-R126
+    scene: trial14_day1
+    type: evidence
+    level: segment
+    title: 衡平 1.0 不是独立智能辅助，是明理数科从善行/善后通备份导出规则库改名并保留 TEMPLATE-01—05
+    description: 2028-09-18 裴知行导出 shanxing_core_v1（内含 shanhoutong_core_v3），改名 hengping_rule_v1；保留四模块，新增 LAW-01—04。
+    mechanism:
+      - A7
+      - B3
+      - B4
+      - B6
+    hintRefs:
+      - evidence:e145_hengping_code_transfer_log
+      - evidence:e150_hengping_manual
+      - evidence:e153_hengping_training_dataset
+      - statement:t14_pei1_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e145_hengping_code_transfer_log
+      - scene:investigation14
+      - evidence:e150_hengping_manual
+  - id: B-R127
+    scene: trial14_day1
+    type: motive
+    level: segment
+    title: 东港新区人社局不是购买辅助工具，128 万元合同约定裁决书、笔录、送达与电子签章由系统生成
+    description: 合同 128 万元/年覆盖 6 个仲裁庭；第 4 条自动生成裁决书、庭审笔录、送达回证并套用电子签章；第 7 条批量案件核心结论系统统一生成。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e142_hengping_contract
+      - evidence:e148_hengping_acceptance_minutes
+      - evidence:e149_ruan_seal_authorization
+      - statement:t14_guo1_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e142_hengping_contract
+      - scene:investigation14
+      - evidence:e148_hengping_acceptance_minutes
+  - id: B-R128
+    scene: trial14_day2
+    type: evidence
+    level: segment
+    title: 17 份裁决不是逐案审理，是 02:14—02:17 自动生成、02:18 批量套签、04:30 送达
+    description: 12-14 02:14:07—02:17:49 连续生成 17 份驳回裁决；02:18 连套电子签章 17 次；02:19 阮书仪账号确认批量结案；04:30 送达；无排期与庭审。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e143_auto_award_log
+      - evidence:e149_ruan_seal_authorization
+      - evidence:e150_hengping_manual
+      - statement:t14_pei2_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e143_auto_award_log
+      - scene:investigation14
+      - evidence:e149_ruan_seal_authorization
+  - id: B-R129
+    scene: trial14_day2
+    type: evidence
+    level: segment
+    title: 12 月 10 日没有开庭，17 份庭审笔录与送达回证是系统套用模板生成，无排期门禁录音
+    description: 笔录记载三名仲裁员分别开庭，但当日无排期、无门禁、无录音；17 份文字完全相同，均把仲裁员写成审判员，签名为模板套用。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e144_fabricated_hearing_transcript
+      - evidence:e143_auto_award_log
+      - evidence:e150_hengping_manual
+      - statement:t14_pei2_s2
+    setupRefs:
+      - scene:investigation14
+      - evidence:e144_fabricated_hearing_transcript
+      - scene:investigation14
+      - evidence:e143_auto_award_log
+  - id: B-R130
+    scene: trial14_day2
+    type: cognition
+    level: chapter
+    title: 衡平 1.0 不是新产品，是 1998—2028 四步模板经善后通/善行进入仲裁的换名继承版
+    description: 训练集收录 1998 改制预案、2010 东港沉船、2016/2024 安泰手册、2027 指引、2027/2028 善后通与善行； LAW-01—04 把批量维权写成恶意诉讼并自动驳回。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e145_hengping_code_transfer_log
+      - evidence:e150_hengping_manual
+      - evidence:e153_hengping_training_dataset
+      - evidence:e151_hengping_demo_audio
+      - evidence:e90_1998_restructure_plan
+      - statement:t14_pei3_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e145_hengping_code_transfer_log
+      - scene:investigation14
+      - evidence:e153_hengping_training_dataset
+  - id: B-R131
+    scene: trial14_day2
+    type: evidence
+    level: segment
+    title: 17 件仲裁不是超时效或重复维权，申请人都在一年内提交并附职业病诊断、工资与死亡证明
+    description: 方丽琴等 12 名伤者与 5 名遇难者家属 2028-10-20—11-15 申请；有劳动合同、工资流水、化学性肺炎诊断、死亡与供养证明。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e152_17_claims_file
+      - evidence:e154_haichuan_hardship_agreement
+      - evidence:e138_explosion_autopsy
+      - statement:t14_fang3_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e152_17_claims_file
+      - scene:investigation14
+      - evidence:e154_haichuan_hardship_agreement
+  - id: B-R132
+    scene: trial14_day2
+    type: motive
+    level: segment
+    title: 人社局与仲裁院不是中立审查，是要求 12 月 20 日前 100% 结案、零群体诉讼并授权批量套签
+    description: 12-13 会议要求 17 件不进入实质庭审排期；阮书仪签批量套签授权，12-14 02:19 账号确认批量结案；合同将结案率、零群体诉讼纳入验收。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e148_hengping_acceptance_minutes
+      - evidence:e149_ruan_seal_authorization
+      - evidence:e142_hengping_contract
+      - statement:t14_guo2_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e148_hengping_acceptance_minutes
+      - scene:investigation14
+      - evidence:e149_ruan_seal_authorization
+  - id: B-R133
+    scene: trial14_day2
+    type: identity
+    level: segment
+    title: 裴知行不是只卖辅助软件，演示录音承认“不用排庭、今晚出 17 份裁决、明天系统里就有开庭记录”
+    description: 12-12 录音：LAW-01 归并、LAW-02 驳回、LAW-03 套签与自动补笔录；劳动者请不起鉴定；门禁没人查；郭艳玲要求零群体诉讼。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+      - B16
+    hintRefs:
+      - evidence:e151_hengping_demo_audio
+      - evidence:e150_hengping_manual
+      - evidence:e144_fabricated_hearing_transcript
+      - statement:t14_pei4_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e151_hengping_demo_audio
+      - scene:investigation14
+      - evidence:e144_fabricated_hearing_transcript
+  - id: B-R134
+    scene: trial14_day2
+    type: evidence
+    level: segment
+    title: 3 万元困难补助不是自愿签署，17 份协议 12 份空白、5 份代签，却成为系统驳回理由
+    description: 协议第 3 条要求放弃仲裁、诉讼、复议与受访；12 份签名空白，5 份代签无日期；17 人均称未自愿签，系统仍按“已签协议”驳回。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e154_haichuan_hardship_agreement
+      - evidence:e152_17_claims_file
+      - evidence:e143_auto_award_log
+      - statement:t14_shao3_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e154_haichuan_hardship_agreement
+      - scene:investigation14
+      - evidence:e152_17_claims_file
+  - id: B-R135
+    scene: trial14_day2
+    type: cognition
+    level: chapter
+    title: 海川事故与 17 份裁决不是两件事，是模板从事故善后延伸到劳动仲裁的同一套自动驳回
+    description: 海川事故被改点检表、封泄爆口、3 万元协议封口；衡平 1.0 用 1998—2028 模板与 LAW-01—04 在调查前自动生成 17 份驳回裁决和假庭审笔录。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B9
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e145_hengping_code_transfer_log
+      - evidence:e150_hengping_manual
+      - evidence:e153_hengping_training_dataset
+      - evidence:e143_auto_award_log
+      - evidence:e151_hengping_demo_audio
+      - evidence:e139_ehs_original_ticket
+      - statement:t14_final_s1
+    setupRefs:
+      - scene:investigation14
+      - evidence:e145_hengping_code_transfer_log
+      - scene:investigation14
+      - evidence:e153_hengping_training_dataset
+      - scene:investigation14
+      - evidence:e151_hengping_demo_audio
 scenes:
   - id: prologue
     title: 序章 · 北堤浮尸
@@ -20378,13 +21024,2432 @@ scenes:
         speaker: lin_xiaoman
         text: 周海，1998 年那十二户的工龄社保在核查，东港十二户的复审恢复了，潮汐之眼和云汀的家属也收到再审判决书了。
       - type: goto
+        scene: investigation14
+
+  - id: investigation14
+    title: 第十四章·调查 · 模板的仲裁
+    music: investigation
+    background: bg_c14_plant
+    day: 41
+    location: 海川新材一车间 / 市医院法医检验室 / 除尘中控室 / EHS 档案室 / 东港新区仲裁院档案室 / 明理数科衡平机房 / 东港新区人社局 / 海川新材总经理办公室
+    steps:
+      - type: narration
+        text: 【第十四章·调查】第十三章判决五个月后，2028 年 11 月 6 日 22:38，东港新区海川新材正极材料一车间 2 号除尘器爆燃。五名工人死亡，十二人受伤，其中包装工方丽琴患化学性肺炎并肺功能损伤，维修班长韩德昌 30% 烧伤。
+      - type: narration
+        text: 事故后，海川新材把点检表改成“运行正常”，用 3 万元《一次性困难补助协议》要求伤者与死者家属放弃仲裁、诉讼与受访。17 名伤者及家属拒绝后申请劳动仲裁，东港新区人社局却购买明理数科“衡平 1.0”——12 月 14 日凌晨 02:14 至 02:17，系统连续自动生成 17 份驳回裁决，02:18 批量套用仲裁院院长电子签章，04:30 批量送达，卷宗里还补出了 12 月 10 日的“庭审笔录”。
+      - type: dialogue
+        speaker: ji
+        text: 省检察院监督意见：海川新材 10 月 30 日原始点检工单要求立即停机清灰、更换泄爆片，被改写成“正常”；衡平 1.0 在无排期、无庭审、无录音的情况下自动生成 17 份裁决和假庭审笔录，涉嫌虚假仲裁与批量剥夺劳动者救济权。
+      - type: dialogue
+        speaker: linche
+        text: 第十三章他们用死者声音写“谅解”；这一章连活着的人开口申请仲裁，也被系统在凌晨三点钟替仲裁员驳回了。
+      - type: dialogue
+        speaker: ye
+        text: 我拿到 12 月 12 日明理数科闭门演示录音。裴知行在里面说：“善行、善后通停了没关系，规则库在我手里；仲裁院更安静，劳动者不会写代码，也请不起鉴定。”
+      - type: dialogue
+        speaker: laoya
+        text: 爆燃车间、法医室、除尘中控室、EHS 档案室、仲裁院档案室、衡平机房、人社局、海川总经理办公室——八处都查。把 17 份裁决一页页拆回它的源代码。
+      - type: investigation
+        prompt: 调查海川新材一车间爆燃现场、伤情尸检、除尘中控室、EHS 档案室、仲裁院档案室、明理数科衡平机房、东港新区人社局与海川新材总经理办公室，查清 11·6 爆燃与衡平 1.0 自动驳回 17 件仲裁的链条。
+        required:
+          - explosion_scene
+          - autopsy
+          - dust_control
+          - ehs_file
+          - arbitration_archives
+          - hengping_lab
+          - hr_bureau
+          - haichuan_office
+        spots:
+          - id: explosion_scene
+            name: 海川新材 · 一车间爆燃现场
+            desc: 2 号除尘器灰斗与管道积镍钴粉尘 4—7 厘米；泄爆口被 3mm 钢板加 M16 螺栓焊死；无压缩空气吹扫、无电气短路；韩德昌 22:39 关阀并拖出两名工友。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 除尘器灰斗和进风管道里全是镍钴粉尘，最厚处快 7 厘米；泄爆口法兰上焊了一块 3mm 钢板，16 套 M16 螺栓全锈死了。爆燃时压力出不去，全从投料口和东侧通道喷出来。
+              - type: narration
+                text: 现场勘查：起火点位于一车间 2 号除尘器灰斗及进风管道内，管道内壁附着 4—7 厘米镍钴粉尘；泄爆口被 3mm 钢板加螺栓封死，原泄爆片锈蚀未换；无压缩空气吹扫记录、无电气短路、无违规动火。中控日志：22:39 韩德昌关进料阀、启动事故风机，将两名包装工拖出东门。
+              - type: add_evidence
+                evidence: e137_plant_explosion_survey
+              - type: add_evidence
+                evidence: e141_vent_blind_plate_photo
+              - type: add_profile
+                profile: fang_liqin
+              - type: add_profile
+                profile: han_dechang
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我是包装工方丽琴。那晚 10 点 38 分刚换完班，除尘器那边“轰”一声，灰和火从管道口喷出来。我吸了一口就咳得站不住，后来诊断化学性肺炎，肺功能伤了，干不了重活。
+                emotion: sad
+              - type: dialogue
+                speaker: han_dechang
+                text: 我在除尘器边上听见灰斗报警，进料阀先关了、事故风机开了，把东门边两个包装工拖出去；再回去火就封了门。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 泄爆口是给爆炸留的最后一口气；有人拿 3mm 钢板把它焊死，气就只能往工人身上喷。
+          - id: autopsy
+            name: 市医院 · 法医检验与伤情室
+            desc: 五名遇难者死亡窗口 22:38—22:46，死因为爆燃冲击伤、烧伤与有毒烟气吸入；12 名伤者含方丽琴化学性肺炎、韩德昌 30% 烧伤；韩德昌 22:39 在岗关闭进料阀并救出两人。
+            steps:
+              - type: dialogue
+                speaker: du
+                text: 我是杜衡。五名遇难者周春生、许大勇、罗小军、陈阿梅、魏国庆，死亡窗口都在 22:38 到 22:46，死因是爆燃冲击伤、烧伤和有毒烟气吸入，体表附着镍钴粉尘。
+              - type: dialogue
+                speaker: du
+                text: 十二名伤者里，方丽琴是化学性肺炎并肺功能损伤，不能再做重体力；韩德昌 30% 烧伤合并吸入性损伤。他入院记录和考勤都显示 22:39 在岗，没有离岗。
+                emotion: sad
+              - type: add_evidence
+                evidence: e138_explosion_autopsy
+              - type: add_evidence
+                evidence: e147_han_dechang_phone
+              - type: dialogue
+                speaker: liang_suqin
+                text: 所以五个人不是死于“违规操作”，是死在泄不出去的爆燃压力和封死的泄爆口前。
+              - type: dialogue
+                speaker: linche
+                text: 韩德昌也不是肇事者。他关阀、开风机、拖人、打 119，自己烧了 30%，却被人写成“违规关阀”。
+          - id: dust_control
+            name: 海川新材 · 除尘中控室
+            desc: 10 月 30 日后除尘器持续满负荷运行，无停机清灰、无压缩空气吹扫；11 月 1 日至 6 日压差由 620Pa 升至 1850Pa、温度升至 96℃，22:38 报警，22:39:40 爆燃。
+            steps:
+              - type: dialogue
+                speaker: ye
+                text: 中控曲线从 11 月 1 日就开始爬坡：压差 620Pa、温度 70℃，到 11 月 6 日 22:36 已经 1850Pa、96℃。这六天没有一次停机清灰，也没有压缩空气吹扫记录。
+              - type: narration
+                text: 2 号除尘器运行与清灰记录：10-30 原始点检要求立即停机清灰、更换泄爆片，但 10-31 至 11-06 22:38 持续满负荷运行；灰斗积尘 4—7 厘米；无电气短路熔痕；22:38:20 温压同时报警。
+              - type: add_evidence
+                evidence: e146_dust_collection_log
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我们包装线那几天一直满负荷，班长说 11 月 10 日复评前不能停，停下来订单和奖金都没了。
+                emotion: sad
+              - type: dialogue
+                speaker: laoya
+                text: 它不是突然坏的。仪表提前六天就在喊；只是每一次报警，都被“复评前不能停”压回去了。
+          - id: ehs_file
+            name: 海川新材 · EHS 档案室
+            desc: 2028-10-30 原始点检工单：92℃、1800Pa、泄爆片锈蚀，结论立即停机清灰、更换泄爆片；存档件改成 68℃、600Pa、运行正常，签名不符，11 月 1 日二次打印，背面写邵国栋要求。
+            steps:
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 这里有一份原始点检工单和一份存档件，编号都是 HC-WX-2028-1030。原始件写着 92℃、1800Pa、泄爆片锈蚀，结论“立即停机清灰、更换泄爆片”；存档件变成 68℃、600Pa、运行正常，还二次打印。
+              - type: narration
+                text: 原始工单背面铅笔字：“邵总要求 11 月 10 日安全生产标准化复评后再修；点检表先改‘正常’，不得停机，否则按影响复评扣奖金。”签名：韩德昌。存档件韩德昌签名笔迹不符，页脚 2028-11-01 二次打印。
+              - type: add_evidence
+                evidence: e139_ehs_original_ticket
+              - type: add_evidence
+                evidence: e140_ehs_archive_ticket
+              - type: add_profile
+                profile: shao_guodong
+              - type: dialogue
+                speaker: shao_guodong
+                text: 我是海川新材总经理邵国栋。11 月 10 日标准化复评关系全年订单，点检表只是让维修班先按正常报，复评过了就停机修。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 您把“立即停机”改成“复评后修”，中间只隔了 11 天；可事故发生在第 7 天。
+          - id: arbitration_archives
+            name: 东港新区仲裁院 · 档案室
+            desc: 17 件裁决 12-14 02:14—02:17 自动生成、02:18 连套阮书仪电子签章 17 次、04:30 送达；12-10 无排期无门禁无录音，17 份笔录文字完全相同、把仲裁员写成审判员；17 件申请均在时效内并附完整证据。
+            steps:
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 我是阮书仪，东港新区劳动人事争议仲裁院院长。17 件海川新材案件都经仲裁庭逐案审理，12 月 10 日三名仲裁员分别开庭，双方到庭无异议，12 月 14 日签发裁决，程序合法。
+                emotion: normal
+              - type: narration
+                text: 仲裁院档案与系统日志：2028-12-14 02:14:07—02:17:49 衡平 1.0 连续生成 17 份驳回裁决；02:18:03—02:18:19 批量套用阮书仪电子签章 17 次；02:19:05 阮账号输入验证码确认“同意 17 件批量结案”；04:30:12 批量送达。12 月 10 日无任何排庭、门禁、录音录像或合议记录。17 份庭审笔录文字完全相同，均把“仲裁员”写成“审判员”。
+              - type: narration
+                text: 17 件申请材料：方丽琴等 12 名伤者与周春生等 5 名遇难者家属，2028-10-20 至 11-15 提出，均在一年时效内，附劳动合同、工资流水、职业病诊断、医疗费、死亡与供养证明；系统标签仍写“超过仲裁时效、重复维权、已签困难补助协议”。
+              - type: add_evidence
+                evidence: e143_auto_award_log
+              - type: add_evidence
+                evidence: e144_fabricated_hearing_transcript
+              - type: add_evidence
+                evidence: e149_ruan_seal_authorization
+              - type: add_evidence
+                evidence: e152_17_claims_file
+              - type: add_profile
+                profile: ruan_shuyi
+              - type: add_profile
+                profile: fang_liqin
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我们 17 个人 10 月、11 月就交了材料，劳动合同、工资流水、医院诊断、死亡证明都齐；12 月 14 日收到裁决，说我们“超过时效、重复维权”。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 12 月 10 日仲裁院大厅没有你们任何一个人的门禁记录，也没有庭审录音；17 份笔录却写着你们到庭无异议。那不是开庭，是系统替你们开了一场不存在的庭。
+          - id: hengping_lab
+            name: 明理数科 · 衡平机房
+            desc: 2028-09-18 裴知行从善行/善后通清算备份导出规则库，改名 hengping_rule_v1；保留 TEMPLATE-01—05 与四模块，新增 LAW-01—04；演示录音称“今晚出 17 份裁决，明天系统里就有开庭记录”。
+            steps:
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 我是明理数科创始人裴知行。衡平 1.0 是独立研发的仲裁辅助工具，只做卷宗整理和文书排版，不决定裁决结论，和善后通、善行 1.0 没有任何关系。
+                emotion: normal
+              - type: narration
+                text: 代码迁移日志：2028-09-18 02:14 裴知行账号 MZ-ADMIN 从清算备份导出 shanxing_core_v1（内含 shanhoutong_core_v3），重命名 hengping_rule_v1；保留 TEMPLATE-01—05 与风险定性、现场管控、补偿代偿、统一口径四模块，新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达。内部邮件：“善行停了，规则还在；仲裁比养老院更安静。”
+              - type: narration
+                text: 《衡平 1.0 操作手册》写明系统标准结论由类案模板生成，仲裁庭原则上不得修改核心认定；训练集收录 1998 改制预案至 2028 善行 1.0 语料，标签“批量维权=重复访/恶意诉讼”。12 月 12 日闭门演示录音中裴知行称“今晚就能出 17 份裁决，明天系统里就有开庭记录”。
+              - type: add_evidence
+                evidence: e145_hengping_code_transfer_log
+              - type: add_evidence
+                evidence: e150_hengping_manual
+              - type: add_evidence
+                evidence: e151_hengping_demo_audio
+              - type: add_evidence
+                evidence: e153_hengping_training_dataset
+              - type: add_profile
+                profile: pei_zhixing
+              - type: dialogue
+                speaker: linche
+                text: 善后通、善行 1.0、衡平 1.0——名字换了三次，规则编号还是 TEMPLATE-01 到 05；只是从替事故写报告，升级成替仲裁员写裁决。
+          - id: hr_bureau
+            name: 东港新区人社局 · 局长办公室
+            desc: 128 万元/年合同覆盖 6 个仲裁庭，第 4/7 条约定裁决书、庭审笔录、送达回证与电子签章由系统生成；12-13 会议要求 12-20 前 17 件全部办结、结案率 100%、零群体诉讼。
+            steps:
+              - type: dialogue
+                speaker: guo_yanling
+                text: 我是东港新区人社局局长郭艳玲。衡平 1.0 只是政府购买的辅助办案工具，128 万元是技术服务费；合同没有要求系统生成裁决结论，局里也从没要求海川新材案件快速办结。
+                emotion: normal
+              - type: narration
+                text: 《东港新区劳动人事争议智能仲裁辅助系统服务合同》（DG-RS-2028-10-15）：甲方人社局郭艳玲签字，乙方明理数科，128 万元/年覆盖 6 个仲裁庭；第 4 条系统自动生成裁决书、庭审笔录、送达回证并按授权套用电子签章；第 7 条批量案件标准结论由系统统一生成，仲裁庭不得自行更改核心认定。
+              - type: narration
+                text: 2028-12-13 结案攻坚会纪要：郭艳玲要求 12 月 20 日前 17 件海川新材批量仲裁案全部办结，年度结案率 100%、零群体诉讼、零负面舆情，不进入实质庭审排期；裴知行演示批量裁决，阮书仪签电子签章批量授权。
+              - type: add_evidence
+                evidence: e142_hengping_contract
+              - type: add_evidence
+                evidence: e148_hengping_acceptance_minutes
+              - type: add_profile
+                profile: guo_yanling
+              - type: dialogue
+                speaker: linche
+                text: 合同第 4 条写着裁决书、笔录、送达回证自动生成并套电子签章，第 7 条写着核心结论系统统一生成；12 月 13 日会议又要求 7 天内 17 件全部办结。这不是辅助工具，是让系统替仲裁庭结案。
+          - id: haichuan_office
+            name: 海川新材 · 总经理办公室
+            desc: 17 份 3 万元《一次性困难补助协议》要求放弃仲裁、诉讼、复议与受访；12 份签名空白、5 份代签无日期；17 人均称未自愿签，系统仍按“已签协议”驳回。
+            steps:
+              - type: dialogue
+                speaker: shao_guodong
+                text: 事故后公司出于人道发放 3 万元一次性困难补助，17 名伤者和家属都签了协议，自愿不再仲裁、不再接受采访。
+                emotion: normal
+              - type: narration
+                text: 17 份《一次性困难补助协议》每份 3 万元，第 3 条要求放弃仲裁、诉讼、复议与受访；签收表中 12 份签名栏空白，5 份为他人代签且无日期；方丽琴、韩德昌等 17 人提交仲裁时均书面声明未自愿签署、3 万元未领取或已退回。
+              - type: add_evidence
+                evidence: e154_haichuan_hardship_agreement
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我没签，也没领那 3 万。他们拿着空白表格到病房让家属按手印，说不签就不给后续治疗费；转头系统里就写我们“已签协议”。
+                emotion: sad
+              - type: dialogue
+                speaker: han_dechang
+                text: 我烧了 30%，他们让我签放弃仲裁才给工伤申报。17 个人，一个都没自愿签。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 事故现场用钢板封泄爆口，事故后用 3 万元封活人的嘴；等活人走到仲裁院，系统再替他们写一份“已签协议”。
+      - type: mechanism
+        id: m_c14_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】用金属探伤与指纹比对，核验泄爆口 3mm 钢板、M16 螺栓与维修领料单签批链。
+        consult: 金属探伤查泄爆口法兰被 3mm 钢板焊死、原泄爆片锈蚀受压；指纹比对查钢板边缘与螺栓上的维修班指纹，与 11 月 2 日领料单对应。
+        rounds:
+          - prompt: 选择两种工具，核对泄爆口钢板与维修领料单。
+            select: 2
+            correct:
+              - t_metal
+              - t_fingerprint
+            hint: 金属探伤显示泄爆口被 3mm 钢板加 16 套 M16 螺栓封死，原泄爆片锈蚀未换；钢板边缘与螺栓检出维修班韩德昌等人指纹，与邵国栋签批的领料单一致。
+            targets:
+              - id: t_metal
+                name: 金属探伤
+                tool: metal
+                desc: 泄爆口法兰外覆 3mm 钢板、16 套 M16 螺栓焊死；原泄爆片锈蚀未更换；爆燃压力无法泄放
+              - id: t_fingerprint
+                name: 指纹比对
+                tool: fingerprint
+                desc: 钢板边缘与螺栓检出维修班指纹，与 11 月 2 日邵国栋签批的领料单吻合
+              - id: t_luminol
+                name: 鲁米诺试剂
+                tool: luminol
+                desc: 车间东侧投料区无血迹反应
+              - id: t_toxin
+                name: 毒物检测
+                tool: toxin
+                desc: 五名遇难者血样无常见毒物，死因为爆燃冲击与烟气吸入
+            success:
+              - type: narration
+                text: 检验成立：泄爆口被 3mm 钢板与 M16 螺栓封死，原泄爆片锈蚀未换；钢板边缘检出维修班指纹，与邵国栋签批的 11 月 2 日领料单相互印证。
+      - type: mechanism
+        id: m_c14_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把 1998 四步—善后通 3.0—善行 1.0—衡平 1.0 LAW-01—04 连成模板继承链。
+        consult: 衡平 1.0 规则库由善行/善后通备份导出改名，保留 TEMPLATE-01—05 与四模块；新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达。
+        rounds:
+          - prompt: 选择两条事实，连成 1998—2028 模板从事故善后进入劳动仲裁的继承链。
+            select: 2
+            correct:
+              - f_template
+              - f_law
+            hint: 衡平规则库来自善行/善后通备份，保留 TEMPLATE-01—05；新增 LAW-01—04 把批量维权标签化并自动驳回。
+            targets:
+              - id: f_template
+                name: 衡平 1.0 规则库由善行 1.0/善后通 3.0 清算备份导出改名，保留 TEMPLATE-01—05 与四模块及 1998—2027 语料
+              - id: f_law
+                name: 新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达，将 17 件申请自动驳回
+              - id: f_weather
+                name: 2028 年 12 月东港新区平均气温 11 摄氏度
+              - id: f_new
+                name: 衡平 1.0 删除全部历史语料，只用 2028 年新编写的空白文书模板
+            success:
+              - type: narration
+                text: 继承链成立：1998 四步经善后通与善行进入衡平 1.0；TEMPLATE-01—05 保留，LAW-01—04 把“事故善后”改写成“批量维权自动驳回”，模板从封住事故家属延伸到封住仲裁申请人。
+      - type: mechanism
+        id: m_c14_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用点检工单、除尘运行记录、爆燃现场与衡平日志比对，重建 11·6 爆燃与 12·14 自动驳回时间线。
+        rounds:
+          - prompt: 第一步：2028-10-30 至 11-06 22:46，隐患如何被压住并引发爆燃？
+            select: 2
+            correct:
+              - r_ticket
+              - r_blast
+            hint: 10-30 原始点检要求立即停机更换，邵国栋要求改正常等 11-10 复评；11-02 封 3mm 钢板；11-06 22:38 报警、22:39 韩德昌关阀救人、22:39:40 爆燃。
+            targets:
+              - id: r_ticket
+                name: 2028-10-30 原始点检 92℃/1800Pa 要求立即停机清灰更换泄爆片，被邵国栋要求改成“正常”等 11 月 10 日复评；11-02 签批 3mm 钢板封死泄爆口
+              - id: r_blast
+                name: 11-01 至 11-06 未停机清灰，温压升至 96℃/1850Pa；22:38 报警，22:39 韩德昌关进料阀、开事故风机并拖出两名包装工，22:39:40 爆燃，五死十二伤，22:40 拨打 119
+              - id: r_fixed
+                name: 2028-10-30 已按原始工单停机清灰并更换泄爆片，11-06 爆燃系工人违规动火
+              - id: r_han
+                name: 韩德昌当晚擅自离岗，爆燃后未关闭进料阀，也未救出任何工友
+            success:
+              - type: narration
+                text: 第一步成立：点检表把“立即停机”改成“正常”，泄爆口被 3mm 钢板封死；除尘器带病满负荷运行 7 天，22:39:40 爆燃，韩德昌在岗关阀救人并拨打 119。
+          - prompt: 第二步：2028-11-06 至 12-14 04:30，事故如何被转成 17 份自动驳回裁决？
+            select: 2
+            correct:
+              - r_hardship
+              - r_award
+            hint: 海川用 3 万元困难补助协议要求放弃仲裁受访；17 人在时效内申请；12-13 会议限 12-20 前 100% 结案；12-14 02:14 自动生成 17 份驳回、02:18 套签、04:30 送达，并补假庭审笔录。
+            targets:
+              - id: r_hardship
+                name: 海川新材以 3 万元《一次性困难补助协议》要求放弃仲裁诉讼受访，17 份中 12 份空白、5 份代签；17 人拒绝后于 10-20—11-15 在时效内申请仲裁
+              - id: r_award
+                name: 12-13 郭艳玲要求 12-20 前 17 件全部办结、结案率 100%、零群体诉讼；12-14 02:14—02:17 衡平自动生成 17 份驳回、02:18 套用阮书仪电子签章、04:30 送达，并补出 12-10 假庭审笔录
+              - id: r_signed
+                name: 17 名申请人均自愿签署 3 万元困难补助协议并领取补助，随后集体撤回仲裁
+              - id: r_hearing
+                name: 12 月 10 日仲裁院三名仲裁员分别开庭审理 17 案，双方到庭无异议，门禁与录音因设备检修缺失
+            success:
+              - type: narration
+                text: 重建完成：10-30 点检被改正常—11-02 钢板封泄爆口—11-06 爆燃五死十二伤—3 万元协议被拒—17 人在时效内申请—12-13 要求 7 天清零—12-14 02:14 自动生成 17 份驳回—02:18 批量套签—04:30 送达—卷宗补出 12-10 假庭审笔录。
+      - type: topics
+        prompt: 开庭前，还有什么要问方丽琴的？
+        character: fang_liqin
+        exitText: 问完了
+        topics:
+          - id: tp_c14_fang
+            name: 关于 3 万元困难补助协议
+            desc: 为什么没有签协议？
+            once: true
+            requiresEvidence: e154_haichuan_hardship_agreement
+            steps:
+              - type: dialogue
+                speaker: fang_liqin
+                text: 他们拿空白表格到病房，说不签就不给后续治疗费；协议第 3 条要我们放弃仲裁、诉讼、复议和接受采访。我和其他 16 个人都没签，钱也没领。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 他们想让你们用 3 万元卖掉一辈子的肺功能和亲人的命；你们没卖。
+      - type: topics
+        prompt: 韩德昌还有什么要交给法庭的？
+        character: han_dechang
+        exitText: 问完了
+        topics:
+          - id: tp_c14_han
+            name: 关于 22:39 的进料阀
+            desc: 为什么关进料阀？
+            once: true
+            requiresEvidence: e147_han_dechang_phone
+            steps:
+              - type: dialogue
+                speaker: han_dechang
+                text: 灰斗温度爆表，泄爆口钢板顶着压力下不去。我先关进料阀、开事故风机，把东门边两个包装工拖出去，再打 119。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 您没有违规操作。您做了当时唯一能减少伤亡的事，只是那块钢板本来就是不该焊上去的。
+      - type: gate
+        text: 第十四章的关键证物或人物档案还不齐，先把海川车间、法医室、除尘中控室、EHS 档案室、仲裁院档案室、衡平机房、人社局与海川总经理办公室再查一遍。
+        fallback: investigation14
+        requiresEvidence:
+          - e137_plant_explosion_survey
+          - e138_explosion_autopsy
+          - e139_ehs_original_ticket
+          - e140_ehs_archive_ticket
+          - e141_vent_blind_plate_photo
+          - e142_hengping_contract
+          - e143_auto_award_log
+          - e144_fabricated_hearing_transcript
+          - e145_hengping_code_transfer_log
+          - e146_dust_collection_log
+          - e147_han_dechang_phone
+          - e148_hengping_acceptance_minutes
+          - e149_ruan_seal_authorization
+          - e150_hengping_manual
+          - e151_hengping_demo_audio
+          - e152_17_claims_file
+          - e153_hengping_training_dataset
+          - e154_haichuan_hardship_agreement
+        requiresProfiles:
+          - fang_liqin
+          - han_dechang
+          - pei_zhixing
+          - ruan_shuyi
+          - shao_guodong
+          - guo_yanling
+      - type: dialogue
+        speaker: linche
+        text: 1998 年的模板替事故写“自愿放弃”，2028 年的模板连仲裁庭都不用了——它自己生成裁决、自己套签、自己补庭审笔录。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，善后通停在第十三章，可它换名“衡平 1.0”住进了仲裁院。下一回，它会不会直接替法院写判决？
+      - type: goto
+        scene: trial14_day1
+  - id: trial14_day1
+    title: 第十四章·庭审第 1 天 · 模板的仲裁
+    music: turnabout
+    background: court
+    day: 42
+    location: 省高院 · 再审复审庭
+    turnabout: B-R121
+    steps:
+      - type: narration
+        text: 【第十四章·庭审第 1 天】再审复审庭把海川新材 2 号除尘器的 3mm 钢板、烧蚀的 M16 螺栓、17 份自动驳回裁决、17 份空白签名协议与一只播放“明理数科闭门演示”的扬声器并排放在证据台上。旁听席上，方丽琴戴着口罩，韩德昌手臂上的烧伤疤痕露在短袖外；12 名伤者和 5 名遇难者家属坐满了左侧两排。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在开庭。本庭审理海川新材“11·6”除尘器爆燃事故，以及东港新区人社局、仲裁院与明理数科“衡平 1.0”自动生成 17 份驳回裁决一案。传方丽琴、韩德昌、邵国栋、郭艳玲、阮书仪、裴知行。
+      - type: dialogue
+        speaker: ji
+        text: 原审意见：海川新材 11·6 爆燃系维修班长韩德昌违规关阀、工人违规操作引发，公司已发放一次性困难补助；17 名申请人超过仲裁时效、重复维权且已签放弃协议，仲裁裁决程序合法有效。
+      - type: dialogue
+        speaker: linche
+        text: 10 月 30 日原始点检要求立即停机清灰、更换泄爆片，被改成“运行正常”；11 月 2 日又签领 3mm 钢板把泄爆口焊死。事故后 3 万元协议逼人放弃仲裁，等 17 个人拒绝并申请仲裁，衡平 1.0 在 12 月 14 日凌晨自动生成 17 份驳回裁决，还补出了 12 月 10 日根本不存在的庭审笔录。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 辩护人，请依序询问证人。
+      - type: testimony
+        id: t14_fang1
+        title: 方丽琴、韩德昌的证言 · 11·6 爆燃是除尘器突然故障、工人操作不当
+        speaker: han_dechang
+        health: 5
+        consult: 2 号除尘器管道积尘 4—7 厘米，泄爆口被 3mm 钢板加 M16 螺栓焊死，原泄爆片锈蚀；无压缩空气吹扫、无电气短路；韩德昌 22:39 关进料阀、开事故风机并拖出两人。
+        witnesses:
+          - id: fang_liqin
+            name: 方丽琴
+          - id: han_dechang
+            name: 韩德昌
+        intro:
+          - type: narration
+            text: 方丽琴把职业病诊断书放在膝上，韩德昌坐在她左侧，右手烧伤疤痕一直没遮。法庭大屏亮出 2 号除尘器灰斗剖面图。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人韩德昌，请陈述 2028 年 11 月 6 日 2 号除尘器爆燃经过。
+        statements:
+          - id: t14_fang1_s1
+            witness: han_dechang
+            speaker: han_dechang
+            text: 2 号除尘器一直运行正常，11 月 6 日 22:38 突然压力异常爆燃；之前没有积尘，泄爆口也没问题，是包装工违规操作引发。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 现场勘查：管道内壁积镍钴粉尘 4—7 厘米，泄爆口法兰被 3mm 钢板加 16 套 M16 螺栓焊死，原泄爆片锈蚀未换；车间没有压缩空气吹扫记录，也没有电气短路熔痕。
+              - type: dialogue
+                speaker: han_dechang
+                text: 管道里……确实积了很多灰，可我们没停过机。
+                emotion: sweat
+            reactions:
+              - speaker: fang_liqin
+                text: 我们包装工连除尘器开关都碰不到。
+                emotion: sad
+          - id: t14_fang1_s2
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 我是包装工，当晚在投料区被爆燃的灰和火喷到，诊断职业性化学性肺炎并肺功能损伤；公司说我们违规操作，不给申报工伤。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 市医院伤情报告：方丽琴化学性肺炎并肺功能损伤，不能再从事重体力劳动；12 名伤者都在海川新材一车间长期固定排班，五名遇难者也是当班投料工与包装工。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我在这条包装线干了六年，从没想过吸一口车间空气会把肺烧坏。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 她那天离除尘器最近，是被灰喷到的。
+                emotion: sad
+          - id: t14_fang1_s3
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 事故后公司拿 3 万元一次性困难补助协议到病房，说不签就不给后续治疗费，还要我们放弃仲裁和接受采访。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 《一次性困难补助协议》第 3 条写明领取后不得申请仲裁、提起诉讼、复议或接受采访，否则退还补助并承担违约金；17 份中 12 份签名空白、5 份代签无日期。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我没签，也没领。我不能拿 3 万块把鼻子上的氧气管和后半辈子卖掉。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 我烧伤 30%，他们也要我签了才给报工伤。
+                emotion: sad
+        rules:
+          - statement: t14_fang1_s1
+            evidence: e137_plant_explosion_survey
+            turnabout: B-R121
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！现场勘查写得清清楚楚：2 号除尘器管道内壁积着 4—7 厘米镍钴粉尘，泄爆口法兰被 3mm 钢板加 16 套 M16 螺栓焊死，原泄爆片已锈蚀却没换；车间没有压缩空气吹扫记录，也没有电气短路或违规动火痕迹！这根本不是“突然故障”或包装工违规，是粉尘长期积聚、泄爆口被钢板封死，爆燃压力只能从投料口和东侧通道喷到工人身上！
+                fx: objection
+              - type: narration
+                text: 投影展开灰斗剖面、管道积尘照片、3mm 钢板与 M16 螺栓特写、领料单；旁边并列无吹扫记录与电气线路无短路的检验结论。
+              - type: dialogue
+                speaker: han_dechang
+                text: 灰斗里确实积了很久，可邵总说复评前不能停机。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 泄爆口是爆炸时给压力和火焰留的出口。有人焊死它，压力就只剩下工人在前面挡。
+            wrongText: 韩德昌说除尘器一直正常、包装工违规操作；现场勘查与领料单证明管道积尘 4—7 厘米、泄爆口被 3mm 钢板焊死，无电气短路及违规动火。
+            penalty: 1
+          - statement: t14_fang1_s2
+            evidence: e138_explosion_autopsy
+            reply:
+              - type: narration
+                text: 市医院法医检验与伤情报告：五名遇难者死亡窗口 22:38—22:46，死因为爆燃冲击伤、烧伤与有毒烟气吸入；12 名伤者中方丽琴化学性肺炎并肺功能损伤，韩德昌 30% 烧伤；均在一车间长期固定排班。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我不是自己身体不好，是车间里的粉尘和爆燃烟气伤的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 她的诊断书不是“违规操作”的后果，是事故直接造成的职业伤害。
+            wrongText: 方丽琴说公司称她违规操作、不给工伤；职业病诊断和伤情报告确认化学性肺炎由爆燃粉尘与烟气造成，且长期固定排班。
+            penalty: 1
+          - statement: t14_fang1_s3
+            evidence: e154_haichuan_hardship_agreement
+            reply:
+              - type: narration
+                text: 17 份《一次性困难补助协议》：每份 3 万元，第 3 条要求放弃仲裁、诉讼、复议与受访；签收表 12 份签名栏空白，5 份他人代签且无日期；17 人均声明未自愿签署。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 他们拿空白协议到病房，不签就停治疗费。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这不是困难补助，是用治疗费逼人卖掉仲裁权、诉讼权和说话的权利。
+            wrongText: 方丽琴说公司以 3 万元协议要求放弃仲裁受访；协议第 3 条写明放弃仲裁诉讼受访，签收表 12 份空白、5 份代签。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传邵国栋、韩德昌，核对 2028 年 10 月 30 日点检工单与 11 月 2 日泄爆口领料单。
+      - type: testimony
+        id: t14_shao1
+        title: 邵国栋、韩德昌的证言 · 10 月 30 日点检运行正常，3mm 钢板是维修班擅自焊的
+        speaker: shao_guodong
+        health: 5
+        consult: 原始点检工单写 92℃、1800Pa、泄爆片锈蚀、立即停机清灰更换；存档件改成 68℃、600Pa、运行正常，签名不符、11 月 1 日二次打印。
+        witnesses:
+          - id: shao_guodong
+            name: 邵国栋
+          - id: han_dechang
+            name: 韩德昌
+        intro:
+          - type: narration
+            text: 邵国栋把一份 2028 年 10 月 30 日点检存档件推到桌面中央，韩德昌坐在他右侧，袖口下露出换药纱布。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人邵国栋，请说明 10 月 30 日点检结论与 11 月 2 日泄爆口封堵情况。
+        statements:
+          - id: t14_shao1_s1
+            witness: shao_guodong
+            speaker: shao_guodong
+            text: 10 月 30 日点检记录写明温度 68℃、压差 600Pa、除尘器已清洁，结论是运行正常，可继续运行到 11 月 10 日标准化复评结束。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 耿保山保存的原始工单编号 HC-WX-2028-1030：实测出口温度 92℃、进出压差 1800Pa、泄爆片表面锈蚀、法兰变形、灰斗积尘严重，结论“立即停机清灰、更换泄爆片，复评前不得带病运行”。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 原始工单可能是……维修班测错了。
+                emotion: sweat
+            reactions:
+              - speaker: han_dechang
+                text: 那是我亲手测的，92℃、1800Pa 都是真的。
+                emotion: sad
+          - id: t14_shao1_s2
+            witness: shao_guodong
+            speaker: shao_guodong
+            text: 泄爆口那块 3mm 钢板是维修班自己为了防粉尘外泄焊的，我没有签批领料单，也不知道他们封死了泄爆口。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 维修领料单 2028-11-02：领用 3mm 钢板 1 块、M16 螺栓 16 套、焊条 2 包，用途“除尘器检修封堵”，签批人明确写着邵国栋。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 签批栏……可能是我没看清就签了。
+                emotion: sweat
+            reactions:
+              - speaker: han_dechang
+                text: 是你签完让维修班当晚焊死的。
+                emotion: sad
+          - id: t14_shao1_s3
+            witness: han_dechang
+            speaker: han_dechang
+            text: 点检表是邵总让我改成“正常”的，背面还写着“复评前不得停机，否则扣奖金”；钢板也是他签批的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始工单背面铅笔字：“邵总要求 11 月 10 日安全生产标准化复评后再修；点检表先改‘正常’，不得停机，否则按影响复评扣奖金。”存档件韩德昌签名笔迹不符，页脚有 11 月 1 日二次打印。
+              - type: dialogue
+                speaker: han_dechang
+                text: 我留了原件，就是怕出事以后说不清。
+                emotion: sad
+            reactions:
+              - speaker: shao_guodong
+                text: 我……只是说先按正常报，没让他们焊死泄爆口。
+                emotion: sweat
+        rules:
+          - statement: t14_shao1_s1
+            evidence: e139_ehs_original_ticket
+            turnabout: B-R122
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！同一编号 HC-WX-2028-1030，原始工单写得清清楚楚：除尘器出口温度 92℃、进出压差 1800Pa、泄爆片表面锈蚀、法兰变形、灰斗积尘严重，结论“立即停机清灰、更换泄爆片，复评前不得带病运行”！存档件把 92℃改成 68℃、1800Pa 改成 600Pa，韩德昌签名笔迹不符，页脚还有 2028-11-01 二次打印和日期覆盖痕迹！这不是“运行正常”，是有人把立即停机改成带病运行，让除尘器一直撑到 11 月 6 日爆燃！
+                fx: objection
+              - type: narration
+                text: 投影对比原始点检工单、存档“正常”工单、韩德昌签名样本与 11 月 1 日二次打印记录；旁边并列 11 月 1—6 日压差、温度持续爬升曲线。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 我只是让维修班把点检表写成正常，别影响复评。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 您改的是 68℃和 600Pa 两个数字，留下的是 92℃和 1800Pa 的真实设备。
+            wrongText: 邵国栋说 10 月 30 日点检正常、已清洁；原始工单写 92℃、1800Pa、泄爆片锈蚀、立即停机更换，存档件改写、签名不符、二次打印。
+            penalty: 1
+          - statement: t14_shao1_s2
+            evidence: e141_vent_blind_plate_photo
+            reply:
+              - type: narration
+                text: 现场照片与维修领料单：泄爆口法兰外覆 3mm 钢板，四周 16 套 M16 螺栓焊死，原锈蚀泄爆片压在钢板内侧；《维修领料单》用途“除尘器检修封堵”，签批人邵国栋；维修工证言称邵总要求“复评前不能有粉尘外泄，泄爆口先封死”。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 防粉尘外泄也是为了环保检查……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 防粉尘外泄，所以把爆炸泄压口封死；检查合格了，工人却没了。
+            wrongText: 邵国栋说 3mm 钢板是维修班擅自焊的、自己未签批；领料单签批人是邵国栋，照片证明泄爆口被钢板焊死。
+            penalty: 1
+          - statement: t14_shao1_s3
+            evidence: e140_ehs_archive_ticket
+            reply:
+              - type: narration
+                text: 原始点检工单背面：“邵总要求 11 月 10 日安全生产标准化复评后再修；点检表先改‘正常’，不得停机，否则按影响复评扣奖金。”存档件韩德昌签名笔迹不符，11 月 1 日二次打印。
+              - type: dialogue
+                speaker: han_dechang
+                text: 原件我留了，因为我知道改了会出事。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 韩德昌保留的不是一张纸，是拆穿“正常运行”的唯一原始数据。
+            wrongText: 韩德昌说点检表是邵国栋要求改正常；原始工单背面批注与签名笔迹、二次打印记录证实改写指令。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传韩德昌、方丽琴，核对 11 月 6 日 22:39 韩德昌在岗行为与救援经过。
+      - type: testimony
+        id: t14_han1
+        title: 韩德昌、方丽琴的证言 · 韩德昌擅自离岗、违规关阀导致爆燃
+        speaker: han_dechang
+        health: 5
+        consult: 22:39 韩德昌向邵国栋报告并关闭进料阀、启动事故风机、拖出两名包装工；22:40 拨打 119；本人 30% 烧伤，无离岗记录。
+        witnesses:
+          - id: han_dechang
+            name: 韩德昌
+          - id: fang_liqin
+            name: 方丽琴
+        intro:
+          - type: narration
+            text: 韩德昌站到证人席中央，把缠着纱布的手放在台面上；方丽琴在旁确认当晚看到的情况。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人韩德昌，请说明 11 月 6 日 22:30 至 22:40 你在车间的位置和行为。
+        statements:
+          - id: t14_han1_s1
+            witness: han_dechang
+            speaker: han_dechang
+            text: 11 月 6 日晚我擅自离岗去休息，不知道爆燃怎么发生；后来关进料阀是我操作失误，才导致压力憋在除尘器里爆炸。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 车间门禁与考勤显示 22:30—23:00 你在岗，无离岗记录；22:39:12 你通话给邵国栋：“灰斗温度爆表，泄爆口钢板顶着，压力下不去！进料阀我关了，事故风机开了，刚把两个包装工拖出东门！”
+              - type: dialogue
+                speaker: han_dechang
+                text: 我关阀是想切断进料，不是想憋压……
+                emotion: sad
+            reactions:
+              - speaker: fang_liqin
+                text: 是韩师傅把我拖出东门的。
+                emotion: sad
+          - id: t14_han1_s2
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 我在投料区被灰和火喷倒，是韩师傅折回来揪住我工作服，把我拖出东门；他手上、胳膊上全是火。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 方丽琴急诊记录与韩德昌伤情一致：韩德昌 30% 烧伤合并吸入性损伤，入院 23:18；车间东门监控显示 22:39:30 他拖出两名包装工。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 他要不回来，我人就烧在投料口了。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 还有三个在里面，我没拉出来。
+                emotion: sad
+          - id: t14_han1_s3
+            witness: han_dechang
+            speaker: han_dechang
+            text: 22:40 我打了 119，也跟邵总说灰斗温度爆表、钢板顶着泄爆口；邵总让我先别报爆炸，就说是设备故障。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 通话录音：22:40:05 你拨打 119 报出“除尘器爆燃，有粉尘和烧伤，五个人还在里面”；邵国栋 22:39:12 对你说“先别报爆炸，就说是设备故障，等复评过了再说”。
+              - type: dialogue
+                speaker: han_dechang
+                text: 我没按他说的瞒，我打了 119。
+                emotion: sad
+            reactions:
+              - speaker: shao_guodong
+                text: 我当时只是让他先核实现场。
+                emotion: sweat
+        rules:
+          - statement: t14_han1_s1
+            evidence: e147_han_dechang_phone
+            turnabout: B-R123
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！通话录音和考勤记录都在这儿：22:39:12 韩德昌在岗，向邵国栋报告灰斗温度爆表、泄爆口钢板顶住，并明确说“进料阀我关了，事故风机开了，刚把两个包装工拖出东门”；22:40:05 他拨打 119；门禁显示 22:30—23:00 在岗，无离岗记录！他关门进料阀是切断粉尘和火势，开事故风机是排烟，拖出工友是救人——不是操作失误，是事故发生后最正确的一连串处置！
+                fx: objection
+              - type: narration
+                text: 投影播放 22:39:12 与 22:40:05 两段通话录音波形，并列考勤、门禁记录与韩德昌 30% 烧伤急诊记录；方丽琴指认东门监控画面。
+              - type: dialogue
+                speaker: han_dechang
+                text: 我没离岗，也没想憋压……我只是想把里面的人拉出来。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 门是钢板封死的，压力是违规运行憋出来的；韩德昌关阀、开风机、拖人、打 119，已经把能救的都救了。
+            wrongText: 韩德昌说当晚擅自离岗、关阀操作失误导致爆炸；通话录音、门禁与考勤证明他 22:39 在岗关阀开风机、拖出两名包装工，22:40 拨打 119。
+            penalty: 1
+          - statement: t14_han1_s2
+            evidence: e147_han_dechang_phone
+            reply:
+              - type: narration
+                text: 东门监控与急诊记录：22:39:30 韩德昌将两名包装工拖出一车间东门；本人 30% 烧伤合并吸入性损伤，入院时间 23:18；考勤与门禁显示当班在岗。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 没有他，我活不下来。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 一个被写成“违规操作”的人，却是当晚把两名工友从火里拖出来的人。
+            wrongText: 方丽琴说韩德昌拖出两人；监控、考勤与急诊记录印证其在岗救援并受伤。
+            penalty: 1
+          - statement: t14_han1_s3
+            evidence: e147_han_dechang_phone
+            reply:
+              - type: narration
+                text: 22:39:12 邵国栋通话：“先别报爆炸，就说是设备故障，等 11 月 10 日复评过了再说！现场先按粉尘清理处理。”22:40:05 韩德昌拨打 119 报告爆燃与被困人员。
+              - type: dialogue
+                speaker: han_dechang
+                text: 我没瞒，我打了 119。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 邵国栋在电话里要求瞒报，韩德昌挂了电话打 119。谁在救人，谁在保复评，录音里一清二楚。
+            wrongText: 韩德昌说已向邵国栋报告并打 119；录音证实韩德昌 22:40 报警，邵国栋 22:39 要求先别报爆炸、按设备故障处理。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传邵国栋、方丽琴，核对 3mm 钢板与泄爆口封堵的决策人。
+      - type: testimony
+        id: t14_shao2
+        title: 邵国栋、方丽琴的证言 · 封死泄爆口只是笔误，复评前停机会影响订单
+        speaker: shao_guodong
+        health: 5
+        consult: 3mm 钢板领料单由邵国栋签批；10 月 30 日原始点检要求立即停机，邵国栋要求改正常、等 11 月 10 日复评；11 月 2 日钢板焊死泄爆口。
+        witnesses:
+          - id: shao_guodong
+            name: 邵国栋
+          - id: fang_liqin
+            name: 方丽琴
+        intro:
+          - type: narration
+            text: 邵国栋面前摊着 11 月 2 日维修领料单，方丽琴坐在左侧，手里握着包装线排班表。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人邵国栋，请说明封堵泄爆口与复评前不停机的决策过程。
+        statements:
+          - id: t14_shao2_s1
+            witness: shao_guodong
+            speaker: shao_guodong
+            text: 3mm 钢板是维修班擅自焊的，我没有签领料单；10 月 30 日改点检表也只是笔误，我没有要求复评前不停机。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 11 月 2 日维修领料单领用 3mm 钢板 1 块、M16 螺栓 16 套，用途“除尘器检修封堵”，签批人邵国栋；原始工单背面写“邵总要求 11 月 10 日复评后再修，点检表先改正常，不得停机，否则按影响复评扣奖金”。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 我签的是检修领料，不知道他们拿去焊泄爆口。
+                emotion: sweat
+            reactions:
+              - speaker: han_dechang
+                text: 领料单用途写着“封堵”，你签完让当晚焊的。
+                emotion: sad
+          - id: t14_shao2_s2
+            witness: shao_guodong
+            speaker: shao_guodong
+            text: 11 月 2 日领料单上的签名不是我签的，是维修班模仿的；我从未批准封死泄爆口。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 领料单签名经笔迹鉴定与邵国栋其他签批一致；维修工笔录称“邵总要求 11 月 6 日复评前不能有粉尘外泄，泄爆口先封死，等复评完再拆”。钢板 11 月 2 日焊接、11 月 6 日爆燃，只有四天。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 我……只是不想环保检查时粉尘外泄。
+                emotion: sad
+            reactions:
+              - speaker: fang_liqin
+                text: 就为了复评，把我们的命口封死。
+                emotion: sad
+          - id: t14_shao2_s3
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 11 月 2 日到 6 日车间一直满负荷，班长说邵总要求复评前不准停机；除尘器报警响了也没人敢停。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2 号除尘器运行记录：10-31 至 11-06 22:38 连续满负荷，无停机清灰；压差从 620Pa 升至 1850Pa、温度升至 96℃，22:38 报警、22:39 爆燃。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我们包装工每天两班倒，机器不停，人也不敢停。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 邵总说停了影响复评和订单。
+                emotion: sad
+        rules:
+          - statement: t14_shao2_s1
+            evidence: e141_vent_blind_plate_photo
+            turnabout: B-R124
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！领料单就在这儿：2028-11-02 领用 3mm 钢板 1 块、M16 螺栓 16 套、焊条 2 包，用途栏写着“除尘器检修封堵”，签批人邵国栋！原始工单背面还写着“邵总要求 11 月 10 日复评后再修，点检表先改正常，不得停机，否则扣奖金”；维修工证言称邵总要求“复评前不能有粉尘外泄，泄爆口先封死，等复评完再拆”。这不是笔误，是总经理签批钢板封死泄爆口、压着不停机！
+                fx: objection
+              - type: narration
+                text: 投影展开领料单、钢板与螺栓现场照片、原始工单背面批注、维修工笔录；旁边并列 11 月 1—6 日持续满负荷运行曲线。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 我只是想等复评过了再拆……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 复评是 11 月 10 日，爆燃是 11 月 6 日。您等的四天里，五个人没等到拆钢板。
+            wrongText: 邵国栋说钢板是维修班擅自焊的、改点检表只是笔误；领料单签批人是他，背面批注要求复评前不得停机，维修工与照片证实钢板封死泄爆口。
+            penalty: 1
+          - statement: t14_shao2_s2
+            evidence: e139_ehs_original_ticket
+            reply:
+              - type: narration
+                text: 笔迹鉴定：11 月 2 日领料单签批栏与邵国栋其他签批一致；维修工笔录：邵总要求“复评前不能有粉尘外泄，泄爆口先封死，等复评完再拆”。11 月 2 日焊接，11 月 6 日 22:39:40 爆燃。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 签名是我签的，可我没让他们焊死。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 领料用途写“封堵”，钢板 3mm、螺栓 16 套，焊死泄爆口只有这一种用法。
+            wrongText: 邵国栋说领料单签名是模仿、未批准封死泄爆口；笔迹鉴定与维修工笔录证明签名真实且要求复评前封死。
+            penalty: 1
+          - statement: t14_shao2_s3
+            evidence: e146_dust_collection_log
+            reply:
+              - type: narration
+                text: 2 号除尘器运行记录：10-31 至 11-06 22:38 持续满负荷，无停机清灰、无压缩空气吹扫；压差 620Pa→1850Pa，出口温度 70℃→96℃，灰斗积尘 4—7 厘米；22:38 报警，22:39:40 爆燃。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 报警响了，班长说不能停。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 仪表提前六天报警，你们把每次报警都压回“复评前不能停”。
+            wrongText: 方丽琴说车间一直满负荷、班长称邵总要求不准停机；运行记录证明 10-31 至 11-06 未停机清灰，温压持续升至 96℃/1850Pa。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传阮书仪、郭艳玲，核对 17 件海川新材仲裁申请的时效、协议与驳回依据。
+      - type: testimony
+        id: t14_fang2
+        title: 阮书仪、郭艳玲的证言 · 17 人超过时效、重复维权且已签困难补助协议
+        speaker: ruan_shuyi
+        health: 5
+        consult: 17 名申请人 2028-10-20 至 11-15 提出，均在一年时效内，附劳动合同、工资流水、职业病诊断、死亡与供养证明；17 份困难补助协议 12 份空白、5 份代签。
+        witnesses:
+          - id: ruan_shuyi
+            name: 阮书仪
+          - id: guo_yanling
+            name: 郭艳玲
+        intro:
+          - type: narration
+            text: 阮书仪把 17 份仲裁裁决书与签收表码齐，郭艳玲坐在右侧，面前是东港新区 2028 年度仲裁考核表。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人阮书仪，请说明 17 件海川新材仲裁案的受理与驳回依据。
+        statements:
+          - id: t14_fang2_s1
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 17 件海川新材仲裁申请都已超过一年时效，属于批量重复维权；申请人还都签了 3 万元困难补助协议、同意放弃仲裁，衡平系统按 LAW-02 驳回完全合法。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 17 件申请时间 2028-10-20 至 11-15，距 11·6 事故不到一年；12 名伤者与 5 名死者家属分别对应独立劳动者和家庭，附劳动合同、工资流水、方丽琴职业病诊断、死亡与供养证明。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 系统标签显示……超过时效。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 批量案件标签由系统统一生成。
+                emotion: normal
+          - id: t14_fang2_s2
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 17 名申请人只是受人煽动，实际 12 名伤者都领了 3 万元补助，5 名死者家属也签了协议，不存在权利受损。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 签收表显示 17 份协议中 12 份签名栏空白、5 份他人代签且无日期；方丽琴、韩德昌等 17 人书面声明未自愿签署、未领取或已退回 3 万元。协议第 3 条还要求放弃仲裁、诉讼、复议与受访。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 签收表是海川报上来的……
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 仲裁院只收到系统标注“已签协议”。
+                emotion: normal
+          - id: t14_fang2_s3
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 海川新材事故赔偿不属于劳动仲裁范围，我们只能依据困难补助协议和系统标准结论驳回。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 17 件请求包括医疗费、停工留薪期工资、伤残与工亡补偿、未缴社保损失，均属劳动争议受案范围；合同第 7 条却约定批量案件标准结论由系统统一生成，仲裁庭不得更改核心认定。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 法律规定……我们按合同和系统模板办。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 合同第 7 条只是内部流程条款。
+                emotion: sweat
+        rules:
+          - statement: t14_fang2_s1
+            evidence: e152_17_claims_file
+            turnabout: B-R125
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！17 件仲裁申请材料就在卷里：12 名伤者和 5 名遇难者家属，2028-10-20 至 11-15 提出，距 11·6 事故不到一年，全部在仲裁时效内；劳动合同、社保、工资流水、方丽琴职业病诊断、医疗费、死亡与供养证明一应俱全！17 件分别对应独立劳动者或家庭，不是重复申请；17 份困难补助协议中 12 份签名空白、5 份代签无日期，17 人声明从未自愿签署！这不是超时效或重复维权，是系统用 LAW-02 给 17 个合法申请贴上“批量维权、已签协议”标签自动驳回！
+                fx: objection
+              - type: narration
+                text: 投影展开 17 件申请时间轴、劳动关系与职业病/死亡证明清单、协议签收表空白与代签页；旁边并列衡平系统标签“超过时效、重复维权、已签协议”。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 申请确实在一年内……标签是系统自动生成的。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 17 个人在病房和殡仪馆之间跑材料，系统只用 3 分 42 秒把他们的名字写成“重复维权”。
+            wrongText: 阮书仪说 17 件超过时效、重复维权且已签协议；申请材料与签收表证明均在时效内、独立主体、附完整证据，17 份协议 12 份空白、5 份代签。
+            penalty: 1
+          - statement: t14_fang2_s2
+            evidence: e154_haichuan_hardship_agreement
+            reply:
+              - type: narration
+                text: 17 份《一次性困难补助协议》签收表：12 份签名栏空白，5 份他人代签且无日期；17 人均书面声明未自愿签署，3 万元未领取或已退回。第 3 条要求放弃仲裁、诉讼、复议与受访。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 海川说签了，我们没逐份核。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 17 份里没有一份完整自愿签名，你们却把“已签协议”当成驳回依据。
+            wrongText: 郭艳玲说 12 名伤者都领了 3 万元、家属也签了协议；签收表显示 12 份空白、5 份代签，17 人声明未自愿签署、未领或已退回。
+            penalty: 1
+          - statement: t14_fang2_s3
+            evidence: e142_hengping_contract
+            reply:
+              - type: narration
+                text: 17 件仲裁请求包括医疗费、停工留薪期工资、伤残/工亡补偿、未缴社保损失，属劳动争议受案范围。合同第 7 条：批量案件标准结论由系统统一生成，仲裁庭不得自行更改核心认定（批量维权定性、时效认定与按补偿协议驳回）。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 合同要求不得改核心认定，我们只能照系统结论签。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 不是法律不让你审，是合同把你审案的核心结论提前写成了系统条款。
+            wrongText: 阮书仪说海川事故赔偿不属仲裁范围、只能按系统结论驳回；申请请求属劳动争议，合同第 7 条却将核心认定交给系统统一生成。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传裴知行、郭艳玲，核对衡平 1.0 代码来源与合同实际功能。
+      - type: testimony
+        id: t14_pei1
+        title: 裴知行、郭艳玲的证言 · 衡平 1.0 是独立研发的辅助工具，与善后通、善行无关
+        speaker: pei_zhixing
+        health: 5
+        consult: 2028-09-18 裴知行从善行 1.0/善后通 3.0 清算备份导出规则库，改名 hengping_rule_v1；保留 TEMPLATE-01—05，新增 LAW-01—04；训练集含 1998—2028 文本。
+        witnesses:
+          - id: pei_zhixing
+            name: 裴知行
+          - id: guo_yanling
+            name: 郭艳玲
+        intro:
+          - type: narration
+            text: 裴知行穿着深色西装站在左侧，郭艳玲坐在右侧；法庭大屏亮出衡平 1.0 的登录界面与代码仓库目录。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人裴知行，请说明衡平 1.0 的研发来源与系统功能。
+        statements:
+          - id: t14_pei1_s1
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 衡平 1.0 是明理数科 2028 年独立研发的新一代仲裁大模型，代码与安澜数智、善后通 3.0、善行 1.0 毫无关系，没有使用任何历史模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 代码仓库迁移日志：2028-09-18 02:14，你账号 MZ-ADMIN 从善行 1.0/善后通 3.0 清算备份导出 shanxing_core_v1（内含 shanhoutong_core_v3），重命名 hengping_rule_v1；TEMPLATE-01 至 05 与四模块原封不动，新增 LAW-01—04。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那只是……复用通用规则库。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 签合同时你们说衡平是全新系统。
+                emotion: normal
+          - id: t14_pei1_s2
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 衡平只提供法条检索和文书排版，裁决结论由仲裁员自己决定，系统不会自动生成驳回结论，也不会自动套签。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 操作手册写明 LAW-02 要素驳回、LAW-03 电子签章复用与庭审笔录自动补齐；日志显示 12-14 02:14—02:17 自动生成 17 份驳回裁决，02:18 连套阮书仪电子签章 17 次，04:30 送达。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那是……批量文书辅助功能。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 合同第 4 条确实写了自动生成和套用电子签章。
+                emotion: normal
+          - id: t14_pei1_s3
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 人社局只购买技术服务，128 万元合同没有要求系统生成结论，也没有要求仲裁庭照系统结果办。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 4 条：系统根据申请要素、企业标签与类案模板自动生成仲裁裁决书、庭审笔录、送达回证并可按授权套电子签章；第 7 条：批量案件标准结论由系统统一生成，仲裁庭不得自行更改核心认定。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 那是标准合同条款，实际没有执行。
+                emotion: sweat
+            reactions:
+              - speaker: pei_zhixing
+                text: 合同是你们局逐条审过才签的。
+                emotion: normal
+        rules:
+          - statement: t14_pei1_s1
+            evidence: e145_hengping_code_transfer_log
+            turnabout: B-R126
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！代码迁移日志记得清清楚楚：2028-09-18 02:14，裴知行账号 MZ-ADMIN 从善行 1.0/善后通 3.0 清算备份导出 shanxing_core_v1，其中内含 shanhoutong_core_v3，重命名 hengping_rule_v1；TEMPLATE-01 至 05、风险定性/现场管控/补偿代偿/统一口径四模块原封不动，新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达！训练集还收录 1998 改制预案到 2028 善行 1.0 资料。这不是独立研发，是善后通/善行规则库换名进入仲裁院！
+                fx: objection
+              - type: narration
+                text: 投影展开代码仓库迁移日志、shanxing_core_v1 文件树、TEMPLATE-01—05 与 LAW-01—04 对照表、训练数据集清单；旧善后通/善行模块逐项高亮。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 安澜和归舟都清算了，规则库闲着也是浪费，我只是把它带到仲裁行业。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你带走的不是代码，是已经把事故家属和死者的声音都写成“自愿放弃”的那套规则。
+            wrongText: 裴知行说衡平 1.0 独立研发、与善后通/善行无关；代码迁移日志与手册证明规则库由善行/善后通备份导出改名，保留 TEMPLATE-01—05 并新增 LAW-01—04。
+            penalty: 1
+          - statement: t14_pei1_s2
+            evidence: e150_hengping_manual
+            reply:
+              - type: narration
+                text: 《衡平 1.0 操作手册》：LAW-02 要素驳回（超时效、已签困难补助协议、证据不足自动标签）；LAW-03 电子签章复用与庭审笔录自动补齐；LAW-04 统一口径批量送达；系统标准结论由类案模板生成。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那是辅助模块，最终签不签还是仲裁员点。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 仲裁员只需要点一次“同意 17 件批量结案”，剩下 17 份裁决、笔录、送达全是系统写的。
+            wrongText: 裴知行说衡平只做检索排版、结论由仲裁员决定；手册写明 LAW-02 自动标签驳回、LAW-03 套签并补笔录，系统生成标准结论。
+            penalty: 1
+          - statement: t14_pei1_s3
+            evidence: e142_hengping_contract
+            reply:
+              - type: narration
+                text: 服务合同 DG-RS-2028-10-15：第 4 条系统自动生成裁决书、庭审笔录、送达回证并套用电子签章；第 7 条批量案件标准结论由系统统一生成，仲裁庭不得自行更改核心认定；第 8 条年度结案率、调解率与群体性案件稳控纳入验收。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 合同是格式文本……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 第 4 条、第 7 条、第 8 条不是格式，是你们给系统写的授权书。
+            wrongText: 郭艳玲说合同未要求系统生成结论；合同第 4/7 条明确自动生成裁决、笔录、送达并套签，核心结论系统统一生成、仲裁庭不得改。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传郭艳玲、阮书仪，核对 128 万元合同履行与年底结案要求。
+      - type: testimony
+        id: t14_guo1
+        title: 郭艳玲、阮书仪的证言 · 人社局只是购买辅助工具，没有要求年底前清零
+        speaker: guo_yanling
+        health: 5
+        consult: 128 万元/年合同覆盖 6 个仲裁庭，第 4/7 条约定自动生成并套电子签章；12-13 会议要求 12-20 前 17 件全部办结、结案率 100%、零群体诉讼。
+        witnesses:
+          - id: guo_yanling
+            name: 郭艳玲
+          - id: ruan_shuyi
+            name: 阮书仪
+        intro:
+          - type: narration
+            text: 郭艳玲把 128 万元服务合同放在证人席上，阮书仪坐在右侧，面前摊着 12 月 13 日会议签到表。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人郭艳玲，请说明人社局购买衡平 1.0 的目的与 12 月 13 日会议内容。
+        statements:
+          - id: t14_guo1_s1
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 人社局只是购买辅助办案工具，128 万元是技术服务费；合同没有要求系统生成裁决结论，也没有要求海川新材 17 件案件在年底前办结。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 4 条约定系统自动生成裁决书、庭审笔录、送达回证并套用电子签章，第 7 条约定批量案件标准结论系统统一生成、仲裁庭不得改核心认定；12 月 13 日会议纪要写明你要求 12 月 20 日前 17 件全部办结、年度结案率 100%、零群体诉讼、零负面舆情，不安排实质庭审排期。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 会议是……年底督办，不是针对这 17 件。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 会上确实点了海川 17 件。
+                emotion: sad
+          - id: t14_guo1_s2
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 仲裁院独立办案，人社局从未开会要求 12 月 20 日前清零，也没有要求零群体诉讼；电子签章都是逐份使用。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 13 日会议签到表有你和郭艳玲签名，纪要记录你提出“6 名仲裁员 17 件三天不可能逐案开庭”；12 月 13 日 18:40 你签电子签章批量授权书，12 月 14 日 02:19:05 你的账号输入验证码确认“同意 17 件批量结案”。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 我只是……授权系统辅助用章。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 授权书是你们院自己签的。
+                emotion: sweat
+          - id: t14_guo1_s3
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 衡平 1.0 合同第 7 条只是格式条款，实际没有执行；我们从未把零群体诉讼、零舆情纳入仲裁考核。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 8 条写明年度结案率、调解率与群体性案件稳控纳入验收；12 月 12 日演示录音中你明确说“年度考核要 100% 结案、零群体诉讼、零负面舆情；12 月 20 日前必须清完”。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 录音是……内部动员。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 考核压力确实传到仲裁院。
+                emotion: sad
+        rules:
+          - statement: t14_guo1_s1
+            evidence: e148_hengping_acceptance_minutes
+            turnabout: B-R127
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！合同和会议纪要都在这儿：合同 128 万元/年覆盖 6 个仲裁庭，第 4 条自动生成裁决书、庭审笔录、送达回证并套用电子签章，第 7 条批量案件标准结论由系统统一生成、仲裁庭不得改核心认定；12 月 13 日会议纪要写明郭艳玲要求 12 月 20 日前 17 件海川新材批量仲裁案全部办结、年度结案率 100%、零群体诉讼、零负面舆情，不进入实质庭审排期！这不是购买辅助工具，是给仲裁院下命令用系统在 7 天内清掉 17 个人！
+                fx: objection
+              - type: narration
+                text: 投影展开合同第 3—8 条、12 月 13 日会议纪要、签到表与年度考核表；旁边并列 12 月 14 日凌晨自动生成与送达时间线。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 我只是要求年底前办结，没让他们不开庭……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 会议纪要写着“不安排实质庭审排期”，您不是没让，是明确不让。
+            wrongText: 郭艳玲说只是购买辅助工具、未要求年底前办结；合同第 4/7 条授权系统生成结论并套签，会议纪要要求 12-20 前 17 件全办结、零群体诉讼、不进实质庭审。
+            penalty: 1
+          - statement: t14_guo1_s2
+            evidence: e149_ruan_seal_authorization
+            reply:
+              - type: narration
+                text: 12 月 13 日 18:40 阮书仪签《电子签章批量使用授权书》，授权系统对批量案件套用其电子签章；12 月 14 日 02:18 系统连套 17 次，02:19:05 阮账号输入验证码确认“同意 17 件批量结案”，无逐份复核记录。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 我签授权是为了提高效率……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 一次验证码确认 17 个人的命运，这不叫逐份审案。
+            wrongText: 阮书仪说独立办案、未受年底清零要求、电子签章逐份使用；会议签到与纪要、批量授权书及 02:19 验证码确认记录证明其知情并批量套签。
+            penalty: 1
+          - statement: t14_guo1_s3
+            evidence: e151_hengping_demo_audio
+            reply:
+              - type: narration
+                text: 12 月 12 日演示录音：郭艳玲“年度考核要 100% 结案、零群体诉讼、零负面舆情；12 月 20 日前必须清完。”合同第 8 条：年度结案率、调解率与群体性案件稳控纳入验收。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 那是动员会上的说法……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 考核表上写零群体诉讼，会议上说零负面舆情，系统就替你们把 17 个人变成零。
+            wrongText: 郭艳玲说合同第 7 条未执行、零群体诉讼未纳入考核；演示录音与合同第 8 条、年度考核表证明其明确要求 100% 结案、零群体诉讼与零负面舆情。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 第一天庭审到此。明日继续核对衡平 1.0 自动生成裁决、批量套签与 12 月 10 日庭审笔录。退庭。
+      - type: goto
+        scene: trial14_day2
+  - id: trial14_day2
+    title: 第十四章·庭审第 2 天 · 模板的仲裁
+    music: turnabout
+    background: court
+    day: 43
+    location: 省高院 · 再审复审庭
+    turnabout: B-R128
+    steps:
+      - type: narration
+        text: 【第十四章·庭审第 2 天】再审复审庭把衡平 1.0 只读服务器、17 份自动生成的驳回裁决、17 份文字完全相同的庭审笔录、阮书仪电子签章批量授权书与那只播放 12 月 12 日闭门演示录音的扬声器并排放在证据台上。旁听席上，方丽琴把 17 份申请材料按时间码齐，韩德昌烧伤的手臂搭在膝上；裴知行、阮书仪、郭艳玲依次被带上证人席。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 继续开庭。传裴知行、阮书仪，核对 12 月 14 日凌晨自动生成裁决、批量套签与 12 月 10 日庭审笔录。
+      - type: dialogue
+        speaker: ji
+        text: 原审意见：衡平 1.0 仅提供文书辅助，17 份裁决由仲裁员逐案审理签发，12 月 10 日已依法开庭，电子签章逐份使用；17 名申请人超过时效、重复维权且已签困难补助协议。
+      - type: dialogue
+        speaker: linche
+        text: 02:14:07 到 02:17:49 生成 17 份驳回裁决，02:18 连套电子签章 17 次，02:19 一次验证码确认 17 件结案，04:30 全部送达；12 月 10 日仲裁院没有排期、没有门禁、没有录音，17 份笔录却写着三名仲裁员分别开庭、双方到庭无异议。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 辩护人，请依序询问证人。
+      - type: testimony
+        id: t14_pei2
+        title: 裴知行、阮书仪的证言 · 17 份裁决逐案审理签发，12 月 10 日确实开了庭
+        speaker: pei_zhixing
+        health: 5
+        consult: 12-14 02:14:07—02:17:49 自动生成 17 份驳回裁决；02:18 连套签 17 次；02:19 阮账号验证码确认；04:30 送达。12-10 无排期、无门禁、无录音；17 份笔录文字相同，均把仲裁员写成审判员。
+        witnesses:
+          - id: pei_zhixing
+            name: 裴知行
+          - id: ruan_shuyi
+            name: 阮书仪
+        intro:
+          - type: narration
+            text: 裴知行把 17 份裁决书排成扇形，阮书仪坐在他左侧，面前是 17 份庭审笔录和电子签章授权书。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人裴知行，请说明 17 份裁决书的生成、签章与送达过程。
+        statements:
+          - id: t14_pei2_s1
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 17 份裁决是仲裁员逐案审理后签发，衡平只负责排版打印；12 月 14 日 02:14 是人工批量导出，每份都经过阮院长复核。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 衡平操作日志：12-14 02:14:07 至 02:17:49 连续自动生成 17 份“驳回仲裁请求”裁决，理由标签为超过时效、已签困难补助协议、重复维权、证据不足；02:18:03 至 02:18:19 连续套用阮书仪电子签章 17 次，无任何逐份阅读、修改或退回记录；02:19:05 阮账号输入验证码确认“同意 17 件批量结案”；04:30:12 批量送达。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 系统只是……按设置跑批。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 我 02:19 只点了一次确认……
+                emotion: sad
+          - id: t14_pei2_s2
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 12 月 10 日仲裁院确实开了庭，三名仲裁员分别审理 17 件案件，双方到庭无异议；门禁、录音和排期记录缺失只是那几天设备检修。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 10 日仲裁院无任何排庭、门禁、录音录像或合议记录；17 份庭审笔录每份都写 09:00—16:20 三名仲裁员分别开庭、双方当事人到庭、对证据无异议，17 份文字逐字完全相同，第三页都把“仲裁员”写成“审判员”。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 笔录是系统……按排期模板补的。
+                emotion: sweat
+            reactions:
+              - speaker: pei_zhixing
+                text: LAW-03 有自动补齐庭审笔录模块。
+                emotion: normal
+          - id: t14_pei2_s3
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 庭审笔录是书记员逐案记录，不是系统模板生成的；衡平没有自动补笔录或批量送达功能。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 《衡平 1.0 操作手册》LAW-03 写明电子签章复用与庭审笔录自动补齐、送达回证批量生成；操作日志显示 17 份笔录与送达回证由系统同一模板导出，申请人签名栏为模板套用。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 手册写的是……规划功能。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 我确实没看过 17 份笔录内容。
+                emotion: sad
+        rules:
+          - statement: t14_pei2_s1
+            evidence: e143_auto_award_log
+            turnabout: B-R128
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！衡平 1.0 只读审计日志把每一秒都记下来了：2028-12-14 02:14:07 至 02:17:49，系统对海川新材 17 件仲裁申请连续生成 17 份《仲裁裁决书》，结论全部“驳回申请人仲裁请求”，理由标签是超过仲裁时效、已签一次性困难补助协议、证据不足、批量重复维权；02:18:03 至 02:18:19 连续套用阮书仪电子签章 17 次，无逐份确认；02:19:05 阮账号输入验证码点“同意 17 件批量结案”；04:30:12 批量电子送达！3 分 42 秒生成 17 份，1 次验证码确认 17 件——这不是逐案审理，是系统替仲裁院跑了一场凌晨批量驳回！
+                fx: objection
+              - type: narration
+                text: 大屏展开 02:14:07—04:30:12 操作日志时间轴，17 份裁决书生成时间逐条滚动；并列阮书仪电子签章批量授权书、02:19:05 验证码确认截图与 17 份盖好的裁决书。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 系统只是按预设模板批量生成文书……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 17 个家庭跑了几个月交材料，系统用 3 分 42 秒把他们都写成“驳回”。
+            wrongText: 裴知行说 17 份裁决逐案审理、人工导出并逐份复核；日志显示 02:14—02:17 自动生成 17 份驳回裁决，02:18 连套电子签章 17 次，02:19 一次验证码确认，04:30 批量送达。
+            penalty: 1
+          - statement: t14_pei2_s2
+            evidence: e144_fabricated_hearing_transcript
+            turnabout: B-R129
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！12 月 10 日仲裁院无排庭记录、大厅门禁无 17 名申请人及海川人员进入记录、无任何庭审录音录像或合议记录！17 份所谓《庭审笔录》每份都写 09:00—16:20 三名仲裁员分别开庭、双方到庭、对证据无异议、同意按一次性困难补助协议处理，但 17 份文字逐字完全相同，第三页都出现同一个错字——把“仲裁员”写成“审判员”！申请人签名栏是模板套用，方丽琴等表示从未签收！这不是设备检修，是系统补出了一场从未发生过的庭审！
+                fx: objection
+              - type: narration
+                text: 投影并列 12 月 10 日无排期、无门禁、无录音证明，17 份笔录第 3 页同一错字“审判员”放大对照，以及方丽琴等签名被套用的送达回证。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 笔录是 LAW-03 自动补齐的，我没有核对……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 书记员没有记录，仲裁员没有开庭，17 份笔录却一模一样地写着“双方无异议”。
+            wrongText: 阮书仪说 12 月 10 日依法开庭、记录缺失因设备检修；当日无排期、门禁、录音，17 份笔录文字完全相同且把仲裁员写成审判员，签名系模板套用。
+            penalty: 1
+          - statement: t14_pei2_s3
+            evidence: e150_hengping_manual
+            reply:
+              - type: narration
+                text: 《衡平 1.0 操作手册》LAW-03：电子签章复用、庭审笔录自动补齐、送达回证批量生成；系统导出记录显示 17 份笔录与送达回证同模板生成，申请人签名栏为模板套用。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 手册只是功能规划……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 手册不是规划，日志已经照着执行完了。
+            wrongText: 裴知行说笔录由书记员逐案记录、系统无自动补笔录功能；操作手册 LAW-03 与导出记录证明系统自动补齐笔录和送达回证。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传阮书仪、方丽琴，核对电子签章逐份使用与 17 件申请时效、协议。
+      - type: testimony
+        id: t14_ruan1
+        title: 阮书仪、方丽琴的证言 · 电子签章每份都复核，17 人超过时效或已签协议
+        speaker: ruan_shuyi
+        health: 5
+        consult: 12-13 18:40 阮书仪签批量套签授权；12-14 02:18 连套 17 次、02:19 验证码确认；17 件申请均在一年时效内，附完整证据；困难补助协议 12 份空白、5 份代签。
+        witnesses:
+          - id: ruan_shuyi
+            name: 阮书仪
+          - id: fang_liqin
+            name: 方丽琴
+        intro:
+          - type: narration
+            text: 阮书仪把电子签章授权书翻到签名页，方丽琴坐在右侧，手里攥着 10 月 20 日仲裁受理回执。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人阮书仪，请说明电子签章使用方式与 17 件裁决的驳回理由。
+        statements:
+          - id: t14_ruan1_s1
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 17 份裁决的电子签章都是我自己逐份复核后点下去的，不是批量套签；授权书只是系统备案格式。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 授权书写明“授权系统对本人名下批量仲裁案件，按系统生成的标准裁决书、庭审笔录与送达回证套用本人电子签章”，签名时间 12 月 13 日 18:40；日志显示 02:18:03—02:18:19 连续套签 17 次，无逐份阅读、修改或退回记录。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 我签授权是想提高效率……
+                emotion: sweat
+            reactions:
+              - speaker: fang_liqin
+                text: 我收到的裁决书连案号后面都一模一样，只有名字不同。
+                emotion: sad
+          - id: t14_ruan1_s2
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 17 名申请人都是超过一年仲裁时效，或者已经签了 3 万元困难补助协议自愿放弃仲裁，所以裁决驳回理由成立。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 17 件申请于 2028-10-20 至 11-15 提出，距 11·6 事故不到一年；申请材料附劳动合同、工资流水、方丽琴职业病诊断、医疗费、死亡与供养证明；17 份困难补助协议 12 份签名空白、5 份代签且无日期，17 人声明未自愿签署。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 系统标签写着“超过时效、已签协议”……
+                emotion: sweat
+            reactions:
+              - speaker: fang_liqin
+                text: 我 10 月 20 日就递了申请，医院诊断和工资流水都交了。
+                emotion: sad
+          - id: t14_ruan1_s3
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 我收到裁决书时问书记员，为什么没开庭就驳回；她说系统里已经有 12 月 10 日庭审笔录，上面还有我的签名。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 17 份庭审笔录与送达回证上的申请人签名均为模板套用，方丽琴等表示从未签收；12 月 10 日门禁无 17 名申请人进入记录，无庭审录音。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我那天在病房做肺功能复查，根本没去过仲裁院。
+                emotion: sad
+            reactions:
+              - speaker: ruan_shuyi
+                text: 签名……是系统生成的送达回证。
+                emotion: sweat
+        rules:
+          - statement: t14_ruan1_s1
+            evidence: e149_ruan_seal_authorization
+            reply:
+              - type: narration
+                text: 《电子签章批量使用授权书》（2028-12-13 18:40）：阮书仪授权衡平 1.0 对批量案件按系统生成的标准裁决书、庭审笔录与送达回证套用其电子签章。日志：02:18:03—02:18:19 连套 17 次，无逐份阅读/退回；02:19:05 验证码确认“同意 17 件批量结案”。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 授权书是我签的，可我以为只是备案……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 您签的不是备案，是把 17 次签名权交给系统；系统用 16 秒替你签完了。
+            wrongText: 阮书仪说电子签章逐份复核、不是批量套签；授权书与日志显示 12-13 签批量授权，12-14 02:18 连续套签 17 次、无逐份复核。
+            penalty: 1
+          - statement: t14_ruan1_s2
+            evidence: e152_17_claims_file
+            reply:
+              - type: narration
+                text: 17 件仲裁申请：2028-10-20 至 11-15 提出，均在一年时效内；附劳动合同、工资流水、职业病诊断、医疗费、死亡与供养证明；分别对应 12 名伤者与 5 名死者家属。17 份协议 12 份空白、5 份代签，17 人声明未自愿签署。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 申请材料……我们没逐份调阅。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 17 份申请连案卷都没翻，怎么知道他们超时效、签了协议？答案在系统标签里。
+            wrongText: 阮书仪说 17 人超时效或已签协议；申请材料证明均在时效内、证据完整，协议 12 份空白、5 份代签且 17 人未自愿签。
+            penalty: 1
+          - statement: t14_ruan1_s3
+            evidence: e144_fabricated_hearing_transcript
+            reply:
+              - type: narration
+                text: 17 份庭审笔录记载 12 月 10 日三名仲裁员分别开庭、双方到庭无异议；调查核对 12 月 10 日无排期、门禁无申请人和海川人员进入记录、无庭审录音；17 份笔录文字完全相同，签名系模板套用。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我那天在医院做肺功能，根本去不了仲裁院。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 一个在医院的人，却在仲裁院笔录上“到庭无异议”——这就是系统替她写的庭审。
+            wrongText: 方丽琴说收到裁决时才知道有 12 月 10 日庭审笔录和签名；调查证明当日无排期无门禁无录音，笔录为模板套用。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传裴知行、郭艳玲，核对衡平 1.0 训练数据集与 1998—2028 模板的关系。
+      - type: testimony
+        id: t14_pei3
+        title: 裴知行、郭艳玲的证言 · 衡平 1.0 是新模型，训练集不含 1998—2028 历史模板
+        speaker: pei_zhixing
+        health: 5
+        consult: 衡平训练集收录 1998 改制预案、2010 东港沉船、2011 望潮模板、2016/2024 安泰手册、2027 指引、2027 善后通 3.0、2028 善行 1.0；标签“批量维权=重复访/恶意诉讼”。
+        witnesses:
+          - id: pei_zhixing
+            name: 裴知行
+          - id: guo_yanling
+            name: 郭艳玲
+        intro:
+          - type: narration
+            text: 裴知行把衡平 1.0 训练集目录投到大屏，郭艳玲坐在右侧，面前摊着 128 万元合同附件与 2028 年度考核表。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人裴知行，请说明衡平 1.0 的训练数据来源与 LAW 模块作用。
+        statements:
+          - id: t14_pei3_s1
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 衡平 1.0 是全新训练的新模型，没有使用善后通、善行 1.0 或 1998—2028 年任何历史模板与语料；LAW-01—04 也只是全新写的分类标签。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 训练数据集清单写着：1998 年东港改制预案与买断协议、2010 年东港沉船善后文本、2011 年望潮模板、2016 年安泰模板 v2、2024 年安泰“模板服务”手册、2026 年善后处置指引、2027 年东港冷链指引、2027 年善后通 3.0 训练集、2028 年善行 1.0 数字遗嘱语料；规则编号 TEMPLATE-01 至 05 + LAW-01 至 04。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那些只是……公开政策文本。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 合同确实要求沿用历史类案标准。
+                emotion: normal
+          - id: t14_pei3_s2
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: LAW-01—04 只做案件编号分类和页面格式整理，不会把批量维权标成恶意诉讼，也不会自动决定驳回理由。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 训练集标签写明“批量维权=重复访/恶意诉讼；超过仲裁时效=驳回；已签一次性困难补助协议=放弃权利；群体案件=快速结案/零舆情”；LAW-02 名称就是“要素驳回”，自动输出超时效、协议驳回标签。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 标签是……训练数据噪声。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 演示时你明明说 17 件能自动驳回。
+                emotion: normal
+          - id: t14_pei3_s3
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 人社局签合同时不知道衡平训练集包含 1998—2028 模板和善后通、善行语料；合同也没有要求使用任何历史规则。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 7 条约定批量案件标准结论由系统统一生成；衡平手册附录列明 1998 改制预案至 2028 善行 1.0 文本；12 月 12 日演示录音中裴知行当着你面说“善行、善后通停了没关系，规则库在我手里”。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 我以为他说的是类案经验……
+                emotion: sweat
+            reactions:
+              - speaker: pei_zhixing
+                text: 签约前我给局里演示过整套规则库。
+                emotion: normal
+        rules:
+          - statement: t14_pei3_s1
+            evidence: e153_hengping_training_dataset
+            turnabout: B-R130
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！衡平 1.0 训练数据集清单就是铁证：1998 年东港改制预案与买断协议、2010 年东港沉船善后文本、2011 年望潮模板、2016 年安泰模板 v2 手册、2024 年安泰模板服务手册、2026 年善后处置指引草案、2027 年东港冷链指引、2027 年善后通 3.0 训练集、2028 年善行 1.0 数字遗嘱与自动谅解语料，全部在列；规则编号仍是 TEMPLATE-01 至 05，新增 LAW-01 至 04，标签把批量维权写成重复访、恶意诉讼、快速结案、零舆情！这不是全新模型，是 1998—2028 四步模板从事故善后、养老遗嘱一路继承到劳动仲裁的第三代换名版！
+                fx: objection
+              - type: narration
+                text: 投影展开训练集目录，1998—2028 时间轴逐项点亮，TEMPLATE-01—05 与 LAW-01—04 规则对照表并列；善后通 3.0 与善行 1.0 语料条目高亮。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 历史语料只是让模型学习类案尺度……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 尺度早就写好了：活人维权是恶意，死人遗嘱是自愿，事故报告是模板。
+            wrongText: 裴知行说衡平是全新模型、未用善后通/善行/1998—2028 模板；训练集清单与手册证明收录全部历史语料，保留 TEMPLATE-01—05 并新增 LAW-01—04。
+            penalty: 1
+          - statement: t14_pei3_s2
+            evidence: e150_hengping_manual
+            reply:
+              - type: narration
+                text: 训练集标签：批量维权=重复访/恶意诉讼；超过仲裁时效=驳回；已签一次性困难补助协议=放弃权利；群体案件=快速结案/零舆情。手册 LAW-01 批量归并、LAW-02 要素驳回。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 标签是技术字段……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 技术字段一落到 17 个人身上，就是 17 份驳回裁决。
+            wrongText: 裴知行说 LAW 模块只做格式分类、不决定驳回；标签清单与手册证明 LAW-01 归并批量维权、LAW-02 自动按超时效和协议驳回。
+            penalty: 1
+          - statement: t14_pei3_s3
+            evidence: e142_hengping_contract
+            reply:
+              - type: narration
+                text: 合同第 7 条：批量案件标准结论由系统统一生成，仲裁庭不得自行更改核心认定（包括批量维权定性、时效认定与按补偿协议驳回）；手册附录列 1998—2028 文本；12 月 12 日录音裴知行当着郭艳玲面称“规则库在我手里”。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 合同是科室审的，我没细看第 7 条……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 你是局长，签了合同、开了会、要求 12 月 20 日前清零；不能到法庭上才说没细看。
+            wrongText: 郭艳玲说签约时不知训练集含 1998—2028 模板、合同未要求历史规则；合同第 7 条约定系统统一生成核心结论，训练集与演示录音证明其知情。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传方丽琴、韩德昌，核对 17 件申请的时效、职业病诊断与困难补助协议签署情况。
+      - type: testimony
+        id: t14_fang3
+        title: 方丽琴、韩德昌的证言 · 17 人超过时效、重复维权，我的职业病与车间无关
+        speaker: fang_liqin
+        health: 5
+        consult: 17 件申请 2028-10-20—11-15 提出，均在一年时效内；附劳动合同、工资流水、职业病诊断、死亡与供养证明；方丽琴化学性肺炎由爆燃粉尘和烟气造成；协议 12 份空白、5 份代签。
+        witnesses:
+          - id: fang_liqin
+            name: 方丽琴
+          - id: han_dechang
+            name: 韩德昌
+        intro:
+          - type: narration
+            text: 方丽琴把 17 份受理回执和职业病诊断书摊在证人席上，韩德昌坐在她右侧，烧伤的手背贴着纱布。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人方丽琴，请说明 17 件仲裁申请的时间、材料与本人伤情。
+        statements:
+          - id: t14_fang3_s1
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 仲裁院和公司都说我们 17 个人超过一年时效才申请，是受人煽动的重复维权；我……我不懂法，也许我们真的错过了期限，也都签了协议。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 别替他们认。17 件申请时间 2028-10-20 至 11-15，距 11·6 事故不到一年；12 名伤者和 5 名死者家属分别对应独立劳动者和家庭，不是重复申请；申请材料有劳动合同、工资流水、职业病诊断、医疗费、死亡与供养证明；17 份困难补助协议 12 份空白、5 份代签，你们 17 人都书面声明没自愿签。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 对，我 10 月 20 日就交了，受理回执还在我手里。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 我们没超期，也没签协议。
+                emotion: sad
+          - id: t14_fang3_s2
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 我的化学性肺炎可能跟车间粉尘和爆燃烟气无关，是我自己身体不好；公司说包装工本来就有呼吸道毛病。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 市医院职业病诊断写明职业性化学性肺炎并肺功能损伤，车间 2 号除尘器管道积镍钴粉尘 4—7 厘米，爆燃时高浓度粉尘与烟气从投料口喷出；你在一车间包装线固定排班六年。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 医生说是吸入了爆燃的粉尘和烟气，我肺功能掉了一半。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 她以前身体好好的，是那天在投料口被灰和火喷了。
+                emotion: sad
+          - id: t14_fang3_s3
+            witness: han_dechang
+            speaker: han_dechang
+            text: 事故后公司说 3 万元困难补助已经发给我们 17 个人，可我没签也没收到；方丽琴也没签。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 签收表显示 17 份协议中 12 份签名栏空白、5 份他人代签且无日期；3 万元均未领取或已退回；《一次性困难补助协议》第 3 条要求放弃仲裁、诉讼、复议与受访。
+              - type: dialogue
+                speaker: han_dechang
+                text: 他们拿空白表格到病房，说不签就不给报工伤。
+                emotion: sad
+            reactions:
+              - speaker: fang_liqin
+                text: 我那张签名栏是空的，3 万也没打到我卡里。
+                emotion: sad
+        rules:
+          - statement: t14_fang3_s1
+            evidence: e152_17_claims_file
+            turnabout: B-R131
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！17 件仲裁申请材料在这儿：申请时间 2028-10-20 至 11-15，全部在事故后一年内；17 件分别对应 12 名伤者和 5 名遇难者家属，是独立劳动者/家庭；每件附劳动合同、社保、工资银行流水、方丽琴职业病诊断、医疗费、死亡证明、供养亲属证明。17 份协议 12 份空白、5 份代签无日期，17 人都书面声明未自愿签署。这不是超时效或重复维权，是系统把合法申请贴上“批量维权、已签协议”标签！
+                fx: objection
+              - type: narration
+                text: 投影展开 17 件受理回执时间轴、劳动合同与工资流水、职业病诊断/死亡证明清单，以及 17 份协议空白与代签页；旁边并列系统驳回标签。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我们不是受人煽动，我们只是想要一个开庭说理的机会。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 17 个人自己跑了医院、殡仪馆、劳动局，没人煽动；是系统把他们的申请当成批量噪声。
+            wrongText: 方丽琴转述仲裁院称 17 人超时效、重复维权且已签协议；申请材料证明均在时效内、独立主体、证据完整，协议 12 份空白、5 份代签，17 人未自愿签。
+            penalty: 1
+          - statement: t14_fang3_s2
+            evidence: e138_explosion_autopsy
+            reply:
+              - type: narration
+                text: 职业病诊断与伤情报告：方丽琴职业性化学性肺炎并肺功能损伤；一车间 2 号除尘器管道积镍钴粉尘 4—7 厘米，爆燃时有毒烟气与粉尘从投料口喷出；方丽琴在一车间包装线固定排班六年。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我是被那天的粉尘和烟气伤的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你的肺不是“本来就有毛病”，是被封死的泄爆口和积了七天的粉尘伤的。
+            wrongText: 方丽琴说化学性肺炎可能与车间无关、是自己身体不好；职业病诊断与现场勘查证明由爆燃粉尘、有毒烟气造成，且长期固定排班。
+            penalty: 1
+          - statement: t14_fang3_s3
+            evidence: e154_haichuan_hardship_agreement
+            reply:
+              - type: narration
+                text: 17 份困难补助协议签收表：12 份签名栏空白，5 份他人代签且无日期；17 人声明未自愿签署，3 万元未领取或已退回；第 3 条要求放弃仲裁、诉讼、复议与受访。
+              - type: dialogue
+                speaker: han_dechang
+                text: 我没签，也没收到钱。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 17 份协议，没有一份完整自愿的签名，却被系统当成 17 个人放弃权利的凭证。
+            wrongText: 韩德昌说公司已将 3 万元发给 17 人；签收表显示 12 份空白、5 份代签无日期，17 人未领取或已退回，协议要求放弃仲裁受访。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传郭艳玲、阮书仪，核对 12 月 13 日结案攻坚会与电子签章批量授权。
+      - type: testimony
+        id: t14_guo2
+        title: 郭艳玲、阮书仪的证言 · 12 月 13 日只是年终座谈，没有要求 17 件清零或批量套签
+        speaker: guo_yanling
+        health: 5
+        consult: 12-13 会议要求 12-20 前 17 件海川案全部办结、年度结案率 100%、零群体诉讼、零负面舆情、不进实质庭审排期；阮书仪 18:40 签批量套签授权，12-14 02:19 验证码确认批量结案。
+        witnesses:
+          - id: guo_yanling
+            name: 郭艳玲
+          - id: ruan_shuyi
+            name: 阮书仪
+        intro:
+          - type: narration
+            text: 郭艳玲把 12 月 13 日会议签到表压在合同上，阮书仪坐在右侧，面前摆着电子签章授权书与系统验证码短信截图。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人郭艳玲，请说明 12 月 13 日会议是否对海川新材 17 件仲裁案提出结案要求。
+        statements:
+          - id: t14_guo2_s1
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 12 月 13 日只是普通年终座谈，没有要求 12 月 20 日前办结 17 件海川新材案件，也没有要求年度结案率 100%、零群体诉讼或零负面舆情。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 会议纪要 2028-12-13 15:00 明确记录你要求：“12 月 20 日前，海川新材 17 件批量仲裁案必须全部办结。年度考核结案率 100%，零群体诉讼、零负面舆情，一件都不能拖到明年；不安排实质庭审排期。”签到表有你和阮书仪签名。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 那是……会上督办口径。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 会上确实说不安排实质庭审。
+                emotion: sad
+          - id: t14_guo2_s2
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 我从未给衡平 1.0 批量套签授权，12 月 14 日凌晨我的账号被系统盗用，验证码确认也不是我点的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 13 日 18:40 你本人签《电子签章批量使用授权书》，明确授权系统对批量案件套用你的电子签章；12 月 14 日 02:19:05 你的账号输入短信验证码并点击“同意 17 件批量结案”；手机基站与登录 IP 都在仲裁院办公室。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 授权书是我签的，可验证码……我当时在加班。
+                emotion: sweat
+            reactions:
+              - speaker: guo_yanling
+                text: 你 13 号下午还说系统能批量结案。
+                emotion: normal
+          - id: t14_guo2_s3
+            witness: guo_yanling
+            speaker: guo_yanling
+            text: 128 万元合同只是购买软件许可和运维，不包括自动生成裁决书、自动套签或自动补齐庭审笔录。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同第 4 条明确：乙方系统根据申请要素、企业标签与类案模板自动生成仲裁裁决书、庭审笔录、送达回证，并可按仲裁员授权套用电子签章；第 7 条：批量案件标准结论系统统一生成，仲裁庭不得改核心认定。128 万元覆盖 6 个仲裁庭，含全部模块。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 合同附件……我没逐条看。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 我们用的就是合同里的自动生成和套签模块。
+                emotion: normal
+        rules:
+          - statement: t14_guo2_s1
+            evidence: e148_hengping_acceptance_minutes
+            turnabout: B-R132
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！12 月 13 日结案攻坚会纪要白纸黑字：郭艳玲主持，要求“12 月 20 日前，海川新材 17 件批量仲裁案必须全部办结。年度考核结案率 100%，零群体诉讼、零负面舆情，一件都不能拖到明年；不安排实质庭审排期！”阮书仪当场提出 6 名仲裁员三天不可能逐案开庭，裴知行演示批量生成裁决与套签；纪要最后写“按系统标准结论办，12 月 14 日前全部送达”！这不是年终座谈，是给 17 件案件下了 7 天清零、禁止实质庭审的指令！
+                fx: objection
+              - type: narration
+                text: 投影展开 12 月 13 日会议纪要全文、签到表、会议录音转写；旁边并列 12 月 14 日 02:14—04:30 自动生成、套签、送达时间轴。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 我只是强调年底结案率……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你强调的不是结案率，是海川的 17 件必须在复评、考核和舆情之前消失。
+            wrongText: 郭艳玲说 12 月 13 日只是年终座谈、未要求 17 件限期办结或零群体诉讼；会议纪要证明她要求 12-20 前全部办结、结案率 100%、零群体诉讼、不进实质庭审排期。
+            penalty: 1
+          - statement: t14_guo2_s2
+            evidence: e149_ruan_seal_authorization
+            reply:
+              - type: narration
+                text: 12 月 13 日 18:40 阮书仪签批量授权书；12 月 14 日 02:18 系统连套其电子签章 17 次；02:19:05 阮账号输入验证码确认“同意 17 件批量结案”；登录 IP 与手机基站均在仲裁院。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 我确实点了确认，可我以为只是同意系统归档……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你点的是“同意 17 件批量结案”，系统随后替 17 个人写完了全部驳回。
+            wrongText: 阮书仪说未授权批量套签、凌晨账号被盗用；授权书、系统日志与 02:19 验证码确认证明其本人授权并确认批量结案。
+            penalty: 1
+          - statement: t14_guo2_s3
+            evidence: e142_hengping_contract
+            reply:
+              - type: narration
+                text: 合同 DG-RS-2028-10-15：128 万元/年，覆盖 6 个仲裁庭；第 4 条自动生成裁决书、庭审笔录、送达回证并套用电子签章；第 7 条批量案件标准结论系统统一生成、仲裁庭不得改核心认定；第 8 条结案率、调解率与群体性案件稳控纳入验收。
+              - type: dialogue
+                speaker: guo_yanling
+                text: 合同是科室起草的，我没看到这些附件……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 合同第 4、7、8 条写得很清楚；您签字那天没看，但 17 个人被自动驳回时，每一条都生效了。
+            wrongText: 郭艳玲说 128 万元仅购买软件许可运维、不含自动生成裁决套签笔录；合同第 4/7 条明确包含自动生成、自动套签与系统统一结论。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传裴知行、阮书仪，核对 12 月 12 日闭门演示录音与 LAW-03 自动补笔录。
+      - type: testimony
+        id: t14_pei4
+        title: 裴知行、阮书仪的证言 · 没说过不用开庭，12 月 12 日录音是剪辑合成的
+        speaker: pei_zhixing
+        health: 5
+        consult: 12-12 演示录音裴知行：“LAW-01 归并、LAW-02 驳回、LAW-03 套签自动笔录，今晚出 17 份裁决，明天系统里就有开庭记录”；阮书仪问“不用排庭”；郭艳玲要求 12 月 20 日前清完。
+        witnesses:
+          - id: pei_zhixing
+            name: 裴知行
+          - id: ruan_shuyi
+            name: 阮书仪
+        intro:
+          - type: narration
+            text: 裴知行把一份声纹鉴定申请书放在桌上，阮书仪坐在右侧，面前是 12 月 12 日演示会签到表与 LAW-03 模块截图。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人裴知行，请说明 12 月 12 日闭门演示的内容与 LAW-03 的用途。
+        statements:
+          - id: t14_pei4_s1
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 我从没说过不用开庭、系统自动补笔录或今晚出 17 份裁决；12 月 12 日的录音是剪辑合成的，我没有教仲裁院跳过庭审。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 录音完整声纹比对：裴知行吻合度 98.4%，阮书仪 98.0%，郭艳玲 97.8%，连续无剪辑；你原声说“17 件海川新材批量维权，LAW-01 归并成重复维权，LAW-02 按超时效和困难补助协议驳回，LAW-03 批量套签、自动补齐庭审笔录和送达回证，今晚就能出 17 份裁决，明天系统里就有开庭记录”。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那是……产品演示夸张说法。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 我当时问你不用排庭怎么办，你说门禁没人查。
+                emotion: sad
+          - id: t14_pei4_s2
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 12 月 10 日仲裁院门禁和录音系统那几天正好检修，所以没有记录；但庭审确实开了。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 10 日仲裁院大厅门禁系统正常运行，无 17 名申请人及海川人员进入记录；无任何排庭、录音录像、合议记录；17 份笔录文字完全相同，第三页均把“仲裁员”写成“审判员”。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 笔录是 LAW-03 按模板补的……
+                emotion: sweat
+            reactions:
+              - speaker: pei_zhixing
+                text: LAW-03 就是自动补齐庭审笔录模块。
+                emotion: normal
+          - id: t14_pei4_s3
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 我从未教仲裁院使用 LAW-03 批量套签和自动补笔录；是阮书仪自己要求系统加快结案。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 演示录音中你主动说“LAW-03 批量套签、自动补齐庭审笔录和送达回证”；操作日志显示 12-14 02:18 批量套签 17 次，02:19 阮账号确认结案；手册写明系统标准结论由类案模板生成，仲裁庭原则上不得改核心认定。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 我只是演示功能……
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 是他教我们用批量套签和补笔录，说没人查。
+                emotion: sad
+        rules:
+          - statement: t14_pei4_s1
+            evidence: e151_hengping_demo_audio
+            turnabout: B-R133
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！12 月 12 日闭门演示录音完整声纹比对通过：裴知行 98.4%、阮书仪 98.0%、郭艳玲 97.8%，无剪辑。裴知行原声：“善行、善后通停了没关系，规则库在我手里。养老院走了，仲裁院更安静；劳动者不会写代码，也请不起鉴定。17 件海川新材批量维权，LAW-01 归并成重复维权，LAW-02 按超时效和困难补助协议驳回，LAW-03 批量套签、自动补齐庭审笔录和送达回证，今晚就能出 17 份裁决，明天系统里就有开庭记录。”阮书仪问“不用排庭？仲裁院门禁和录音都没有”，裴知行答“笔录模板写 12 月 10 日三名仲裁员分别开庭、双方到庭无异议；门禁是你们自己的，没人会查”！这不是剪辑，是你亲口把跳过庭审的方案卖给了仲裁院！
+                fx: objection
+              - type: narration
+                text: 播放完整演示录音波形与声纹比对曲线，同步投影 LAW-01—04 模块页、17 份裁决时间戳与 12 月 10 日“庭审笔录”模板。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那只是演示时的销售话术……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 销售话术在 12 月 14 日凌晨 02:14 变成了 17 份真实裁决、17 次真实套签和 17 份假庭审笔录。
+            wrongText: 裴知行说从未说过不用开庭/自动补笔录，称录音剪辑合成；完整录音声纹与 LAW-03 操作日志证明其亲口演示批量套签、自动补笔录和跳过排庭。
+            penalty: 1
+          - statement: t14_pei4_s2
+            evidence: e144_fabricated_hearing_transcript
+            reply:
+              - type: narration
+                text: 12 月 10 日仲裁院大厅门禁系统正常运行，无 17 名申请人及海川人员进入记录；无排期、无录音录像、无合议记录；17 份庭审笔录文字完全相同，第三页均将“仲裁员”写成“审判员”。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 门禁没有检修记录，我……记错了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 门禁没坏，录音没坏，坏的是那场根本不存在的庭审。
+            wrongText: 阮书仪说 12 月 10 日庭审真实发生、门禁录音因检修缺失；门禁运行记录与无录音、无排期证明庭审不存在，笔录为模板套用。
+            penalty: 1
+          - statement: t14_pei4_s3
+            evidence: e150_hengping_manual
+            reply:
+              - type: narration
+                text: 《衡平 1.0 操作手册》LAW-03：电子签章复用、庭审笔录自动补齐、送达回证批量生成；规则页写明系统标准结论由类案模板生成，仲裁庭原则上不得修改核心认定。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 模块是客户要求加的……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 模块是你们写的，也是你们手把手教仲裁院在凌晨两点用上的。
+            wrongText: 裴知行说未教仲裁院用 LAW-03 批量套签补笔录、是阮书仪自行要求；手册与演示录音证明裴知行主动演示并指导使用 LAW-03。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传邵国栋、方丽琴，核对 3 万元一次性困难补助协议与签收表。
+      - type: testimony
+        id: t14_shao3
+        title: 邵国栋、方丽琴的证言 · 17 人都签了 3 万元困难补助协议，自愿放弃仲裁和受访
+        speaker: shao_guodong
+        health: 5
+        consult: 17 份 3 万元协议第 3 条要求放弃仲裁、诉讼、复议与受访；签收表 12 份签名栏空白、5 份代签且无日期；17 人书面声明未自愿签署、3 万元未领或已退回；衡平仍按“已签协议”驳回。
+        witnesses:
+          - id: shao_guodong
+            name: 邵国栋
+          - id: fang_liqin
+            name: 方丽琴
+        intro:
+          - type: narration
+            text: 邵国栋把一摞《一次性困难补助协议》放到证人席前，方丽琴坐在右侧，手里攥着未领取补助的银行查询单。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人邵国栋，请说明 17 份一次性困难补助协议的签署与发放情况。
+        statements:
+          - id: t14_shao3_s1
+            witness: shao_guodong
+            speaker: shao_guodong
+            text: 事故后 17 名伤者和遇难者家属都签了 3 万元一次性困难补助协议，自愿放弃仲裁、诉讼、复议和接受采访；公司已经全部发放。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 签收表显示 17 份协议中 12 份签名栏空白、5 份他人代签且无日期；方丽琴、韩德昌等 17 人提交仲裁时书面声明从未自愿签署，3 万元未领取或已退回；衡平系统却把 17 件全标成“已签一次性困难补助协议”自动驳回。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 签收表是……下面人收上来的。
+                emotion: sweat
+            reactions:
+              - speaker: fang_liqin
+                text: 我没签，也没领。
+                emotion: sad
+          - id: t14_shao3_s2
+            witness: shao_guodong
+            speaker: shao_guodong
+            text: 12 份签名空白是员工自己忘了签，5 份代签是家属口头同意；协议第 3 条也不是放弃仲裁，只是提醒走公司内部协商。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 协议第 3 条白纸黑字：“乙方领取补助后，不得就本次事故申请仲裁、提起诉讼、申请复议或接受媒体采访，否则退还全部补助并承担违约金。”12 份空白、5 份代签无日期，17 人否认口头同意。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 法务说只是……格式条款。
+                emotion: sweat
+            reactions:
+              - speaker: fang_liqin
+                text: 他们说不签就停后续治疗费。
+                emotion: sad
+          - id: t14_shao3_s3
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 协议第 3 条要我们放弃仲裁、诉讼、复议和受访，否则退 3 万还要付违约金；我和韩师傅都没签，3 万也没领。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 银行查询单显示 17 人均无 3 万元入账，或已原路退回；签收表 12 份空白、5 份代签无日期；衡平 LAW-02 仍按“已签协议”标签驳回 17 件。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我要是签了，就等于把命和话都卖了 3 万块。
+                emotion: sad
+            reactions:
+              - speaker: shao_guodong
+                text: 财务说……钱没发出去。
+                emotion: sad
+        rules:
+          - statement: t14_shao3_s1
+            evidence: e154_haichuan_hardship_agreement
+            turnabout: B-R134
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！17 份《一次性困难补助协议》和签收表就在这儿：第 3 条明确“乙方领取补助后，不得就本次事故申请仲裁、提起诉讼、申请复议或接受媒体采访，否则退还全部补助并承担违约金”！签收表 17 份中 12 份乙方签名栏空白，5 份他人代签且无日期；17 名申请人提交仲裁时全部书面声明未自愿签署，3 万元未领取或已退回！衡平日志却把 17 件全部标注“已签一次性困难补助协议”并由 LAW-02 自动驳回！这不是 17 人自愿放弃，是一份没人完整签过的格式协议被系统当成 17 个人的卖身契！
+                fx: objection
+              - type: narration
+                text: 投影展开协议第 3 条、17 份签收表空白栏与代签页、银行未入账/退回记录，以及衡平系统“已签协议”标签和驳回日志。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 协议是法务拟的，签收表下面人说签齐了……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 12 张空白、5 张代签，没有一张是自愿签名；系统却用这 17 张纸堵住了 17 个人。
+            wrongText: 邵国栋说 17 人都签了 3 万元协议、自愿放弃仲裁受访且公司已发放；签收表 12 份空白、5 份代签无日期，17 人声明未自愿签、3 万元未领或已退回，系统仍按已签协议驳回。
+            penalty: 1
+          - statement: t14_shao3_s2
+            evidence: e154_haichuan_hardship_agreement
+            reply:
+              - type: narration
+                text: 协议第 3 条原文要求领取补助后不得申请仲裁、提起诉讼、申请复议或接受媒体采访，否则退还全部补助并承担违约金；12 份签名空白、5 份代签无日期；17 人否认口头同意。
+              - type: dialogue
+                speaker: shao_guodong
+                text: 法务说是内部协商提醒……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 内部协商不会写“不得申请仲裁、不得提起诉讼、不得接受采访”，更不会写违约金。
+            wrongText: 邵国栋说 12 份空白是员工忘签、5 份代签是家属口头同意、第 3 条只提醒内部协商；协议原文明确放弃仲裁诉讼复议受访，17 人否认口头同意。
+            penalty: 1
+          - statement: t14_shao3_s3
+            evidence: e152_17_claims_file
+            reply:
+              - type: narration
+                text: 银行查询单：17 人均无 3 万元补助入账或已原路退回；签收表 12 份空白、5 份代签无日期；17 人书面声明未自愿签；衡平 LAW-02 仍按“已签协议”标签驳回 17 件。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我们没拿钱，也没签字。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 17 个人既没签字也没拿钱，系统却替他们写好了“已签协议、自愿放弃”。
+            wrongText: 方丽琴说协议要求放弃仲裁诉讼受访否则退钱付违约金、她与韩德昌都没签没领；银行与签收表证明 17 人未领或已退回、协议 12 份空白、5 份代签。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传方丽琴、韩德昌、裴知行、阮书仪，核对海川事故与衡平 1.0 自动驳回之间是否共享同一套模板。
+      - type: testimony
+        id: t14_final
+        title: 方丽琴、韩德昌、裴知行、阮书仪的证言 · 海川事故与 17 份自动裁决互不相干，不存在同一套模板
+        speaker: pei_zhixing
+        health: 5
+        consult: 海川事故被改点检表、封泄爆口、3 万元协议封口；衡平 1.0 用 1998—2028 模板与 LAW-01—04 在无庭审情况下自动生成 17 份驳回裁决、套签并补假笔录。
+        witnesses:
+          - id: fang_liqin
+            name: 方丽琴
+          - id: han_dechang
+            name: 韩德昌
+          - id: pei_zhixing
+            name: 裴知行
+          - id: ruan_shuyi
+            name: 阮书仪
+        intro:
+          - type: narration
+            text: 四名证人同席。方丽琴把 17 份申请材料、职业病诊断书和空白协议摆成一排，韩德昌坐在她右侧；裴知行与阮书仪分坐两端，中间是衡平 1.0 只读服务器与 17 份裁决。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 最后核对：海川新材 11·6 爆燃事故与衡平 1.0 自动驳回 17 件仲裁申请之间，是否存在同一套规则与责任链？
+        statements:
+          - id: t14_final_s1
+            witness: pei_zhixing
+            speaker: pei_zhixing
+            text: 海川新材爆燃是安全生产事故，衡平 1.0 是劳动仲裁辅助工具；两件事互不相干，不存在同一套模板，也没有任何系统把事故处理与仲裁裁决连在一起。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 衡平规则库 2028-09-18 从善行 1.0/善后通 3.0 清算备份导出改名，保留 TEMPLATE-01 至 05；训练集收录 1998 改制预案、2010 东港沉船、2011 望潮模板、2016/2024 安泰手册、2027/2028 善后通/善行文本；新增 LAW-01—04 自动把批量维权标成重复访/恶意诉讼并驳回。海川这边，原始点检要求立即停机被改成正常，3mm 钢板封死泄爆口，3 万元协议要求放弃仲裁诉讼受访，系统再按“已签协议、超时效、重复维权”自动驳回 17 件。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 那只是……不同场景的文本复用。
+                emotion: sweat
+            reactions:
+              - speaker: ruan_shuyi
+                text: 12 月 13 日会议后，系统确实是在调查和庭审之前自动生成的裁决。
+                emotion: sad
+          - id: t14_final_s2
+            witness: ruan_shuyi
+            speaker: ruan_shuyi
+            text: 17 份裁决依据的是仲裁时效和困难补助协议，不是海川点检工单、泄爆口照片或事故调查报告；衡平系统没有读取过海川事故材料。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 衡平训练集标签写着“批量维权=重复访/恶意诉讼、已签困难补助=放弃权利、群体案件=快速结案/零舆情”；合同第 7 条要求系统统一生成核心结论，仲裁庭不得改；17 件申请材料显示全部在时效内、无有效协议，系统仍统一驳回。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 标签是系统根据海川企业名和批量申请人自动打的……
+                emotion: sweat
+            reactions:
+              - speaker: pei_zhixing
+                text: 海川新材是重点客户，系统里有企业标签。
+                emotion: normal
+          - id: t14_final_s3
+            witness: han_dechang
+            speaker: han_dechang
+            text: 我们 17 个人从 10 月、11 月交申请，到 12 月 14 日收到驳回，只想要一个能开庭说理的地方；结果连 12 月 10 日的庭审都是系统补出来的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 12 月 10 日无排期、无门禁、无录音；17 份庭审笔录文字完全相同，把仲裁员写成审判员；12 月 14 日 02:14—02:17 系统生成 17 份驳回裁决，02:18 批量套签，02:19 一次验证码确认，04:30 送达。
+              - type: dialogue
+                speaker: han_dechang
+                text: 我烧了 30% 都活下来了，可他们连让我站着说一句话都不肯。
+                emotion: sad
+            reactions:
+              - speaker: fang_liqin
+                text: 我们不是数字，不是系统里的批量标签。
+                emotion: sad
+          - id: t14_final_s4
+            witness: fang_liqin
+            speaker: fang_liqin
+            text: 海川用 3 万元协议让我们闭嘴，仲裁院用系统让我们连庭都开不了；如果这不是同一套模板，为什么每一步都在教我们放弃？
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 1998 年模板教工人签买断，2010 年教家属签息访，2024 年教企业买模板服务，2027 年善后通替事故写报告，2028 年善行替死者写遗嘱、衡平替仲裁员写驳回裁决——载体从纸变成服务器，核心只有一句：让受害者自己签字放弃。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 我不签。
+                emotion: sad
+            reactions:
+              - speaker: han_dechang
+                text: 我也不签。
+                emotion: sad
+        rules:
+          - statement: t14_final_s1
+            evidence: e145_hengping_code_transfer_log
+            turnabout: B-R135
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是两件事，是同一套模板的两次执行！2028-09-18 裴知行从善行 1.0/善后通 3.0 清算备份导出规则库，改名 hengping_rule_v1，TEMPLATE-01 至 05 和四模块原样保留，新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 批量套签与自动笔录、LAW-04 统一送达；训练集收录 1998 改制预案、2010 东港沉船、2011 望潮模板、2016/2024 安泰手册、2027 指引、2027/2028 善后通与善行文本，标签把批量维权写成重复访/恶意诉讼！海川事故里，10-30 原始点检被改成“正常”，11-02 签批 3mm 钢板封死泄爆口，事故后 3 万元协议要求放弃仲裁受访；17 人拒绝并在时效内申请仲裁，衡平 1.0 在 12-14 02:14—02:17 自动生成 17 份驳回裁决，02:18 连套电子签章 17 次，04:30 送达，卷宗还补出 12-10 根本不存在的庭审笔录！从封泄爆口到封仲裁庭，从 3 万元协议到 LAW-02“已签协议”，这就是同一套 1998—2028 四步模板在事故善后与劳动仲裁两条战线的自动执行！
+                fx: objection
+              - type: narration
+                text: 大屏并列 1998—2028 模板继承链、海川 10-30 点检改写与 3 万元协议、衡平 LAW-01—04 与 17 份自动驳回日志；红箭头从 1998 买断协议经善后通、善行、3 万元协议指向 12-14 02:14 的 17 份裁决。
+              - type: dialogue
+                speaker: pei_zhixing
+                text: 规则复用是行业惯例……
+                emotion: sad
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 我们只是按合同和系统结论结案。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 行业惯例不是免罪符。模板换了四代名字，今天在法庭上只剩一个名字：责任链。
+            wrongText: 裴知行说海川事故与衡平 1.0 互不相干、不存在同一套模板；代码迁移日志、训练集、合同、海川原始工单/协议与衡平自动驳回日志证明二者共享 1998—2028 模板与 LAW 自动驳回规则。
+            penalty: 1
+          - statement: t14_final_s2
+            evidence: e150_hengping_manual
+            reply:
+              - type: narration
+                text: 衡平手册与训练集：LAW-01 批量归并、LAW-02 要素驳回自动标签；标签“批量维权=重复访/恶意诉讼、已签协议=放弃权利、群体案件=快速结案/零舆情”；合同第 7 条系统统一生成核心结论；17 件申请均在时效内、无有效协议，系统全部驳回。
+              - type: dialogue
+                speaker: ruan_shuyi
+                text: 系统确实按企业名和批量申请人打了标签……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 它不需要读海川的事故报告。企业名、批量申请人、困难补助协议这几个字段，已经足够把 17 个人写成“重复维权”。
+            wrongText: 阮书仪说裁决只依时效和协议、系统未读取海川事故材料；训练集标签与 LAW-02 自动按企业名、批量申请人、协议标签驳回，合同第 7 条要求系统统一核心结论。
+            penalty: 1
+          - statement: t14_final_s3
+            evidence: e144_fabricated_hearing_transcript
+            reply:
+              - type: narration
+                text: 12 月 10 日无排期、无门禁、无录音录像；17 份庭审笔录文字完全相同，均把“仲裁员”写成“审判员”；12 月 14 日 02:14—02:17 自动生成 17 份驳回裁决，02:18 批量套签，02:19 一次验证码确认，04:30 送达。
+              - type: dialogue
+                speaker: han_dechang
+                text: 连开庭都是假的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 不是没让你说话，是他们先在系统里替你开了一场“到庭无异议”的庭。
+            wrongText: 韩德昌说 17 人只想要开庭说理，结果庭审也是系统补的；调查证明 12 月 10 日无庭审记录，17 份笔录模板套用、同一错字，裁决于 02:14 自动生成。
+            penalty: 1
+          - statement: t14_final_s4
+            evidence: e154_haichuan_hardship_agreement
+            reply:
+              - type: narration
+                text: 17 份 3 万元协议第 3 条要求放弃仲裁、诉讼、复议与受访；签收表 12 份空白、5 份代签无日期，17 人未领或已退回；衡平仍按“已签协议”自动驳回 17 件。
+              - type: dialogue
+                speaker: fang_liqin
+                text: 海川封一次口，仲裁院再封一次。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 3 万元协议和 LAW-02 标签是同一句话的两个版本：别仲裁，别说话。
+            wrongText: 方丽琴问为何每一步都教他们放弃；协议第 3 条与衡平 LAW-02 均以放弃仲裁受访为前提，系统按“已签协议”自动驳回 17 件。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人退席。辩护人，请进行最终辩论。
+      - type: mechanism
+        id: m_c14_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用爆燃现场勘查、尸检、除尘器运行记录与韩德昌 22:39 通话录音，还原投料工周春生在 11·6 爆燃最后看见、听见与感到的一切。
+        consult: 周春生死亡窗口 22:38—22:46；22:38:20 灰斗温度与压差同时报警；管道积镍钴粉尘 4—7 厘米；泄爆口被 3mm 钢板加 16 套 M16 螺栓焊死；22:39:10 韩德昌关进料阀、开事故风机；22:39:40 爆燃；死因为爆燃冲击伤、烧伤与有毒烟气吸入。
+        rounds:
+          - prompt: 视觉：2028 年 11 月 6 日 22:38，周春生在投料区最后看见的是什么？
+            sense: 视觉
+            correct:
+              - v_c14_plate
+            hint: 2 号除尘器泄爆口法兰外覆 3mm 钢板、16 套 M16 螺栓焊死，原泄爆片锈蚀被压在钢板内侧；灰斗温度与压差报警灯同时亮起。
+            targets:
+              - id: v_c14_plate
+                name: 2 号除尘器泄爆口钢板纹丝不动，灰斗报警红灯亮起，进风管道口喷出火星和镍钴粉尘
+                desc: 泄爆口被 3mm 钢板加 M16 螺栓焊死，管道积尘 4—7 厘米；22:38:20 温压报警
+              - id: v_c14_open
+                name: 泄爆片正常弹开，火焰从泄爆口向外泄放，车间东侧无人
+                desc: 泄爆片锈蚀未换且被钢板压死，压力无法泄放
+              - id: v_c14_woman
+                name: 方丽琴在配电箱前违规使用电热毯，引燃包装材料
+                desc: 现场无电热毯等大功率电器，起火点为 2 号除尘器灰斗与进风管道
+            success:
+              - type: narration
+                text: 视觉修正：周春生最后看见的是纹丝不动的 3mm 钢板、报警红灯和从管道口喷出的火星与镍钴粉尘；泄爆片早已锈蚀，钢板把它和爆炸压力一起封死。
+          - prompt: 听觉：周春生最后听见的声音是什么？
+            sense: 听觉
+            correct:
+              - a_c14_han
+            hint: 22:38:20 灰斗温度与压差报警鸣响；22:39:10 韩德昌喊“关进料阀、开事故风机、快往东门跑”；22:39:40 爆燃巨响。
+            targets:
+              - id: a_c14_han
+                name: 灰斗报警蜂鸣，韩德昌大喊“关进料阀、开事故风机、快往东门跑”，随后爆燃巨响
+                desc: 22:38:20 温压报警；22:39:10 关阀开风机；22:39:40 爆燃；22:40:05 拨打 119
+              - id: a_c14_silent
+                name: 车间没有任何报警声，韩德昌已经离岗，没有人喊撤离
+                desc: 报警记录与考勤门禁显示韩德昌 22:39 在岗关阀、拖出两人并拨打 119
+              - id: a_c14_broadcast
+                name: 消防广播滚动播放“请按困难补助协议撤离”
+                desc: 车间无消防广播，只有除尘器温压报警与韩德昌呼喊
+            success:
+              - type: narration
+                text: 听觉修正：周春生最后听见的是除尘器温压报警和韩德昌的喊声；韩德昌在岗关阀、开事故风机并拖出两名包装工，22:40 拨打 119。
+          - prompt: 触觉与嗅觉：周春生最后感到的是什么？
+            sense: 触觉
+            correct:
+              - t_c14_blast
+            hint: 五名遇难者死亡窗口 22:38—22:46，死因为爆燃冲击伤、烧伤与有毒烟气吸入；体表附着镍钴粉尘；现场无电气短路、无违规动火。
+            targets:
+              - id: t_c14_blast
+                name: 灼热气浪从管道口正面扑来，镍钴粉尘呛进喉咙，皮肤灼痛，胸口被冲击压得失去力气
+                desc: 爆燃冲击伤、烧伤与有毒烟气吸入，死亡窗口 22:38—22:46，体表附镍钴粉尘
+              - id: t_c14_slow
+                name: 吸入无色无味气体后安静睡着，没有任何冲击和灼热
+                desc: 爆燃冲击伤与烧伤，现场管道积尘 4—7 厘米，泄爆口封死
+              - id: t_c14_electric
+                name: 电气线路短路火花先击中身体，随后粉尘被电流点燃
+                desc: 电气线路检验无短路熔痕；点火源为长期过热的除尘器灰斗与高浓度粉尘
+            success:
+              - type: narration
+                text: 记忆重建完成：10-30 点检 92℃/1800Pa 被改成 68℃/600Pa—11-02 签批 3mm 钢板焊死泄爆口—11-06 22:38 温压报警—22:39 韩德昌关阀开风机拖出两人—22:39:40 爆燃—22:40 拨打 119—22:38 至 22:46 五名工人冲击伤、烧伤与烟气吸入死亡—事故后 3 万元协议与 17 份自动驳回裁决。
+      - type: mechanism
+        id: m_c14_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】复审听证团仍有人相信“爆燃是韩德昌关阀失误、17 人超时效重复维权、衡平独立研发、人社局只买辅助工具、17 份裁决逐案审理过”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：泄爆口钢板与粉尘积尘、原始点检与篡改存档、17 件时效证据与空白协议、衡平规则库迁移与 1998—2028 训练集、12-14 自动裁决与 12-10 假庭审笔录。
+        rounds:
+          - prompt: 第一组：11·6 爆燃是韩德昌关阀失误，还是泄爆口被封死、粉尘长期积聚？
+            votes: 2
+            correct:
+              - d1
+            targets:
+              - id: d1
+                name: 2 号除尘器管道积镍钴粉尘 4—7 厘米，泄爆口被 3mm 钢板加 16 套 M16 螺栓焊死，原泄爆片锈蚀；无压缩空气吹扫、无电气短路；22:38 报警、22:39 韩德昌关进料阀、开事故风机并拖出两名包装工，22:40 拨打 119
+              - id: d2
+                name: 韩德昌当晚擅自离岗，关进料阀导致压力憋在除尘器内，未救出任何工友
+              - id: d3
+                name: 除尘器一直运行正常，爆燃系包装工违规操作与电气短路引发
+            success:
+              - type: narration
+                text: 翻转 2 票：泄爆口被钢板封死、粉尘积了 4—7 厘米；韩德昌在岗关阀、开事故风机、拖出两人并拨打 119，不是肇事者，是救人者。
+          - prompt: 第二组：10 月 30 日点检真的运行正常吗？
+            votes: 2
+            correct:
+              - d4
+            targets:
+              - id: d4
+                name: 原始点检 92℃、1800Pa、泄爆片锈蚀，结论立即停机清灰、更换泄爆片；存档件改成 68℃、600Pa、运行正常，签名笔迹不符、11 月 1 日二次打印；邵国栋要求复评后再修、不得停机、点检表先改正常
+              - id: d5
+                name: 10 月 30 日已按点检更换泄爆片并停机清灰，11 月 6 日爆燃系工人违规动火
+              - id: d6
+                name: 耿保山保存的原始点检工单是事后伪造，存档“运行正常”才是唯一真实结论
+            success:
+              - type: narration
+                text: 翻转 2 票：10 月 30 日原始点检要求立即停机清灰、更换泄爆片，被邵国栋要求改成“正常”等 11 月 10 日复评；11 月 2 日又签批 3mm 钢板焊死泄爆口。
+          - prompt: 第三组：17 名申请人真的超时效、重复维权且已签协议吗？
+            votes: 2
+            correct:
+              - d7
+            targets:
+              - id: d7
+                name: 17 件申请 2028-10-20 至 11-15 提出，均在一年时效内；12 名伤者与 5 名死者家属分别对应独立主体，附劳动合同、工资流水、方丽琴职业病诊断、医疗费、死亡与供养证明；17 份 3 万元困难补助协议 12 份空白、5 份代签无日期，17 人未领或已退回，系统仍按“已签协议、超时效、重复维权”自动驳回
+              - id: d8
+                name: 17 名申请人均超过一年时效，且已自愿签署并领取 3 万元困难补助，随后重复申请
+              - id: d9
+                name: 方丽琴等人的职业病和死亡与 11·6 事故无关，仲裁请求不属于劳动争议受案范围
+            success:
+              - type: narration
+                text: 翻转 2 票：17 件申请全部在时效内、主体独立、证据完整；3 万元协议 12 份空白、5 份代签，17 人没签没领，系统用标签把他们写成“重复维权”。
+          - prompt: 第四组：衡平 1.0 真的是独立研发、只做辅助排版吗？
+            votes: 2
+            correct:
+              - d10
+            targets:
+              - id: d10
+                name: 2028-09-18 裴知行从善行 1.0/善后通 3.0 清算备份导出规则库改名 hengping_rule_v1，保留 TEMPLATE-01—05 与四模块；新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达；训练集收录 1998 改制预案、2010 东港沉船、2011 望潮模板、2016/2024 安泰手册、2027 指引、2027/2028 善后通/善行文本，标签“批量维权=重复访/恶意诉讼”
+              - id: d11
+                name: 衡平 1.0 是 2028 年从零研发的新模型，未使用善后通、善行或 1998—2028 任何历史模板
+              - id: d12
+                name: LAW-01—04 只做编号分类和页面排版，不会决定裁决结论
+            success:
+              - type: narration
+                text: 翻转 2 票：衡平 1.0 是 1998—2028 四步模板经善后通、善行之后的第三代换名版；LAW-01—04 把批量维权标签化并自动驳回，不是排版工具。
+          - prompt: 第五组：17 份裁决真的逐案审理签发、12 月 10 日真的开过庭吗？
+            votes: 2
+            correct:
+              - d13
+            targets:
+              - id: d13
+                name: 12-14 02:14:07—02:17:49 系统连续自动生成 17 份驳回裁决；02:18 连套阮书仪电子签章 17 次；02:19:05 阮账号验证码确认“同意 17 件批量结案”；04:30 批量送达；12-10 无排期、无门禁、无录音，17 份庭审笔录文字完全相同、均把仲裁员写成审判员；12-13 会议郭艳玲要求 12-20 前 17 件全办结、结案率 100%、零群体诉讼、不进实质庭审排期；合同 128 万元第 4/7 条约定系统自动生成并统一核心结论
+              - id: d14
+                name: 12 月 14 日 02:14—04:30 由三名仲裁员逐案审理签发，电子签章逐份使用，12 月 10 日庭审因设备检修无门禁录音
+              - id: d15
+                name: 12 月 13 日只是年终座谈，人社局和仲裁院未要求 17 件限期办结或零群体诉讼
+            success:
+              - type: narration
+                text: 翻转 2 票：17 份裁决在 3 分 42 秒内自动生成、16 秒内批量套签、一次验证码确认、04:30 送达；12 月 10 日庭审根本不存在，17 份笔录是 LAW-03 用同一模板补出来的。
+        success:
+          - type: narration
+            text: 十票全部翻转。旁听席上，方丽琴举起 17 份受理回执和职业病诊断书，韩德昌露出 30% 烧伤的手臂，12 名伤者与 5 名遇难者家属一同站起；梁素琴让书记员把 1998—2028 模板源代码、海川原始点检工单、3 万元空白协议、衡平 1.0 操作日志与 17 份假庭审笔录完整写入再审复审笔录。
+      - type: verdict
+        result: guilty
+        title: 韩德昌无罪；邵国栋、裴知行、郭艳玲、阮书仪责任链罪名成立，衡平 1.0 停用、17 份裁决与假庭审笔录无效
+        text: 本庭再审复审宣判：一、被告人韩德昌无罪，当庭释放；二、被告人邵国栋犯重大责任事故罪、强令违章冒险作业罪、不报谎报安全事故罪，数罪并罚，判处有期徒刑十九年，并处罚金；三、被告人裴知行犯提供虚假证明文件罪、帮助毁灭证据罪、非法经营罪，数罪并罚，判处有期徒刑十五年，并处罚金；四、被告人郭艳玲犯滥用职权罪、玩忽职守罪，数罪并罚，判处有期徒刑十三年；五、被告人阮书仪犯枉法仲裁罪、滥用职权罪，数罪并罚，判处有期徒刑十二年；六、明理数科“衡平 1.0”系统及其 TEMPLATE-01 至 05 规则、LAW-01 至 04 模块立即停用，海川新材、明理数科相关违法所得依法追缴，东港新区人社局 128 万元购买服务合同及 2028 年度仲裁考核相关条款撤销；七、2028 年 12 月 14 日自动生成的 17 份驳回仲裁裁决、17 份庭审笔录、17 份送达回证及电子签章套用记录全部无效，17 件海川新材仲裁申请恢复受理并依法另行组成仲裁庭实质审理；海川新材《一次性困难补助协议》第 3 条限制仲裁、诉讼、复议与受访的条款无效；八、周春生、许大勇、罗小军、陈阿梅、魏国庆系 2 号除尘器管道镍钴粉尘长期积聚、泄爆口被 3mm 钢板焊死后爆燃，因冲击伤、烧伤与有毒烟气吸入死亡；方丽琴等 12 名伤者系事故直接伤害；韩德昌 22:39 在岗关闭进料阀、启动事故风机并拖出两名包装工、22:40 拨打 119，不构成犯罪；九、17 名申请人及全体伤者、遇难者家属的仲裁、诉讼、复议、追责、国家赔偿与受访权利不受任何协议、标签或系统裁决限制。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 闭庭。一个关阀救人的维修班长被写成肇事者，17 个在病历和殡仪馆之间跑材料的劳动者被系统写成“重复维权”。法庭只看原始工单、申请回执、操作日志和谁点了确认。退庭。
+        fx: gavel
+      - type: dialogue
+        speaker: linche
+        text: 1998 年他们改档案，2010 年印示范文本，2016 年装进手册，2024 年卖模板服务，2027 年让善后通写事故报告，2028 年让善行替死人写遗嘱，现在让衡平替仲裁员写驳回裁决。换的从来只是文书名称，没换的是让受害者自己放弃。
+      - type: dialogue
+        speaker: fang_liqin
+        text: 我的肺回不到从前了，可 17 份申请终于能有一个真正开庭的地方。那 3 万块我没签，也没拿。
+        emotion: sad
+      - type: dialogue
+        speaker: han_dechang
+        text: 我烧了 30%，不后悔回去拖人；只希望以后点检表上的“立即停机”没人敢再改成“正常”。
+        emotion: sad
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，他们以为把善后通停了、把善行停了，模板就结束了；可衡平的训练集里还留着 1998 年的字——它只是换了个行业，继续替人写“放弃”。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，海川的工人、仲裁的申请人，也不用再被写成“违规操作”“重复维权”了。
+      - type: dialogue
+        speaker: lin_xiaoman
+        text: 周海，1998 年那十二户的工龄社保在核查；海川 17 件仲裁恢复受理，方丽琴的职业病工伤认定也重新立案了。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 40
+    day: 44
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -20474,6 +23539,24 @@ scenes:
       - type: dialogue
         speaker: sumu
         text: 爸，云汀养老院的七个人也不用再被写成“违规用电”了。
+      - type: dialogue
+        speaker: linche
+        text: 海川新材事故与衡平 1.0 仲裁案也判了。韩德昌无罪，邵国栋、裴知行、郭艳玲、阮书仪责任链罪名成立；衡平 1.0 停用，17 份驳回裁决、17 份庭审笔录与送达回证无效，17 件仲裁申请恢复实质审理；周春生、许大勇、罗小军、陈阿梅、魏国庆不再被写成“违规操作”。
+      - type: dialogue
+        speaker: fang_liqin
+        text: 我的肺回不到从前了，可 17 份申请终于能有一个真正开庭的地方。那 3 万块协议我没签，也没拿。
+      - type: dialogue
+        speaker: han_dechang
+        text: 我烧了 30%，不后悔回去拖人；只希望以后点检表上的“立即停机”没人再敢改成“正常”。
+      - type: dialogue
+        speaker: linche
+        text: 1998 年写成买断，2016 年装进手册，2024 年卖成模板服务，2027 年写报告，2028 年写遗嘱、写驳回裁决。换的只是载体，今天法庭判的是每一个按确认键、把“放弃”塞给受害者的人。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，他们以为善后通、善行停了就结束了；可衡平的训练集里还留着 1998 年的字，连仲裁庭都能替人补出来。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，海川的工人、仲裁的申请人，也不用再被写成“违规操作”“重复维权”了。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”
       - type: end
@@ -20498,5 +23581,10 @@ scenes:
           邱德顺、林秀英、周根生、陈文静、许阿福、吴春梅、赵小满系三层配电间线路长期过热起火后烟气与一氧化碳中毒死亡，
           2028 自动报告、五份数字遗嘱、七份谅解确认书与统一通稿无效；
           1998—2028 四步模板被确认由善后通 3.0 换名继承为善行 1.0，并以 WILL-01/02 把遗嘱与自动谅解纳入算法执行。
+          海川新材爆燃与衡平 1.0 仲裁案再审：韩德昌无罪，邵国栋、裴知行、郭艳玲、阮书仪责任链罪名成立，衡平 1.0 停用；
+          周春生、许大勇、罗小军、陈阿梅、魏国庆系 2 号除尘器镍钴粉尘长期积聚、泄爆口被 3mm 钢板焊死后爆燃死亡，
+          2028 年 17 份驳回仲裁裁决、17 份庭审笔录、送达回证与电子签章套用记录无效，17 件仲裁申请恢复实质审理；
+          《一次性困难补助协议》限制仲裁、诉讼、复议与受访条款无效，128 万元购买服务合同及年度考核相关条款撤销；
+          1998—2028 四步模板被确认经善后通 3.0、善行 1.0 换名继承为衡平 1.0，并以 LAW-01—04 把批量维权自动写成驳回裁决。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至十三章 完。
+          剧情线 B《潮退之后》第一至十四章 完。

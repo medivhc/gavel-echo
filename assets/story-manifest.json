@@ -57,11 +57,11 @@
       "label": "A 线 · 本格推理",
       "source": "stories/line-a/story.yaml",
       "counts": {
-        "evidence": 53,
-        "characters": 24,
+        "evidence": 63,
+        "characters": 27,
         "backgrounds": 5,
-        "investigations": 7,
-        "portraitFiles": 288
+        "investigations": 8,
+        "portraitFiles": 324
       },
       "evidence": [
         {
@@ -699,6 +699,126 @@
             "palette": "#b9a98c"
           },
           "file": "evidence/line-a/p52_dinner_signin.svg"
+        },
+        {
+          "id": "p53_certified_copy",
+          "name": "认证笔录副本",
+          "desc": "书记员 certified copy 与庭审笔录不一致，签名页被整页换过。",
+          "kind": "document",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "document",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-a/p53_certified_copy.svg"
+        },
+        {
+          "id": "p54_certified_seal",
+          "name": "认证印章压印",
+          "desc": "认证印章压印有二次压痕，说明盖章时笔录已被换页。",
+          "kind": "document",
+          "palette": "#b9a98c",
+          "art": {
+            "kind": "document",
+            "palette": "#b9a98c"
+          },
+          "file": "evidence/line-a/p54_certified_seal.svg"
+        },
+        {
+          "id": "p55_witness_signature",
+          "name": "证人签名页",
+          "desc": "陆燕秋签名页笔迹被临摹，签名日期与笔录落款日期不一致。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-a/p55_witness_signature.svg"
+        },
+        {
+          "id": "p56_audio_transcript",
+          "name": "庭审录音转写",
+          "desc": "庭审录音转写与 certified copy 不一致，关键证言被删改。",
+          "kind": "document",
+          "palette": "#8b7f6a",
+          "art": {
+            "kind": "document",
+            "palette": "#8b7f6a"
+          },
+          "file": "evidence/line-a/p56_audio_transcript.svg"
+        },
+        {
+          "id": "p57_email_chain",
+          "name": "书记员邮件链",
+          "desc": "书记员与对方律师的邮件往来，显示笔录修改指令。",
+          "kind": "document",
+          "palette": "#9aa6b2",
+          "art": {
+            "kind": "document",
+            "palette": "#9aa6b2"
+          },
+          "file": "evidence/line-a/p57_email_chain.svg"
+        },
+        {
+          "id": "p58_handwriting_analysis",
+          "name": "笔迹鉴定报告",
+          "desc": "签名页笔迹为临摹，笔压与签名速度均与证人样本不符。",
+          "kind": "document",
+          "palette": "#b0a08c",
+          "art": {
+            "kind": "document",
+            "palette": "#b0a08c"
+          },
+          "file": "evidence/line-a/p58_handwriting_analysis.svg"
+        },
+        {
+          "id": "p59_recorder_log",
+          "name": "庭审录音设备日志",
+          "desc": "录音设备在 22:35 停止 2 分 14 秒，与 certified copy 缺页时间吻合。",
+          "kind": "register",
+          "palette": "#b9a98c",
+          "art": {
+            "kind": "register",
+            "palette": "#b9a98c"
+          },
+          "file": "evidence/line-a/p59_recorder_log.svg"
+        },
+        {
+          "id": "p60_recusal_motion",
+          "name": "回避申请书",
+          "desc": "对方律师提交的回避申请，要求苏叶回避，被驳回。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-a/p60_recusal_motion.svg"
+        },
+        {
+          "id": "p61_notary_archive",
+          "name": "公证档案库入库单",
+          "desc": "公证档案库入库单显示 certified copy 入库时间为 23:10，晚于落款。",
+          "kind": "register",
+          "palette": "#b9a98c",
+          "art": {
+            "kind": "register",
+            "palette": "#b9a98c"
+          },
+          "file": "evidence/line-a/p61_notary_archive.svg"
+        },
+        {
+          "id": "p62_cross_exam_plan",
+          "name": "交叉质证提纲",
+          "desc": "苏叶的交叉质证提纲，列出八处笔录与录音不一致。",
+          "kind": "document",
+          "palette": "#a0784f",
+          "art": {
+            "kind": "document",
+            "palette": "#a0784f"
+          },
+          "file": "evidence/line-a/p62_cross_exam_plan.svg"
         }
       ],
       "characters": [
@@ -2761,6 +2881,266 @@
               "file": "portraits/line-a/he_bancheng/he_bancheng-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "chen_jingmo",
+          "name": "书记员陈静默",
+          "role": "证人 · 陈书记 / 陈静默 / 书记",
+          "line": "A",
+          "aliases": [
+            "陈书记",
+            "陈静默",
+            "书记"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bun",
+            "accessory": "glasses",
+            "outfit": "#3b4a5a",
+            "accent": "#a8b6a0",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#3d302a",
+            "outfit": "#3b4a5a",
+            "accent": "#a8b6a0"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/chen_jingmo/chen_jingmo-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "lu_yanqiu",
+          "name": "证人陆燕秋",
+          "role": "证人 · 陆燕秋 / 陆小姐 / 证人陆",
+          "line": "A",
+          "aliases": [
+            "陆燕秋",
+            "陆小姐",
+            "证人陆"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "long",
+            "outfit": "#4a3a30",
+            "accent": "#e0a07a",
+            "skin": "#f0c9a8"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#442d3a",
+            "outfit": "#4a3a30",
+            "accent": "#e0a07a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/lu_yanqiu/lu_yanqiu-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "duan_siyu",
+          "name": "律师段思育",
+          "role": "证人 · 段律师 / 段思育 / 对方律师",
+          "line": "A",
+          "aliases": [
+            "段律师",
+            "段思育",
+            "对方律师"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#2e3640",
+            "accent": "#9c6b4a",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#342c25",
+            "outfit": "#2e3640",
+            "accent": "#9c6b4a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/duan_siyu/duan_siyu-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -2834,6 +3214,11 @@
               "chapter": 4,
               "scene": "investigation4",
               "title": "调查 · 封存档案与回声管"
+            },
+            {
+              "chapter": 8,
+              "scene": "investigation8",
+              "title": "调查 · 伪证链与交叉质证"
             }
           ]
         },
@@ -2910,6 +3295,14 @@
           "location": "法院钟楼 · 古钟机芯室 / 钟室",
           "background": "bellroom",
           "file": "backgrounds/line-a/bellroom.svg"
+        },
+        {
+          "chapter": 8,
+          "scene": "investigation8",
+          "title": "调查 · 伪证链与交叉质证",
+          "location": "法院档案室 / 庭审录音室",
+          "background": "archive",
+          "file": "backgrounds/line-a/archive.svg"
         }
       ]
     },

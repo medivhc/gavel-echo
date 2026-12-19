@@ -14,11 +14,11 @@
 
 | 线 | 标题 | 证物（要求） | 证物文件 | 人物（要求） | 立绘文件 | 背景总数 | 调查段背景覆盖 |
 |---|---|---|---:|---|---:|---:|---|
-| line-a | 《钟塔回声》 | 121 / ≥25 ✅ | 121/121 | 45 / ≥12 ✅ | 540 | 5 | 12/12 ✅ |
-| line-b | 《潮退之后》 | 100 / ≥25 ✅ | 100/100 | 42 / ≥12 ✅ | 504 | 13 | 11/11 ✅ |
-| line-c | 《法槌回声：荒诞喜剧线》 | 235 / ≥25 ✅ | 235/235 | 43 / ≥12 ✅ | 516 | 40 | 30/30 ✅ |
+| line-a | 《钟塔回声》 | 137 / ≥25 ✅ | 137/137 | 51 / ≥12 ✅ | 612 | 5 | 13/13 ✅ |
+| line-b | 《潮退之后》 | 118 / ≥25 ✅ | 118/118 | 48 / ≥12 ✅ | 576 | 15 | 12/12 ✅ |
+| line-c | 《法槌回声：荒诞喜剧线》 | 255 / ≥25 ✅ | 255/255 | 47 / ≥12 ✅ | 564 | 40 | 33/33 ✅ |
 
-合计：证物 **456** 件 · 人物 **130** 人 · 立绘 **1560** 份 · 背景 **58** 张 · 调查段 **53** 章 · SVG 总计 **2074** 个。
+合计：证物 **510** 件 · 人物 **146** 人 · 立绘 **1752** 份 · 背景 **60** 张 · 调查段 **58** 章 · SVG 总计 **2322** 个。
 
 基线对照：Round 10 起始基线（`origin/main` @ `9a32c74`，即 Round 9 产出）为证物 **121 / 100 / 235**、人物 **45 / 42 / 43**、立绘 **540 / 504 / 516**、背景 **5 / 13 / 40**、调查段 **12 / 11 / 30**，全部保持不退；Round 9 起始基线（`origin/main` @ `c0af90f`）为证物 105 / 81 / 216、人物 39 / 36 / 39、立绘 468 / 432 / 468、背景 5 / 11 / 40、调查段 11 / 10 / 27，Round 8 基线（`origin/main` @ `5441724`）为证物 105 / 81 / 216、人物 39 / 36 / 39、立绘 468 / 432 / 468、背景 5 / 11 / 40、调查段 11 / 10 / 27，Round 7 基线（`origin/main` @ `d8abca7`）为证物 75 / 59 / 167、人物 31 / 28 / 34、立绘 372 / 336 / 408、背景 5 / 11 / 32、调查段 9 / 8 / 21，均保持不退。
 
@@ -26,29 +26,29 @@
 
 | 指标 | Round 8 基线 | Round 9 基线 | Round 10 实测 | 较 Round 9 |
 |---|---|---|---:|---:|
-| 立绘画布 viewBox | 960×1280 | 960×1280 | **960×1280**（全量 1560 份） | 保持 |
+| 立绘画布 viewBox | 960×1280 | 960×1280 | **960×1280**（全量 1752 份） | 保持 |
 | 单角色 path 数 | 320 | 352 | 最小 **384** / 平均 **387.8** / 最大 **421** | **+32（最小）**，达标 ≥384 |
 | 渐变 / 份 | 34 | 38 | **42**（min/avg/max = 42/42.0/42） | **+4**，达标 ≥42 |
 | 滤镜 / 份 | 9 | 9 | **9**（min/avg/max = 9/9.0/9） | **保持 ≥9** |
 | 表情差分 / 角色 | 12 | 12 | **12**（全部哈希互异） | 保持 |
-| 姿态变体 / 角色 | 4 类法庭身份 × 12 种姿态 + `pose-micro-r8` | 4 类法庭身份 × 12 种姿态 + `pose-micro-r9` | **4 类法庭身份 × 12 种姿态**（每角色 12 种 `data-pose`，共 1560 个角色-姿态组合）+ **`pose-micro-r7` / `pose-micro-r8` / `pose-micro-r9` / Round 10 `pose-micro-r10` 庭审姿态微差分精修层**（新增 20 条随机动势路径 + 4 类身份袖口/指节/重心微轨迹 + 表情张弛弧线） | 庭审姿态微差分精修 |
+| 姿态变体 / 角色 | 4 类法庭身份 × 12 种姿态 + `pose-micro-r8` | 4 类法庭身份 × 12 种姿态 + `pose-micro-r9` | **4 类法庭身份 × 12 种姿态**（每角色 12 种 `data-pose`，共 1752 个角色-姿态组合）+ **`pose-micro-r7` / `pose-micro-r8` / `pose-micro-r9` / Round 10 `pose-micro-r10` 庭审姿态微差分精修层**（新增 20 条随机动势路径 + 4 类身份袖口/指节/重心微轨迹 + 表情张弛弧线） | 庭审姿态微差分精修 |
 | 服装层次 | `costume-detail costume-r8` | `costume-detail costume-r9` | **`costume-detail costume-r10` 升级**（保留法袍刺绣 / 风衣肩章皮革 / 围裙工具 / 裙摆蕾丝 / 西装胸袋，新增领口叠层 / 袖山褶线 / 门襟滚条 / 下摆压线 / 法袍绣花边） | 服装细节精修 |
 | 法庭表情差异 | 12 表情 × 4 身份 `court-expression`（`data-r8="8"`） | 升级 `data-r9="9"` + `tier-signature-r9` | **12 表情 × 4 法庭身份 `court-expression` 升级**（保留质疑 / 坚定分支与身份专属记号，新增 `data-r10="10"` 轮次标记 + 12 表情专属眼睑/瞳孔高光/眉尾/唇峰微差分路径）+ `tier-signature-r10` 签名精修层 + `review-detail-r10` 庭审细节精修层 | 表情微差分与庭审细节精修 |
 | 立绘平均体积 | 约 53.7 KB | 约 55.7 KB | 约 **71.0 KB** | **+30.5%** |
 | 三档表情结构差异 | Jaccard 平均 0.893（min 0.871） | Jaccard 平均 0.896（min 0.872） | 独立 `mood-fx` 层 + 三档专属光效渐变 + `tier-signature-r8/r9/r10` 签名层 + `tierDetailShift` 三档结构微差分 + `review-detail-r10` 三档分化细节层；Jaccard 差异平均 **0.903**（min 0.882） | **+0.007（平均）**，阈值 ≥0.88 |
 | 背景景深层 | 六层 + `depth-r8` | 六层 + `depth-r8` / `depth-r9` | **`data-depth="5"` 六层 + `depth-r7` / `depth-r8` / `depth-r9` + Round 10 `depth-r10` 纵深层次精修**（地面层次光 / 远景空气层 / 侧边渐隐 / 近景光斑与暗部碎片） | 纵深层次精修 |
-| 调查段背景聚焦 | `data-focus-depth="8"` + `clue-r8` | `data-focus-depth="9"` + `clue-r9` | **Round 10 `data-focus-depth="10"` + `clue-r10`**：保留第 6 / 7 / 8 / 9 级全部细节并新增鲁米诺痕迹 / 物证封装袋 / 指印比对框 / 微距比例尺 / 纤维取样签 / 证物编号条码；覆盖 **38** 张调查背景 / **53** 个调查段场景 | 调查聚焦升级至第 10 级 |
-| 背景图形元素（最小） | 334 | 360 | **382**（avg 617.1 / max 1298） | **+6.1%** |
+| 调查段背景聚焦 | `data-focus-depth="8"` + `clue-r8` | `data-focus-depth="9"` + `clue-r9` | **Round 10 `data-focus-depth="10"` + `clue-r10`**：保留第 6 / 7 / 8 / 9 级全部细节并新增鲁米诺痕迹 / 物证封装袋 / 指印比对框 / 微距比例尺 / 纤维取样签 / 证物编号条码；覆盖 **39** 张调查背景 / **58** 个调查段场景 | 调查聚焦升级至第 10 级 |
+| 背景图形元素（最小） | 334 | 360 | **382**（avg 612.8 / max 1298） | **+6.1%** |
 | 背景渐变 / 滤镜（最小） | 21 / 10 | 25 / 10 | **29 / 10** | **+4 / 保持** |
-| 无外部素材 | 全量通过 | 全量通过 | 全量 2074 个 SVG 通过，重复 id 0、缺失 `url(#id)` 0 | 保持 |
+| 无外部素材 | 全量通过 | 全量通过 | 全量 2322 个 SVG 通过，重复 id 0、缺失 `url(#id)` 0 | 保持 |
 
 ## 3. 分线立绘精度明细
 
 | 线 | 人物 | 立绘文件 | viewBox | path 最小/平均/最大 | 渐变最小/份 | 滤镜最小/份 | 平均体积 | 姿态变体最小/角色 | 12 表情哈希唯一 | 三档哈希唯一 | 三档 Jaccard 差异（均值/min） | mood-fx path 最小（常态/紧张/崩坏） |
 |---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| line-a | 45 | 540 | 960×1280 | 384 / 387.9 / 417 | 42 | 9 | 71.2 KB | 12 | 45/45 | 45/45 | 0.903（min 0.885） | 10 / 15 / 15 |
-| line-b | 42 | 504 | 960×1280 | 384 / 387.8 / 419 | 42 | 9 | 71.0 KB | 12 | 42/42 | 42/42 | 0.904（min 0.884） | 10 / 15 / 15 |
-| line-c | 43 | 516 | 960×1280 | 384 / 387.9 / 421 | 42 | 9 | 70.8 KB | 12 | 43/43 | 43/43 | 0.902（min 0.882） | 10 / 15 / 15 |
+| line-a | 51 | 612 | 960×1280 | 384 / 387.9 / 417 | 42 | 9 | 71.1 KB | 12 | 51/51 | 51/51 | 0.903（min 0.885） | 10 / 15 / 15 |
+| line-b | 48 | 576 | 960×1280 | 384 / 387.8 / 419 | 42 | 9 | 71.0 KB | 12 | 48/48 | 48/48 | 0.904（min 0.884） | 10 / 15 / 15 |
+| line-c | 47 | 564 | 960×1280 | 384 / 387.9 / 421 | 42 | 9 | 70.8 KB | 12 | 47/47 | 47/47 | 0.903（min 0.882） | 10 / 15 / 15 |
 
 说明：每份立绘均含 `costume-layers` + `costume-detail costume-r10` 服装双层细节、`pose-layer` + `pose-detail pose-r10` 法庭姿态动态（`data-gesture`）+ `pose-micro-r7` / `pose-micro-r8` / `pose-micro-r9` / `pose-micro-r10` 庭审姿态微差分（`data-posemicro` / `data-posemicro-r8` / `data-posemicro-r9` / `data-posemicro-r10`）、`court-expression` 法庭表情微差分（`data-r8="8"` / `data-r9="9"` / `data-r10="10"`）、`tier-signature-r8` + `tier-signature-r9` + `tier-signature-r10` 三档结构签名层与 `review-detail-r10` 庭审细节精修层、`data-court`（judiciary / prosecution / defense / witness）与 `data-pose`（12 种/角色）；常态 / 紧张 / 崩坏三档均带 `<g class="mood-fx mood-{tier}" data-tier="{tier}">` 独立表情层与 `{id}-{mood}-moodAura` 专属光效渐变；三档路径结构 Jaccard 差异阈值 ≥0.88（Round 9 为 0.896 / min 0.872）。
 
@@ -56,9 +56,9 @@
 
 | 线 | 背景数 | 调查段覆盖 | 调查聚焦背景 | data-depth | 图形元素 最小/平均/最大 | 渐变 最小/平均/最大 | 滤镜 最小/平均/最大 | 平均体积 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| line-a | 5 | 12/12 ✅ | 4 | 5 | 499 / 560.6 / 626 | 29 / 29.6 / 31 | 10 / 10.8 / 11 | 58.3 KB |
-| line-b | 13 | 11/11 ✅ | 6 | 5 | 382 / 513.2 / 674 | 29 / 30.2 / 31 | 10 / 10.5 / 11 | 53.7 KB |
-| line-c | 40 | 30/30 ✅ | 28 | 5 | 390 / 657.9 / 1298 | 29 / 30.7 / 32 | 10 / 10.3 / 11 | 66.1 KB |
+| line-a | 5 | 13/13 ✅ | 4 | 5 | 499 / 560.6 / 626 | 29 / 29.6 / 31 | 10 / 10.8 / 11 | 58.3 KB |
+| line-b | 15 | 12/12 ✅ | 7 | 5 | 382 / 510.1 / 674 | 29 / 30.3 / 31 | 10 / 10.4 / 11 | 53.5 KB |
+| line-c | 40 | 33/33 ✅ | 28 | 5 | 390 / 657.9 / 1298 | 29 / 30.7 / 32 | 10 / 10.3 / 11 | 66.1 KB |
 
 说明：每张背景包含 `depth-layers` 容器与 `depth-atmo` / `depth-sky` / `depth-far` / `depth-mid` / `depth-near` / `depth-fore` 六层景深结构（`data-depth="5"`）及 `depth-r7` / `depth-r8` / `depth-r9` / `depth-r10` 纵深层次增强层（`data-round="10"` / `data-r8="8"` / `data-r9="9"` / `data-r10="10"`）；调查段背景额外带 `depth-investigation`、`data-investigation="true"`、`data-focus-depth="10"` 与 `investigation-focus` 深层证物聚焦层（`clue-magnifier` / `clue-grid` / `clue-tags` / `clue-cards` / `clue-strings` / `clue-marks` / `clue-r7` / `clue-r8` / `clue-r9` / `clue-r10`）。
 
@@ -78,6 +78,7 @@
 | line-a | 第 10 章 | `investigation10` | 调查 · 第十钟的回声 | `tower_night` | `backgrounds/line-a/tower_night.svg` |
 | line-a | 第 11 章 | `investigation11` | 调查 · 倒走的潮汐钟 | `tower_night` | `backgrounds/line-a/tower_night.svg` |
 | line-a | 第 12 章 | `investigation12` | 调查 · 零点十二响与失声的守夜钟 | `bellroom` | `backgrounds/line-a/bellroom.svg` |
+| line-a | 第 13 章 | `investigation13` | 调查 · 闰日第十三响与两处伤口 | `bellroom` | `backgrounds/line-a/bellroom.svg` |
 | line-b | 第 1 章 | `investigation1` | 调查 · 北堤与修车摊 | `north_dike` | `backgrounds/line-b/north_dike.svg` |
 | line-b | 第 2 章 | `investigation2` | 调查 · 白鹭号与直播工作室 | `yacht` | `backgrounds/line-b/yacht.svg` |
 | line-b | 第 3 章 | `investigation3` | 调查 · 旧案与望潮村 | `archive` | `backgrounds/line-b/archive.svg` |
@@ -89,6 +90,7 @@
 | line-b | 第 9 章 | `investigation9` | 第九章·调查 · 证据复权 | `bg_c5_archive` | `backgrounds/line-b/bg_c5_archive.svg` |
 | line-b | 第 10 章 | `investigation10` | 第十章·调查 · 模板的下一版 | `bg_c5_archive` | `backgrounds/line-b/bg_c5_archive.svg` |
 | line-b | 第 11 章 | `investigation11` | 第十一章·调查 · 模板的源代码 | `bg_c11_coldstore` | `backgrounds/line-b/bg_c11_coldstore.svg` |
+| line-b | 第 12 章 | `investigation12` | 第十二章·调查 · 模板的继承人 | `bg_c12_platform` | `backgrounds/line-b/bg_c12_platform.svg` |
 | line-c | 第 1 章 | `c1_investigation` | 第一章·调查段：会说话的死者 | `bg_c1_dressing` | `backgrounds/line-c/bg_c1_dressing.svg` |
 | line-c | 第 2 章 | `c2_investigation` | 第二章·调查段：月亮失窃案 | `bg_c2_bakery` | `backgrounds/line-c/bg_c2_bakery.svg` |
 | line-c | 第 3 章 | `c3_investigation` | 第三章·调查段：十二个陪审员 | `bg_c3_jury` | `backgrounds/line-c/bg_c3_jury.svg` |
@@ -119,6 +121,9 @@
 | line-c | 第 28 章 | `c13_investigation_jury` | 第十三章·调查段（一）：盲审陪审团室 | `bg_c3_jury` | `backgrounds/line-c/bg_c3_jury.svg` |
 | line-c | 第 29 章 | `c13_investigation_audio` | 第十三章·调查段（二）：声纹机房 | `bg_c4_server` | `backgrounds/line-c/bg_c4_server.svg` |
 | line-c | 第 30 章 | `c13_investigation_booth` | 第十三章·调查段（三）：未剪辑的复核报告 | `bg_c12_memory_bank` | `backgrounds/line-c/bg_c12_memory_bank.svg` |
+| line-c | 第 31 章 | `c14_investigation_booth` | 第十四章·调查段（一）：3 号握手舱 | `bg_c12_review_lab` | `backgrounds/line-c/bg_c12_review_lab.svg` |
+| line-c | 第 32 章 | `c14_investigation_tech` | 第十四章·调查段（二）：中控室与握手云 | `bg_c4_server` | `backgrounds/line-c/bg_c4_server.svg` |
+| line-c | 第 33 章 | `c14_investigation_archive` | 第十四章·调查段（三）：第 0 号案卷与最后 1.5 秒 | `bg_c12_memory_bank` | `backgrounds/line-c/bg_c12_memory_bank.svg` |
 
 ## 6. 生成器改动
 
@@ -132,7 +137,7 @@
 ## 7. 复现方式
 
 ```bash
-node tools/gen-story-assets.mjs      # 全量重生成 2074 个 SVG + manifest + preview
+node tools/gen-story-assets.mjs      # 全量重生成 2322 个 SVG + manifest + preview
 node tools/check-story-assets.mjs    # 覆盖率 / 精度红线自检，刷新本报告
 node tools/validate-story.mjs stories/line-a/story.yaml stories/line-b/story.yaml stories/line-c/story.yaml
 node tests/validate-stories.js

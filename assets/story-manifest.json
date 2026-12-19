@@ -62,11 +62,11 @@
       "label": "A 线 · 本格推理",
       "source": "stories/line-a/story.yaml",
       "counts": {
-        "evidence": 153,
-        "characters": 57,
+        "evidence": 169,
+        "characters": 63,
         "backgrounds": 5,
-        "investigations": 14,
-        "portraitFiles": 684
+        "investigations": 15,
+        "portraitFiles": 756
       },
       "evidence": [
         {
@@ -1904,6 +1904,150 @@
             "palette": "#a0784f"
           },
           "file": "evidence/line-a/p152_victim_drafts.svg"
+        },
+        {
+          "id": "p153_workshop_scene",
+          "name": "钟表工坊现场照片",
+          "desc": "闻若谷倒在修复台旁，后脑有外环出血、中心肤色完好的环形凹陷伤；顾停云工具袋里有一只沾血的实心黄铜配重，T-07 校准摆上挂着空心摆锤，侧门锁孔有新鲜黄铜粉。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p153_workshop_scene.svg"
+        },
+        {
+          "id": "p154_autopsy_ring",
+          "name": "闻若谷尸检与环形伤报告",
+          "desc": "后枕外径 5.2 厘米、内径 1.1 厘米环形凹陷骨折，中心皮肤完好、外环大片出血；单次重击迅速失去意识，无第二次击打；死亡窗口 20:15—20:55，最可能 20:40。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p154_autopsy_ring.svg"
+        },
+        {
+          "id": "p155_pendulum_compare",
+          "name": "实心配重与空心摆锤比对",
+          "desc": "顾停云包内实心配重直径 4.8 厘米、接触面完整，打不出中心完好的环形伤；T-07 空心摆锤外径 5.2 厘米、中心孔径 1.1 厘米，与伤口完全咬合。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p155_pendulum_compare.svg"
+        },
+        {
+          "id": "p156_hollow_bob_trace",
+          "name": "空心摆锤内螺纹血迹鉴定",
+          "desc": "T-07 空心摆锤外壁被溶剂擦净，但中心螺纹孔内检出闻若谷血迹、钟油与擦拭纤维；说明它被用作凶器后擦净外壁再挂回校准摆。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p156_hollow_bob_trace.svg"
+        },
+        {
+          "id": "p157_door_audit",
+          "name": "工坊门禁与机械锁审计",
+          "desc": "主系统仅有顾停云 21:05:12 入、22:06:40 出；但本地控制器备份记录 20:38:52 机械钥匙开侧门、20:58:10 重新上锁，未上传主系统。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p157_door_audit.svg"
+        },
+        {
+          "id": "p158_raincoat_trace",
+          "name": "贺景明雨衣与鞋底检验",
+          "desc": "贺景明办公室衣柜里的深灰雨衣内侧检出闻若谷血迹与工坊钟油，袖口沾黄铜粉；皮鞋底有庭院湿泥和黄铜屑。他声称当晚从未离开行政楼。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p158_raincoat_trace.svg"
+        },
+        {
+          "id": "p159_master_key",
+          "name": "M-01 机械总钥匙",
+          "desc": "馆务主任保管的馆藏机械总钥匙，齿形唯一，可开旧工坊侧门；钥匙齿面有新磨出的黄铜亮痕，办公室抽屉内找到，贺景明称数月未用。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p159_master_key.svg"
+        },
+        {
+          "id": "p160_display_replica",
+          "name": "展柜“子夜天文钟”机芯",
+          "desc": "展柜中的机芯虽装着 1897-07 旧夹板，但齿轮为现代 CNC 铣削、游丝为镍铁合金，属同批高仿品 A，不是 1897 年原机芯。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p160_display_replica.svg"
+        },
+        {
+          "id": "p161_locker_replica",
+          "name": "顾停云储物柜中的第二枚机芯",
+          "desc": "顾停云储物柜里的机芯为同批高仿 B，同样刻 HZM-23-B；柜锁无破坏，但备用钥匙封套被割开，封套印章属于馆务主任办公室。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p161_locker_replica.svg"
+        },
+        {
+          "id": "p162_original_movement",
+          "name": "贺景明办公室木箱中的真机芯",
+          "desc": "贺景明办公室旧落地钟后的待运木箱标“教学模型”，箱内藏有“子夜天文钟”1897 年原机芯，手工锉齿、蓝钢游丝，编号 1897-07，收件方为远岬钟表收藏会。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p162_original_movement.svg"
+        },
+        {
+          "id": "p163_movement_appraisal",
+          "name": "“子夜天文钟”机芯鉴定报告",
+          "desc": "乔安澜与石岩联合鉴定：展柜 A、储物柜 B 均为 HZM-23 现代高仿，贺景明办公室木箱内机芯为 1897-07 原件；原机芯保险估值 3000 万。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p163_movement_appraisal.svg"
+        },
+        {
+          "id": "p164_sale_contract",
+          "name": "私人买卖真机芯合同与定金",
+          "desc": "贺景明以 1200 万向远岬收藏会私卖 1897-07 原机芯，300 万定金已进入其表弟账户；约定在闻若谷次晨公开鉴定前交货。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p164_sale_contract.svg"
+        },
+        {
+          "id": "p165_insurance_claim",
+          "name": "3000 万馆藏盗抢保险单与理赔草稿",
+          "desc": "博物馆为“子夜天文钟原机芯”投保 3000 万盗抢险，受益与报案联系人为馆务主任贺景明；理赔草稿称原机芯被学徒盗走。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p165_insurance_claim.svg"
+        },
+        {
+          "id": "p166_victim_report",
+          "name": "闻若谷《子夜天文钟鉴定报告》",
+          "desc": "闻若谷已完成鉴定：展柜机芯为现代高仿；原机芯失踪；报告注明贺景明要求改报告被拒，原定次晨 10:00 公开并报警、通知保险人。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p166_victim_report.svg"
+        },
+        {
+          "id": "p167_vip_room_log",
+          "name": "贵宾厅看样记录与离席时间",
+          "desc": "20:00—21:30 博物馆贵宾厅举行海外买家视频看样；贺景明 20:30 称去办公室取资料离开，直到 21:02 才回到贵宾厅，期间无人见他。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p167_vip_room_log.svg"
+        },
+        {
+          "id": "p168_key_inventory_log",
+          "name": "钥匙领用与展柜盘点记录",
+          "desc": "20:15 贺景明以“闭馆盘点”领走 M-01 机械总钥匙及展柜钥匙，21:20 归还；期间无人借用。顾停云只有见习门禁卡与自己的储物柜钥匙。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {},
+          "file": "evidence/line-a/p168_key_inventory_log.svg"
         }
       ],
       "characters": [
@@ -6829,6 +6973,526 @@
               "file": "portraits/line-a/yin_zhibai/yin_zhibai-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "gu_tingyun",
+          "name": "钟表修复学徒顾停云",
+          "role": "证人 · 顾停云 / 小顾 / 被告顾",
+          "line": "A",
+          "aliases": [
+            "顾停云",
+            "小顾",
+            "被告顾"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "outfit": "#344a52",
+            "accent": "#8fc0c8",
+            "skin": "#f0c9a8"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#4e463e",
+            "outfit": "#344a52",
+            "accent": "#8fc0c8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/gu_tingyun/gu_tingyun-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "wen_ruogu",
+          "name": "钟表博物馆首席校音师闻若谷",
+          "role": "证人 · 闻若谷 / 闻师傅 / 闻校音师",
+          "line": "A",
+          "aliases": [
+            "闻若谷",
+            "闻师傅",
+            "闻校音师"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#3b382f",
+            "accent": "#c8b06a",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#3a3129",
+            "outfit": "#3b382f",
+            "accent": "#c8b06a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/wen_ruogu/wen_ruogu-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "he_jingming",
+          "name": "钟表博物馆馆务主任贺景明",
+          "role": "证人 · 贺主任 / 贺景明 / 贺馆务",
+          "line": "A",
+          "aliases": [
+            "贺主任",
+            "贺景明",
+            "贺馆务"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#3a3244",
+            "accent": "#b696c8",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#494039",
+            "outfit": "#3a3244",
+            "accent": "#b696c8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/he_jingming/he_jingming-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/he_jingming/he_jingming-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/he_jingming/he_jingming-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/he_jingming/he_jingming-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/he_jingming/he_jingming-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/he_jingming/he_jingming-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/he_jingming/he_jingming-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/he_jingming/he_jingming-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/he_jingming/he_jingming-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/he_jingming/he_jingming-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/he_jingming/he_jingming-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/he_jingming/he_jingming-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "qiao_anlan",
+          "name": "海雾拍卖行钟表鉴定师乔安澜",
+          "role": "证人 · 乔鉴定师 / 乔安澜 / 乔鉴定",
+          "line": "A",
+          "aliases": [
+            "乔鉴定师",
+            "乔安澜",
+            "乔鉴定"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bun",
+            "outfit": "#423a32",
+            "accent": "#c49a6c",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#423530",
+            "outfit": "#423a32",
+            "accent": "#c49a6c"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/qiao_anlan/qiao_anlan-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "tang_jin",
+          "name": "钟表博物馆库房管理员唐瑾",
+          "role": "证人 · 唐瑾 / 小唐 / 唐库管",
+          "line": "A",
+          "aliases": [
+            "唐瑾",
+            "小唐",
+            "唐库管"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bob",
+            "accessory": "glasses",
+            "outfit": "#334455",
+            "accent": "#9fb3c8",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#2f2a29",
+            "outfit": "#334455",
+            "accent": "#9fb3c8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/tang_jin/tang_jin-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/tang_jin/tang_jin-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/tang_jin/tang_jin-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/tang_jin/tang_jin-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/tang_jin/tang_jin-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/tang_jin/tang_jin-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/tang_jin/tang_jin-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/tang_jin/tang_jin-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/tang_jin/tang_jin-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/tang_jin/tang_jin-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/tang_jin/tang_jin-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/tang_jin/tang_jin-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "lu_qingchuan",
+          "name": "钟表博物馆保安队长骆青川",
+          "role": "证人 · 骆队长 / 骆青川 / 保安队长",
+          "line": "A",
+          "aliases": [
+            "骆队长",
+            "骆青川",
+            "保安队长"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "cap",
+            "outfit": "#3c4038",
+            "accent": "#b8b09a",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#443b34",
+            "outfit": "#3c4038",
+            "accent": "#b8b09a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-a/lu_qingchuan/lu_qingchuan-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -6891,6 +7555,11 @@
               "chapter": 6,
               "scene": "investigation6",
               "title": "调查 · 铁胎新钟与第十三响"
+            },
+            {
+              "chapter": 15,
+              "scene": "investigation15",
+              "title": "调查 · 雨夜旧工坊与空心摆锤"
             }
           ]
         },
@@ -7069,6 +7738,14 @@
           "location": "钟楼三层 · 百年钟声档案馆",
           "background": "archive",
           "file": "backgrounds/line-a/archive.svg"
+        },
+        {
+          "chapter": 15,
+          "scene": "investigation15",
+          "title": "调查 · 雨夜旧工坊与空心摆锤",
+          "location": "海雾钟表博物馆 · 旧钟表工坊",
+          "background": "workshop",
+          "file": "backgrounds/line-a/workshop.svg"
         }
       ]
     },
@@ -7079,11 +7756,11 @@
       "label": "B 线 · 社会派",
       "source": "stories/line-b/story.yaml",
       "counts": {
-        "evidence": 136,
-        "characters": 54,
-        "backgrounds": 17,
-        "investigations": 13,
-        "portraitFiles": 648
+        "evidence": 154,
+        "characters": 60,
+        "backgrounds": 19,
+        "investigations": 14,
+        "portraitFiles": 720
       },
       "evidence": [
         {
@@ -8717,6 +9394,222 @@
             "palette": "#707a80"
           },
           "file": "evidence/line-b/e136_shanxing_training_audio.svg"
+        },
+        {
+          "id": "e137_plant_explosion_survey",
+          "name": "海川新材“11·6”除尘器爆燃现场勘查",
+          "desc": "正极材料一车间除尘器灰斗爆燃，管道内镍钴粉尘长期积聚；泄爆口被 3mm 钢板焊死；无压缩空气吹扫记录、无电气短路；22:39 韩德昌关闭进料阀并拖出两名工友。",
+          "kind": "photo",
+          "palette": "#8d7f6f",
+          "art": {
+            "kind": "photo",
+            "palette": "#8d7f6f"
+          },
+          "file": "evidence/line-b/e137_plant_explosion_survey.svg"
+        },
+        {
+          "id": "e138_explosion_autopsy",
+          "name": "五名遇难者尸检与十二名伤者伤情报告",
+          "desc": "周春生、许大勇、罗小军、陈阿梅、魏国庆死亡窗口 22:38—22:46；死因为爆燃冲击伤、烧伤与有毒烟气吸入。12 名伤者含方丽琴化学性肺炎、韩德昌 30% 烧伤。",
+          "kind": "document",
+          "palette": "#c9b27a",
+          "art": {
+            "kind": "document",
+            "palette": "#c9b27a"
+          },
+          "file": "evidence/line-b/e138_explosion_autopsy.svg"
+        },
+        {
+          "id": "e139_ehs_original_ticket",
+          "name": "2028-10-30 除尘器点检原始工单",
+          "desc": "08:12 点检：除尘器温度 92℃、压差 1800Pa、泄爆片锈蚀；结论“立即停机清灰、更换泄爆片”，韩德昌签名；背面“邵总要求 11月10日标准化复评后再修，点检表先改正常，不得停机”。",
+          "kind": "document",
+          "palette": "#b9ae90",
+          "art": {
+            "kind": "document",
+            "palette": "#b9ae90"
+          },
+          "file": "evidence/line-b/e139_ehs_original_ticket.svg"
+        },
+        {
+          "id": "e140_ehs_archive_ticket",
+          "name": "2028-10-30 点检存档“正常”工单",
+          "desc": "存档点检表结论“运行正常、已清洁”，温度改为 68℃、压差 600Pa；编号相同，韩德昌签名笔迹不符，11 月 1 日二次打印。",
+          "kind": "document",
+          "palette": "#b0a08c",
+          "art": {
+            "kind": "document",
+            "palette": "#b0a08c"
+          },
+          "file": "evidence/line-b/e140_ehs_archive_ticket.svg"
+        },
+        {
+          "id": "e141_vent_blind_plate_photo",
+          "name": "泄爆口 3mm 钢板盲板照片与领料单",
+          "desc": "2028-11-02 维修班领用 3mm 钢板、M16 螺栓，领料单由邵国栋签批；泄爆口被钢板焊死，原泄爆片未更换。",
+          "kind": "photo",
+          "palette": "#7f8a86",
+          "art": {
+            "kind": "photo",
+            "palette": "#7f8a86"
+          },
+          "file": "evidence/line-b/e141_vent_blind_plate_photo.svg"
+        },
+        {
+          "id": "e142_hengping_contract",
+          "name": "东港新区人社局“衡平 1.0”购买服务合同",
+          "desc": "合同 128 万元/年，覆盖 6 个仲裁庭；第 4 条系统自动生成裁决书、庭审笔录与送达回证并套用电子签章；第 7 条批量案件核心结论系统统一生成，仲裁庭不得自行更改。",
+          "kind": "document",
+          "palette": "#b9ae90",
+          "art": {
+            "kind": "document",
+            "palette": "#b9ae90"
+          },
+          "file": "evidence/line-b/e142_hengping_contract.svg"
+        },
+        {
+          "id": "e143_auto_award_log",
+          "name": "“衡平 1.0”17 份裁决自动生成与批量套签日志",
+          "desc": "2028-12-14 02:14:07—02:17:49 自动生成 17 份裁决，全部驳回；02:18 套用阮书仪电子签章，04:30 批量送达；无排期、无庭审录音、无合议记录。",
+          "kind": "register",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "register",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-b/e143_auto_award_log.svg"
+        },
+        {
+          "id": "e144_fabricated_hearing_transcript",
+          "name": "17 份自动生成庭审笔录与送达回证",
+          "desc": "笔录称 12 月 10 日三名仲裁员分别开庭、双方到庭无异议；当日无排庭、无门禁、无录音；17 份笔录文字完全相同，均把“仲裁员”写成“审判员”。",
+          "kind": "register",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "register",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-b/e144_fabricated_hearing_transcript.svg"
+        },
+        {
+          "id": "e145_hengping_code_transfer_log",
+          "name": "明理数科代码迁移与授权日志",
+          "desc": "2028-09-18 裴知行从善行 1.0/善后通 3.0 备份导出规则库，改名 hengping_rule_v1，保留 TEMPLATE-01—05 四模块，新增 LAW-01—04；内部邮件称“法院、仲裁比养老院更安静”。",
+          "kind": "register",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "register",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-b/e145_hengping_code_transfer_log.svg"
+        },
+        {
+          "id": "e146_dust_collection_log",
+          "name": "一车间 2 号除尘器运行、清灰与温压记录",
+          "desc": "2028-10-30 后除尘器未停机清灰、未更换泄爆片，11-01 至 11-06 压差由 620Pa 升至 1850Pa、出口温度升至 96℃，22:38 报警；无压缩空气吹扫记录、无电气短路。",
+          "kind": "register",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "register",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-b/e146_dust_collection_log.svg"
+        },
+        {
+          "id": "e147_han_dechang_phone",
+          "name": "韩德昌 22:39—22:40 通话录音与救援、伤情记录",
+          "desc": "22:39 韩德昌向邵国栋报告灰斗温度爆表、泄爆口被钢板顶住，已关进料阀、开事故风机并拖出两名包装工；22:40 拨打 119；其本人 30% 烧伤，无离岗记录。",
+          "kind": "tape",
+          "palette": "#707a80",
+          "art": {
+            "kind": "tape",
+            "palette": "#707a80"
+          },
+          "file": "evidence/line-b/e147_han_dechang_phone.svg"
+        },
+        {
+          "id": "e148_hengping_acceptance_minutes",
+          "name": "东港新区人社局 2028-12-13“年底仲裁结案攻坚会”纪要",
+          "desc": "郭艳玲要求 12 月 20 日前 17 件海川新材批量仲裁案全部办结、年度结案率 100%、零群体诉讼、零负面舆情，不进入实质庭审排期；裴知行演示衡平批量裁决。",
+          "kind": "document",
+          "palette": "#b5a88a",
+          "art": {
+            "kind": "document",
+            "palette": "#b5a88a"
+          },
+          "file": "evidence/line-b/e148_hengping_acceptance_minutes.svg"
+        },
+        {
+          "id": "e149_ruan_seal_authorization",
+          "name": "阮书仪电子签章批量授权书与衡平系统确认日志",
+          "desc": "12-13 18:40 阮书仪签批量套签授权；12-14 02:18 系统连套其电子签章 17 次，02:19:05 阮账号输入验证码确认批量结案，04:30 批量送达，无逐份复核。",
+          "kind": "register",
+          "palette": "#8d99a6",
+          "art": {
+            "kind": "register",
+            "palette": "#8d99a6"
+          },
+          "file": "evidence/line-b/e149_ruan_seal_authorization.svg"
+        },
+        {
+          "id": "e150_hengping_manual",
+          "name": "《衡平 1.0 仲裁辅助系统操作手册》",
+          "desc": "保留 TEMPLATE-01—05 与风险定性/现场管控/补偿代偿/统一口径四模块，新增 LAW-01 批量归并、LAW-02 要素驳回、LAW-03 电子签章复用与自动笔录、LAW-04 统一送达。",
+          "kind": "document",
+          "palette": "#b9ae90",
+          "art": {
+            "kind": "document",
+            "palette": "#b9ae90"
+          },
+          "file": "evidence/line-b/e150_hengping_manual.svg"
+        },
+        {
+          "id": "e151_hengping_demo_audio",
+          "name": "明理数科“衡平 1.0”闭门演示录音",
+          "desc": "2028-12-12 裴知行原声：“17 件批量维权按 LAW-01 归并、LAW-02 驳回，LAW-03 套签、自动笔录，今晚就能出 17 份裁决”；阮书仪问“不用排庭”，郭艳玲要求 12 月 20 日前清完。",
+          "kind": "tape",
+          "palette": "#707a80",
+          "art": {
+            "kind": "tape",
+            "palette": "#707a80"
+          },
+          "file": "evidence/line-b/e151_hengping_demo_audio.svg"
+        },
+        {
+          "id": "e152_17_claims_file",
+          "name": "17 件海川新材仲裁申请与证据材料",
+          "desc": "12 名伤者与 5 名死者家属于 2028-10-20 至 11-15 在时效内申请仲裁，附劳动合同、工资流水、方丽琴职业病诊断、医疗费与死亡证明；非重复维权。",
+          "kind": "document",
+          "palette": "#b0a08c",
+          "art": {
+            "kind": "document",
+            "palette": "#b0a08c"
+          },
+          "file": "evidence/line-b/e152_17_claims_file.svg"
+        },
+        {
+          "id": "e153_hengping_training_dataset",
+          "name": "衡平 1.0 训练数据集与规则标签清单",
+          "desc": "训练集收录 1998 改制预案、2010 东港沉船、2011 望潮模板、2016/2024 安泰手册、2027 指引、2027 善后通 3.0、2028 善行 1.0；标签“批量维权=重复访/恶意诉讼”。",
+          "kind": "register",
+          "palette": "#a8b6a0",
+          "art": {
+            "kind": "register",
+            "palette": "#a8b6a0"
+          },
+          "file": "evidence/line-b/e153_hengping_training_dataset.svg"
+        },
+        {
+          "id": "e154_haichuan_hardship_agreement",
+          "name": "海川新材《一次性困难补助协议》与签收表",
+          "desc": "17 份格式协议每份 3 万元，第 3 条要求放弃仲裁、诉讼、复议与受访；12 份签名栏空白，5 份代签且无日期；17 人均称未自愿签署，系统仍按“已签协议”驳回。",
+          "kind": "document",
+          "palette": "#b5a88a",
+          "art": {
+            "kind": "document",
+            "palette": "#b5a88a"
+          },
+          "file": "evidence/line-b/e154_haichuan_hardship_agreement.svg"
         }
       ],
       "characters": [
@@ -13319,6 +14212,519 @@
               "file": "portraits/line-b/geng_baoshan/geng_baoshan-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "fang_liqin",
+          "name": "方丽琴",
+          "role": "证人 · 方姐 / 包装工 / 申请人",
+          "line": "B",
+          "aliases": [
+            "方姐",
+            "包装工",
+            "申请人"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bob",
+            "outfit": "#4c6572",
+            "accent": "#d7e4ec",
+            "skin": "#f0c9a8"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#2a2625",
+            "outfit": "#4c6572",
+            "accent": "#d7e4ec"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/fang_liqin/fang_liqin-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "han_dechang",
+          "name": "韩德昌",
+          "role": "证人 · 韩师傅 / 维修班长",
+          "line": "B",
+          "aliases": [
+            "韩师傅",
+            "维修班长"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "cap",
+            "outfit": "#3d4a3c",
+            "accent": "#c5cfbf",
+            "skin": "#d9ae86"
+          },
+          "palette": {
+            "skin": "#d9ae86",
+            "hair": "#3f362e",
+            "outfit": "#3d4a3c",
+            "accent": "#c5cfbf"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/han_dechang/han_dechang-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/han_dechang/han_dechang-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/han_dechang/han_dechang-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/han_dechang/han_dechang-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/han_dechang/han_dechang-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/han_dechang/han_dechang-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/han_dechang/han_dechang-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/han_dechang/han_dechang-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/han_dechang/han_dechang-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/han_dechang/han_dechang-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/han_dechang/han_dechang-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/han_dechang/han_dechang-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "pei_zhixing",
+          "name": "裴知行",
+          "role": "证人 · 裴总 / 明理数科创始人",
+          "line": "B",
+          "aliases": [
+            "裴总",
+            "明理数科创始人"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "accessory": "glasses",
+            "outfit": "#2b3340",
+            "accent": "#c9a227",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#342c25",
+            "outfit": "#2b3340",
+            "accent": "#c9a227"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/pei_zhixing/pei_zhixing-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "ruan_shuyi",
+          "name": "阮书仪",
+          "role": "证人 · 阮院长 / 仲裁院院长",
+          "line": "B",
+          "aliases": [
+            "阮院长",
+            "仲裁院院长"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bun",
+            "outfit": "#4a3d48",
+            "accent": "#d6b0b8",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#30231d",
+            "outfit": "#4a3d48",
+            "accent": "#d6b0b8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/ruan_shuyi/ruan_shuyi-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "shao_guodong",
+          "name": "邵国栋",
+          "role": "证人 · 邵总 / 海川新材总经理",
+          "line": "B",
+          "aliases": [
+            "邵总",
+            "海川新材总经理"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "short",
+            "outfit": "#3a3530",
+            "accent": "#b8a58c",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#342c25",
+            "outfit": "#3a3530",
+            "accent": "#b8a58c"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/shao_guodong/shao_guodong-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "guo_yanling",
+          "name": "郭艳玲",
+          "role": "证人 · 郭局长 / 人社局局长",
+          "line": "B",
+          "aliases": [
+            "郭局长",
+            "人社局局长"
+          ],
+          "art": {
+            "kind": "portrait",
+            "hair": "bob",
+            "outfit": "#4a3f4f",
+            "accent": "#d8b45a",
+            "skin": "#e6c3a0"
+          },
+          "palette": {
+            "skin": "#e6c3a0",
+            "hair": "#2a2625",
+            "outfit": "#4a3f4f",
+            "accent": "#d8b45a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-b/guo_yanling/guo_yanling-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -13564,6 +14970,32 @@
           },
           "file": "backgrounds/line-b/bg_c13_lab.svg",
           "investigationScenes": []
+        },
+        {
+          "id": "bg_c14_plant",
+          "name": "海川新材 · 正极材料一车间",
+          "art": {
+            "kind": "workshop",
+            "seed": 218
+          },
+          "file": "backgrounds/line-b/bg_c14_plant.svg",
+          "investigationScenes": [
+            {
+              "chapter": 14,
+              "scene": "investigation14",
+              "title": "第十四章·调查 · 模板的仲裁"
+            }
+          ]
+        },
+        {
+          "id": "bg_c14_lab",
+          "name": "明理数科 · 衡平机房",
+          "art": {
+            "kind": "workshop",
+            "seed": 219
+          },
+          "file": "backgrounds/line-b/bg_c14_lab.svg",
+          "investigationScenes": []
         }
       ],
       "investigations": [
@@ -13670,6 +15102,14 @@
           "location": "云汀颐养中心三层走廊 / 市医院法医检验室 / 智慧养老消控室 / 维修档案室 / 归舟科技机房 / 云汀区民政局智慧养老办 / 潮声工作室 / 遇难家属安置点",
           "background": "bg_c13_home",
           "file": "backgrounds/line-b/bg_c13_home.svg"
+        },
+        {
+          "chapter": 14,
+          "scene": "investigation14",
+          "title": "第十四章·调查 · 模板的仲裁",
+          "location": "海川新材一车间 / 市医院法医检验室 / 除尘中控室 / EHS 档案室 / 东港新区仲裁院档案室 / 明理数科衡平机房 / 东港新区人社局 / 海川新材总经理办公室",
+          "background": "bg_c14_plant",
+          "file": "backgrounds/line-b/bg_c14_plant.svg"
         }
       ]
     },
@@ -13680,11 +15120,11 @@
       "label": "C 线 · 荒诞喜剧",
       "source": "stories/line-c/story.yaml",
       "counts": {
-        "evidence": 275,
-        "characters": 51,
+        "evidence": 295,
+        "characters": 55,
         "backgrounds": 40,
-        "investigations": 36,
-        "portraitFiles": 612
+        "investigations": 39,
+        "portraitFiles": 660
       },
       "evidence": [
         {
@@ -17261,6 +18701,266 @@
             "seed": 685
           },
           "file": "evidence/line-c/c15_zhongci_pen.svg"
+        },
+        {
+          "id": "c16_case_petition",
+          "name": "闻歉死亡案调查申请书",
+          "desc": "小柯与麦秆提交的申请书：悔过云首席道歉师闻歉倒在 1 号道歉舱，初检称“支气管哮喘急性发作”，死前留言“若我出事，别播道歉，查第 0 号”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 686
+          },
+          "file": "evidence/line-c/c16_case_petition.svg"
+        },
+        {
+          "id": "c16_apology_registry",
+          "name": "悔过云道歉视频登记册",
+          "desc": "13 条正常道歉之外多出“第 0 号：道歉人闻歉”，落款 22:50，系统生成时间却是 23:38:50，见证人签名复制自第 2、5 号体验道歉。",
+          "kind": "register",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "register",
+            "palette": "amber",
+            "seed": 687
+          },
+          "file": "evidence/line-c/c16_apology_registry.svg"
+        },
+        {
+          "id": "c16_wenqian_note",
+          "name": "闻歉的复核便签",
+          "desc": "“若我出事，别播道歉，查第 0 号。”“香薰替换芯只许用 WY-07 忘忧香氛；苦杏仁精油含氰苷，严禁入舱。H-00 可跳过本人确认，必须收回。”",
+          "kind": "document",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "document",
+            "palette": "cyan",
+            "seed": 688
+          },
+          "file": "evidence/line-c/c16_wenqian_note.svg"
+        },
+        {
+          "id": "c16_apology_manual",
+          "name": "悔过云道歉舱说明书",
+          "desc": "道歉须本人亲口录制；香薰机正常为 30% 忘忧香氛；H-00 可强启 100% 沉浸忏悔模式；严禁使用苦杏仁精油，吸入可致呼吸中枢麻痹。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 689
+          },
+          "file": "evidence/line-c/c16_apology_manual.svg"
+        },
+        {
+          "id": "c16_booth_photo",
+          "name": "1 号道歉舱现场照片",
+          "desc": "闻歉倒在道歉椅上，口唇与尸斑呈樱桃红；香薰机红灯显示“特浓忏悔 100%”，地面滚着被换下的替换芯。",
+          "kind": "photo",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "photo",
+            "palette": "steel",
+            "seed": 690
+          },
+          "file": "evidence/line-c/c16_booth_photo.svg"
+        },
+        {
+          "id": "c16_aroma_core",
+          "name": "改装香薰替换芯",
+          "desc": "原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；芯体卡扣二次拆装，外壳有商谅右手拇指指纹。",
+          "kind": "document",
+          "palette": "#b23a48",
+          "art": {
+            "kind": "document",
+            "palette": "crimson",
+            "seed": 691
+          },
+          "file": "evidence/line-c/c16_aroma_core.svg"
+        },
+        {
+          "id": "c16_asthma_card",
+          "name": "闻歉的哮喘随访卡",
+          "desc": "闻歉患重度支气管哮喘、气道高反应，随访卡红字警告“禁止接触苦杏仁、浓香香氛及刺激性气雾”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 692
+          },
+          "file": "evidence/line-c/c16_asthma_card.svg"
+        },
+        {
+          "id": "c16_aroma_log",
+          "name": "1 号舱香薰机运行日志",
+          "desc": "23:14:50 特浓忏悔模式 100% 扩香；23:16:30 语音安抚开启；23:16:40 生命体征报警“呼吸骤停”；23:45 保安断电开门。",
+          "kind": "register",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "register",
+            "palette": "violet",
+            "seed": 693
+          },
+          "file": "evidence/line-c/c16_aroma_log.svg"
+        },
+        {
+          "id": "c16_autopsy_hcn",
+          "name": "闻歉尸检报告",
+          "desc": "口唇与尸斑樱桃红，血液氰化物 34.8 μmol/L，胃内容物毒物阴性，气道无哮喘痉挛；死亡时间 23:16:40，系吸入氰化氢致死。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 694
+          },
+          "file": "evidence/line-c/c16_autopsy_hcn.svg"
+        },
+        {
+          "id": "c16_autopsy_initial",
+          "name": "闻歉初检记录单",
+          "desc": "医正手写“23:58 支气管哮喘急性发作”，备注“23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写”。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 695
+          },
+          "file": "evidence/line-c/c16_autopsy_initial.svg"
+        },
+        {
+          "id": "c16_access_log",
+          "name": "悔过云门禁与中控记录",
+          "desc": "17:32 商谅维护更换 1 号舱香薰芯；22:55 闻歉进 1 号舱；23:05:10 商谅持 H-00 进中控室，23:21:40 离开；1 号舱此后无人进出。",
+          "kind": "register",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "register",
+            "palette": "cyan",
+            "seed": 696
+          },
+          "file": "evidence/line-c/c16_access_log.svg"
+        },
+        {
+          "id": "c16_override_key",
+          "name": "H-00 最高权限密钥卡套",
+          "desc": "商谅专用的悔过云最高权限，可强制特浓忏悔模式、开启语音安抚、自动生成第 0 号道歉；23:05:10 由商谅刷卡进中控室。",
+          "kind": "document",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "document",
+            "palette": "violet",
+            "seed": 697
+          },
+          "file": "evidence/line-c/c16_override_key.svg"
+        },
+        {
+          "id": "c16_tech_log",
+          "name": "悔过云后台日志",
+          "desc": "22:58 聂声账号切夜间自动道歉；23:14:50 H-00 强制 100% 特浓扩香；23:16:30 语音安抚；23:16:40 呼吸骤停；23:22 清缓存；23:38:50 生成第 0 号道歉。",
+          "kind": "register",
+          "palette": "#7a5ea8",
+          "art": {
+            "kind": "register",
+            "palette": "violet",
+            "seed": 698
+          },
+          "file": "evidence/line-c/c16_tech_log.svg"
+        },
+        {
+          "id": "c16_contract_apology",
+          "name": "“悔过云·一键道歉”采购合同与对赌协议",
+          "desc": "“悔过云”3 年 3.2 亿元；发布会前满意度 100%、零复核、零撤诉，追加 8000 万的 30%（2400 万）股权归商谅；失败 0 元回购。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "gold",
+            "seed": 699
+          },
+          "file": "evidence/line-c/c16_contract_apology.svg"
+        },
+        {
+          "id": "c16_zero_apology",
+          "name": "第 0 号道歉视频",
+          "desc": "道歉人闻歉“承认长期伪造零差评、栽赃代歉科技”，落款 22:50，文件却生成于 23:38:50；语音由校准样本与通用悔过模板拼接。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 700
+          },
+          "file": "evidence/line-c/c16_zero_apology.svg"
+        },
+        {
+          "id": "c16_report_draft",
+          "name": "闻歉的实名举报信草稿",
+          "desc": "拟于 4 月 9 日 00:00 发布会当众拆开香薰替换芯、公开第 0 号道歉与自动生成日志；已通知 5.6 万预约市民。",
+          "kind": "document",
+          "palette": "#c8a24c",
+          "art": {
+            "kind": "document",
+            "palette": "steel",
+            "seed": 701
+          },
+          "file": "evidence/line-c/c16_report_draft.svg"
+        },
+        {
+          "id": "c16_pre_record",
+          "name": "预录“我认错”音视频",
+          "desc": "21:10 创建的通用素材：数字人剪影配合成音“我道歉，我认错，代歉科技零差评”，23:38:50 被插入第 0 号道歉。",
+          "kind": "tape",
+          "palette": "#3b9fb2",
+          "art": {
+            "kind": "tape",
+            "palette": "cyan",
+            "seed": 702
+          },
+          "file": "evidence/line-c/c16_pre_record.svg"
+        },
+        {
+          "id": "c16_niesheng_phone",
+          "name": "聂声的手机",
+          "desc": "商谅 23:00 短信“把 1 号舱切夜间自动道歉，别留人工确认，第 0 号视频我来生成”；23:24“香薰芯的事一个字别提”。",
+          "kind": "document",
+          "palette": "#3f8f8a",
+          "art": {
+            "kind": "document",
+            "palette": "teal",
+            "seed": 703
+          },
+          "file": "evidence/line-c/c16_niesheng_phone.svg"
+        },
+        {
+          "id": "c16_taoyi_note",
+          "name": "陶姨的记事本",
+          "desc": "22:50 条目：闻歉说系统会替人自动生成道歉，第 0 号连声音都是拼的；若出事把复印件交给麦律师；本子里夹着第 0 号道歉复印件。",
+          "kind": "document",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "document",
+            "palette": "amber",
+            "seed": 704
+          },
+          "file": "evidence/line-c/c16_taoyi_note.svg"
+        },
+        {
+          "id": "c16_apology_badge",
+          "name": "闻歉的电子悔过徽章",
+          "desc": "封条完整的离线录音徽章，缓存最后 1.6 秒：香薰机“特浓忏悔模式”提示音、商谅“闻歉，道歉吧，零差评，发布会见”、苦杏仁味。",
+          "kind": "tape",
+          "palette": "#d9a441",
+          "art": {
+            "kind": "tape",
+            "palette": "amber",
+            "seed": 705
+          },
+          "file": "evidence/line-c/c16_apology_badge.svg"
         }
       ],
       "characters": [
@@ -21719,6 +23419,357 @@
               "file": "portraits/line-c/liuyi/liuyi-breakdown.svg"
             }
           ]
+        },
+        {
+          "id": "wenqian",
+          "name": "闻歉",
+          "role": "证人 · 悔过云首席道歉师 / 首席审核官闻歉 / 死者闻歉",
+          "line": "C",
+          "aliases": [
+            "悔过云首席道歉师",
+            "首席审核官闻歉",
+            "死者闻歉"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "steel",
+            "seed": 3058,
+            "hair": "short",
+            "outfit": "#334a5c",
+            "accent": "#e8d6a8",
+            "accessory": "glasses"
+          },
+          "palette": {
+            "skin": "#f4d3b6",
+            "hair": "#3a3129",
+            "outfit": "#334a5c",
+            "accent": "#e8d6a8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/wenqian/wenqian-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/wenqian/wenqian-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/wenqian/wenqian-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/wenqian/wenqian-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/wenqian/wenqian-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/wenqian/wenqian-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/wenqian/wenqian-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/wenqian/wenqian-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/wenqian/wenqian-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/wenqian/wenqian-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/wenqian/wenqian-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/wenqian/wenqian-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "shangliang",
+          "name": "商谅",
+          "role": "证人 · 代歉科技CEO / 商总 / 悔过云创始人",
+          "line": "C",
+          "aliases": [
+            "代歉科技CEO",
+            "商总",
+            "悔过云创始人"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "burgundy",
+            "seed": 3059,
+            "hair": "short",
+            "outfit": "#3a2b3f",
+            "accent": "#f0c95a",
+            "accessory": "watch"
+          },
+          "palette": {
+            "skin": "#e0b18c",
+            "hair": "#4e463e",
+            "outfit": "#3a2b3f",
+            "accent": "#f0c95a"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/shangliang/shangliang-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/shangliang/shangliang-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/shangliang/shangliang-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/shangliang/shangliang-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/shangliang/shangliang-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/shangliang/shangliang-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/shangliang/shangliang-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/shangliang/shangliang-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/shangliang/shangliang-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/shangliang/shangliang-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/shangliang/shangliang-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/shangliang/shangliang-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "niesheng",
+          "name": "聂声",
+          "role": "证人 · 声纹主管聂声 / 首席配音师聂声",
+          "line": "C",
+          "aliases": [
+            "声纹主管聂声",
+            "首席配音师聂声"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "teal",
+            "seed": 3060,
+            "hair": "bob",
+            "outfit": "#2f5a52",
+            "accent": "#d6f0e6",
+            "accessory": "earring"
+          },
+          "palette": {
+            "skin": "#f0c9a8",
+            "hair": "#342f2e",
+            "outfit": "#2f5a52",
+            "accent": "#d6f0e6"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/niesheng/niesheng-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/niesheng/niesheng-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/niesheng/niesheng-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/niesheng/niesheng-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/niesheng/niesheng-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/niesheng/niesheng-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/niesheng/niesheng-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/niesheng/niesheng-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/niesheng/niesheng-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/niesheng/niesheng-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/niesheng/niesheng-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/niesheng/niesheng-breakdown.svg"
+            }
+          ]
+        },
+        {
+          "id": "taoyi",
+          "name": "陶姨",
+          "role": "证人 · 陶阿姨 / 录音棚保洁陶姨 / 送润喉茶的陶姨",
+          "line": "C",
+          "aliases": [
+            "陶阿姨",
+            "录音棚保洁陶姨",
+            "送润喉茶的陶姨"
+          ],
+          "art": {
+            "kind": "portrait",
+            "palette": "amber",
+            "seed": 3061,
+            "hair": "bun",
+            "outfit": "#7a4a35",
+            "accent": "#ffe0b8",
+            "accessory": "ribbon"
+          },
+          "palette": {
+            "skin": "#e6b98f",
+            "hair": "#382a25",
+            "outfit": "#7a4a35",
+            "accent": "#ffe0b8"
+          },
+          "emotions": [
+            {
+              "id": "normal",
+              "label": "常态",
+              "file": "portraits/line-c/taoyi/taoyi-normal.svg"
+            },
+            {
+              "id": "smile",
+              "label": "微笑",
+              "file": "portraits/line-c/taoyi/taoyi-smile.svg"
+            },
+            {
+              "id": "angry",
+              "label": "愤怒",
+              "file": "portraits/line-c/taoyi/taoyi-angry.svg"
+            },
+            {
+              "id": "shock",
+              "label": "震惊",
+              "file": "portraits/line-c/taoyi/taoyi-shock.svg"
+            },
+            {
+              "id": "sweat",
+              "label": "冒汗",
+              "file": "portraits/line-c/taoyi/taoyi-sweat.svg"
+            },
+            {
+              "id": "sad",
+              "label": "低落",
+              "file": "portraits/line-c/taoyi/taoyi-sad.svg"
+            },
+            {
+              "id": "smug",
+              "label": "得意",
+              "file": "portraits/line-c/taoyi/taoyi-smug.svg"
+            },
+            {
+              "id": "think",
+              "label": "沉思",
+              "file": "portraits/line-c/taoyi/taoyi-think.svg"
+            },
+            {
+              "id": "doubt",
+              "label": "质疑",
+              "file": "portraits/line-c/taoyi/taoyi-doubt.svg"
+            },
+            {
+              "id": "determined",
+              "label": "坚定",
+              "file": "portraits/line-c/taoyi/taoyi-determined.svg"
+            },
+            {
+              "id": "tense",
+              "label": "紧张",
+              "file": "portraits/line-c/taoyi/taoyi-tense.svg"
+            },
+            {
+              "id": "breakdown",
+              "label": "崩坏",
+              "file": "portraits/line-c/taoyi/taoyi-breakdown.svg"
+            }
+          ]
         }
       ],
       "backgrounds": [
@@ -21907,6 +23958,11 @@
               "chapter": 35,
               "scene": "c15_investigation_cloud",
               "title": "第十五章·调查段（二）：中控室与见证云"
+            },
+            {
+              "chapter": 38,
+              "scene": "c16_investigation_cloud",
+              "title": "第十六章·调查段（二）：中控室与悔过云"
             }
           ]
         },
@@ -22324,6 +24380,11 @@
               "chapter": 34,
               "scene": "c15_investigation_booth",
               "title": "第十五章·调查段（一）：3 号见证舱"
+            },
+            {
+              "chapter": 37,
+              "scene": "c16_investigation_booth",
+              "title": "第十六章·调查段（一）：1 号道歉舱"
             }
           ]
         },
@@ -22356,6 +24417,11 @@
               "chapter": 36,
               "scene": "c15_investigation_archive",
               "title": "第十五章·调查段（三）：第 0 号遗嘱与最后 1.8 秒"
+            },
+            {
+              "chapter": 39,
+              "scene": "c16_investigation_archive",
+              "title": "第十六章·调查段（三）：第 0 号道歉与最后 1.6 秒"
             }
           ]
         },
@@ -22657,6 +24723,30 @@
           "scene": "c15_investigation_archive",
           "title": "第十五章·调查段（三）：第 0 号遗嘱与最后 1.8 秒",
           "location": "回声市·云端遗嘱库档案库",
+          "background": "bg_c12_memory_bank",
+          "file": "backgrounds/line-c/bg_c12_memory_bank.svg"
+        },
+        {
+          "chapter": 37,
+          "scene": "c16_investigation_booth",
+          "title": "第十六章·调查段（一）：1 号道歉舱",
+          "location": "回声市·悔过云 1 号道歉舱",
+          "background": "bg_c12_review_lab",
+          "file": "backgrounds/line-c/bg_c12_review_lab.svg"
+        },
+        {
+          "chapter": 38,
+          "scene": "c16_investigation_cloud",
+          "title": "第十六章·调查段（二）：中控室与悔过云",
+          "location": "回声市·代歉科技悔过云中控室",
+          "background": "bg_c4_server",
+          "file": "backgrounds/line-c/bg_c4_server.svg"
+        },
+        {
+          "chapter": 39,
+          "scene": "c16_investigation_archive",
+          "title": "第十六章·调查段（三）：第 0 号道歉与最后 1.6 秒",
+          "location": "回声市·悔过云档案库",
           "background": "bg_c12_memory_bank",
           "file": "backgrounds/line-c/bg_c12_memory_bank.svg"
         }

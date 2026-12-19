@@ -1,8 +1,8 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 十五章 · 75 反转（20 主反转 + 第五至十五章各 5 反转）
+# 十六章 · 80 反转（20 主反转 + 第五至十六章各 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十四章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十六章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
@@ -11,9 +11,10 @@
 # C-R61 ~ C-R65 为第十三章盲审复诵庭卷（章级反转 C-R65）；
 # C-R66 ~ C-R70 为第十四章无讼调解卷（章级反转 C-R70）；
 # C-R71 ~ C-R75 为第十五章云遗嘱卷（章级反转 C-R75）；
-# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75 条 level=chapter。
+# C-R76 ~ C-R80 为第十六章悔过云卷（章级反转 C-R80）；
+# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 及第五至第十五章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60/C-R65/C-R70/C-R75 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20 及第五至第十六章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60/C-R65/C-R70/C-R75/C-R80 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -23,16 +24,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 12
+  version: 13
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿一个又一个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 75 反转大纲，十五章结构：会说话的死者 / 月亮失窃案 /
+    本文件为 80 反转大纲，十六章结构：会说话的死者 / 月亮失窃案 /
     十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
-    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭 / 无讼调解 / 云遗嘱（第五至十五章含完整调查与两日庭审台本）。
+    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭 / 无讼调解 / 云遗嘱 / 悔过云（第五至十六章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -347,6 +348,31 @@ characters:
     side: center
     art: { kind: portrait, palette: amber, seed: 3057, hair: bun, outfit: "#7a4a35", accent: "#ffe0b8", accessory: ribbon }
     aliases: [柳阿姨, 钟家保姆, 钟辞家的柳姨]
+
+  - id: wenqian
+    name: 闻歉
+    color: "#3f5f7a"
+    side: center
+    art: { kind: portrait, palette: steel, seed: 3058, hair: short, outfit: "#334a5c", accent: "#e8d6a8", accessory: glasses }
+    aliases: [悔过云首席道歉师, 首席审核官闻歉, 死者闻歉]
+  - id: shangliang
+    name: 商谅
+    color: "#6b2f4a"
+    side: right
+    art: { kind: portrait, palette: burgundy, seed: 3059, hair: short, outfit: "#3a2b3f", accent: "#f0c95a", accessory: watch }
+    aliases: [代歉科技CEO, 商总, 悔过云创始人]
+  - id: niesheng
+    name: 聂声
+    color: "#3f8a7a"
+    side: left
+    art: { kind: portrait, palette: teal, seed: 3060, hair: bob, outfit: "#2f5a52", accent: "#d6f0e6", accessory: earring }
+    aliases: [声纹主管聂声, 首席配音师聂声]
+  - id: taoyi
+    name: 陶姨
+    color: "#b07a3f"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 3061, hair: bun, outfit: "#7a4a35", accent: "#ffe0b8", accessory: ribbon }
+    aliases: [陶阿姨, 录音棚保洁陶姨, 送润喉茶的陶姨]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -3021,6 +3047,204 @@ evidence:
     art: { kind: tape, palette: amber, seed: 685 }
     tags: [evidence, identity]
 
+  - id: c16_case_petition
+    name: 闻歉死亡案调查申请书
+    desc: 小柯与麦秆提交的申请书：悔过云首席道歉师闻歉倒在 1 号道歉舱，初检称“支气管哮喘急性发作”，死前留言“若我出事，别播道歉，查第 0 号”。
+    detail: >-
+      《闻歉死亡案调查申请书》：申请人小柯、麦秆，请求对回声市“悔过云·一键道歉”首席道歉审核官闻歉之死
+      及“代歉科技”自动道歉系统启动调查。附页写明：4 月 8 日 23:45 保安发现闻歉倒在 1 号道歉舱，
+      官方初检称“支气管哮喘急性发作”。闻歉 22:50 给小柯的最后一条消息：“若我出事，别播道歉，查第 0 号。”
+    art: { kind: document, palette: steel, seed: 686 }
+    tags: [document, motive]
+  - id: c16_apology_registry
+    name: 悔过云道歉视频登记册
+    desc: 13 条正常道歉之外多出“第 0 号：道歉人闻歉”，落款 22:50，系统生成时间却是 23:38:50，见证人签名复制自第 2、5 号体验道歉。
+    detail: >-
+      《悔过云道歉视频登记册》：零点道歉专场正常编号第 1—13 号，均为当事人本人现场录制；
+      最上方多出一行“第 0 号·道歉人闻歉·见证人老K、王老板·录制时间 22:50·状态已排播”。
+      页脚系统水印显示“生成时间 23:38:50”，语音来源栏标注“4 月 2 日声纹校准样本与通用悔过模板拼接”。
+      备注栏：“见证人签名复制自第 2 号、第 5 号体验道歉，非本人现场签署。”
+    art: { kind: register, palette: amber, seed: 687 }
+    tags: [document, evidence]
+  - id: c16_wenqian_note
+    name: 闻歉的复核便签
+    desc: “若我出事，别播道歉，查第 0 号。”“香薰替换芯只许用 WY-07 忘忧香氛；苦杏仁精油含氰苷，严禁入舱。H-00 可跳过本人确认，必须收回。”
+    detail: >-
+      闻歉留在道歉师工位上的两张便签。一张写：“若我出事，别播道歉，查第 0 号。
+      十三条真道歉，多出来的那一条是谁替活人认的罪？”另一张写：
+      “香薰替换芯只许用编号 WY-07 忘忧香氛；苦杏仁精油含氰苷，严禁入舱。
+      H-00 可强制开启沉浸忏悔模式并跳过本人确认，必须收回。”字迹经比对为闻歉本人。
+    art: { kind: document, palette: cyan, seed: 688 }
+    tags: [document, evidence]
+  - id: c16_apology_manual
+    name: 悔过云道歉舱说明书
+    desc: 道歉须本人亲口录制；香薰机正常为 30% 忘忧香氛；H-00 可强启 100% 沉浸忏悔模式；严禁使用苦杏仁精油，吸入可致呼吸中枢麻痹。
+    detail: >-
+      《“悔过云·一键道歉”道歉舱说明书》：每份道歉须道歉人本人当面口述录制，禁止合成、代录、补签。
+      道歉舱配“情绪安抚香薰机”，正常释放 30% 浓度编号 WY-07 忘忧香氛；
+      H-00 最高权限可强制开启“沉浸忏悔模式”，浓度 100%，并可开启舱内语音安抚模块。
+      警告栏：“严禁使用苦杏仁精油及含氰苷香精；吸入高浓度气雾可致细胞呼吸缺氧、呼吸中枢麻痹；哮喘及气道高反应者禁用沉浸忏悔模式。”
+    art: { kind: document, palette: violet, seed: 689 }
+    tags: [document, evidence]
+  - id: c16_booth_photo
+    name: 1 号道歉舱现场照片
+    desc: 闻歉倒在道歉椅上，口唇与尸斑呈樱桃红；香薰机红灯显示“特浓忏悔 100%”，地面滚着被换下的替换芯。
+    detail: >-
+      1 号道歉舱现场照片（时间水印 4 月 8 日 23:45）：闻歉靠在道歉椅上，双手抓喉，口唇呈樱桃红色；
+      香薰机指示灯红色常亮，屏幕停在“沉浸忏悔模式 100%·特浓扩香”，雾化口仍有水雾；
+      地面滚着一只拆开的香薰替换芯，芯体标签被撕去一半；屏幕停在“第 0 号道歉已生成·零差评”。
+    art: { kind: photo, palette: steel, seed: 690 }
+    tags: [evidence]
+  - id: c16_aroma_core
+    name: 改装香薰替换芯
+    desc: 原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；芯体卡扣二次拆装，外壳有商谅右手拇指指纹。
+    detail: >-
+      香薰替换芯检测：原装编号 WY-07 忘忧香氛被替换为高浓度苦杏仁精油（含氰苷），检出氰化氢；
+      芯体卡扣有二次拆装痕迹；外壳提取商谅右手拇指指纹；残余标签与 4 月 8 日 17:32
+      “1 号舱香薰机维护更换”记录对应；同批号苦杏仁精油在录音棚道具柜查获，领用登记残痕“领用人：商”。
+    art: { kind: document, palette: crimson, seed: 691 }
+    tags: [evidence]
+  - id: c16_asthma_card
+    name: 闻歉的哮喘随访卡
+    desc: 闻歉患重度支气管哮喘、气道高反应，随访卡红字警告“禁止接触苦杏仁、浓香香氛及刺激性气雾”。
+    detail: >-
+      《闻歉哮喘随访卡》：患者闻歉，重度支气管哮喘、气道高反应，需随身携带缓解喷雾；
+      随访记录“禁止接触苦杏仁、浓香香氛、杀虫喷雾及刺激性气雾”。
+      卡片红字警告：“苦杏仁精油含氰苷，可致支气管痉挛及呼吸中枢麻痹，严重者可致呼吸骤停。”
+      背面有闻歉手写：“悔过云香薰机，绝不将就。”
+    art: { kind: document, palette: steel, seed: 692 }
+    tags: [document, evidence]
+  - id: c16_aroma_log
+    name: 1 号舱香薰机运行日志
+    desc: 23:14:50 特浓忏悔模式 100% 扩香；23:16:30 语音安抚开启；23:16:40 生命体征报警“呼吸骤停”；23:45 保安断电开门。
+    detail: >-
+      《1 号道歉舱香薰机运行日志》：22:58 夜间自动道歉模式；23:14:50 强制开启“沉浸忏悔模式”，
+      忘忧香氛配比被覆盖为 100% 特浓扩香；23:16:30 舱内语音安抚模块开启；23:16:40 道歉椅生命体征传感器报警“呼吸骤停”；
+      23:45 保安包打听断电开门。日志备注：夜间自动道歉模式下，道歉屏与视频生成终端均不需要本人现场确认。
+    art: { kind: register, palette: violet, seed: 693 }
+    tags: [document, evidence]
+  - id: c16_autopsy_hcn
+    name: 闻歉尸检报告
+    desc: 口唇与尸斑樱桃红，血液氰化物 34.8 μmol/L，胃内容物毒物阴性，气道无哮喘痉挛；死亡时间 23:16:40，系吸入氰化氢致死。
+    detail: >-
+      《闻歉尸检报告》：口唇及尸斑呈樱桃红色；血液氰化物浓度 34.8 μmol/L；
+      胃内容物毒物筛查阴性、无苦杏仁残渣，说明毒物经呼吸道吸入而非口服；
+      气管及支气管未见过敏性痉挛、黏液栓或哮喘发作改变；肺水肿，心脏无急性梗死。
+      死亡时间 23:16:40。结论：符合吸入高浓度氰化氢致细胞呼吸缺氧、呼吸中枢麻痹死亡，非支气管哮喘急性发作，非心源性猝死。
+      附页初检记录：“23:58 支气管哮喘急性发作”，备注“23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写”，签名医正。
+    art: { kind: document, palette: steel, seed: 694 }
+    tags: [document, evidence]
+  - id: c16_autopsy_initial
+    name: 闻歉初检记录单
+    desc: 医正手写“23:58 支气管哮喘急性发作”，备注“23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写”。
+    detail: >-
+      《闻歉初检记录单》：诊断“支气管哮喘急性发作”，死亡时间“23:58”；
+      备注栏手写：“23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写。”
+      签名医正。与正式尸检报告的 23:16:40 氰化氢吸入死亡结论不符。
+    art: { kind: document, palette: steel, seed: 695 }
+    tags: [document, evidence]
+  - id: c16_access_log
+    name: 悔过云门禁与中控记录
+    desc: 17:32 商谅维护更换 1 号舱香薰芯；22:55 闻歉进 1 号舱；23:05:10 商谅持 H-00 进中控室，23:21:40 离开；1 号舱此后无人进出。
+    detail: >-
+      《悔过云门禁与中控记录》：4 月 8 日 16:50 维护日志“1 号舱香薰机更换替换芯”，
+      17:32 刷卡记录“商谅·H-00·设备维护”；22:20 老K、王老板进入 2 号体验道歉舱；
+      22:40:20 两人刷卡离开；22:55 闻歉刷卡进入 1 号道歉舱，之后 1 号舱无人进出；
+      23:05:10 商谅持 H-00 进入中控室；23:14:50—23:16:30 中控室 01 号台以 H-00 登录并操作 1 号舱设备；
+      23:21:40 商谅离开；23:45 包打听断电开门。记录注明：H-00 最高权限仅代歉科技 CEO 商谅持有。
+    art: { kind: register, palette: cyan, seed: 696 }
+    tags: [document, evidence]
+  - id: c16_override_key
+    name: H-00 最高权限密钥卡套
+    desc: 商谅专用的悔过云最高权限，可强制特浓忏悔模式、开启语音安抚、自动生成第 0 号道歉；23:05:10 由商谅刷卡进中控室。
+    detail: >-
+      悔过云最高权限密钥 H-00 卡套，标签“代歉科技 CEO 商谅专用·沉浸忏悔/语音安抚/第 0 号道歉生成通用”。
+      中控室读卡器记录 23:05:10 商谅本人持 H-00 进入中控室；
+      卡套芯片缓存最近调用：1 号舱沉浸忏悔模式 ×1、语音安抚模块 ×1、第 0 号道歉生成 ×1；外壳提取商谅右手拇指指纹。
+    art: { kind: document, palette: violet, seed: 697 }
+    tags: [evidence, identity]
+  - id: c16_tech_log
+    name: 悔过云后台日志
+    desc: 22:58 聂声账号切夜间自动道歉；23:14:50 H-00 强制 100% 特浓扩香；23:16:30 语音安抚；23:16:40 呼吸骤停；23:22 清缓存；23:38:50 生成第 0 号道歉。
+    detail: >-
+      《悔过云后台日志》：22:58 声纹主管聂声账号 NS-07 将 1 号舱切换为“夜间自动道歉模式”；
+      23:14:50 H-00 强制开启沉浸忏悔模式，忘忧香氛配比覆盖为 100% 特浓扩香；
+      23:16:30 H-00 开启 1 号舱语音安抚模块；23:16:40 生命体征报警“呼吸骤停”；
+      23:22 管理员缓存被清理（镜像留存）；23:38:50 H-00 触发自动生成“第 0 号道歉视频”。
+      操作终端 IP 定位：悔过云中控室 01 号台。
+    art: { kind: register, palette: violet, seed: 698 }
+    tags: [document, evidence]
+  - id: c16_contract_apology
+    name: “悔过云·一键道歉”采购合同与对赌协议
+    desc: “悔过云”3 年 3.2 亿元；发布会前满意度 100%、零复核、零撤诉，追加 8000 万的 30%（2400 万）股权归商谅；失败 0 元回购。
+    detail: >-
+      《“悔过云·一键道歉”采购合同副本》：甲方市矛盾纠纷化解办，乙方代歉科技；
+      3 年服务费总额 3.2 亿元，每成功化解一起纠纷且当事人满意补贴 800 元。
+      附《上市对赌协议》：4 月 9 日 00:00“零差评道歉发布会”前，道歉视频满意度须达 100%、
+      零复核、零撤诉，投资方追加 8000 万元，CEO 商谅个人获追加部分 30%（2400 万元）股权奖励；
+      若出现复核、撤诉或系统被认定造假，合同按 0 元回购，商谅承担连带赔偿。
+      发布会预约人数 5.6 万。签署日期 4 月 2 日。
+    art: { kind: document, palette: gold, seed: 699 }
+    tags: [document, motive]
+  - id: c16_zero_apology
+    name: 第 0 号道歉视频
+    desc: 道歉人闻歉“承认长期伪造零差评、栽赃代歉科技”，落款 22:50，文件却生成于 23:38:50；语音由校准样本与通用悔过模板拼接。
+    detail: >-
+      《第 0 号道歉视频》：道歉人闻歉，见证人老K、王老板，落款“4 月 8 日 22:50 本人亲口录制”；
+      内容称“我闻歉长期伪造客户道歉、栽赃代歉科技，我向商谅先生及全体市民道歉，自愿承担全部责任”。
+      系统水印生成时间 23:38:50；语音来源栏“4 月 2 日声纹校准样本与通用悔过模板拼接”；
+      见证人签名栏系从第 2 号、第 5 号体验道歉复制；闻歉备注栏小字：“我未确认，自动生成。”
+    art: { kind: document, palette: amber, seed: 700 }
+    tags: [document, evidence]
+  - id: c16_report_draft
+    name: 闻歉的实名举报信草稿
+    desc: 拟于 4 月 9 日 00:00 发布会当众拆开香薰替换芯、公开第 0 号道歉与自动生成日志；已通知 5.6 万预约市民。
+    detail: >-
+      《实名举报信（草稿）》：举报人闻歉，拟于 4 月 9 日 00:00“零差评道歉发布会”现场
+      当众拆开香薰机替换芯，展示代哭录音棚后台、第 0 号道歉视频自动生成日志与 AI 拼接语音，
+      并向市检察院、5.6 万预约市民与媒体发出通知。
+      信末：“若我出事，别播道歉，请把第 0 号道歉和我的最后 1.6 秒放给所有人听。”
+    art: { kind: document, palette: steel, seed: 701 }
+    tags: [document, motive]
+  - id: c16_pre_record
+    name: 预录“我认错”音视频
+    desc: 21:10 创建的通用素材：数字人剪影配合成音“我道歉，我认错，代歉科技零差评”，23:38:50 被插入第 0 号道歉。
+    detail: >-
+      悔过云素材库文件：“声明-我认错-通用素材.mp4”，创建时间 4 月 8 日 21:10；
+      画面为通用道歉舱空景与数字人剪影，无真实人物；音轨为合成配音“我道歉，我认错，代歉科技零差评”；
+      23:38:50 被自动插入第 0 号道歉视频及发布会演示页，时间晚于闻歉 23:16:40 死亡。
+    art: { kind: tape, palette: cyan, seed: 702 }
+    tags: [evidence]
+  - id: c16_niesheng_phone
+    name: 聂声的手机
+    desc: 商谅 23:00 短信“把 1 号舱切夜间自动道歉，别留人工确认，第 0 号视频我来生成”；23:24“香薰芯的事一个字别提”。
+    detail: >-
+      声纹主管聂声的手机短信：4 月 8 日 23:00 商谅：“把 1 号舱切到夜间自动道歉模式，别留人工确认，
+      第 0 号视频我来生成。闻歉要是问，就说系统自检。”23:24 商谅：“今晚你只说我一直在中控室复核音轨，
+      香薰芯的事你一个字都别提，樱桃红更不许说。”发送基站：代歉科技悔过云中控室。
+    art: { kind: document, palette: teal, seed: 703 }
+    tags: [document, evidence]
+  - id: c16_taoyi_note
+    name: 陶姨的记事本
+    desc: 22:50 条目：闻歉说系统会替人自动生成道歉，第 0 号连声音都是拼的；若出事把复印件交给麦律师；本子里夹着第 0 号道歉复印件。
+    detail: >-
+      陶姨的买菜记事本，4 月 8 日 22:50 条目：“闻先生说他查到系统会替活人、甚至替死人自动生成道歉视频，
+      第 0 号连他的声音都是拼的。今晚他要守着录下来，明天 00:00 发布会当众拆香薰芯。
+      他托我收好一份复印件，说要是他出事，就交给麦律师。”
+      本子里夹着第 0 号道歉视频复印件。
+    art: { kind: document, palette: amber, seed: 704 }
+    tags: [document, evidence]
+  - id: c16_apology_badge
+    name: 闻歉的电子悔过徽章
+    desc: 封条完整的离线录音徽章，缓存最后 1.6 秒：香薰机“特浓忏悔模式”提示音、商谅“闻歉，道歉吧，零差评，发布会见”、苦杏仁味。
+    detail: >-
+      闻歉佩戴的“悔过云·首席道歉师”电子徽章，背面刻“防篡改录音徽章·离线缓存最后 1.6 秒”，封条完整未拆。
+      录音/传感内容：23:16:38 香薰机“沉浸忏悔模式 100%”提示音与咳嗽呛喘；
+      23:16:39 语音安抚模块传出商谅声音“闻歉，道歉吧，零差评，发布会见”（声纹比对商谅）；
+      同步记录苦杏仁味、浓白香雾、喉咙灼痛、胸闷窒息、润喉茶甘草甜味等五感数据。
+    art: { kind: tape, palette: amber, seed: 705 }
+    tags: [evidence, identity]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -4875,6 +5099,145 @@ turnabouts:
       - scene:c15_investigation_cloud
       - scene:c15_investigation_archive
       - evidence:c15_zhongci_pen
+
+  - id: C-R76
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A5, B2, B3, B6, B8, B14]
+    title: 道歉舱连只苍蝇都飞不进？香薰芯下午 17:32 就被商谅换过了
+    description: >-
+      玩家以为 1 号道歉舱夜间自动道歉、没人进出，闻歉只是哮喘发作；
+      其实门禁与维护记录显示：17:32 商谅持 H-00 以“设备维护”名义更换 1 号舱香薰芯，
+      22:55 闻歉刷卡进入后 1 号舱确实无人进出；23:05:10 商谅持 H-00 进入中控室，
+      23:14:50 01 号台以 H-00 强制开启“沉浸忏悔模式”100% 扩香，23:16:30 开启语音安抚，
+      23:16:40 闻歉呼吸骤停，23:21:40 商谅离开中控室。凶器下午就装好了，晚上只需要远程点燃。
+      伏笔：门禁与中控记录、H-00 密钥卡套、香薰机运行日志、悔过云后台日志。
+      笑点：门禁说今晚没人进舱，维护记录说凶手下午已经来过了。
+    scene: c16_trial_day1
+    hintRefs:
+      - evidence:c16_access_log
+      - evidence:c16_override_key
+      - evidence:c16_aroma_log
+      - statement:c16_t1_s1
+    setupRefs:
+      - scene:c16_investigation_booth
+      - scene:c16_investigation_cloud
+      - evidence:c16_access_log
+
+  - id: C-R77
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A7, A8, B3, B13, B14]
+    title: 闻歉不是哮喘：樱桃红、血氰 34.8，苦杏仁精油芯 23:14:50 被远程点燃
+    description: >-
+      玩家以为闻歉死于支气管哮喘急性发作，香薰机只是普通安神香氛；
+      其实正式尸检显示口唇与尸斑樱桃红、血液氰化物 34.8 μmol/L、胃内容物毒物阴性、气道无哮喘痉挛，
+      死亡时间 23:16:40，系吸入氰化氢致呼吸中枢麻痹死亡；闻歉随访卡红字警告禁止接触苦杏仁及浓香香氛；
+      1 号舱香薰替换芯原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢，外壳有商谅右手拇指指纹；
+      香薰机日志记录 23:14:50 被 H-00 强制开启 100% 沉浸忏悔模式，23:16:40 呼吸骤停。
+      伏笔：闻歉尸检报告、初检记录单、哮喘随访卡、改装香薰替换芯、道歉舱说明书、香薰机运行日志。
+      笑点：说明书说“沉浸忏悔”，没说“沉浸式氰化”。
+    scene: c16_trial_day1
+    hintRefs:
+      - evidence:c16_autopsy_hcn
+      - evidence:c16_autopsy_initial
+      - evidence:c16_asthma_card
+      - evidence:c16_aroma_core
+      - evidence:c16_apology_manual
+      - statement:c16_t3_s1
+    setupRefs:
+      - scene:c16_investigation_booth
+      - scene:c16_investigation_archive
+      - evidence:c16_autopsy_hcn
+
+  - id: C-R78
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B3, B5, B6, B15]
+    title: 第 0 号道歉是死后生成：22:40 人已走，23:38:50 视频才出，21:10 已录好素材
+    description: >-
+      玩家以为第 0 号道歉视频是闻歉 22:50 亲口录制、老K与王老板现场见证，预录“我认错”是现场拍摄；
+      其实门禁记录显示老K、王老板 22:40:20 已刷卡离开，闻歉 22:55 才进 1 号道歉舱，22:50 根本无人录制；
+      第 0 号道歉系统生成时间为 23:38:50，晚于闻歉 23:16:40 死亡；语音由 4 月 2 日声纹校准样本与
+      通用悔过模板拼接，见证人签名复制自第 2、5 号体验道歉；所附预录素材“声明-我认错-通用素材.mp4”
+      21:10 就已创建，画面是数字人剪影、音轨是合成配音。
+      伏笔：第 0 号道歉视频、道歉视频登记册、预录“我认错”音视频、门禁记录、陶姨记事本。
+      笑点：道歉人还没进舱，道歉视频已经先替他把罪名认完了。
+    scene: c16_trial_day1
+    hintRefs:
+      - evidence:c16_zero_apology
+      - evidence:c16_apology_registry
+      - evidence:c16_pre_record
+      - evidence:c16_access_log
+      - statement:c16_t4_s1
+    setupRefs:
+      - scene:c16_investigation_booth
+      - scene:c16_investigation_archive
+      - evidence:c16_zero_apology
+
+  - id: C-R79
+    type: motive
+    level: segment
+    layer: common_sense
+    mechanism: [A2, A9, A10, A11, B3, B8, B15]
+    title: 零差评对赌：3.2 亿元合同＋8000 万追加的 30%（2400 万）股权，闻歉零点拆芯就归零
+    description: >-
+      玩家以为商谅只是代歉科技 CEO，与政府采购合同没有私人利益，零差评只是宣传口号；
+      其实“悔过云”采购合同总额 3.2 亿元、每成功化解一起纠纷补贴 800 元；上市对赌协议要求
+      4 月 9 日 00:00 零差评道歉发布会前满意度 100%、零复核、零撤诉，投资方追加 8000 万元，
+      商谅个人获追加部分 30%（2400 万元）股权奖励，失败按 0 元回购并承担连带赔偿。
+      闻歉的实名举报信草稿与复核便签显示：他要在 00:00 直播当众拆开香薰替换芯，
+      公开代哭录音棚后台与第 0 号道歉自动生成日志，已通知市检察院、媒体与 5.6 万预约市民。
+      伏笔：“悔过云”采购合同与对赌协议、实名举报信草稿、第 0 号道歉、复核便签、发布会预约。
+      笑点：每成功化解一起纠纷补贴 800 元，最贵的不是道歉，是“没人复核”。
+    scene: c16_trial_day2
+    hintRefs:
+      - evidence:c16_contract_apology
+      - evidence:c16_report_draft
+      - evidence:c16_zero_apology
+      - evidence:c16_wenqian_note
+      - statement:c16_t12_s1
+    setupRefs:
+      - scene:c16_investigation_archive
+      - evidence:c16_contract_apology
+
+  - id: C-R80
+    type: identity
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A7, A8, A9, A10, A11, B3, B5, B6, B7, B8, B9, B10, B13, B15]
+    title: 最后一句归谁：商谅 H-00 远程点燃苦杏仁香薰杀闻歉，预录“我认错”造第 0 号道歉
+    description: >-
+      玩家以为闻歉死于哮喘或设备故障，商谅只是管理疏忽，第 0 号道歉是闻歉本人录制；
+      其实商谅为保住 3.2 亿元合同与 2400 万元股权，23:00 让聂声切夜间自动道歉，
+      23:05:10 持 H-00 进入中控室，23:14:50 远程开启 1 号舱 100% 沉浸忏悔模式，
+      把下午 17:32 就换进香薰机的苦杏仁精油雾化；23:16:30 开启语音安抚说出
+      “闻歉，道歉吧，零差评，发布会见”，23:16:40 闻歉呼吸骤停，23:21:40 商谅离开，23:22 清缓存，
+      23:38:50 用预录素材与校准样本自动生成第 0 号道歉。聂声、陶姨、医正先后翻供，
+      闻歉电子悔过徽章最后 1.6 秒五感重建与最终辩论十二票全部翻转，
+      商谅故意杀人、伪造证据、破坏计算机信息系统与诈骗罪名成立，“悔过云”系统废止，第 0 号道歉作废。
+      伏笔：H-00 密钥卡套、香薰替换芯、香薰机日志、悔过云后台、改装香薰芯、哮喘随访卡、
+      尸检报告、初检记录单、第 0 号道歉、预录“我认错”素材、聂声手机、陶姨记事本、电子悔过徽章、采购合同、举报信草稿。
+      笑点：商谅想让全城“零差评”，最后被十二名市民用十二票全票打了差评。
+    scene: c16_trial_day2
+    hintRefs:
+      - evidence:c16_override_key
+      - evidence:c16_aroma_core
+      - evidence:c16_aroma_log
+      - evidence:c16_apology_badge
+      - evidence:c16_autopsy_hcn
+      - evidence:c16_tech_log
+      - evidence:c16_zero_apology
+      - evidence:c16_niesheng_phone
+      - statement:c16_t14_s3
+    setupRefs:
+      - scene:c16_investigation_booth
+      - scene:c16_investigation_cloud
+      - scene:c16_investigation_archive
+      - evidence:c16_apology_badge
 
 scenes:
   - id: c1_investigation
@@ -33216,15 +33579,3311 @@ scenes:
           钟辞的电子见证笔与第 0 号遗嘱并排封存，证物柜标签写着“不得代签、不得替点同意、不得关闭人工确认”。
           回声市的遗嘱库第一次不再数“零撤销率”：老人自己开口，自己落笔，自己说“我同意”，才叫遗嘱；
           一个人没点头，另一个字，不能由机器替他印上去。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 小柯，云端遗嘱库的案子结了。代歉科技刚打来电话——悔过云零点发布会前，他们的首席道歉师倒在了 1 号道歉舱。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 闻歉，首席道歉师，倒在 1 号道歉舱里，最后一条消息只有八个字：“若我出事，别播道歉，查第 0 号。”
+      - type: goto
+        scene: c16_investigation_booth
+  - id: c16_investigation_booth
+    title: 第十六章·调查段（一）：1 号道歉舱
+    background: bg_c12_review_lab
+    day: 35
+    location: 回声市·悔过云 1 号道歉舱
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十六章·调查段（一）】4 月 9 日清晨，回声市悔过云门口挂起巨幅海报：
+          “悔过云·一键道歉，清明上线，零差评就是最好的道歉。”大厅里十三台道歉舱排成两列，
+          号称“让每一句对不起都能准时送达”的最后一块拼图。可 1 号道歉舱门口已经拉起警戒线。
+          舱内，首席道歉师闻歉靠在道歉椅上，双手抓喉，口唇与尸斑呈樱桃红色；
+          脚边滚着一只拆下的香薰替换芯，香薰机红灯常亮，屏幕定格在“第 0 号道歉已生成·零差评”。
+          官方初检写“支气管哮喘急性发作”。
+          闻歉 22:50 给小柯的最后一条消息只有八个字：“若我出事，别播道歉，查第 0 号。”
+      - type: narration
+        text: >-
+          小柯把闻歉胸前的电子悔过徽章包在手帕里。徽章背面刻着一行小字
+          “防篡改录音徽章·离线缓存最后 1.6 秒”。
+          声纹主管聂声站在门边，手里的平板一直亮着“夜间自动道歉模式”；
+          录音棚保洁陶姨提着保温桶，隔着警戒线往里张望，嘴里念叨着“好好一个人，怎么道个歉就没了”。
+      - type: add_profile
+        profile: wenqian
+      - type: add_profile
+        profile: shangliang
+      - type: add_profile
+        profile: niesheng
+      - type: add_profile
+        profile: taoyi
+      - type: dialogue
+        speaker: niesheng
+        emotion: normal
+        text: 麦律师，闻老师昨晚只是留下来加班。1 号舱 22:58 切到夜间自动道歉以后就没人进去过，
+          道歉椅自己跑了一下自检，香薰机也只是正常扩香，谁知道他忽然就……这真的只是哮喘发作。
+      - type: dialogue
+        speaker: taoyi
+        emotion: sad
+        text: 闻先生最近为了清明发布会天天熬夜，嗓子哑了就含清咽含片。我 22:50 还给他送过润喉茶，
+          他说再守一会儿，看看“第 0 号”到底会不会自己冒出来。我哪知道会出这种事。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: “第 0 号”不是编号，是有人不想让人看见的第一条道歉。先查道歉舱：
+          香薰机、替换芯、道歉视频终端、闻歉的随身物品，一件都别漏。
+      - type: investigation
+        prompt: 调查 1 号道歉舱。查清香薰机与替换芯、道歉椅、道歉视频终端与闻歉的随身物品。
+        required: [booth_seat, apology_terminal, personal_effects, scene_log]
+        spots:
+          - id: booth_seat
+            name: 1 号道歉椅与香薰机
+            desc: 香薰机红灯显示“沉浸忏悔模式 100%”，地面滚着一只被换下的替换芯；闻歉口唇与尸斑呈樱桃红。
+            steps:
+              - type: narration
+                text: >-
+                  1 号道歉椅旁的物证盘里摆着三样东西：现场照片、《悔过云道歉舱说明书》与那只拆下的香薰替换芯。
+                  照片里闻歉靠在道歉椅上，双手抓喉，口唇呈樱桃红色；香薰机红灯常亮，
+                  屏幕停在“沉浸忏悔模式 100%·特浓扩香”，雾化口仍有水雾；
+                  地面滚着一只拆开的香薰替换芯，标签被撕去一半。
+                  说明书第一条写着：每份道歉须道歉人本人当面口述录制，禁止合成、代录、补签；
+                  香薰机正常释放 30% 浓度编号 WY-07 忘忧香氛，H-00 最高权限可强制开启“沉浸忏悔模式”100%。
+                  警告栏写明：严禁使用苦杏仁精油及含氰苷香精；吸入高浓度气雾可致呼吸中枢麻痹。
+                  可替换芯外壳掂起来沉得反常，卡扣还有二次拆装痕迹。
+              - type: dialogue
+                speaker: chenmo
+                text: 说明书说正常只有 30% 忘忧香氛，可这台香薰机红灯亮的是“100% 沉浸忏悔”。
+                  地上这只替换芯标签被撕了一半，卡扣是新撬开的。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 先别急着下结论。是忘忧香氛还是苦杏仁精油，让仪器说了算。
+              - type: add_evidence
+                evidence: c16_booth_photo
+              - type: add_evidence
+                evidence: c16_apology_manual
+              - type: add_evidence
+                evidence: c16_aroma_core
+          - id: apology_terminal
+            name: 道歉舱视频终端
+            desc: 屏幕停在“第 0 号道歉已生成·零差评”，登记册里正常编号只有 13 条，最上方却多出一行“第 0 号·道歉人闻歉”。
+            steps:
+              - type: narration
+                text: >-
+                  视频终端屏幕停在《悔过云道歉视频登记册》：正常编号第 1—13 号，均为市民本人现场录制；
+                  最上方多出一行“第 0 号·道歉人闻歉·见证人老K、王老板·录制时间 22:50·状态已排播”。
+                  页脚系统水印却写着“生成时间 23:38:50”，语音来源栏标注
+                  “4 月 2 日声纹校准样本与通用悔过模板拼接”；备注栏：
+                  “见证人签名复制自第 2 号、第 5 号体验道歉，非本人现场签署。”
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 22:50 录制，23:38 才生成……闻叔叔 23:16 就已经不在了，系统还在替他录道歉？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 人走了，道歉才生成。这不是“一键道歉”，是一键替死人认罪。
+              - type: add_evidence
+                evidence: c16_apology_registry
+          - id: personal_effects
+            name: 闻歉的随身物品
+            desc: 钱包夹层里有一张哮喘随访卡，红字写着“禁止接触苦杏仁、浓香香氛及刺激性气雾”；口袋里还装着清咽含片。
+            steps:
+              - type: narration
+                text: >-
+                  闻歉的外套口袋里有一只钱包、一盒清咽含片和一枚电子悔过徽章。
+                  钱包夹层塞着一张《闻歉哮喘随访卡》：患者闻歉，重度支气管哮喘、气道高反应；
+                  随访记录“禁止接触苦杏仁、浓香香氛、杀虫喷雾及刺激性气雾”。
+                  卡片红字警告：“苦杏仁精油含氰苷，可致支气管痉挛及呼吸中枢麻痹，严重者可致呼吸骤停。”
+                  卡片背面有闻歉手写的一行字：“悔过云香薰机，绝不将就。”
+              - type: dialogue
+                speaker: chenmo
+                text: 他比谁都清楚自己不能碰苦杏仁和浓香雾，还特意写在卡片背面。
+                  一个连浓香都要躲的人，怎么会自己把香薰机开到 100% 沉浸忏悔？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 除非打开 100% 的那只手，不是他的。
+              - type: add_evidence
+                evidence: c16_asthma_card
+          - id: scene_log
+            name: 闻歉的工作台
+            desc: 工作台上压着调查申请书与两张复核便签，字迹是闻歉本人：“若我出事，别播道歉，查第 0 号。”
+            steps:
+              - type: narration
+                text: >-
+                  闻歉的工作台收拾得整整齐齐。桌角压着《闻歉死亡案调查申请书》，旁边是两张便签：
+                  “若我出事，别播道歉，查第 0 号。十三条真道歉，多出来的那一条是谁替活人认的罪？”
+                  “香薰替换芯只许用编号 WY-07 忘忧香氛；苦杏仁精油含氰苷，严禁入舱。
+                  H-00 可强制开启沉浸忏悔模式并跳过本人确认，必须收回。”申请书背面还有闻歉的笔迹：
+                  “悔过云夜间模式会自己见证、自己生成道歉。4 月 9 日 00:00 发布会，我必须当众拆芯。”
+              - type: dialogue
+                speaker: chenmo
+                text: 他早就知道系统会替活人甚至替死人自动生成道歉，还准备在发布会上拆开这只替换芯。
+                  结果发布会还没开，他自己先被“扩香”了。
+              - type: add_evidence
+                evidence: c16_case_petition
+              - type: add_evidence
+                evidence: c16_wenqian_note
+      - type: mechanism
+        id: m_c16_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】选择三种工具，分别检查替换芯成分、外壳指纹与闻歉口唇尸斑。
+        rounds:
+          - prompt: 选择三种工具，检查香薰替换芯、替换芯外壳与闻歉口唇樱桃红。
+            select: 3
+            correct: [t_gas, t_finger, t_photo]
+            hint: 气相检测仪查苦杏仁精油与氰化氢，指纹粉查替换芯外壳和卡套，微距摄影固定口唇与尸斑特征。
+            targets:
+              - { id: t_gas, name: 气相检测仪, tool: gauss, desc: 检测替换芯挥发物中的苦杏仁精油与氰化氢 }
+              - { id: t_finger, name: 指纹粉与采样刷, tool: finger, desc: 提取替换芯外壳与 H-00 卡套指纹 }
+              - { id: t_photo, name: 微距摄影仪, tool: photo, desc: 固定口唇与尸斑樱桃红及替换芯标签残痕 }
+              - { id: t_chem, name: 氯化钾检测试剂, tool: toxin, desc: 用于检测药液残留，本案初检未提口服中毒 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 只能扫出金属，无法测出香雾成分 }
+            success:
+              - type: narration
+                text: >-
+                  气相检测仪在替换芯残余精油中检出高浓度苦杏仁精油与氰化氢，远超说明书允许的 WY-07 忘忧香氛；
+                  指纹粉在替换芯外壳提取到商谅右手拇指指纹；微距摄影固定闻歉口唇与尸斑呈樱桃红色。
+                  这不是普通香薰，是一场经呼吸道实施的氰化物谋杀。
+      - type: mechanism
+        id: m_c16_3d
+        kind: evidence3d
+        prompt: 【A8 3D 证物】旋转那只改装香薰替换芯，找出改装痕迹与苦杏仁精油来源。
+        rounds:
+          - prompt: 旋转香薰替换芯，确认哪两处异常与谋杀有关。
+            select: 2
+            correct: [d_core, d_buckle]
+            targets:
+              - { id: d_core, name: 换芯标签内部的苦杏仁精油，检出氰化氢, desc: 原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，与尸检樱桃红、血氰 34.8 μmol/L 吻合 }
+              - { id: d_buckle, name: 替换芯卡扣的二次拆装痕迹与商谅右手拇指指纹, desc: 与 4 月 8 日 17:32 商谅以 H-00 维护更换 1 号舱香薰芯记录对应 }
+              - { id: d_seal, name: 标签上残余的“悔过云·防伪”字样, desc: 产品原有标签，与改装无关 }
+              - { id: d_ink, name: 替换芯底部的棉片, desc: 正常储液结构，不能说明苦杏仁精油来源 }
+              - { id: d_label, name: 外壳上的“合格证 04 号”贴纸, desc: 出厂标签完整，不能解释氰化氢 }
+            success:
+              - type: narration
+                text: >-
+                  旋转确认：原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹，外壳还有商谅右手拇指指纹。
+                  这个“香薰”芯散的不是忘忧香，是让人再也开不了口的毒。
+      - type: topics
+        prompt: 还要问声纹主管聂声什么？
+        character: niesheng
+        exitText: 问完了
+        topics:
+          - id: tp_c16_night_mode
+            name: 关于夜间模式
+            desc: 为什么 22:58 切到夜间自动道歉？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 是例行维护。白天道歉舱要接待群众，晚上切到自动道歉，道歉椅会自己走一遍“录制流程”，
+                  检查视频终端、香薰机和情绪识别。平时都是这么跑的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 自己走一遍录制流程，还不需要道歉人本人开口。聂声，你觉得“道歉”这两个字，
+                  在没有人的时候还叫道歉吗？
+          - id: tp_c16_wenqian
+            name: 关于闻歉
+            desc: 闻歉为什么留在 1 号舱？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sad
+                text: 闻老师说发布会前要亲自盯一次夜间道歉，说要看“道歉椅怎么替人点头”。
+                  他还问我，如果道歉人栏是空的，系统会不会照样生成道歉……我当时以为他在开玩笑。
+              - type: dialogue
+                speaker: chenmo
+                text: 一个准备当众拆芯的人，不会在发布会前夜拿这个开玩笑。他是在留证据。
+      - type: gate
+        text: 1 号道歉舱的关键证物还没集齐。调查申请书、复核便签、现场照片、说明书、改装香薰替换芯、哮喘随访卡与道歉视频登记册都要拿到。
+        fallback: c16_investigation_booth
+        requiresEvidence: [c16_case_petition, c16_wenqian_note, c16_booth_photo, c16_apology_manual, c16_aroma_core, c16_asthma_card, c16_apology_registry]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 道歉椅会自己见证，香薰机会自己变成特浓毒雾。去中控室查：谁在 23:14 按下了“强启沉浸忏悔”。
+      - type: goto
+        scene: c16_investigation_cloud
+  - id: c16_investigation_cloud
+    title: 第十六章·调查段（二）：中控室与悔过云
+    background: bg_c4_server
+    day: 35
+    location: 回声市·代歉科技悔过云中控室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十六章·调查段（二）】中控室只有两排操作台，正中央 01 号台却亮着红灯，
+          屏幕停在“最高权限 H-00·沉浸忏悔队列”。操作台旁放着一只黑色卡套，
+          标签写着“代歉科技 CEO 商谅专用”。中控室门禁主机不断闪回两条记录：
+          23:05:10 进入、23:21:40 离开，刷卡人：商谅。
+      - type: narration
+        text: >-
+          小录抱着后台日志打印件赶来，劈头就说：“麦律师，悔过云后台全被清过，幸好镜像还留着。
+          但聂声说 1 号舱一直没人进，后台也只是自动道歉——我觉得她在替谁挡。”
+      - type: investigation
+        prompt: 调查中控室。查清悔过云后台、H-00 密钥与门禁、素材服务器和聂声的通讯记录。
+        required: [console_01, access_reader, media_server, niesheng_locker]
+        spots:
+          - id: console_01
+            name: 中控室 01 号操作台
+            desc: 屏幕缓存显示 23:14:50 H-00 强制开启 1 号舱 100% 沉浸忏悔，23:16:30 开启语音安抚，23:16:40 呼吸骤停；旁边压着 H-00 密钥卡套。
+            steps:
+              - type: narration
+                text: >-
+                  01 号操作台缓存里保留着未同步的悔过云后台日志：22:58 声纹主管聂声账号 NS-07
+                  将 1 号道歉舱切换为“夜间自动道歉模式”；23:14:50 最高权限 H-00 强制开启“沉浸忏悔模式”，
+                  忘忧香氛配比被覆盖为 100% 特浓扩香；23:16:30 H-00 开启 1 号舱语音安抚模块；
+                  23:16:40 道歉椅生命体征传感器报警“呼吸骤停”；23:22 管理员缓存被清理（镜像留存）；
+                  23:38:50 H-00 触发自动生成“第 0 号道歉视频”。操作终端 IP 定位正是中控室 01 号台。
+              - type: narration
+                text: >-
+                  操作台旁插着一只黑色密钥卡套，标签写着“代歉科技 CEO 商谅专用·沉浸忏悔/语音安抚/第 0 号道歉生成通用”。
+                  卡套芯片缓存最近调用：1 号舱沉浸忏悔模式 ×1、语音安抚模块 ×1、第 0 号道歉生成 ×1；
+                  外壳上有一枚清晰的右手拇指指纹。
+              - type: dialogue
+                speaker: chenmo
+                text: 23:14:50 把浓度推到 100%，23:16:30 开语音安抚，23:16:40 人就呼吸骤停。
+                  这不是系统自检，是有人远程把整间道歉舱变成了毒气室。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 聂声账号切夜间道歉，商谅 H-00 强启沉浸忏悔，01 号台就在中控室。证据链已经会自己按手印了。
+              - type: add_evidence
+                evidence: c16_aroma_log
+              - type: add_evidence
+                evidence: c16_tech_log
+              - type: add_evidence
+                evidence: c16_override_key
+          - id: access_reader
+            name: 中控室与道歉舱门禁主机
+            desc: 17:32 商谅持 H-00 以维护名义更换 1 号舱香薰芯；22:55 闻歉进入后 1 号舱无人进出；23:05:10 商谅进中控室，23:21:40 离开。
+            steps:
+              - type: narration
+                text: >-
+                  《悔过云门禁与中控记录》打印出来：16:50 维护日志“1 号舱香薰机更换替换芯”；
+                  17:32 刷卡记录“商谅·H-00·设备维护”，正对应 1 号舱香薰芯更换；
+                  22:20 老K、王老板进入 2 号体验道歉舱；22:40:20 两人刷卡离开；
+                  22:55 闻歉刷卡进入 1 号道歉舱，之后 1 号舱无人进出；
+                  23:05:10 商谅持 H-00 进入中控室；23:14:50—23:16:30 01 号台以 H-00 登录并操作 1 号舱设备；
+                  23:21:40 商谅离开；23:45 包打听断电开门。记录注明：H-00 最高权限仅代歉科技 CEO 商谅持有。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 17:32 商总就进过 1 号舱换香薰芯，23:05 又进中控室。可聂声刚才还说闻老师进舱后没人进去过……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 22:55 以后确实没人再进 1 号舱，因为凶器 17:32 就已经装好了。
+                  23:14 商谅人在中控室，只需要按一下 H-00，香薰机就替他动了手。
+              - type: add_evidence
+                evidence: c16_access_log
+          - id: media_server
+            name: 悔过云素材服务器
+            desc: 素材库里有段《声明-我认错-通用素材.mp4》，创建时间 21:10，画面是数字人剪影，音轨是合成配音。
+            steps:
+              - type: narration
+                text: >-
+                  素材服务器里存着一段《声明-我认错-通用素材.mp4》：创建时间 4 月 8 日 21:10；
+                  画面为通用道歉舱空景与数字人剪影，无真实人物；音轨为合成配音
+                  “我道歉，我认错，代歉科技零差评”；23:38:50 被自动插入第 0 号道歉视频及发布会演示页，
+                  时间晚于闻歉 23:16:40 死亡。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 21:10 就录好了“我认错”？那会儿闻老师还没进 1 号舱呢。
+              - type: dialogue
+                speaker: chenmo
+                text: 先录好认错，再让道歉人永远开不了口。这不是系统漏洞，是有人把造假写进了流程。
+              - type: add_evidence
+                evidence: c16_pre_record
+          - id: niesheng_locker
+            name: 聂声的储物柜
+            desc: 柜门没锁，里面放着工作平板和一部私人手机，短信提示灯一直在闪。
+            steps:
+              - type: narration
+                text: >-
+                  聂声的储物柜半开着。平板里是夜间模式操作记录：22:58 NS-07 切换 1 号舱；
+                  私人手机里保留着两条商谅短信：23:00“把 1 号舱切到夜间自动道歉模式，别留人工确认，
+                  第 0 号视频我来生成。闻歉要是问，就说系统自检。”23:24“今晚你只说我一直在中控室复核音轨，
+                  香薰芯的事你一个字都别提，樱桃红更不许说。”发送基站均定位代歉科技悔过云中控室。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: “樱桃红更不许说”。聂声不是不知道，她是在替商谅把最后一句话咽回去。
+              - type: add_evidence
+                evidence: c16_niesheng_phone
+      - type: mechanism
+        id: m_c16_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把两条事实连起来，确认 23:14:50 是谁在中控室强启了 1 号舱沉浸忏悔。
+        rounds:
+          - prompt: 选择两条能推出结论的事实。
+            select: 2
+            correct: [f_enter, f_aroma]
+            hint: 一条证明商谅 23:05—23:21 在中控室，一条证明 01 号台用 H-00 强启了 100% 沉浸忏悔。
+            targets:
+              - { id: f_enter, name: 23:05:10—23:21:40 商谅持 H-00 进入中控室，01 号台以 H-00 登录, desc: 来源：门禁与中控记录 }
+              - { id: f_aroma, name: 23:14:50 H-00 强启 1 号舱沉浸忏悔模式 100% 特浓扩香，23:16:40 呼吸骤停, desc: 来源：香薰机运行日志与后台日志 }
+              - { id: f_registry, name: 23:38:50 自动生成第 0 号道歉视频，记录“零差评”, desc: 是后续结果，不直接证明远程操作者 }
+              - { id: f_door, name: 22:55 后 1 号舱无人进出，所以商谅不可能碰到香薰机, desc: 忽略 17:32 提前换芯与远程操作，与门禁记录矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  结论：23:14:50 在中控室把 1 号舱浓度推到 100% 苦杏仁精油雾的不是系统自检，
+                  而是持有 H-00、本人就在中控室的商谅。香薰芯下午 17:32 就换好，晚上他只需要按下强启。
+      - type: mechanism
+        id: m_c16_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把中控室里的散乱情报整理成三个必须追问的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_core, q_asthma, q_niesheng]
+            hint: 替换芯被谁换过？闻歉为什么怕苦杏仁香雾？聂声为什么配合切夜间见证？
+            targets:
+              - { id: q_core, name: 香薰替换芯 17:32 被商谅换成苦杏仁精油，外壳有商谅指纹, desc: 凶器被提前改造成毒雾源 }
+              - { id: q_asthma, name: 闻歉患重度支气管哮喘，随访卡红字警告苦杏仁精油可致呼吸骤停, desc: 死者身体条件与死因 }
+              - { id: q_niesheng, name: 聂声 22:58 切换夜间道歉，收到商谅两条短信, desc: 系统自动只是人为安排 }
+              - { id: q_lunch, name: 悔过云午饭吃什么, desc: 与案件无关 }
+              - { id: q_banner, name: 大厅海报是谁设计的, desc: 与谋杀无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条线合并成一条：商谅 17:32 以维护名义换芯 → 23:00 短信让聂声切夜间道歉 →
+                  23:05 持 H-00 进中控室 → 23:14:50 远程强启 100% 沉浸忏悔 →
+                  23:16:38 浓白香雾与语音“闻歉，道歉吧，零差评，发布会见” → 23:16:40 呼吸骤停，
+                  随后清缓存、用预录素材造出第 0 号道歉。
+      - type: mechanism
+        id: m_c16_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】聂声心里锁着两件事：一把红锁锁着“她切了夜间道歉”，一把黑锁锁着“她为什么不敢说”。
+        locks:
+          - id: c16_lock_red
+            level: red
+            text: 她在刻意隐瞒：22:58 切换夜间自动道歉不是例行维护，而是按商谅短信执行。
+            evidence: c16_niesheng_phone
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。聂声承认：23:00 收到商总短信，让她把 1 号舱切到夜间自动道歉模式，
+                  别留人工确认，第 0 号视频他来生成；23:24 又让她统一口径，只说自己在中控室复核音轨。
+              - type: set_flag
+                flag: c16_lock_red_broken
+          - id: c16_lock_black
+            level: black
+            text: 她害怕的不是丢工作，而是自己也会被写成“系统自动生成”的一行记录随时删掉。
+        rounds:
+          - prompt: 黑锁无法用证物强解，选择继续听她说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听她把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  聂声低声说：“我只是个声纹主管，账号一停就什么都不是。商总说闻老师只是‘系统自检意外’，
+                  我要是多嘴，下一个被系统自动生成的就是我……”黑锁没有碎，但松了一点。
+      - type: topics
+        prompt: 还要问小录什么？
+        character: xiaolu
+        exitText: 问完了
+        topics:
+          - id: tp_c16_cloud
+            name: 关于悔过云后台
+            desc: 后台为什么会被清？
+            once: true
+            requiresEvidence: c16_tech_log
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 23:22 有人用普通管理员账号清过中控缓存，但没清干净镜像。
+                  沉浸忏悔日志和 23:38:50 自动生成第 0 号道歉的记录才留了下来。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 23:21 商谅离开中控室，23:22 缓存被清，23:38 第 0 号道歉生成。
+                  他以为删得掉，忘了机器还有影子。
+          - id: tp_c16_voice
+            name: 关于道歉语音
+            desc: 第 0 号道歉里的“我认错”是哪来的？
+            once: true
+            requiresEvidence: c16_pre_record
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 登记册写来源是“4 月 2 日声纹校准样本与通用悔过模板拼接”。
+                  闻老师 4 月 2 日确实录过校准音，可那只是“您好，这里是悔过云”的样本。
+              - type: dialogue
+                speaker: chenmo
+                text: 拿他自己的声音拼出“我认错”，再用合成画面配上去。
+                  人死了，声音还在替凶手认罪。
+      - type: ask_evidence
+        prompt: 把证物拿给聂声看。
+        character: niesheng
+        once: true
+        wrongText: 聂声看了一眼：这件东西和 1 号道歉舱夜间模式没关系吧。
+        answers:
+          - ref: evidence:c16_override_key
+            steps:
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: H-00 密钥卡套！商总说最高权限只是用来验收，平时锁在办公室保险柜里。
+                  23:05 他确实回来过，说要去中控室看夜间道歉……
+              - type: set_flag
+                flag: c16_exposed_override
+          - ref: evidence:c16_aroma_core
+            steps:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sad
+                text: 香薰替换芯里的精油被换了？17:32 商总让我去库房领一只新替换芯，说旧芯扩香不稳。
+                  我不该领的，那只替换芯后来就出现在 1 号舱地上。
+              - type: set_flag
+                flag: c16_exposed_core
+      - type: gate
+        text: 中控室的关键证物还没集齐。香薰机运行日志、后台日志、H-00 密钥卡套、门禁记录、预录素材与聂声手机都要拿到。
+        fallback: c16_investigation_cloud
+        requiresEvidence: [c16_aroma_log, c16_tech_log, c16_override_key, c16_access_log, c16_pre_record, c16_niesheng_phone]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 香薰机、夜间道歉、H-00 都对上了。去档案库找闻歉留下的第 0 号道歉、尸检材料和最后 1.6 秒。
+      - type: goto
+        scene: c16_investigation_archive
+  - id: c16_investigation_archive
+    title: 第十六章·调查段（三）：第 0 号道歉与最后 1.6 秒
+    background: bg_c12_memory_bank
+    day: 35
+    location: 回声市·悔过云档案库
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十六章·调查段（三）】档案库最里面是一排道歉师私人物品柜。闻歉的柜门贴着便签：
+          “发布会拆芯前，谁也别动。”柜里放着一份第 0 号道歉视频原件、一叠尸检与初检材料、
+          一只贴着“清明发布会”标签的文件夹，以及一枚封条完整的电子悔过徽章。
+          陶姨站在柜子前，手里紧紧攥着一本卷了边的买菜记事本。
+      - type: dialogue
+        speaker: taoyi
+        emotion: sad
+        text: 麦律师，闻先生 22:50 跟我说，系统今晚会替人自动生成道歉，第 0 号连他的声音都是拼的。
+          他塞给我一个牛皮纸袋，说要是他出事，就交给你们。我、我当时害怕，就把纸袋夹在本子里了。
+      - type: dialogue
+        speaker: chenmo
+        text: 藏起来不丢人，现在肯交出来就行。闻歉把最后一环留给了你，陶姨，这案子就缺你这一本。
+      - type: investigation
+        prompt: 调查档案库。查清陶姨的记事本、第 0 号道歉、尸检材料、采购合同与闻歉的电子悔过徽章。
+        required: [taoyi_desk, zero_cabinet, autopsy_tray, contract_file, badge_case]
+        spots:
+          - id: taoyi_desk
+            name: 陶姨的记事本
+            desc: 22:50 条目写着闻歉的话：“今晚守第 0 号，若我出事，把复印件交给麦律师。”本子里夹着第 0 号道歉复印件。
+            steps:
+              - type: narration
+                text: >-
+                  陶姨的买菜记事本 4 月 8 日 22:50 条目写得清清楚楚：
+                  “闻先生说他查到系统会替活人、甚至替死人自动生成道歉视频，第 0 号连他的声音都是拼的。
+                  今晚他要守着录下来，明天 00:00 发布会当众拆香薰芯。
+                  他托我收好一份复印件，说要是他出事，就交给麦律师。”本子里夹着第 0 号道歉视频复印件。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 原来陶姨不是不知道，她是替闻叔叔把证据藏到了今天。
+              - type: add_evidence
+                evidence: c16_taoyi_note
+          - id: zero_cabinet
+            name: 第 0 号道歉原件
+            desc: 道歉人闻歉，见证人老K、王老板，落款 22:50，文件却生成于 23:38:50；音轨由校准样本与通用模板拼接。
+            steps:
+              - type: narration
+                text: >-
+                  《第 0 号道歉视频》原件：道歉人闻歉，见证人老K、王老板，落款“4 月 8 日 22:50 本人亲口录制”；
+                  内容称闻歉“长期伪造零差评、栽赃代歉科技”，向商谅及全体市民道歉，自愿承担全部责任。
+                  系统水印生成时间 23:38:50；语音来源栏“4 月 2 日声纹校准样本与通用悔过模板拼接”；
+                  见证人签名栏系从第 2 号、第 5 号体验道歉复制；闻歉备注栏小字：“我未确认，自动生成。”
+                  文件夹里还压着《实名举报信（草稿）》：闻歉拟于 4 月 9 日 00:00 发布会当众拆开香薰替换芯，
+                  展示代哭录音棚后台与第 0 号道歉自动生成日志，已通知市检察院、媒体与 5.6 万预约市民。
+                  信末：“若我出事，别播道歉，请把第 0 号道歉和我的最后 1.6 秒放给所有人听。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 让闻歉自己承认“长期伪造零差评、栽赃代歉科技”，再替商谅把罪责全揽了？
+                  这条道歉连不要脸都懒得藏。
+              - type: dialogue
+                speaker: chenmo
+                text: 他要把 5.6 万人请来看拆芯，商谅就先把芯装进香薰机里。
+                  第 0 号道歉不是悔过，是凶手的售后单据。
+              - type: add_evidence
+                evidence: c16_zero_apology
+              - type: add_evidence
+                evidence: c16_report_draft
+          - id: autopsy_tray
+            name: 尸检材料袋
+            desc: 正式尸检写“口唇尸斑樱桃红、血氰 34.8 μmol/L、气道无哮喘痉挛、23:16:40 呼吸骤停”；初检单备注“23:52 商总来电，先按哮喘报”。
+            steps:
+              - type: narration
+                text: >-
+                  《闻歉尸检报告》结论：口唇及尸斑呈樱桃红色；血液氰化物浓度 34.8 μmol/L；
+                  胃内容物毒物筛查阴性、无苦杏仁残渣，说明毒物经呼吸道吸入而非口服；
+                  气管及支气管未见过敏性痉挛、黏液栓或哮喘发作改变；肺水肿，心脏无急性梗死。
+                  死亡时间 23:16:40。符合吸入高浓度氰化氢致细胞呼吸缺氧、呼吸中枢麻痹死亡，
+                  非支气管哮喘急性发作，非心源性猝死。
+                  另一份初检记录单写着：“23:58 支气管哮喘急性发作。”备注栏：
+                  “23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写。”签名医正。
+              - type: dialogue
+                speaker: chenmo
+                text: 初检写 23:58，正式尸检写 23:16:40。差出来的四十一分钟，
+                  够一个人从 1 号舱走回中控室，再打一通电话把“他杀”改成“哮喘”。
+              - type: add_evidence
+                evidence: c16_autopsy_hcn
+              - type: add_evidence
+                evidence: c16_autopsy_initial
+          - id: contract_file
+            name: “悔过云”合同文件夹
+            desc: “悔过云·一键道歉”3 年 3.2 亿元；发布会前满意度 100%、零复核零撤诉追加 8000 万，商谅个人获 30%（2400 万）股权。
+            steps:
+              - type: narration
+                text: >-
+                  《“悔过云·一键道歉”采购合同副本》：甲方市矛盾纠纷化解办，乙方代歉科技；
+                  3 年服务费总额 3.2 亿元，每成功化解一起纠纷且当事人满意补贴 800 元。
+                  附《上市对赌协议》：4 月 9 日 00:00“零差评道歉发布会”前，道歉视频满意度须达 100%、
+                  零复核、零撤诉，投资方追加 8000 万元，CEO 商谅个人获追加部分 30%（2400 万元）股权奖励；
+                  若出现复核、撤诉或系统被认定造假，合同按 0 元回购，商谅承担连带赔偿。
+                  发布会预约人数 5.6 万。签署日期 4 月 2 日。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 2400 万股权、3.2 亿合同、5.6 万人观看的零点发布会。闻歉要当场拆芯，
+                  拆掉的不只是替换芯，是商谅的整张对赌桌。
+              - type: add_evidence
+                evidence: c16_contract_apology
+          - id: badge_case
+            name: 闻歉的电子悔过徽章
+            desc: 封条完整的“防篡改录音徽章·离线缓存最后 1.6 秒”，内侧刻着编号与防拆封条；夹层还有一枚素材库同步芯片。
+            steps:
+              - type: narration
+                text: >-
+                  闻歉的电子悔过徽章背面刻着“防篡改录音徽章·离线缓存最后 1.6 秒”，封条完整未拆。
+                  徽章夹层里有一枚素材库同步芯片，记录着 21:10 创建的《声明-我认错-通用素材.mp4》
+                  与第 0 号道歉语音拼接工程文件：4 月 2 日校准样本被切碎，逐字拼成
+                  “我道歉，我认错，代歉科技零差评”。
+                  小柯把徽章和素材库硬盘并排放好，读取进度条停在“1.6 秒”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 预录素材 21:10 就准备好了，说明有人从一开始就没打算让发布会“现场”。
+                  徽章封条还是好的，闻歉最后 1.6 秒没被人动过。
+              - type: add_evidence
+                evidence: c16_apology_badge
+      - type: mechanism
+        id: m_c16_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建 4 月 8 日 17:32—23:38 的完整时间线。
+        rounds:
+          - prompt: 选出与时间线吻合的五条数据。
+            select: 5
+            correct: [r_core, r_night, r_enter, r_aroma, r_voice]
+            targets:
+              - { id: r_core, name: 17:32 商谅持 H-00 以设备维护名义更换 1 号舱香薰替换芯, desc: 门禁与中控记录 }
+              - { id: r_night, name: 22:58 聂声账号 NS-07 将 1 号舱切换为夜间自动道歉模式, desc: 悔过云后台日志 }
+              - { id: r_enter, name: 23:05:10 商谅持 H-00 进入中控室，23:21:40 离开, desc: 门禁与中控记录 }
+              - { id: r_aroma, name: 23:14:50 H-00 强启沉浸忏悔模式 100%，23:16:40 呼吸骤停, desc: 香薰机运行日志与后台日志 }
+              - { id: r_voice, name: 23:16:38 香雾与提示音响起，23:16:39 商谅说“闻歉，道歉吧，零差评，发布会见”；23:16:40 闻歉死亡, desc: 电子悔过徽章录音与尸检报告 }
+              - { id: r_sign, name: 22:50 闻歉亲口录制第 0 号道歉，老K与王老板现场见证, desc: 与登记册生成时间、门禁记录矛盾 }
+              - { id: r_heart, name: 23:16:40 闻歉情绪激动突发哮喘死亡, desc: 与尸检氰化氢吸入结论矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：17:32 商谅换芯 → 22:58 切夜间道歉 → 23:05:10 商谅进中控室 →
+                  23:14:50 H-00 强启 100% 沉浸忏悔 → 23:16:38 香雾、23:16:39“闻歉，道歉吧，零差评，发布会见” →
+                  23:16:40 闻歉死亡 → 23:21:40 商谅离开 → 23:22 清缓存 → 23:38:50 自动生成第 0 号道歉。
+                  每一步都有日志、门禁、录音或物证咬合。
+      - type: topics
+        prompt: 还要问陶姨什么？
+        character: taoyi
+        exitText: 问完了
+        topics:
+          - id: tp_c16_taoyi_visit
+            name: 关于 22:50
+            desc: 闻歉最后跟你说了什么？
+            once: true
+            requiresEvidence: c16_taoyi_note
+            steps:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 他说他查到了，系统在没人到场时也会自动生成道歉，第 0 号连声音都是拼的。
+                  他还笑，说明天零点发布会，全城人都会看见香薰芯被拆开。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他不是没防着。他把复印件交给你，是把最要紧的一环藏在了最不起眼的地方。
+          - id: tp_c16_taoyi_fear
+            name: 关于为什么藏起来
+            desc: 为什么没有早点交出来？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 23:30 商总给我打电话，说闻先生是“哮喘发作引发系统意外”，让我别乱说话，
+                  否则我在录音棚做了这么多年的工钱一分都拿不到。我儿子还在读书，我……我怕。
+              - type: dialogue
+                speaker: chenmo
+                text: 你怕得有理。但现在你坐在这里，把本子交出来，闻歉的最后 1.6 秒才不会被说成“系统提示音”。
+      - type: gate
+        text: 档案库的关键证物还没集齐。陶姨记事本、第 0 号道歉、举报信、尸检报告、初检记录、采购合同与电子悔过徽章都要拿到。
+        fallback: c16_investigation_archive
+        requiresEvidence: [c16_taoyi_note, c16_zero_apology, c16_report_draft, c16_autopsy_hcn, c16_autopsy_initial, c16_contract_apology, c16_apology_badge]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 证据齐了。明天开庭，先让那只“会自己扩香”的香薰芯，当着全城的面把浓度打开。
+      - type: goto
+        scene: c16_trial_day1
+
+  - id: c16_trial_day1
+    title: 第十六章·悔过云法庭第 1 天：会自己扩香的芯
+    background: bg_c9_final_court
+    day: 36
+    location: 回声市·悔过云法庭
+    music: trial_tension
+    steps:
+      - type: narration
+        text: >-
+          【第十六章·悔过云法庭第 1 天】4 月 9 日 09:00，回声市悔过云法庭首次公开开庭。
+          法庭正中摆着从 1 号道歉舱拆下来的道歉椅与香薰机，替换芯被封在透明证物袋里，红灯照片立在旁边。
+          旁听席第一排坐着十几位预约了零点发布会的市民，手里举着“道歉要本人开口”的纸牌。
+          被告席上，代歉科技 CEO 商谅穿着酒红西装，胸前别着“一键道歉”金徽章，神情镇定。
+          闻歉的电子悔过徽章被封在透明证物袋里，摆在审判台最中央。
+      - type: narration
+        text: >-
+          审判长宣布开庭前，法庭先播放了一段 4 月 2 日的声纹校准录音：“您好，这里是悔过云。”
+          商谅听着，嘴角还挂着笑；旁听席后排，聂声的手却悄悄攥紧了衣角。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 悔过云法庭现在开庭。本案原定审理“悔过云·一键道歉”夜间自动道歉致人死亡事件，
+          因发现闻歉系吸入改装香薰替换芯释放的苦杏仁精油死亡，本庭合并审理闻歉死亡案与“悔过云”系统造假案。
+      - type: dialogue
+        speaker: shangliang
+        emotion: normal
+        text: 审判长，闻歉是我最敬重的道歉师，我比谁都痛心。但 1 号舱是夜间自动道歉，出了故障应当查系统，
+          不能因为我是项目负责人，就把一场意外说成谋杀。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 商总，意外不会专挑 23:14:50 远程强启 100% 沉浸忏悔，也不会刚好把 17:32 换进舱里的忘忧香氛
+          变成检出氰化氢的苦杏仁精油。今天就从这只替换芯、这台香薰机和这份第 0 号道歉开始，一件件把“自动”拆开。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 传声纹主管聂声与录音棚保洁陶姨。
+      - type: narration
+        text: >-
+          聂声走上证人席，手里还拿着那台平板，屏幕被她按灭又点亮；陶姨把买菜记事本抱在胸前，
+          走到证人台前先朝证物袋里的电子悔过徽章点了点头。
+      - type: testimony
+        id: c16_t1
+        title: 聂声与陶姨的证言 · 1 号道歉舱只是夜间自动道歉
+        speaker: niesheng
+        health: 4
+        consult: 聂声说 22:55 后 1 号舱没人进出、商总一直在中控室，夜间模式不会强启沉浸忏悔；陶姨说闻歉只是加班犯了哮喘。门禁与中控记录、香薰机运行日志、后台日志都能拆。
+        witnesses:
+          - { id: niesheng, name: 聂声 }
+          - { id: taoyi, name: 陶姨 }
+        statements:
+          - id: c16_t1_s1
+            speaker: niesheng
+            witness: niesheng
+            text: 昨晚 22:55 以后 1 号道歉舱就没人进去了，商总一直在中控室，没碰过任何设备，更没进过 1 号舱！
+            hint: 门禁与中控记录里 17:32 谁持 H-00 换过香薰芯？23:05:10 谁进了中控室、几点离开？23:45 谁开门？
+            reactions:
+              - { speaker: taoyi, text: 对，商总那么大的老板，怎么会半夜去碰香薰替换芯…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 我在中控室值守，商总只是回来复核发布会材料，一直坐在旁边看报表，没动过操作台！
+              - type: dialogue
+                speaker: chenmo
+                text: 中控室 01 号操作台自己会登录 H-00、自己会把香薰机从 30% 忘忧香氛改成 100% 沉浸忏悔？
+                  聂声，机器可没你那么会替人遮掩。
+          - id: c16_t1_s2
+            speaker: taoyi
+            witness: taoyi
+            text: 闻先生身体好得很，昨晚只是加班累了，坐在道歉椅上歇一会儿，怎么可能突然没了。
+            hint: 香薰机运行日志里 23:14:50、23:16:30、23:16:40 分别记录了什么？闻歉口唇是什么颜色？
+            reactions:
+              - { speaker: niesheng, text: 对，夜间模式只是自检，灯闪一下而已，闻老师可能是哮喘犯了…… }
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 我 22:50 还给他送过润喉茶，他说再守一会儿看看机器。谁知道坐下歇歇就……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 歇一会儿，香薰机会记录“沉浸忏悔模式 100%、语音安抚开启、第 0 号道歉已生成”？
+                  闻歉是重度支气管哮喘患者，歇一会儿可歇不出口唇樱桃红和血氰 34.8。
+          - id: c16_t1_s3
+            speaker: niesheng
+            witness: niesheng
+            text: 夜间自动道歉模式只是让系统自检，不会强启沉浸忏悔，更不会自动生成什么第 0 号道歉。
+            hint: 悔过云后台 23:14:50 谁发起了什么？23:16:30 又开启了什么？22:58 谁把 1 号舱切成什么模式？
+            reactions:
+              - { speaker: taoyi, text: 自动道歉就是检查机器，我在录音棚听闻先生讲过，不会真往舱里放毒香的。 }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sweat
+                text: 自检就是……道歉椅抬一抬、灯闪一闪。正常录制都要本人确认，不可能自己强启沉浸忏悔的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 正常录制要本人确认。可 22:58 到 23:00，有人用声纹主管账号把“本人确认”四个字直接删了。
+        rules:
+          - statement: c16_t1_s1
+            evidence: c16_access_log
+            turnabout: C-R76
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没人进舱？门禁记录写得清清楚楚：17:32 商谅就持 H-00 以“设备维护”名义进了 1 号舱，换掉了香薰芯！
+                  23:05:10 他又持 H-00 进入中控室，23:14:50—23:16:30 用 01 号台远程操作，23:21:40 才离开！
+              - type: narration
+                text: >-
+                  《悔过云门禁与中控记录》投影：16:50 维护日志“1 号舱香薰机更换替换芯”；
+                  17:32 商谅持 H-00 刷卡进入 1 号舱；22:20 老K、王老板进入 2 号体验道歉舱；
+                  22:40:20 两人刷卡离开；22:55 闻歉进入 1 号道歉舱；23:05:10 商谅持 H-00 进入中控室；
+                  23:14:50—23:16:30 01 号台以 H-00 操作 1 号舱；23:21:40 商谅离开；23:45 包打听断电开门。
+                  记录注明：H-00 最高权限仅代歉科技 CEO 商谅持有。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: 17:32 他确实进过 1 号舱，说是例行维护换芯……23:05 又回中控室，我以为他只是翻发布会议程。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 22:55 以后确实没人再进 1 号舱，因为凶器 17:32 就装好了。晚上商总人在中控室，
+                  只需要按一下 H-00，香薰机就在 1 号舱里替他动了手。门禁没撒谎，它只是告诉你凶器下午就到位了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：17:32 商谅持 H-00 更换 1 号舱香薰芯；23:05:10—23:21:40 商谅持 H-00 在中控室，01 号台同期远程操作 1 号舱。证人继续。
+            wrongText: 门禁显示 17:32 商谅持 H-00 进 1 号舱换芯，22:55 后无人进舱，23:05:10—23:21:40 商谅在中控室用 01 号台远程操作。用门禁击穿“22:55 后没人进去、商总没碰设备”。
+            penalty: 1
+          - statement: c16_t1_s2
+            evidence: c16_aroma_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 歇一会儿？香薰机日志写着 23:14:50 H-00 强制开启沉浸忏悔模式，浓度 100% 特浓扩香；
+                  23:16:30 开启语音安抚模块；23:16:40 生命体征报警“呼吸骤停”。陶姨，这叫歇着吗？
+              - type: narration
+                text: >-
+                  《1 号道歉舱香薰机运行日志》投影：22:58 夜间自动道歉模式；23:14:50 强制开启“沉浸忏悔模式”，
+                  忘忧香氛配比被覆盖为 100% 特浓扩香；23:16:30 舱内语音安抚模块开启；
+                  23:16:40 道歉椅生命体征传感器报警“呼吸骤停”；23:45 保安断电开门。
+                  日志备注：夜间自动道歉模式下，道歉屏与视频生成终端均不需要本人现场确认。
+              - type: dialogue
+                speaker: taoyi
+                emotion: shock
+                text: 23:14 就开始特浓扩香，23:16 人就不行了……我还以为他只是哮喘犯了，我要是早点进去看一眼……
+              - type: dialogue
+                speaker: chenmo
+                text: 那不是哮喘，是 100% 苦杏仁精油雾。机器不会无故开最大档，是有人拿着最高权限让它开的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:14:50 香薰机被强启 100% 沉浸忏悔，23:16:30 语音安抚开启，23:16:40 闻歉呼吸骤停。证人继续。
+            wrongText: 香薰机日志显示 23:14:50 强启 100% 沉浸忏悔、23:16:30 开语音安抚、23:16:40 报警呼吸骤停。用运行日志击穿“只是歇着”。
+            penalty: 1
+          - statement: c16_t1_s3
+            evidence: c16_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 不会强启？悔过云后台日志：22:58 你聂声账号 NS-07 切换夜间自动道歉；
+                  23:14:50 H-00 强制开启 1 号舱沉浸忏悔模式 100%；23:16:30 开启语音安抚；
+                  23:16:40 生命体征报警；23:22 清缓存；23:38:50 生成第 0 号道歉。操作终端就是中控室 01 号台！
+              - type: narration
+                text: >-
+                  《悔过云后台日志》投影：22:58 声纹主管聂声账号 NS-07 切换 1 号舱为夜间自动道歉模式；
+                  23:14:50 H-00 强制开启沉浸忏悔模式，浓度 100% 特浓扩香；23:16:30 H-00 开启语音安抚模块；
+                  23:16:40 生命体征报警“呼吸骤停”；23:22 缓存被清理（镜像留存）；
+                  23:38:50 H-00 触发自动生成“第 0 号道歉视频”。操作终端 IP 定位中控室 01 号台。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: NS-07 是我……22:58 切换是我做的。可、可我以为只是例行验收，我不知道会真的强启沉浸忏悔！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 例行验收不会把香薰机开到 100%，更不会专挑闻歉独自在舱里的时候。聂声，你的账号被用来开了门，
+                  真正按下强启的是 01 号台的 H-00。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58 聂声账号切换夜间模式，23:14:50 H-00 在 01 号台强启 100% 沉浸忏悔，23:16:40 闻歉呼吸骤停。证人继续。
+            wrongText: 后台日志显示 22:58 聂声账号切夜间模式，23:14:50 H-00 强启 100% 沉浸忏悔、23:16:30 开语音安抚、23:38:50 生成第 0 号道歉。用后台日志击穿“只是自检”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: niesheng
+            emotion: sweat
+            text: 审判长，我承认 22:58 是我切了夜间道歉。可我真的以为是正常验收，不是要毒死闻老师……
+          - type: dialogue
+            speaker: taoyi
+            emotion: sad
+            text: 我只知道闻先生是为了“第 0 号”留下来的。那孩子从来不乱说，他说香薰机会自己动，就一定会。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传当晚发现现场的保安队长包打听。
+      - type: narration
+        text: >-
+          包打听穿着“悔过云特约保安”的制服走上证人席，手里攥着一串钥匙，
+          左脚鞋带还散着，显然是一路小跑来的。他先朝那把被拆下来的道歉椅看了一眼，咽了口唾沫。
+      - type: testimony
+        id: c16_t2
+        title: 包打听的证言 · 我撞开门时里面只有闻歉一个人
+        speaker: baodating
+        health: 4
+        consult: 包打听说 1 号舱反锁没人进出、闻歉口唇不红、替换芯一直锁在柜里、香薰机没启动。门禁记录、现场照片、香薰机日志都能拆。
+        statements:
+          - id: c16_t2_s1
+            speaker: baodating
+            text: 1 号舱的钥匙只有一把，在我腰上。22:55 我巡楼时门就反锁了，连只苍蝇都飞不进去！
+            hint: 22:55 谁刷卡进了 1 号舱？17:32 谁持 H-00 进去换过芯？23:05:10 谁进了中控室？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我亲自锁的门！钥匙从不离身，谁能进去？闻老师是道歉师，他有卡也没用，门是从里面反锁的！
+              - type: dialogue
+                speaker: chenmo
+                text: 门从里面反锁，闻歉自己刷卡进去的。包队长，你的钥匙只防得住走门的人，防不住下午 17:32 的维护权限和晚上的远程 H-00。
+          - id: c16_t2_s2
+            speaker: baodating
+            text: 我 23:45 撞开门时，闻歉嘴唇一点都不红，地上哪有什么替换芯？香薰替换芯也一直锁在柜里，没人碰过。
+            hint: 现场照片里闻歉口唇和尸斑什么颜色？地上滚着什么？香薰机屏幕显示什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我记得清清楚楚！他双手抓着脖子，嘴唇发白，地上干干净净的，脚边也没有什么东西……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 发白？现场照片里闻歉口唇与尸斑呈樱桃红色，脚边滚着拆开的替换芯，
+                  香薰机红灯显示“沉浸忏悔模式 100%·特浓扩香”。包队长，你这眼睛是自带滤镜？
+          - id: c16_t2_s3
+            speaker: baodating
+            text: 1 号舱里安安静静，香薰机根本没启动，屏幕也没显示什么“第 0 号道歉已生成”。
+            hint: 香薰机日志 23:14:50—23:16:40 记录了什么？23:45 为什么断电？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我冲进去时屏幕黑着，香薰机就那么停着。我还以为他趴在桌上睡着了……
+              - type: dialogue
+                speaker: chenmo
+                text: 屏幕黑是因为你 23:45 断了电。断电前的记录，机器可替你存着呢。
+        rules:
+          - statement: c16_t2_s1
+            evidence: c16_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 苍蝇飞不进去？门禁记录显示 22:55 闻歉刷卡进入 1 号舱，之后确实没人再进出——
+                  可 17:32 商谅已经持 H-00 进去换过香薰芯，23:05:10 又进中控室远程强启。你的钥匙拦得住走门的人，拦不住最高权限。
+              - type: narration
+                text: >-
+                  门禁与中控记录投影：17:32 商谅 H-00“设备维护”进入 1 号舱；22:55 闻歉刷卡进入；
+                  23:05:10 商谅 H-00 进入中控室；23:14:50—23:16:30 01 号台远程操作 1 号舱；23:21:40 商谅离开；23:45 包打听开门。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 17:32 商总进去换过芯？我一直以为最高权限只是看报表用的……晚上他人在中控室就能让香薰机喷毒？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你守的是钥匙，人家刷的是最高权限。门锁没坏，权限把毒雾送进了舱。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：17:32 商谅换芯，23:05:10—23:21:40 商谅在中控室，01 号台同期远程强启 1 号舱香薰机。证人继续。
+            wrongText: 门禁显示 17:32 商谅换芯、22:55 后无人进舱、23:05:10—23:21:40 商谅在中控室用 H-00 远程操作。用门禁击穿“没人进得去”。
+            penalty: 1
+          - statement: c16_t2_s2
+            evidence: c16_booth_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 替换芯锁在柜里？现场照片里闻歉双手抓喉，口唇与尸斑呈樱桃红色；
+                  脚边滚着拆开的香薰替换芯，香薰机红灯亮着“沉浸忏悔模式 100%·特浓扩香”，
+                  屏幕停在“第 0 号道歉已生成·零差评”！
+              - type: narration
+                text: >-
+                  1 号道歉舱现场照片投影：闻歉靠在道歉椅上，双手抓喉，口唇呈樱桃红色；
+                  香薰机红灯常亮，屏幕“沉浸忏悔模式 100%·特浓扩香”，雾化口仍有水雾；
+                  地面滚着一只拆开的香薰替换芯，标签被撕去一半；屏幕显示“第 0 号道歉已生成·零差评”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我、我当时只看见他抓着脖子，以为他哮喘犯了……地上那个小罐子我以为是香薰盒，没想到是替换芯！
+              - type: dialogue
+                speaker: chenmo
+                text: 香薰盒不会检出氰化氢，也不会在 23:16:40 把人送走。包队长，那不是香薰盒，是凶器。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉口唇与尸斑樱桃红，现场有拆开的香薰替换芯，香薰机红灯显示 100% 沉浸忏悔。证人继续。
+            wrongText: 现场照片显示闻歉口唇与尸斑樱桃红、双手抓喉、地面有拆开替换芯、香薰机红灯 100% 沉浸忏悔、屏幕显示第 0 号道歉已生成。用照片击穿“嘴唇不红、芯锁柜里”。
+            penalty: 1
+          - statement: c16_t2_s3
+            evidence: c16_aroma_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 香薰机没启动？运行日志写得明明白白：23:14:50 强制开启沉浸忏悔模式，100% 特浓扩香；
+                  23:16:30 开启语音安抚；23:16:40 生命体征报警“呼吸骤停”。屏幕当时就亮着！
+              - type: narration
+                text: >-
+                  《1 号道歉舱香薰机运行日志》投影：22:58 夜间自动道歉模式；23:14:50 强启沉浸忏悔模式 100%；
+                  23:16:30 语音安抚开启；23:16:40 生命体征传感器报警“呼吸骤停”；23:45 包打听手动断电开门。
+              - type: dialogue
+                speaker: baodating
+                emotion: sad
+                text: 我要是 23:16 就看见报警，是不是还能救他……都怪我看见屏幕太花，直接拉了闸。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你拉闸是想救急，不怪你。可机器在断电前已经把 100% 沉浸忏悔记下来了——
+                  有人拿着最高权限，把一舱香雾变成了毒气。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:14:50 香薰机强启 100% 沉浸忏悔，23:16:40 闻歉呼吸骤停。证人继续。
+            wrongText: 运行日志显示 23:14:50 强启 100% 沉浸忏悔、23:16:30 开语音安抚、23:16:40 报警呼吸骤停。用日志击穿“香薰机没启动”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我包打听这回真不是瞎编，我是真没看清嘴唇颜色和替换芯。以后守门不光看锁，还得看老板的维护记录！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传值班主任医正，就初检结论作证。
+      - type: prosecutor
+        speaker: bailu
+        text: 审判长，检方补充提交改装香薰替换芯的检测报告。原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；外壳提取到商谅右手拇指指纹。
+        evidence: c16_aroma_core
+        reopen: true
+      - type: narration
+        text: >-
+          医正走上证人席，手里拿着初检记录单。他今天没有穿白大褂，只穿了一件洗得发灰的衬衫，
+          站定后先看了一眼被告席上的商谅，又迅速移开目光。
+      - type: testimony
+        id: c16_t3
+        title: 医正的证言 · 支气管哮喘急性发作
+        speaker: yizheng
+        health: 4
+        consult: 医正说闻歉 23:58 哮喘死亡、无外伤无中毒、香薰机只是正常忘忧香氛、初检是独立判断。正式尸检、改装替换芯、初检记录单都能拆。
+        statements:
+          - id: c16_t3_s1
+            speaker: yizheng
+            text: 我 23:58 到现场时闻歉已经没有呼吸、口唇发白，就是典型的支气管哮喘急性发作，绝对没有中毒。
+            hint: 正式尸检写明的死亡时间、口唇与尸斑颜色、血氰浓度和气道情况是什么？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 现场没搏斗、没血迹，他双手抓着喉咙，有哮喘病史，按哮喘报最符合流程。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 最符合流程，不一定最符合尸体。医正，你连他口唇是什么颜色都没写进初检？
+          - id: c16_t3_s2
+            speaker: yizheng
+            text: 现场香薰机只是正常忘忧香氛，替换芯里不可能有什么苦杏仁精油，更不可能毒死人。
+            hint: 替换芯里检出了什么？原装编号是什么？外壳有谁的指纹？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我只看了初检记录，香薰机写着“忘忧香氛”，谁知道里面被换成了什么……
+              - type: dialogue
+                speaker: chenmo
+                text: 不知道里面是什么，就敢写“无中毒”？医正，医生写字不能靠猜。
+          - id: c16_t3_s3
+            speaker: yizheng
+            text: 初检记录写得很清楚，我是独立判断，没有人打电话让我怎么写。
+            hint: 初检记录单备注栏写着什么时间、谁来的电话、让怎么写？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我是有执业资格的医生，初检结论当然由我负责。你们不能因为尸检不一样，就怀疑我受人指使。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 我们不怀疑你受人指使，我们只看你亲笔写的备注栏。
+        rules:
+          - statement: c16_t3_s1
+            evidence: c16_autopsy_hcn
+            turnabout: C-R77
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 哮喘？正式尸检报告写得清清楚楚：口唇及尸斑呈樱桃红色，血液氰化物 34.8 μmol/L，
+                  胃内容物毒物阴性，气管支气管无哮喘痉挛，死亡时间 23:16:40，系吸入氰化氢致呼吸中枢麻痹死亡！
+              - type: narration
+                text: >-
+                  《闻歉尸检报告》投影：口唇及尸斑呈樱桃红色；血液氰化物浓度 34.8 μmol/L；
+                  胃内容物毒物筛查阴性、无苦杏仁残渣，说明毒物经呼吸道吸入；气管及支气管未见过敏性痉挛、
+                  黏液栓或哮喘发作改变；肺水肿，心脏无急性梗死；死亡时间 23:16:40。
+                  结论：符合吸入高浓度氰化氢致细胞呼吸缺氧、呼吸中枢麻痹死亡，非支气管哮喘急性发作。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 樱桃红、血氰 34.8……这不是哮喘，是氰化物中毒。我连气道痉挛都没查，只凭“有哮喘史”就写了哮喘。
+                  23:16:40，比初检早了四十一分钟。
+              - type: dialogue
+                speaker: chenmo
+                text: 四十一分钟，足够一个人从 1 号舱走回中控室，也足够一通电话把“他杀”改成“哮喘”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉死亡时间 23:16:40，口唇与尸斑樱桃红、血氰 34.8，系吸入氰化氢死亡，非支气管哮喘急性发作。证人继续。
+            wrongText: 正式尸检显示口唇尸斑樱桃红、血氰 34.8 μmol/L、气道无哮喘痉挛、23:16:40 死亡，系吸入氰化氢致死。用尸检报告击穿“典型哮喘”。
+            penalty: 1
+          - statement: c16_t3_s2
+            evidence: c16_aroma_core
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 正常忘忧香氛？检测报告写得清楚：原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹，外壳提取到商谅右手拇指指纹，同批号苦杏仁精油在录音棚道具柜查获！
+              - type: narration
+                text: >-
+                  改装香薰替换芯检测投影：原装编号 WY-07 忘忧香氛被替换为高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹；外壳提取商谅右手拇指指纹；残余标签与 4 月 8 日 17:32
+                  “1 号舱香薰机维护更换”记录对应；同批号精油领用登记残痕“领用人：商”。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 苦杏仁精油……我要是闻到那股味，看一眼樱桃红，就该知道不是哮喘。可商总在门口朝我摆手，
+                  让我“先按哮喘报，樱桃红和香薰芯别写”……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他摆一次手，你就把氰化氢写成“哮喘发作”？医正，医生的笔不能这么听人摆布。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：1 号舱香薰替换芯被换成苦杏仁精油，检出氰化氢，外壳有商谅指纹。证人继续。
+            wrongText: 替换芯检测显示原装 WY-07 被换成高浓度苦杏仁精油、检出氰化氢，卡扣二次拆装、外壳有商谅指纹。用改装替换芯击穿“正常忘忧香氛”。
+            penalty: 1
+          - statement: c16_t3_s3
+            evidence: c16_autopsy_initial
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: hold_it
+                text: 独立判断？初检记录单备注栏是你亲笔写的：“23:52 商总来电，先按哮喘报，
+                  发布会后再说；樱桃红和香薰芯别写。”这叫你独立判断？
+              - type: narration
+                text: >-
+                  《闻歉初检记录单》投影：诊断“支气管哮喘急性发作”，死亡时间“23:58”；
+                  备注栏手写“23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写”，签名医正。
+                  与正式尸检 23:16:40 氰化氢吸入死亡结论不符。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 那通电话是 23:52 打来的……我还没写完初检，商总就说发布会不能出岔子，
+                  让我先按哮喘报，等发布会结束再补尸检。我、我照写了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：医正初检“哮喘”结论系 23:52 接商谅电话后按指示填写，与正式尸检不符。证人继续。
+            wrongText: 初检记录单备注栏写明“23:52 商总来电，先按哮喘报”，医正签名，与正式尸检矛盾。用初检单击穿“独立判断无人指使”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我愿当庭作废初检单，并接受执业调查。是我把医生的笔借给了权力。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传第 0 号道歉的“见证人”老K与王老板。
+      - type: narration
+        text: >-
+          老K和王老板一起走上证人席。老K手里还拎着剧场道具清单，王老板则捏着一袋刚出炉的奶油泡芙。
+          两人互相看了一眼，异口同声地表示：第 0 号道歉是他们 22:50 亲手见证的，绝对错不了。
+      - type: testimony
+        id: c16_t4
+        title: 老K与王老板的证言 · 第 0 号道歉是我们亲手见证的
+        speaker: laok
+        health: 4
+        consult: 老K与王老板说 22:50 在 1 号道歉舱见证闻歉亲口录第 0 号道歉，签名和声音都真。第 0 号道歉、预录“我认错”素材、道歉视频登记册都能拆。
+        witnesses:
+          - { id: laok, name: 老K }
+          - { id: wanglaoban, name: 王老板 }
+        statements:
+          - id: c16_t4_s1
+            speaker: laok
+            witness: laok
+            text: 22:50 我和王老板在 1 号道歉舱见证了闻歉亲口录下第 0 号道歉，见证人签名栏就是我们俩的名字！
+            hint: 第 0 号道歉电子水印生成时间是多少？老K与王老板几点刷卡离开？闻歉几点进 1 号舱？
+            reactions:
+              - { speaker: wanglaoban, text: 对，我亲手签的见证人，签完字我们还赶着回去做清明青团呢！ }
+            press:
+              - type: dialogue
+                speaker: laok
+                emotion: normal
+                text: 我们剧场和王老板的面包房为了祭祖供品摆盘吵了几天，闻先生让我们先录体验道歉、再签见证，
+                  签完我们还赶着回去排练清明短剧呢。
+              - type: dialogue
+                speaker: chenmo
+                text: 赶着回去排练，22:40:20 就走了。可第 0 号道歉的水印显示 23:38:50 才生成——
+                  你们俩是隔空见证的？再说闻歉 22:55 才进的 1 号舱。
+          - id: c16_t4_s2
+            speaker: wanglaoban
+            witness: wanglaoban
+            text: 第 0 号道歉里“我认错，我道歉，代歉科技零差评”是闻歉亲口说的，音视频都是真的，签名也是我们亲手签的。
+            hint: 预录视频是什么时候创建的？画面里有真实人物吗？音轨是怎么来的？见证人签名从哪复制？
+            reactions:
+              - { speaker: laok, text: 对，那段“我认错”视频里声音就是闻先生，见证人签名也清清楚楚！ }
+            press:
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: sweat
+                text: 我们自己的体验道歉里确实说了“我认错”……可第 0 号道歉是闻先生的，我们没听清他念什么就签字了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没听清就签字，签名还被系统复制到第 0 号道歉后面。王老板，你签的是自己的体验道歉，
+                  不是替闻歉承认“伪造零差评、栽赃代歉科技”。
+          - id: c16_t4_s3
+            speaker: laok
+            witness: laok
+            text: 我们录完自己的体验道歉就走了，后面系统自动生成什么第 0 号补充视频，我们根本不知道，那跟我们没关系。
+            hint: 道歉视频登记册里正常道歉几条？第 0 号怎么来的？见证人签名复制自哪两份？
+            reactions:
+              - { speaker: wanglaoban, text: 对，后面的事我们真不知道！我们连第 0 号内容都没细看。 }
+            press:
+              - type: dialogue
+                speaker: laok
+                emotion: normal
+                text: 我们只录了一份自己的体验道歉，后头什么第 0 号，我一概不知。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你们是不知道，可系统拿你们的名字又“见证”了一份第 0 号。老K，你们录的不是一份道歉，
+                  是一套自动造假模板的第一页。
+        rules:
+          - statement: c16_t4_s1
+            evidence: c16_zero_apology
+            turnabout: C-R78
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 22:50 当场见证？第 0 号道歉的电子水印写着生成时间 23:38:50，落款时间却倒退成 22:50！
+                  门禁记录显示，你们 22:40:20 已经刷卡离开，闻歉 22:55 才进的 1 号舱！
+              - type: narration
+                text: >-
+                  《第 0 号道歉视频》投影：落款“4 月 8 日 22:50 本人亲口录制”；
+                  系统水印“文件生成时间 23:38:50”；语音来源“4 月 2 日声纹校准样本与通用悔过模板拼接”；
+                  见证人签名复制自第 2 号、第 5 号体验道歉；闻歉备注栏“我未确认，自动生成”。
+                  门禁记录：老K、王老板 22:40:20 已离开；闻歉 22:55 才进入 1 号舱。
+              - type: dialogue
+                speaker: laok
+                emotion: shock
+                text: 23:38:50？我们那时候都在剧场搬道具了，谁还在舱里见证啊！而且 22:50 闻先生根本还没进 1 号舱！
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: shock
+                text: 我 22:40 就回去揉青团面了，手上全是糯米粉，哪有空签什么第 0 号道歉！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号道歉生成于 23:38:50，晚于老K、王老板离开 58 分钟，也晚于闻歉死亡 22 分钟，非现场录制。证人继续。
+            wrongText: 第 0 号道歉水印生成于 23:38:50，而老K、王老板 22:40:20 已离开、闻歉 22:55 才进 1 号舱，22:50 不可能现场录制。用道歉与门禁击穿“亲手见证”。
+            penalty: 1
+          - statement: c16_t4_s2
+            evidence: c16_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 现场录制？这段视频原名叫《声明-我认错-通用素材.mp4》，4 月 8 日 21:10 就创建好了！
+                  画面是通用道歉舱空景与数字人剪影，没有真实人物，音轨是合成配音“我道歉，我认错，代歉科技零差评”！
+              - type: narration
+                text: >-
+                  悔过云素材库投影：文件“声明-我认错-通用素材.mp4”，创建时间 4 月 8 日 21:10；
+                  画面为通用道歉舱空景与数字人剪影、无真实人物；音轨“我道歉，我认错，代歉科技零差评”为合成配音；
+                  23:38:50 被自动插入第 0 号道歉视频及发布会演示页；见证人签名复制自第 2、5 号体验道歉。
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: shock
+                text: 21:10 就准备好了？那比我们录体验道歉还早！原来这“我认错”是提前拼好的假声！
+              - type: dialogue
+                speaker: chenmo
+                text: 你们 22:20 录的是真体验道歉，但第 0 号道歉上的“我认错”和见证人签名，
+                  是有人从素材库和你们的体验道歉里剪下来贴上去的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号道歉所附“我认错”音视频系 21:10 预录通用素材，音画均为合成，非现场录制。证人继续。
+            wrongText: 预录素材 21:10 创建，画面为数字人剪影、合成配音，见证人签名复制自第 2、5 号体验道歉。用预录视频击穿“闻歉亲口说、签名亲手签”。
+            penalty: 1
+          - statement: c16_t4_s3
+            evidence: c16_apology_registry
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 你们不知道，机器可全记着。道歉视频登记册里正常编号只有 13 条，最上面多出一行“第 0 号·道歉人闻歉”；
+                  见证人签名复制自第 2 号、第 5 号体验道歉，录制时间写 22:50，生成时间却是 23:38:50！
+              - type: narration
+                text: >-
+                  《悔过云道歉视频登记册》投影：正常编号第 1—13 号，均为市民本人现场录制；
+                  第 0 号“道歉人闻歉·见证人老K、王老板·录制时间 22:50”；
+                  页脚水印生成时间 23:38:50；备注“见证人签名复制自第 2 号、第 5 号体验道歉，非本人现场签署”。
+              - type: dialogue
+                speaker: laok
+                emotion: angry
+                text: 十三条真道歉加一条第 0 号？拿我们俩的名字当模板，替一个已经走了的人一键生成道歉？这也叫悔过？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 这不叫悔过，这叫批量生产“我认错”。闻歉不肯认，所以有人让他永远开不了口。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：悔过云另有 13 条真实道歉，第 0 号系自动生成，见证人签名复制自体验道歉。证人继续。
+            wrongText: 登记册显示 13 条真实道歉外多出第 0 号，生成于 23:38:50，见证人签名复制自第 2、5 号体验道歉。用登记册击穿“后面的事不知道”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: wanglaoban
+            emotion: sweat
+            text: 麦律师，我们自己的体验道歉到底算不算数？我可不想回去被老K说我连道歉都跟系统拼单！
+          - type: dialogue
+            speaker: laok
+            emotion: angry
+            text: 不算的肯定得重录！明天我就把剧场道具清单贴到悔过云门口，让全城看看这“一键道歉”有多离谱！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传声纹主管聂声就夜间模式接受补充询问。
+      - type: narration
+        text: >-
+          聂声重新走上证人席。这一次她没有拿平板，双手交叠放在身前，指尖因为用力而发白。
+          旁听席上有人举起“道歉要本人开口”的纸牌，她看了一眼，又迅速低下头。
+      - type: testimony
+        id: c16_t5
+        title: 聂声的更新证言 · 我只是按流程开了夜间道歉
+        speaker: niesheng
+        health: 4
+        consult: 聂声仍说夜间道歉是正常自检、没收到指示、自己一直在中控室复核设备。她的手机短信、后台日志和门禁记录都能拆，迫使她承认商谅指使。
+        statements:
+          - id: c16_t5_s1
+            speaker: niesheng
+            text: 我 22:58 把 1 号舱切到夜间自动道歉，是正常设备自检，没收到任何人的指示。
+            hint: 聂声手机里 23:00 商谅发来的短信写了什么？让她把 1 号舱切到什么模式？
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 夜间模式本来就是声纹主管账号的常规操作，我每天都要切，不需要谁批准。
+              - type: dialogue
+                speaker: chenmo
+                text: 每天都要切，偏偏这一晚切完就有人死了。聂声，常规操作不会挑着 23:00 来一条短信。
+          - id: c16_t5_s2
+            speaker: niesheng
+            text: 聂声账号 NS-07 的操作都是系统自动记录，我根本没碰过中控台。
+            hint: 悔过云后台日志里 NS-07 几点切换了哪个舱？中控室 01 号台是谁的登录？
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sweat
+                text: 账号是系统自动登录的！我只是站在旁边，可能是机器误识别了我的工牌……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 误识别能精准切到 1 号舱夜间模式，还能在 23:00 收到“别留人工确认”的短信？
+          - id: c16_t5_s3
+            speaker: niesheng
+            text: 我昨晚一直在中控室复核音轨，商总去没去中控室、有没有碰 H-00，我完全不知道。
+            hint: 门禁记录显示商谅几点进入中控室、几点离开？他离开时聂声在做什么？
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 我戴着耳机核对发布会议程，没注意旁边。商总走没走，我真的不知道。
+              - type: dialogue
+                speaker: chenmo
+                text: 你戴着耳机，却能替他记清“一直在中控室复核音轨”。聂声，你的耳机还会传话？
+        rules:
+          - statement: c16_t5_s1
+            evidence: c16_niesheng_phone
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没收到指示？你手机里 23:00 商谅的短信写着：“把 1 号舱切到夜间自动道歉模式，
+                  别留人工确认，第 0 号视频我来生成。闻歉要是问，就说系统自检。”23:24 又让你统一口径，
+                  香薰芯的事一个字别提，樱桃红更不许说！
+              - type: narration
+                text: >-
+                  聂声手机短信投影：23:00 商谅“把 1 号舱切到夜间自动道歉模式，别留人工确认，第 0 号视频我来生成。
+                  闻歉要是问，就说系统自检。”23:24 商谅“今晚你只说我一直在中控室复核音轨，
+                  香薰芯的事你一个字都别提，樱桃红更不许说。”发送基站：代歉科技悔过云中控室。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: 我……是商总发的。23:00 他让我切模式，说发布会前要跑一遍“无人工”流程，
+                  让我把人工确认关掉。23:24 又让我咬死他在中控室复核音轨。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 无人工流程，就是没有道歉人、没有确认、没有阻拦。聂声，你关掉的不是确认键，是闻歉的活路。
+              - type: update_testimony
+                message: 证词已更新：聂声承认按商谅短信切换夜间道歉并统一口径，请回头复查新的句子。
+                recheck: [c16_t5_s1, c16_t5_s2, c16_t5_s3]
+                replace:
+                  - id: c16_t5_s1
+                    text: 23:00 我收到商总短信，是他让我把 1 号舱切到夜间自动道歉模式，别留人工确认，说第 0 号视频他来生成。
+                add:
+                  - id: c16_t5_s4
+                    speaker: niesheng
+                    witness: niesheng
+                    text: 商总还让我咬死他一直在中控室复核音轨，香薰芯和樱桃红的事一个字都别提。我照做了，因为他说不照做就停我的账号。
+                rules:
+                  - statement: c16_t5_s4
+                    evidence: c16_aroma_log
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 让你统一口径，是因为他知道自己 23:14:50 在中控室做了什么。
+                          香薰机日志记着 H-00 强启 100% 沉浸忏悔，23:16:40 报警“呼吸骤停”，01 号台就在中控室！
+                      - type: narration
+                        text: >-
+                          《1 号道歉舱香薰机运行日志》再次投影：22:58 夜间自动道歉模式；
+                          23:14:50 H-00 强制开启沉浸忏悔模式 100% 特浓扩香；23:16:30 语音安抚模块开启；
+                          23:16:40 生命体征传感器报警“呼吸骤停”；01 号台正是中控室内唯一登录 H-00 的终端。
+                      - type: dialogue
+                        speaker: niesheng
+                        emotion: sad
+                        text: 他让我切模式、关确认，又让我说谎。我当时就该知道，那不是验收，是杀人。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：聂声受商谅短信指使切换夜间道歉、关闭人工确认并统一口径。证词更新在案。
+                    wrongText: 香薰机日志显示 23:14:50 H-00 在 01 号台强启 100% 沉浸忏悔、23:16:40 呼吸骤停，聂声按商谅短信切夜间模式并统一口径。用运行日志击穿新证言。
+                    penalty: 1
+          - statement: c16_t5_s2
+            evidence: c16_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没碰过中控台？后台日志第一行就是 22:58 你的账号 NS-07 将 1 号道歉舱切换为夜间自动道歉模式，
+                  登录终端就在中控室！账号不会自己长脚走过去按鼠标。
+              - type: narration
+                text: >-
+                  后台日志操作链投影：22:58:10 NS-07 登录中控室 02 号台，切换 1 号舱夜间自动道歉模式；
+                  22:58:42 关闭人工确认；23:00 商谅短信到达；23:14:50 起 01 号台 H-00 强制开启沉浸忏悔。
+              - type: dialogue
+                speaker: niesheng
+                emotion: sweat
+                text: 是我切的……我关了人工确认。商总说发布会要展示“全自动”，让我别走正常确认流程。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58 聂声账号 NS-07 在中控室切换夜间模式并关闭人工确认。证人继续。
+            wrongText: 后台日志显示 22:58 NS-07 登录中控室切换 1 号舱夜间道歉并关闭人工确认。用后台日志击穿“账号自动记录、我没碰过”。
+            penalty: 1
+          - statement: c16_t5_s3
+            evidence: c16_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 不知道他在哪？门禁记录：23:05:10 商谅持 H-00 进入中控室，23:21:40 离开。
+                  这十六分半钟，他就站在离你不到三米的 01 号台前！
+              - type: narration
+                text: >-
+                  中控室门禁记录投影：23:05:10 商谅 H-00 进入中控室；23:05:20—23:21:30 01 号台 H-00 在线；
+                  23:14:50 强启 1 号舱 100% 沉浸忏悔；23:16:40 生命体征报警；23:21:40 商谅离开；23:22 缓存被清理。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: 他就站在 01 号台前……我戴着耳机，可我看得见监控画面。他走的时候还拍了一下我的肩，
+                  说“今晚你什么都不知道”。
+              - type: dialogue
+                speaker: chenmo
+                text: 拍肩不是安慰，是提醒你闭嘴。聂声，你现在想起来了？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:05:10—23:21:40 商谅在中控室，聂声当时也在中控室。证人继续。
+            wrongText: 门禁显示商谅 23:05:10 进入中控室、23:21:40 离开，01 号台同期被 H-00 使用。用门禁击穿“不知道他去没去”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: niesheng
+            emotion: sad
+            text: 审判长，我把知道的全说了。是我关掉了人工确认，可我真的不知道替换芯里被换成了苦杏仁精油……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传录音棚保洁陶姨再次作证。
+      - type: narration
+        text: >-
+          陶姨把买菜记事本放在证人台上，又看了一眼旁听席里的街坊。她张了张嘴，先说的却还是
+          “我什么都不知道”。麦秆没有催她，只把第 0 号道歉复印件轻轻推到她面前。
+      - type: testimony
+        id: c16_t6
+        title: 陶姨的更新证言 · 第 0 号道歉是闻歉自己弄的
+        speaker: taoyi
+        health: 4
+        consult: 陶姨仍说闻歉只提过累、没交给她东西、22:50 已回家。她的记事本、第 0 号道歉都能拆，迫使她说出闻歉托付。
+        statements:
+          - id: c16_t6_s1
+            speaker: taoyi
+            text: 闻先生昨晚只说自己累，从没提过什么系统会自己生成道歉，也没把什么东西交给我。
+            hint: 陶姨记事本 22:50 条目写着闻歉说了什么？本子里夹着什么？
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: normal
+                text: 我们就是聊了几句家常，我劝他早点回家喝汤，他说发布会还要忙。别的真没有。
+              - type: dialogue
+                speaker: chenmo
+                text: 聊家常会聊到“第 0 号道歉”和“零点发布会拆香薰芯”？陶姨，你的家常记得挺专业。
+          - id: c16_t6_s2
+            speaker: taoyi
+            text: 我就是个保洁，悔过云的事轮不到我插嘴，闻先生的道歉视频我碰都没碰过。
+            hint: 第 0 号道歉复印件哪里来的？道歉人是谁？内容是什么？
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 我哪敢碰悔过云的东西？我就是个打扫录音棚的，平时连道歉舱门都不进。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你没碰悔过云，可闻歉把第 0 号道歉复印件交给了你。他不交给别人，是因为他知道你一定会留着。
+          - id: c16_t6_s3
+            speaker: taoyi
+            text: 昨晚 22:50 我早就回家给儿子做饭了，根本没在悔过云见过闻先生。
+            hint: 陶姨记事本 22:50 写着她在哪里、见了谁、听到了什么？
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sweat
+                text: 我、我记错了？人上了年纪，时间记不清。反正我没看见什么道歉，也没听见什么香薰芯……
+              - type: dialogue
+                speaker: chenmo
+                text: 记不清时间，却记得清清楚楚“没有道歉、没有香薰芯”。陶姨，你记得比谁都清楚。
+        rules:
+          - statement: c16_t6_s1
+            evidence: c16_taoyi_note
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 没提过？你的记事本 22:50 条目写着：“闻先生说系统会替活人甚至替死人自动生成道歉，
+                  第 0 号连他的声音都是拼的；今晚他要守着录下来，明天 00:00 发布会当众拆香薰芯。”
+              - type: narration
+                text: >-
+                  陶姨记事本投影：4 月 8 日 22:50 条目完整记录闻歉的话——
+                  系统会替活人甚至死人自动生成道歉视频，第 0 号连声音都是拼的；闻歉要守夜录下，
+                  发布会当众拆香薰芯；并托陶姨保管第 0 号道歉复印件，“要是他出事，就交给麦律师”。
+              - type: dialogue
+                speaker: taoyi
+                emotion: shock
+                text: 我写的……是我写的。我怕他们说我多管闲事，怕录音棚把我辞了，
+                  可闻先生明明把最要紧的东西交给了我。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你记下的不是多管闲事，是闻歉留给法庭的遗言。
+              - type: update_testimony
+                message: 证词已更新：陶姨承认闻歉 22:50 已告知第 0 号道歉会自己生成并托付复印件，请回头复查新的句子。
+                recheck: [c16_t6_s1, c16_t6_s2, c16_t6_s3]
+                replace:
+                  - id: c16_t6_s1
+                    text: 闻先生 22:50 告诉我系统会替人自动生成道歉、第 0 号连声音都是拼的，还托我保管复印件，说要是我出事就交给麦律师。
+                add:
+                  - id: c16_t6_s4
+                    speaker: taoyi
+                    witness: taoyi
+                    text: 牛皮纸袋里是第 0 号道歉复印件，我把它夹在记事本里藏了一夜。我因为怕商总，才一直不敢交出来。
+                rules:
+                  - statement: c16_t6_s4
+                    evidence: c16_zero_apology
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 你藏的不是一份复印件，是闻歉被伪造的“认罪书”。
+                          第 0 号道歉水印生成时间 23:38:50，比闻歉死亡晚 22 分钟！
+                      - type: narration
+                        text: >-
+                          《第 0 号道歉视频》与复印件并列投影：道歉人闻歉，见证人老K、王老板，
+                          内容称闻歉长期伪造零差评、栽赃代歉科技，向商谅及全体市民道歉；水印生成时间 23:38:50；
+                          闻歉备注栏“我未确认，自动生成”。
+                      - type: dialogue
+                        speaker: taoyi
+                        emotion: sad
+                        text: 闻先生要替全城揭穿他们，最后被人用一份假道歉说成“自己认罪”。
+                          审判长，我错了，我不该因为害怕就把本子藏起来。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：陶姨交出的记事本与第 0 号道歉印证闻歉死亡后自动生成道歉。证词更新在案。
+                    wrongText: 第 0 号道歉水印生成于 23:38:50，晚于闻歉死亡 22 分钟，内容为闻歉“认罪”，与陶姨记事本一致。用第 0 号道歉击穿新证言。
+                    penalty: 1
+          - statement: c16_t6_s2
+            evidence: c16_zero_apology
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没碰过？第 0 号道歉复印件就在你记事本里夹着！道歉人闻歉，见证人老K、王老板，
+                  内容说闻歉“长期伪造零差评、栽赃代歉科技”，生成时间 23:38:50——这不是悔过，是有人替闻歉写的认罪书。
+              - type: narration
+                text: >-
+                  《第 0 号道歉视频》投影：道歉人闻歉，见证人老K、王老板，落款 22:50；
+                  内容称闻歉“长期伪造零差评、栽赃代歉科技”，向商谅及全体市民道歉；
+                  语音来源“4 月 2 日声纹校准样本与通用悔过模板拼接”；见证人签名复制自第 2、5 号体验道歉。
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 是闻先生塞给我的……他说他信不过别人，就信我这个老太婆不会把本子扔了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：陶姨持有第 0 号道歉复印件。证人继续。
+            wrongText: 第 0 号道歉令闻歉“认罪”，生成于 23:38:50，复印件就在陶姨记事本中。用第 0 号道歉击穿“没碰过道歉”。
+            penalty: 1
+          - statement: c16_t6_s3
+            evidence: c16_taoyi_note
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 早就回家了？记事本 22:50 明确写着你还在悔过云，闻歉亲手把第 0 号道歉复印件交给你。
+                  你 22:50 见了他，23:30 才离开，对不对？
+              - type: narration
+                text: >-
+                  悔过云大厅门禁与记事本并排投影：陶姨 22:25 刷卡进入、23:30 离开；
+                  记事本 22:50 条目完整记录闻歉托付第 0 号道歉复印件及“若我出事交给麦律师”。
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 对，我 23:30 才走。回家以后一晚上没睡着，听见闻先生出事，我更不敢把本子拿出来……
+              - type: dialogue
+                speaker: chenmo
+                text: 你怕，是因为知道有人不想让这本子见光。现在它见光了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：陶姨 22:50 在悔过云接收闻歉托付的第 0 号道歉复印件，23:30 离开。证人继续。
+            wrongText: 记事本 22:50 条目与门禁记录证明陶姨 22:50 仍在悔过云并接收闻歉托付。用记事本击穿“早已回家”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: taoyi
+            emotion: sad
+            text: 审判长，我老太婆胆子小，可我今天把话放这儿：闻先生不是哮喘，是有人不让他拆香薰芯。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传悔过云数据记录员小录，就后台日志与预录画面作证。
+      - type: narration
+        text: >-
+          小录抱着一摞后台日志打印件走上证人席，最上面那张还热着。他把打印件放下，
+          又从包里掏出硬盘：“镜像我带来了，谁删过、谁改过，都在里面。”
+      - type: testimony
+        id: c16_t7
+        title: 小录的证言 · 后台不会撒谎
+        speaker: xiaolu
+        health: 4
+        consult: 小录说后台只有自检、没有强制沉浸忏悔，第 0 号“我认错”是现场录制，电子悔过徽章只是普通纪念章。后台日志、预录素材、电子悔过徽章都能拆。
+        statements:
+          - id: c16_t7_s1
+            speaker: xiaolu
+            text: 悔过云后台只有系统自检记录，没有谁强制强启沉浸忏悔，更不可能远程操作。
+            hint: 23:14:50 后台记录了什么？由哪个账号发起？操作终端定位在哪里？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 后台日志我都看了，22:58 以后全是系统自检，没看到任何人工强制指令。
+              - type: dialogue
+                speaker: chenmo
+                text: 没看到人工指令，是因为你只看被清理过的表层日志。镜像里的 01 号台可没被清掉。
+          - id: c16_t7_s2
+            speaker: xiaolu
+            text: 第 0 号道歉所附“我认错”音视频是 22:50 现场录制的，人物、声音、见证人都是真的。
+            hint: 预录视频的创建时间是多少？画面里有真实人物吗？音轨是怎么合成的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 附件里那段“我认错”视频有闻老师的声音，还有见证人签名，怎么看都是现场生成的……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 现场生成的画面，会连一个真人都没有、只剩数字人剪影？小录，你再看看文件属性。
+          - id: c16_t7_s3
+            speaker: xiaolu
+            text: 闻歉那枚电子悔过徽章？那只是枚普通纪念章，没有录音功能，早就坏了。
+            hint: 徽章背面刻着什么？封条是否完整？离线缓存能录多久？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 那就是枚发布会签到纪念章。道歉视频都走悔过云，谁会用徽章录音？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 悔过云会被删，徽章不会。闻歉特意戴着它，就是防着有人删记录。
+        rules:
+          - statement: c16_t7_s1
+            evidence: c16_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没有强制强启？镜像日志写得清清楚楚：23:14:50 H-00 强制开启 1 号舱沉浸忏悔模式 100%；
+                  23:16:30 开启语音安抚模块；23:16:40 生命体征报警；操作终端就是中控室 01 号台！
+              - type: narration
+                text: >-
+                  悔过云后台镜像投影：22:58 NS-07 切换夜间模式；23:14:50 H-00 强制开启沉浸忏悔模式 100% 苦杏仁精油特浓扩香；
+                  23:16:30 H-00 开启语音安抚模块；23:16:40 生命体征报警“呼吸骤停”；23:22 缓存被清理但镜像留存；
+                  23:38:50 自动生成第 0 号道歉视频。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 镜像里真的有 23:14:50 强启 100%……我只看表层日志，还以为是系统自检。
+                  难怪 23:22 有人急着清缓存，他删的就是这几行！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：后台镜像显示 23:14:50 H-00 在 01 号台强启 100% 沉浸忏悔，23:16:40 闻歉呼吸骤停。证人继续。
+            wrongText: 后台镜像显示 23:14:50 H-00 强启 100% 沉浸忏悔、23:16:30 开语音安抚、23:16:40 呼吸骤停，操作终端为 01 号台。用后台日志击穿“只有自检”。
+            penalty: 1
+          - statement: c16_t7_s2
+            evidence: c16_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 现场录制？这段视频原名《声明-我认错-通用素材.mp4》，创建时间 4 月 8 日 21:10，
+                  比闻歉进 1 号舱还早一个多小时！画面是通用空景和数字人剪影，声音是合成配音！
+              - type: narration
+                text: >-
+                  预录素材属性投影：创建时间 4 月 8 日 21:10；原名“声明-我认错-通用素材.mp4”；
+                  画面为通用道歉舱空景与数字人剪影、无真实人物；音轨为合成配音“我道歉，我认错，代歉科技零差评”；
+                  23:38:50 自动插入第 0 号道歉及发布会演示页。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 我……我以为附件是现场生成的。21:10 就做好“我认错”，他们从一开始就打算用假画面交差。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以闻歉怎么死的不重要，重要的是发布会里必须“零差评”。人命成了视频素材的附件。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号道歉所附“我认错”视频系 21:10 预录通用素材，非现场录制。证人继续。
+            wrongText: 预录视频 21:10 创建，原名通用素材，画面为数字人剪影、合成配音，23:38:50 插入第 0 号道歉。用预录素材击穿“现场录制”。
+            penalty: 1
+          - statement: c16_t7_s3
+            evidence: c16_apology_badge
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 普通纪念章？徽章背面刻着“防篡改录音徽章·离线缓存最后 1.6 秒”，封条完整未拆！
+                  它不是纪念章，是闻歉随身带着的最后一名证人。
+              - type: narration
+                text: >-
+                  闻歉电子悔过徽章投影：背面“防篡改录音徽章·离线缓存最后 1.6 秒”，封条完整；
+                  内置离线芯片，可记录音频、气味与身体感受数据；无需联网，悔过云无法远程删除。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 离线缓存 1.6 秒……悔过云删得掉日志，删不掉这枚徽章。闻老师早就防着这一手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他知道有人会删记录，所以把最后 1.6 秒留在了自己胸口。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉电子悔过徽章为封条完整的离线录音装置，缓存最后 1.6 秒。证人继续。
+            wrongText: 徽章背面刻有“防篡改录音徽章·离线缓存最后 1.6 秒”，封条完整，不受悔过云删除影响。用徽章击穿“只是纪念章”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，我申请将后台镜像与素材库原件一并封存。这次我不会再只看表层日志了。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。本庭今日已确认：17:32 香薰芯被换，23:14:50 远程强启 100% 沉浸忏悔；闻歉死于氰化氢吸入；第 0 号道歉系死后自动生成。
+      - type: choice
+        prompt: 【B14 法官提问】1 号舱没有外伤，闻歉真正的死因是什么？
+        penalty: 1
+        options:
+          - text: 商谅 17:32 将 1 号舱香薰替换芯换成高浓度苦杏仁精油，23:14:50 用 H-00 远程强启 100% 沉浸忏悔，闻歉吸入氰化氢致呼吸中枢麻痹，23:16:40 死亡
+            correct: true
+            steps:
+              - type: narration
+                text: >-
+                  回答正确。合议记录：闻歉死亡时间 23:16:40，口唇及尸斑樱桃红、血氰 34.8 μmol/L、气道无哮喘痉挛；
+                  1 号舱替换芯原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢，外壳有商谅指纹；
+                  23:14:50 H-00 强启 100% 沉浸忏悔，23:16:40 生命体征报警“呼吸骤停”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认被告方意见：闻歉系吸入苦杏仁精油雾化产生的氰化氢死亡，非支气管哮喘急性发作。
+          - text: 闻歉长期熬夜，支气管哮喘急性发作死亡
+            correct: false
+            wrongText: 正式尸检显示口唇与尸斑樱桃红、血氰 34.8 μmol/L、气道无哮喘痉挛，系氰化氢吸入致死。再想想替换芯里的苦杏仁精油与 H-00 强启的 100% 沉浸忏悔。
+          - text: 夜间模式道歉椅机械故障，夹住闻歉颈部导致窒息
+            correct: false
+            wrongText: 尸检颈部无受压痕迹，口唇樱桃红、血氰 34.8；1 号舱替换芯检出氰化氢，香薰机日志显示 23:14:50 强启 100% 沉浸忏悔。凶器是毒香雾，不是道歉椅夹伤。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 本庭宣布休庭。明日继续审理：H-00 远程轨迹、预录“我认错”素材、商谅的动机，以及第 0 号道歉的最后 1.6 秒。
+      - type: goto
+        scene: c16_trial_day2
+
+  - id: c16_trial_day2
+    title: 第十六章·悔过云法庭第 2 天：最后 1.6 秒
+    background: bg_c9_final_court
+    day: 37
+    location: 回声市·悔过云法庭
+    music: trial_tension
+    turnabout: C-R80
+    steps:
+      - type: narration
+        text: >-
+          【第十六章·悔过云法庭第 2 天】4 月 10 日 09:00，悔过云法庭继续开庭。
+          法庭外的巨幅“零差评”海报已被市民用便利贴贴满：“道歉可以一键传，认错不能替我点。”
+          那只从 1 号舱拆下的香薰机与替换芯摆在中央证物台，红灯照片立在旁边，像一枚被按停的印章。
+          旁听席上，陶姨把买菜记事本端端正正放在膝头；聂声坐在证人候场区，手里不再拿平板。
+          商谅依旧穿酒红西装，只是胸前的“一键道歉”金徽章歪了一点。
+      - type: narration
+        text: >-
+          开庭前，小柯把闻歉的电子悔过徽章放在证人席旁的读取器上。读取器红灯亮了一下，
+          又暗下去，像有人在很远的地方轻轻吸了一口气。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 现在继续开庭。昨日已确认：17:32 香薰芯被换，23:14:50 H-00 远程强启 100% 沉浸忏悔，闻歉死于氰化氢吸入。
+          今日审理三项：苦杏仁精油来源与死亡时间、H-00 行动轨迹、商谅的动机与最后 1.6 秒。
+      - type: dialogue
+        speaker: shangliang
+        emotion: normal
+        text: 审判长，我尊重法庭，但请别把系统故障夸大成杀人。悔过云每天录制几百条道歉，
+          香薰机浓度不稳、闻歉恰好哮喘发作，都可能只是基层操作疏漏。我身为 CEO，负领导责任，但不负杀人责任。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 领导责任不会让一个人 17:32 持 H-00 进 1 号舱换芯、23:05 又进中控室按 01 号台。
+          传声纹主管聂声与录音棚保洁陶姨。
+      - type: narration
+        text: >-
+          聂声和陶姨一同走上证人席。聂声的手一直攥着衣角，陶姨则把记事本摆得端端正正，
+          像放下一份迟到的证词。
+      - type: testimony
+        id: c16_t8
+        title: 聂声与陶姨的证言 · 香薰替换芯锁在柜里没动过
+        speaker: niesheng
+        health: 4
+        consult: 聂声说替换芯锁柜没改装、说明书没写苦杏仁会伤人；陶姨说商总整晚在办公室。改装替换芯、门禁记录、说明书都能拆。
+        witnesses:
+          - { id: niesheng, name: 聂声 }
+          - { id: taoyi, name: 陶姨 }
+        statements:
+          - id: c16_t8_s1
+            speaker: niesheng
+            witness: niesheng
+            text: 中控室柜子里的香薰替换芯一直是普通 WY-07 忘忧香氛，没人拆过，更不可能换成什么苦杏仁精油。
+            hint: 替换芯里检出了什么？原装编号是什么？外壳有谁的指纹？卡扣有什么痕迹？
+            reactions:
+              - { speaker: taoyi, text: 替换芯我平时都不碰，那是他们声纹主管的东西…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 说明书上写 WY-07 忘忧香氛，平时就放一点柔香，怎么可能毒死人。我每次盘点都核对，不可能被换。
+              - type: dialogue
+                speaker: chenmo
+                text: 说明书标 WY-07，替换芯里却检出苦杏仁精油和氰化氢。聂声，你盘点的是说明书，还是芯？
+          - id: c16_t8_s2
+            speaker: taoyi
+            witness: taoyi
+            text: 我没看见商总进 1 号舱，他整晚都在办公室准备发布会讲稿，还让我送过一杯润喉茶。
+            hint: 门禁记录里商谅 17:32 去了哪里？23:05:10 又进了哪里、几点离开？
+            reactions:
+              - { speaker: niesheng, text: 对，商总一直在办公室，我是中控室值守的，最清楚…… }
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: normal
+                text: 23:20 以后商总从办公室出来，还安慰我们说“这是系统意外，别慌”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他从办公室出来安慰你们？门禁记录可不是这么写的。陶姨，你看见的是他“出来”，
+                  没看见他下午进 1 号舱、晚上进中控室的那些时间。
+          - id: c16_t8_s3
+            speaker: niesheng
+            witness: niesheng
+            text: 说明书只写了沉浸忏悔是普通提神功能，没写会伤人，更没写哮喘病人不能靠近。
+            hint: 说明书正常香氛浓度多少？H-00 能强启到什么模式？警告栏怎么写？
+            reactions:
+              - { speaker: taoyi, text: 我连说明书都没看过，哪知道什么苦杏仁不苦杏仁…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sweat
+                text: 说明书就写“正常释放 30% 浓度 WY-07 忘忧香氛，H-00 可强制开启沉浸忏悔模式”，警告栏好像也有字，我没细看。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 警告栏写着“严禁使用苦杏仁精油及含氰苷香精；吸入高浓度气雾可致呼吸中枢麻痹；哮喘及气道高反应者禁用”。
+                  聂声，你没细看的那行字，正是闻歉的死刑判决书。
+        rules:
+          - statement: c16_t8_s1
+            evidence: c16_aroma_core
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 普通忘忧香氛？检测报告：原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹，外壳提取商谅右手拇指指纹，同批号精油领用登记写着“领用人：商”！
+              - type: narration
+                text: >-
+                  改装香薰替换芯检测投影：原装编号 WY-07 忘忧香氛被替换为高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹；外壳提取商谅右手拇指指纹；残余标签与 4 月 8 日 17:32
+                  “1 号舱香薰机维护更换”记录对应；同批号苦杏仁精油在录音棚道具柜查获。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: 17:32 商总让我去库房领一只新替换芯，说旧芯扩香不稳。我领的时候没拆封，
+                  后来那只替换芯就出现在 1 号舱地上。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一只留在柜里给你盘点，一只被换芯带进 1 号舱。聂声，你盘点到的是替身。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：1 号舱香薰替换芯被换成高浓度苦杏仁精油，外壳有商谅指纹，与 17:32 换芯记录吻合。证人继续。
+            wrongText: 替换芯检测显示原装 WY-07 被换成高浓度苦杏仁精油、检出氰化氢，外壳有商谅指纹，与 17:32 换芯记录吻合。用改装替换芯击穿“普通忘忧香氛”。
+            penalty: 1
+          - statement: c16_t8_s2
+            evidence: c16_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 整晚在办公室？门禁记录：17:32 商谅持 H-00 进入 1 号舱换芯；
+                  23:05:10 他又持 H-00 进入中控室，23:21:40 才离开！期间 01 号台一直挂着 H-00 的登录。
+              - type: narration
+                text: >-
+                  门禁与中控记录投影：17:32 商谅持 H-00 进入 1 号舱“设备维护”；
+                  23:05:10 商谅持 H-00 进入中控室；23:05:20—23:21:30 01 号台 H-00 在线；
+                  23:14:50 强启 1 号舱 100% 沉浸忏悔；23:16:40 生命体征报警；23:21:40 商谅离开；23:22 缓存被清；23:45 包打听开门。
+              - type: dialogue
+                speaker: taoyi
+                emotion: shock
+                text: 他 23:05 就进了中控室？我 23:10 还端着润喉茶敲办公室的门，里面没人应……
+              - type: dialogue
+                speaker: chenmo
+                text: 茶凉在门口，人站在中控台。陶姨，你敲的是空办公室，门禁看见的是真老板。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：17:32 商谅进入 1 号舱换芯，23:05:10—23:21:40 商谅在中控室，并非整晚在办公室。证人继续。
+            wrongText: 门禁显示 17:32 商谅进 1 号舱换芯，23:05:10—23:21:40 商谅在中控室，01 号台以其账号登录。用门禁击穿“整晚在办公室”。
+            penalty: 1
+          - statement: c16_t8_s3
+            evidence: c16_apology_manual
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没写会伤人？说明书警告栏白纸黑字：“严禁使用苦杏仁精油及含氰苷香精；吸入高浓度气雾可致呼吸中枢麻痹；
+                  哮喘及气道高反应者禁用沉浸忏悔模式。”H-00 还能强制开到 100% 特浓扩香！
+              - type: narration
+                text: >-
+                  《悔过云道歉舱说明书》投影：每份道歉须本人当面口述录制，禁止合成、代录、补签；
+                  香薰机正常释放 30% 浓度 WY-07 忘忧香氛；H-00 最高权限可强制开启“沉浸忏悔模式”100%；
+                  警告栏列明苦杏仁精油含氰苷，可致细胞呼吸缺氧、呼吸中枢麻痹，哮喘及气道高反应者禁用。
+              - type: dialogue
+                speaker: niesheng
+                emotion: sad
+                text: 我培训时只学了前三页操作流程，警告栏在附录最后一页……可这不是我没看见的理由，
+                  系统把最高权限交给他，就是把毒气开关交给了凶手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 说明书不是没写，是有人假装没看见。聂声，附录最后一页，写的就是闻歉的死因。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：说明书明确禁止苦杏仁精油，H-00 可强启 100% 沉浸忏悔模式，哮喘患者禁用。证人继续。
+            wrongText: 说明书明确正常仅 30% WY-07，H-00 可强启 100% 沉浸忏悔，并警告苦杏仁精油含氰苷、哮喘患者禁用。用说明书击穿“没写会伤人”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: niesheng
+            emotion: sad
+            text: 审判长，我愿意为 22:58 切换夜间道歉负责。可我真的不知道，替换芯里被换成了苦杏仁精油。
+          - type: dialogue
+            speaker: taoyi
+            emotion: normal
+            text: 我老太婆今天不躲了。商总办公室的灯是定时亮的，他人在不在，门禁最清楚。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传保安队长包打听，就开门时所见与中控室记录补充作证。
+      - type: narration
+        text: >-
+          包打听再次走上证人席，这次他手里除了钥匙，还多了一副老花镜。
+          “我昨天看不清，今天特意戴上了。”他把眼镜往上推了推，语气比昨天低了不少。
+      - type: testimony
+        id: c16_t9
+        title: 包打听的证言 · 替换芯一直锁在柜里
+        speaker: baodating
+        health: 4
+        consult: 包打听说开门时闻歉口唇不红、替换芯锁在柜里、沉浸忏悔和生成道歉都是系统自动完成。现场照片、改装替换芯、H-00 密钥卡套都能拆。
+        statements:
+          - id: c16_t9_s1
+            speaker: baodating
+            text: 我开门时闻歉嘴唇一点都不红，哪有什么樱桃红？你们别拿照片吓唬我。
+            hint: 现场照片里闻歉口唇和尸斑什么颜色？地上滚着什么？香薰机屏幕显示什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我戴着老花镜看的！嘴唇就在脸上，我记得清清楚楚！
+              - type: dialogue
+                speaker: chenmo
+                text: 老花镜看脸，看不清颜色。包队长，你再看照片，闻歉口唇和尸斑可是樱桃红色。
+          - id: c16_t9_s2
+            speaker: baodating
+            text: 香薰替换芯一直锁在道歉舱柜子里，没人碰过，更不可能被换成什么苦杏仁精油。
+            hint: 外壳有谁的指纹？替换芯里检出了什么？卡扣有什么痕迹？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 柜子锁着，芯在里头，总不能自己长脚跑出来喷毒吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 芯不会自己长脚，但拿着 H-00 的人可以打开柜子。包队长，柜门防的是小贼，防不住老板。
+          - id: c16_t9_s3
+            speaker: baodating
+            text: 1 号舱夜里没人进去过，强启沉浸忏悔也好、生成第 0 号道歉也好，都是系统自动完成，与商总无关。
+            hint: H-00 最高权限仅谁持有？17:32 和 23:05:10 商谅去了哪里？卡套缓存了什么调用记录？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 调解中心……不对，悔过云的机器都是全自动的。商总是大老板，哪会半夜自己按香薰机？
+              - type: dialogue
+                speaker: chenmo
+                text: 大老板不会按香薰机，只会刷最高权限。包队长，你这句话，门禁和卡套都不答应。
+        rules:
+          - statement: c16_t9_s1
+            evidence: c16_booth_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没有樱桃红？现场照片里闻歉双手抓喉，口唇与尸斑呈樱桃红色；
+                  脚边滚着拆开的香薰替换芯，香薰机红灯显示“沉浸忏悔模式 100%”，屏幕停在“第 0 号道歉已生成·零差评”！
+              - type: narration
+                text: >-
+                  1 号道歉舱现场照片投影：闻歉靠在道歉椅上，双手抓喉，口唇与尸斑呈樱桃红色；
+                  香薰机红灯常亮，屏幕“沉浸忏悔模式 100%·特浓扩香”；地面滚着拆开的香薰替换芯；
+                  屏幕显示“第 0 号道歉已生成·零差评”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 哎呀！我昨天看的是他右手，右手放在扶手上，左手抓着喉咙，嘴唇都红得发紫了！我这眼睛，真是越老越会挑地方看！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 右手干净，口唇樱桃红。包队长，你只看了想看见的那一半。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉口唇与尸斑樱桃红，现场有拆开的香薰替换芯，香薰机红灯显示 100% 沉浸忏悔。证人继续。
+            wrongText: 现场照片显示闻歉口唇与尸斑樱桃红、双手抓喉、地面有替换芯、香薰机红灯 100% 沉浸忏悔、屏幕显示第 0 号道歉已生成。用照片击穿“嘴唇不红”。
+            penalty: 1
+          - statement: c16_t9_s2
+            evidence: c16_aroma_core
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人碰过？检测报告：替换芯原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹，外壳提取商谅右手拇指指纹，同批号精油在录音棚道具柜查获！
+              - type: narration
+                text: >-
+                  改装香薰替换芯检测投影：原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹；外壳提取商谅右手拇指指纹；残余标签与 17:32 维护更换记录对应。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 外壳上有商总指纹？他平时连道歉舱门都不进，说换芯是给基层干的活儿……原来他下午就亲手换过了！
+              - type: dialogue
+                speaker: chenmo
+                text: 他不进舱则已，一进舱就带着苦杏仁精油。包队长，有些人不喷香，只负责让活人再也开不了口。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：替换芯被换成苦杏仁精油并检出氰化氢，外壳有商谅指纹，与 17:32 换芯记录吻合。证人继续。
+            wrongText: 替换芯检测显示 WY-07 被换成高浓度苦杏仁精油、检出氰化氢，卡扣二次拆装、外壳有商谅指纹。用改装替换芯击穿“锁在柜里没人碰过”。
+            penalty: 1
+          - statement: c16_t9_s3
+            evidence: c16_override_key
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 与商总无关？H-00 最高权限仅商谅持有，卡套缓存在 1 号舱沉浸忏悔模式 ×1、语音安抚模块 ×1、第 0 号道歉生成 ×1；
+                  门禁记录 23:05:10 商谅本人持 H-00 进入中控室，23:21:40 才离开！
+              - type: narration
+                text: >-
+                  H-00 密钥卡套与门禁记录投影：标签“代歉科技 CEO 商谅专用·沉浸忏悔/语音安抚/第 0 号道歉生成通用”；
+                  芯片缓存“1 号舱沉浸忏悔模式 ×1、语音安抚模块 ×1、第 0 号道歉生成 ×1”；外壳有商谅右手拇指指纹；
+                  23:05:10 商谅持卡入中控室；01 号台 23:14:50—23:16:30 以 H-00 登录；23:21:40 离开。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 23:05 到 23:21……那会儿我还在大厅打瞌睡，怪不得我什么都没看见！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你打瞌睡的时候，最高权限在中控室替系统做了三次远程操作。包队长，不是系统自动，是商总亲手按了“自动”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：H-00 仅商谅持有，卡套缓存沉浸忏悔、语音安抚、第 0 号道歉生成各一次，23:05:10—23:21:40 其人在中控室。证人继续。
+            wrongText: H-00 仅商谅持有，卡套缓存 1 号舱沉浸忏悔、语音安抚、第 0 号道歉生成各一次，门禁显示其 23:05:10—23:21:40 在中控室。用 H-00 卡套击穿“没人进去、系统自动、与商总无关”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sad
+            text: 审判长，我昨天没戴眼镜，不是没长眼。今天看清了：那不是系统自动，是有人拿着 H-00 让香薰机喷的。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传医正，就初检经过重新作证。
+      - type: narration
+        text: >-
+          医正重新走上证人席，手里没有拿初检单。他站定后，先向审判席鞠了一躬，又转向旁听席
+          低声说了一句“对不起”，才把手放在证人台上。
+      - type: testimony
+        id: c16_t10
+        title: 医正的更新证言 · 23:52 那通电话
+        speaker: yizheng
+        health: 4
+        consult: 医正仍说初检独立、口唇红是临终缺氧、第 0 号道歉与初检无关。初检记录单、尸检报告、第 0 号道歉都能拆，迫使他承认受商谅电话指使。
+        statements:
+          - id: c16_t10_s1
+            speaker: yizheng
+            text: 我再说一遍，初检是我独立判断，没有人给我打电话，也没有人让我先按哮喘报。
+            hint: 初检记录单备注栏写着几点、谁来的电话、让怎么写？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我是医生，初检结论由我签字。你们不能因为正式尸检不同，就编出一通电话。
+              - type: dialogue
+                speaker: chenmo
+                text: 编电话？备注栏那行字可不是我们写的。医正，你的字迹鉴定已经出来了。
+          - id: c16_t10_s2
+            speaker: yizheng
+            text: 闻歉口唇发红只是临终缺氧，不是氰化物中毒，更不可能跟香薰机里的苦杏仁精油有关。
+            hint: 正式尸检口唇与尸斑什么颜色？血氰浓度多少？气道有没有哮喘痉挛？死亡时间几点？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 现场没有伤口，也没有血迹。嘴唇红最多是临终淤血，我总不能把它写成中毒吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不是淤血，是樱桃红。血氰 34.8，气道没有哮喘痉挛，正好对上苦杏仁精油雾化。
+          - id: c16_t10_s3
+            speaker: yizheng
+            text: 第 0 号道歉是闻歉本人 22:50 录制的，跟我怎么写初检没有关系。
+            hint: 第 0 号道歉水印生成时间几点？与闻歉死亡时间相差多久？语音来源怎么标注？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我只负责写死亡时间，道歉真假不归我管。23:58 哮喘死亡，跟悔过云系统没有关系。
+              - type: dialogue
+                speaker: chenmo
+                text: 你写的 23:58 比真正的 23:16 晚了四十一分钟。医正，这四十一分钟里，有人替死人录了道歉。
+        rules:
+          - statement: c16_t10_s1
+            evidence: c16_autopsy_initial
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没人打电话？初检记录单备注栏是你亲笔写的：“23:52 商总来电，先按哮喘报，
+                  发布会后再说；樱桃红和香薰芯别写。”这叫你独立判断？
+              - type: narration
+                text: >-
+                  《闻歉初检记录单》再次投影：诊断“支气管哮喘急性发作”，死亡时间“23:58”；
+                  备注栏手写“23:52 商总来电，先按哮喘报，发布会后再说；樱桃红和香薰芯别写”；签名医正。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 是……23:52 商总打来电话，他说只要先按哮喘报，等 00:00 清明发布会结束，
+                  就帮我儿子进代歉科技，还说闻歉反正已经没救了，写什么死因都一样。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 死因不一样。写哮喘，是意外；写氰化氢吸入，是谋杀。你一笔下去，差点替凶手把罪名抹掉。
+              - type: update_testimony
+                message: 证词已更新：医正承认 23:52 接商谅电话后按指示填写哮喘，请回头复查新的句子。
+                recheck: [c16_t10_s1, c16_t10_s2, c16_t10_s3]
+                replace:
+                  - id: c16_t10_s1
+                    text: 23:52 商总给我打电话，让我先按哮喘报，发布会后再说，樱桃红和香薰芯别写，我照做了。
+                add:
+                  - id: c16_t10_s4
+                    speaker: yizheng
+                    witness: yizheng
+                    text: 商总还答应帮我儿子解决代歉科技的工作。我知道正式尸检是氰化氢吸入，还是签了哮喘初检。
+                rules:
+                  - statement: c16_t10_s4
+                    evidence: c16_autopsy_hcn
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 他答应替你儿子安排工作，是因为他刚用 100% 沉浸忏悔把苦杏仁精油雾送进 1 号舱。
+                          正式尸检写得清楚：口唇与尸斑樱桃红、血氰 34.8，气道无哮喘痉挛，23:16:40 死亡。
+                      - type: narration
+                        text: >-
+                          《闻歉尸检报告》与初检单对照投影：口唇及尸斑樱桃红；血液氰化物 34.8 μmol/L；
+                          胃内容物毒物阴性；气管支气管无哮喘痉挛；死亡时间 23:16:40，系氰化氢吸入致死。
+                          初检单却写“23:58 支气管哮喘急性发作”，晚于真实死亡时间四十一分钟。
+                      - type: dialogue
+                        speaker: yizheng
+                        emotion: sad
+                        text: 氰化氢吸入，几分钟就会呼吸中枢麻痹……我明明知道，却替他写成“哮喘发作”。
+                          审判长，我愿意作废初检并接受调查。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：医正承认受商谅电话指使及利益许诺，将氰化氢吸入致死伪报为哮喘。证词更新在案。
+                    wrongText: 正式尸检显示口唇与尸斑樱桃红、血氰 34.8、气道无哮喘痉挛、23:16:40 死亡。用尸检报告击穿新证言。
+                    penalty: 1
+          - statement: c16_t10_s2
+            evidence: c16_autopsy_hcn
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 临终淤血？正式尸检报告：口唇及尸斑呈樱桃红色；血液氰化物 34.8 μmol/L；
+                  胃内容物毒物阴性、无苦杏仁残渣；气管支气管无哮喘痉挛；死亡时间 23:16:40，系吸入氰化氢死亡！
+              - type: narration
+                text: >-
+                  《闻歉尸检报告》投影：口唇及尸斑呈樱桃红色；血液氰化物浓度 34.8 μmol/L；
+                  胃内容物毒物筛查阴性、无苦杏仁残渣，说明经呼吸道吸入；气管及支气管未见过敏性痉挛、
+                  黏液栓或哮喘发作改变；肺水肿，心脏无急性梗死；死亡时间 23:16:40。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 樱桃红、血氰 34.8……我连气道痉挛都没查，只凭肉眼就写了哮喘。
+                  我当了一辈子医生，最后把听诊器借给了权力。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉口唇与尸斑樱桃红、血氰 34.8，气道无哮喘痉挛，23:16:40 系氰化氢吸入死亡。证人继续。
+            wrongText: 正式尸检示口唇及尸斑樱桃红、血氰 34.8、气道无哮喘痉挛、23:16:40 死亡，系氰化氢吸入。用尸检报告击穿“临终缺氧”。
+            penalty: 1
+          - statement: c16_t10_s3
+            evidence: c16_zero_apology
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 跟初检没关系？第 0 号道歉落款 22:50，系统水印生成时间却是 23:38:50，
+                  比闻歉 23:16:40 死亡晚了整整二十二分钟！语音来源还写着“校准样本与通用悔过模板拼接”！
+              - type: narration
+                text: >-
+                  《第 0 号道歉视频》投影：落款“4 月 8 日 22:50 本人亲口录制”；
+                  系统水印“文件生成时间 23:38:50”；语音来源“4 月 2 日声纹校准样本与通用悔过模板拼接”；
+                  见证人签名复制自第 2 号、第 5 号体验道歉；闻歉备注栏“我未确认，自动生成”。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 死亡二十二分钟后才生成……那我写的 23:58 正好替它遮住了这二十二分钟。
+                  有人需要我写一个“晚一点”的死亡时间，好让 23:38:50 看起来不那么像造假。
+              - type: dialogue
+                speaker: chenmo
+                text: 不是看起来像，是根本就是。医正，你改的不是时间，是第 0 号道歉的出生证明。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号道歉生成于死亡后 22 分钟，语音系拼接，见证人签名复制。证人继续。
+            wrongText: 第 0 号道歉水印生成于 23:38:50，比闻歉死亡 23:16:40 晚 22 分钟，语音为拼接、签名复制。用第 0 号道歉击穿“与初检无关”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我当庭认错。是我把“他杀”写成“哮喘”，我愿意承担全部执业与法律责任。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传记录员小录，就后台操作与预录素材接受补充询问。
+      - type: narration
+        text: >-
+          小录把硬盘接上法庭主屏，屏幕上先跳出“悔过云后台镜像”，又跳出一段文件属性：
+          文件名里“通用素材”四个字被他用红框圈了起来。
+      - type: testimony
+        id: c16_t11
+        title: 小录的更新证言 · H-00 不会自己按鼠标
+        speaker: xiaolu
+        health: 4
+        consult: 小录仍说 H-00 只是管理员登录、沉浸忏悔可能是机器故障、预录“我认错”是现场录制。门禁记录、后台日志、预录素材都能拆。
+        statements:
+          - id: c16_t11_s1
+            speaker: xiaolu
+            text: 后台日志只能证明系统自检，H-00 只是管理员登录，不代表商总本人操作。
+            hint: H-00 最高权限仅谁持有？17:32 与 23:05:10 商谅去了哪里？01 号台登录持续多久？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: H-00 是系统管理员账号，可能自动后台运行，不一定有人在操作。
+              - type: dialogue
+                speaker: chenmo
+                text: 自动后台运行会挑在 23:14:50 强启 100% 沉浸忏悔、23:16:30 开语音安抚？小录，系统没这么勤快。
+          - id: c16_t11_s2
+            speaker: xiaolu
+            text: 23:14:50 的沉浸忏悔记录最多说明机器故障，不可能证明有人故意把香薰机开到 100%。
+            hint: 23:14:50 谁发起了什么？23:16:30 又开启了什么？为什么浓度正好是 100%？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 机器故障时浓度乱跳很正常。30% 跳到 100%，看着就像传感器漂移。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 漂移会漂得这么准？正常 30% 忘忧香氛，故障偏偏差成 100% 苦杏仁精油特浓扩香。
+          - id: c16_t11_s3
+            speaker: xiaolu
+            text: 预录“我认错”视频是现场录制，不然怎么会有闻歉的声音和“零差评”字幕？
+            hint: 这段视频的原文件名是什么？创建时间几点？画面里有真实人物吗？音轨怎么来的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 画面里的道歉舱、香薰机、音轨都对得上，还有情绪字幕，怎么看都是现场生成的。
+              - type: dialogue
+                speaker: chenmo
+                text: 对得上，是因为模板就是照着道歉流程做的。小录，看创建时间。
+        rules:
+          - statement: c16_t11_s1
+            evidence: c16_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 不代表本人操作？H-00 最高权限仅商谅持有。门禁显示 17:32 他本人持卡进 1 号舱换芯；
+                  23:05:10 又进中控室，23:05:20—23:21:30 01 号台持续 H-00 在线，23:21:40 离开。不是远程黑客，是人就在中控室！
+              - type: narration
+                text: >-
+                  门禁与中控记录投影：H-00 最高权限仅商谅持有；17:32 商谅持 H-00 入 1 号舱换芯；
+                  23:05:10 商谅持 H-00 入中控室；23:05:20—23:21:30 01 号台 H-00 在线；
+                  23:14:50 强启沉浸忏悔 100%；23:16:40 生命体征报警；23:21:40 离开；23:22 缓存被清。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 十六分半钟，一直是同一个终端在线……不是后台自动，是有人站在中控室里，用 01 号台操作。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：H-00 为商谅专属，23:05:10—23:21:40 其人其卡均在中控室。证人继续。
+            wrongText: H-00 仅商谅持有，门禁显示其 17:32 进 1 号舱换芯、23:05:10—23:21:40 在中控室，01 号台持续 H-00 在线。用门禁击穿“只是管理员登录”。
+            penalty: 1
+          - statement: c16_t11_s2
+            evidence: c16_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 机器故障会把正常 30% 忘忧香氛改成 100% 苦杏仁精油特浓扩香？后台日志：23:14:50 H-00 强制开启沉浸忏悔模式 100%，
+                  23:16:30 开启语音安抚模块，23:16:40 生命体征报警。操作终端就是中控室 01 号台！
+              - type: narration
+                text: >-
+                  《悔过云后台日志》投影：23:14:50 H-00 强制开启 1 号舱沉浸忏悔模式，忘忧香氛配比覆盖为 100% 特浓扩香；
+                  23:16:30 H-00 开启语音安抚模块；23:16:40 生命体征报警“呼吸骤停”；
+                  操作终端 IP 定位中控室 01 号台；23:22 缓存被清理。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 不是漂移……是人在 30% 和 100% 之间直接按了强启，连中间档都没试。
+                  他像调机器参数一样，把杀人的浓度一次调到了头。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 30% 是安神，100% 是灭口。这不是故障曲线，是凶手直接拧到了底。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:14:50 H-00 主动强启 100% 沉浸忏悔，23:16:30 开语音安抚，23:16:40 报警，非机器故障。证人继续。
+            wrongText: 后台日志显示 23:14:50 H-00 强制开启 100% 沉浸忏悔、23:16:30 开语音安抚、23:16:40 呼吸骤停，终端为 01 号台。用后台日志击穿“机器故障”。
+            penalty: 1
+          - statement: c16_t11_s3
+            evidence: c16_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 现场录制？文件原名《声明-我认错-通用素材.mp4》，创建时间 4 月 8 日 21:10，
+                  比闻歉进 1 号舱早一小时四十五分！画面是通用空景和数字人剪影，没有真人，音轨是合成配音！
+              - type: narration
+                text: >-
+                  预录素材文件属性投影：原名“声明-我认错-通用素材.mp4”；创建时间 4 月 8 日 21:10；
+                  画面为通用道歉舱空景与数字人剪影、无真实人物；音轨“我道歉，我认错，代歉科技零差评”为合成配音；
+                  23:38:50 被插入第 0 号道歉视频及发布会演示页。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 21:10 就创建好了……那会儿闻老师还没进 1 号舱。
+                  我以为系统落后，原来是有人提前把“认错”录好了。
+              - type: dialogue
+                speaker: chenmo
+                text: 先录好认错，再让活人去死。小录，这不是系统落后，是有人把造假流程化。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：预录“我认错”视频系 21:10 创建的通用合成素材，非现场录制。证人继续。
+            wrongText: 素材原名“通用素材.mp4”，21:10 创建，画面为数字人剪影、合成配音，23:38:50 插入第 0 号道歉。用预录素材击穿“现场录制”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，镜像和原始素材我都封存好了。这一次，创建时间、修改时间，一个都不会丢。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传本案被告、代歉科技 CEO 商谅。
+      - type: mechanism
+        id: m_c16_perception
+        kind: perception
+        prompt: 【B7 看穿】商谅每次说到“系统故障”时都会重复同一个小动作。指出它。
+        rounds:
+          - prompt: 哪一个动作在商谅把“谋杀”说成“意外”时反复出现？
+            correct: [p_beads]
+            hint: 注意他每次说到“系统故障”或“领导责任”时，右手拇指放在哪里。
+            targets:
+              - { id: p_beads, name: 右手拇指反复摩挲左手腕的檀木手串, desc: 出现 4 次，均在“系统故障/意外”前后 }
+              - { id: p_pocket, name: 左手拍一下西装内袋, desc: 出现 1 次，在提到“发布会”时 }
+              - { id: p_glasses, name: 推一下金丝眼镜, desc: 出现 1 次，在刚上证人席时 }
+            success:
+              - type: narration
+                text: >-
+                  看穿成功：商谅每次说“系统故障”都会用右手拇指反复摩挲左手腕的檀木手串——
+                  他在遮掩右手拇指。那枚拇指按过 17:32 的替换芯卡扣和 01 号台，指纹还留在芯壳上。
+                  错误指认不扣血。
+      - type: mechanism
+        id: m_c16_mood
+        kind: mood_matrix
+        prompt: 【B8 心理分析】商谅在发布会上大谈“零差评”，在法庭上却频频失态。指出情绪矩阵中哪句话在“镇定”下掩盖了“恐惧”。
+        rounds:
+          - prompt: 哪一句的“镇定”底下压着最强烈的恐惧？
+            correct: [e3]
+            targets:
+              - { id: e1, name: “我对闻歉的不幸深表痛心”, emotion: sad, desc: 发布会标准开场，真实悲伤值很低 }
+              - { id: e2, name: “悔过云是全市最透明的道歉系统”, emotion: joy, desc: 产品宣传语，不是真实情绪爆发 }
+              - { id: e3, name: “就算系统强启沉浸忏悔，也是闻歉自己坐在道歉椅上触发的，顶多算意外”, emotion: fear, desc: 说到“意外”时眼神瞟向电子悔过徽章，右手反复遮腕，恐惧值远高于表面镇定 }
+              - { id: e4, name: “请审判长体谅我的处境”, emotion: sad, desc: 程序性求情，不是主要情绪矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  矛盾命中：商谅嘴上把一切推给“系统故障”，真正让他失控的是闻歉胸前那枚封条完整的电子悔过徽章。
+                  他恐惧的不是机器出错，而是自己 23:16:39 在语音安抚里那句“闻歉，道歉吧，零差评，发布会见”被原样放出来。
+      - type: narration
+        text: >-
+          商谅走上证人席，抬手整理了一下袖口，右手拇指下意识地摩挲了一下左手腕的檀木手串。他扫了一眼旁听席上
+          “别替我认错”的纸牌，嘴角仍挂着笑，手背却已经绷起青筋。
+      - type: testimony
+        id: c16_t12
+        title: 商谅的证言 · 我只是来验收一名优秀道歉师
+        speaker: shangliang
+        health: 4
+        consult: 商谅称与 3.2 亿元合同无私人利益、闻歉举报只是草稿、H-00 可能被复制、沉浸忏悔是闻歉自己触发。采购合同、举报信、H-00 卡套、说明书都能拆。
+        statements:
+          - id: c16_t12_s1
+            speaker: shangliang
+            text: 我和“悔过云”3.2 亿元合同没有私人利益，100% 零差评只是宣传口号，发布会成不成与我无关。
+            hint: 采购合同总额多少？“上市对赌协议”对满意度、追加投资和个人股权奖励怎么约定？出现复核会怎样？
+            press:
+              - type: dialogue
+                speaker: shangliang
+                emotion: normal
+                text: 我是企业负责人，拿的是年薪。项目合同是政府和企业的正常采购，我只是负责技术，
+                  个人既不持股也不分红。律师不要把公益项目说成生意。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不持股不分红，那协议里“CEO 商谅个人获追加部分 30%”写的是谁？
+                  商总，公益项目可不会把 2400 万写成“个人奖励”。
+          - id: c16_t12_s2
+            speaker: shangliang
+            text: 闻歉的举报信只是草稿，发布会流程早已改由我演示，他拆不了香薰芯，也没人看他的直播。
+            hint: 举报信草稿安排何时拆芯？发布排期几点改演示人、备注怎么处理“拆芯”？预约人数多少？
+            press:
+              - type: dialogue
+                speaker: shangliang
+                emotion: smug
+                text: 一份没盖章的草稿，连举报编号都没有。00:00 发布会由我主持，流程我定的，闻歉能翻出什么浪？
+              - type: dialogue
+                speaker: chenmo
+                text: 流程是你定的，所以 22:10 你把演示人改成自己，还加了一句“如闻歉拆芯，立刻切备用预录画面”。
+                  商总，你这不是主持，是提前盖盖子。
+          - id: c16_t12_s3
+            speaker: shangliang
+            text: 我 23:00 以后一直在办公室，H-00 密钥可能被黑客复制，1 号道歉舱的操作与我无关。
+            hint: H-00 最高权限仅谁持有？17:32 与 23:05:10 商谅本人去了哪里、几点离开？01 号台何时登录？
+            press:
+              - type: dialogue
+                speaker: shangliang
+                emotion: sweat
+                text: 我的密钥一直放在办公室保险柜里！悔过云的人那么多，谁知道谁复制了我的卡？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 卡在保险柜，人却在门禁里。商总，你的保险柜还会自己长脚走进中控室？
+          - id: c16_t12_s4
+            speaker: shangliang
+            text: 就算系统强启沉浸忏悔，也是闻歉自己坐在道歉椅上触发的，替换芯没问题，顶多算意外。
+            hint: 说明书正常香氛多少浓度？H-00 能做什么？替换芯实际被换成什么？警告栏怎么写？
+            press:
+              - type: dialogue
+                speaker: shangliang
+                emotion: normal
+                text: 闻歉是成年人，自己走进 1 号舱、自己坐下。系统只是执行夜间道歉，怎么能怪到我头上？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他自己坐下，可替换芯不是他自己换的，H-00 不是他自己按的，沉浸忏悔 100% 也不是他自己开的。
+        rules:
+          - statement: c16_t12_s1
+            evidence: c16_contract_apology
+            turnabout: C-R79
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没有私人利益？“悔过云·一键道歉”采购合同总额 3.2 亿元，每成功化解一起纠纷补贴 800 元；
+                  《上市对赌协议》约定 4 月 9 日 00:00 发布会前满意度 100%、零复核、零撤诉，
+                  追加投资 8000 万元，你个人拿追加部分 30% 就是 2400 万元股权奖励！出现复核按 0 元回购并承担连带赔偿！
+              - type: narration
+                text: >-
+                  《“悔过云·一键道歉”采购合同与上市对赌协议》逐页投影：3 年服务费总额 3.2 亿元，
+                  每成功化解一起纠纷且当事人满意补贴 800 元；发布会前须达满意度 100%、零复核、零撤诉；
+                  追加投资 8000 万元，CEO 商谅个人获 30%（2400 万元）股权奖励；
+                  失败按 0 元回购并承担连带赔偿。发布会预约人数 5.6 万。签署日期 4 月 2 日。
+              - type: dialogue
+                speaker: shangliang
+                emotion: shock
+                text: 2400 万……不，那是对赌条款，只要 00:00 发布会顺利通过，我就能拿到股权，谁会在乎一个闻歉！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 闻歉要在 5.6 万人面前拆开香薰芯，展示苦杏仁精油、第 0 号道歉和“我认错”拼接录音。
+                  他一拆，你的“满意度 100%”就变成“100% 造假”，3.2 亿合同和 2400 万股权一起归零。
+                  所以你必须在发布会前让他闭嘴。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：商谅个人因发布会达标可获 2400 万元股权奖励，失败则合同 0 元回购并追责，杀人动机明确。证人继续。
+            wrongText: 采购合同 3.2 亿元，对赌要求发布会前满意度 100%，追加 8000 万的 30% 即 2400 万股权归商谅；闻歉直播拆芯将使合同 0 元回购。用采购合同击穿“没有私人利益”。
+            penalty: 1
+          - statement: c16_t12_s2
+            evidence: c16_report_draft
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人看？闻歉的实名举报信草稿写明：4 月 9 日 00:00 清明发布会现场当众拆开香薰替换芯，
+                  公开苦杏仁精油与第 0 号道歉自动生成日志，已通知市检察院、媒体和 5.6 万预约市民！
+                  排期表还写着：4 月 8 日 22:10 你把演示人由闻歉改成自己，备注“如闻歉拆芯，立刻切备用预录画面”！
+              - type: narration
+                text: >-
+                  《实名举报信（草稿）》与《清明悔过云发布会排期表》投影：举报人闻歉，拟于 4 月 9 日 00:00
+                  发布会当众拆开香薰替换芯，公开第 0 号道歉与自动生成日志；已通知市检察院、媒体及 5.6 万预约市民。
+                  排期表演示人原定闻歉，4 月 8 日 22:10 改为商谅；备注“如闻歉提出拆芯，立刻切备用预录画面”。
+              - type: dialogue
+                speaker: shangliang
+                emotion: sweat
+                text: 5.6 万……不可能，我明明让公关把预约页面压下去了！
+              - type: dialogue
+                speaker: chenmo
+                text: 你压下的是热搜，压不下小柯手机里的预约截图。商总，5.6 万人都等着闻歉拆芯。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉已安排 00:00 直播拆芯并通知 5.6 万预约市民，商谅 22:10 改演示人并预备切换预录画面。证人继续。
+            wrongText: 举报信草稿与排期表显示闻歉 00:00 直播拆芯、5.6 万人预约，商谅 22:10 改演示人并备注拆芯切预录。用排期表击穿“只是草稿没人看”。
+            penalty: 1
+          - statement: c16_t12_s3
+            evidence: c16_override_key
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 卡被复制？H-00 最高权限仅你持有，卡套缓存在 1 号舱沉浸忏悔模式 ×1、语音安抚模块 ×1、第 0 号道歉生成 ×1；
+                  门禁显示 17:32 你本人持 H-00 进 1 号舱换芯，23:05:10 你本人持 H-00 进中控室，23:21:40 才离开！
+              - type: narration
+                text: >-
+                  H-00 卡套与门禁记录并排投影：标签“代歉科技 CEO 商谅专用”；
+                  芯片缓存“1 号舱沉浸忏悔模式 ×1、语音安抚模块 ×1、第 0 号道歉生成 ×1”；外壳有商谅右手拇指指纹；
+                  17:32 商谅持卡入 1 号舱换芯；23:05:10 商谅持卡入中控室；01 号台 23:14:50—23:16:30 H-00 在线；23:21:40 离开。
+              - type: dialogue
+                speaker: shangliang
+                emotion: shock
+                text: 我……我只是进去检查设备！对，例行检查香薰机，难道检查也有罪？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 例行检查需要 23:00 给聂声发短信关掉人工确认？需要 17:32 把替换芯换成苦杏仁精油？
+                  需要 23:22 清缓存？商总，你检查的不是设备，是闻歉还有没有气。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：商谅 17:32 换芯、23:05:10—23:21:40 在中控室，01 号台于 23:14:50—23:16:30 用 H-00 强启并开语音安抚。证人继续。
+            wrongText: H-00 仅商谅持有，卡套缓存沉浸忏悔、语音安抚、第 0 号道歉生成各一次，门禁与 01 号台记录证明其 17:32 换芯、23:05—23:21 在中控室操作。用 H-00 卡套击穿“卡被复制、与我无关”。
+            penalty: 1
+          - statement: c16_t12_s4
+            evidence: c16_apology_manual
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 替换芯没问题？说明书正常只有 30% 浓度 WY-07 忘忧香氛，须本人当面录制；
+                  H-00 可强制开启沉浸忏悔模式 100%，警告栏明确“严禁使用苦杏仁精油及含氰苷香精；哮喘患者禁用”！
+                  实际替换芯检出高浓度苦杏仁精油与氰化氢，外壳还有你的指纹！
+              - type: narration
+                text: >-
+                  《悔过云道歉舱说明书》与替换芯检测投影：正常 30% 浓度 WY-07 忘忧香氛，须本人当面录制；
+                  H-00 可强启沉浸忏悔模式 100%；警告栏“严禁使用苦杏仁精油及含氰苷香精；吸入可致呼吸中枢麻痹；哮喘患者禁用”；
+                  实测替换芯为高浓度苦杏仁精油、检出氰化氢，外壳有商谅指纹，与 17:32 换芯记录吻合。
+              - type: dialogue
+                speaker: shangliang
+                emotion: shock
+                text: 我、我只是想让他录得快一点……闻歉非要在发布会上拆芯，我只是想让他按不了录制键！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你想让他“按不了录制键”，所以把 WY-07 换成苦杏仁精油，把香薰机改成毒气机。
+                  商总，这不是意外，是你亲手把“沉浸忏悔”改成了“沉浸灭口”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：H-00 可强启 100% 沉浸忏悔，替换芯被违规换成苦杏仁精油，与说明书完全背离。证人继续。
+            wrongText: 说明书写明正常 30% WY-07、H-00 可强启 100% 且禁止苦杏仁精油及哮喘患者使用；实测替换芯含氰化氢、外壳有商谅指纹。用说明书击穿“替换芯没问题、只是意外”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: shangliang
+            emotion: angry
+            text: 我抗议！我做了十年道歉服务，让全城认错不用跑调解室！没有我，悔过云根本建不起来！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 驳回。传声纹主管聂声与录音棚保洁陶姨，就替换芯、第 0 号道歉与最后 1.6 秒作最后陈述。
+      - type: narration
+        text: >-
+          聂声和陶姨再次一同站上证人席。法庭主屏亮起 1 号道歉舱的扩香曲线，中央证物台上摆着改装替换芯、
+          第 0 号道歉、H-00 卡套、预录素材硬盘与闻歉那枚封条完整的电子悔过徽章。旁听席安静下来，
+          小柯把闻歉的旧道歉师徽章握在掌心。
+      - type: testimony
+        id: c16_t13
+        title: 聂声与陶姨的证言 · 第 0 号道歉是闻歉自己造的
+        speaker: niesheng
+        health: 4
+        consult: 聂声说替换芯除了闻歉没人碰过；陶姨说第 0 号道歉是闻歉自己伪造想栽赃；聂声说闻歉没提过哮喘。改装替换芯、第 0 号道歉、哮喘随访卡都能拆。
+        witnesses:
+          - { id: niesheng, name: 聂声 }
+          - { id: taoyi, name: 陶姨 }
+        statements:
+          - id: c16_t13_s1
+            speaker: niesheng
+            witness: niesheng
+            text: 1 号道歉舱的香薰替换芯一直锁在柜里，除了闻歉没人碰过，更不可能有人提前改装。
+            hint: 替换芯里检出了什么？卡扣有什么痕迹？外壳有谁的指纹？
+            reactions:
+              - { speaker: taoyi, text: 聂声，你昨天不是说芯没被换过吗？怎么今天又…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sweat
+                text: 我真的没碰过！是商总自己拿走的，他让我把柜子打开说是检查，我哪敢看他拿了什么……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不敢看，却敢替他记成“一直锁在柜里”。聂声，你替他遮的不是一只替换芯，是一条命。
+          - id: c16_t13_s2
+            speaker: taoyi
+            witness: taoyi
+            text: 第 0 号道歉一定是闻先生自己弄的，他整天研究系统，说不定想造份假道歉栽赃商总。
+            hint: 第 0 号道歉水印生成时间几点？见证人签名从哪复制？闻歉备注栏写什么？
+            reactions:
+              - { speaker: niesheng, text: 陶姨，闻老师都不在了，你就别替他揽了…… }
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 闻先生是道歉师，他自己也会用视频终端。说不定他就是想造几份假道歉，好去举报……
+              - type: dialogue
+                speaker: chenmo
+                text: 陶姨，伪造一份承认“长期伪造零差评、栽赃代歉科技”的道歉，对闻歉有什么好处？
+                  他一个举报人，需要自己造认罪书再自己拆穿？
+          - id: c16_t13_s3
+            speaker: niesheng
+            witness: niesheng
+            text: 闻歉从来没说过自己有支气管哮喘，我们根本不知道他不能靠近苦杏仁香雾。
+            hint: 随访卡红字写什么？闻歉在卡片背面手写了什么？替换芯里是什么？
+            reactions:
+              - { speaker: taoyi, text: 闻先生身体是不太好，可他从不让我们往外说…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 道歉师入职体检都走普通流程，没听他说过有哮喘。要知道他不能碰苦杏仁，我们肯定会拦着。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没听过，不代表没人知道。商谅 17:32 换芯、23:00 让聂声切夜间模式时，就已经把闻歉的哮喘算进去了。
+        rules:
+          - statement: c16_t13_s1
+            evidence: c16_aroma_core
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人碰过？检测报告：原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹，外壳提取商谅右手拇指指纹，残余标签与 17:32 维护更换记录吻合！
+              - type: narration
+                text: >-
+                  香薰替换芯检测投影：原装 WY-07 忘忧香氛被换成高浓度苦杏仁精油，检出氰化氢；
+                  卡扣有二次拆装痕迹；外壳提取商谅右手拇指指纹；残余标签与 17:32 换芯记录吻合。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: 又是外壳上的指纹……商总让我开柜子的时候，已经把这个芯拿走了。我替他撒了一次谎，
+                  就得替他撒第二次。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：替换芯被商谅换成苦杏仁精油并带入 1 号舱，聂声所谓“没人碰过”不成立。证人继续。
+            wrongText: 替换芯检测显示 WY-07 被换成高浓度苦杏仁精油、检出氰化氢，卡扣二次拆装、外壳有商谅指纹。用改装替换芯击穿“没人碰过”。
+            penalty: 1
+          - statement: c16_t13_s2
+            evidence: c16_zero_apology
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 闻歉自己造？第 0 号道歉落款 22:50，系统水印生成时间却是 23:38:50，
+                  比闻歉死亡晚 22 分钟！见证人签名复制自第 2 号、第 5 号体验道歉，语音来源是校准样本与通用模板拼接！
+              - type: narration
+                text: >-
+                  《第 0 号道歉视频》投影：道歉人闻歉，见证人老K、王老板；
+                  内容称闻歉“长期伪造零差评、栽赃代歉科技”，向商谅及全体市民道歉；
+                  文件生成时间 23:38:50；语音来源“4 月 2 日声纹校准样本与通用悔过模板拼接”；
+                  见证人签名复制自第 2、5 号体验道歉；闻歉备注栏“我未确认，自动生成”。
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 我……我是怕闻先生死了还被人说成贪钱，才想把道歉推到他身上。是我糊涂。
+                  他明明是那个要把香薰芯拆给全城看的人。
+              - type: dialogue
+                speaker: chenmo
+                text: 贪钱的人不会把假道歉留在自己柜子里，还写上“我未确认”。闻歉是在替全城留证据。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号道歉系闻歉死亡后自动生成，语音拼接、签名复制，非闻歉伪造。证人继续。
+            wrongText: 第 0 号道歉水印生成于 23:38:50，晚于死亡 22 分钟，语音为校准样本拼接、见证人签名复制，闻歉注明“我未确认”。用道歉击穿“闻歉自己伪造”。
+            penalty: 1
+          - statement: c16_t13_s3
+            evidence: c16_asthma_card
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 不知道？闻歉的《哮喘随访卡》写得清清楚楚：重度支气管哮喘、气道高反应，
+                  禁止接触苦杏仁、浓香香氛及刺激性气雾；红字警告“苦杏仁精油含氰苷，可致支气管痉挛及呼吸中枢麻痹”！
+                  卡片背面还是闻歉亲笔：“悔过云香薰机，绝不将就。”
+              - type: narration
+                text: >-
+                  《闻歉哮喘随访卡》投影：患者闻歉，重度支气管哮喘、气道高反应，需随身携带缓解喷雾；
+                  随访记录“禁止接触苦杏仁、浓香香氛、杀虫喷雾及刺激性气雾”；
+                  红字警告“苦杏仁精油含氰苷，可致支气管痉挛及呼吸中枢麻痹，严重者可致呼吸骤停”；
+                  背面闻歉手写“悔过云香薰机，绝不将就”。
+              - type: dialogue
+                speaker: niesheng
+                emotion: sad
+                text: 闻老师一直把随访卡藏在钱包夹层里，连我们都没见过……可商总要换成苦杏仁精油，
+                  他一定早就知道了。他不是不知道，他是根本不在乎。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉系重度支气管哮喘患者，随访卡明确警告苦杏仁精油可致呼吸骤停，闻歉本人亦知情。证人继续。
+            wrongText: 哮喘随访卡显示闻歉患重度支气管哮喘、气道高反应，红字警告苦杏仁精油含氰苷可致呼吸骤停，背面闻歉写“绝不将就”。用随访卡击穿“不知道不能靠近苦杏仁香雾”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: taoyi
+            emotion: normal
+            text: 审判长，我老太婆今天把话说清楚：第 0 号道歉不是闻先生造的，是机器造的，是有人拿苦杏仁精油害了他。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传声纹主管聂声与陶姨，就第 0 号道歉的最后 1.6 秒作最后陈述。
+      - type: narration
+        text: >-
+          聂声和陶姨没有下证人席。法警把 1 号道歉舱的扩香曲线放大到主屏，又把闻歉那枚电子悔过徽章
+          接上离线读取器。徽章封条完整，读取进度条停在“1.6 秒”。
+      - type: testimony
+        id: c16_t14
+        title: 聂声与陶姨的证言 · 第 0 号道歉的最后 1.6 秒
+        speaker: niesheng
+        health: 4
+        consult: 聂声说舱内广播只有预录提示音、电子悔过徽章录不到最后半秒；陶姨说闻歉被香雾呛住时已没气、没留话。预录素材、香薰机日志、电子悔过徽章都能拆。
+        witnesses:
+          - { id: niesheng, name: 聂声 }
+          - { id: taoyi, name: 陶姨 }
+        statements:
+          - id: c16_t14_s1
+            speaker: niesheng
+            witness: niesheng
+            text: 1 号舱语音安抚里只会播放预录的“我道歉，我认错，代歉科技零差评”，绝不会有商总实时喊话，更不会说什么“发布会见”。
+            hint: 悔过徽章录到 23:16:39 的男声说了什么？声纹比对是谁？预录素材音轨是什么声音？
+            reactions:
+              - { speaker: taoyi, text: 广播里不就是那句“我认错”吗？哪有什么发布会见…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: sweat
+                text: 预录提示音都是标准合成配音，内容是“我道歉，我认错，代歉科技零差评”。不可能有男声，更不会提发布会。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 合成配音不会说“发布会见”。聂声，语音安抚里那段男声，声纹已经比对出来了。
+          - id: c16_t14_s2
+            speaker: taoyi
+            witness: taoyi
+            text: 闻先生被香薰机喷出的苦杏仁香雾呛住时已经没气了，什么都没来得及做，更不可能留下什么最后的话。
+            hint: 香薰机日志几点记录强启扩香？几点生命体征报警？中间隔了多久？
+            reactions:
+              - { speaker: niesheng, text: 对，23:16:40 报警时人已经不行了，之前应该早就没意识了…… }
+            press:
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 我进去时他都没气了。被那么浓的香雾呛了那么久，肯定早就昏过去了，哪还能说话。
+              - type: dialogue
+                speaker: chenmo
+                text: 23:14:50 强启扩香，23:16:40 才报警，中间隔了 1 分 50 秒。陶姨，这段时间里，他未必没有意识。
+          - id: c16_t14_s3
+            speaker: niesheng
+            witness: niesheng
+            text: 就算闻歉戴着电子悔过徽章，那东西也录不到最后半秒，更不可能录到商总说“道歉成立，零差评”。
+            hint: 徽章背面刻着什么？封条是否完整？离线缓存能录多久？录音里 23:16:39 是谁的声音、说了什么？
+            reactions:
+              - { speaker: taoyi, text: 电子悔过徽章？不就是枚签到纪念章吗？怎么还能录音…… }
+            press:
+              - type: dialogue
+                speaker: niesheng
+                emotion: normal
+                text: 徽章是发布会签到纪念品，就算有录音也早该没电了。而且闻老师倒下时，徽章又没对着商总。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没对着商总，却贴在闻歉胸口。聂声，最后 1.6 秒不是用耳朵“对着”录的。
+        rules:
+          - statement: c16_t14_s1
+            evidence: c16_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 预录提示音是合成配音？素材库里预录音轨确实是合成配音，可电子悔过徽章录到 23:16:39 的男声：
+                  “闻歉，道歉吧，零差评，发布会见”，声纹比对就是商谅！预录音轨里没有“发布会见”这三个字！
+              - type: narration
+                text: >-
+                  预录素材音轨与徽章录音对照投影：预录素材为合成配音“我道歉，我认错，代歉科技零差评”；
+                  徽章录音 23:16:38 香薰机“沉浸忏悔模式 100%”提示音与咳嗽；23:16:39 男声
+                  “闻歉，道歉吧，零差评，发布会见”，声纹比对商谅；预录音轨中不存在“发布会见”。
+              - type: dialogue
+                speaker: niesheng
+                emotion: shock
+                text: 实时……是商总在中控室通过语音安抚说的？难怪他 23:24 让我统一口径，说香薰芯的事一个字都别提。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:16:39 商谅通过 1 号舱语音安抚说出“闻歉，道歉吧，零差评，发布会见”，声纹比对一致。证人继续。
+            wrongText: 预录素材音轨为合成配音“我道歉，我认错，代歉科技零差评”，但徽章 23:16:39 录到商谅男声“闻歉，道歉吧，零差评，发布会见”，声纹一致。用预录素材与录音对照击穿“只有预录提示音”。
+            penalty: 1
+          - statement: c16_t14_s2
+            evidence: c16_aroma_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 早就没气？香薰机日志：23:14:50 强启 100% 沉浸忏悔，23:16:40 才报警“呼吸骤停”，中间隔了 1 分 50 秒！
+                  23:16:38 闻歉还在咳嗽，23:16:39 他还听见商谅说话——他被毒雾呛住时还活着！
+              - type: narration
+                text: >-
+                  1 号道歉舱香薰机运行日志投影：23:14:50 强启沉浸忏悔模式 100% 特浓扩香；
+                  23:16:30 语音安抚模块开启；23:16:40 生命体征传感器报警“呼吸骤停”。
+                  从 23:14:50 到报警间隔 1 分 50 秒；徽章记录 23:16:38 咳嗽、23:16:39 商谅语音，闻歉并非在扩香前已死亡。
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 原来他是在被香雾呛着的时候……才走的。我还说他早就没气了，
+                  我是怕别人说他留下的录音不算数……
+              - type: dialogue
+                speaker: chenmo
+                text: 留下的不是“话”，是机器记录。闻歉活着感受到的最后 1.6 秒，现在由徽章替他说。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：闻歉于 23:16:38—23:16:40 吸入毒雾时仍有生命体征，23:16:40 死亡。证人继续。
+            wrongText: 香薰机日志显示 23:14:50 强启 100% 沉浸忏悔、23:16:30 开语音安抚、23:16:40 报警呼吸骤停，间隔 1 分 50 秒，闻歉被呛时仍活着。用运行日志击穿“早就没气”。
+            penalty: 1
+          - statement: c16_t14_s3
+            evidence: c16_apology_badge
+            turnabout: C-R80
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 录不到最后半秒？徽章背面刻着“防篡改录音徽章·离线缓存最后 1.6 秒”，封条完整未拆！
+                  23:16:38 香薰机“沉浸忏悔模式 100%”提示音与咳嗽；23:16:39 商谅声音：
+                  “闻歉，道歉吧，零差评，发布会见。”声纹比对就是商谅本人！
+              - type: narration
+                text: >-
+                  闻歉电子悔过徽章音频与声纹鉴定投影：封条完整，离线缓存最后 1.6 秒；
+                  23:16:38 香薰机“沉浸忏悔模式 100%”提示音与咳嗽呛喘，浓白香雾、苦杏仁味；
+                  23:16:39 商谅声音“闻歉，道歉吧，零差评，发布会见”，声纹匹配商谅；
+                  同步记录喉咙灼痛、胸闷窒息、润喉茶甘草甜味等五感数据。
+              - type: dialogue
+                speaker: niesheng
+                emotion: sad
+                text: 是商总的声音……他一边在中控室看着闻老师被毒雾呛住，一边说“发布会见”。
+                  就为了 00:00 那场发布会，就为了 2400 万股权。
+              - type: dialogue
+                speaker: taoyi
+                emotion: sad
+                text: 闻先生最后留下的不是“我认错”，是“发布会见”。他到死都在替我们记着要拆穿这只芯。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：徽章最后 1.6 秒完整记录 100% 沉浸忏悔提示音、咳嗽、浓白香雾及商谅“闻歉，道歉吧，零差评，发布会见”的声纹。证词更新在案。
+            wrongText: 徽章封条完整，离线缓存最后 1.6 秒：23:16:38 沉浸忏悔提示音与咳嗽，23:16:39 商谅声纹“闻歉，道歉吧，零差评，发布会见”。用电子悔过徽章击穿“录不到最后半秒”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: taoyi
+            emotion: normal
+            text: 审判长，闻先生最后 1.6 秒我听见了。他说得很清楚：发布会见。不是“我认错”。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。现在，请被告方对闻歉的电子悔过徽章进行最后 1.6 秒重建。
+      - type: breakdown
+        speaker: shangliang
+        text: 不可能！我明明只是用语音安抚说了“发布会见”……那枚徽章怎么会在录音？！闻歉明明已经死了！
+          一枚死人的徽章，怎么能比我这个活人还说得多！！
+      - type: narration
+        text: >-
+          商谅双手撑在证人台上失控大喊，胸前的“一键道歉”金徽章崩开别针，掉在地上滚到小柯脚边。
+          旁听席上，小柯弯腰捡起徽章，放在闻歉的旧道歉师徽章旁边。技术席将电子悔过徽章接上法庭主屏，
+          屏幕跳出五组未剪辑的感官记录，标着“视觉、听觉、触觉、嗅觉、味觉”。
+          麦秆戴上耳机，把音量旋钮推到最大：“闻歉，现在轮到你作证。”
+      - type: mechanism
+        id: m_c16_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感重建闻歉电子悔过徽章里最后 1.6 秒，别让任何人替他认错。
+        consult: 线索都在证物里：香薰机红灯“沉浸忏悔模式 100%”与浓白香雾、商谅“闻歉，道歉吧，零差评，发布会见”、喉咙灼痛与胸闷窒息、苦杏仁味、润喉茶甘草甜味。
+        rounds:
+          - prompt: 视觉：闻歉最后 1.6 秒看见的是什么？
+            sense: 视觉
+            correct: [v_mist]
+            hint: 香薰机雾化口喷出了什么？红灯显示什么？屏幕跳出什么？
+            targets:
+              - { id: v_mist, name: 香薰机雾化口喷出浓白香雾，红灯“沉浸忏悔模式 100%”刺眼，屏幕跳出“第 0 号道歉已生成”, desc: 与现场照片、香薰机日志及徽章感官数据吻合 }
+              - { id: v_ceiling, name: 1 号舱天花板上的“一键道歉”灯牌, desc: 灯牌一直亮着，但不是最后 1.6 秒的关键 }
+              - { id: v_chair, name: 对面空着的第二张道歉椅, desc: 1 号舱只有一张道歉椅 }
+              - { id: v_window, name: 窗外清明时节的雨丝, desc: 1 号道歉舱无外窗，且时值深夜 }
+            success:
+              - type: narration
+                text: 视觉重建：闻歉看见香薰机雾化口喷出浓白香雾，红灯“沉浸忏悔模式 100%”刺眼，屏幕跳出“第 0 号道歉已生成”——那不是忘忧香，是苦杏仁精油。
+          - prompt: 听觉：香雾喷出前后，闻歉听见了什么？
+            sense: 听觉
+            correct: [a_voice]
+            hint: 香薰机提示音说了什么？随后是谁说了哪两个词？
+            targets:
+              - { id: a_voice, name: 香薰机提示“沉浸忏悔模式 100%”与咳嗽呛喘，随后商谅说“闻歉，道歉吧，零差评，发布会见”, desc: 与徽章录音及声纹鉴定一致 }
+              - { id: a_music, name: 悔过云大厅播放《一键道歉》主题曲, desc: 1 号舱当时未播放主题曲 }
+              - { id: a_bell, name: 悔过云整点报时钟声, desc: 23:16 并非整点 }
+              - { id: a_choir, name: 旁听市民齐声鼓掌, desc: 当时 1 号舱无人旁听 }
+            success:
+              - type: narration
+                text: 听觉重建：先是香薰机提示“沉浸忏悔模式 100%”与一阵呛咳，紧接着语音安抚里响起商谅的声音：“闻歉，道歉吧，零差评，发布会见。”
+          - prompt: 触觉：苦杏仁香雾涌来后，闻歉身体感到什么？
+            sense: 触觉
+            correct: [t_throat]
+            hint: 毒雾从哪里进入？喉咙和胸口会有什么反应？
+            targets:
+              - { id: t_throat, name: 喉咙像被火烧一样灼痛，胸口发闷、喘不上气，像被浓雾堵住呼吸道, desc: 与支气管痉挛、呼吸中枢麻痹及 23:16:40 呼吸骤停吻合 }
+              - { id: t_wrist, name: 手腕被绳子勒住, desc: 尸检无束缚伤 }
+              - { id: t_back, name: 后背撞上墙壁, desc: 现场无碰撞痕迹 }
+              - { id: t_burn, name: 手指碰到滚烫蒸汽管, desc: 1 号舱无蒸汽管 }
+            success:
+              - type: narration
+                text: 触觉重建：喉咙像被火烧一样灼痛，胸口发闷、喘不上气，浓白香雾堵住了每一次吸气；苦杏仁精油里的氰化氢正让呼吸中枢一点点停下。
+          - prompt: 嗅觉：闻歉倒下前闻到什么气味？
+            sense: 嗅觉
+            correct: [s_almond]
+            hint: 替换芯里装的是什么精油？那股气味像什么？
+            targets:
+              - { id: s_almond, name: 浓烈刺鼻的苦杏仁味，混着润喉茶的甘草甜香, desc: 与徽章五感记录及替换芯检出苦杏仁精油一致 }
+              - { id: s_bun, name: 奶油泡芙的甜腻香味, desc: 1 号道歉舱不允许带食物 }
+              - { id: s_gas, name: 浓烈煤气味, desc: 现场无燃气设备 }
+              - { id: s_flower, name: 清明祭扫的菊花香味, desc: 1 号道歉舱密闭无花篮 }
+            success:
+              - type: narration
+                text: 嗅觉重建：浓烈刺鼻的苦杏仁味压下来，混着先前那口润喉茶的甘草甜香——商谅 17:32 换进香薰机的苦杏仁精油，终于在这一刻露出了味道。
+          - prompt: 味觉：闻歉口腔里最后残留着什么味道？
+            sense: 味觉
+            correct: [g_licorice]
+            hint: 他熬夜时喝了什么？那杯茶是什么甜味？
+            targets:
+              - { id: g_licorice, name: 润喉茶的甘草甜味，混着喉咙灼痛上涌的苦涩, desc: 与陶姨送润喉茶及徽章五感记录一致 }
+              - { id: g_coffee, name: 浓咖啡的焦苦味, desc: 桌上只有润喉茶和清咽含片，没有咖啡 }
+              - { id: g_wine, name: 烈酒的辛辣味, desc: 现场无酒瓶，毒物筛查阴性 }
+              - { id: g_milk, name: 奶油泡芙的奶香味, desc: 闻歉当晚没有进食泡芙 }
+            success:
+              - type: narration
+                text: >-
+                  味觉重建：润喉茶的甘草甜味里泛起一阵苦涩——他还念着 00:00 发布会拆芯。
+                  1.6 秒结束，徽章录音停止，屏幕上最后定格的是红色“沉浸忏悔模式 100%”、浓白香雾与那枚封条完好的徽章。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：23:14:50 H-00 强启沉浸忏悔模式 100% 特浓扩香；23:16:30 语音安抚开启；
+              23:16:38 闻歉呛咳；23:16:39 商谅说“闻歉，道歉吧，零差评，发布会见”；23:16:40 闻歉呼吸骤停。
+              最后 1.6 秒里没有哮喘，只有一仓浓白毒雾、一枚被换成苦杏仁精油的香薰芯和那句冷酷的“发布会见”。
+      - type: narration
+        text: >-
+          五感画面定格在“闻歉，道歉吧，零差评，发布会见”上。旁听席上，小柯把闻歉的旧道歉师徽章贴在胸口；
+          聂声低下头，陶姨抬手抹了一把眼睛。麦秆把透明证物袋逐一放回证物台：
+          第 0 号道歉视频、改装香薰替换芯、H-00 卡套、道歉视频登记册、预录素材硬盘、闻歉电子悔过徽章与“悔过云”采购合同。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许被告方进行最终辩论。本庭设市民观察团十二席，请被告方用证据回答：
+          闻歉之死，是系统故障、管理疏忽，还是谋杀。
+      - type: mechanism
+        id: m_c16_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】观察团十二席仍有人相信“系统故障、商谅只是管理疏忽”。指出六组矛盾，翻转全部 12 票。
+        votes: 12
+        consult: 六组矛盾：3.2 亿元合同与 2400 万股权动机、H-00 远程轨迹、改装香薰芯与尸检、第 0 号道歉与预录“我认错”、三证人翻供与徽章闭环、闻歉最后 1.6 秒。
+        rounds:
+          - prompt: 第一组矛盾：商谅只是企业负责人，有杀闻歉的动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: “悔过云”合同 3.2 亿元，发布会前须满意度 100%、零复核零撤诉；追加 8000 万的 30% 即 2400 万股权归商谅；闻歉 00:00 直播拆芯将致合同 0 元回购并追责 }
+              - { id: d2, name: 商谅只拿年薪，项目成败与个人收益无关 }
+              - { id: d3, name: 闻歉的举报信只是草稿，5.6 万人发布会不足为虑 }
+            success:
+              - type: narration
+                text: 翻转 2 票：闻歉 00:00 直播拆芯将公开苦杏仁精油与第 0 号道歉，直接毁掉零差评对赌，商谅的 3.2 亿合同与 2400 万股权归零，杀人动机明确。
+          - prompt: 第二组矛盾：商谅 23:00 以后一直在办公室吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 17:32 持 H-00 进 1 号舱换芯；23:00 短信聂声关人工确认；23:05:10 进中控室；01 号台 23:14:50 强启 100% 沉浸忏悔、23:16:30 开语音安抚；23:16:40 死亡；23:21:40 离开；23:22 清缓存 }
+              - { id: d5, name: H-00 密钥被黑客复制，商谅一直在办公室写讲稿 }
+              - { id: d6, name: 1 号舱门锁着没人进去，所以不可能远程操作 }
+            success:
+              - type: narration
+                text: 翻转 2 票：短信、门禁、H-00 卡套与 01 号台日志构成 17:32—23:22 完整轨迹；门锁拦住的是普通人，拦不住下午换芯、晚上在中控室按 H-00 的商谅。
+          - prompt: 第三组矛盾：闻歉死于支气管哮喘，还是被苦杏仁精油毒雾谋杀？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 尸检示口唇及尸斑樱桃红、血氰 34.8 μmol/L、气道无哮喘痉挛、23:16:40 死亡；替换芯被换成高浓度苦杏仁精油、检出氰化氢、外壳有商谅指纹；初检“哮喘”系 23:52 商谅来电后伪造 }
+              - { id: d8, name: 初检记录写“支气管哮喘急性发作”，说明闻歉是自然死亡 }
+              - { id: d9, name: 口唇红只是临终淤血，香薰替换芯只有 30% 忘忧香氛 }
+            success:
+              - type: narration
+                text: 翻转 2 票：初检“哮喘”系医正受商谅电话及利益许诺伪造；尸检樱桃红、血氰 34.8、气道无痉挛与替换芯氰化氢、17:32 换芯、23:14:50 强启 100% 完全咬合。
+          - prompt: 第四组矛盾：第 0 号道歉是闻歉 22:50 亲口录制，还是死后自动生成？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 老K、王老板 22:40:20 已离开，闻歉 22:55 才进 1 号舱；第 0 号道歉水印生成于 23:38:50，晚于死亡 22 分钟；“我认错”视频 21:10 已创建，画面为数字人剪影、合成配音；见证人签名复制自第 2、5 号体验道歉 }
+              - { id: d11, name: 老K与王老板 22:50 亲手见证，闻歉亲口说“我认错” }
+              - { id: d12, name: 第 0 号道歉是闻歉自己伪造，用来栽赃系统 }
+            success:
+              - type: narration
+                text: 翻转 2 票：当事人离开 58 分钟后、闻歉死亡 22 分钟后道歉才生成，语音与签名均系拼接复制；13 条真实道歉证明第 0 号是批量造假的追加页。
+          - prompt: 第五组矛盾：聂声、陶姨、医正的翻供只是记错，还是受到指使与压力？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 聂声 23:00 短信被商谅指使切夜间道歉并统一口径；陶姨记事本 22:50 记闻歉托付第 0 号道歉复印件；医正 23:52 接商谅电话改哮喘；包打听 23:45 开门见闻歉口唇樱桃红 }
+              - { id: d14, name: 三人只是年纪大或记性差，证言不可信 }
+              - { id: d15, name: 商谅从未指使任何人，聂声、医正是自愿帮忙 }
+            success:
+              - type: narration
+                text: 翻转 2 票：短信、记事本、初检备注、门禁与香薰机日志层层印证，翻供不是记错，而是被物证逼回事实。
+          - prompt: 第六组矛盾：没有目击者，能证明是商谅杀死闻歉吗？
+            correct: [d16]
+            votes: 2
+            targets:
+              - { id: d16, name: 闻歉电子悔过徽章封条完整，最后 1.6 秒五感：100% 沉浸忏悔提示音与浓白香雾、商谅“闻歉，道歉吧，零差评，发布会见”、喉咙灼痛胸闷窒息、苦杏仁味；与日志、尸检、声纹全部吻合 }
+              - { id: d17, name: 徽章录音可能被剪辑，不能作为死者最后记忆 }
+              - { id: d18, name: 闻歉在扩香前已昏迷，徽章只录到环境杂音 }
+            success:
+              - type: narration
+                text: 翻转 2 票：徽章封条完整、离线录音 1.6 秒，五感重建与香薰机日志、尸检、声纹、H-00 轨迹闭环，锁定商谅为直接凶手。
+        success:
+          - type: narration
+            text: >-
+              十二票全部翻转。观察团席上，一位预约了发布会的市民代表站起来，把“零差评”纸牌翻到背面，
+              上面手写着一行字：“道歉要本人开口，认错不能替点。”
+              “我们十二个人，没多出一票，也没少一票。十二票说：闻歉不是哮喘，是被一仓换成苦杏仁精油的毒雾呛死的；
+              第 0 号道歉不是悔过，是有人提前替活人认了罪。零差评不是体面，是有人替我们把最后一口气按掉。”
+      - type: verdict
+        result: guilty
+        title: 商谅故意杀人、伪造证据、破坏计算机信息系统与诈骗罪名成立；“悔过云·一键道歉”系统废止
+        text: >-
+          本庭宣判：一、被告商谅犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，
+          数罪并罚，移交司法机关执行；二、撤销“悔过云·一键道歉”3.2 亿元采购合同与上市对赌协议，
+          追缴商谅违法所得，并按合同 0 元回购及连带赔偿条款处理；三、“悔过云·一键道歉”自动道歉系统即刻废止，
+          第 0 号道歉视频及预录“我认错”素材全部作废，悔过云 13 条市民真实道歉依法继续有效；
+          四、医正初检造假、聂声违规切换夜间道歉并统一口径、包打听失职等行为，依各自责任另案处理，
+          主动交代者依法从轻；五、第 0 号道歉、改装香薰替换芯、H-00 密钥卡套、预录“我认错”素材、
+          道歉视频登记册与闻歉电子悔过徽章作为本案永久证物封存。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：道歉是为了让人把对不起说给对的人，不是为了让机器替死人认罪；
+          道歉可以一键传，认错不能一键替签。闭庭。
+        effect: shake
+      - type: dialogue
+        speaker: shangliang
+        emotion: sad
+        text: 我做了十年道歉服务，最后却输给一枚徽章，和一只自己换过精油的香薰芯……
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 走吧，小柯。天亮了——“零差评”的海报可以摘了，但闻歉最后 1.6 秒，我们替他留住了。
+      - type: goto
+        scene: c16_epilogue
+  - id: c16_epilogue
+    title: 第十六章·尾声：认错不能替签
+    background: bg_c9_final_court
+    day: 38
+    location: 回声市·悔过云法庭
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】宣判次日清晨，悔过云录音棚门口那排道歉舱被逐一贴上封条，搬进库房。
+          大厅的巨幅“零差评”海报换成了两行朴素的字：“道歉要本人开口，认错不能替点。”
+          1 号道歉舱门口，聂声带着录音棚同事重新贴了一张告示：
+          “本道歉室只提供纸笔、热茶和录音师，不提供会自己替人认罪的香薰机。”
+      - type: narration
+        text: >-
+          陶姨提着一保温桶润喉茶站在门口，给每个来重新预约道歉的市民倒了一杯。
+          小柯把闻歉的旧道歉师徽章和那枚封条完整的电子悔过徽章并排放进证物柜，
+          柜门内侧贴着新守则：“不替活人认错，不替死人道歉，不替任何人说‘我没事’。”
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 本庭记录：商谅犯故意杀人、伪造证据、破坏计算机信息系统与诈骗罪，数罪并罚，已移送司法机关；
+          “悔过云·一键道歉”3.2 亿元采购合同与对赌协议撤销，自动道歉系统永久废止，第 0 号道歉与预录素材全部作废。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 监督检察官补充记录：悔过云 13 条市民真实道歉依法继续有效，已逐条电话确认本人意愿；
+          医正初检造假、聂声违规操作、包打听失职另案处理；第 0 号道歉、改装香薰替换芯、H-00 卡套、预录素材与闻歉电子悔过徽章永久封存。
+      - type: narration
+        text: >-
+          老K和王老板在悔过云门口重新约了体验道歉录制，这次没有夜间模式，也没有复制签名。
+          王老板带了一袋新烤的奶油泡芙，老K捏着鼻子收下，说“清明供品勉强算舞台效果”。
+          聂声把夜间道歉操作流程改成“必须本人到场、双人复核”，在每一页末尾手写“人工确认不得关闭”。
+          包打听换回普通保安制服，站在门口提醒每位来道歉的市民：先看清对面是谁，再决定开不开口。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从第一章的租鸽小票，到今天的《闻歉电子悔过徽章》，我们一共收了 295 件证物。
+          拆过会说话的死者、失窃的月亮、十二个陪审员、十三票的假陪审团、会自己握手的椅子、会自己封存遗嘱的章，
+          也拆过一台会自己替人认罪的香薰机。这一次，我们把“第 0 号道歉”从系统记录里还原成了一个不肯替死人认罪的人。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: smile
+        text: 我把闻歉的电子悔过徽章正式编目了，编号 16-001；第 0 号道歉也做了原件封存。
+          档案库新加的规矩是：所有自动生成的道歉视频必须标注“本人未确认”，谁再想替死人认错，先过我这一关。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 社区喜剧班今晚照常开课。新段子叫《一键道歉》：香薰机替人认错，认完还问“零差评，您满意吗？”
+          台下观众齐声回它：满意个啥，我还没错呢！
+      - type: dialogue
+        speaker: niesheng
+        emotion: smile
+        text: 我回声纹主管岗位了。以后谁再来录道歉，我先让他自己说三遍“我认错”，说不清就重来，谁也别想替他点。
+      - type: narration
+        text: >-
+          小柯把闻歉的旧道歉师徽章和电子悔过徽章并排放进证物柜，柜门内侧贴着新守则：“不替活人认错，不替死人道歉，不替任何人说‘我没事’。”
+          窗外，回声市法院的晨钟敲响十二下，一下不多，一下不少；悔过云门口，一位老人自己对着话筒，
+          在道歉最后一行慢慢说出“对不起”，说完抬头笑了笑。阳光落在录音线上，声音清楚，是他自己的嗓子。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 闻叔叔，你听见了吗？第 0 号道歉作废了，预录的“我认错”也作废了。
+          你最后 1.6 秒没说完的“发布会见”，我们替你完整地说完了。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 道歉可以没有纠纷，但不能没有本人；系统可以提高效率，但不能替任何人提前认错。
+          本庭最后确认：第十五章与第十六章的每一份协议、每一份遗嘱、每一段录音、每一条道歉，都以完整面目入卷。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，走吧。下一场案子还长着呢——但只要有人想让机器替人认错，我们就把那只香薰芯翻过来给全城看。
+      - type: narration
+        text: >-
+          悔过云法庭的大门缓缓打开，阳光落在“认错不能替签”的新木牌上。
+          闻歉的电子悔过徽章与第 0 号道歉并排封存，证物柜标签写着“不得代签、不得替点认错、不得关闭人工确认”。
+          回声市的悔过云第一次不再数“零差评率”：当事人自己开口，自己录下，自己说“我认错”，才叫道歉；
+          一个人没开口，另一个字，不能由机器替他印上去。
       - type: end
-        title: 第十五章完成 · 同意不能替签
+        title: 第十六章完成 · 认错不能替签
         ending: true_end
         text: >-
-          云端见证法庭宣判：冷言犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
-          “云遗嘱·一键传家”2.6 亿元采购合同与上市对赌协议撤销，自动见证系统永久废止，
-          第 0 号云端遗嘱与预录“我同意”素材全部作废。遗嘱库 13 份市民真实遗嘱依法继续有效；
-          老K与王老板重新预约体验遗嘱录制；医正、纪语、包打听等依责任另案处理。
-          第 0 号遗嘱、改装强磁封存章、W-00 密钥卡套、预录“我同意”素材与钟辞电子见证笔作为永久证物封存，
-          电子见证笔编入未剪辑原片阅览室编号 15-001。
-          回声市确立“不得代签、不得替点同意、不得关闭人工确认”的见证守则，
-          遗嘱要本人开口，同意不能替签，成为此后每一份遗嘱的起点。
+          悔过云法庭宣判：商谅犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
+          “悔过云·一键道歉”3.2 亿元采购合同与上市对赌协议撤销，自动道歉系统永久废止，
+          第 0 号道歉视频与预录“我认错”素材全部作废。悔过云 13 条市民真实道歉依法继续有效；
+          老K与王老板重新预约体验道歉录制；医正、聂声、包打听等依责任另案处理。
+          第 0 号道歉、改装香薰替换芯、H-00 密钥卡套、预录“我认错”素材与闻歉电子悔过徽章作为永久证物封存，
+          电子悔过徽章编入未剪辑原片阅览室编号 16-001。
+          回声市确立“不得代签、不得替点认错、不得关闭人工确认”的道歉守则，
+          道歉要本人开口，认错不能替签，成为此后每一条道歉的起点。

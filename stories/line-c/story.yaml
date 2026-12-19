@@ -1,14 +1,14 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 20 反转大纲（评审版）
+# 五章 · 25 反转（20 主反转 + 第五章 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；本文件当前是“可校验的大纲骨架”，
-# scenes 内为剧情梗概与基调台词，不是最终台本。第一章台本稳定后再补全
-# investigation / testimony / rules 等交互步骤。
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五章为完整台本：
+# 调查段（退票大厅 + 总编室）、两日法庭、机制交互、证言与反转触发齐备。
 #
-# 反转 ID：C-R01 ~ C-R20；第 5/10/15/20 条 level=chapter。
+# 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章新增；
+# 第 5/10/15/20/25 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 的 hintRefs 回收前 19 条反转的关键伏笔。
+# 终章 C-R20 与第五章 C-R25 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -18,15 +18,15 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 1
+  version: 2
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿四个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 20 反转大纲，四章结构：会说话的死者 / 月亮失窃案 /
-    十二个陪审员 / 审判荒诞。
+    本文件为 25 反转大纲，五章结构：会说话的死者 / 月亮失窃案 /
+    十二个陪审员 / 审判荒诞 / 退票大作战（第五章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -131,6 +131,18 @@ characters:
     side: right
     art: { kind: portrait, palette: magenta, seed: 1623, hair: bald, outfit: "#8a3b5c", accent: "#f0d0df", accessory: glasses }
     aliases: [回声娱乐总编, 收视率之神]
+  - id: laopiao
+    name: 老票
+    color: "#b08a4a"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 1724, hair: short, outfit: "#4b4b55", accent: "#d8b45a", accessory: cap }
+    aliases: [退票窗口守夜人, 老票]
+  - id: xiaopiao
+    name: 小票
+    color: "#c76b9a"
+    side: right
+    art: { kind: portrait, palette: pink, seed: 1825, hair: bob, outfit: "#6a3b5c", accent: "#f0d0df", accessory: glasses }
+    aliases: [票务员小票, 代班总编助理]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -172,6 +184,15 @@ backgrounds:
   - id: bg_c4_server
     name: 回声法院·AI 机房
     art: { kind: server_room, palette: cyan, seed: 213 }
+  - id: bg_c5_refund_hall
+    name: 回声法院·退票大厅
+    art: { kind: evidence_room, palette: amber, seed: 214 }
+  - id: bg_c5_editor_office
+    name: 回声娱乐·总编室
+    art: { kind: server_room, palette: magenta, seed: 215 }
+  - id: bg_c5_vault
+    name: 回声法院·退票存根库
+    art: { kind: evidence_room, palette: steel, seed: 216 }
 
 evidence:
   - id: receipt_book
@@ -522,6 +543,171 @@ evidence:
       “回声法院一座（不退不换）”。背面：“谢谢你让荒诞有了逻辑。”
     art: { kind: receipt, palette: amber, seed: 341 }
     tags: [document]
+  - id: c5_refund_claim
+    name: 退票索赔书
+    desc: 回声娱乐索赔 13 万张门票退款，标的：回声法院整栋楼。
+    detail: >-
+      原告：回声娱乐；被告：麦秆（持最终发票的法院所有人）。
+      索赔书编号 REFUND-131400：要求退还“荒诞法庭”开播四年来的全部票款，
+      合计 13 万 1 千 4 百张；若退票率达到 60%，触发“1 元回购条款”。
+      附件只有一张空白的观众签名表。
+    art: { kind: document, palette: magenta, seed: 342 }
+    tags: [document, motive]
+  - id: c5_claim_list
+    name: 13 万退票名单
+    desc: 131,400 个“观众”姓名，全都叫“回声观众”。
+    detail: >-
+      名单共 131,400 行，姓名栏统一写着“回声观众”，没有重复证件号，
+      也没有座位号；备注栏却出现了 COURT_LAUGH_07.wav、COURT_LAUGH_12.wav 等音轨文件名。
+      最后一行是打印时间：今日 00:00。
+    art: { kind: document, palette: gray, seed: 343 }
+    tags: [document, identity]
+  - id: c5_box_office_log
+    name: 售票系统日志
+    desc: 过去四年实际出票 0 张，退票 131,400 张。
+    detail: >-
+      官方售票系统与直播打赏系统共用同一个数据库。
+      出票记录：0 条。退票记录：131,400 条，全部由内部账号“TG-EDITOR”
+      在今日 00:00:00 以“内部补打”方式生成。也就是说：先有退票，后有票。
+    art: { kind: document, palette: cyan, seed: 344 }
+    tags: [document, testimony]
+  - id: c5_ticket_serial
+    name: 退票存根联号
+    desc: 131,400 张票号连号，从 100001 到 231400。
+    detail: >-
+      所有存根都是同一卷纸、同一台打印机、同一分钟印出来的；
+      编号从 100001 连续排到 231400，没有一张来自观众手里的旧票。
+      纸边还沾着没干的油墨，印着“回声票务·内部补打”。
+    art: { kind: ticket, palette: amber, seed: 345 }
+    tags: [document, evidence]
+  - id: c5_refund_machine
+    name: “退票窗口”机型铭牌
+    desc: 型号：打赏兑换机 R-0.8。
+    detail: >-
+      窗口背后没有柜台，只有一台改装的直播间打赏兑换机。
+      铭牌：“R-0.8 打赏兑换机”；出票口与打赏小票共用一卷纸。
+      所谓“退票窗口”，其实是把观众打赏换成纸票的机器。
+    art: { kind: register, palette: pink, seed: 346 }
+    tags: [evidence, identity]
+  - id: c5_laugh_ids
+    name: 罐头笑声观众 ID 表
+    desc: 退票名单里的“观众 ID”全是罐头笑声的音轨编号。
+    detail: >-
+      13 万条退票记录的观众 ID 只有 46 个不同值，
+      每个值都对应一段罐头笑声：COURT_LAUGH_01.wav 到 COURT_LAUGH_46.wav。
+      “十三万观众”其实是四十六段循环播放的笑声。
+    art: { kind: tape, palette: violet, seed: 347 }
+    tags: [document, cognition]
+  - id: c5_vault_photo
+    name: 退票存根库现场照片
+    desc: 保险库被 13 万张票纸埋住，门从外面反锁。
+    detail: >-
+      照片里票纸堆到天花板，只露出老票的一只鞋。
+      门锁没有撬痕；门禁记录显示 23:59:59 由“总编室”账号远程落锁。
+      门内侧的紧急开门把手被人用票纸卷卡住。
+    art: { kind: photo, palette: steel, seed: 348 }
+    tags: [evidence]
+  - id: c5_autopsy
+    name: 老票尸检报告
+    desc: 死因：被退票存根埋压导致窒息；死亡时间 00:08。
+    detail: >-
+      呼吸道与肺部充满票纸纤维，符合被大量纸张埋压窒息。
+      后脑有一枚方形油墨印：“已退票”，经比对是自动盖章机 M-08 的印面。
+      死亡时间 00:08，与退票机卡纸停机时间完全一致。
+    art: { kind: document, palette: gray, seed: 349 }
+    tags: [document, weapon]
+  - id: c5_machine_log
+    name: 退票机运行日志
+    desc: 00:00:00 自动批量打印 131,400 张，00:08:00 卡纸停机。
+    detail: >-
+      指令来源：TG-EDITOR（总编室账号）；模式：“退票清算”。
+      00:00:00 启动批量打印；00:00:01 远程锁定存根库安全门；
+      00:08:00 卡纸停机；期间没有任何现场手动操作记录。
+    art: { kind: document, palette: cyan, seed: 350 }
+    tags: [document, testimony]
+  - id: c5_voice_log
+    name: 变声器值班表
+    desc: 总编的声音每天由三个人轮班扮演。
+    detail: >-
+      总编室只有一支变声器，连接三个工牌：早班 C-1、中班 C-2、晚班 C-3。
+      出庭的“总编”佩戴的是实习生工牌 C-3，入职才两周；
+      昨晚 23:00–01:00 的晚班登记人是 C-3，但变声器同时自动播放了“总编声明”。
+    art: { kind: document, palette: magenta, seed: 351 }
+    tags: [document, identity]
+  - id: c5_editor_contract
+    name: 总编聘用合同
+    desc: 岗位：总编（声音出演）；聘用方：收视率之神项目组。
+    detail: >-
+      合同期限三个月，时薪 18 元；工作内容是“使用变声器朗读总编台词”。
+      离职条款：“收视率不达标者，按退票处理。”
+      签名栏：小票（实习生 C-3）。
+    art: { kind: document, palette: magenta, seed: 352 }
+    tags: [document, identity, motive]
+  - id: c5_machine_stamp
+    name: “已退票”自动印章
+    desc: 印章编号 M-08，连接退票机，盖在每一张退票上。
+    detail: >-
+      自动盖章机 M-08 与退票机联动，每出一张票就盖一次“已退票”。
+      计数器显示累计盖章 131,401 次；最后一次盖在老票额头上。
+      印章没有手动操作痕迹，只有一个远程复位按钮。
+    art: { kind: register, palette: crimson, seed: 353 }
+    tags: [evidence]
+  - id: c5_bet_contract
+    name: 收视率对赌协议
+    desc: 退票率≥60%，回声娱乐可 1 元回购法院。
+    detail: >-
+      甲方：回声娱乐（代表：总编岗位）；乙方：回音市预算算法。
+      第 4 条：若“荒诞法庭”累计退票率达到 60%，回声娱乐有权以 1 元
+      回购回声法院整栋建筑，并转交“回音市主题公园”项目。
+      第 5 条：退票数据由回声娱乐自行统计，无需第三方审计。
+    art: { kind: document, palette: burgundy, seed: 354 }
+    tags: [document, motive]
+  - id: c5_theme_park_deed
+    name: 主题公园预售地契
+    desc: 地块：回声法院原址；预售日期：开庭前三天。
+    detail: >-
+      预售地契编号 TP-001，地块地址写着“回声法院原址”。
+      宣传语：“原址保留，法庭改鬼屋；法槌打卡点，鹦鹉真人复读。”
+      地契背面盖着预算算法的电子章，落款日期早于退票索赔书三天。
+    art: { kind: document, palette: green, seed: 355 }
+    tags: [document, motive]
+  - id: c5_old_contract
+    name: 二十年前的退票条款
+    desc: 严丝当年为保住法院签下的第 13 条：观众退票由法院自担。
+    detail: >-
+      二十年前法院改建直播棚的旧合同，第 13 条被荧光笔标出：
+      “观众退票造成的损失，由法院现任管理者承担。”
+      最下方签着“严丝”，旁边贴着一张 0.8 秒法槌延迟校准标签。
+      条款本意是约束电视台，却被总编改成了向法院索赔的入口。
+    art: { kind: document, palette: amber, seed: 356 }
+    tags: [document, cognition]
+  - id: c5_refund_receipt
+    name: 0 元退票回执
+    desc: 实际退票成功：0 张；退票率：0/0。
+    detail: >-
+      麦秆把 13 万条退票记录逐条放进验票机：没有一张对应真实售出的门票。
+      系统最终回执：“有效票 0 张；有效退票 0 张；退票率 0/0（不成立）。”
+      机器还吐出一行小字：“13 万张全部为内部补打，退款金额：0 元。”
+    art: { kind: receipt, palette: amber, seed: 357 }
+    tags: [document, evidence]
+  - id: c5_memory_ticket
+    name: 老票的守夜钥匙
+    desc: 一把刻着“退票窗口 01”的旧钥匙，被老票攥在掌心。
+    detail: >-
+      钥匙齿磨得发亮，能打开退票窗口的纸卷仓。
+      老票每天用它换纸；最后一天纸仓里多了一卷印着“内部补打”的票纸，
+      钥匙柄上刻着一行小字：“票可以退，人不能。”
+    art: { kind: wrench, palette: amber, seed: 358 }
+    tags: [evidence]
+  - id: c5_live_stream_log
+    name: 总编直播打卡记录
+    desc: 00:00 总编正在直播，但总编室账号在同一秒发出退票指令。
+    detail: >-
+      直播系统日志：00:00 播放“总编声明”录播片段，延迟 0.8 秒；
+      打卡记录由变声器自动生成，画面里的总编是昨天 22:00 录好的。
+      同一秒，总编室账号 TG-EDITOR 登录退票机并启动清算。
+    art: { kind: tape, palette: violet, seed: 359 }
+    tags: [document, testimony]
 
 turnabouts:
   - id: C-R01
@@ -981,6 +1167,120 @@ turnabouts:
       - scene:c2_trial_day2
       - scene:c3_trial_day2
       - scene:c4_trial_day2
+  - id: C-R21
+    type: testimony
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B2, B3]
+    title: 13 万张退票不是观众退的，是总编室凌晨打印的幽灵票
+    description: >-
+      玩家以为回声娱乐真的卖出了 13 万张门票、观众集体要求退款；
+      其实售票系统出票记录为 0，13 万张退票全部由总编室账号在 00:00
+      以“内部补打”批量打印，票号从 100001 连号到 231400。
+      伏笔：退票名单全部叫“回声观众”、存根连号且油墨未干、售票日志 0 出票。
+      笑点：先有退票，后有票；总编管这叫“预售创新”。
+    scene: c5_trial_day1
+    hintRefs:
+      - evidence:c5_claim_list
+      - evidence:c5_box_office_log
+      - evidence:c5_ticket_serial
+      - statement:c5_t1_s3
+    setupRefs:
+      - scene:c5_investigation
+      - evidence:c5_claim_list
+
+  - id: C-R22
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A7, A8, A9, B3, B8]
+    title: “退票窗口”不是窗口，是打赏兑换机；13 万观众是 46 段罐头笑声
+    description: >-
+      玩家以为大厅里排着长队的“观众”是真人；其实退票窗口是一台改装的
+      打赏兑换机 R-0.8，13 万条退票记录的观众 ID 只有 46 个，
+      分别对应 COURT_LAUGH_01 到 46 的罐头笑声音轨。
+      伏笔：机型铭牌、观众 ID 表、与第四章相同的笑声文件名。
+      笑点：总编坚称“观众笑得很整齐”，麦秆回答“因为那是循环播放”。
+    scene: c5_trial_day1
+    hintRefs:
+      - evidence:c5_refund_machine
+      - evidence:c5_laugh_ids
+      - evidence:c4_laugh_track
+      - statement:c5_t2_s3
+    setupRefs:
+      - scene:c5_investigation
+      - evidence:c5_refund_machine
+
+  - id: C-R23
+    type: identity
+    level: segment
+    layer: rollercoaster
+    mechanism: [A4, A5, B4, B6, B7]
+    title: 出庭的总编不是总编，是时薪 18 元的代班实习生
+    description: >-
+      玩家以为站在证人席上的“总编”就是幕后掌权者；其实“总编”只是一个岗位，
+      声音由变声器分三班轮换。出庭的小票是入职两周、时薪 18 元的实习生 C-3，
+      真正发出退票指令的是总编室共用账号 TG-EDITOR 背后的对赌协议。
+      伏笔：变声器值班表、总编聘用合同、小票工牌 C-3、直播打卡自动生成。
+      笑点：总编的劳动合同里，离职方式写的是“按退票处理”。
+    scene: c5_trial_day1
+    hintRefs:
+      - evidence:c5_voice_log
+      - evidence:c5_editor_contract
+      - evidence:c5_live_stream_log
+      - statement:c5_t3_s2
+    setupRefs:
+      - scene:c5_investigation_office
+      - evidence:c5_editor_contract
+
+  - id: C-R24
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A7, A9, A10, B9, B13]
+    title: 老票不是被谋杀，是被远程启动的退票机“活埋”
+    description: >-
+      玩家以为老票被人用票纸殴打致死；其实退票机在 00:00 被总编室账号远程启动，
+      13 万张存根像雪崩一样填满保险库，老票被埋压窒息；00:00:01 安全门被同一账号锁定，
+      00:08 卡纸停机。后脑的“已退票”是自动印章 M-08 盖的第 131,401 次。
+      伏笔：现场照片、退票机日志、自动印章、尸检报告、老票掌心钥匙。
+      笑点：法医在报告里写“死因：被 13 万张退票埋住”，白鹭法官看了三遍才签字。
+    scene: c5_trial_day2
+    hintRefs:
+      - evidence:c5_autopsy
+      - evidence:c5_machine_log
+      - evidence:c5_machine_stamp
+      - evidence:c5_vault_photo
+      - statement:c5_t4_s2
+    setupRefs:
+      - scene:c5_investigation
+      - evidence:c5_autopsy
+
+  - id: C-R25
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A9, A10, B3, B10, B15]
+    title: 退票是假，1 元回购法院改建主题公园是真；但发票写着不退不换
+    description: >-
+      玩家以为总编只是想要回票款；其实退票率≥60% 会触发对赌协议，
+      回声娱乐就能以 1 元回购法院地皮并转交主题公园，地契早在开庭前三天就预售了。
+      最终反转：麦秆用验票机证明有效退票为 0，退票率 0/0 不成立；
+      而严丝二十年前的最终发票写着“回声法院一座（不退不换）”，
+      白鹭据此驳回全部退票请求，并把总编岗位的对赌协议列为伪证。
+      伏笔：对赌协议、主题公园地契、二十年前第 13 条、0 元退票回执、最终发票。
+      笑点：判决书只有八个字——“退票无效，门票不退”。
+    scene: c5_trial_day2
+    hintRefs:
+      - evidence:c5_bet_contract
+      - evidence:c5_theme_park_deed
+      - evidence:c5_old_contract
+      - evidence:c5_refund_receipt
+      - evidence:c4_final_receipt
+      - statement:c5_t5_s1
+    setupRefs:
+      - scene:c5_investigation_office
+      - scene:c5_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -1008,6 +1308,8 @@ scenes:
         text: >-
           疑点：小票时间对不上；提示表说尖叫是音效；通风口少一颗螺丝；
           人偶服会眨眼、会打喷嚏，还穿运动鞋。
+      - type: goto
+        scene: c1_trial_day1
 
   - id: c1_trial_day1
     title: 第一章·法庭第 1 天：尖叫的时间
@@ -1043,6 +1345,8 @@ scenes:
         speaker: yansi
         emotion: normal
         text: 本庭宣布：休庭。明天验人偶——以及那把会喷墨的“救命笔”。
+      - type: goto
+        scene: c1_trial_day2
 
   - id: c1_trial_day2
     title: 第一章·法庭第 2 天：人偶站起来
@@ -1076,6 +1380,8 @@ scenes:
         text: >-
           C-R05 大反转：信鸽租赁单的付款方是“回声娱乐·巧合部”。
           章末钩子：巧合部是什么？为什么法官的签名缩写是 Y.S.？
+      - type: goto
+        scene: c2_investigation
 
   - id: c2_investigation
     title: 第二章·调查段：月亮失窃案
@@ -1102,6 +1408,8 @@ scenes:
         text: >-
           疑点：烤箱日志显示他整夜在烤面包；“屋顶”有地板排水口；
           “月亮”有序列号；“已归还”章的日期比失窃早三天。
+      - type: goto
+        scene: c2_trial_day1
 
   - id: c2_trial_day1
     title: 第二章·法庭第 1 天：偷月亮的人
@@ -1132,6 +1440,8 @@ scenes:
         speaker: yansi
         emotion: normal
         text: 休庭。明天把月亮本人传上来——如果它肯出庭的话。
+      - type: goto
+        scene: c2_trial_day2
 
   - id: c2_trial_day2
     title: 第二章·法庭第 2 天：月亮有律师
@@ -1165,6 +1475,8 @@ scenes:
         text: >-
           C-R10 大反转：失窃的月亮根本不存在，是一场保险诈骗。
           章末钩子：广告合同上，公证人签名是“严丝”。
+      - type: goto
+        scene: c3_investigation
 
   - id: c3_investigation
     title: 第三章·调查段：十二个陪审员
@@ -1195,6 +1507,8 @@ scenes:
         text: >-
           疑点：十二个人同时打喷嚏；传票有同一道墨粉污迹；
           门锁在 12:07 被远程打开；法警的钥匙刻着“SOUVENIR”。
+      - type: goto
+        scene: c3_trial_day1
 
   - id: c3_trial_day1
     title: 第三章·法庭第 1 天：十二个我
@@ -1232,6 +1546,8 @@ scenes:
         speaker: yansi
         emotion: normal
         text: 休庭。明天——陪审团全体上证人席。十二个人一起。
+      - type: goto
+        scene: c3_trial_day2
 
   - id: c3_trial_day2
     title: 第三章·法庭第 2 天：陪审团一致且孤独
@@ -1264,6 +1580,8 @@ scenes:
         text: >-
           C-R15 大反转：陪审团外包合同上，“质量保证”签名是严丝。
           章末钩子：法官知道多少？合同上的签名是真的吗？
+      - type: goto
+        scene: c4_investigation
 
   - id: c4_investigation
     title: 第四章·调查段：审判荒诞
@@ -1290,6 +1608,8 @@ scenes:
         text: >-
           疑点：法律是开庭后才发的推文；判决网页已提前上线；
           所有“巧合发票”都是同一位法官的会员卡；法槌每次“巧合”前都换弹簧。
+      - type: goto
+        scene: c4_trial_day1
 
   - id: c4_trial_day1
     title: 第四章·法庭第 1 天：审判荒诞
@@ -1320,6 +1640,8 @@ scenes:
         speaker: yansi
         emotion: normal
         text: 休庭。明天，本庭要传唤一个二十年前的证人。
+      - type: goto
+        scene: c4_trial_day2
 
   - id: c4_trial_day2
     title: 第四章·法庭第 2 天：最终发票
@@ -1363,4 +1685,1386 @@ scenes:
       - type: narration
         text: >-
           结尾：麦秆拿到一张发票：“回声法院一座（不退不换）”。
-          背面写着：“谢谢你让荒诞有了逻辑。”全剧终。
+          背面写着：“谢谢你让荒诞有了逻辑。”——第四章看似全剧终。
+      - type: goto
+        scene: c5_investigation
+  - id: c5_investigation
+    title: 第五章·调查段（一）：退票大厅的 13 万张票
+    background: bg_c5_refund_hall
+    day: 1
+    location: 回声法院·退票大厅
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第五章·调查段（一）】第四章终审后一个月，回声法院挂上了新招牌：
+          “荒诞法庭·第二季”。麦秆凭着那张“回声法院一座（不退不换）”的发票，
+          成了法院的临时管理人；白鹭接任审判长；严丝在社区服务，负责给法槌换弹簧。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——不退不换。不退不换。
+      - type: narration
+        text: >-
+          可今天清晨，回声娱乐送来一封粉红色律师函：过去四年“荒诞法庭”
+          共售出 131,400 张门票，观众集体要求退票；若退票率达到 60%，
+          回声娱乐将以 1 元回购整栋法院，改建成“回音市主题公园·法庭鬼屋”。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 麦律师，我现在是审判长，不能替你说话。但这份索赔书的纸张……是昨天才印的。
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 昨天才印的索赔书，今天早上就来退四年的票？很好，荒诞也要开发票——先查票。
+      - type: add_evidence
+        evidence: c5_refund_claim
+      - type: narration
+        text: >-
+          更糟的是，退票窗口的夜班员老票，被发现倒在上锁的退票存根库里。
+          大厅里挤满了“观众”——或者说，挤满了一排排贴着“回声观众”纸条的椅子。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 我查过了，老票身上没有外伤，只有一股新印油墨味。现场被 13 万张票纸埋住了。
+      - type: investigation
+        prompt: 调查回声法院·退票大厅与存根库。把所有可疑之处都查一遍。
+        required: [body, window_machine, vault, print_room, ticket_counter, notice_board]
+        spots:
+          - id: body
+            name: 老票与他的守夜钥匙
+            desc: 老票倒在存根库门口，手里攥着一把旧钥匙。
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 老票，退票窗口夜班员，在这儿守了十二年夜。法医说死亡时间在 00:08 左右。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 他手里攥着什么？
+              - type: dialogue
+                speaker: chenmo
+                text: 一把刻着“退票窗口 01”的钥匙，还有一张被揉皱的内部补打票纸。
+              - type: narration
+                text: >-
+                  后脑勺有一枚方形油墨印，印着“已退票”。陈默用证物袋把它和尸检报告一起收好。
+              - type: add_evidence
+                evidence: c5_autopsy
+              - type: add_evidence
+                evidence: c5_memory_ticket
+              - type: add_profile
+                profile: laopiao
+          - id: window_machine
+            name: “退票窗口”背后的机器
+            desc: 窗口没有玻璃，只有一台印着打赏标识的旧机器。
+            steps:
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 这窗口怎么没有柜台？倒像个直播间的打赏兑换机。
+              - type: dialogue
+                speaker: chenmo
+                text: 铭牌写着 R-0.8。背面还有一块被贴纸盖住的铭牌，刮开看看？
+              - type: add_evidence
+                evidence: c5_refund_machine
+              - type: add_evidence
+                evidence: c5_laugh_ids
+              - type: narration
+                text: >-
+                  机器出纸口与打赏小票共用一卷纸；旁边贴着一张“观众 ID 对照表”，
+                  编号从 COURT_LAUGH_01 排到 COURT_LAUGH_46。
+          - id: vault
+            name: 退票存根库
+            desc: 保险库的门开着，里面塞满雪片般的票根。
+            steps:
+              - type: narration
+                text: >-
+                  存根库的铁门从外面反锁，门内侧的紧急把手被一卷票纸卡死。
+                  票纸堆到天花板，只露出一只鞋。
+              - type: dialogue
+                speaker: chenmo
+                text: 门禁记录显示 23:59:59 由“总编室”账号远程落锁。不是现场有人锁的。
+              - type: add_evidence
+                evidence: c5_vault_photo
+              - type: add_evidence
+                evidence: c5_ticket_serial
+              - type: dialogue
+                speaker: maigan
+                emotion: shock
+                text: 票号 100001 到 231400……十三万一千四百张，一张不多一张不少，全是连号。
+          - id: print_room
+            name: 票据打印间
+            desc: 三台打印机同时停在一张印了一半的票纸上。
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 打印机日志说 00:00:00 启动“退票清算”，00:08:00 卡纸停机。
+              - type: dialogue
+                speaker: maigan
+                text: 谁下的指令？
+              - type: dialogue
+                speaker: chenmo
+                text: 账号 TG-EDITOR——总编室。还有，安全门也是同一秒锁上的。
+              - type: add_evidence
+                evidence: c5_box_office_log
+              - type: add_evidence
+                evidence: c5_machine_log
+              - type: add_evidence
+                evidence: c5_machine_stamp
+          - id: ticket_counter
+            name: 退票取号机与名单柜
+            desc: 取号机吐出的不是号码，是一长串“回声观众”。
+            steps:
+              - type: narration
+                text: >-
+                  取号机旁堆着十三摞退票名单，每一行都写着同一个名字：“回声观众”。
+                  姓名不同、座位号全空、证件号重复。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 十三万一千四百个“回声观众”……连名字都懒得编第二个。
+              - type: add_evidence
+                evidence: c5_claim_list
+          - id: notice_board
+            name: 大厅公告栏
+            desc: 一张被撕掉一半的“主题公园预售”海报贴在公告栏角落。
+            steps:
+              - type: narration
+                text: >-
+                  公告栏贴着法院新规：“本庭所有荒诞案件，门票一经售出概不退换。”
+                  旁边一张海报被撕掉一半，露出“回音市主题公园·原址保留，法庭改鬼屋”。
+              - type: dialogue
+                speaker: maigan
+                text: 原来“退票”只是第一步。先把票退了，再低价回购地皮，最后把法院改鬼屋。
+              - type: set_flag
+                flag: c5_saw_themepark_poster
+      - type: mechanism
+        id: m_c5_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】用科学工具检查退票窗口的机器与存根库门锁。
+        rounds:
+          - prompt: 选择两种工具，分别检查机器铭牌和门锁内部。
+            select: 2
+            correct: [t_xray, t_metal]
+            hint: 一块贴在铭牌上的贴纸，需要透视；门锁里的卡纸，需要金属探测。
+            targets:
+              - { id: t_xray, name: X 光透视, tool: xray, desc: 看穿贴纸下面的第二块铭牌 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 寻找门锁里的金属异物 }
+              - { id: t_luminol, name: 鲁米诺试剂, tool: luminol, desc: 检测血迹 }
+              - { id: t_toxin, name: 毒物检测, tool: toxin, desc: 检测食物与饮水 }
+            success:
+              - type: narration
+                text: >-
+                  X 光显示贴纸下刻着“直播间打赏兑换机 R-0.8”；金属探测器在门锁里
+                  响了一声：卡住紧急把手的是退票机打印轴上的金属卡扣。这不是一场临时起意的谋杀。
+      - type: mechanism
+        id: m_c5_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把大厅里的散乱情报整理成三个必须追问的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_ticket, q_editor, q_old]
+            hint: 票从哪里来？机器听谁的命令？老票为什么死在存根库？
+            targets:
+              - { id: q_ticket, name: 13 万张票的来历, desc: 观众是谁？票是谁印的？ }
+              - { id: q_editor, name: 总编室账号 TG-EDITOR, desc: 谁在 00:00 启动退票清算？ }
+              - { id: q_old, name: 老票与新印的票纸, desc: 他为什么在存根库里？ }
+              - { id: q_weather, name: 今天会不会下雨, desc: 与案件无关 }
+              - { id: q_lunch, name: 午餐吃什么, desc: 陈默建议配奶油 }
+            success:
+              - type: narration
+                text: 三条线指向同一个地方：回声娱乐·总编室。去会一会那位“总编”。
+      - type: topics
+        prompt: 还有什么要问陈默侦探的？
+        character: chenmo
+        exitText: 问完了
+        topics:
+          - id: tp_c5_window
+            name: 关于“退票窗口”
+            desc: 那台机器到底是什么？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 我在直播间见过同款——打赏够 0.8 元就吐一张小票。观众管它叫“回音机”。
+              - type: dialogue
+                speaker: maigan
+                text: 所以退票窗口从一开始就不是给观众退票用的。
+          - id: tp_c5_laopiao
+            name: 关于老票
+            desc: 他在这里守了多久？
+            once: true
+            requiresEvidence: c5_memory_ticket
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 十二年。法院最穷的时候，他自己掏钱买票纸，说“窗口不能停，停了就没人信法院了”。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 他守的不是窗口，是法院最后一点体面。
+          - id: tp_c5_numbers
+            name: 关于 13 万这个数字
+            desc: 为什么偏偏是 131,400？
+            once: true
+            requiresEvidence: c5_claim_list
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 131,400 除以 46 段笑声，正好每段 2,856 次。总编连算术都懒得换模板。
+              - type: set_flag
+                flag: c5_knows_number_math
+      - type: ask_evidence
+        prompt: 还有什么证物要给陈默看？也许能拼出新的线索。
+        character: chenmo
+        once: true
+        wrongText: 陈默摇摇头：这件证物和眼下的退票案对不上。
+        answers:
+          - ref: evidence:c5_ticket_serial
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 票号连号、油墨未干……这些票不是从观众手里收来的，是刚印的。
+              - type: set_flag
+                flag: c5_proved_ghost_tickets
+          - ref: evidence:c5_refund_machine
+            steps:
+              - type: dialogue
+                speaker: chenmo
+                text: 打赏兑换机改的“退票窗口”？这可比我在魔术店见过的道具还离谱。
+      - type: gate
+        text: 关键证物还没集齐，先在退票大厅再查一遍。
+        fallback: c5_investigation
+        requiresEvidence: [c5_autopsy, c5_box_office_log, c5_ticket_serial, c5_refund_machine, c5_machine_log, c5_vault_photo]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 大厅查完了。下一站——回声娱乐总编室。
+      - type: goto
+        scene: c5_investigation_office
+  - id: c5_investigation_office
+    title: 第五章·调查段（二）：总编室的三把声音
+    background: bg_c5_editor_office
+    day: 1
+    location: 回声娱乐·总编室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第五章·调查段（二）】回声娱乐总编室。门口挂着“收视率之神”的金色牌子，
+          牌下只有一张桌子、一支变声器，和三把轮流发热的椅子。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sweat
+        text: 你、你就是麦律师？总编他……他正在直播，不便见客。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 没关系，我不找总编。我找的是总编室账号 TG-EDITOR。
+      - type: add_profile
+        profile: xiaopiao
+      - type: investigation
+        prompt: 调查回声娱乐·总编室。把所有可疑之处都查一遍。
+        required: [editor_desk, voice_booth, contract_safe, schedule_board, archive_cabinet]
+        spots:
+          - id: editor_desk
+            name: 总编的办公桌
+            desc: 桌上没有文件，只有一张直播排期表和一支润喉糖。
+            steps:
+              - type: narration
+                text: >-
+                  桌上摆着今天的直播排期：“00:00 总编声明（录播，延迟 0.8 秒）”。
+                  旁边一张便签写着：“记得把打卡记录算成实时。”
+              - type: dialogue
+                speaker: maigan
+                text: 录播的声明，自动生成的打卡记录……难怪总编能在同一秒既直播又下令。
+              - type: add_evidence
+                evidence: c5_live_stream_log
+          - id: voice_booth
+            name: 变声器与三把椅子
+            desc: 一把变声器连着三个不同颜色的工牌。
+            steps:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 那、那是总编的声音设备。每天早中晚三班，声音不能断……
+              - type: narration
+                text: >-
+                  变声器旁挂着值班表：早班 C-1，中班 C-2，晚班 C-3。
+                  小票胸前的工牌正是 C-3，照片上的他还没学会打领带。
+              - type: add_evidence
+                evidence: c5_voice_log
+          - id: contract_safe
+            name: 合同保险柜
+            desc: 保险柜没锁，里面按颜色分好了两份合同。
+            steps:
+              - type: narration
+                text: >-
+                  粉色文件夹是《总编聘用合同》，期限三个月，时薪 18 元，
+                  离职条款写着“收视率不达标者，按退票处理”。
+              - type: narration
+                text: >-
+                  红色文件夹是《收视率对赌协议》：退票率达到 60%，回声娱乐可 1 元
+                  回购回声法院，并转交回音市主题公园。
+              - type: dialogue
+                speaker: maigan
+                emotion: shock
+                text: 所以“退票”不是目的，是扳机。只要退票率够 60%，法院就 1 元归他们。
+              - type: add_evidence
+                evidence: c5_editor_contract
+              - type: add_evidence
+                evidence: c5_bet_contract
+          - id: schedule_board
+            name: 主题公园进度板
+            desc: 白板上画着法院改鬼屋的平面图，已经标到“法槌打卡点”。
+            steps:
+              - type: narration
+                text: >-
+                  进度板上写着：“预售已售 5 万张；法院清场日——退票案判决次日”。
+                  旁边钉着一份主题公园预售地契，落款时间比退票索赔书还早三天。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 他们连鬼屋的排队路线都画好了……只有我还以为自己在当总编。
+              - type: add_evidence
+                evidence: c5_theme_park_deed
+          - id: archive_cabinet
+            name: 旧合同档案柜
+            desc: 最底层塞着一份二十年前的法院改建合同。
+            steps:
+              - type: narration
+                text: >-
+                  合同纸已经发黄，第 13 条被荧光笔反复涂过：
+                  “观众退票造成的损失，由法院现任管理者承担。”
+                  签名处是严丝，旁边贴着 0.8 秒法槌延迟校准标签。
+              - type: dialogue
+                speaker: maigan
+                emotion: think
+                text: 二十年前严丝为保住法院签的条款，今天被总编当成了拆法院的钥匙。
+              - type: add_evidence
+                evidence: c5_old_contract
+      - type: topics
+        prompt: 要问总编助理小票什么？
+        character: xiaopiao
+        exitText: 问完了
+        topics:
+          - id: tp_c5_editor
+            name: 关于总编
+            desc: 总编到底是什么人？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 总编……总编不是一个人。是岗位。谁坐在变声器前面，谁就是总编。
+              - type: dialogue
+                speaker: maigan
+                text: 那昨天 00:00 坐在变声器前面的是谁？
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 没有人。那段声明是 22:00 就录好的。我只是负责把打卡记录点成“实时”。
+          - id: tp_c5_laopiao
+            name: 关于老票
+            desc: 小票认识老票吗？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 老票叔以前常来总编室送票纸。他说票纸可以薄，账不能薄。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 昨晚他打电话说，在纸仓里发现一卷“内部补打”的票纸，要交给麦律师……
+          - id: tp_c5_editor_bet
+            name: 关于对赌协议
+            desc: 退票率 60% 是谁想出来的？
+            once: true
+            requiresEvidence: c5_bet_contract
+            steps:
+              - type: dialogue
+                speaker: xiaopiao
+                text: 是总编室和市议会预算算法一起签的。他们说，只要把观众变成数字，法院就能变成数字。
+              - type: set_flag
+                flag: c5_knows_budget_deal
+      - type: ask_evidence
+        prompt: 把关键证物拿给小票看，也许能让他说出真话。
+        character: xiaopiao
+        once: true
+        wrongText: 小票低下头：这个……我不太清楚。
+        answers:
+          - ref: evidence:c5_voice_log
+            steps:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 你连值班表都拿到了？！那上面 C-3 就是我……我只是个代班实习生。
+              - type: set_flag
+                flag: c5_exposed_xiaopiao
+          - ref: evidence:c5_editor_contract
+            steps:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 时薪 18 元，演一场“收视率之神”。演砸了，就按退票处理。
+      - type: mechanism
+        id: m_c5_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】小票心里锁着两件事：一件是刻意隐瞒，一件是他自己也没想明白的恐惧。
+        locks:
+          - id: c5_lock_red
+            level: red
+            text: 他在刻意隐瞒：出庭的“总编”到底是谁。
+            evidence: c5_voice_log
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。小票承认：总编只是一个三班倒的岗位，出庭的“总编”是他自己；
+                  真正下令的是总编室共用账号 TG-EDITOR 背后的对赌协议。
+              - type: set_flag
+                flag: c5_lock_red_broken
+          - id: c5_lock_black
+            level: black
+            text: 他害怕的不是失业，而是自己也会像老票一样被“退票”抹去。
+        rounds:
+          - prompt: 黑锁无法用证物强解。选择继续听他说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听他把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  小票低声说：“老票总说，票可以退，人不能。我昨天明明看到总编室锁门，
+                  却没敢说话……”黑锁没有碎，但松了一点。
+      - type: mechanism
+        id: m_c5_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建昨夜 23:59—00:08 的时间线。
+        rounds:
+          - prompt: 选出与时间线吻合的三条数据。
+            select: 3
+            correct: [r_lock, r_print, r_stop]
+            targets:
+              - { id: r_lock, name: 23:59:59 总编室账号远程落锁, desc: 来自存根库门禁记录 }
+              - { id: r_print, name: 00:00:00 退票清算启动, desc: TG-EDITOR 批量打印 131,400 张 }
+              - { id: r_stop, name: 00:08:00 卡纸停机, desc: 与老票死亡时间一致 }
+              - { id: r_live, name: 00:00 总编实时直播, desc: 与打卡记录矛盾：实际是录播 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：先远程落锁，再启动退票打印，最后卡纸停机。
+                  每一步都由总编室账号发出，现场没有第二个人。
+      - type: gate
+        text: 还有关键证据没拿到，先在总编室再查一遍。
+        fallback: c5_investigation_office
+        requiresEvidence: [c5_voice_log, c5_editor_contract, c5_bet_contract, c5_theme_park_deed, c5_old_contract, c5_live_stream_log]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 小票，愿意到法庭上把刚才的话再说一遍吗？
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: sweat
+        text: 我……我去。至少这次，我想用自己的声音说。
+      - type: goto
+        scene: c5_trial_day1
+  - id: c5_trial_day1
+    title: 第五章·法庭第 1 天：十三万观众
+    background: bg_c3_court
+    day: 1
+    location: 回声法院·第三法庭
+    music: court_open
+    turnabout: C-R21
+    steps:
+      - type: narration
+        text: >-
+          【第五章·法庭第 1 天】回声法院·第三法庭。白鹭第一次以审判长身份坐上台，
+          法槌还没敲，先下意识看了一眼鸽子——旁听席上很配合地没有鸽子。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 现在开庭。原告回声娱乐诉被告麦秆退票纠纷一案——本庭提醒双方，法槌是木头做的，不是节目道具。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，原告请求很简单：退还 131,400 张门票票款，合计 1 元——顺便把法院地皮交出来。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        fx: objection
+        text: 反对！原告连一张真实门票都拿不出来，倒先把地皮写进了诉讼请求。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 反对有效。原告代理人，先证明票是真的。
+      - type: narration
+        text: >-
+          原告代理人算盘推了推眼镜，请出票务系统管理员小票。
+          小票抱着一摞比他还高的退票名单走上证人席，阿回在书记席上小声复读：“观众，观众。”
+      - type: testimony
+        id: c5_t1
+        title: 小票的证言 · 十三万张票的来历
+        speaker: xiaopiao
+        health: 4
+        consult: 先看“每一张都是观众亲手买的”和“系统正常出票”这两句；售票日志里的出票数是多少？
+        witnesses:
+          - { id: xiaopiao, name: 小票 }
+          - { id: editor, name: 总编 }
+        statements:
+          - id: c5_t1_s1
+            speaker: xiaopiao
+            witness: xiaopiao
+            text: 过去四年，我们一共卖出了十三万一千四百张“荒诞法庭”门票。
+            hint: 售票系统日志里，出票记录是多少？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 这……这是系统里的“累计观众数”，我们内部都把它当票数用。
+            reactions:
+              - { speaker: editor, text: 小票，注意你的措辞。 }
+          - id: c5_t1_s2
+            speaker: xiaopiao
+            witness: xiaopiao
+            text: 每一张票都有观众姓名和座位号，绝对没有重复。
+            hint: 看看退票名单上的姓名栏。
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 名字……名字都叫“回声观众”，座位号在系统升级时弄丢了。
+          - id: c5_t1_s3
+            speaker: xiaopiao
+            witness: xiaopiao
+            text: 这十三万张票都是观众亲手买的，票根也一直保存在存根库。
+            hint: 存根编号、印刷时间和“内部补打”批次对得上吗？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 票根是昨晚才印的？不、不可能，我只是按总编室的指令点了“补打”……
+            reactions:
+              - { speaker: editor, text: 小票！总编室只负责内容，不负责票务。 }
+          - id: c5_t1_s4
+            speaker: xiaopiao
+            witness: xiaopiao
+            text: 系统日志显示，四年里每天都正常出票、正常退票。
+            hint: 售票日志里 0 出票、131,400 退票，是“正常”吗？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 日志是自动生成的……我只负责把退票记录导出来。
+          - id: c5_t1_s5
+            speaker: xiaopiao
+            witness: xiaopiao
+            text: 昨天午夜零点，退票数据同时出现在系统里，肯定是观众集体操作的。
+            hint: 00:00 的批量指令来自哪个账号？
+            press:
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sad
+                text: 十三万人在同一秒点退票？我也觉得奇怪，可总编说这就是“观众的热情”。
+        rules:
+          - statement: c5_t1_s3
+            evidence: c5_box_office_log
+            turnabout: C-R21
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 请审判长看售票系统日志：四年出票 0 张，退票 131,400 张！先有退票，才有票！
+              - type: narration
+                text: >-
+                  日志投影在大屏幕上：131,400 条退票记录全部由内部账号 TG-EDITOR
+                  在 00:00:00 以“内部补打”生成。旁听席上的“回声观众”纸牌齐刷刷倒下。
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: shock
+                text: 我……我只是点了补打。总编说，票可以先退，观众以后会来的。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 先退票再补票？本庭大开眼界。继续。
+            wrongText: 这件证物只能说明票有问题，还不能直接推翻证人的“观众购买”说法。
+            penalty: 1
+          - statement: c5_t1_s2
+            evidence: c5_claim_list
+            reply:
+              - type: dialogue
+                speaker: maigan
+                text: 十三万一千四百行，姓名栏全部写着“回声观众”。请问哪一位观众姓“回声”？
+              - type: dialogue
+                speaker: xiaopiao
+                emotion: sweat
+                text: 系统……系统默认名。我忘了改。
+            wrongText: 名单和票数有关，但证人说票是观众买的，再找能证明票根来历的证物。
+            penalty: 1
+          - statement: c5_t1_s1
+            evidence: c5_ticket_serial
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起存根：编号从 100001 连续排到 231400，油墨还没干。
+                  所谓“四年累计”的票根，其实是同一分钟从同一台机器里吐出来的。
+            wrongText: 连号存根说明印刷有问题，但要先证明“卖出了十三万张”这件事不存在。
+            penalty: 1
+          - statement: c5_t1_s4
+            evidence: c5_machine_log
+            reply:
+              - type: narration
+                text: 运行日志上只有一条指令：TG-EDITOR，00:00:00，退票清算，批量打印 131,400 张。
+            wrongText: 机器日志很重要，但它更像是午夜发生的事，先核对“每天正常出票”的说法。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭确认：13 万张退票并非观众购买后申请，而是系统内部批量生成。原告，你还有什么要补充？
+          - type: dialogue
+            speaker: suanpan
+            emotion: smug
+            text: 就算票是补打的，退票窗口总是真的吧？请下一位证人——退票大厅的“观众代表”包打听。
+      - type: narration
+        text: >-
+          包打听穿着一身皱巴巴的“观众代表”马甲走上证人席。
+          他说自己在大厅排了三天三夜队，亲眼看见十三万观众把退票窗口围得水泄不通。
+      - type: testimony
+        id: c5_t2
+        title: 包打听的证言 · 排到街角的退票长队
+        speaker: baodating
+        health: 4
+        consult: 想想退票大厅里到底有没有“窗口”，再看看名单里的观众 ID。
+        statements:
+          - id: c5_t2_s1
+            speaker: baodating
+            text: 我包打听在退票大厅排了三天三夜，队伍从窗口一直排到街角！
+            hint: 陈默拍回来的现场照片里，大厅有排队的痕迹吗？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: smug
+                text: 那队伍老长了，全是纸牌——啊不，全是人！真人！
+          - id: c5_t2_s2
+            speaker: baodating
+            text: 退票窗口有玻璃、有柜台，里面坐着三个穿制服的工作人员。
+            hint: “退票窗口”背后到底是什么机器？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 玻、玻璃是我自己贴的反光膜……柜台就是那台机器，工作人员是纸牌。
+          - id: c5_t2_s3
+            speaker: baodating
+            text: 十三万观众每人手里都拿着一张票，票面写着不同的观众名字。
+            hint: 退票名单上观众 ID 对应的是什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 名字？我听到排队的人都在笑，笑得一模一样……哈哈哈哈，像循环播放。
+          - id: c5_t2_s4
+            speaker: baodating
+            text: 我可以对天发誓：这十三万张票，绝对都是观众从正规渠道买的！
+            hint: 谁付钱让他作证的？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sad
+                text: 总编室给了我两百块和一张“观众代表”马甲，说只要把队伍说长一点就行。
+        rules:
+          - statement: c5_t2_s2
+            evidence: c5_refund_machine
+            turnabout: C-R22
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 这扇“窗口”没有玻璃也没有柜台——它是一台打赏兑换机 R-0.8！
+              - type: narration
+                text: >-
+                  麦秆把机型铭牌投影出来：窗口背后只有一台改装的打赏兑换机，
+                  出票口与打赏小票共用一卷纸。包打听的马甲当场掉了一个扣子。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我、我只是负责排队！总编说观众越多，镜头越好看！
+              - type: dialogue
+                speaker: bailu
+                emotion: smile
+                text: 证人，排队可以，作伪证不行。本庭记你一次警告。
+            wrongText: 这只能说明证人在夸张，先证明“窗口”本身是什么。
+            penalty: 1
+          - statement: c5_t2_s3
+            evidence: c5_laugh_ids
+            reply:
+              - type: narration
+                text: >-
+                  退票名单上的观众 ID 只有 46 个，全部是罐头笑声音轨文件名：
+                  COURT_LAUGH_01.wav 到 COURT_LAUGH_46.wav。
+              - type: dialogue
+                speaker: maigan
+                text: 十三万观众，其实是四十六段循环播放的笑声。难怪你们笑点这么整齐。
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——哈哈哈哈。哈哈哈哈。
+              - type: dialogue
+                speaker: bailu
+                emotion: sweat
+                text: 书记员，不要再复读证物了。
+            wrongText: 名单是名单，证人说“每个观众名字不同”，找能直接证明观众身份的东西。
+            penalty: 1
+          - statement: c5_t2_s1
+            evidence: c5_vault_photo
+            reply:
+              - type: narration
+                text: 现场照片里，大厅没有排队的人群，只有一排排贴了“回声观众”的椅子和散落的纸牌。
+            wrongText: 先想想“排队三天三夜”和现场照片哪个对得上。
+            penalty: 1
+          - statement: c5_t2_s4
+            evidence: c5_box_office_log
+            reply:
+              - type: narration
+                text: 售票系统的正规渠道出票记录是 0 张——没有任何观众从正规渠道买过票。
+            wrongText: 证人说的“正规渠道购买”和出票记录直接冲突，用日志击穿它。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: angry
+            text: 审判长，就算票是假的，作证的总编总是真的吧？请传唤回声娱乐总编！
+      - type: narration
+        text: >-
+          法庭大门打开，走进来的却不是那位声音低沉的总编，而是一个穿着大两号西装、
+          胸前挂着“C-3”工牌的年轻人——小票站了起来，又坐了回去，因为他看见
+          “总编”的领结下面，别着一支亮着红灯的变声器。
+      - type: dialogue
+        speaker: editor
+        emotion: smug
+        text: 我是回声娱乐总编。收视率之神，从不撒谎。
+      - type: add_profile
+        profile: editor
+      - type: narration
+        text: >-
+          阿回歪头听了两秒，突然开口复读：“——我是回声娱乐总编。收视率之神，从不撒谎。”
+          声音和“总编”一字不差，只是慢了 0.8 秒。
+      - type: testimony
+        id: c5_t3
+        title: 总编的证言 · 收视率之神从不撒谎
+        speaker: editor
+        health: 4
+        consult: 看看总编的聘用合同和变声器值班表，再想想“总编”到底是不是一个人。
+        statements:
+          - id: c5_t3_s1
+            speaker: editor
+            text: 我就是回声娱乐总编，过去四年所有节目、所有票务，都由我一人决定。
+            hint: 聘用合同上的“岗位”是怎么写的？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: smug
+                text: 总编是一个岗位，岗位即本人。至于本人是谁——这不重要。
+          - id: c5_t3_s2
+            speaker: editor
+            text: 我的声音独一无二，全回音市只有我能代表收视率之神。
+            hint: 变声器值班表上的早班、中班、晚班是谁？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 早班中班晚班……那是节目排班！不是、不是你想的那样！
+              - type: dialogue
+                speaker: ahui
+                emotion: normal
+                text: ——总编是一个岗位。
+          - id: c5_t3_s3
+            speaker: editor
+            text: 退票是观众的自由，我们只是依法办事，把观众的钱退给观众。
+            hint: 既然总编是“一人决定”，为什么连 13 万张票都是打印的？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: angry
+                text: 观众不需要真人！观众只需要一个愿意为他们敲法槌的声音！
+          - id: c5_t3_s4
+            speaker: editor
+            text: 老票的死是意外，与总编室没有任何关系。
+            hint: 老票死亡的 00:00，总编室账号在做什么？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 总编室账号？那、那是公共账号，谁都能用……
+        rules:
+          - statement: c5_t3_s2
+            evidence: c5_voice_log
+            turnabout: C-R23
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 总编室只有一支变声器，值班表上写着早班、中班、晚班——还有一名实习生 C-3！
+              - type: narration
+                text: >-
+                  麦秆把值班表和出庭者的工牌并排投影：出庭的“总编”佩戴 C-3 工牌，
+                  入职两周，时薪 18 元。旁听席传来罐头笑声，这次没有人按播放键。
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 我……我只是代班！总编说只要我穿上西装，收视率就会相信我！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 证人，请用你自己的声音说话。本庭允许你摘下变声器。
+            wrongText: 这只能说明总编室有设备，还不能证明出庭者不是“总编”本人。
+            penalty: 1
+          - statement: c5_t3_s1
+            evidence: c5_editor_contract
+            reply:
+              - type: narration
+                text: >-
+                  聘用合同写明：岗位“总编（声音出演）”，期限三个月，时薪 18 元，
+                  甲方是“收视率之神项目组”。这不是身份，这是临时工合同。
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 合同……合同是人事部拟的。我只是签字。
+            wrongText: 合同能说明岗位性质，但证人正在强调“声音独一无二”，先打声音。
+            penalty: 1
+          - statement: c5_t3_s4
+            evidence: c5_machine_log
+            reply:
+              - type: narration
+                text: >-
+                  运行日志显示 00:00:00 退票机收到 TG-EDITOR 的指令，
+                  00:00:01 存根库安全门被同一账号远程锁死，00:08 卡纸停机。
+              - type: dialogue
+                speaker: maigan
+                text: 总编室账号不是公共账号。它在这个月的每一天，都只登录一个地方——总编室。
+            wrongText: 老票的死因和总编室账号有关，用能证明“总编室账号下令”的证物。
+            penalty: 1
+          - statement: c5_t3_s3
+            evidence: c5_claim_list
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起退票名单：131,400 名“观众”姓名栏全部是“回声观众”，
+                  座位号空白。这不是在退观众的钱，这是在退一个不存在的观众。
+            wrongText: 证人说“依法办事”，先证明这些“观众”是否真的存在。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: editor
+            emotion: sad
+            text: 我……我摘下变声器。我的名字叫小票。总编室说，只要戴上它，我说的每句话都是收视率。
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 本庭记录：出庭“总编”系代班实习生小票，总编身份与声音均系变声器扮演。休庭前，本庭要看一样东西——老票到底是怎么死的。
+      - type: prosecutor
+        speaker: suanpan
+        text: 审判长，就算总编是代班，票是补打，退票索赔仍然有效！请允许原告补充一份直播打卡记录——00:00 总编正在直播，有十万观众作证。
+        evidence: c5_live_stream_log
+        reopen: true
+      - type: narration
+        text: >-
+          算盘把打卡记录递上庭。麦秆接过一看，笑了：记录上的“00:00 直播”
+          和总编室账号发出退票指令的时间，精确到同一秒。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 谢谢原告代理人。这份打卡记录，正好证明总编的“直播”是 0.8 秒延迟的录播。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        fx: gavel
+        text: 本庭宣布：休庭。明天继续审理老票死亡经过，以及——那份 1 元回购协议。
+      - type: goto
+        scene: c5_trial_day2
+  - id: c5_trial_day2
+    title: 第五章·法庭第 2 天：0 元退票与不退不换
+    background: bg_c3_court
+    day: 2
+    location: 回声法院·第三法庭
+    music: trial_tension
+    turnabout: C-R25
+    steps:
+      - type: narration
+        text: >-
+          【第五章·法庭第 2 天】第三法庭。旁听席上坐满了真正的市民——他们不是纸牌，
+          也没有被发罐头笑声。白鹭敲下法槌，回声比昨天短了 0.8 秒，因为严丝在台下
+          把最后一根旧弹簧换成了新的。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 继续开庭。今天先查清退票存根库夜班员老票的死亡经过。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 原告认为，老票的死是一起不幸的工伤事故。退票机是自动运行的，没有人按过按钮。
+      - type: dialogue
+        speaker: maigan
+        emotion: think
+        text: 自动运行？那就请审判长允许我，重建老票最后十分钟的记忆。
+      - type: narration
+        text: >-
+          陈默把老票的遗物摆上证人席：那把磨亮的守夜钥匙、一张沾着油墨的退票存根，
+          以及尸检报告里夹着的一小片票纸纤维。
+      - type: narration
+        text: >-
+          麦秆从发票夹里抽出那张“回声法院一座（不退不换）”的最终发票，
+          把它和验票机的回执一起放在证物台上。
+      - type: add_evidence
+        evidence: c4_final_receipt
+      - type: mechanism
+        id: m_c5_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感修正老票最后的记忆：不是票纸雪崩，是一个人按下了按钮。
+        rounds:
+          - prompt: 视觉：老票倒下前，最后看到的是什么？
+            sense: 视觉
+            correct: [v_machine]
+            hint: 不是天花板，是退票机出纸口亮起的红灯。
+            targets:
+              - { id: v_machine, name: 退票机出纸口的红灯, desc: 00:00:00 批量打印启动 }
+              - { id: v_ticket, name: 满天飞舞的票纸, desc: 是后来才堆起来的 }
+              - { id: v_window, name: 窗口外的月亮, desc: 地下室没有窗 }
+            success:
+              - type: narration
+                text: 视觉修正：老票最后看见的是退票机出纸口的红灯，以及纸卷仓上“内部补打”四个字。
+          - prompt: 听觉：除了打印机声，老票还听见了什么？
+            sense: 听觉
+            correct: [a_lock]
+            hint: 门禁落锁的“咔哒”声，来自门外。
+            targets:
+              - { id: a_lock, name: 存根库安全门远程落锁的咔哒声 }
+              - { id: a_laugh, name: 罐头笑声, desc: 大厅里播放的，传不到地下室 }
+              - { id: a_gavel, name: 法槌声, desc: 当时没有人在法庭 }
+            success:
+              - type: narration
+                text: 听觉修正：老票听见门锁在 23:59:59 从外面落下。他拍门，但没有人应。
+          - prompt: 触觉：老票掌心攥着的钥匙，想打开什么？
+            sense: 触觉
+            correct: [t_paper]
+            hint: 钥匙齿磨得发亮，刻着“退票窗口 01”。
+            targets:
+              - { id: t_paper, name: 退票窗口的纸卷仓, desc: 钥匙原本用来换票纸 }
+              - { id: t_safe, name: 存根库保险柜, desc: 钥匙根本插不进去 }
+              - { id: t_court, name: 法庭大门, desc: 齿形对不上 }
+            success:
+              - type: narration
+                text: >-
+                  触觉修正：老票想用钥匙打开纸卷仓，把“内部补打”的票纸藏起来。
+                  他掌心的钥匙，是他守了十二年的窗口。
+          - prompt: 味觉：老票口鼻里全是票纸纤维，这意味着什么？
+            sense: 味觉
+            correct: [m_bury]
+            hint: 尸检报告说，呼吸道被大量纸张填满。
+            targets:
+              - { id: m_bury, name: 被疯狂打印的票纸埋压窒息 }
+              - { id: m_poison, name: 中毒, desc: 毒物检测为阴性 }
+              - { id: m_hit, name: 被钝器击打, desc: 没有生活反应，是印章 }
+            success:
+              - type: narration
+                text: 味觉修正：不是谋杀者用票纸砸他，是退票机在 8 分钟内打印了 13 万张票，把整个库房填满。
+      - type: narration
+        text: >-
+          麦秆把五感修正后的证据——退票存根、门禁记录、尸检报告——依次排在桌上：
+          老票不是被谁用票纸砸死，而是被远程启动的退票机活埋；锁门的，是总编室账号。
+      - type: testimony
+        id: c5_t4
+        title: 总编的证言 · 00:00 的完美不在场证明
+        speaker: editor
+        health: 4
+        consult: 00:00 总编真的在“直播”吗？看看直播打卡记录和退票机日志。
+        statements:
+          - id: c5_t4_s1
+            speaker: editor
+            text: 00:00 我正在直播，十万观众可以作证，我根本没碰过退票机。
+            hint: 直播打卡记录是实时的还是自动生成的？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 直播……直播是 0.8 秒延迟。观众看到的“实时”，其实是 22:00 录好的。
+          - id: c5_t4_s2
+            speaker: editor
+            text: 退票机是自动运行的，00:00 的批量打印和我没有任何关系。
+            hint: 谁在 00:00:00 向退票机发出了指令？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: angry
+                text: TG-EDITOR 只是总编室的公共账号！谁都可能用它！
+          - id: c5_t4_s3
+            speaker: editor
+            text: 就算机器打印了票，老票也完全可以自己打开门出来。
+            hint: 门是从哪边锁的？门内侧的把手呢？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: sweat
+                text: 门……门是自动锁。远程落锁之后，里面打不开……这也是为了票纸安全。
+          - id: c5_t4_s4
+            speaker: editor
+            text: 老票头上的“已退票”印章，一定是他自己盖着玩的。
+            hint: 自动印章 M-08 的计数器是多少？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 印章是自动的？那、那最后一下……只是机器多盖了一次……
+        rules:
+          - statement: c5_t4_s2
+            evidence: c5_machine_log
+            turnabout: C-R24
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 退票机日志写得清清楚楚：00:00:00，TG-EDITOR，退票清算；00:00:01，远程锁定安全门！
+              - type: narration
+                text: >-
+                  麦秆把日志投影到法庭大屏：下达指令的账号属于总编室，
+                  而该账号在昨晚 23:59 到 00:08 之间的登录地点，只有总编室这一台终端。
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 我……我只是按了回车！我以为那只是把退票数据补完……我不知道老票在里面！
+              - type: dialogue
+                speaker: bailu
+                emotion: angry
+                fx: gavel
+                text: 证人，你刚才说从未碰过退票机。本庭提醒你，伪证罪比退票贵得多。
+            wrongText: 这能证明退票机在运行，但还不能证明是谁下令、以及老票为什么出不来。
+            penalty: 1
+          - statement: c5_t4_s1
+            evidence: c5_live_stream_log
+            reply:
+              - type: narration
+                text: >-
+                  直播日志显示 00:00 播放的是 22:00 录好的“总编声明”，延迟 0.8 秒；
+                  打卡记录由变声器自动生成。总编的“不在场证明”是一段录像。
+              - type: dialogue
+                speaker: maigan
+                text: 你在录像里直播，在总编室里按回车。一个人，两场戏。
+            wrongText: 直播打卡记录能证明总编在“直播”，可真正要击穿的是他对退票机指令的否认。
+            penalty: 1
+          - statement: c5_t4_s3
+            evidence: c5_vault_photo
+            reply:
+              - type: narration
+                text: >-
+                  现场照片显示，存根库的门从外面反锁，门内侧紧急把手被票纸卷卡住。
+                  门禁记录 23:59:59 由总编室账号远程落锁，之后没有人能出来。
+            wrongText: 门能不能打开，看现场照片和门禁记录。
+            penalty: 1
+          - statement: c5_t4_s4
+            evidence: c5_autopsy
+            reply:
+              - type: narration
+                text: >-
+                  尸检报告：后脑“已退票”油墨印是自动盖章机 M-08 的印面，
+                  计数器第 131,401 次；死因是呼吸道被票纸纤维填满导致窒息，死亡时间 00:08。
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 他不是被谁用票纸砸死的。他是被 13 万张退票活埋的——而按下开始键的人，在庭上。
+            wrongText: 证人把印章说成自己盖的，用尸检和印章记录揭穿它。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: editor
+            emotion: shock
+            text: 我……我以为只是做一场戏！总编室说退票率到 60% 就能把法院买回来，我还能转正……
+      - type: breakdown
+        speaker: editor
+        text: 我只是个代班实习生！总编室说，只要退票率到 60%，我就能转正！老票……老票只是刚好在里面！
+      - type: dialogue
+        speaker: suanpan
+        emotion: normal
+        text: 审判长，证人情绪激动。但原告的退票请求依然成立：退票数据是系统统计的，合同第 5 条写得很清楚，无需第三方审计。
+      - type: narration
+        text: >-
+          算盘把《收视率对赌协议》拍在桌上：“退票率达到 60%，回声娱乐有权 1 元回购法院。”
+          旁听席哗然。白鹭看向麦秆。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 被告，原告的主张只剩最后一条：退票率。你能证明它不成立吗？
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 能。请审判长允许我把这 13 万条退票记录，一条一条放进验票机。
+      - type: add_evidence
+        evidence: c5_refund_receipt
+      - type: narration
+        text: >-
+          验票机开始工作。第一万张：无效。第五万张：无效。第十三万一千四百张：无效。
+          机器吐出一张 0 元回执：“有效票 0 张；有效退票 0 张；退票率 0/0。”
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——0 比 0。0 比 0。
+      - type: testimony
+        id: c5_t5
+        title: 算盘的证言 · 退票率 60% 的回购条款
+        speaker: suanpan
+        health: 4
+        consult: 退票率需要“有效退票”作分子；如果分子和分母都是 0 呢？再看看回购后地皮归谁。
+        statements:
+          - id: c5_t5_s1
+            speaker: suanpan
+            text: 退票名单上有 131,400 条记录，退票率已经达到 100%，回购条款自动生效。
+            hint: 验票机回执上的“有效退票”是多少？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: smug
+                text: 系统里有 131,400 条退票记录，这还不够 60% 吗？
+              - type: dialogue
+                speaker: maigan
+                text: 那要看你退的是票，还是空气。
+          - id: c5_t5_s2
+            speaker: suanpan
+            text: 退票数据由回声娱乐自行统计，合同第 5 条明确写着无需第三方审计。
+            hint: 合同第 5 条，是谁写的？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 第 5 条……是总编室加进去的，但双方都签了字。
+          - id: c5_t5_s3
+            speaker: suanpan
+            text: 1 元回购法院后，地皮将按合同转交“回音市主题公园”，这是合法的商业安排。
+            hint: 主题公园的地契是什么时候预售的？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 预售只是市场行为。地契日期早三天，说明我们效率高。
+          - id: c5_t5_s4
+            speaker: suanpan
+            text: 就算退票有问题，法院当年也签过第 13 条：观众退票由法院现管理者承担。
+            hint: 第 13 条的原件上，签的是谁？旁边贴着哪一年的标签？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: smug
+                text: 白纸黑字，严丝法官的亲笔签名。麦律师，你要否认前任法官吗？
+          - id: c5_t5_s5
+            speaker: suanpan
+            text: 所以，无论如何，回声法院都必须交给回声娱乐处置。
+            hint: 麦秆手里那张“最终发票”写着什么？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: angry
+                text: 一张发票而已！发票能比合同大吗？
+        rules:
+          - statement: c5_t5_s1
+            evidence: c5_refund_receipt
+            turnabout: C-R25
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 验票机回执：有效票 0 张，有效退票 0 张，退票率 0/0——不是 100%，是根本不成立！
+              - type: narration
+                text: >-
+                  麦秆把 0 元回执举过头顶：没有一张真实门票，就没有一个真实观众，
+                  没有一笔真实票款。所谓“退票率 60%”，是拿空气当分子、拿补打票当分母。
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 0/0……怎么会是 0/0？系统里明明有十三万条记录！
+              - type: dialogue
+                speaker: echo_ai
+                emotion: normal
+                text: 系统提示：0/0 无定义，不可触发回购条款。另，AI 税表第 47 行已记录本次异常。
+            wrongText: 回购条款的触发条件依赖退票率；先证明退票率本身不成立。
+            penalty: 1
+          - statement: c5_t5_s3
+            evidence: c5_theme_park_deed
+            reply:
+              - type: narration
+                text: >-
+                  预售地契落款日期比退票索赔书早三天，地块地址写着“回声法院原址”，
+                  宣传语“原址保留，法庭改鬼屋”。这不是商业安排，是先卖地、再造案。
+            wrongText: 主题公园地契能说明目的，但先击穿“退票率 100%”这个前提。
+            penalty: 1
+          - statement: c5_t5_s2
+            evidence: c5_bet_contract
+            reply:
+              - type: narration
+                text: >-
+                  对赌协议第 4 条：退票率达到 60%，1 元回购；第 5 条：数据由回声娱乐自行统计，
+                  无需审计。第 5 条正是为了把“幽灵票”写成“观众退票”。
+            wrongText: 合同第 5 条确实存在，但更关键的是退票率数字本身是否成立。
+            penalty: 1
+          - statement: c5_t5_s4
+            evidence: c5_old_contract
+            reply:
+              - type: narration
+                text: >-
+                  二十年前的旧合同第 13 条原文是“观众退票造成的损失，由法院现任管理者承担”，
+                  前提是“观众退票”。没有真实观众，就没有真实退票；条款保护的是法院，不是拆法院的人。
+              - type: dialogue
+                speaker: maigan
+                text: 严丝当年签的是“约束电视台”的条款。总编把它剪成了“拆法院”的许可——可惜剪错了主语。
+            wrongText: 第 13 条的关键是“观众退票”这个前提；再看看别的证物能否证明“没有真实观众”。
+            penalty: 1
+          - statement: c5_t5_s5
+            evidence: c4_final_receipt
+            reply:
+              - type: narration
+                text: >-
+                  麦秆举起那张“回声法院一座（不退不换）”的最终发票：
+                  “发票是付款凭证。法院已经由严丝依法转让给我，钱货两清、不退不换。
+                  你们的退票索赔，退的是根本不存在的票；你们的回购条款，买的是已经卖掉的楼。”
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 本庭核对发票、转让记录与严丝本人签名——均属实。
+            wrongText: 发票是最后一张底牌，但先看原告主张的“合同大于发票”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 我……我只是替原告算账。可账本上从头到尾没有一笔真钱，这账我算不下去了。
+      - type: mechanism
+        id: m_c5_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团中仍有人相信“退票率 60%”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 每组矛盾都在证物与证言之间：幽灵票、假观众、假总编、活埋、1 元回购。
+        rounds:
+          - prompt: 第一组矛盾：票从哪里来？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 131,400 张票是 00:00 批量补打，出票记录为 0 }
+              - { id: d2, name: 观众排了三天三夜队 }
+              - { id: d3, name: 票根是四年前观众亲手保存的 }
+            success:
+              - type: narration
+                text: 翻转 2 票：幽灵票。
+          - prompt: 第二组矛盾：观众是谁？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 13 万“观众”只有 46 个罐头笑声 ID }
+              - { id: d5, name: 观众姓名各不相同，座位号唯一 }
+              - { id: d6, name: 退票窗口背后是真实柜台 }
+            success:
+              - type: narration
+                text: 翻转 2 票：观众是 46 段循环播放的笑声。
+          - prompt: 第三组矛盾：总编是谁？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 出庭“总编”是时薪 18 元的实习生 C-3，声音由变声器分三班 }
+              - { id: d8, name: 总编一人掌握所有节目与票务 }
+              - { id: d9, name: 变声器只是采访道具 }
+            success:
+              - type: narration
+                text: 翻转 2 票：总编是一个岗位，不是一个人。
+          - prompt: 第四组矛盾：老票怎么死的？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 退票机 00:00 远程启动，00:00:01 落锁，00:08 活埋窒息 }
+              - { id: d11, name: 老票被钝器击打后自己盖上“已退票” }
+              - { id: d12, name: 退票机只是自动故障，与总编室无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：老票是被远程启动的退票机活埋的。
+          - prompt: 第五组矛盾：为什么退票？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 退票率 60% 触发 1 元回购，地契在开庭前三天已预售给主题公园 }
+              - { id: d14, name: 回声娱乐只想退还观众票款 }
+              - { id: d15, name: 主题公园只是巧合路过的买家 }
+            success:
+              - type: narration
+                text: 翻转 2 票：退票是假，1 元吞并法院是真。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。听证席上的市民代表站起来：“我们不是来看鬼屋的。
+              把法院改成鬼屋的人，才是这场荒诞里唯一不好笑的笑话。”
+      - type: verdict
+        result: not_guilty
+        title: 驳回全部退票请求
+        text: >-
+          本庭宣判：回声娱乐主张的 131,400 张退票无效；有效退票 0 张，退票率 0/0 不成立；
+          “1 元回购条款”不发生效力。回声法院归麦秆所有（不退不换）。
+          老票死亡一案，移交刑侦机关追究总编岗位实际指令人及相关受益人责任。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        fx: gavel
+        text: 退票无效，门票不退。闭庭。
+      - type: dialogue
+        speaker: suanpan
+        emotion: sad
+        text: 这次……我的账本上终于有一笔真的了：0 元。
+      - type: goto
+        scene: c5_epilogue
+  - id: c5_epilogue
+    title: 第五章·尾声：不退不换
+    background: bg_c4_gallery
+    day: 2
+    location: 回声法院·大门口
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】退票案结束后的傍晚，回声法院门口的“退票窗口”被拆了下来，
+          换成一块木牌：“发票窗口：每一张荒诞，都可以在这里查到出处。”
+      - type: dialogue
+        speaker: yansi
+        emotion: smile
+        text: 社区服务第一天，报到。白鹭审判长让我来给法槌换弹簧——这次是全新的，不会再延迟 0.8 秒了。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 旧弹簧我留了一根，放进证物室。提醒我：程序可以慢 0.8 秒，但真相不能。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 老票的守夜钥匙，我放在退票窗口的旧址了。上面刻着“票可以退，人不能”。
+      - type: dialogue
+        speaker: xiaopiao
+        emotion: normal
+        text: 麦律师，总编岗位被撤了。我……我想申请来法院做票务员，用真名字、真票、真观众。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 欢迎。工资不高，但每一张票都能查到出处——荒诞也要开发票。
+      - type: dialogue
+        speaker: ahui
+        emotion: normal
+        text: ——不退不换。不退不换。
+      - type: narration
+        text: >-
+          麦秆站在法院门口，把那句“全剧终”翻了过去。背面还有一行小字：
+          “回声法院一座，不退不换；但故事，可以再来一案。”
+      - type: end
+        title: 第五章完成 · 退票无效，门票不退
+        ending: true_end
+        text: >-
+          回声法院保住了。13 万张幽灵票被送进碎纸机，回音市主题公园的预售地契被法院查封。
+          老票的守夜钥匙挂在新的发票窗口里，旁边贴着麦秆新写的价目表：
+          “荒诞：免费。真相：请凭发票领取。”

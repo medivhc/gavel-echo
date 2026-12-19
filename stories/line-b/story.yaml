@@ -5268,6 +5268,8 @@ scenes:
                 evidence: e54_dongwan_insurance_file
               - type: add_profile
                 profile: lin_xiuqin
+              - type: add_profile
+                profile: lin_defu
           - id: antai_trace
             name: 安泰旧业务部 · 钱有良出租屋
             desc: 钱有良私记的模板服务台账与内部培训录音：四起事故都是按“四步”收费的订单。
@@ -6834,6 +6836,7 @@ scenes:
                 text: 翻转 2 票：保险和确认单都在火灾前签好，所谓“电路起火”是提前安排的口径。
           - prompt: 第四组：安泰是谁的公司，陆鸿年只是普通股东吗？
             votes: 2
+            select: 2
             correct: [d10, d11]
             targets:
               - { id: d10, name: 林德福代陆鸿年持有安泰 60% 股权，实际出资与分红均归陆鸿年 }

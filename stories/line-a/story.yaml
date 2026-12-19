@@ -7035,7 +7035,7 @@ scenes:
         speaker: suye
         text: 你听见了，乔振也留下了记录器。被改写的记忆可以修正，被买走的十二票也能重新投票。
       - type: goto
-        scene: epilogue
+        scene: investigation10
 
   - id: investigation10
     title: 调查 · 第十钟的回声

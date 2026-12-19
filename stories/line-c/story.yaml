@@ -1,16 +1,16 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 十一章 · 55 反转（20 主反转 + 第五至十一章各 5 反转）
+# 十二章 · 60 反转（20 主反转 + 第五至十二章各 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十一章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十二章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
 # C-R31 ~ C-R35 为第七章，C-R36 ~ C-R40 为第八章，C-R41 ~ C-R45 为第九章，
-# C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷；
-# 第 5/10/15/20/25/30/35/40/45/50/55 条 level=chapter。
+# C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷，C-R56 ~ C-R60 为第十二章终局卷；
+# 第 5/10/15/20/25/30/35/40/45/50/55/60 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 及第五至第十一章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20 及第五至第十二章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -20,16 +20,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 8
+  version: 9
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿一个又一个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 55 反转大纲，十一章结构：会说话的死者 / 月亮失窃案 /
+    本文件为 60 反转大纲，十二章结构：会说话的死者 / 月亮失窃案 /
     十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
-    最后一次返场的谢幕 / 零点八秒之后（第五至十一章含完整调查与两日庭审台本）。
+    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所（第五至十二章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -251,6 +251,25 @@ characters:
     art: { kind: portrait, palette: crimson, seed: 3042, hair: short, outfit: "#4a1f1a", accent: "#e9c46a", accessory: glasses }
     aliases: [总导播, 最后一播总导演]
 
+  - id: chazhen
+    name: 查帧
+    color: "#3f6a7a"
+    side: center
+    art: { kind: portrait, palette: steel, seed: 3043, hair: short, outfit: "#344955", accent: "#c9d8df", accessory: glasses }
+    aliases: [首席审核官, 庭审记忆银行审核官, 死者查帧]
+  - id: jianpian
+    name: 简片
+    color: "#7a3f6a"
+    side: right
+    art: { kind: portrait, palette: violet, seed: 3044, hair: short, outfit: "#37243a", accent: "#e8c95a", accessory: glasses }
+    aliases: [切片交易所老板, 秒看科技CEO, 速审之父]
+  - id: miaoqie
+    name: 秒切
+    color: "#3f7a6a"
+    side: left
+    art: { kind: portrait, palette: cyan, seed: 3045, hair: bob, outfit: "#2c4f4a", accent: "#d6f0e6", accessory: none }
+    aliases: [首席切片师, 切片师秒切]
+
 backgrounds:
   - id: bg_c1_dressing
     name: 回声大剧院·化妆间
@@ -362,6 +381,19 @@ backgrounds:
   - id: bg_c11_hearing_hall
     name: 回声市·直播关停听证庭
     art: { kind: courtroom, palette: oak, seed: 236 }
+
+  - id: bg_c12_slice_exchange
+    name: 切片交易所·速审体验舱
+    art: { kind: server_room, palette: violet, seed: 237 }
+  - id: bg_c12_review_lab
+    name: 切片交易所·切片室
+    art: { kind: workshop, palette: cyan, seed: 238 }
+  - id: bg_c12_memory_bank
+    name: 庭审记忆银行·母片库
+    art: { kind: evidence_room, palette: steel, seed: 239 }
+  - id: bg_c12_fast_court
+    name: 回声市·0.8 秒速审法庭
+    art: { kind: courtroom, palette: oak, seed: 240 }
 
 evidence:
   - id: receipt_book
@@ -2083,6 +2115,263 @@ evidence:
     art: { kind: document, palette: amber, seed: 523 }
     tags: [document, evidence]
 
+  - id: c12_case_petition
+    name: 查帧死亡案调查申请书
+    desc: 小柯与麦秆提交的申请书，称庭审记忆银行首席审核官查帧在切片交易所体验舱“看片猝死”，死前留下“别信 0.8 秒”的语音。
+    detail: >-
+      《查帧死亡案调查申请书》：申请人小柯、麦秆，请求对庭审记忆银行首席审核官查帧的死亡
+      及“0.8 秒速审系统”启动调查。附页写明查帧最后行程：3 月 14 日 20:30 访客卡进入切片交易所，
+      原定审核 13 条“认罪切片”，21:20 被保安发现倒在速审体验舱内。
+      页脚手写一行：“查帧昨晚 20:55 留言——若我‘被猝死’，别信 0.8 秒，先查纯氮模式。”
+    art: { kind: document, palette: steel, seed: 601 }
+    tags: [document, motive]
+  - id: c12_pod_log
+    name: 速审体验舱运行日志
+    desc: 21:05:10 舱门由管理员卡 JP-01 锁定；21:06 启动纯氮静音模式，氧气 21% 降到 3%；21:09:10 生命体征归零；21:20 舱门才打开。
+    detail: >-
+      《速审体验舱运行日志》：3 月 14 日 21:05:10 舱门电磁锁由管理员卡 JP-01 远程锁定；
+      21:06:00 “纯氮静音模式”启动，舱内氧气浓度由 21% 在 60 秒内降至 3%；
+      21:09:10 舱内生命体征监测归零；21:15:00 氮气排空；21:20:00 舱门由保安手动打开。
+      日志注明：纯氮模式运行期间，舱内紧急解锁按钮自动失效，只能由中控台终止。
+    art: { kind: register, palette: violet, seed: 602 }
+    tags: [document, evidence]
+  - id: c12_autopsy_nitrogen
+    name: 查帧尸检与死亡时间报告
+    desc: 死因是急性氮气窒息，血氮分压显著升高，无心肌梗死；死亡时间 21:09:10。官方初检却写“21:40 心源性猝死”。
+    detail: >-
+      《查帧尸检报告》：死因“急性氮气窒息、缺氧性脑病”，血氮分压显著升高，心肺无急性梗死改变，
+      胃内容物与血液毒物检测阴性，体表无机械性损伤；死亡时间 21:09:10。
+      附原始急救记录：官方初检版本写“21:40 心源性猝死”，初检医生备注
+      “简总说先按加班猝死报，等速审上线听证会结束再复核”。
+    art: { kind: document, palette: violet, seed: 603 }
+    tags: [document, evidence]
+  - id: c12_pod_access
+    name: 切片交易所门禁与中控记录
+    desc: 20:30 查帧访客卡入馆；20:45 秒切进切片室；21:05:05 简片卡 JP-01 进中控室，21:09:40 离开；查帧无外出记录。
+    detail: >-
+      《切片交易所门禁与中控记录》：
+      20:30 查帧访客卡进入一楼展区，无外出记录；
+      20:45 秒切员工卡进入切片室，21:12 离开；
+      21:05:05 简片管理员卡 JP-01 打开中控室门，21:09:40 离开；
+      21:20 保安包打听巡检发现体验舱异常并打开舱门。
+      中控室门禁仅记录刷卡人，但中控台人工模式必须同时插入 JP-01 管理员卡并输入指纹。
+    art: { kind: register, palette: cyan, seed: 604 }
+    tags: [document, evidence]
+  - id: c12_console_photo
+    name: 中控室现场照片
+    desc: 中控台“纯氮静音 02:00”红灯亮着，手动旁路开关拨到 HAND，屏幕显示“操作卡 JP-01、指纹已验证”。
+    detail: >-
+      中控室现场照片：中控台主屏显示“纯氮静音模式 02:00”，旁边“自动/手动”拨钮处于 HAND（手动）档；
+      操作日志窗口显示“操作卡 JP-01、指纹已验证、操作员简片”；
+      控制台读卡器旁放着半杯还温的咖啡，杯身贴着“简总专用”标签；
+      地面有一小段被剪断的氮气软管，接口缠着同批次绝缘胶带。
+    art: { kind: photo, palette: cyan, seed: 605 }
+    tags: [evidence]
+  - id: c12_nitrogen_manual
+    name: 纯氮静音模式操作手册
+    desc: 纯氮模式用于“空舱无氧防雾”，120 秒内氧气降至 3%，人员禁入；必须由管理员卡 JP-01 在中控台手动启动。
+    detail: >-
+      《纯氮静音模式操作手册》：该模式用于“0.8 秒速审体验舱”空舱防雾与镜面除尘，
+      启动后以纯氮置换舱内空气，60 秒内氧气浓度降至 3%，持续 120 秒；人员严禁进入，
+      否则将在数分钟内因急性缺氧失去意识。模式只能在中控台插入管理员卡 JP-01 并验证指纹后手动启动，
+      不存在自动定时启动入口；舱内紧急解锁按钮在模式运行期间自动锁定。
+    art: { kind: document, palette: violet, seed: 606 }
+    tags: [document, evidence]
+  - id: c12_audit_recorder
+    name: 查帧的审核记录仪
+    desc: 查帧佩戴的审核记录镜，内含未经剪辑的最后 0.8 秒五感数据，需按视觉、听觉、触觉、嗅觉、味觉重建。
+    detail: >-
+      从查帧眼镜腿中拆出的审核记录芯片，写入设备“速审体验舱 B-08 审核记录仪”。
+      芯片未经剪辑，已由技术席封存；按五感重建可还原查帧最后 0.8 秒：
+      纯氮静音倒计时与简片倒影、舱门落锁与“你挡了速审的片头”、胸口发闷与紧急解锁失效、
+      干冷无味的氮气、清脑含片的苦味。封条上有查帧指纹，背面贴着便签：“我认帧，不认人。”
+    art: { kind: tape, palette: violet, seed: 607 }
+    tags: [evidence, cognition]
+  - id: c12_voice_memo
+    name: 查帧的语音备忘录
+    desc: 20:55 录下：“13 条认罪切片全是剪的，我已交退片意见；若我出事，找麦秆，别信 0.8 秒。”
+    detail: >-
+      查帧手机里 20:55 的语音备忘录（时长 43 秒）：
+      “我是查帧。今天审核的 13 条认罪切片全部是伪剪，哈希与母片不符，我已提交退片意见，
+      明早听证会公开原始母片。如果我今晚‘被心梗’，请找麦秆律师。别信 0.8 秒，先查纯氮模式。”
+      备忘录末尾有查帧的喘息声和远处中控室电子提示音“纯氮静音模式待机中”。
+    art: { kind: tape, palette: cyan, seed: 608 }
+    tags: [evidence, motive]
+  - id: c12_hearing_notice
+    name: 首例速审公开听证通知
+    desc: 3 月 15 日 09:00 举行首例 0.8 秒速审听证；查帧原定作为审核官当庭移交原始母片。
+    detail: >-
+      《回声市首例 0.8 秒速审公开听证通知》：时间 3 月 15 日 09:00，地点 0.8 秒速审法庭。
+      议程：一、演示 0.8 秒速审系统；二、由庭审记忆银行首席审核官查帧移交 13 条认罪切片原始母片；
+      三、宣布全国推广审核意见。附注：审核官查帧如缺席，由秒看科技 CEO 简片代为说明。
+    art: { kind: document, palette: amber, seed: 609 }
+    tags: [document, evidence]
+  - id: c12_ems_log
+    name: 急救出车与初检记录
+    desc: 21:20 接警、21:22 到场，21:40 宣布死亡；初检写“心源性猝死”，现场空气栏目为空、未测氧浓度。
+    detail: >-
+      《回声市急救中心出车与初检记录》：21:20 接警，21:22 到达切片交易所一楼体验舱；
+      现场查帧已无自主呼吸，21:40 宣布死亡，初检结论“心源性猝死”。
+      “现场环境检测”一栏为空白，仅手写“空气正常”，无氧浓度、无一氧化碳与有毒气体检测数值。
+      随车记录还写着：报警人简片称“他最近天天熬夜，可能是心梗”。
+    art: { kind: register, palette: steel, seed: 610 }
+    tags: [document, evidence]
+  - id: c12_admin_card
+    name: 简片的总控管理员卡 JP-01
+    desc: 中控台读卡器里留下的管理员卡，卡面有简片指纹，芯片记录 21:05:05 与 21:09:40 两次操作。
+    detail: >-
+      总控管理员卡 JP-01 物证：卡面贴着“CEO 专用·中控/纯氮/切片区”标签，检出简片右手拇指与食指指纹；
+      卡内芯片记录 21:05:05 开启中控室并启动人工模式，21:09:40 退出登录。
+      包打听称 21:20 发现舱门异常时，这张卡还插在中控台读卡器里，卡身留着咖啡杯的水渍。
+    art: { kind: photo, palette: violet, seed: 611 }
+    tags: [evidence]
+  - id: c12_fake_clips
+    name: 13 条“认罪切片”清单
+    desc: 13 条 0.8 秒“认罪切片”来自老K、董座、郑播等旧案，全部只剩一句“我认罪”，波形完全相同；查帧批注“全部剪反”。
+    detail: >-
+      《13 条认罪切片清单》：每条时长均为 0.8 秒，标题分别为“老K当庭认罪”“董座认罪伏法”
+      “郑播承认谋杀”“阿梗承认投毒”等；13 条音轨尾部的“我认罪”波形完全一致，
+      连呼吸停顿都相同，显然来自同一段素材。查帧在清单首页用红笔批注：
+      “全部剪反。每一条原话都没有‘认罪’，把 0.8 秒后的字幕剪掉再拼接。”末页写：“全部退片。”
+    art: { kind: document, palette: crimson, seed: 612 }
+    tags: [document, evidence]
+  - id: c12_hash_report
+    name: 母片与切片哈希比对报告
+    desc: 13 条切片与原始母片哈希 13/13 不符；老K说的是“你敢关灯”，董座说的是“罪名成立”，郑播说的是“只是压力测试”。
+    detail: >-
+      《母片与认罪切片哈希比对报告》：13 条切片与庭审记忆银行原始母片哈希值全部不符，
+      差异率 100%。逐条抽检：老K原始母片为“你敢关灯，我就让全场看见”，切片只剩“我认罪”；
+      董座宣判原文“罪名成立”被剪成“认罪伏法”；郑播陈述“只是压力测试”被拼接为“承认谋杀”。
+      报告结论：13 条切片均经二次剪辑与字幕拼接，不能作为证据。
+    art: { kind: document, palette: cyan, seed: 613 }
+    tags: [document, evidence]
+  - id: c12_prewritten_verdicts
+    name: 13 份预写判决书
+    desc: 13 份速审判决书全部在开庭前 30 天生成，结论清一色“认罪成立、速审定罪”；系统自动生成，审核账号 JP-01。
+    detail: >-
+      《0.8 秒速审预写判决书》：13 份判决书创建时间均为 2 月 12 日，比首例听证会早 31 天；
+      每份结论均写着“被告人认罪成立，速审通过”，刑期栏由系统按“0.8 秒认罪切片”自动填充。
+      生成账号“秒切系统 SV-01”，审核账号“JP-01（简片）”，法官签名栏全部空白。
+      第 14 份预写判决书标题为“查帧伪证案”，判决日期 3 月 15 日 10:00。
+    art: { kind: document, palette: violet, seed: 614 }
+    tags: [document, evidence]
+  - id: c12_confession_slice
+    name: 查帧的“认罪切片”
+    desc: 0.8 秒“查帧认罪”视频，实际由查帧旧培训录像“我认帧，不认人”剪成；生成时间 21:11，晚于死亡 21:09:10。
+    detail: >-
+      《查帧认罪切片》：时长 0.8 秒，画面中查帧低头说“我认罪”。
+      素材来源标注为“庭审记忆银行培训录像·查帧：我认帧，不认人”，剪辑点正好把“认帧，不认人”
+      拼成“认罪”；视频生成时间 21:11:20，晚于尸检死亡时间 21:09:10，导出账号 JP-01。
+      切片封面被自动打上“0.8 秒速审·第 14 号认罪切片”水印。
+    art: { kind: tape, palette: violet, seed: 615 }
+    tags: [evidence, identity]
+  - id: c12_slice_gen_log
+    name: 切片生成与导出日志
+    desc: 21:11:20 用 JP-01 生成“查帧认罪切片”；21:12 打印“认罪辞职信”；来源均为查帧旧培训录像。
+    detail: >-
+      《切片生成与导出日志》：3 月 14 日 21:11:20 账号 JP-01 创建项目“查帧认罪切片”，
+      素材路径“培训录像/查帧/我认帧不认人.mp4”，导出至“速审开庭包/第14号”；
+      21:12:10 同一账号调用“认罪辞职信”模板，套用查帧电子签名后发送至打印机；
+      操作终端为“中控室 A 台”。日志底栏显示：“排队开庭：3 月 15 日 09:00，速审法庭。”
+    art: { kind: register, palette: violet, seed: 616 }
+    tags: [document, evidence]
+  - id: c12_futures_contract
+    name: 速审系统上市对赌协议
+    desc: 秒看科技估值 2 亿；3 个月内速审结案率与定罪率均达 99% 并全国推广，金主追加 5000 万，简片个人分 30%；审核暂停则估值归零。
+    detail: >-
+      《秒看科技速审系统上市对赌协议》：投资方金主对秒看科技投前估值 2 亿元；
+      若 3 个月内“0.8 秒速审”定罪率达到 99%、完成全国推广，金主追加投资 5000 万元，
+      简片个人获得追加部分 30% 的股权奖励；若因审核不通过或数据造假被暂停，投资方有权要求
+      按 0 元回购全部股权。附注：“查帧的最终审核意见为本次上市前置条件。”
+    art: { kind: document, palette: crimson, seed: 617 }
+    tags: [document, motive]
+  - id: c12_launch_contract
+    name: 0.8 秒速审系统全国推广意向书
+    desc: 首站回声市 5000 案、每案收费 800 元；合同把查帧审核签字写成上线前置条件，并约定首例须在 3 月 15 日前形成有罪示范。
+    detail: >-
+      《0.8 秒速审系统全国推广意向书》：甲方回声市公共提速办公室，乙方秒看科技。
+      首站回声市 5000 件案件，每案收费 800 元；全国推广后预计年服务费 2 亿元。
+      第 0.8 条：“首例速审须于 3 月 15 日听证会上形成有罪示范，并由庭审记忆银行审核官查帧签字确认；
+      审核未通过则合同自动终止，乙方双倍返还前期服务费。”乙方代表签字：简片。
+    art: { kind: receipt, palette: amber, seed: 618 }
+    tags: [document, motive]
+  - id: c12_speed_court_rules
+    name: 0.8 秒速审规则
+    desc: 速审法庭只采 0.8 秒切片，原片不得当庭播放；速审员只看得 0.8 秒；法官须在开庭前签阅系统推荐判决。
+    detail: >-
+      《回声市 0.8 秒速审规则》：第 1 条，每案证据仅采“0.8 秒认罪切片”，以切片内容为唯一事实依据；
+      第 2 条，速审员与法官只观看 0.8 秒切片，不得要求播放原片；第 3 条，系统应于开庭前向法官推送
+      “推荐判决”，法官应在开庭前完成签阅；第 4 条，被告人当庭翻供的，以切片中的认罪表述为准。
+      第 5 条，速审员由“随机市民”组成，其劳务由速看科技统一发放。
+    art: { kind: document, palette: steel, seed: 619 }
+    tags: [document, evidence]
+  - id: c12_pod_patent
+    name: 纯氮静音模式专利文件
+    desc: 专利发明人简片；文件写明纯氮置换 120 秒可致人缺氧死亡，仅限空舱使用，必须管理员卡 JP-01 手动启动。
+    detail: >-
+      《速审体验舱纯氮静音模式专利文件》：发明人简片，专利权人秒看科技。
+      说明书第 7 段写明：“纯氮置换 60 秒后氧气浓度降至 3%，人员进入将在 2 至 4 分钟内因急性缺氧死亡；
+      本模式仅限空舱防雾，必须由管理员卡 JP-01 在中控台手动启动，舱内紧急解锁同步失效。”
+      简片在专利授权页手写签名，旁边还画了一个 0.8 秒沙漏。
+    art: { kind: document, palette: violet, seed: 620 }
+    tags: [document, evidence]
+  - id: c12_forged_resignation
+    name: 伪造的查帧“认罪辞职信”
+    desc: 打印于 21:12:10、晚于死亡 21:09:10；内容承认伪造 13 条切片并“自愿认罪辞职”，签名系描摹旧签名。
+    detail: >-
+      《查帧认罪辞职信》：正文称查帧“因伪造 13 条认罪切片、收受不正当利益，自愿认罪并辞去审核官职务”，
+      落款打印时间 21:12:10。鉴定备注：签名系从查帧旧劳动合同描摹，笔画抖动；
+      打印任务由中控室 A 台账号 JP-01 发出；信纸上的“认罪”二字与“查帧认罪切片”字幕使用同一字体。
+    art: { kind: document, palette: crimson, seed: 621 }
+    tags: [document, evidence]
+  - id: c12_launch_tape
+    name: “速审之夜”直播回放
+    desc: 号称全程直播的“速审之夜”，文件元数据为 20:20 预录；21:05 的简片剪彩是 0.8 秒循环 13 次的全息画面。
+    detail: >-
+      《“速审之夜”直播回放》：播放页标注“3 月 14 日 21:00 全程直播”，但文件元数据创建时间为 20:20；
+      21:05 简片在台上按启动键的段落每 0.8 秒循环一次，共循环 13 次，人物脚下没有真实影子，
+      舞台侧边有“全息预录·循环播放”字样；21:05 台下观众鼓掌画面也来自同一段素材。
+      片尾字幕：“速审之夜，0.8 秒见证公正。”
+    art: { kind: tape, palette: violet, seed: 622 }
+    tags: [evidence, cognition]
+  - id: c12_audience_payroll
+    name: “速审之夜”观众劳务表
+    desc: 30 名“随机市民”各领 800 元“体验费”，阿梗领 800 元“笑点测试费”；审批人简片，要求统一喊“公正”。
+    detail: >-
+      《“速审之夜”观众劳务表》：30 名“随机市民”各发放 800 元“速审体验费”，备注“按导演手势鼓掌，
+      统一点头，喊‘公正’不少于 18 次”；体验员阿梗另领 800 元“笑点测试费”，备注“0.8 秒不用看懂，
+      只喊公正”；发放审批人签名简片。表格下方注明：“速审观察员从本名单中随机抽取。”
+    art: { kind: register, palette: amber, seed: 623 }
+    tags: [document, evidence]
+  - id: c12_bestseller_deal
+    name: 《0.8 秒定罪学》出版合同
+    desc: 出版方秒看科技，图神拿 25% 版税并另收 30 万元“首席荐书官”费；内容以 13 条认罪切片为准，预售 30 万册。
+    detail: >-
+      《0.8 秒定罪学出版合同》：出版方秒看科技，作者图神，版税 25%，预售 30 万册；
+      另约定图神担任“首席荐书官”，收取 30 万元推广费，须在速审上线听证会前完成 10 场签售。
+      合同附件要求全书内容“以 13 条认罪切片及速审系统说明为准，不得引用原始母片”。
+    art: { kind: document, palette: violet, seed: 624 }
+    tags: [document, motive]
+  - id: c12_tushan_book
+    name: 《0.8 秒定罪学》样书
+    desc: 封面印“0.8 秒看完十年庭审，一眼定罪”；第 3 页把 13 条伪剪切片写成“铁证”，第 9 页称速审员都是随机市民。
+    detail: >-
+      《0.8 秒定罪学》样书：封面烫金“0.8 秒看完十年庭审，一眼定罪”，作者图神，出版方秒看科技。
+      第 3 页列出 13 条认罪切片，称“每一条都是庭审原话”；第 9 页写“速审之夜观众由公开抽签产生”；
+      第 12 页宣称“预写判决只是系统草稿，法官可改”。版权页注明“内容以速审切片为准”。
+    art: { kind: document, palette: violet, seed: 625 }
+    tags: [document, evidence]
+  - id: c12_audit_notice
+    name: 查帧的退片审核意见书
+    desc: 13 条认罪切片与母片不符，全部退片、暂停上线；20:40 已抄送简片与金主，明早听证会公开原始母片。
+    detail: >-
+      《庭审记忆银行审核意见书》：审核官查帧，提交时间 3 月 14 日 20:40。
+      结论：“13 条认罪切片与原始母片哈希全部不符，全部退片；0.8 秒速审系统在整改前暂停上线；
+      3 月 15 日听证会当庭播放原始母片。”抄送栏：秒看科技简片、投资方金主、市公共提速办公室。
+      简片在抄送回执上手写一句：“明早之前，必须让审核意见撤回。”金主回复：“按合同处理。”
+    art: { kind: document, palette: steel, seed: 626 }
+    tags: [document, motive]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -3396,6 +3685,147 @@ turnabouts:
       - scene:c11_investigation_review
       - scene:c11_investigation_master
       - scene:c11_trial_day2
+
+  - id: C-R56
+    type: evidence
+    level: segment
+    layer: ironclad
+    mechanism: [A7, A9, B1, B3]
+    title: 查帧不是心梗猝死：体验舱被 JP-01 锁死并灌入纯氮，21:09:10 已死亡
+    description: >-
+      玩家以为审核官查帧是连续加班突发心梗；其实尸检显示死因为急性氮气窒息、血氮分压显著升高、
+      无心肌梗死，死亡时间 21:09:10。体验舱日志显示 21:05:10 舱门由管理员卡 JP-01 锁定，
+      21:06 启动纯氮静音模式，氧气由 21% 降到 3%，21:09:10 生命体征归零；
+      中控室照片显示手动旁路拨在 HAND 档、操作卡 JP-01、指纹已验证；操作手册与专利均写明
+      纯氮模式必须由 JP-01 在中控台手动启动，人员禁入。官方初检却写“21:40 心源性猝死”。
+      伏笔：尸检报告、体验舱日志、门禁与中控记录、中控室照片、纯氮模式手册、管理员卡、急救记录。
+      笑点：一份把“氧气降到 3%”写进说明书的模式，名字却叫“静音”。
+    scene: c12_trial_day2
+    hintRefs:
+      - evidence:c12_autopsy_nitrogen
+      - evidence:c12_pod_log
+      - evidence:c12_pod_access
+      - evidence:c12_console_photo
+      - evidence:c12_nitrogen_manual
+      - evidence:c12_ems_log
+      - statement:c12_t10_s1
+    setupRefs:
+      - scene:c12_investigation_pod
+      - evidence:c12_audit_recorder
+
+  - id: C-R57
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A5, A7, B3, B5]
+    title: 秒切当庭翻供：13 条“认罪切片”是简片下令剪的，21:05 他进了中控室
+    description: >-
+      玩家以为首席切片师秒切亲眼看见简片在展厅台上剪彩、13 条认罪切片是查帧签字通过的；
+      其实门禁记录显示 21:05:05 简片卡 JP-01 进入中控室、21:09:40 离开，而秒切 20:45 进切片室、
+      21:12 才离开；“速审之夜”回放是 20:20 预录，21:05 的台上简片是 0.8 秒循环 13 次的全息画面。
+      哈希报告显示 13 条认罪切片与母片全部不符；秒切当庭翻供：她按简片指令剪掉翻供，只留 0.8 秒
+      “我认罪”，查帧发现后要全部退片。
+      伏笔：门禁与中控记录、速审之夜回放、13 条切片清单、哈希报告、切片生成日志。
+      笑点：台上剪彩的是全息投影，台下剪片的是真人，只有观众以为自己在看直播。
+    scene: c12_trial_day1
+    hintRefs:
+      - evidence:c12_pod_access
+      - evidence:c12_launch_tape
+      - evidence:c12_fake_clips
+      - evidence:c12_hash_report
+      - evidence:c12_slice_gen_log
+      - statement:c12_t2_s3
+    setupRefs:
+      - scene:c12_investigation_slicing
+      - evidence:c12_fake_clips
+
+  - id: C-R58
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B8, B10]
+    title: “速审”不是提速，是提前定罪：13 份判决开庭前 31 天已写好，查帧“认罪切片”是死后剪的
+    description: >-
+      玩家以为 0.8 秒速审是让系统看完切片后当庭生成判决、查帧也已在系统里认罪辞职；
+      其实 13 份速审判决书全部创建于 2 月 12 日，比首例听证会早 31 天，结论清一色“认罪成立”，
+      审核账号 JP-01，法官签名栏空白；速审规则还规定原片不得当庭播放、法官须提前签阅系统推荐判决。
+      查帧的“认罪切片”生成于 21:11:20，晚于其死亡时间 21:09:10，素材来自旧培训录像
+      “我认帧，不认人”；“认罪辞职信”打印于 21:12:10，签名系描摹。所谓速审，只是把提前写好的
+      有罪结论包装成 0.8 秒的认罪表演。
+      伏笔：13 份预写判决书、速审规则、查帧认罪切片、切片生成日志、伪造辞职信。
+      笑点：法官的判决书比被告的案发时间还早一个月，唯一准时的是打印机。
+    scene: c12_trial_day2
+    hintRefs:
+      - evidence:c12_prewritten_verdicts
+      - evidence:c12_speed_court_rules
+      - evidence:c12_confession_slice
+      - evidence:c12_slice_gen_log
+      - evidence:c12_forged_resignation
+      - statement:c12_t7_s2
+    setupRefs:
+      - scene:c12_investigation_slicing
+      - evidence:c12_speed_court_rules
+
+  - id: C-R59
+    type: motive
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B8, B10]
+    title: 速审不是公益：每案 800 元、全国 2 亿，99% 定罪率对赌金主追加 5000 万、简片个人拿 30%
+    description: >-
+      玩家以为 0.8 秒速审是公益普法、秒看科技只收一点软件服务费；其实全国推广意向书写明
+      首站回声市 5000 案、每案 800 元，全国推广后预计年服务费 2 亿元，且首例必须在 3 月 15 日
+      听证会形成有罪示范并由查帧签字；上市对赌协议约定 3 个月内定罪率达 99% 并全国推广，
+      金主追加 5000 万元，简片个人获得追加部分 30% 的股权奖励，若因审核不通过暂停则估值归零。
+      查帧 20:40 提交的退片意见要求全部退片、暂停上线并公开原始母片，直接卡死合同与对赌。
+      伏笔：全国推广意向书、上市对赌协议、退片审核意见书、速审之夜回放、观众劳务表。
+      笑点：一份叫“公益普法”的合同，把“有罪示范”四个字写成了收款条件。
+    scene: c12_trial_day1
+    hintRefs:
+      - evidence:c12_launch_contract
+      - evidence:c12_futures_contract
+      - evidence:c12_audit_notice
+      - evidence:c12_audience_payroll
+      - evidence:c12_launch_tape
+      - statement:c12_t4_s1
+    setupRefs:
+      - scene:c12_investigation_bank
+      - evidence:c12_launch_contract
+
+  - id: C-R60
+    type: motive
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A10, B9, B10, B15]
+    title: 收束卷幕后是秒看科技 CEO 简片：为让速审全国上线，远程锁舱灌纯氮杀查帧并伪造认罪切片
+    description: >-
+      玩家以为查帧之死是体验舱“纯氮模式”意外或系统自动运行；其实简片是纯氮静音模式专利发明人，
+      明知 120 秒可致人缺氧死亡。查帧于 20:40 提交退片意见，卡死 2 亿估值、5000 万追加投资、
+      全国 2 亿年费和简片个人 30% 股权奖励；简片在 20:20 预录“速审之夜”剪彩，21:05:05 持 JP-01
+      进入中控室，21:05:10 锁死舱门，21:06 手动启动纯氮模式，21:09:10 查帧死亡；随后 21:11 用旧培训
+      录像剪出“查帧认罪切片”，21:12 打印伪造认罪辞职信，并提前 31 天生成 13 份速审判决书。
+      最终五感记忆重建还原查帧最后 0.8 秒，麦秆以五组矛盾完成最终辩论，十票速审员全部翻转；
+      简片故意杀人、伪造证据、篡改档案与非法经营罪名成立，0.8 秒速审系统当庭废止。
+      伏笔：门禁与中控记录、体验舱日志、中控室照片、管理员卡、纯氮模式手册、审核记录仪、
+      对赌协议、退片意见书、切片生成日志。
+      笑点：简片把“0.8 秒”做成了产业，最后败在查帧也留了 0.8 秒，而且没让他剪。
+    scene: c12_trial_day2
+    hintRefs:
+      - evidence:c12_pod_access
+      - evidence:c12_pod_log
+      - evidence:c12_console_photo
+      - evidence:c12_admin_card
+      - evidence:c12_nitrogen_manual
+      - evidence:c12_audit_recorder
+      - evidence:c12_futures_contract
+      - evidence:c12_audit_notice
+      - evidence:c12_slice_gen_log
+      - statement:c12_t12_s1
+    setupRefs:
+      - scene:c12_investigation_pod
+      - scene:c12_investigation_slicing
+      - scene:c12_investigation_bank
+      - scene:c12_trial_day2
 
 scenes:
   - id: c1_investigation
@@ -19431,12 +19861,2927 @@ scenes:
         text: >-
           零点零分零秒，总控大屏彻底暗下。计秒工位上的计时器停在 00:00:00，
           旁边那枚耳返芯片在证物盒里安静地闪着一点微光，像一句终于被听见的“我在”。
-      - type: end
-        title: 第十一章完成 · 零点八秒之后
-        ending: true_end
+      - type: narration
         text: >-
           听证庭宣判：郑播犯故意杀人、破坏直播设备、伪造证据与篡改直播档案罪，数罪并罚；
           《最后一播》触达数据与 800 万广告合同撤销，关停条例第 0.8 条自动续约条款不予适用。
           回声市庭审直播信号于 24:00 准时关闭，回声直播平台停播整顿；老K剧场获赔全部损失，
           计秒的耳返记忆芯片与《最后一播》母带作为永久证物封存。计秒最后 0.8 秒被法定记录完整保存，
           成为回声市“真相不得剪辑”的第一条行业守则。
+      - type: narration
+        text: >-
+          庭审直播关停三个月后，回声市法院推出“0.8 秒速审系统”：每起案件只播 0.8 秒“认罪切片”，
+          号称“一眼定罪、当天结案”。首例速审公开听证会前夜，庭审记忆银行首席审核官查帧
+          倒在切片交易所的速审体验舱里。麦秆的手机在清晨响起，来电显示：小柯。
+      - type: goto
+        scene: c12_investigation_pod
+
+  - id: c12_investigation_pod
+    title: 第十二章·调查段（一）：速审体验舱
+    background: bg_c12_slice_exchange
+    day: 19
+    location: 切片交易所·速审体验舱
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十二章·调查段（一）】庭审直播关停三个月后，回声市法院推出“0.8 秒速审系统”：
+          每起案件只播 0.8 秒“认罪切片”，速审员看片、法官签字，号称“一眼定罪、当天结案”。
+          发布会前夜，庭审记忆银行首席审核官查帧倒在切片交易所的速审体验舱里。
+          警方初检说他是连续加班突发心梗，可查帧昨晚 20:55 的语音备忘录却只有一句：
+          “若我‘被猝死’，别信 0.8 秒，先查纯氮模式。”
+      - type: narration
+        text: >-
+          “切片交易所”一楼展厅灯火通明，墙上挂着“0.8 秒看懂真相”的巨幅海报。
+          展厅中央的速审体验舱像一只透明电话亭，舱门半开，门口贴着“纯氮静音，请勿打扰”。
+          包打听穿着新制服守在隔离带前，胸前别着“切片交易所保安队长”的牌子；
+          小录抱着一本体验舱操作手册，站在舱门边，脸色比海报上的“公正”二字还白。
+      - type: add_profile
+        profile: chazhen
+      - type: add_profile
+        profile: jianpian
+      - type: dialogue
+        speaker: baodating
+        emotion: sweat
+        text: 麦律师、小柯，你们可来了！我包打听现在跳槽到切片交易所当保安队长，昨晚我值夜班。
+          简总说了，查审核官是加班心梗，跟体验舱一点关系都没有——这次真不是我编的！
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 包打听，你上次在直播中心说“22:00 后连苍蝇都没进去”，结果郑播进去了 52 秒。
+          这次你又准备替谁作证？
+      - type: dialogue
+        speaker: baodating
+        emotion: shock
+        text: 这次我按门禁说话！昨晚 21:00 以后体验舱那边真没人进去……至少我没看见有人走正门！
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 门禁、舱门日志、尸检、中控台、查帧的记录仪，一样一样看。先弄清他到底是怎么“猝死”的。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: sad
+        text: 审判长……啊不，麦律师，我是体验舱操作员小录。昨晚 21:20 包队长打开舱门时，查审核官已经没气了。
+          简总说纯氮模式只是给空舱防雾，人进去最多打个喷嚏，我真的不知道会死人。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: “最多打个喷嚏”？那先看看操作手册，再看看查帧尸检报告里的血氮分压。
+      - type: investigation
+        prompt: 调查速审体验舱。查清申请书、体验舱日志、纯氮手册、听证通知、中控室照片、门禁记录、管理员卡、尸检报告、急救记录、审核记录仪与语音备忘录。
+        required: [pod_scene, control_room, forensic_bench, victim_bag]
+        spots:
+          - id: pod_scene
+            name: 速审体验舱 B-08
+            desc: 透明舱体，门侧贴着纯氮模式说明；舱内座椅安全带还扣着，操作手册压在脚踏板上。
+            steps:
+              - type: narration
+                text: >-
+                  体验舱门上印着“B-08·0.8 秒速审体验舱”，门框贴着“纯氮静音模式：空舱防雾专用”。
+                  舱内座椅上还留着查帧的访客证，安全带扣在腰侧；脚踏板旁压着《纯氮静音模式操作手册》。
+                  舱门外贴着一张《首例速审公开听证通知》：3 月 15 日 09:00，查帧原定当庭移交 13 条认罪切片原始母片。
+                  地面勘查牌旁放着《查帧死亡案调查申请书》，页脚写着“若我‘被猝死’，别信 0.8 秒”。
+              - type: dialogue
+                speaker: chenmo
+                text: 纯氮模式，空舱防雾，氧气降到 3%。手册写得很清楚：人员禁入，必须管理员卡 JP-01 手动启动。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 一个写着“人员禁入”的模式，最后死了人；简片却说那是“给空舱消毒”。先把这几份都收好。
+              - type: add_evidence
+                evidence: c12_case_petition
+              - type: add_evidence
+                evidence: c12_pod_log
+              - type: add_evidence
+                evidence: c12_nitrogen_manual
+              - type: add_evidence
+                evidence: c12_hearing_notice
+          - id: control_room
+            name: 中控室
+            desc: 中控台屏幕还停在“纯氮静音 02:00”，读卡器里插着一张 JP-01 卡，旁边是半杯温咖啡。
+            steps:
+              - type: narration
+                text: >-
+                  中控室正中央的控制台亮着红灯：“纯氮静音模式 02:00”；旁边“自动/手动”拨钮停在 HAND 档，
+                  屏幕日志窗口写着“操作卡 JP-01、指纹已验证、操作员简片”。读卡器里还插着一张管理员卡，
+                  卡面贴着“CEO 专用·中控/纯氮/切片区”。桌边半杯咖啡贴着“简总专用”，地面落着一小截氮气软管。
+                  墙上贴着《切片交易所门禁与中控记录》和现场照片。
+              - type: dialogue
+                speaker: chenmo
+                text: 21:05:05，简片卡 JP-01 进中控室；21:09:40 离开。中间四分钟，舱门锁了，纯氮开了，查帧死了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 包打听说简总一直在展厅剪彩。可门禁说他在中控室，台上那个“简总”是从哪来的？
+              - type: add_evidence
+                evidence: c12_pod_access
+              - type: add_evidence
+                evidence: c12_console_photo
+              - type: add_evidence
+                evidence: c12_admin_card
+          - id: forensic_bench
+            name: 临时尸检台
+            desc: 尸检报告写着“急性氮气窒息”，急救记录却写“心源性猝死”，两份结论差了一个词和半小时。
+            steps:
+              - type: narration
+                text: >-
+                  临时尸检台上摊着两份文件。法医补充尸检报告写：死因“急性氮气窒息、缺氧性脑病”，
+                  血氮分压显著升高，心肺无急性梗死，死亡时间 21:09:10；
+                  附原始急救记录：官方初检写“21:40 心源性猝死”，初检医生备注“简总说先按加班猝死报”。
+                  旁边托盘里放着从查帧眼镜腿拆出的审核记录仪芯片，封条完整。
+              - type: dialogue
+                speaker: chenmo
+                text: “心源性猝死”和“急性氮气窒息”差了半个钟头，也差了一条人命。急救记录连氧浓度都没测。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 查帧还戴着审核记录仪。他最后 0.8 秒看见什么、听见什么，芯片会替他说。
+              - type: add_evidence
+                evidence: c12_autopsy_nitrogen
+              - type: add_evidence
+                evidence: c12_ems_log
+          - id: victim_bag
+            name: 查帧的公文包
+            desc: 公文包夹层里有审核记录仪芯片和一部手机，手机停在 20:55 的语音备忘录。
+            steps:
+              - type: narration
+                text: >-
+                  查帧的公文包放在证物台上。夹层里是审核记录仪的备份芯片，标签写着“最后 0.8 秒·未剪辑”；
+                  手机停在 20:55 的语音备忘录。点开播放，查帧的声音有些急促：
+                  “13 条认罪切片全是剪的，我已提交退片意见，明早听证会公开原始母片。若我今晚‘被心梗’，找麦秆。
+                  别信 0.8 秒，先查纯氮模式。”背景里隐约响着中控室电子提示音“纯氮静音模式待机中”。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 查帧叔叔昨晚 20:40 还给我发消息，说明天听证会要让所有被剪掉的人把话说完。
+                  他早知道有人要对他下手，所以连“被心梗”都写进了备忘录。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 20:55 他还活着，21:05 舱门被 JP-01 锁死，21:06 纯氮启动，21:09 心跳归零。
+                  这不是猝死，是有人掐着表杀他。
+              - type: add_evidence
+                evidence: c12_audit_recorder
+              - type: add_evidence
+                evidence: c12_voice_memo
+      - type: mechanism
+        id: m_c12_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】检查舱内气体、血氮分压与中控读卡器，确认查帧死因与舱门锁闭方式。
+        rounds:
+          - prompt: 选择三种工具，分别检查舱内残留气体、尸检血氮分压与 JP-01 管理员卡。
+            select: 3
+            correct: [t_oxygen, t_bloodgas, t_finger]
+            hint: 纯氮模式看氧浓度，氮气窒息看血氮分压，中控看管理员卡指纹与芯片。
+            targets:
+              - { id: t_oxygen, name: 氧气浓度检测仪, desc: 检测体验舱内氧浓度与纯氮置换记录 }
+              - { id: t_bloodgas, name: 血氮分压检测仪, desc: 复核尸检血氮分压与缺氧性脑病 }
+              - { id: t_finger, name: 指纹与芯片读卡器, desc: 读取 JP-01 卡指纹及 21:05:05—21:09:40 操作记录 }
+              - { id: t_luminol, name: 鲁米诺试剂, desc: 现场无血迹，不适用 }
+              - { id: t_toxin, name: 毒物检测试剂, desc: 毒物检测为阴性 }
+            success:
+              - type: narration
+                text: >-
+                  氧气检测仪确认体验舱内氧浓度曾降至 3%，与纯氮静音模式日志吻合；
+                  血氮分压检测仪确认查帧死于急性氮气窒息，无心肌梗死；读卡器读出 JP-01 卡上简片指纹，
+                  操作记录为 21:05:05 至 21:09:40，人工模式由中控台手动启动。
+      - type: topics
+        prompt: 要问体验舱操作员小录什么？
+        character: xiaolu
+        exitText: 问完了
+        topics:
+          - id: tp_c12_pod
+            name: 关于速审体验舱
+            desc: 纯氮静音模式是做什么的？
+            once: true
+            requiresEvidence: c12_nitrogen_manual
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 手册上说，体验舱放 0.8 秒切片时，纯氮可以防雾、防反光、消除呼吸声，让观众看清每一帧。
+                  可手册第一页就用红字写着“人员禁入”，我们培训时都背过。
+              - type: dialogue
+                speaker: chenmo
+                text: 防雾、防反光、防呼吸——连人的呼吸都防了，难怪查帧死在里头没人听见。
+          - id: tp_c12_chazhen
+            name: 关于查帧
+            desc: 查帧昨晚来审核什么？
+            once: true
+            requiresEvidence: c12_hearing_notice
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 查审核官每周都来抽检切片。昨晚他说要审 13 条“认罪切片”，还说审完要赶在明早听证会前
+                  把原始母片带到法庭。他进体验舱时还跟我借了一支笔，说要把退片意见再改一遍。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 一个准备当庭揭穿伪剪的审核官，转眼成了“认罪切片”的主角。这剪片速度，确实很 0.8 秒。
+          - id: tp_c12_night
+            name: 关于速审之夜
+            desc: 昨晚展厅的“速审之夜”你在哪？
+            once: true
+            requiresEvidence: c12_pod_access
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 我 20:45 进了切片室，一直调到 21:12 才出来。展厅的“速审之夜”我没看，
+                  只听见外面一阵一阵鼓掌，每隔 0.8 秒就鼓一次，跟节拍器似的。
+              - type: dialogue
+                speaker: chenmo
+                text: 每隔 0.8 秒鼓一次掌，那不是观众，是时钟；或者说，是有人把观众训练成了时钟。
+      - type: ask_evidence
+        prompt: 把证物拿给小录看。
+        character: xiaolu
+        once: true
+        wrongText: 小录摇摇头：这件证物和体验舱的夜班流程对不上。
+        answers:
+          - ref: evidence:c12_console_photo
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 这杯咖啡是简总的！他每次进中控室都要喝半杯，读卡器里那张 JP-01 也从来没离过身——
+                  除了 21:20 我们发现舱门打不开时，它确实还插在机子上！
+              - type: set_flag
+                flag: c12_exposed_coffee
+          - ref: evidence:c12_admin_card
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 这张卡只有简总能用。中控台人工模式要插卡再按指纹，别人拿了卡也开不了机。
+              - type: set_flag
+                flag: c12_exposed_card
+      - type: gate
+        text: 体验舱的关键证物还没集齐。申请书、舱内日志、纯氮手册、听证通知、门禁记录、现场照片、管理员卡、尸检报告、急救记录、审核记录仪与语音备忘录，一样都不能少。
+        fallback: c12_investigation_pod
+        requiresEvidence: [c12_case_petition, c12_pod_log, c12_nitrogen_manual, c12_hearing_notice, c12_pod_access, c12_console_photo, c12_admin_card, c12_autopsy_nitrogen, c12_ems_log, c12_audit_recorder, c12_voice_memo]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 体验舱看完了。接下来去切片室，看看那 13 条“认罪切片”到底剪掉了什么。
+      - type: goto
+        scene: c12_investigation_slicing
+  - id: c12_investigation_slicing
+    title: 第十二章·调查段（二）：十三张认罪切片
+    background: bg_c12_review_lab
+    day: 19
+    location: 切片交易所·切片室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十二章·调查段（二）】切片室在展厅二楼，整面墙的监视器同时播放着 13 条 0.8 秒“认罪切片”：
+          老K、董座、郑播、阿梗……每一张脸都在说完“我认罪”后定格，右下角盖着“速审通过”的绿章。
+          首席切片师秒切坐在剪辑台前，耳机挂在脖子上，手指还搭在 0.8 秒循环键上；
+          图神抱着一摞《0.8 秒定罪学》样书站在样书架旁，封面上“一眼定罪”四个烫金字闪闪发光。
+      - type: add_profile
+        profile: miaoqie
+      - type: dialogue
+        speaker: miaoqie
+        emotion: normal
+        text: 麦律师，你们来得正好。这 13 条切片都是查审核官亲自审核通过的，系统自动生成，没人改过。
+          我只是个切片师，负责把长庭审压成 0.8 秒，观众爱看，法官省事。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 压成 0.8 秒，再把字幕拼成“我认罪”？秒切，你这刀法比郑播的导播台还准。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 我的新书《0.8 秒定罪学》预售 30 万册！每一页都是 0.8 秒真相，读者看完就能一眼定罪。
+          这次出版方是正规科技公司，绝对合法合规！
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 图神，上一本《高光图鉴》把“当庭释放”写成真相，这一本干脆教人“一眼定罪”。你出书的速度比判决还快。
+      - type: investigation
+        prompt: 调查切片室。查清 13 条切片清单、哈希报告、生成日志、查帧认罪切片、预写判决书、速审规则、专利文件、直播回放、观众劳务表与图神新书。
+        required: [edit_desk, verdict_terminal, showcase_shelf]
+        spots:
+          - id: edit_desk
+            name: 切片台
+            desc: 剪辑台上摊着 13 条认罪切片清单和哈希比对报告，时间线里有一条刚生成的“第 14 号认罪切片”。
+            steps:
+              - type: narration
+                text: >-
+                  13 条“认罪切片”在时间线上排成一排，每一条都只有 0.8 秒，尾音“我认罪”的波形像复制粘贴。
+                  《母片与切片哈希比对报告》压在手边：13 条与原始母片哈希 13/13 不符；
+                  老K原话“你敢关灯，我就让全场看见”只剩“我认罪”，董座“罪名成立”被剪成“认罪伏法”。
+                  时间线最右端多出一条“第 14 号·查帧认罪切片”，素材路径却写着
+                  “培训录像/查帧/我认帧不认人.mp4”，生成时间 21:11:20——比查帧死亡时间晚了两分钟。
+              - type: dialogue
+                speaker: chenmo
+                text: 查帧 21:09:10 就死了，这条“认罪切片”21:11:20 才生成。你们连让他认罪都得等他死透了再剪。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 老K说的是“你敢关灯”，董座说的是“罪名成立”，到了你们手里全变成“我认罪”。
+                  这不是切片，是把所有人的嘴剪成同一张。
+              - type: add_evidence
+                evidence: c12_fake_clips
+              - type: add_evidence
+                evidence: c12_hash_report
+              - type: add_evidence
+                evidence: c12_slice_gen_log
+              - type: add_evidence
+                evidence: c12_confession_slice
+          - id: verdict_terminal
+            name: 速审判决终端
+            desc: 终端里躺着 13 份“预写判决书”，创建日期比听证会早 31 天；旁边贴着《0.8 秒速审规则》和专利文件。
+            steps:
+              - type: narration
+                text: >-
+                  速审判决终端的文件夹叫“3 月 15 日开庭包”。点开一看，13 份判决书创建时间全部是 2 月 12 日，
+                  比首例听证会早 31 天，结论清一色“认罪成立，速审通过”，法官签名栏全空；
+                  第 14 份标题“查帧伪证案”，判决日期 3 月 15 日 10:00。
+                  终端旁贴着《0.8 秒速审规则》：“只采 0.8 秒切片，原片不得当庭播放；法官须于开庭前签阅系统推荐判决。”
+                  墙上还挂着《纯氮静音模式专利文件》，发明人：简片。
+              - type: dialogue
+                speaker: chenmo
+                text: 2 月 12 日就把 3 月 15 日的判决书写好了。原来“速审”不是审得快，是审得早——早了一个月。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 规则第 4 条更妙：被告人当庭翻供，以切片里的认罪表述为准。也就是说，你翻供越真，越证明切片剪得好。
+              - type: add_evidence
+                evidence: c12_prewritten_verdicts
+              - type: add_evidence
+                evidence: c12_speed_court_rules
+              - type: add_evidence
+                evidence: c12_pod_patent
+          - id: showcase_shelf
+            name: 样书架与回放台
+            desc: 架上是《0.8 秒定罪学》样书、出版合同、直播回放硬盘和观众劳务表；屏幕里简片正“直播”剪彩。
+            steps:
+              - type: narration
+                text: >-
+                  《0.8 秒定罪学》样书第 3 页把 13 条伪剪切片写成“铁证”，第 9 页称速审员都是公开抽签的随机市民；
+                  旁边的出版合同写着版税 25%、预售 30 万册，另收 30 万元“首席荐书官”费。
+                  回放台里播着“速审之夜”：屏幕字幕“21:05 全程直播”，简片在台上按下启动键，
+                  可文件元数据创建时间是 20:20，21:05 的剪彩片段每 0.8 秒循环一次，共循环 13 次，
+                  人物脚下没有影子，舞台侧边还闪着“全息预录·循环播放”小字。
+                  《观众劳务表》则写着 30 名“随机市民”各领 800 元“体验费”，要求喊“公正”不少于 18 次。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 全息预录的剪彩、循环 13 次的掌声、每人 800 块的随机市民——这场“直播”比切片还短，只有 0.8 秒是真的。
+              - type: dialogue
+                speaker: chenmo
+                text: 30 个市民喊 18 次“公正”，领 800 块；真正查案的审核官说一句“退片”，就再也没能走出体验舱。
+              - type: add_evidence
+                evidence: c12_launch_tape
+              - type: add_evidence
+                evidence: c12_audience_payroll
+              - type: add_evidence
+                evidence: c12_bestseller_deal
+              - type: add_evidence
+                evidence: c12_tushan_book
+      - type: mechanism
+        id: m_c12_reconstruction
+        kind: reconstruction
+        prompt: 【A10 案件重建】把“查帧退片→简片灭口→纯氮锁舱→伪造认罪切片”的链条按顺序排好。
+        rounds:
+          - prompt: 选出四个关键节点，重建查帧之死与 0.8 秒速审的真相。
+            select: 4
+            correct: [r1, r2, r3, r4]
+            hint: 先有退片意见，再有对赌危机，然后才是预录剪彩、中控室锁舱，最后是死后剪出认罪切片。
+            targets:
+              - { id: r1, name: 20:40 查帧提交退片意见：13 条认罪切片全部退片，暂停速审上线，明早公开母片, desc: 直接卡死上线与对赌 }
+              - { id: r2, name: 简片收到退片意见：2 亿估值、5000 万追加、个人 30% 股权奖励全部悬了, desc: 对赌协议与全国推广合同 }
+              - { id: r3, name: 简片 20:20 预录剪彩，21:05:05 持 JP-01 进中控室，21:05:10 锁舱、21:06 手动启动纯氮模式, desc: 门禁、体验舱日志与中控照片 }
+              - { id: r4, name: 21:09:10 查帧死亡；21:11 用旧培训录像剪出“认罪切片”，21:12 打印伪造认罪辞职信, desc: 死后伪造证据 }
+              - { id: r5, name: 查帧因伪造切片畏罪心梗，临死前自己锁舱启动纯氮模式, desc: 与尸检、门禁、哈希报告相反 }
+              - { id: r6, name: 金主下令简片杀掉查帧, desc: 金主只要求按合同处理，直接动手的是简片 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：查帧退片卡死 2 亿对赌→简片预录剪彩并进中控室锁舱→纯氮模式杀死查帧→
+                  死后剪出“认罪切片”与伪造辞职信。每一步都有人刷卡、有日志、有指纹，只有“心梗”是编的。
+      - type: topics
+        prompt: 要问首席切片师秒切什么？
+        character: miaoqie
+        exitText: 问完了
+        topics:
+          - id: tp_c12_clips
+            name: 关于 13 条切片
+            desc: 这些认罪切片是怎么做出来的？
+            once: true
+            requiresEvidence: c12_fake_clips
+            steps:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: sweat
+                text: 就是……按模板剪。简总说，每一条只留 0.8 秒，把“认罪”两个字接在后面，观众一眼就懂。
+                  至于前面说了什么，没人会看原片。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 原片没人看，是因为规则不许播；不许播，是因为你们剪完以后原片就成了罪证。
+          - id: tp_c12_hash
+            name: 关于哈希报告
+            desc: 哈希值 13/13 不符，你怎么解释？
+            once: true
+            requiresEvidence: c12_hash_report
+            steps:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: shock
+                text: 哈希……哈希是文件指纹，改过一个字就会变。我、我以为把原片留在母片库就没事了，
+                  反正当庭只播 0.8 秒切片……
+              - type: dialogue
+                speaker: chenmo
+                text: 你们把原片锁在库里，把假片放上法庭，还管这叫“速审”。这不叫提速，叫偷换。
+          - id: tp_c12_14
+            name: 关于第 14 号切片
+            desc: “查帧认罪切片”是谁让你剪的？
+            once: true
+            requiresEvidence: c12_confession_slice
+            steps:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: sad
+                text: 不是我剪的！21:11 我还在切片室戴降噪耳机，中控室账号 JP-01 自己导出第 14 号切片。
+                  我听见简总在走廊里说：“把培训录像那两个字接上，明早听证会前，让他自己认罪。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 让死人自己认罪，再让系统提前判他伪证。简片不仅剪片，还顺手给自己剪了个“正义”。
+      - type: ask_evidence
+        prompt: 把证物拿给秒切看。
+        character: miaoqie
+        once: true
+        wrongText: 秒切低下头：这件证物和切片流程没关系。
+        answers:
+          - ref: evidence:c12_confession_slice
+            steps:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: shock
+                text: 第 14 号切片……真的生成了。那句“我认罪”是从查审核官培训录像里剪的，
+                  原话是“我认帧，不认人”。简总连培训录像都存了备份！
+              - type: set_flag
+                flag: c12_exposed_fourteen
+          - ref: evidence:c12_prewritten_verdicts
+            steps:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: sweat
+                text: 这些判决书是系统一个月前就推给法官的“推荐稿”……我没想到打印时间也会被查出来。
+              - type: set_flag
+                flag: c12_exposed_verdict
+      - type: gate
+        text: 切片室的关键证物还没集齐。13 条切片清单、哈希报告、生成日志、第 14 号切片、预写判决书、速审规则、专利文件、直播回放、观众劳务表与图神新书都要拿到。
+        fallback: c12_investigation_slicing
+        requiresEvidence: [c12_fake_clips, c12_hash_report, c12_slice_gen_log, c12_confession_slice, c12_prewritten_verdicts, c12_speed_court_rules, c12_pod_patent, c12_launch_tape, c12_audience_payroll, c12_bestseller_deal, c12_tushan_book]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 最后去庭审记忆银行母片库。退片意见书、对赌协议、全国推广合同和那份“认罪辞职信”，应该都在那里。
+      - type: goto
+        scene: c12_investigation_bank
+  - id: c12_investigation_bank
+    title: 第十二章·调查段（三）：未剪辑的母片
+    background: bg_c12_memory_bank
+    day: 19
+    location: 庭审记忆银行·母片库
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十二章·调查段（三）】庭审记忆银行母片库在法院地下一层，恒温柜里码着十年庭审的原始母片。
+          查帧的审核台还亮着台灯，桌上摊着 13 条认罪切片的退片意见；旁边的托管柜锁着“速审项目”合同。
+          母片库门口，简片正低头看表，西装上别着“0.8 秒速审之父”的胸针。
+          他看见麦秆一行进来，先露出一个发布会式的笑。
+      - type: dialogue
+        speaker: jianpian
+        emotion: smile
+        text: 麦律师、陈律师，久仰。查审核官的事我很痛心，他是我们最敬业的合作伙伴。
+          警方已经按加班心梗结了案，明早的速审听证会还请二位不要耽误全市观众看“0.8 秒公正”。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 简总，你的“0.8 秒公正”里，纯氮模式、JP-01 管理员卡、全息剪彩和 13 份预写判决书，哪一样是公正？
+      - type: dialogue
+        speaker: jianpian
+        emotion: normal
+        text: 技术是中立的，设备偶尔出故障很正常。我昨晚一直在展厅剪彩，中控室的事，我一无所知。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 那就看看查帧 20:40 的退片意见、托管柜里的合同，还有那份 21:12 才打印的“认罪辞职信”。
+      - type: investigation
+        prompt: 调查母片库与托管柜。查清退片意见书、伪造认罪辞职信、上市对赌协议与全国推广意向书。
+        required: [audit_desk, contract_vault]
+        spots:
+          - id: audit_desk
+            name: 查帧的审核台
+            desc: 台灯下摊着退片意见书，打印槽里卡着一份“认罪辞职信”，落款时间比死亡时间晚三分钟。
+            steps:
+              - type: narration
+                text: >-
+                  《庭审记忆银行审核意见书》：审核官查帧，提交时间 20:40。
+                  结论写着“13 条认罪切片与原始母片哈希全部不符，全部退片；速审系统整改前暂停上线；
+                  3 月 15 日听证会当庭播放原始母片。”抄送栏有简片、金主与市公共提速办公室。
+                  简片在抄送回执上手写：“明早之前，必须让审核意见撤回。”金主回复：“按合同处理。”
+                  打印槽里卡着一份《查帧认罪辞职信》，打印时间 21:12:10，正文承认伪造切片并“自愿认罪辞职”，
+                  签名笔画发抖，与查帧旧劳动合同上的签名几乎重合。
+              - type: dialogue
+                speaker: chenmo
+                text: 20:40 查帧要退片，20:55 他还在录语音；21:09 他死了，21:12 却“自愿认罪辞职”。
+                  这份辞职信比查帧本人还敬业，死了还在替公司写检讨。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 签名是描的，打印走的是中控室 JP-01 账号。“认罪”两个字的字体，跟第 14 号认罪切片一模一样。
+              - type: add_evidence
+                evidence: c12_audit_notice
+              - type: add_evidence
+                evidence: c12_forged_resignation
+          - id: contract_vault
+            name: 速审项目托管柜
+            desc: 托管柜里锁着两本厚合同：一本写着全国推广，一本写着上市对赌；每一页都离不开“查帧签字”。
+            steps:
+              - type: narration
+                text: >-
+                  《0.8 秒速审系统全国推广意向书》：首站回声市 5000 件案件，每案收费 800 元；
+                  全国推广后预计年服务费 2 亿元。第 0.8 条要求首例速审于 3 月 15 日听证会形成有罪示范，
+                  并由审核官查帧签字确认；审核未通过则合同终止，乙方双倍返还前期服务费。乙方代表：简片。
+                  《速审系统上市对赌协议》：投前估值 2 亿元；3 个月内定罪率达 99% 并完成全国推广，
+                  金主追加 5000 万元，简片个人获得追加部分 30% 的股权奖励；若因审核不通过暂停，估值归零。
+                  附注：“查帧的最终审核意见为本次上市前置条件。”
+              - type: dialogue
+                speaker: chenmo
+                text: 原来 0.8 秒速审不是公益，是每案 800 元、全国 2 亿、追加 5000 万、简总个人 30% 的生意。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 查帧一份退片意见，就把 2 亿估值和 5000 万追加全按了暂停。简总，你这“痛心”里，有多少是心疼钱？
+              - type: add_evidence
+                evidence: c12_launch_contract
+              - type: add_evidence
+                evidence: c12_futures_contract
+      - type: mechanism
+        id: m_c12_mental_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把母片库与切片室的线索整理成三条当庭必须追问的主线。
+        rounds:
+          - prompt: 选出三条最关键的主线。
+            select: 3
+            correct: [q_motive, q_means, q_cover]
+            hint: 谁被退片卡住了钱？谁进了中控室启动纯氮？谁提前写了判决、剪了认罪切片？
+            targets:
+              - { id: q_motive, name: 查帧 20:40 退片，卡死 2 亿估值、5000 万追加、全国推广与简片 30% 股权奖励, desc: 退片意见书、对赌协议、推广意向书 }
+              - { id: q_means, name: 简片 20:20 预录剪彩，21:05 持 JP-01 进中控锁舱，21:06 手动启动纯氮模式, desc: 门禁、舱内日志、中控照片、管理员卡、纯氮手册 }
+              - { id: q_cover, name: 提前 31 天写 13 份判决，死后剪“查帧认罪切片”、打印伪造辞职信, desc: 预写判决书、生成日志、第 14 号切片、辞职信 }
+              - { id: q_weather, name: 明早听证会是否下雨, desc: 与案件无关 }
+              - { id: q_coffee, name: 简片喝咖啡加不加糖, desc: 与案件无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条主线：退片卡死对赌的动机、JP-01 锁舱加纯氮的手段、预写判决与死后剪片的掩盖。
+                  麦秆把审核记录仪、JP-01 管理员卡和未剪辑母片并排装进证物袋：“明早听证会，让速审法庭先审一审自己。”
+      - type: topics
+        prompt: 要问简片什么？
+        character: jianpian
+        exitText: 问完了
+        topics:
+          - id: tp_c12_audit
+            name: 关于退片意见
+            desc: 查帧 20:40 提交的退片意见，你收到了吗？
+            once: true
+            requiresEvidence: c12_audit_notice
+            steps:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 收到了。我当时还劝他，13 条切片只是“节奏压缩”，不必这么较真。
+                  回执上那句“必须撤回”只是我着急开会，不是威胁。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 简总，你管“明早之前必须撤回”叫开会；那查帧回执上没撤回，你就把他撤了？
+          - id: tp_c12_nitrogen
+            name: 关于纯氮模式
+            desc: 纯氮静音模式是谁设计的？
+            once: true
+            requiresEvidence: c12_pod_patent
+            steps:
+              - type: dialogue
+                speaker: jianpian
+                emotion: smile
+                text: 是我发明的，专为空舱防雾，专利书写得很清楚“人员禁入”。设备偶尔被误触很正常，
+                  总不能因为发明了菜刀，就把每起案件都算到铁匠头上吧？
+              - type: dialogue
+                speaker: chenmo
+                text: 铁匠不会半夜拿自己的卡进厨房，把菜刀架在别人脖子上。简总，专利书上可是你的签名。
+          - id: tp_c12_bet
+            name: 关于对赌协议
+            desc: 速审系统上市后，你能拿多少？
+            once: true
+            requiresEvidence: c12_futures_contract
+            steps:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 那是公司股权激励，不是个人收入。0.8 秒速审若成功，回声市司法效率能提升十倍，
+                  我拿一点股权奖励，也是对创新的正常回报。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 创新回报是 5000 万追加里的 30%？简总，你这“正常回报”够买下整条庭审直播街了。
+      - type: ask_evidence
+        prompt: 把证物拿给简片看。
+        character: jianpian
+        once: true
+        wrongText: 简片扫了一眼：这件东西和速审项目核心技术无关。
+        answers:
+          - ref: evidence:c12_audit_notice
+            steps:
+              - type: dialogue
+                speaker: jianpian
+                emotion: sweat
+                text: 这……查帧自己写的审核意见只能代表他个人！金主回复“按合同处理”，处理的是合同，不是我！
+              - type: set_flag
+                flag: c12_exposed_contract
+          - ref: evidence:c12_pod_patent
+            steps:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 专利写得明白，纯氮模式必须管理员卡 JP-01 手动启动。我的卡昨晚一直在展厅剪彩，
+                  怎么可能插在中控台？
+      - type: gate
+        text: 母片库的关键证物还没集齐。退片意见书、伪造认罪辞职信、全国推广意向书与上市对赌协议都要拿到。
+        fallback: c12_investigation_bank
+        requiresEvidence: [c12_audit_notice, c12_forged_resignation, c12_launch_contract, c12_futures_contract]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 简总，明早速审法庭见。你不是要 0.8 秒定罪吗？我们让那 0.8 秒先把你的罪说完。
+      - type: goto
+        scene: c12_trial_day1
+  - id: c12_trial_day1
+    title: 第十二章·0.8 秒速审听证第 1 天：十三张认罪切片
+    background: bg_c12_fast_court
+    day: 20
+    location: 回声市·0.8 秒速审法庭
+    music: court_open
+    turnabout: C-R59
+    steps:
+      - type: narration
+        text: >-
+          【第十二章·0.8 秒速审听证第 1 天】3 月 15 日 09:00，回声市 0.8 秒速审法庭首次公开开庭。
+          法庭没有旁听席长椅，只有十把标着“速审员”的转椅和一排对着大屏幕的计时器；
+          大屏上滚动着“每案 0.8 秒，公正看得见”。旁听区挤满了人，小柯、阿梗、小录、包打听、
+          阿播、图神、算盘、金主和总编依次坐在证人等候区；白鹭站在监督检察官席，面前摆着查帧的尸检报告。
+          被告席上，简片穿着剪裁笔挺的深紫西装，胸前别着“速审之父”的金色胸针，像来参加自己的产品发布会。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 0.8 秒速审法庭现在开庭。本庭原定议程为演示速审系统并核验首例认罪切片；
+          因庭审记忆银行审核官查帧昨夜在速审体验舱死亡，经市公共提速办公室特别申请，
+          本庭合并审理查帧死亡案与 0.8 秒速审系统涉嫌伪造证据案。被告：秒看科技 CEO 简片。
+          先由被告方陈述。
+      - type: dialogue
+        speaker: jianpian
+        emotion: smile
+        text: 审判长，各位速审员，我是简片。查审核官的离世我非常痛心，但警方初检已经认定是加班心梗。
+          我的案子其实只需要 0.8 秒：证据不足，当庭释放。速审系统也一样，看一眼切片，公正立现。
+      - type: dialogue
+        speaker: maigan
+        emotion: angry
+        text: 简总，你这 0.8 秒里是不是没来得及播——13 条认罪切片全是剪的、13 份判决提前一个月写好、
+          查帧 21:09 就被纯氮憋死、21:11 还被你剪成“认罪”？今天本庭不播高光，只播未剪辑母片。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 本庭作为监督检察官补充：查帧血液氮分压显著升高，死因是急性氮气窒息，不是心梗；
+          而官方初检却写成 21:40 心源性猝死。谁把“纯氮”写成“心梗”，谁就是在替谋杀打光。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许。传第一位证人，切片交易所保安队长包打听。
+      - type: narration
+        text: >-
+          包打听抱着登记板走上证人席，新制服袖口还别着切片交易所的安检牌。
+          他先瞟了一眼被告席上的简片，又把登记板立起来挡住半张脸。
+      - type: dialogue
+        speaker: baodating
+        emotion: smug
+        text: 审判长，我包打听现在是切片交易所的正经保安队长！昨晚我值夜班，21:00 以后中控室绝对没人进去，
+          连只苍蝇都没飞进去——这次不是鸽子，也不是直播中心，是真没有！
+      - type: testimony
+        id: c12_t1
+        title: 包打听的证言 · 中控室连苍蝇都飞不进
+        speaker: baodating
+        health: 4
+        consult: 包打听说 21:00 后中控室没人、纯氮只给空舱消毒、简总一直在展厅剪彩。门禁记录、纯氮手册、速审之夜回放都能拆。
+        statements:
+          - id: c12_t1_s1
+            speaker: baodating
+            text: 21:00 以后中控室绝对没人进去过！我守在一楼大厅，连简总都没上楼！
+            hint: 门禁与中控记录里，21:05:05 谁进了中控室？21:09:40 谁离开？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我把一楼守得死死的，简总一直在展厅剪彩，全城直播都看见他在台上！
+              - type: dialogue
+                speaker: chenmo
+                text: 你守的是一楼大厅。中控室在二楼，门禁可不会替你说“没人”。
+          - id: c12_t1_s2
+            speaker: baodating
+            text: 体验舱的纯氮模式只是给空舱消毒防雾，人站进去最多打个喷嚏，根本不会出事！
+            hint: 纯氮模式手册里，氧气会降到多少？人员能不能进入？由谁手动启动？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 简总说纯氮就是舞台干冰烟，没味道、没颜色，体验舱空着的时候吹一吹，镜头特别亮。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 舞台干冰烟最多让人看不清，纯氮可是让人吸不到氧。手册第一页就写着“人员禁入”。
+          - id: c12_t1_s3
+            speaker: baodating
+            text: 简总 21:05 一直在展厅台上剪彩，全城直播都看见他按下启动键，他不可能在中控室！
+            hint: “速审之夜”回放的文件创建时间是几点？21:05 的剪彩画面重复了几次？脚下有没有影子？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 台上那么大一个简总，穿紫西装、戴金胸针，一按按钮，全场鼓掌，怎么可能是假的？
+              - type: dialogue
+                speaker: chenmo
+                text: 全息投影当然大。你看回放里他脚下有影子吗？再看看文件是哪天几点创建的。
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我包打听这回真把登记板交出来！我以后守门先看门禁，再看影子，再也不替全息投影作证了！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下两位证人，首席切片师秒切与主持人阿播。
+        rules:
+          - statement: c12_t1_s1
+            evidence: c12_pod_access
+            reply:
+              - type: narration
+                text: >-
+                  《切片交易所门禁与中控记录》投影：20:30 查帧访客卡入馆、无外出记录；
+                  20:45 秒切进切片室；21:05:05 简片卡 JP-01 打开中控室门，21:09:40 离开；
+                  21:20 包打听巡检打开体验舱。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 包打听，21:05:05，JP-01，中控室；21:09:40 离开。你说“连简总都没上楼”，
+                  门禁记录说简总在楼上待了四分钟三十五秒。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 啊？简总真上去了？我、我看见展厅台上他一直在剪彩啊！难道台上那个是……投影？
+                  21:09 我听见二楼“咔哒”一声，还以为是简总在关设备……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：21:05:05 至 21:09:40，简片持 JP-01 卡进入中控室。证人继续。
+            wrongText: 门禁记录显示 21:05:05 简片卡 JP-01 进中控室、21:09:40 离开。用门禁与中控记录击穿“没人进去”。
+            penalty: 1
+          - statement: c12_t1_s2
+            evidence: c12_nitrogen_manual
+            reply:
+              - type: narration
+                text: >-
+                  《纯氮静音模式操作手册》投影：模式启动后 60 秒内氧气浓度降至 3%，持续 120 秒；
+                  人员严禁进入，否则数分钟内因急性缺氧失去意识；只能在中控台插入管理员卡 JP-01
+                  并验证指纹后手动启动，舱内紧急解锁按钮同步失效。
+              - type: dialogue
+                speaker: chenmo
+                text: 氧气 21% 降到 3%，一分钟就够人昏迷。包打听，这不是消毒，这是把体验舱变成一只密闭的氮气罐。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我、我真不知道手册上写得这么吓人！简总只让我记住“纯氮静音，请勿打扰”，
+                  还说越安静越安全……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：纯氮静音模式下氧气降至 3%，人员禁入，须 JP-01 管理员卡手动启动。记入笔录。
+            wrongText: 纯氮手册写明氧气降到 3%、人员禁入，必须 JP-01 手动启动。用操作手册击穿“只是消毒”。
+            penalty: 1
+          - statement: c12_t1_s3
+            evidence: c12_launch_tape
+            reply:
+              - type: narration
+                text: >-
+                  《“速审之夜”直播回放》投影：页面标注“21:00 全程直播”，文件元数据创建时间却是 20:20；
+                  21:05 简片台上剪彩段落每 0.8 秒循环一次，共循环 13 次，脚下无真实影子，
+                  舞台侧边写着“全息预录·循环播放”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 20:20 就录好的“直播”，21:05 循环 13 次的全息剪彩。包打听，你在台下鼓的掌，
+                  是替一段 0.8 秒的录播鼓的。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 难怪！我说简总怎么按了十三次按钮，每次动作一模一样，连眨眼都不眨！
+                  21:05 他根本不在台上，他在楼上中控室！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：“速审之夜”为 20:20 预录，21:05 舞台简片系 0.8 秒循环全息画面。证人可以下去了。
+            wrongText: 回放文件创建于 20:20，21:05 的台上简片是 0.8 秒循环 13 次的全息预录。用直播回放击穿“一直在台上”。
+            penalty: 1
+      - type: narration
+        text: >-
+          秒切和阿播一同走上证人席。秒切手里攥着一只 0.8 秒计时器，指节发白；
+          阿播还穿着主持“速审之夜”的亮片西装，胸口别着“0.8 秒见证公正”的胸牌，只是话筒没开。
+      - type: dialogue
+        speaker: abo
+        emotion: smile
+        text: 审判长，观众朋友们——啊不，审判长，我是阿播。昨晚“速审之夜”全程直播，
+          简总在台上亲手按下 0.8 秒启动键，我亲眼所见，全场见证！
+      - type: dialogue
+        speaker: miaoqie
+        emotion: normal
+        text: 我可以作证。21:05 简总就在展厅台上剪彩，我在切片室隔着玻璃看得清清楚楚；
+          至于 13 条认罪切片，都是查审核官签字通过的，系统自动生成，没人改过。
+      - type: testimony
+        id: c12_t2
+        title: 秒切与阿播的证言 · 简总一直在台上剪彩
+        speaker: miaoqie
+        health: 4
+        consult: 两位证人都说 21:05 简片在台上、13 条切片经查帧签字通过。门禁记录、直播回放、哈希报告都能拆。
+        witnesses:
+          - { id: miaoqie, name: 秒切 }
+          - { id: abo, name: 阿播 }
+        statements:
+          - id: c12_t2_s1
+            speaker: miaoqie
+            witness: miaoqie
+            text: 21:05 简总在展厅台上按启动键，我在切片室隔着玻璃看得清清楚楚，他不可能去中控室！
+            hint: 门禁记录里，21:05:05 简片卡 JP-01 在哪里？秒切 21:05 又在哪个房间？
+            reactions:
+              - { speaker: abo, text: 对，我也看见了！简总就在台上，聚光灯照得清清楚楚！ }
+            press:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: sweat
+                text: 我、我真的看见了！切片室的玻璃正对展厅舞台，简总穿紫西装，金胸针很亮……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 玻璃正对舞台，可你当时戴着降噪耳机。你看见的到底是简总，还是全息投影？
+          - id: c12_t2_s2
+            speaker: abo
+            witness: abo
+            text: “速审之夜”是全程直播，21:05 我亲手把话筒递给简总，他一刀剪断彩带，全程没有预录！
+            hint: 回放文件是什么时候创建的？21:05 的画面循环了几次？舞台侧边写着什么？
+            reactions:
+              - { speaker: miaoqie, text: 阿播老师，您当时不是还夸简总“连眨眼都卡点”吗…… }
+            press:
+              - type: dialogue
+                speaker: abo
+                emotion: normal
+                text: 我做直播十几年，真唱真说真剪彩！观众的眼睛是雪亮的，那么多人在台下看着呢！
+              - type: dialogue
+                speaker: chenmo
+                text: 台下 30 个“随机市民”每人领了 800 块体验费。阿播，你的眼睛雪亮，那你的耳朵听见影子了吗？
+          - id: c12_t2_s3
+            speaker: miaoqie
+            witness: miaoqie
+            text: 13 条认罪切片都是查审核官亲自审核通过的，系统自动生成，我一条都没有改过！
+            hint: 哈希比对结果是多少？13 条切片的“我认罪”波形为什么完全相同？是谁下令剪的？
+            reactions:
+              - { speaker: abo, text: 秒切，你昨晚可不是这么说的…… }
+            press:
+              - type: dialogue
+                speaker: miaoqie
+                emotion: sweat
+                text: 我、我只负责按模板压时长。每一条留 0.8 秒，观众要的是高光，谁去看原片啊……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 哈希值可不会陪你看高光。13 条里，有哪一条的“我认罪”不是接上去的？
+        outro:
+          - type: dialogue
+            speaker: abo
+            emotion: sad
+            text: 审判长，我交代，昨晚的“直播”连我说话都是提前录好的。我以为自己在见证 0.8 秒公正，
+              其实只是给全息投影配了个真人声音。
+          - type: dialogue
+            speaker: miaoqie
+            emotion: sad
+            text: 审判长，我交出全部剪辑工程和原始时间线。那 13 条里每一条被剪掉的“不认罪”，
+              我都知道是谁说的……包括我自己不敢说的那句。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，《0.8 秒定罪学》作者图神。
+        rules:
+          - statement: c12_t2_s1
+            evidence: c12_pod_access
+            reply:
+              - type: narration
+                text: >-
+                  《切片交易所门禁与中控记录》投影：20:45 秒切进切片室，21:12 离开；
+                  21:05:05 简片卡 JP-01 打开中控室门，21:09:40 离开；
+                  同时段展厅“速审之夜”回放文件创建于 20:20，台上剪彩为全息循环。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 秒切，门禁写得清楚：21:05:05 简片在中控室，21:09:40 才离开。你在切片室看见的“简总”，
+                  是 20:20 就录好的全息投影。
+              - type: dialogue
+                speaker: miaoqie
+                emotion: shock
+                text: 全息……21:04 简总确实来切片室找过我，让我戴上降噪耳机，说“接下来一小时别出来”，
+                  我还以为他要给全城一个惊喜……原来他是去中控室！
+              - type: dialogue
+                speaker: abo
+                emotion: sweat
+                text: 等等，那我台上看见的简总也是全息？难怪他按按钮时手穿过了启动台！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：21:05:05 简片在中控室，秒切在切片室；展厅台上为全息预录。继续。
+            wrongText: 门禁显示 21:05:05 简片卡 JP-01 进中控室、21:09:40 出，秒切 20:45–21:12 在切片室。用门禁记录击穿。
+            penalty: 1
+          - statement: c12_t2_s2
+            evidence: c12_launch_tape
+            reply:
+              - type: narration
+                text: >-
+                  《“速审之夜”直播回放》投影：文件元数据创建于 20:20；
+                  21:05 简片剪彩片段每 0.8 秒循环 13 次，人物脚下无影子，舞台侧边标注“全息预录·循环播放”；
+                  21:05 台下鼓掌画面与 20:30 彩排素材一致。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 全程直播的文件 20:20 就生成了，21:05 的简总每 0.8 秒眨一次眼，共眨 13 次。
+                  阿播，你主持的不是直播，是大型录播回放。
+              - type: dialogue
+                speaker: abo
+                emotion: shock
+                text: 我、我昨晚戴的耳返里一直有人提示“看提词器，别抬头看影子”！我还以为是导播习惯……
+                  原来台上那个简总是全息，我对着空气递了话筒！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：“速审之夜”为 20:20 预录，21:05 剪彩为 0.8 秒全息循环。继续。
+            wrongText: 回放文件创建于 20:20，21:05 台上简片是 0.8 秒循环 13 次的全息预录。用直播回放击穿“全程直播”。
+            penalty: 1
+          - statement: c12_t2_s3
+            evidence: c12_hash_report
+            turnabout: C-R57
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 哈希比对报告写得清清楚楚：13 条认罪切片与原始母片 13/13 不符！
+                  老K原话是“你敢关灯，我就让全场看见”，被剪成 0.8 秒接上“我认罪”；
+                  董座“罪名成立”被剪成“认罪伏法”；13 条“我认罪”波形完全相同，全来自同一段素材！
+              - type: narration
+                text: >-
+                  哈希报告投影：13 条切片差异率 100%；“我认罪”音轨波形完全一致。
+                  并排投影切片生成日志：21:11:20 账号 JP-01 生成“第 14 号·查帧认罪切片”，
+                  素材来源“培训录像/查帧/我认帧不认人.mp4”，晚于查帧死亡时间 21:09:10。
+              - type: dialogue
+                speaker: miaoqie
+                emotion: shock
+                text: 我招了！13 条都是我剪的，是简总让我剪的！他说把翻供全剪掉，每条只留 0.8 秒，
+                  后面统一接“我认罪”，再接上字幕，观众根本看不出来！我剪了 13 个通宵……
+              - type: dialogue
+                speaker: chenmo
+                text: 所以查帧 20:40 提交全部退片，卡死了简总的 2 亿估值和 5000 万追加投资。
+                  简总，你剪掉别人的“不认罪”，最后剪到自己头上。
+              - type: dialogue
+                speaker: miaoqie
+                emotion: sad
+                text: 查审核官昨天下午发现哈希不对，说今天听证会要公开原始母片。简总笑着说“他会改主意的”……
+                  我没想到他说的“改主意”，是让查审核官永远改不了口。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 条认罪切片系人为伪剪，秒切受简片指使；查帧死亡前已提交全部退片意见。记入笔录。
+            wrongText: 哈希报告显示 13 条切片与母片 13/13 不符，秒切受简片指使剪掉翻供。用哈希比对报告击穿“没改过”。
+            penalty: 1
+      - type: narration
+        text: >-
+          图神抱着新书走上证人席，书封上“0.8 秒看完十年庭审，一眼定罪”的烫金字在灯下反光。
+          他特意把书翻到第 3 页，举给速审员席看，像上次在终审庭举《证据图鉴》一样。
+      - type: dialogue
+        speaker: tushen
+        emotion: smile
+        text: 审判长，这本《0.8 秒定罪学》收录的 13 条认罪切片全是庭审原话，绝对真实，读者可以放心购买。
+      - type: testimony
+        id: c12_t3
+        title: 图神的证言 · 每一条都是 0.8 秒真相
+        speaker: tushen
+        health: 4
+        consult: 图神说切片是原话、个人出版无利益、速审员随机抽签。切片清单、出版合同、观众劳务表都能拆。
+        statements:
+          - id: c12_t3_s1
+            speaker: tushen
+            text: 书里 13 条认罪切片都是庭审原话，老K、董座、郑播都亲口说过“我认罪”，没有剪辑！
+            hint: 13 条切片的“我认罪”波形有什么问题？清单上查帧批注了什么？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 我是作者，只负责把 0.8 秒高光整理成文字。视频里他们明明都说了“我认罪”，读者都看见了。
+              - type: dialogue
+                speaker: chenmo
+                text: 读者看见的是你们拼上去的字幕。13 个人说“我认罪”的波形一模一样，连呼吸都一样，你写书不查波形？
+          - id: c12_t3_s2
+            speaker: tushen
+            text: 《0.8 秒定罪学》是我个人学术整理，和秒看科技没有任何利益关系！
+            hint: 出版合同上出版方是谁？图神拿多少版税、多少“首席荐书官”费？预售多少册？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 我只是个作者，版权页写得很清楚，出版社给稿费，天经地义。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 版权页写得很清楚：出版方秒看科技，版税 25%，另收 30 万“首席荐书官”费，预售 30 万册。
+          - id: c12_t3_s3
+            speaker: tushen
+            text: 速审之夜现场的“随机市民”都是公开抽签选出来的，绝对没人拿钱！
+            hint: 观众劳务表上 30 名“随机市民”各领了多少钱？要求喊几次“公正”？
+            press:
+              - type: dialogue
+                speaker: tushen
+                emotion: normal
+                text: 书里第 9 页写得很清楚，速审员从公开报名市民中随机抽取，代表人民眼光。
+              - type: dialogue
+                speaker: chenmo
+                text: 代表人民眼光，还是代表每人 800 块的体验费？劳务表上可都签了名。
+        outro:
+          - type: dialogue
+            speaker: tushen
+            emotion: sad
+            text: 审判长，我自愿召回全部样书……这次连“一眼定罪”四个字都抠掉。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，受托复核速审账目的精算师算盘。
+        rules:
+          - statement: c12_t3_s1
+            evidence: c12_fake_clips
+            reply:
+              - type: narration
+                text: >-
+                  《13 条认罪切片清单》投影：13 条音轨尾部“我认罪”波形完全一致，连呼吸停顿都相同；
+                  清单首页查帧红笔批注“全部剪反，原话都没有‘认罪’”，末页写“全部退片”。
+                  并排投影哈希报告：老K原话“你敢关灯，我就让全场看见”、董座“罪名成立”均被剪反。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 老K用最后一口气说“你敢关灯，我就让全场看见”，被你们剪成 0.8 秒“我认罪”；
+                  董座“罪名成立”被剪成“认罪伏法”。图神，这叫原话？
+              - type: dialogue
+                speaker: tushen
+                emotion: shock
+                text: 我、我看的是秒看科技给的“审查版切片”，他们说字幕是系统自动识别……我以为系统不会骗人！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 条切片“我认罪”波形完全一致，查帧批注全部剪反；图鉴内容与母片不符。继续。
+            wrongText: 13 条切片“我认罪”波形完全相同，查帧批注“全部剪反”。用 13 条认罪切片清单击穿“都是原话”。
+            penalty: 1
+          - statement: c12_t3_s2
+            evidence: c12_bestseller_deal
+            reply:
+              - type: narration
+                text: >-
+                  《0.8 秒定罪学出版合同》投影：出版方秒看科技，作者图神，版税 25%，预售 30 万册；
+                  另约定 30 万元“首席荐书官”推广费；附件要求内容“以 13 条认罪切片及速审系统说明为准，
+                  不得引用原始母片”。
+              - type: dialogue
+                speaker: chenmo
+                text: 个人学术整理，出版方是被告公司；不沾利益，版税 25% 加 30 万荐书费。图神，你的学术还挺会绑定销售。
+              - type: dialogue
+                speaker: tushen
+                emotion: sweat
+                text: 是简片找我的！他说只要书卖得好，就能证明 0.8 秒速审是“观众爱看的真相”，
+                  听证会上也有说服力……我、我只是想再当一次畅销书作家。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：图鉴由秒看科技出版，图神收取 25% 版税及 30 万元荐书费，须以认罪切片为准。记入笔录。
+            wrongText: 出版合同写明出版方秒看科技、版税 25%、30 万荐书费、预售 30 万册。用出版合同击穿“个人整理无利益”。
+            penalty: 1
+          - statement: c12_t3_s3
+            evidence: c12_audience_payroll
+            reply:
+              - type: narration
+                text: >-
+                  《“速审之夜”观众劳务表》投影：30 名“随机市民”各领 800 元“速审体验费”，
+                  要求按导演手势鼓掌、统一点头、喊“公正”不少于 18 次；体验员阿梗另领 800 元“笑点测试费”；
+                  审批人简片。备注：“速审观察员从本名单中随机抽取。”
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 30 个随机市民，每人 800 块，喊 18 次公正，连鼓掌都按导演手势。图神，你书里写的“人民眼光”是批发价。
+              - type: dialogue
+                speaker: tushen
+                emotion: sad
+                text: 我拿了 30 万荐书费，还替他们写“随机抽取”……我卖的不是书，是给 0.8 秒伪剪贴金的广告册。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：速审之夜 30 名“随机市民”各领 800 元体验费，审批人简片，速审员从名单中抽取。记入笔录。
+            wrongText: 观众劳务表显示 30 名“随机市民”各领 800 元、喊“公正”18 次，阿梗也领 800 元。用劳务表击穿“没人拿钱”。
+            penalty: 1
+      - type: narration
+        text: >-
+          算盘抱着一只贴满标签的计算器走上证人席，先按了三下归零，又抬头看了一眼简片。
+          简片没有看他，只低头理了理袖口。
+      - type: dialogue
+        speaker: suanpan
+        emotion: smug
+        text: 审判长，我是受托复核“0.8 秒速审”账目的精算师算盘。速审是纯公益普法项目，
+          秒看科技只收一点软件维护费，没有广告收入，没有推广收费，更没有上市对赌。
+      - type: testimony
+        id: c12_t4
+        title: 算盘的证言 · 速审是公益不赚钱
+        speaker: suanpan
+        health: 4
+        consult: 算盘说速审纯公益、无推广收费、无上市对赌、查帧审核只是走流程。全国推广意向书、对赌协议、退片意见书都能拆。
+        statements:
+          - id: c12_t4_s1
+            speaker: suanpan
+            text: “0.8 秒速审”是纯公益普法，秒看科技一分钱收入都没有，每案只收 8 角打印费！
+            hint: 全国推广意向书里首站多少案？每案收费多少？全国推广后预计年服务费多少？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 公益项目嘛，收 8 角钱也就是纸墨成本。我们算盘从来只打小数字，账本干净得很。
+              - type: dialogue
+                speaker: chenmo
+                text: 8 角？算盘，你那台计算器是不是又把小数点往左挪了三位？
+          - id: c12_t4_s2
+            speaker: suanpan
+            text: 速审系统上线后只收一点软件服务费，没有任何上市对赌，更不会按定罪率拿投资！
+            hint: 上市对赌协议里估值多少？定罪率要求多少？达标后金主追加多少？简片个人分多少？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 投资人的钱是看好司法科技，属于正常股权投资，哪能叫对赌……我们只做账，不赌钱。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不赌钱？估值 2 亿、追加 5000 万、个人拿 30%，算盘，你这叫不赌？
+          - id: c12_t4_s3
+            speaker: suanpan
+            text: 查帧的审核只是走流程，不管他签不签字，速审都会照常上线，不会影响任何合同！
+            hint: 查帧 20:40 的审核意见结论是什么？抄送回执上简片与金主写了什么？
+            press:
+              - type: dialogue
+                speaker: suanpan
+                emotion: normal
+                text: 审核官就是盖个章，哪有审核官能卡住 2 亿项目的？简总说查帧最识大体，一定会签的。
+              - type: dialogue
+                speaker: chenmo
+                text: 查帧确实“识大体”——20:40 他签的是“全部退片、暂停上线”，没签你们的 2 亿。
+        outro:
+          - type: dialogue
+            speaker: suanpan
+            emotion: sweat
+            text: 审判长，我自愿重新核算速审项目全部账目。这次我把小数点放回原位：
+              每案 800 元、全国 2 亿、简总个人 30%，还有一条查帧的命。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，投资方金主。
+        rules:
+          - statement: c12_t4_s1
+            evidence: c12_launch_contract
+            turnabout: C-R59
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 《0.8 秒速审系统全国推广意向书》写得清清楚楚：首站回声市 5000 件案件，
+                  每案收费 800 元，合计 400 万元；全国推广后预计年服务费 2 亿元！
+                  第 0.8 条还要求首例速审在 3 月 15 日形成有罪示范，并由查帧签字确认！
+              - type: narration
+                text: >-
+                  推广意向书投影：首站 5000 案、每案 800 元；全国推广预计年服务费 2 亿元；
+                  第 0.8 条约定审核未通过则合同终止、乙方双倍返还前期服务费；乙方签字简片。
+              - type: dialogue
+                speaker: chenmo
+                text: 原来不是公益，是每案 800 元、首站 400 万、全国 2 亿的生意；有罪示范还是合同条款。
+                  你们把判决书当产品说明书卖，还把“有罪”写成了收款条件。
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 每、每案 800 元？简总给我的账本只写了“速审打印耗材 8 角”……
+                  他让我把小数点往左挪了三位，说这样报表看起来“更公益”！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：速审项目首站 5000 案、每案 800 元，全国推广预计年服务费 2 亿元。记入笔录。
+            wrongText: 推广意见书写明首站 5000 案、每案 800 元、全国预计年服务费 2 亿，并要求有罪示范。用推广意向书击穿“公益只收 8 角”。
+            penalty: 1
+          - statement: c12_t4_s2
+            evidence: c12_futures_contract
+            reply:
+              - type: narration
+                text: >-
+                  《速审系统上市对赌协议》投影：投前估值 2 亿元；3 个月内定罪率达 99% 并完成全国推广，
+                  金主追加投资 5000 万元，简片个人获得追加部分 30% 的股权奖励；因审核不通过暂停则估值归零。
+                  附注：“查帧的最终审核意见为本次上市前置条件。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 99% 定罪率、追加 5000 万、简片个人 30%。一份叫“速审”的系统，先给有罪率定了 KPI。
+              - type: dialogue
+                speaker: suanpan
+                emotion: sweat
+                text: 我、我只按“平台服务费”做账，那 5000 万追加和 30% 股权奖励，简总说是“技术入股的正常溢价”……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：对赌协议约定 3 个月定罪率 99%、金主追加 5000 万、简片个人获 30% 股权奖励。记入笔录。
+            wrongText: 对赌协议写明估值 2 亿、定罪率 99%、追加 5000 万、简片个人 30%。用对赌协议击穿“没有对赌”。
+            penalty: 1
+          - statement: c12_t4_s3
+            evidence: c12_audit_notice
+            reply:
+              - type: narration
+                text: >-
+                  《查帧的退片审核意见书》投影：20:40 提交，结论“13 条认罪切片与母片全部不符，全部退片；
+                  速审系统暂停上线；3 月 15 日听证会当庭播放原始母片”；抄送简片、金主、市公共提速办公室。
+                  简片回执手写“明早之前，必须让审核意见撤回”；金主回复“按合同处理”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 查帧一退片，合同自动终止、对赌估值归零、5000 万追加没了、简总 30% 也没了。
+                  算盘，你现在还觉得他的审核只是“走流程”？
+              - type: dialogue
+                speaker: suanpan
+                emotion: shock
+                text: 全部退片……那简总昨晚急得在办公室转圈，不是在准备听证会，是在算损失多少钱！
+                  我算明白了：查帧那份退片意见，值 2 亿，也值一条命。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧退片意见将导致推广合同终止、对赌估值归零，简片具有重大利益冲突。记入笔录。
+            wrongText: 查帧意见书为“全部退片、暂停上线、公开母片”，简片回执“必须撤回”、金主“按合同处理”。用退片意见书击穿。
+            penalty: 1
+      - type: narration
+        text: >-
+          金主走上证人席时，旁听席有人小声喊了一句“速审教父”。他整了整领带，笑得像在敲钟仪式上。
+      - type: dialogue
+        speaker: jinzhu
+        emotion: smile
+        text: 审判长，我只是个看好司法提速的投资人。听说回声市要推 0.8 秒速审，我投了点钱支持科技创新，
+          不图回报，更不可能跟什么杀人案扯上关系。
+      - type: testimony
+        id: c12_t5
+        title: 金主的证言 · 只投了一点公益创新
+        speaker: jinzhu
+        health: 4
+        consult: 金主说只投公益创新、不考核定罪率、不认识查帧。对赌协议、推广意向书、退片意见书都能拆。
+        statements:
+          - id: c12_t5_s1
+            speaker: jinzhu
+            text: 我投的那点钱只是支持司法提速，绝对没有和速审的定罪率挂钩！
+            hint: 对赌协议里投前估值多少？要求定罪率达到多少？达标后追加多少？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 我看中的是回声市法院的公正品牌，投点钱做公益，赚不赚钱无所谓。
+              - type: dialogue
+                speaker: chenmo
+                text: 无所谓？协议写着 99% 定罪率才追加 5000 万，金主，你的“无所谓”数字挺具体。
+          - id: c12_t5_s2
+            speaker: jinzhu
+            text: 我从没要求简片在首例听证会前做到 100% 定罪，更没给他任何压力！
+            hint: 推广意向书第 0.8 条对首例速审的时间与结果怎么约定？审核不通过会怎样？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 我只管投钱，具体案子怎么办、首例什么时候开庭，都是简片和法院安排的。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 合同第 0.8 条连“3 月 15 日形成有罪示范”都写好了，你管这叫没要求？
+          - id: c12_t5_s3
+            speaker: jinzhu
+            text: 我根本不认识查帧，也不知道他昨晚提交了退片意见，更没说过“按合同处理”！
+            hint: 查帧的退片意见书抄送给了谁？金主在回执上回复了什么？
+            press:
+              - type: dialogue
+                speaker: jinzhu
+                emotion: normal
+                text: 一个银行审核官而已，我身家上百亿，怎么可能去管他退不退片？
+              - type: dialogue
+                speaker: chenmo
+                text: 上百亿的身家，回执上四个字“按合同处理”，签收时间 20:42。金主，你管这叫不认识？
+        outro:
+          - type: dialogue
+            speaker: jinzhu
+            emotion: sad
+            text: 我可以撤回全部投资……但“解决审核问题”真的只是商业用语，我没让他解决人啊。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，速看传媒内容负责人总编。
+        rules:
+          - statement: c12_t5_s1
+            evidence: c12_futures_contract
+            reply:
+              - type: narration
+                text: >-
+                  《速审系统上市对赌协议》投影：投前估值 2 亿元；3 个月内定罪率达 99% 并全国推广，
+                  金主追加 5000 万元，简片个人获 30% 股权奖励；若因审核不通过暂停，投资方有权 0 元回购。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 99% 定罪率，不是 99% 破案率、不是 99% 准确率，是定罪率。金主，你投的不是司法，是定罪产能。
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 那是投资条款！定罪率高说明效率高，说明速审系统好用，我追加投资有什么错？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：金主以 99% 定罪率为条件追加 5000 万投资。记入笔录。
+            wrongText: 对赌协议写明估值 2 亿、定罪率 99%、追加 5000 万、简片 30%。用对赌协议击穿“与定罪率无关”。
+            penalty: 1
+          - statement: c12_t5_s2
+            evidence: c12_launch_contract
+            reply:
+              - type: narration
+                text: >-
+                  《全国推广意向书》第 0.8 条投影：首例速审须于 3 月 15 日听证会上形成有罪示范，
+                  并由查帧签字确认；审核未通过则合同终止，乙方双倍返还前期服务费；乙方代表简片。
+              - type: dialogue
+                speaker: chenmo
+                text: 合同里写着“有罪示范”，还写着“查帧签字”。金主，你投的 5000 万，是买有罪，还是买示范？
+              - type: dialogue
+                speaker: jinzhu
+                emotion: shock
+                text: “有罪示范”是简片拟的措辞！我只说听证会前要看到一个能证明速审好用的结果……
+                  没想到他把“有罪”直接写进合同。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：推广意向书要求 3 月 15 日形成有罪示范并由查帧签字，审核未通过则合同终止。记入笔录。
+            wrongText: 推广意向书第 0.8 条要求 3 月 15 日形成有罪示范、查帧签字，审核不过合同终止。用推广意向书击穿“没给压力”。
+            penalty: 1
+          - statement: c12_t5_s3
+            evidence: c12_audit_notice
+            reply:
+              - type: narration
+                text: >-
+                  《查帧的退片审核意见书》投影：20:40 提交，抄送简片、金主、市公共提速办公室。
+                  简片回执手写“明早之前，必须让审核意见撤回”；金主回复“按合同处理”，签收时间 20:42。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 20:42，查帧刚提交退片两分钟，你就回复“按合同处理”。金主，你按的是哪条合同？
+                  是“审核不过就 0 元回购”，还是“让查帧永远撤回”？
+              - type: dialogue
+                speaker: jinzhu
+                emotion: sweat
+                text: 我、我说的“按合同处理”是让简片走复核程序，不是让他杀人！我给简片发消息说“解决审核问题”，
+                  谁知道他理解成解决审核官！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：金主 20:42 签收退片意见并回复“按合同处理”，其是否参与共谋另行调查。记入笔录。
+            wrongText: 退片意见书抄送金主，金主 20:42 回复“按合同处理”。用退片意见书击穿“不认识查帧、不知道退片”。
+            penalty: 1
+      - type: narration
+        text: >-
+          总编抱着一摞“速审之夜”台本走上证人席，领带松了一半。他昨天还在切片交易所指挥直播，
+          今天手里的台本已经卷成了筒。
+      - type: dialogue
+        speaker: editor
+        emotion: normal
+        text: 审判长，我是“速审之夜”的内容负责人总编。昨晚的节目全程直播，简总在台上剪彩，阿播现场主持，
+          所有认罪切片都是庭审原声，我们一帧都没有改过。
+      - type: testimony
+        id: c12_t6
+        title: 总编的证言 · 速审之夜全程直播
+        speaker: editor
+        health: 4
+        consult: 总编说速审之夜是直播、认罪切片是原声、没有预写判决。直播回放、第 14 号切片、预写判决书都能拆。
+        statements:
+          - id: c12_t6_s1
+            speaker: editor
+            text: “速审之夜”是全程直播，21:05 简总在台上剪彩的镜头一帧没剪，连影子都是真的！
+            hint: 回放文件创建于几点？21:05 的剪彩片段循环了几次？舞台侧边的小字写着什么？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 直播就是直播，我们做内容的，最讲究“真听真看真感受”，怎么可能拿预录骗观众？
+              - type: dialogue
+                speaker: chenmo
+                text: 真听真看？那你说说，为什么简总脚下的影子比他的动作晚 0.8 秒？
+          - id: c12_t6_s2
+            speaker: editor
+            text: 宣传片里的认罪切片都是庭审原声，尤其是第 14 号查帧认罪切片，是查帧本人亲口录的！
+            hint: 第 14 号切片的素材来源是什么？生成时间比查帧死亡时间早还是晚？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 查帧那段视频我亲眼看过，他低着头说“我认罪”，背景还是庭审记忆银行的培训室，绝对真人的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 培训室是真的，人也是真的，可他说的是“我认帧，不认人”，你们把后半句剪成了“认罪”。
+          - id: c12_t6_s3
+            speaker: editor
+            text: 0.8 秒速审节目从不提前拿判决书，观众看到的每一份判决都是法官当庭宣判的！
+            hint: 13 份预写判决书创建于哪天？比首例听证会早多少天？法官签名栏是空的吗？
+            press:
+              - type: dialogue
+                speaker: editor
+                emotion: normal
+                text: 我们只做节目，判决是法院系统的事。速审嘛，就是现场看切片、现场出结果，哪有什么预写？
+              - type: dialogue
+                speaker: chenmo
+                text: 现场出结果？2 月 12 日就把 3 月 15 日的判决书写好了，总编，你们的“现场”提前了一个月。
+        outro:
+          - type: dialogue
+            speaker: editor
+            emotion: sad
+            text: 审判长，我交出“速审之夜”全部原始素材。我做了半辈子直播，今天才明白：
+              最该被切掉的不是长度，是把人剪成 0.8 秒的那把刀。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            fx: gavel
+            text: 今天庭审到此结束。明天继续审理体验舱纯氮模式、查帧最后 0.8 秒与被告简片的直接责任。休庭！
+        rules:
+          - statement: c12_t6_s1
+            evidence: c12_launch_tape
+            reply:
+              - type: narration
+                text: >-
+                  《“速审之夜”直播回放》投影：文件元数据创建时间 20:20，页面却标注“21:00 全程直播”；
+                  21:05 剪彩镜头每 0.8 秒循环一次，共 13 次，人物脚下无真实影子；
+                  舞台侧边标注“全息预录·循环播放”；台下鼓掌画面来自 20:30 彩排素材。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 20:20 就做好的“直播”，21:05 的简总循环了 13 次，连影子都没跟上。总编，你这“一帧没剪”，
+                  是根本没拍。
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 是简总让我用全息预录的！他说真人在台上剪彩太慢，21:05 他要去“处理一个审核问题”，
+                  让全息影像顶一下，观众看不出来……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：“速审之夜”系 20:20 预录，21:05 剪彩为全息循环，总编知悉并执行。记入笔录。
+            wrongText: 回放文件创建于 20:20，21:05 剪彩为 0.8 秒循环 13 次的全息预录，侧边标注“全息预录·循环播放”。用直播回放击穿“全程直播”。
+            penalty: 1
+          - statement: c12_t6_s2
+            evidence: c12_confession_slice
+            reply:
+              - type: narration
+                text: >-
+                  《查帧认罪切片》投影：时长 0.8 秒，素材来源“庭审记忆银行培训录像·查帧：我认帧，不认人”，
+                  剪辑点把“认帧，不认人”拼成“认罪”；生成时间 21:11:20，晚于死亡时间 21:09:10；
+                  导出账号 JP-01，水印“0.8 秒速审·第 14 号认罪切片”。
+              - type: dialogue
+                speaker: chenmo
+                text: 查帧 21:09:10 死亡，这段“亲口认罪”21:11:20 才生成。总编，你们的第 14 号切片是招魂剪出来的？
+              - type: dialogue
+                speaker: editor
+                emotion: shock
+                text: 我、我只知道它排在“3 月 15 日开庭包”里！简总说查帧已经“同意认罪”，让系统自动生成切片，
+                  我没想到素材是培训录像……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 14 号查帧认罪切片系死后伪造，素材来自旧培训录像“我认帧，不认人”。记入笔录。
+            wrongText: 第 14 号切片由培训录像“我认帧，不认人”剪成“认罪”，生成于 21:11:20，晚于死亡 21:09:10。用认罪切片击穿。
+            penalty: 1
+          - statement: c12_t6_s3
+            evidence: c12_prewritten_verdicts
+            reply:
+              - type: narration
+                text: >-
+                  《13 份预写判决书》投影：全部创建于 2 月 12 日，比首例听证会早 31 天，结论清一色
+                  “认罪成立，速审通过”，法官签名栏空白，生成账号 SV-01，审核账号 JP-01；
+                  第 14 份标题“查帧伪证案”，判决日期 3 月 15 日 10:00。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 13 份判决提前 31 天写好，第 14 份连查帧的伪证案都提前判了。总编，你们的“当庭宣判”
+                  是把宣判日期当开机日期排的吧？
+              - type: dialogue
+                speaker: editor
+                emotion: sad
+                text: 是简总让我把“开庭包”做进速审之夜的！他说先让速审员看 0.8 秒认罪切片，再看法官签字，
+                  观众只记得高光，没人会去查判决是什么时候写的……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 份速审判决书均于 2 月 12 日预写，早于听证会 31 天，审核账号 JP-01。记入笔录。
+            wrongText: 13 份判决书全部创建于 2 月 12 日，比听证会早 31 天，法官签名栏空白，审核 JP-01。用预写判决书击穿“当庭宣判”。
+            penalty: 1
+      - type: narration
+        text: >-
+          法槌落下，速审员席上的十把转椅同时转向被告席。简片站起来，胸前的“速审之父”胸针歪了一角，
+          他抬手扶正，朝旁听席露出一个仍像广告片的笑。小柯抱紧怀里的“小K”人偶服，低声说：
+          “查帧叔叔，再等一晚。明天让你的最后 0.8 秒把他们的 0.8 秒切开。”
+      - type: goto
+        scene: c12_trial_day2
+  - id: c12_trial_day2
+    title: 第十二章·0.8 秒速审听证第 2 天：最后 0.8 秒
+    background: bg_c12_fast_court
+    day: 21
+    location: 回声市·0.8 秒速审法庭
+    music: trial_tension
+    turnabout: C-R60
+    steps:
+      - type: narration
+        text: >-
+          【第十二章·0.8 秒速审听证第 2 天】3 月 16 日 09:00，速审法庭再次开庭。
+          旁听区比昨天更挤，连过道都站满了人；大屏上的“每案 0.8 秒，公正看得见”已经撤下，
+          只剩一行停机的灰字。简片换了一枚更小的“速审之父”胸针，站在被告席后整理袖口，
+          像一位准备发布新产品的 CEO。麦秆把查帧的审核记录仪芯片放在证物台正中央，
+          旁边依次排开 JP-01 管理员卡、13 条认罪切片清单与一枚写着“未剪辑”的封条袋。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 继续开庭。昨天本庭已确认 13 条认罪切片系伪剪、13 份判决系提前预写；
+          今天重点审理查帧在速审体验舱内的死亡经过与被告简片的直接责任。传第一位证人，体验舱操作员小录。
+      - type: narration
+        text: >-
+          小录走上证人席，工牌还挂在胸前，手指不停搓着衣角。他先看了一眼简片，又迅速低下头，
+          声音比昨天在体验舱门口时还轻。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: sweat
+        text: 审判长，我是体验舱操作员小录。昨晚……不，3 月 14 日晚，纯氮静音模式都是自动运行，
+          我在切片室调设备，中控室没人动过。查帧审核官是加班心梗，急救 21:40 宣布死亡，跟体验舱没关系。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 小录，别急着把简总教你的话背完。先说说，纯氮模式到底有没有“自动启动”这回事？
+      - type: testimony
+        id: c12_t7
+        title: 小录的证言 · 纯氮模式自己会开
+        speaker: xiaolu
+        health: 4
+        consult: 小录说纯氮自动运行、判决当天生成、查帧 21:40 心梗。中控室照片、预写判决书、急救记录都能拆。
+        statements:
+          - id: c12_t7_s1
+            speaker: xiaolu
+            text: 体验舱的纯氮模式是自动防雾程序，到点自己启动；我在切片室调设备，中控室根本没人动过！
+            hint: 中控室照片里自动/手动拨钮在什么档？操作卡是谁、指纹验证了吗？咖啡杯贴着谁的标签？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 纯氮模式都是系统定时开，我们操作员只要在切片室看屏幕就行，中控台平时没人碰的。
+              - type: dialogue
+                speaker: chenmo
+                text: 没人碰？那中控台屏幕上的“手动模式”是谁拨过去的，咖啡杯又是谁放在读卡器边的？
+          - id: c12_t7_s2
+            speaker: xiaolu
+            text: 0.8 秒速审的 13 份判决都是 3 月 15 日开庭当天系统自动生成、法官当庭签的；查帧也自愿认罪辞职了！
+            hint: 13 份预写判决书创建于哪天？比首例听证会早多少天？法官签名栏是空的吗？查帧认罪切片与辞职信是什么时候生成的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 速审系统就是看 0.8 秒切片、当庭出判决，法官坐在屏幕前点确认，几分钟就结一案，
+                  哪有什么提前写好的判决书？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 几分钟结一案？可系统文件夹里那 13 份判决书，创建日期比听证会早了整整一个月。
+          - id: c12_t7_s3
+            speaker: xiaolu
+            text: 查帧是 3 月 14 日 21:40 在体验舱突发心梗去世的，急救记录写得明明白白，跟纯氮模式没关系！
+            hint: 急救记录里几点接警、几点到场、几点宣布死亡？“现场环境检测”栏填了什么？报警人是谁、他说了什么？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 急救医生亲口说心梗，21:40 宣布死亡，我们全馆都听见了。查审核官最近天天熬夜审片……
+              - type: dialogue
+                speaker: chenmo
+                text: 急救医生说他心梗，可急救记录的“现场环境检测”栏怎么是空的？连氧浓度都没测，就写了“空气正常”。
+        rules:
+          - statement: c12_t7_s1
+            evidence: c12_console_photo
+            reply:
+              - type: narration
+                text: >-
+                  中控室现场照片投影：中控台主屏显示“纯氮静音模式 02:00”，旁边“自动/手动”拨钮处于
+                  HAND（手动）档；操作日志窗口写着“操作卡 JP-01、指纹已验证、操作员简片”；
+                  读卡器旁放着半杯还温的咖啡，杯身贴“简总专用”标签；地面有一小段被剪断的氮气软管，
+                  接口缠着同批次绝缘胶带。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 小录，纯氮模式根本没有自动定时入口，必须插入管理员卡 JP-01 并验证指纹手动启动。
+                  照片里拨在 HAND 档，操作员简片，旁边那杯咖啡还是温的。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 手、手动档？我 20:45 进切片室前，简总确实说要去中控室“测试一下模式”，
+                  让我别锁二楼门……我以为只是普通测试，他平时总说设备不会伤人……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：纯氮静音模式处于 HAND 手动档，由 JP-01 管理员卡验证指纹启动，操作员简片。记入笔录。
+            wrongText: 中控室照片显示拨钮在 HAND 手动档、操作卡 JP-01、指纹已验证、操作员简片，旁有“简总专用”温咖啡。用现场照片击穿“自动运行、没人动过”。
+            penalty: 1
+          - statement: c12_t7_s2
+            evidence: c12_prewritten_verdicts
+            turnabout: C-R58
+            reply:
+              - type: narration
+                text: >-
+                  《13 份预写判决书》投影：全部创建于 2 月 12 日，比 3 月 15 日首例听证会早 31 天；
+                  每份结论清一色“被告人认罪成立，速审通过”，刑期栏已按“0.8 秒认罪切片”自动填充，
+                  法官签名栏全部空白；生成账号“秒切系统 SV-01”，审核账号“JP-01（简片）”。
+                  第 14 份预写判决书标题为“查帧伪证案”，判决日期 3 月 15 日 10:00。
+              - type: narration
+                text: >-
+                  《0.8 秒速审规则》并排投影：第 1 条只采 0.8 秒认罪切片；第 2 条速审员与法官只观看切片，
+                  不得要求播放原片；第 3 条系统应于开庭前推送“推荐判决”，法官应在开庭前完成签阅；
+                  第 4 条被告人当庭翻供的，以切片中的认罪表述为准。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 简片，这就是你的“速审”：2 月 12 日就把 3 月 15 日的 13 份判决写好了，法官签名栏全是空的；
+                  规则还不许播原片、逼法官提前签推荐判决。查帧 21:09:10 死亡，21:11:20 才被从旧培训录像
+                  “我认帧，不认人”剪出“认罪切片”，21:12:10 又打印出伪造的认罪辞职信！
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 原来“0.8 秒速审”不是审得快，是审得早——早了一个月。查帧也不是自愿认罪，
+                  是死了以后被你们剪成认罪、被你们打印成辞职。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 我、我见过那些“推荐判决”！系统一个月前就推给法官了，简总说那只是草稿，签名栏以后再补。
+                  查帧的认罪切片……21:11 我在切片室听见简总在走廊里说“把培训录像那两个字接上”……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 份速审判决书均于 2 月 12 日预写，早于听证会 31 天，审核账号 JP-01；
+                  查帧认罪切片与辞职信均系死后伪造。记入笔录。
+            wrongText: 预写判决书全部创建于 2 月 12 日、早于听证会 31 天、法官签名栏空白、审核 JP-01；速审规则禁止播原片、要求提前签推荐判决。用预写判决书击穿“当天生成”。
+            penalty: 1
+          - statement: c12_t7_s3
+            evidence: c12_ems_log
+            reply:
+              - type: narration
+                text: >-
+                  《急救出车与初检记录》投影：3 月 14 日 21:20 接警，21:22 到达切片交易所一楼体验舱；
+                  现场查帧已无自主呼吸，21:40 宣布死亡，初检结论“心源性猝死”。
+                  “现场环境检测”一栏为空白，仅手写“空气正常”，无氧浓度、一氧化碳与有毒气体检测数值。
+                  随车记录写明：报警人简片称“他最近天天熬夜，可能是心梗”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 21:20 才接警，21:22 到场，21:40 宣布死亡；空气检测空白，只写“空气正常”。
+                  小录，纯氮模式把氧气降到 3%，你们却连测都没测，就把死因写成熬夜心梗？
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 是简总……简总让我们先别测空气，说“空气正常写上去就行，别耽误听证会”；
+                  21:20 包队长打开舱门时，查审核官已经没气了，简总还让我们别动现场，先等急救。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：急救 21:20 接警、21:22 到场，现场空气未检测，报警人简片引导初检为熬夜心梗。记入笔录。
+            wrongText: 急救记录 21:20 接警、21:22 到场、21:40 宣布死亡，“现场环境检测”栏空白仅写“空气正常”，报警人简片称“熬夜心梗”。用急救记录击穿“心梗与体验舱无关”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: sad
+            text: 审判长，我交代。那天 20:45 我进切片室，一直调到 21:12 才出来；21:04 简总来切片室让秒切戴降噪耳机，
+              说“接下来一小时别出来”，还让我也待在切片室别上楼。我以为他要准备惊喜，原来他是在准备死门。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 证人可以下去了。传下一位证人，查帧的义女、实习生小柯。
+      - type: narration
+        text: >-
+          小柯抱着一只透明证物盒走上证人席，盒里放着查帧的旧工牌与那张写有“我认帧，不认人”的便签。
+          她没有穿“小K”人偶服，声音却比任何时候都稳。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 审判长，我是小柯。查帧叔叔是庭审记忆银行首席审核官，也是把我带进记忆银行的人。
+          他昨晚只是例行审核，什么都没发现，更没说过“别信 0.8 秒”。
+      - type: testimony
+        id: c12_t8
+        title: 小柯的证言 · 查帧只是例行审核
+        speaker: xiaoke
+        health: 4
+        consult: 小柯说查帧只是例行审核、13 条切片是本人认罪、辞职信是自愿。语音备忘录、哈希报告、伪造辞职信都能拆。
+        statements:
+          - id: c12_t8_s1
+            speaker: xiaoke
+            text: 查帧叔叔昨晚只是例行审核，他什么都没发现，也没说过“别信 0.8 秒”，更没提过什么纯氮模式！
+            hint: 查帧 20:55 的语音备忘录里说了什么？13 条认罪切片是什么？他让找谁、先查什么？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: normal
+                text: 查帧叔叔一向温和，他跟我说“晚上审完片就回家”，没说过一句奇怪的话，也没留什么遗言……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 小柯，他 20:55 的确留了一段话，只是不是留给你一个人，是留给整个听证会的。
+          - id: c12_t8_s2
+            speaker: xiaoke
+            text: 13 条认罪切片都是老K、董座、郑播他们亲口认的罪，查帧叔叔只是按规矩审核，他们没有一个人被冤枉！
+            hint: 哈希比对结果是多少？老K原话是什么？董座原文是什么？郑播原文是什么？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sweat
+                text: 老K叔叔在终审庭最后说“我认罪”……我看过切片，画面里确实是他本人，背景也是终审庭……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 画面是本人，背景也是终审庭，可你听见的那 0.8 秒，是从他别的话里剪出来拼上去的。
+          - id: c12_t8_s3
+            speaker: xiaoke
+            text: 查帧叔叔 21:12 还能打印“认罪辞职信”、承认自己伪造切片，说明他当时还活着，是自愿认罪辞职的！
+            hint: 辞职信打印时间是几点？比尸检死亡时间晚多久？打印任务由哪个账号、哪台终端发出？
+            press:
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 那封信……我看到了落款时间 21:12，还以为查帧叔叔真的犯了错、畏罪辞职。我差点就信了。
+              - type: dialogue
+                speaker: chenmo
+                text: 你也差点信了。可尸检报告写着死亡时间 21:09:10，一个死了三分钟的人，怎么写“认罪辞职信”？
+        rules:
+          - statement: c12_t8_s1
+            evidence: c12_voice_memo
+            reply:
+              - type: narration
+                text: >-
+                  查帧手机 20:55 语音备忘录投影（时长 43 秒）：“我是查帧。今天审核的 13 条认罪切片全部是伪剪，
+                  哈希与母片不符，我已提交退片意见，明早听证会公开原始母片。如果我今晚‘被心梗’，
+                  请找麦秆律师。别信 0.8 秒，先查纯氮模式。”
+                  背景音里响着中控室电子提示音：“纯氮静音模式待机中。”
+              - type: dialogue
+                speaker: xiaoke
+                emotion: shock
+                text: 这是查帧叔叔的声音……他、他早就知道有人要对他下手，所以连“被心梗”都写进了备忘录，
+                  还让我们先查纯氮模式……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 他不是什么都没发现。他发现了 13 条切片全是伪剪，发现有人要让他闭嘴，
+                  还把最后一句留给听证会。查帧没留遗言，他留的是证词。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧 20:55 语音备忘录已表明其发现 13 条切片系伪剪、已提交退片意见，
+                  并预警“被心梗”风险、提示先查纯氮模式。记入笔录。
+            wrongText: 查帧 20:55 语音备忘录：“13 条认罪切片全是剪的，已提交退片意见，明早公开母片；若我‘被心梗’找麦秆，别信 0.8 秒，先查纯氮模式。”用语音备忘录击穿“只是例行审核”。
+            penalty: 1
+          - statement: c12_t8_s2
+            evidence: c12_hash_report
+            reply:
+              - type: narration
+                text: >-
+                  《母片与认罪切片哈希比对报告》投影：13 条切片与原始母片哈希值 13/13 全部不符，差异率 100%。
+                  逐条抽检：老K原始母片为“你敢关灯，我就让全场看见”，切片只剩“我认罪”；
+                  董座宣判原文“罪名成立”被剪成“认罪伏法”；郑播陈述“只是压力测试”被拼接为“承认谋杀”。
+                  13 条音轨尾部“我认罪”波形完全一致，连呼吸停顿都相同。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: angry
+                text: 老K叔叔最后喊的是“你敢关灯，我就让全场看见”，不是认罪！董座爷爷说的是“罪名成立”！
+                  郑播说的是“只是压力测试”！他们的话被剪成同一句“我认罪”，还盖上“速审通过”的绿章！
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 查帧叔叔昨晚就是发现哈希全不对，才把 13 条全部退片。他说明早要当庭播放原始母片，
+                  让每一个被剪掉声音的人把话说完……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 条认罪切片与原始母片哈希 13/13 不符，“我认罪”波形完全一致，均系伪剪。记入笔录。
+            wrongText: 哈希报告显示 13/13 不符、差异率 100%；老K原话“你敢关灯，我就让全场看见”、董座“罪名成立”、郑播“只是压力测试”。用哈希报告击穿“本人认罪”。
+            penalty: 1
+          - statement: c12_t8_s3
+            evidence: c12_forged_resignation
+            reply:
+              - type: narration
+                text: >-
+                  《查帧“认罪辞职信”》投影：正文称查帧“因伪造 13 条认罪切片、收受不正当利益，
+                  自愿认罪并辞去审核官职务”，落款打印时间 21:12:10，晚于尸检死亡时间 21:09:10 整整三分钟。
+                  鉴定备注：签名系从查帧旧劳动合同描摹，笔画抖动；打印任务由中控室 A 台账号 JP-01 发出；
+                  信纸上“认罪”二字与“查帧认罪切片”字幕使用同一字体。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 查帧 21:09:10 就走了，21:12:10 怎么可能自己打印辞职信、承认伪造切片？
+                  签名是描的，打印走的是中控室 JP-01，连“认罪”两个字都和切片字幕同字体！
+              - type: dialogue
+                speaker: xiaoke
+                emotion: angry
+                text: 他们连查帧叔叔死了都不放过！不仅要他的命，还要他“自愿认罪”、还要他自己承认是伪造切片的坏人！
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 这不是辞职信，是凶手替死者写的台词。查帧活着要退片，死了还要替他们背 13 条假切片的黑锅。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧“认罪辞职信”打印于 21:12:10，晚于死亡 21:09:10；签名系描摹，打印账号 JP-01。记入笔录。
+            wrongText: 辞职信打印于 21:12:10，晚于死亡 21:09:10 三分钟；签名系从旧劳动合同描摹；打印任务由中控室 A 台 JP-01 发出，“认罪”字体与第 14 号切片字幕相同。用伪造辞职信击穿“21:12 还活着自愿辞职”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaoke
+            emotion: sad
+            text: 查帧叔叔，对不起，我刚才还替他们重复“例行审核”。你不是没发现，你是发现了，
+              还把自己的最后 0.8 秒留在芯片里等我们。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 证人可以下去了。传下一位证人，社区喜剧演员、速审之夜体验员阿梗。
+      - type: narration
+        text: >-
+          阿梗搓着手上那张“速审之夜”体验券走上证人席，难得没先抖包袱。他看了一眼旁听席，
+          又看了一眼简片，把体验券折成了一个小方块。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 审判长，我叫阿梗。昨晚速审之夜我是自己买票去看的，没人给我钱，就是想去测试一下笑点。
+          0.8 秒的认罪切片，我看了，确实搞笑——不是，确实清楚。
+      - type: testimony
+        id: c12_t9
+        title: 阿梗的证言 · 我自己买票去看的
+        speaker: ageng
+        health: 4
+        consult: 阿梗说自己买票、台上简片是真人、13 条切片没剪辑。观众劳务表、直播回放、13 条切片清单都能拆。
+        statements:
+          - id: c12_t9_s1
+            speaker: ageng
+            text: 昨晚速审之夜我是自己买票去看的，没人给我钱，也没人教我喊“公正”，我是去测试笑点的！
+            hint: 观众劳务表上阿梗领了多少钱？备注是什么？30 名“随机市民”各领多少、要喊几次“公正”？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: smug
+                text: 我梗哥看演出从不拿钱，最多收个车马费……不是，我这次纯粹是艺术观摩，寻找 0.8 秒的笑点。
+              - type: dialogue
+                speaker: maigan
+                emotion: smile
+                text: 艺术观摩还签劳务表？上面写着“笑点测试费 800 元”，备注“0.8 秒不用看懂，只喊公正”。
+          - id: c12_t9_s2
+            speaker: ageng
+            text: 21:05 简总就在展厅台上剪彩，我坐第一排，他还朝我点头，我全程看直播，绝对真人！
+            hint: “速审之夜”回放文件几点创建？21:05 剪彩片段循环几次？简总脚下有影子吗？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: normal
+                text: 我当时还想呢，简总怎么老朝我点头，是不是看出我骨骼清奇、有喜剧天赋？原来是我自作多情？
+              - type: dialogue
+                speaker: chenmo
+                text: 他不是朝你点头，是朝第一排每个座位都点了一遍，每 0.8 秒一次，一共 13 次。
+          - id: c12_t9_s3
+            speaker: ageng
+            text: 13 条认罪切片我全看了，每一条都清清楚楚说了“我认罪”，绝对没剪辑，我拿我的梗担保！
+            hint: 13 条“我认罪”的波形有什么共同点？查帧在清单首页和末页批注了什么？
+            press:
+              - type: dialogue
+                speaker: ageng
+                emotion: normal
+                text: 他们认罪认得可整齐了，连喘气都一个节奏，我还以为是训练过的大合唱呢！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 大合唱？阿梗，你再去听听，那 13 句“我认罪”的波形根本就是同一段录音贴了 13 遍。
+        rules:
+          - statement: c12_t9_s1
+            evidence: c12_audience_payroll
+            reply:
+              - type: narration
+                text: >-
+                  《“速审之夜”观众劳务表》投影：30 名“随机市民”各发放 800 元“速审体验费”，
+                  备注“按导演手势鼓掌，统一点头，喊‘公正’不少于 18 次”；体验员阿梗另领 800 元“笑点测试费”，
+                  备注“0.8 秒不用看懂，只喊公正”；发放审批人签名简片。表格下方注明：
+                  “速审观察员从本名单中随机抽取。”
+              - type: dialogue
+                speaker: ageng
+                emotion: shock
+                text: 我、我领的是“笑点测试费”，不是观众费！他们让我每 0.8 秒鼓一次掌，我就照做了，
+                  反正我梗多，鼓着鼓着还以为自己真火了……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 30 个“随机市民”每人 800 块，喊 18 次“公正”；你另领 800 块笑点测试费。
+                  简总的“人民眼光”，原来是按人头和掌声批发。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：阿梗领取 800 元“笑点测试费”，速审之夜 30 名“随机市民”各领 800 元体验费，
+                  审批人简片，速审观察员从名单中抽取。记入笔录。
+            wrongText: 劳务表显示阿梗领 800 元“笑点测试费”，30 名“随机市民”各领 800 元体验费、喊“公正”18 次，审批人简片。用观众劳务表击穿“自己买票、没人给钱”。
+            penalty: 1
+          - statement: c12_t9_s2
+            evidence: c12_launch_tape
+            reply:
+              - type: narration
+                text: >-
+                  《“速审之夜”直播回放》投影：页面标注“21:00 全程直播”，文件元数据创建时间却是 20:20；
+                  21:05 简片在台上按启动键的剪彩段落每 0.8 秒循环一次，共循环 13 次，
+                  人物脚下没有真实影子，舞台侧边写着“全息预录·循环播放”；21:05 台下鼓掌画面也来自同一段素材。
+              - type: dialogue
+                speaker: ageng
+                emotion: shock
+                text: 难怪！他朝我点头的时候连眨眼都不眨，动作一模一样，我还以为是我笑点太密把他逗定格了！
+                  原来台上那个简总是全息投影，我对着空气激动了半天！
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 不是你太好笑，是投影不挑观众。同一段 0.8 秒循环 13 次，前排后排看见的都是同一张脸。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：“速审之夜”为 20:20 预录，21:05 台上简片系 0.8 秒循环 13 次的全息画面。记入笔录。
+            wrongText: 回放文件创建于 20:20；21:05 剪彩每 0.8 秒循环 13 次、脚下无影子、侧边标注“全息预录·循环播放”。用直播回放击穿“全程真人直播”。
+            penalty: 1
+          - statement: c12_t9_s3
+            evidence: c12_fake_clips
+            reply:
+              - type: narration
+                text: >-
+                  《13 条认罪切片清单》投影：每条时长均为 0.8 秒，13 条音轨尾部“我认罪”波形完全一致，
+                  连呼吸停顿都相同；查帧在首页红笔批注“全部剪反。每一条原话都没有‘认罪’，
+                  把 0.8 秒后的字幕剪掉再拼接”，末页写着“全部退片”。
+              - type: dialogue
+                speaker: ageng
+                emotion: shock
+                text: 我还以为他们认罪认得特别整齐，连喘气都一个节奏！原来是一句“我认罪”贴了 13 遍，
+                  我笑的是 13 个被剪掉的人？
+              - type: dialogue
+                speaker: maigan
+                emotion: sad
+                text: 对。老K、董座、郑播，他们每个人被剪掉的话都不一样，只有最后那 0.8 秒被剪成了同一句。
+                  你听见的整齐，是他们被剪掉的呼吸。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：13 条认罪切片尾部“我认罪”波形完全一致，查帧批注全部剪反、全部退片。记入笔录。
+            wrongText: 13 条切片“我认罪”波形完全一致，连呼吸停顿都相同；清单首页查帧红笔批注“全部剪反”、末页“全部退片”。用 13 条认罪切片清单击穿“没剪辑”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: ageng
+            emotion: sad
+            text: 审判长，我交出那 800 块笑点测试费和我的速审体验券。我以后写段子先看原片，
+              再也不拿 0.8 秒的假包袱当笑点了。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 证人可以下去了。传本案被告、秒看科技 CEO 简片。
+      - type: narration
+        text: >-
+          简片从被告席走到证人席，步子不快，背却挺得笔直。他经过麦秆身边时停了半秒，
+          低头看了看证物台上那枚审核记录仪芯片，嘴角还挂着发布会式的笑。
+      - type: dialogue
+        speaker: jianpian
+        emotion: smile
+        text: 审判长，我愿意作证。查帧审核官是我的合作伙伴，他的离世我很痛心。
+          但事实就是事实：昨晚只是体验舱设备故障，我一直在展厅台上剪彩，和这件事没有任何关系。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 简总，昨天秒切已经交代了 13 条认罪切片是你让她剪的；今天我们不谈“关系”，
+          只谈 21:05:05 到 21:09:40 这四分钟，你的卡、你的指纹、你的咖啡，还有查帧最后 0.8 秒。
+      - type: testimony
+        id: c12_t10
+        title: 简片的证言 · 心梗、台上剪彩与自动误触
+        speaker: jianpian
+        health: 5
+        consult: 简片说查帧心梗、自己一直在台上、纯氮自动误触、退片只是个人意见。尸检报告、管理员卡、专利文件、退片意见书都能拆。
+        statements:
+          - id: c12_t10_s1
+            speaker: jianpian
+            text: 查帧是连续加班突发心梗，21:40 急救宣布死亡，跟体验舱的纯氮模式没有半点关系！
+            hint: 正式尸检报告的死亡原因和死亡时间是什么？血氮分压有什么变化？舱内日志 21:05:10 谁锁门、21:06 做了什么？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 查审核官最近天天熬夜审片，心梗是职业病。你们不能因为体验舱里有氮气，就把责任推给设备。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 心梗可以突然，血氮分压可不会突然升高。要不要让尸检报告和舱内日志自己说？
+          - id: c12_t10_s2
+            speaker: jianpian
+            text: 昨晚 21:05 我一直在展厅台上剪彩，全城直播都看见我按下启动键；JP-01 卡一直在我身上，我根本没进中控室！
+            hint: 门禁记录里 21:05:05 哪张卡进了中控室、几点离开？管理员卡上检出谁的指纹？21:20 这张卡还在哪里？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: smile
+                text: 台上几百双眼睛看着我，阿播还把话筒递给我，我怎么可能同时在二楼中控室？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 台上那个“你”每 0.8 秒眨一次眼，动作一模一样循环了 13 次。简总，你自己没发现吗？
+          - id: c12_t10_s3
+            speaker: jianpian
+            text: 纯氮静音模式是我发明的空舱防雾设备，昨晚只是自动误触；我根本不知道它会让人员缺氧死亡，更没手动启动过！
+            hint: 专利说明书第 7 段怎么写？纯氮置换 60 秒后氧气浓度多少、人员进入多久死亡？启动需要什么卡和什么验证？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 任何设备都可能有误动作。空调会失火，电梯会坠落，纯氮为什么不能自己开？
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 空调不会自己插上 CEO 的卡、按 CEO 的指纹，还专挑一个准备退你片的审核官关进去。
+          - id: c12_t10_s4
+            speaker: jianpian
+            text: 查帧 20:40 的退片意见只是他个人意见；我收到后只是正常开会，从没威胁他，更没指使秒切剪 13 条认罪切片！
+            hint: 退片意见抄送回执上简片手写了什么？金主回复了什么？查帧退片会导致哪些合同条款失败？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 我和查审核官是多年合作伙伴，我尊重他的专业判断。他退片，我可以走复核，怎么会杀人？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 尊重？那你在回执上写“明早之前，必须让审核意见撤回”，也是尊重的一种写法？
+        rules:
+          - statement: c12_t10_s1
+            evidence: c12_autopsy_nitrogen
+            turnabout: C-R56
+            reply:
+              - type: narration
+                text: >-
+                  《查帧尸检与死亡时间报告》投影：死因“急性氮气窒息、缺氧性脑病”，血氮分压显著升高，
+                  心肺无急性梗死改变，胃内容物与血液毒物检测阴性，体表无机械性损伤；死亡时间 21:09:10。
+                  附原始急救记录：官方初检写“21:40 心源性猝死”，初检医生备注
+                  “简总说先按加班猝死报，等速审上线听证会结束再复核”。
+              - type: narration
+                text: >-
+                  《速审体验舱运行日志》并排投影：21:05:10 舱门电磁锁由管理员卡 JP-01 远程锁定；
+                  21:06:00 “纯氮静音模式”启动，舱内氧气浓度由 21% 在 60 秒内降至 3%；
+                  21:09:10 舱内生命体征监测归零；21:15:00 氮气排空；21:20:00 舱门由保安手动打开。
+                  日志注明：纯氮模式运行期间，舱内紧急解锁按钮自动失效，只能由中控台终止。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 简片，查帧 21:09:10 就死了，不是 21:40；杀死他的是急性氮气窒息，不是心梗！
+                  21:05:10 你的 JP-01 锁死舱门，21:06 纯氮启动，21:09:10 生命体征归零。
+                  你是掐着 0.8 秒的精度在杀人！
+              - type: narration
+                text: >-
+                  中控室现场照片与纯氮模式手册继续投影：手动旁路拨在 HAND 档，操作日志“操作卡 JP-01、
+                  指纹已验证、操作员简片”，读卡器旁半杯温咖啡贴着“简总专用”，地面一小段氮气软管被剪断、
+                  接口缠绝缘胶带；手册写明纯氮模式 60 秒降至 3% 氧气、持续 120 秒、人员严禁进入，
+                  只能由 JP-01 在中控台验证指纹后手动启动，不存在自动定时入口。
+              - type: dialogue
+                speaker: jianpian
+                emotion: shock
+                text: 不……可能是设备自动联锁！我的卡放在办公室，系统自己读取的……21:40 是急救医生说的，不是我写的！
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 初检备注写得很清楚：“简总说先按加班猝死报，等速审上线听证会结束再复核。”
+                  简总，你不写，谁写的？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧先被 JP-01 锁舱并灌入纯氮，21:09:10 死于急性氮气窒息，非心梗；
+                  官方初检“21:40 心源性猝死”系人为误导。记入笔录。
+            wrongText: 尸检为急性氮气窒息、血氮分压升高、无梗死、死亡 21:09:10；舱内日志 21:05:10 JP-01 锁舱、21:06 纯氮、21:09:10 归零。用尸检报告击穿“心梗”。
+            penalty: 1
+          - statement: c12_t10_s2
+            evidence: c12_admin_card
+            reply:
+              - type: narration
+                text: >-
+                  管理员卡 JP-01 物证投影：卡面贴“CEO 专用·中控/纯氮/切片区”标签，检出简片右手拇指与食指指纹；
+                  芯片记录 21:05:05 开启中控室并启动人工模式，21:09:40 退出登录。包打听证言并入：
+                  21:20 发现舱门异常时，这张卡仍插在中控台读卡器里，卡身留着咖啡杯水渍。
+              - type: narration
+                text: >-
+                  《切片交易所门禁与中控记录》并排投影：20:30 查帧访客卡入馆，无外出记录；
+                  20:45 秒切进切片室，21:12 离开；21:05:05 简片卡 JP-01 打开中控室门，21:09:40 离开；
+                  21:20 保安巡检发现体验舱异常。“速审之夜”回放元数据创建于 20:20，21:05 台上剪彩为全息循环。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 卡在你“身上”，指纹也在你手上，只是它 21:05:05 在二楼中控室，21:09:40 才退登录。
+                  简总，你身上那张是副本吧？
+              - type: dialogue
+                speaker: jianpian
+                emotion: sweat
+                text: 我……我 20:55 去过一趟中控室检查设备，21:05 已经回台上了！卡可能忘在读卡器里……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 忘在读卡器里？可它 21:05:05 开了中控室、21:05:10 锁了舱门、21:06 启动了纯氮。
+                  简总，你的卡比你记性勤快。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：21:05:05 至 21:09:40 简片的 JP-01 卡在中控室读卡器内，卡面检出具简片指纹；
+                  展厅台上为 20:20 预录全息画面。记入笔录。
+            wrongText: JP-01 卡检出简片指纹，芯片记录 21:05:05 开中控室、21:09:40 退出，21:20 仍插在读卡器；门禁显示 21:05:05 简片进中控。用管理员卡击穿“一直在台上”。
+            penalty: 1
+          - statement: c12_t10_s3
+            evidence: c12_pod_patent
+            reply:
+              - type: narration
+                text: >-
+                  《速审体验舱纯氮静音模式专利文件》投影：发明人简片，专利权人秒看科技。
+                  说明书第 7 段写明：“纯氮置换 60 秒后氧气浓度降至 3%，人员进入将在 2 至 4 分钟内
+                  因急性缺氧死亡；本模式仅限空舱防雾，必须由管理员卡 JP-01 在中控台手动启动，
+                  舱内紧急解锁同步失效。”授权页有简片手写签名，旁边画着一个 0.8 秒沙漏。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 专利写得很清楚：只能手动启动，人员进入 2 至 4 分钟死亡。简总，你发明它的时候就写好了死亡时间，
+                  昨晚只是把“2 至 4 分钟”精确到了 3 分 10 秒。
+              - type: dialogue
+                speaker: jianpian
+                emotion: shock
+                text: 我……专利是研发团队写的，我只是签字！我不知道昨晚舱里有人！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 舱门 21:05:10 被 JP-01 锁死，查帧访客卡 20:30 进馆后一直没出去；中控台操作员写着你的名字。
+                  简总，你不知道的每一件事，系统都替你记得清清楚楚。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：纯氮静音模式系简片发明，专利载明人员进入 2 至 4 分钟死亡，仅限空舱、须 JP-01 手动启动。记入笔录。
+            wrongText: 专利文件写明纯氮 60 秒降至 3%、人员 2 至 4 分钟死亡、仅限空舱、须 JP-01 手动启动，发明人简片。用专利文件击穿“自动误触、不知致死”。
+            penalty: 1
+          - statement: c12_t10_s4
+            evidence: c12_audit_notice
+            reply:
+              - type: narration
+                text: >-
+                  《查帧的退片审核意见书》投影：20:40 提交，结论“13 条认罪切片与原始母片哈希全部不符，
+                  全部退片；0.8 秒速审系统在整改前暂停上线；3 月 15 日听证会当庭播放原始母片”。
+                  抄送栏：秒看科技简片、投资方金主、市公共提速办公室。简片在抄送回执上手写：
+                  “明早之前，必须让审核意见撤回。”金主 20:42 回复：“按合同处理。”
+              - type: narration
+                text: >-
+                  《全国推广意向书》第 0.8 条与《上市对赌协议》并排投影：审核未通过则合同终止、乙方双倍返还；
+                  对赌投前估值 2 亿元，3 个月内定罪率 99% 并全国推广后金主追加 5000 万元，
+                  简片个人获追加部分 30% 股权奖励；若因审核不通过暂停，投资方有权 0 元回购全部股权。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 20:40 退片，20:42 金主回“按合同处理”，20:55 查帧就开始留遗言，21:05 你进中控室。
+                  简总，你的“正常开会”开得挺快。
+              - type: dialogue
+                speaker: jianpian
+                emotion: sweat
+                text: “按合同处理”是指法务复核！我写“必须撤回”只是希望他再考虑，我没让他死！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 你是没让他死，你只是让秒切剪掉 13 个人的翻供、让系统提前一个月写好判决、
+                  让中控台 21:06 灌了 120 秒纯氮。简总，你每件事都“没让”，但每件事都发生了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧 20:40 退片意见直接触发推广合同终止与对赌估值归零；简片回执要求“明早之前必须撤回”，
+                  金主回复“按合同处理”。记入笔录。
+            wrongText: 退片意见书结论“全部退片、暂停上线、公开母片”，简片手写“必须撤回”，金主 20:42“按合同处理”；审核不过合同终止、对赌估值归零、5000 万追加与个人 30% 落空。用退片意见书击穿“只是个人意见”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jianpian
+            emotion: angry
+            text: 我是冤枉的！我为回声市做了 0.8 秒速审，我让 5000 个案子一天结案！你们不能因为一个审核官……
+          - type: dialogue
+            speaker: bailu
+            emotion: normal
+            text: 5000 个案子一天结案，不是因为公正，是因为判决书一个月前就写好了。简总，你提速的不是法庭，是定罪。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传下一位证人，3 月 14 日晚值班急救医生医正。
+      - type: narration
+        text: >-
+          医正走上证人席，白大褂口袋里插着急救记录，胸牌歪着。他站定后先看了一眼被告席，
+          又飞快移开目光，双手在身前握了握。
+      - type: dialogue
+        speaker: yizheng
+        emotion: sweat
+        text: 审判长，我是 3 月 14 日晚值班急救医生医正。我、我按流程出车，查帧先生是……是心源性猝死。
+      - type: testimony
+        id: c12_t11
+        title: 医正的证言 · 21:40 的心源性猝死
+        speaker: yizheng
+        health: 4
+        consult: 医正说查帧心梗、现场空气正常、21:10 到场抢救半小时。尸检报告、急救记录、舱内日志都能拆。
+        statements:
+          - id: c12_t11_s1
+            speaker: yizheng
+            text: 我 21:40 宣布查帧死亡，初检是心源性猝死，他当时有明显的心肌梗死表现！
+            hint: 正式尸检的死因是什么？心肺有没有梗死？死亡时间改成了几点？初检医生备注写了什么？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我干了十几年急救，心梗猝死见多了，脸色、瞳孔……当时看着就是心梗的样子。
+              - type: dialogue
+                speaker: chenmo
+                text: 样子像心梗，血氮分压可不会配合你“像”。正式尸检报告你看了吗？
+          - id: c12_t11_s2
+            speaker: yizheng
+            text: 现场我做过空气检测，氧气浓度正常，没有任何有毒气体，体验舱环境绝对安全！
+            hint: 急救记录“现场环境检测”栏填了什么？有没有氧浓度、一氧化碳或有毒气体数值？报警人是谁？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 急救流程要评估现场环境……我记得我看过空气，正常的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 看过？那记录上为什么一个数值都没有，只写了“空气正常”四个字？
+          - id: c12_t11_s3
+            speaker: yizheng
+            text: 我 21:10 就赶到了体验舱，查帧当时还有心跳，我们抢救了半个小时到 21:40 才不幸去世！
+            hint: 体验舱日志里生命体征几点归零？氮气几点排空、舱门几点打开？急救记录几点接警、几点到场？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我们到场时查帧还是温的，抢救了半小时……不对，我是说我们尽力了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 尽力？你连几点到场都记不清，还说 21:10？查帧 21:05 才被锁进舱里，你 21:10 怎么进去的？
+        rules:
+          - statement: c12_t11_s1
+            evidence: c12_autopsy_nitrogen
+            reply:
+              - type: narration
+                text: >-
+                  正式尸检报告投影：死因“急性氮气窒息、缺氧性脑病”，血氮分压显著升高，
+                  心肺无急性梗死改变，胃内容物与血液毒物检测阴性，体表无机械性损伤；死亡时间 21:09:10。
+                  初检页备注：“简总说先按加班猝死报，等速审上线听证会结束再复核。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 医正，正式尸检写得清清楚楚：没有心梗，是氮气窒息，21:09:10 死亡。
+                  你备注里那句“简总说先按加班猝死报”，是谁教你的？
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 是简总！我们 21:22 到场，查帧已经没呼吸了，我本来要写“疑似窒息、现场空气待检”，
+                  简总说听证会在即，先按加班心梗报，等结束再复核……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧正式死因为急性氮气窒息，死亡时间 21:09:10；初检“心源性猝死”受简片授意改写。记入笔录。
+            wrongText: 尸检为急性氮气窒息、血氮分压升高、无梗死、死亡 21:09:10，初检备注“简总说先按加班猝死报”。用尸检报告击穿“心梗”。
+            penalty: 1
+          - statement: c12_t11_s2
+            evidence: c12_ems_log
+            reply:
+              - type: narration
+                text: >-
+                  《急救出车与初检记录》投影：“现场环境检测”一栏为空白，仅手写“空气正常”，
+                  无氧浓度、一氧化碳与有毒气体检测数值；随车记录写着报警人简片称
+                  “他最近天天熬夜，可能是心梗”。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 空白栏填“空气正常”，这不叫检测，叫许愿。你连氧浓度都没测，怎么知道舱里不是纯氮？
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 我没测……简总催着我把人抬走，说舱门已经开窗通风了、空气正常，让我按心梗写。
+                  我不该听他的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：急救记录无现场空气检测数值，仅手写“空气正常”；报警人简片引导初检为心梗。记入笔录。
+            wrongText: 急救记录“现场环境检测”栏空白、只写“空气正常”、无氧浓度数值，报警人简片称“熬夜心梗”。用急救记录击穿“测过空气正常”。
+            penalty: 1
+          - statement: c12_t11_s3
+            evidence: c12_pod_log
+            reply:
+              - type: narration
+                text: >-
+                  《速审体验舱运行日志》投影：21:09:10 舱内生命体征监测归零；21:15:00 氮气排空；
+                  21:20:00 舱门由保安包打听手动打开。并排投影急救记录：21:20 接警、21:22 到场，
+                  到场时查帧已无自主呼吸，21:40 宣布死亡。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 21:09:10 生命体征就归零了，21:20 舱门才打开，你 21:10 是怎么进去抢救的？穿墙？
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 我、我记错了！我们 21:22 才到，查帧已经没气了……我想着说抢救了半小时，听起来没那么失职……
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：查帧 21:09:10 生命体征归零，21:20 舱门才打开，急救 21:22 到场时已无自主呼吸。记入笔录。
+            wrongText: 舱内日志 21:09:10 生命体征归零、21:15 排氮、21:20 保安开门；急救 21:22 到场已无呼吸。用舱内日志击穿“21:10 到场抢救”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我交出被改过的初检草稿。我当了十几年急救医生，第一次把死因写成别人让我写的样子……对不起。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传本案被告、秒看科技 CEO 简片，进行最后询问。
+      - type: narration
+        text: >-
+          简片再次走上证人席。这一次旁听席没有人交头接耳，十把速审员转椅齐刷刷对着他，
+          大屏上停着查帧审核记录仪的封存画面。麦秆把那枚芯片样证放到他面前，轻轻推了一下。
+      - type: dialogue
+        speaker: jianpian
+        emotion: normal
+        text: 审判长，我没什么好说的了，但我还是要说：查帧的死，是设备故障，是意外。
+      - type: testimony
+        id: c12_t12
+        title: 简片的最后证言 · 只是设备故障
+        speaker: jianpian
+        health: 5
+        consult: 简片说一直在台上、纯氮自动故障、认罪切片系统自动导出、退片不影响自己、芯片是空白。门禁记录、中控照片、切片生成日志、对赌协议、审核记录仪都能拆。
+        statements:
+          - id: c12_t12_s1
+            speaker: jianpian
+            text: 纯氮模式是自动运行故障，我昨晚一直在展厅台上剪彩，从没进过中控室；查帧的死跟我无关！
+            hint: 门禁记录里 21:05:05 哪张卡进了中控室、几点离开？展厅“直播”文件几点创建、剪彩循环几次？舱内日志 21:05:10、21:06、21:09:10 分别发生什么？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: angry
+                text: 你们把所有巧合拼在一起，就编出一个凶手！我是 0.8 秒速审的发明人，我为什么要杀一个审核官？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 因为审核官一份退片意见，能让你 2 亿估值归零、5000 万追加没了、个人 30% 股权奖励也没了。简总，动机都写在合同里。
+          - id: c12_t12_s2
+            speaker: jianpian
+            text: 中控台一直是自动模式，我没碰过手动旁路，更没启动过纯氮静音模式！
+            hint: 中控室照片里自动/手动拨钮在什么档？操作日志窗口写着什么？读卡器旁咖啡杯贴着谁的标签？地面氮气软管有什么异常？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: sweat
+                text: 中控台都是自动化，我平时碰都不碰，怎么可能去拨什么手动档？
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 自动化系统可不会喝咖啡，更不会用绝缘胶带缠氮气软管。简总，照片里你的咖啡还温着。
+          - id: c12_t12_s3
+            speaker: jianpian
+            text: 查帧的“认罪切片”和“认罪辞职信”是他死前自愿认罪，21:11 只是系统自动导出，我没伪造证据！
+            hint: 切片生成日志 21:11:20 用哪个账号？素材来源是哪段录像？辞职信 21:12:10 由哪个终端打印？比死亡时间晚多少？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: normal
+                text: 认罪切片是系统自动生成，辞职信是电子签名流程，我根本不懂技术。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不懂技术？系统账号 JP-01 是你的管理员卡，素材路径“我认帧，不认人”，连“认罪”两个字的字体都和切片字幕一样。简总，你的技术还自带书法。
+          - id: c12_t12_s4
+            speaker: jianpian
+            text: 退片意见对我毫无影响，速审是公益项目；上市对赌、全国推广和我的个人收益都没有关系！
+            hint: 对赌协议投前估值多少？定罪率要求多少、期限多久？达标后金主追加多少、简片个人分多少？审核暂停会怎样？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: smug
+                text: 我是创业者，创业者只关心技术能不能服务市民。你们把正常融资说成对赌，把推广说成敛财，太小看我了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 正常融资会写“定罪率 99%”？简总，你连 KPI 都定到有罪上了。
+          - id: c12_t12_s5
+            speaker: jianpian
+            text: 查帧最后 0.8 秒什么都没看见、也没听见，他当时已经被氮气熏晕了；那枚审核记录仪芯片只是一段空白！
+            hint: 审核记录仪是从哪里拆出的？封条是否完整？芯片里未经剪辑的数据包含哪些五感？接下来要做什么？
+            press:
+              - type: dialogue
+                speaker: jianpian
+                emotion: sweat
+                text: 纯氮无色无味，人吸几口就昏迷，怎么可能还看得见、听得见？那 0.8 秒肯定是空白！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 无色无味不代表没声音。舱门落锁、纯氮倒计时、你的脚步声——你觉得人昏迷前 0.8 秒什么都留不下？
+        rules:
+          - statement: c12_t12_s1
+            evidence: c12_pod_access
+            turnabout: C-R60
+            reply:
+              - type: narration
+                text: >-
+                  《切片交易所门禁与中控记录》投影：20:30 查帧访客卡入馆，无外出记录；20:45 秒切进切片室；
+                  21:05:05 简片卡 JP-01 打开中控室门，21:09:40 离开；21:20 保安发现体验舱异常。
+                  《“速审之夜”直播回放》并排投影：文件元数据创建于 20:20，21:05 台上简片剪彩段落
+                  每 0.8 秒循环一次、共 13 次，脚下无影子，侧边标注“全息预录·循环播放”。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 简片，你 20:20 就预录了“直播”，让全息影子替你站在台上；21:05:05 你的 JP-01 进了中控室，
+                  21:05:10 锁死舱门，21:06 手动启动纯氮，21:09:10 查帧生命体征归零，21:09:40 你退出登录。
+                  你在台上“剪彩”的每一秒，都在舱外看着氧气从 21% 掉到 3%！
+              - type: narration
+                text: >-
+                  体验舱日志、中控室照片、管理员卡与纯氮模式专利依次投影：21:05:10 JP-01 锁舱；
+                  21:06 纯氮静音模式启动，氧气 21%→3%；21:09:10 生命体征归零；手动旁路 HAND、
+                  操作卡 JP-01、指纹已验证、操作员简片；专利发明人简片，说明书第 7 段写明
+                  人员进入将在 2 至 4 分钟内因急性缺氧死亡，仅限空舱，必须 JP-01 手动启动。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 查帧 20:40 提交退片意见，全部退片、暂停上线、明早公开原始母片。回执上你亲手写
+                  “明早之前，必须让审核意见撤回”；金主 20:42 回复“按合同处理”。而退片意味着推广合同终止、
+                  双倍返还、对赌估值归零、5000 万追加和你的 30% 股权奖励全部落空。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 21:09:10 查帧死了；21:11:20 你用 JP-01 从旧培训录像“我认帧，不认人”剪出 0.8 秒
+                  “查帧认罪切片”；21:12:10 又用 JP-01 打印伪造的“认罪辞职信”。简总，死者没法签退片单，
+                  你就替他签了认罪单。
+              - type: dialogue
+                speaker: jianpian
+                emotion: shock
+                text: 不……不是这样的……我只是想让他撤回意见……我没想让他死！我只是让秒切剪片、
+                  让系统先写判决、让全息顶一下，我没想到纯氮真的会……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 你没想到？专利是你写的，60 秒氧浓度 3%、2 至 4 分钟死亡、人员禁入、只限手动启动——
+                  每一个字都是你签的。你不是没想到，你是算好了时间。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：简片 20:20 预录直播，21:05:05 至 21:09:40 持 JP-01 在中控室操作，
+                  21:05:10 锁舱、21:06 手动启动纯氮，致查帧 21:09:10 死亡；其动机为退片意见将致推广合同终止
+                  与对赌估值归零。记入笔录。
+            wrongText: 门禁显示 21:05:05 简片卡 JP-01 进中控室、21:09:40 出；回放创建于 20:20，台上剪彩为全息循环；舱内日志 21:05:10 锁舱、21:06 纯氮、21:09:10 死亡。用门禁与中控记录击穿“一直在台上、纯氮自动故障”。
+            penalty: 1
+          - statement: c12_t12_s2
+            evidence: c12_console_photo
+            reply:
+              - type: narration
+                text: >-
+                  中控室现场照片投影：中控台主屏“纯氮静音模式 02:00”，自动/手动拨钮处于 HAND（手动）档；
+                  操作日志窗口“操作卡 JP-01、指纹已验证、操作员简片”；读卡器旁半杯温咖啡贴“简总专用”；
+                  地面一小段被剪断的氮气软管，接口缠同批次绝缘胶带。
+              - type: narration
+                text: >-
+                  《纯氮静音模式操作手册》与专利文件并排投影：该模式用于空舱防雾，60 秒内氧气降至 3%，
+                  持续 120 秒，人员严禁进入；只能由管理员卡 JP-01 在中控台验证指纹后手动启动，
+                  不存在自动定时启动入口，舱内紧急解锁按钮在模式运行期间自动锁定。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 简总，照片里拨钮在 HAND 档，日志写着操作员简片、指纹已验证。你那杯“简总专用”咖啡还在读卡器边温着，
+                  连地面被剪断的氮气软管都缠着你的胶带。自动化系统可不会给自己泡咖啡。
+              - type: dialogue
+                speaker: jianpian
+                emotion: shock
+                text: 咖啡……我 21:00 泡的……不，是 20:55！我、我只是去检查设备！
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 21:00 你人在台上“剪彩”，咖啡怎么会在中控室还是温的？简总，连你的咖啡杯都比你诚实。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：中控台处于 HAND 手动档，操作卡 JP-01、指纹已验证、操作员简片；
+                  纯氮模式不存在自动定时入口。记入笔录。
+            wrongText: 现场照片显示手动旁路 HAND 档、操作卡 JP-01、指纹已验证、操作员简片、旁有“简总专用”温咖啡和剪断的氮气软管；手册与专利均写明须 JP-01 手动启动。用现场照片击穿“自动模式、没碰手动旁路”。
+            penalty: 1
+          - statement: c12_t12_s3
+            evidence: c12_slice_gen_log
+            reply:
+              - type: narration
+                text: >-
+                  《切片生成与导出日志》投影：3 月 14 日 21:11:20 账号 JP-01 创建项目“查帧认罪切片”，
+                  素材路径“培训录像/查帧/我认帧不认人.mp4”，导出至“速审开庭包/第14号”；21:12:10 同一账号
+                  调用“认罪辞职信”模板、套用查帧电子签名后发送至打印机；操作终端“中控室 A 台”；
+                  底栏“排队开庭：3 月 15 日 09:00，速审法庭”。
+              - type: narration
+                text: >-
+                  《查帧认罪切片》与《伪造认罪辞职信》并排投影：认罪切片生成时间 21:11:20，
+                  素材为庭审记忆银行培训录像“查帧：我认帧，不认人”，剪辑点把“认帧，不认人”拼成“认罪”；
+                  辞职信打印时间 21:12:10，签名从旧劳动合同描摹、笔画抖动，打印任务来自中控室 A 台 JP-01。
+                  两者均晚于查帧尸检死亡时间 21:09:10。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: angry
+                text: 查帧叔叔 21:09:10 就死了！21:11:20 你们剪他“认罪”，21:12:10 逼他“辞职”！
+                  他连死都没能休息，还要替你们录口供、写检讨！
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 21:09:10 死亡，21:11:20 认罪切片，21:12:10 认罪辞职信。简总，你给死人安排的后半生比活人还满。
+              - type: dialogue
+                speaker: jianpian
+                emotion: shock
+                text: 我、我只是让系统把流程走完……听证会 9 点要开场，第 14 号认罪切片不能缺！他死了，项目不能死！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 项目不能死，所以查帧必须“认罪”；项目不能停，所以 13 个被告必须“认罪”。
+                  简片，你根本不是在运营法庭，你是在运营一条认罪流水线。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 14 号查帧认罪切片生成于 21:11:20，伪造认罪辞职信打印于 21:12:10，
+                  均由中控室 A 台 JP-01 账号操作，晚于查帧死亡 21:09:10。记入笔录。
+            wrongText: 生成日志 21:11:20 用 JP-01 从培训录像“我认帧不认人”生成查帧认罪切片，21:12:10 同账号打印认罪辞职信，均晚于死亡 21:09:10。用生成日志击穿“自愿认罪、自动导出”。
+            penalty: 1
+          - statement: c12_t12_s4
+            evidence: c12_futures_contract
+            reply:
+              - type: narration
+                text: >-
+                  《速审系统上市对赌协议》投影：投前估值 2 亿元；3 个月内“0.8 秒速审”定罪率达 99%
+                  并完成全国推广，金主追加投资 5000 万元，简片个人获追加部分 30% 的股权奖励；
+                  若因审核不通过或数据造假被暂停，投资方有权按 0 元回购全部股权。
+                  附注：“查帧的最终审核意见为本次上市前置条件。”
+              - type: narration
+                text: >-
+                  《全国推广意向书》并排投影：首站回声市 5000 件案件，每案收费 800 元；
+                  全国推广后预计年服务费 2 亿元；第 0.8 条要求首例速审于 3 月 15 日听证会形成有罪示范，
+                  并由查帧签字确认；审核未通过则合同自动终止，乙方双倍返还前期服务费。乙方代表签字：简片。
+              - type: dialogue
+                speaker: bailu
+                emotion: normal
+                text: 5000 案乘 800 元是 400 万，全国年服务费 2 亿；追加投资 5000 万的 30% 是 1500 万股权奖励。
+                  简总，查帧一份退片意见，让你个人少拿 1500 万，还让 2 亿估值归零。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 20:40 查帧全部退片，20:42 金主回“按合同处理”，20:55 查帧录遗言，21:05 你进中控，
+                  21:06 纯氮，21:09 他死。简总，这不是谋杀，这是你司的“项目风控”？
+              - type: dialogue
+                speaker: jianpian
+                emotion: angry
+                text: 那是金主逼我的！他说审核不过就 0 元回购！我做了十年技术，把 0.8 秒速审做到全国最快，
+                  我不能让它死在查帧一张纸上！
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 你的 0.8 秒速审不能死在纸上，所以查帧必须死在舱里？简片，你终于说出来了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：对赌协议与推广合同均以查帧审核通过为前置条件，退片将导致估值归零、
+                  个人 30% 股权奖励落空与合同终止，被告动机明确。记入笔录。
+            wrongText: 对赌协议：估值 2 亿、3 个月定罪率 99%、追加 5000 万、简片个人 30%（1500 万），审核暂停 0 元回购；推广首站 5000 案、每案 800 元、全国年 2 亿，审核不过合同终止。用对赌协议击穿“与我无关”。
+            penalty: 1
+          - statement: c12_t12_s5
+            evidence: c12_audit_recorder
+            reply:
+              - type: narration
+                text: >-
+                  审核记录仪芯片投影：从查帧眼镜腿中拆出，设备“速审体验舱 B-08 审核记录仪”，
+                  封条上有查帧指纹，背面贴着便签“我认帧，不认人”。芯片未经剪辑，写入时间 21:06 至 21:09，
+                  内含最后 0.8 秒五感数据：纯氮静音倒计时与简片倒影、舱门落锁与一个男声、
+                  胸口发闷与紧急解锁失效、干冷无味的氮气、清脑含片的苦味。原始哈希已由技术席封存。
+              - type: dialogue
+                speaker: chenmo
+                emotion: normal
+                text: 空白？芯片里清清楚楚留着五组五感数据。简总，你剪得了庭审录像，剪不了查帧眼睛和耳朵里的最后 0.8 秒。
+              - type: dialogue
+                speaker: jianpian
+                emotion: shock
+                text: 不可能！我、我明明看着他没气了才走的……他不可能还录着……
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 他不仅录着，还留着没剪辑的原片。现在，我们就把查帧的最后 0.8 秒放给所有人看。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭准许对查帧审核记录仪进行五感重建。技术席，开始。
+            wrongText: 审核记录仪从查帧眼镜腿拆出，封条有查帧指纹，芯片未剪辑，内含最后 0.8 秒五感数据，写入时间 21:06 至 21:09。用审核记录仪击穿“空白”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jianpian
+            emotion: sad
+            text: 我……我要求休庭……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 驳回。被告简片，你刚才每否定一次，证物就替你承认一次。现在，让查帧自己说那 0.8 秒。
+      - type: breakdown
+        speaker: jianpian
+        text: 我做了十年技术！0.8 秒速审全国最快！查帧凭什么一张纸就让它停？！……我只是想让他撤回意见……
+          我只是想让他撤回……我没想让他死！！
+      - type: narration
+        text: >-
+          简片双手撑在证人席栏杆上，胸前的“速审之父”胸针掉在地上，滚到小柯脚边。旁听席鸦雀无声；
+          技术席将审核记录仪芯片接入法庭主屏，屏幕上跳出五组未剪辑的数据：视觉、听觉、触觉、嗅觉、味觉。
+          麦秆戴上耳机，把音量旋钮推到最大：“查帧，现在轮到你作证。”
+      - type: mechanism
+        id: m_c12_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感重建查帧审核记录仪里最后 0.8 秒，别让任何人替他剪辑。
+        consult: 五感线索都在证物里：中控屏“纯氮静音 02:00”、舱门落锁与简片倒影、紧急解锁失效、无色无味的纯氮、清脑含片。
+        rounds:
+          - prompt: 视觉：查帧最后 0.8 秒看见的是什么？
+            sense: 视觉
+            correct: [v_countdown]
+            hint: 舱内屏幕停在哪个模式？玻璃倒影里站着谁？
+            targets:
+              - { id: v_countdown, name: 纯氮静音 02:00 倒计时与舱门外简片的倒影, desc: 中控台主屏同款倒计时，玻璃映出紫西装与金胸针 }
+              - { id: v_court, name: 法庭大屏正在播放 13 条认罪切片, desc: 体验舱不在法庭里 }
+              - { id: v_doctor, name: 急救医生推门冲进来, desc: 21:22 才到场，当时舱门锁死 }
+              - { id: v_ceiling, name: 天花板上的 0.8 秒沙漏吊灯, desc: 体验舱顶部没有吊灯 }
+            success:
+              - type: narration
+                text: 视觉重建：舱内屏幕亮着“纯氮静音 02:00”倒计时，玻璃门映出简片穿紫西装、别金胸针的倒影，正隔着舱门往里看。
+          - prompt: 听觉：除了纯氮气流声，查帧还听见了什么？
+            sense: 听觉
+            correct: [a_lock]
+            hint: 舱门是几点锁的？门外那个男声说了一句什么？
+            targets:
+              - { id: a_lock, name: 舱门电磁锁落下，简片说“你挡了速审的片头”, desc: 与 21:05:10 锁舱日志、声纹比对一致 }
+              - { id: a_crowd, name: 展厅观众每 0.8 秒鼓掌一次, desc: 展厅在一楼，舱门隔音 }
+              - { id: a_gavel, name: 审判长敲法槌, desc: 当时没有开庭 }
+              - { id: a_silence, name: 完全无声, desc: 记录仪清晰录到落锁声与男声 }
+            success:
+              - type: narration
+                text: 听觉重建：21:05:10 舱门电磁锁“咔哒”落死；门外一个男声说：“你挡了速审的片头。”声纹与简片一致。
+          - prompt: 触觉：查帧胸口发闷时想做什么？结果如何？
+            sense: 触觉
+            correct: [t_button]
+            hint: 手册说纯氮模式运行时，舱内紧急解锁按钮会怎样？
+            targets:
+              - { id: t_button, name: 伸手按紧急解锁按钮，按钮纹丝不动、锁定失效, desc: 与纯氮手册“紧急解锁同步失效”一致 }
+              - { id: t_cold, name: 摸到冰冷的冰袋, desc: 舱内没有冰袋 }
+              - { id: t_wound, name: 后脑被人重击, desc: 尸检无机械性损伤 }
+              - { id: t_rope, name: 手腕被绳子绑住, desc: 尸检无束缚伤 }
+            success:
+              - type: narration
+                text: 触觉重建：查帧胸口像压了铅块，他伸手去按紧急解锁按钮，按钮纹丝不动——纯氮模式运行期间，舱内解锁已自动失效。
+          - prompt: 嗅觉：查帧吸进的是什么气味？
+            sense: 嗅觉
+            correct: [s_nitrogen]
+            hint: 纯氮有什么颜色和气味？为什么他没能第一时间察觉？
+            targets:
+              - { id: s_nitrogen, name: 干冷、无色的纯氮，几乎没有任何气味, desc: 纯氮无色无味，氧气被悄悄置换 }
+              - { id: s_smoke, name: 刺鼻的焦糊味, desc: 现场没有燃烧痕迹 }
+              - { id: s_coffee, name: 简总专用咖啡的苦香, desc: 咖啡在中控室，不在体验舱内 }
+              - { id: s_rotten, name: 腐坏的蛋味, desc: 无硫化氢等有毒气体 }
+            success:
+              - type: narration
+                text: 嗅觉重建：没有烟味，没有毒气，只有一股干冷、无味的纯氮——正因为闻不到，查帧才发现时氧气已经被置换殆尽。
+          - prompt: 味觉：查帧口腔里除了干涩，还残留着什么味道？
+            sense: 味觉
+            correct: [g_mint]
+            hint: 他熬夜审核时常含什么东西？尸检胃内容物里有什么？
+            targets:
+              - { id: g_mint, name: 清脑含片的苦味, desc: 查帧熬夜审核时常含清脑含片，与尸检胃内容物一致 }
+              - { id: g_wine, name: 浓烈酒味, desc: 毒物检测阴性 }
+              - { id: g_blood, name: 铁锈般的血腥味, desc: 无口腔出血 }
+              - { id: g_tea, name: 浓茶的涩味, desc: 他当晚只含了清脑含片 }
+            success:
+              - type: narration
+                text: 味觉重建：清脑含片的苦味还留在舌根——他正含着一片含片，准备把 13 条切片的退片意见再改一遍。苦味里，倒计时走到 00:00。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：21:05:10 舱门落锁、21:06 纯氮启动、21:09:10 查帧死于急性氮气窒息。
+              最后 0.8 秒里没有空白，只有纯氮倒计时、简片的倒影，与那句“你挡了速审的片头”。
+      - type: narration
+        text: >-
+          五感画面定格在主屏的“00:00”上。速审员席上，一名刚才还低头转笔的市民代表慢慢坐直；
+          旁听席上，小柯捂住嘴，阿梗没再讲笑话，小录把头埋得很低。
+          麦秆把透明证物袋逐一放回证物台：JP-01 管理员卡、审核记录仪芯片、13 份预写判决书、对赌协议、第 14 号认罪切片。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许被告方进行最终辩论。本庭速审员共十名，请被告方用证据回答：查帧之死，究竟是设备故障，还是谋杀。
+      - type: mechanism
+        id: m_c12_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】速审员席仍有十票相信“查帧只是设备故障、简片一直在台上”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：退片卡死对赌的动机、简片持 JP-01 进入中控室并锁舱、纯氮窒息与专利知识、预写判决与死后伪剪、查帧最后 0.8 秒五感重建。
+        rounds:
+          - prompt: 第一组矛盾：查帧只是普通审核官，简片没有杀他的动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: 查帧 20:40 退片卡死 2 亿估值、5000 万追加与简片个人 30%（1500 万）股权奖励，推广合同要求 3 月 15 日有罪示范；简片回执“明早之前必须撤回”，金主 20:42“按合同处理” }
+              - { id: d2, name: 速审是纯公益，查帧签不签字都不影响任何合同 }
+              - { id: d3, name: 简片只拿固定工资，公司估值与他个人无关 }
+            success:
+              - type: narration
+                text: 翻转 2 票：查帧退片让 2 亿估值归零、5000 万追加和简片个人 1500 万股权奖励落空，推广合同随之终止，杀人动机明确。
+          - prompt: 第二组矛盾：简片一直在展厅台上剪彩，没有进中控室锁舱吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: “速审之夜”回放 20:20 预录、21:05 剪彩每 0.8 秒循环 13 次且无影子；门禁 21:05:05 简片卡 JP-01 进中控室、21:09:40 出；舱内日志 21:05:10 JP-01 锁舱、21:06 纯氮、21:09:10 归零 }
+              - { id: d5, name: 台上几百名观众都看见简片真人剪彩，直播不会骗人 }
+              - { id: d6, name: 包打听证明 21:00 后连苍蝇都没进过中控室 }
+            success:
+              - type: narration
+                text: 翻转 2 票：20:20 预录的全息剪彩替简片“站在台上”，门禁与舱内日志锁死他 21:05:05–21:09:40 在中控室锁舱启动纯氮。
+          - prompt: 第三组矛盾：查帧死于心梗，纯氮模式只是自动误触的设备故障吗？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 尸检急性氮气窒息、血氮分压升高、无梗死、死亡 21:09:10；专利发明人简片，写明 60 秒氧气降至 3%、人员 2–4 分钟死亡、仅限空舱、须 JP-01 手动启动；现场 HAND 档、指纹已验证、温咖啡、剪断氮气软管 }
+              - { id: d8, name: 初检写 21:40 心梗，说明查帧就是加班猝死 }
+              - { id: d9, name: 纯氮模式有自动定时入口，谁都可能误触 }
+            success:
+              - type: narration
+                text: 翻转 2 票：尸检排除心梗，专利与手册证明纯氮致死且必须 JP-01 手动启动；现场 HAND 档、指纹、咖啡与剪断软管相互印证。
+          - prompt: 第四组矛盾：速审是当庭生成判决，查帧认罪切片与辞职信是他自愿的吗？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 13 份判决全部创建于 2 月 12 日早 31 天、法官签名栏空白、审核 JP-01；13 条认罪切片哈希 13/13 不符、“我认罪”波形完全一致；第 14 号由培训录像“我认帧，不认人”于 21:11:20 剪成，晚于死亡 21:09:10；辞职信 21:12:10 描摹打印 }
+              - { id: d11, name: 认罪切片是庭审原声，13 份判决是法官 3 月 15 日当庭签的 }
+              - { id: d12, name: 查帧 21:12 还能写辞职信，说明他当时还活着并自愿认罪 }
+            success:
+              - type: narration
+                text: 翻转 2 票：判决提前 31 天预写、认罪切片全部伪剪、查帧切片与辞职信均在其死亡后伪造，所谓“速审”是提前定罪加死后补片。
+          - prompt: 第五组矛盾：查帧最后 0.8 秒什么都看不见听不见，无法证明简片在场并杀人吗？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 五感重建：纯氮静音 02:00 倒计时与简片倒影、21:05:10 落锁与“你挡了速审的片头”、紧急解锁失效、无色无味纯氮、清脑含片苦味；与门禁、舱内日志、中控照片、专利、审核记录仪原始哈希完全吻合 }
+              - { id: d14, name: 审核记录仪芯片可以剪辑，而且查帧当时已昏迷不可能有感知 }
+              - { id: d15, name: 简片 21:09 前一直在展厅台上，没有作案时间 }
+            success:
+              - type: narration
+                text: 翻转 2 票：五感重建与门禁、舱内日志、中控照片、专利、原始哈希形成闭环，锁定简片为直接凶手；查帧的最后 0.8 秒没有被剪掉。
+        success:
+          - type: narration
+            text: >-
+              十票全部翻转。速审员席上，一名市民代表站起来，把“0.8 秒速审”体验卡折成两半：
+              “我们被叫来当速审员，以为看一眼切片就能替人定罪。可今天我们看了原片，看了查帧的最后 0.8 秒——
+              原来真正被剪掉的，是 13 个被告的声音，是查帧的呼吸，也是我们自己的判断。
+              我们十个人，一致同意：这不是设备故障，是谋杀；0.8 秒速审，必须废止。”
+      - type: verdict
+        result: guilty
+        title: 简片故意杀人、伪造证据、篡改档案与非法经营罪名成立；0.8 秒速审系统当庭废止
+        text: >-
+          本庭宣判：一、被告简片犯故意杀人罪、伪造证据罪、篡改档案罪、非法经营罪，数罪并罚，移交司法机关执行；
+          二、秒看科技“0.8 秒速审系统”立即停止上线并永久废止，13 份预写判决书、13 条认罪切片与第 14 号查帧认罪切片全部作废；
+          三、全国推广意向书终止，乙方双倍返还前期服务费；上市对赌协议因审核不通过与数据造假，按 0 元回购条款处理；
+          四、秒切、总编、金主、算盘、图神、阿播、小录、医正等人依各自责任另案处理，主动作证、退赃、交出原始素材者依法从轻；
+          五、查帧审核记录仪芯片、JP-01 管理员卡与未剪辑原始母片作为本案永久证物封存；13 条被剪切的原始母片当庭归还各案当事人，
+          由庭审记忆银行公开勘误，相关案件依法启动再审。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：庭审可以提速，真相不能预写；每一帧原片，都必须有被听见的权利。闭庭！
+      - type: dialogue
+        speaker: jianpian
+        emotion: sad
+        text: 我为回声市做了十年速审……最后却输给一个审核官没剪过的 0.8 秒。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 查帧叔叔，你听见了吗？你的最后 0.8 秒，没有被剪掉，也没有被快进。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 走吧，小柯。去把那些被剪掉的原片，一帧一帧还给他们。
+      - type: goto
+        scene: c12_epilogue
+  - id: c12_epilogue
+    title: 第十二章·尾声：未剪辑的明天
+    background: bg_c12_fast_court
+    day: 22
+    location: 回声市·原 0.8 秒速审法庭
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】宣判次日清晨，回声市原“0.8 秒速审法庭”拆下了最后一排计时器。
+          大屏上“每案 0.8 秒，公正看得见”的标语被卷起，换成一行朴素的字：
+          “原片全长播放中——每一帧都有被听见的权利。”13 条认罪切片的灯箱从墙上取下，
+          换成 13 份原始母片归还名单；旁听席的长椅被重新搬回法庭，椅背上刻着“慢一点，把话说完”。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 本庭记录：秒看科技“0.8 秒速审系统”永久废止，13 份预写判决书与全部认罪切片作废；
+          简片已移送司法机关，秒切、总编、金主、算盘、图神、阿播、小录、医正等人依责任另案处理。
+          全国推广意向书终止，上市对赌协议按 0 元回购条款处理。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 监督检察官补充记录：13 条被剪切的原始母片已当庭归还各案当事人，
+          庭审记忆银行自今日起设立“未剪辑原片阅览室”，所有公开庭审的原片永久保存、不得删改。
+          查帧的审核记录仪芯片与 JP-01 管理员卡作为永久证物封存。
+      - type: narration
+        text: >-
+          简片被两名法警带出侧门。经过证人席时，他低头看见地上那枚“速审之父”胸针，
+          想弯腰去捡，法警轻轻拦住了他。胸针被小柯捡起，放进透明证物盒，与 JP-01 管理员卡并排封存。
+          秒看科技的招牌从切片交易所楼顶摘下；展厅里的全息舞台拆成废料，只剩一块“0.8 秒”倒计时牌被送进证物室。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从第一章的租鸽小票，到今天的 216 件证物，我们拆过会说话的死者、失窃的月亮、十二个陪审员，
+          拆过退票窗口、五星法庭、执照复审、证据图鉴，也拆过零点八秒的直播。
+          这一次，我们终于把“0.8 秒”从判决书里拆了出来，还给每一个被剪掉的人。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: smile
+        text: 我回庭审记忆银行做原片管理员了。新工牌上写着“未经剪辑”，第一项工作就是把 13 条原始母片
+          逐条登记、逐条公开勘误。查审核官的审核台，我给他留着，台灯每天亮着。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 社区喜剧班今晚开新场，第一排不发票、不发劳务费，谁笑谁自己笑。压轴段子叫《0.8 秒不用看懂》——
+          讲的是一群观众对着全息影子鼓掌，鼓到最后发现影子没有脚。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 阿梗，这个段子可以演。但记得在结尾加一句：影子没有脚，剪片的人有手，刷卡的人有指纹，灌纯氮的人有专利签名。
+          荒诞可以上台，证据必须下台。
+      - type: narration
+        text: >-
+          小柯抱着查帧的旧工牌走到母片库门口，把“我认帧，不认人”的便签贴在新设的“未剪辑原片阅览室”门牌下。
+          阅览室第一排架子上，放着查帧最后 0.8 秒的五感重建记录与那枚审核记录仪芯片；
+          隔壁架子整齐排列着 13 条原始母片，每一盒脊背都贴着原案被告的名字与“原片全长”四个字。
+          窗外，回声市的晨光落在“慢一点，把话说完”的长椅上。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 查帧叔叔，你的最后 0.8 秒，我们替你完整地播完了。没有人能再剪它，也没有人能再快进它。
+          从今天起，每个人的话，都可以慢慢说完。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 法庭可以提速，程序可以优化，但真相不能被预写、不能被切片、不能被 0.8 秒代替。
+          本庭最后确认一句：原片在此，全长播放。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，走吧。下一场听证会还长着呢——但只要有人想把话剪成 0.8 秒，我们就把原片从头放一遍。
+      - type: narration
+        text: >-
+          原速审法庭的大门缓缓打开，晨光把 “未剪辑的明天” 六个字照得发亮。
+          查帧审核记录仪上的最后 0.8 秒被永久封存在证物柜里，计时器停在 00:00，再没有倒计时。
+          回声市的法庭第一次不再赶时间：每个人都可以把话说完，每一帧都可以被看见。
+      - type: end
+        title: 第十二章完成 · 每一帧都不再被剪掉
+        ending: true_end
+        text: >-
+          速审法庭宣判：简片犯故意杀人罪、伪造证据罪、篡改档案罪、非法经营罪，数罪并罚，移交司法机关执行；
+          秒看科技“0.8 秒速审系统”永久废止，13 份预写判决书、13 条认罪切片与第 14 号查帧认罪切片全部作废。
+          全国推广意向书终止，上市对赌协议按 0 元回购条款处理；秒切、总编、金主、算盘、图神、阿播、小录、医正等人另案处理。
+          13 条被剪切的原片归还各案当事人并启动再审，庭审记忆银行设立“未剪辑原片阅览室”，
+          查帧审核记录仪芯片与 JP-01 管理员卡作为永久证物封存。查帧最后 0.8 秒以未剪辑原片完整保存，
+          成为回声市“真相不得预写、原片不得剪辑”的第一条司法守则。

@@ -1,10 +1,11 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 五章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净
-# 25 段反转全部登记；第 5/10/15/20/25 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 六章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层
+# 30 段反转全部登记；第 5/10/15/20/25/30 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
-# 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论。
+# 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
+# 第六章补入 A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B8 心理分析 / B10 最终辩论。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -13,7 +14,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 2
+  version: 3
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -21,6 +22,9 @@ meta:
     退潮之后，露出的是十五年前的排污暗管与一整套被合法排除的证据。
     第五章再审望潮案：火灾后第六天的“老办法”、九十万元“补助”、
     凌晨四点的封管施工单，把一个人的批示还原成一套可复制的行政模板。
+    第六章另案审理周秉坤：22:08 的预案修订、03:40 的值班电话、
+    210 万元“安全整改专项”与 2011 年《善后处置模板 v1.0》的创建记录，
+    把“按老办法办”还原成一个署名作者的责任切割工具。
 
 characters:
   - id: linche
@@ -119,6 +123,24 @@ characters:
     side: center
     art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2f3a4a", accent: "#d8b45a", skin: "#e6c3a0" }
     aliases: [顾审判长, 顾法官]
+  - id: xu_jing
+    name: 许静
+    color: "#a8b4d8"
+    side: right
+    art: { kind: portrait, hair: bob, outfit: "#3a3f58", accent: "#c9d6df", skin: "#f0c9a8" }
+    aliases: [许秘书, 周办秘书]
+  - id: luo_qiming
+    name: 罗启明
+    color: "#7f9fb8"
+    side: right
+    art: { kind: portrait, hair: short, accessory: glasses, outfit: "#2f4050", accent: "#9fb4c4", skin: "#e6c3a0" }
+    aliases: [罗副主任]
+  - id: fang_lan
+    name: 方岚
+    color: "#b98aa8"
+    side: right
+    art: { kind: portrait, hair: bun, outfit: "#4a3340", accent: "#d6b3c4", skin: "#f0c9a8" }
+    aliases: [方总监]
 
 backgrounds:
   - id: north_dike
@@ -420,6 +442,60 @@ evidence:
       暗管十五年未断，9 月 19 日凌晨仍在排放；
       04:00 封管不是维修，是切断持续排污的证据链。
     art: { kind: document, palette: "#a8b6a0" }
+  - id: e34_plan_revision_log
+    name: 封管预案修订日志
+    desc: 8 月定稿写“先取样送检”，9 月 18 日 22:08:14 被 Z-01 改成“先封后报，不得取样拍照”。
+    detail: |
+      《北堤暗管应急处置流程》v7 服务器修改日志：
+      2026-08-20 定稿第 4 条：“先取样送检，再实施封堵。”
+      2026-09-18 22:08:14，账号 Z-01 修改为：“先封后报；不得取样、不得拍照。”
+      应急办账号 R-02 无修改记录；Z-01 是市政府总值班室周秉坤专线终端。
+    art: { kind: document, palette: "#a8b6a0" }
+  - id: e35_duty_phone_recording
+    name: 03:40 总值班室通话备份
+    desc: 许静复述“周市长说，按老办法，先封后报，别开闸”，背景男声说“别提我名字”。
+    detail: |
+      2026-09-19 03:40 总值班室外线通话的磁带与云端双备份。
+      许静：“周市长说，按老办法，先封后报，别开闸。”
+      背景里一个被压低的男声：“别提我名字。”声纹与周秉坤一致。
+      通话使用周办备用手机，打入北堤值守陈伯的座机。
+    art: { kind: tape, palette: "#6d7d8c" }
+  - id: e36_plug_service_contract
+    name: 北堤封管服务合同
+    desc: 120 万元由鹭港化工“安全整改专项”支付，00:30 经 Z-01 签批，第 4 条禁止取样拍照。
+    detail: |
+      甲方：市应急指挥中心；乙方：鹭港安泰应急服务公司；见证方：鹭港化工。
+      合同金额 120 万元，第 4 条：“封堵后不得取样、不得拍照。”
+      电子签批时间 2026-09-19 00:30，审批流经周秉坤办公室账号 Z-01。
+      付款科目为鹭港化工“安全整改专项”。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e37_template_2011_draft
+    name: 《善后处置模板 v1.0》
+    desc: 2011-08-15 02:16 由账号 zhou_bk 创建；页脚写“按老办法办”，字段是责任切割流程。
+    detail: |
+      2011 年《望潮村火灾善后处置模板 v1.0》电子底稿，创建者账号 zhou_bk。
+      创建时间 2011-08-15 02:16，距周秉坤工作笔记“02:10 按老办法”六分钟。
+      字段：先定性为意外或纠纷；签字领导只签集体纪要，不签具体指令；
+      现场处置交应急办与企业，先封后取；善后资金由企业“安全整改专项”代缴；
+      对外统一口径“注意影响”。页脚：“按老办法办。”
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e38_xu_2011_record
+    name: 2011 会议记录原稿
+    desc: 页脚签名“记录员：许静”；页边周秉坤批注“写成会议决议，不要写我个人意见”。
+    detail: |
+      2011-08-20 市长办公会记录原稿，页脚签名“记录员：许静”。
+      页边批注：“小许，把‘按老办法办’写成会议决议，不要写我个人意见。——周”
+      夹页便签：“模板先做出来，明早交陆总。”日期 2011-08-15 02:10。
+    art: { kind: document, palette: "#c9b27a" }
+  - id: e39_safety_fund_ledger
+    name: “安全整改专项”总账
+    desc: 2011 年 90 万补助与 2026 年 120 万封管费同出该专项，内部备注“处置成本”。
+    detail: |
+      2011 年 9 月：转出 90 万元至市财政专户，备注“望潮村善后代缴”。
+      2026-09-19 00:30：转出 120 万元至鹭港安泰应急服务公司，备注“北堤暗管应急封管服务”。
+      两笔内部科目备注均为“处置成本”；2026-09-18 22:20 方岚邮件：“按老办法，走安全整改专项。”
+      两笔审批账号均为周秉坤办公室 Z-01。
+    art: { kind: document, palette: "#c9b27a" }
 
 turnabouts:
   - id: B-R01
@@ -647,6 +723,51 @@ turnabouts:
     mechanism: [B3, B10, B16]
     hintRefs: [evidence:e20_four_letters, evidence:e26_2011_meeting_minutes, evidence:e27_relief_fund_ledger, evidence:e31_zhou_work_note, statement:t5_zhou2_s3]
     setupRefs: [scene:trial4, evidence:e20_four_letters, scene:investigation5]
+  - id: B-R26
+    scene: trial6_day1
+    type: evidence
+    level: segment
+    title: 22:08 的预案修订
+    description: 8 月定稿写“先取样送检”，22:06 周办专线通话后两分钟，Z-01 把它改成“先封后报”。
+    mechanism: [B3, A7]
+    hintRefs: [evidence:e34_plan_revision_log, evidence:e28_duty_call_record, statement:t6_luo_s2]
+    setupRefs: [scene:investigation6, evidence:e34_plan_revision_log]
+  - id: B-R27
+    scene: trial6_day1
+    type: testimony
+    level: segment
+    title: 03:40 的电话来自周办值班室
+    description: 许静自称独自决定，通话备份却录下周秉坤的声音；多证人同席击穿“他不在场”。
+    mechanism: [B3, B6, B7]
+    hintRefs: [evidence:e35_duty_phone_recording, evidence:e29_plug_order, statement:t6_xu_s2]
+    setupRefs: [scene:investigation6, evidence:e35_duty_phone_recording]
+  - id: B-R28
+    scene: trial6_day1
+    type: motive
+    level: segment
+    title: 安全整改专项是十五年处置预算
+    description: 2011 年 90 万补助与 2026 年 120 万封管费同出一个企业专项，均由 Z-01 签批。
+    mechanism: [B3, B4]
+    hintRefs: [evidence:e39_safety_fund_ledger, evidence:e27_relief_fund_ledger, statement:t6_fang_s3]
+    setupRefs: [scene:investigation6, evidence:e39_safety_fund_ledger]
+  - id: B-R29
+    scene: trial6_day2
+    type: identity
+    level: segment
+    title: 许静不是临时记录员，是模板的第一位执笔人
+    description: 2011 会议记录原稿页脚签名与页边批注，证明她当年按周秉坤口述整理模板。
+    mechanism: [B3, B7]
+    hintRefs: [evidence:e38_xu_2011_record, evidence:e37_template_2011_draft, statement:t6_xu2_s1]
+    setupRefs: [scene:investigation6, evidence:e38_xu_2011_record]
+  - id: B-R30
+    scene: trial6_day2
+    type: cognition
+    level: chapter
+    title: 模板不是集体财产，是周秉坤的责任切割器
+    description: 模板 v1.0 由 zhou_bk 在工作笔记后六分钟创建，字段逐条把个人命令改写成集体程序。
+    mechanism: [B3, B8, B10, B16]
+    hintRefs: [evidence:e37_template_2011_draft, evidence:e31_zhou_work_note, statement:t6_zhou_s2]
+    setupRefs: [scene:investigation5, evidence:e31_zhou_work_note, scene:investigation6, evidence:e37_template_2011_draft]
 
 scenes:
   - id: prologue
@@ -2299,13 +2420,944 @@ scenes:
         emotion: normal
         text: 爸，你可以回家了。
       - type: goto
+        scene: investigation6
+
+  - id: investigation6
+    title: 第六章·调查 · 模板的底层
+    music: investigation
+    background: bg_c5_archive
+    day: 9
+    location: 市应急指挥中心 / 鹭港化工财务档案室 / 市府办旧机要室
+    steps:
+      - type: narration
+        text: >-
+          【第六章·调查】周秉坤另案起诉后第三天，鹭港中院的再审判决已经生效，望潮村的名字也写回了判决书。
+          但林澈在整理庭审附卷时发现，所有证据都指向一句没有作者的话——“按老办法办”。
+          如果找不到这句话的作者，它还会在下一份纪要里复活。
+      - type: dialogue
+        speaker: linche
+        text: 第五章证明了“老办法”是什么；这一章要查清，它是谁写的、谁改的、谁把它变成了一个可以反复签字的模板。
+      - type: dialogue
+        speaker: laoya
+        text: 市应急指挥中心的预案服务器还留着备份，财务档案室也没来得及销账。周办旧机要室有一批 2011 年的电子光盘，叶蓁帮我们申请了调档。
+      - type: dialogue
+        speaker: ji
+        text: 检察院已经对周秉坤另案起诉，明天开庭。你们查到的每一份材料，都要能在法庭上对上时间、账号和签名。
+      - type: investigation
+        prompt: 调查应急指挥中心、总值班室备份、鹭港化工财务档案室与市府办旧机要室，把“老办法”的底层找出来。
+        required: [command_log, duty_backup, contract, old_backup, xu_record, fund_ledger]
+        spots:
+          - id: command_log
+            name: 市应急指挥中心 · 预案服务器
+            desc: 《北堤暗管应急处置流程》在 22:08 被账号 Z-01 修改。
+            steps:
+              - type: dialogue
+                speaker: luo_qiming
+                text: 预案是 8 月 20 日定稿的，我们应急办只是照章执行。服务器日志？那是自动备份，没人会去改。
+              - type: narration
+                text: >-
+                  调出《北堤暗管应急处置流程》v7：8 月定稿第 4 条写着“先取样送检，再实施封堵”。
+                  9 月 18 日 22:08:14，账号 Z-01 把它改成“先封后报；不得取样、不得拍照”。
+                  应急办账号 R-02 没有任何修改记录；Z-01 是市政府总值班室周秉坤专线终端。
+              - type: add_evidence
+                evidence: e34_plan_revision_log
+              - type: add_profile
+                profile: luo_qiming
+          - id: duty_backup
+            name: 总值班室 · 03:40 通话备份
+            desc: 许静复述“按老办法，先封后报，别开闸”，背景有人低声说“别提我名字”。
+            steps:
+              - type: narration
+                text: >-
+                  总值班室 03:40 的外线通话有磁带与云端双备份。许静的声音很紧：
+                  “周市长说，按老办法，先封后报，别开闸。”背景里压着一个男声：“别提我名字。”
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sweat
+                text: 我……我只是照周市长的原话通知陈伯。他说不要写他的名字，让别人以为那是应急办的电话。
+              - type: add_evidence
+                evidence: e35_duty_phone_recording
+              - type: add_profile
+                profile: xu_jing
+          - id: contract
+            name: 鹭港化工财务档案室 · 封管合同
+            desc: 120 万元从鹭港化工“安全整改专项”支付，00:30 由周办账号 Z-01 签批。
+            steps:
+              - type: dialogue
+                speaker: fang_lan
+                text: 安全整改专项是董事会批准的公益捐赠，我们只负责按合同付款。至于应急中心怎么签批，财务不参与。
+              - type: narration
+                text: >-
+                  合同金额 120 万元，甲方市应急指挥中心，乙方鹭港安泰应急服务公司，见证方鹭港化工。
+                  第 4 条写明“封堵后不得取样、不得拍照”；电子签批时间 2026-09-19 00:30，审批流经周秉坤办公室账号 Z-01。
+              - type: add_evidence
+                evidence: e36_plug_service_contract
+              - type: add_profile
+                profile: fang_lan
+          - id: old_backup
+            name: 市府办旧机要室 · 2011 电子备份
+            desc: 《望潮村火灾善后处置模板 v1.0》创建于 2011-08-15 02:16。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 这批光盘在旧机要室压了十五年。标签上写着“8·14 善后”，创建者账号是 zhou_bk，时间是火灾后四小时。
+              - type: narration
+                text: >-
+                  模板 v1.0 的字段逐条展开：先定性为意外或纠纷；签字领导只签集体纪要，不签具体指令；
+                  现场处置交应急办与企业，先封后取；善后资金由企业“安全整改专项”代缴；统一口径“注意影响”。
+                  页脚四个字：“按老办法办。”批注栏里有周秉坤的笔迹：“先定纵火，再谈补助。苏木亲眼看见，可用。”
+              - type: add_evidence
+                evidence: e37_template_2011_draft
+          - id: xu_record
+            name: 许静 2011 记录原稿
+            desc: 2011-08-20 会议记录员许静；页边是周秉坤手改“写成会议决议”。
+            steps:
+              - type: narration
+                text: >-
+                  2011 年 8 月 20 日市长办公会记录原稿，页脚签名“记录员：许静”。
+                  页边有周秉坤的批注：“小许，把‘按老办法办’写成会议决议，不要写我个人意见。——周”
+                  夹页便签写着：“模板先做出来，明早交陆总。”日期 2011-08-15 02:10。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 十五年前我二十三岁。我以为记录员只要把字记下来，不该问是谁说的。可这张纸留得越久，越像是我替他按住了十五年的手。
+              - type: add_evidence
+                evidence: e38_xu_2011_record
+          - id: fund_ledger
+            name: 安全整改专项总账
+            desc: 2011 年 90 万元与 2026 年 120 万元都出自同一专项，内部备注“处置成本”。
+            steps:
+              - type: narration
+                text: >-
+                  总账里，“安全整改专项”2011 年 9 月转出 90 万元至市财政专户，备注“望潮村善后代缴”；
+                  2026 年 9 月 19 日 00:30 又转出 120 万元至鹭港安泰应急服务公司，备注“北堤暗管应急封管服务”。
+                  2026-09-18 22:20 内部邮件：方岚致周办——“按老办法，走安全整改专项。”
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 财务只是照科目记账。周办说走安全整改专项，我们就走安全整改专项……每一笔都有审批号。
+              - type: add_evidence
+                evidence: e39_safety_fund_ledger
+      - type: mechanism
+        id: m_c6_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把“22:06 专线”和“22:08 修订日志”连起来，确认封管预案是谁改的。
+        consult: 先看时间：22:06 通话结束后两分钟，预案第 4 条被改了。
+        rounds:
+          - prompt: 选择两条事实，连成一条时间链。
+            select: 2
+            correct: [f_call, f_log]
+            hint: 22:06 与 22:08 只差两分钟，账号都是 Z-01。
+            targets:
+              - { id: f_call, name: 22:06 陆鸿年打进周秉坤专线，通话 47 秒 }
+              - { id: f_log, name: 22:08:14 Z-01 账号修改封管预案 }
+              - { id: f_rain, name: 当晚 22:30 北堤退潮 }
+              - { id: f_meeting, name: 2011 年 8·20 市长办公会纪要 }
+            success:
+              - type: narration
+                text: >-
+                  逻辑链闭合：22:06 电话里出现“按老办法办，先封管”，两分钟后 Z-01 就把预案里的
+                  “先取样送检”改成“先封后报、不得取样、不得拍照”。改预案的人，就是下命令的人。
+      - type: mechanism
+        id: m_c6_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用模板字段重建“老办法”的完整流程。
+        consult: 先定性、补纪要，再封现场、走企业专项，最后统一口径“注意影响”。
+        rounds:
+          - prompt: 第一步：先做什么，再补什么？
+            select: 2
+            correct: [r_define, r_minutes]
+            hint: 模板字段 1 是“先定性”，字段 2 是“签字领导只签集体纪要”。
+            targets:
+              - { id: r_define, name: 先定性：意外 / 纠纷 / 个人极端 }
+              - { id: r_minutes, name: 再补集体纪要，领导只签纪要 }
+              - { id: r_sample, name: 先取样送检，再封堵 }
+              - { id: r_arrest, name: 先抓嫌疑人，再找证据 }
+            success:
+              - type: narration
+                text: 重建第一步成立：先定性，再补集体纪要，把个人命令写成组织决定。
+          - prompt: 第二步：现场与善后怎么处理？
+            select: 2
+            correct: [r_seal, r_fund]
+            hint: 模板字段 3“先封后取”，字段 4“企业安全整改专项代缴”。
+            targets:
+              - { id: r_seal, name: 现场先封后取，不得取样拍照 }
+              - { id: r_fund, name: 善后走企业“安全整改专项”代缴 }
+              - { id: r_open, name: 先开闸放水，再取样 }
+              - { id: r_public, name: 公开全部会议记录 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：先定性、补纪要；现场先封后取；善后走企业专项；对外统一口径“注意影响”。
+                  2011 与 2026 的步骤完全一致。
+      - type: topics
+        prompt: 开庭前，还有什么要问许静的？
+        character: xu_jing
+        exitText: 问完了
+        topics:
+          - id: tp_c6_zhou
+            name: 关于周秉坤
+            desc: 他为什么总让别人签字？
+            once: true
+            requiresEvidence: e37_template_2011_draft
+            steps:
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 他从来不在文件上写“命令”。他说命令会留下把柄，模板不会。只要每个人都按模板签，就没有人需要记得是谁先说的。
+              - type: dialogue
+                speaker: linche
+                text: 所以他把命令写进了每一个空格里。
+          - id: tp_c6_self
+            name: 关于 2011 年的你
+            desc: 你为什么把原稿留了十五年？
+            once: true
+            requiresEvidence: e38_xu_2011_record
+            steps:
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 我二十三岁，觉得记录员只要手快。后来才明白，记得太整齐，也是一种帮凶。
+              - type: dialogue
+                speaker: linche
+                text: 今天你把原稿交出来，就不只是帮凶了。你把自己的名字放回了记录里。
+      - type: gate
+        text: 第六章的关键证物或人物档案还不齐，先把应急中心、财务档案室和旧机要室再查一遍。
+        fallback: investigation6
+        requiresEvidence: [e34_plan_revision_log, e35_duty_phone_recording, e36_plug_service_contract, e37_template_2011_draft, e38_xu_2011_record, e39_safety_fund_ledger]
+        requiresProfiles: [xu_jing, luo_qiming, fang_lan]
+      - type: dialogue
+        speaker: linche
+        text: 材料齐了。明天开庭，我们把模板的创建时间、修改账号和每一笔专项支出，放在同一条时间线上。
+      - type: goto
+        scene: trial6_day1
+
+  - id: trial6_day1
+    title: 第六章·庭审第 1 天 · 22:08 的修订
+    music: trial_tension
+    background: court
+    day: 10
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R26
+    steps:
+      - type: narration
+        text: >-
+          【第六章·庭审第 1 天】周秉坤另案庭审在鹭港中院刑一庭开庭。顾清继续担任审判长，
+          纪云开代表市检察院出庭；林澈受望潮村九名死者家属委托，担任附带民事诉讼代理人。
+          旁听席最后一排，许静攥着一只旧表，表盖内侧刻着“2011.08.20”。
+      - type: dialogue
+        speaker: guqing
+        text: 现在开庭。被告人周秉坤涉嫌滥用职权、帮助毁灭证据一案，先由公诉人宣读起诉要点。
+      - type: dialogue
+        speaker: ji
+        text: 检察方将证明：周秉坤不仅在 2026 年 9 月 19 日凌晨下令封管，还在十五年前亲手设计了一套让责任消失的模板。
+      - type: dialogue
+        speaker: zhou_bingkun
+        text: 我配合调查。但我要强调，所有文件都是集体研究、按程序签发，我一个人不可能写出什么模板。
+      - type: testimony
+        id: t6_luo
+        title: 罗启明的证言 · 封管只是执行既有预案
+        speaker: luo_qiming
+        health: 5
+        consult: 8 月定稿和 22:08 修订有什么区别？看预案服务器的修改日志。
+        intro:
+          - type: narration
+            text: 罗启明走上证人席，手里拿着市应急指挥中心的蓝色文件夹。他先把“按程序”三个字说了两遍。
+        statements:
+          - id: t6_luo_s1
+            speaker: luo_qiming
+            text: 2026 年 8 月，市应急办就完成了《北堤暗管应急处置流程》修订；9 月 19 日凌晨只是照预案执行。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 8 月定稿的第 4 条写的是什么？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: normal
+                text: 先取样送检，再封堵……应该是这样。具体条文以现场施工单为准。
+          - id: t6_luo_s2
+            speaker: luo_qiming
+            text: 9 月 18 日 22 点以后预案没有再动过；04:00 封管完全按既有流程。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 既有流程里有“不得取样、不得拍照”吗？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 那、那是现场临时加的……不，预案里好像也有。我得回去查一下系统。
+          - id: t6_luo_s3
+            speaker: luo_qiming
+            text: 施工单上的“按老办法，先封后报”是现场队自己写的，应急办没下过这种指令。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 施工单背面有 03:40 周办来电的复写压痕，签字栏是周秉坤。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 周办督办签字……我们只是配合，具体命令不是应急办发的。
+          - id: t6_luo_s4
+            speaker: luo_qiming
+            text: 我和周副市长没有私交，只按文件办事。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 文件里的 120 万，是从鹭港化工安全整改专项出的。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: normal
+                text: 那是市府办安排的企业共建，不是私交，也不是应急办能决定的事。
+        rules:
+          - statement: t6_luo_s2
+            evidence: e34_plan_revision_log
+            turnabout: B-R26
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！服务器日志显示：2026-09-18 22:08:14，账号 Z-01 修改了这份预案！
+              - type: narration
+                text: >-
+                  投影上，8 月 20 日定稿第 4 条还是“先取样送检，再实施封堵”；
+                  9 月 18 日 22:08 被改成“先封后报；不得取样、不得拍照”。
+              - type: dialogue
+                speaker: linche
+                text: 22:06 陆鸿年刚打进周秉坤专线，22:08 封管预案就从“先取样”改成了“先封后报”。这不是既有流程，是两分钟内补出来的命令。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: shock
+                text: Z-01 不是我们应急办的账号！那是市政府总值班室周办专线终端！
+              - type: dialogue
+                speaker: guqing
+                text: 书记官记录：22:08 预案修改账号为 Z-01。证人，请继续。
+            wrongText: 罗启明说 22 点后预案没动过；预案服务器的修订日志能查出 22:08 的修改。
+            penalty: 1
+          - statement: t6_luo_s3
+            evidence: e29_plug_order
+            reply:
+              - type: narration
+                text: 施工单备注与背面复写压痕一致：03:40 周办来电，04:00 封管；市府办督办签字栏是周秉坤。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 施工单是周办传真过来的模板，我们只填了时间和车牌……
+            wrongText: 罗启明说施工单备注是现场队自己写的；看施工单的签字与背面压痕。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭采信 22:08 预案修订日志。传第二位证人，周秉坤办公室秘书许静。
+      - type: testimony
+        id: t6_xu
+        title: 许静、罗启明的证言 · 03:40 的那通电话
+        speaker: xu_jing
+        health: 5
+        witnesses:
+          - { id: xu_jing, name: 许静 }
+          - { id: luo_qiming, name: 罗启明 }
+        consult: 许静说周秉坤不在场；03:40 的通话备份里，背景有谁的声音？
+        intro:
+          - type: narration
+            text: 许静走上证人席，罗启明被传回同席。许静的左腕上戴着一只旧表，表带磨得发白。
+        statements:
+          - id: t6_xu_s1
+            witness: xu_jing
+            speaker: xu_jing
+            text: 03:40 我在家里给陈伯打电话，只是转达应急办的封管通知；周市长当时不在场。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你没有值班密钥，怎么进的总值班室外线？
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sweat
+                text: 我……用的是周办的备用手机。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: normal
+                text: 备用手机是周办值班室配的，不是应急办的。
+          - id: t6_xu_s2
+            witness: xu_jing
+            speaker: xu_jing
+            text: 那通电话是我自己决定打的；周市长不知道北堤的事，也没让我说“按老办法”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 可陈伯的日志、施工单压痕，都指着 03:40 周办来电。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: angry
+                text: 我一个人做的事，为什么要扯上周市长？
+          - id: t6_xu_s3
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 我在 03:45 接到周办通知，只听见许秘书说“按老办法”，没听见周副市长的声音。
+            reactions:
+              - speaker: xu_jing
+                emotion: shock
+                text: 罗副主任，你当时明明在门外！
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 可录音里背景有人说“别提我名字”，罗副主任当时真没听出来？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 我……我以为只是电视声音。
+          - id: t6_xu_s4
+            witness: luo_qiming
+            speaker: luo_qiming
+            text: 04:00 封管是市政应急队例行操作；120 万服务费是财政正常采购。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同甲方是应急中心，付款方为什么是鹭港化工安全整改专项？
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: sweat
+                text: 这……是市府办安排的企业共建，我们只负责执行。
+        rules:
+          - statement: t6_xu_s2
+            evidence: e35_duty_phone_recording
+            turnabout: B-R27
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！03:40 通话备份里，你亲口说“周市长说，按老办法，先封后报，别开闸”，背景还有周秉坤的声音——“别提我名字”！
+              - type: narration
+                text: >-
+                  录音在法庭里播放：许静的声音紧绷，背景男声压得很低；声纹比对显示与周秉坤一致。
+                  陈伯值守日志、施工单复写压痕、总值班室记录三份时间完全重合。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: shock
+                text: 我……我只是照着周市长的原话打！他说别写他的名字，让别人以为是应急办的通知……
+              - type: dialogue
+                speaker: guqing
+                text: 证人，请如实说明：03:40 你在哪里，谁在你身边？
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 我在周办值班室。周市长坐在我对面，一个字一个字教我说的。
+            wrongText: 许静说周秉坤不在场；03:40 的通话备份能查出背景里的男声。
+            penalty: 1
+          - statement: t6_xu_s4
+            evidence: e36_plug_service_contract
+            reply:
+              - type: narration
+                text: >-
+                  合同副本第 4 条写着：“乙方封堵后不得取样、不得拍照，现场交由甲方验收”；
+                  电子签批流 2026-09-19 00:30 经周秉坤办公室账号 Z-01。
+              - type: dialogue
+                speaker: luo_qiming
+                emotion: shock
+                text: 合同是市府办发来的模板，我们只是照着签……我以为 120 万真是企业共建！
+            wrongText: 罗启明说 120 万是财政采购；合同上的付款方、签批账号和“不得取样”条款都对不上。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭记录：03:40 周办来电与通话备份一致。证人许静，你手上的旧表为什么一直戴着？
+      - type: mechanism
+        id: m_c6_perceive
+        kind: perception
+        prompt: 【B7 看穿】许静每次提到“临时记录员”都摸左腕旧表。放慢画面，指认她真正的小动作。
+        penalty: 0
+        rounds:
+          - prompt: 哪一个动作在她说谎时重复出现？
+            correct: [p_watch]
+            hint: 她每次说“我只是临时记录员”时，拇指都会按一下表盖。
+            targets:
+              - { id: p_watch, name: 摸左腕旧表, desc: 表盖内侧刻着 2011.08.20 }
+              - { id: p_collar, name: 整理衣领, desc: 只出现一次 }
+              - { id: p_pen, name: 转笔, desc: 与证词无关 }
+            success:
+              - type: narration
+                text: 看穿成功：旧表是 2011 年 8 月 20 日的会议纪念表。她不是“临时”记录员，她记得那一天。
+      - type: dialogue
+        speaker: guqing
+        text: 传第三位证人，鹭港化工财务总监方岚。
+      - type: testimony
+        id: t6_fang
+        title: 方岚的证言 · 安全整改专项只是企业捐赠
+        speaker: fang_lan
+        health: 4
+        consult: 2011 年 90 万和 2026 年 120 万走的是同一个专项；专项不是捐款。
+        intro:
+          - type: narration
+            text: 方岚把一摞账本放在证人席上，最上面压着一张“公益捐赠”的税务说明。
+        statements:
+          - id: t6_fang_s1
+            speaker: fang_lan
+            text: “安全整改专项”是董事会批准的公益捐赠，专款专用，和市政府没有关系。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 2011 年的 90 万补助也从这个专项出，备注“代缴”。这也是公益捐赠？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: normal
+                text: 那是帮助困难群众，企业承担社会责任，账目上没有一分钱违规。
+          - id: t6_fang_s2
+            speaker: fang_lan
+            text: 2026 年 9 月那笔 120 万是北堤暗管应急封管的工程款，合同由应急中心按正常采购流程签批；我们只负责付款。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 正常采购的合同，为什么第 4 条写着“不得取样、不得拍照”？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那、那是格式条款，工程类合同都这么写。
+          - id: t6_fang_s3
+            speaker: fang_lan
+            text: 2011 年的 90 万补助是公司一次性善款；2011 年以后，这个专项没有再用于任何政府事务。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那 2026 年 9 月 19 日 00:30 的 120 万，为什么也从这个专项出？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那、那是项目临时走错了科目……
+          - id: t6_fang_s4
+            speaker: fang_lan
+            text: 我不知道什么“老办法”，财务只认合同和发票。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那 2026-09-18 22:20 内部邮件为什么写“按老办法，走安全整改专项”？
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 那是周办给的科目备注，我们照填。
+        rules:
+          - statement: t6_fang_s2
+            evidence: e36_plug_service_contract
+            reply:
+              - type: narration
+                text: >-
+                  合同第 4 条明确规定“不得取样、不得拍照”，电子签批时间 00:30，
+                  签批流经周秉坤办公室账号 Z-01；这不是应急中心独立采购。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sweat
+                text: 合同是周办发来的格式文本……我们只按流程付款。
+            wrongText: 方岚说 120 万是正常采购；合同里的付款方、签批时间和“不得取样”条款都说明不是。
+            penalty: 1
+          - statement: t6_fang_s3
+            evidence: e39_safety_fund_ledger
+            turnabout: B-R28
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！2011 年 90 万补助和 2026 年 120 万封管服务，全部出自鹭港化工“安全整改专项”，同一科目备注“处置成本”！
+              - type: narration
+                text: >-
+                  总账投影：2011-09 转出 90 万元至市财政专户，备注“望潮村善后代缴”；
+                  2026-09-19 00:30 转出 120 万元至鹭港安泰应急服务公司，备注“北堤暗管应急封管服务”。
+                  内部邮件 22:20：“按老办法，走安全整改专项。”
+              - type: dialogue
+                speaker: linche
+                text: 这不是公益捐赠，是鹭港化工替市政府准备的“处置预算”。九十万元封住九户家属的嘴，一百二十万元封住北堤的取样口。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: shock
+                text: 我……我以为那只是每年例行的“企业共建”科目，周办让怎么记，我们就怎么记。
+              - type: dialogue
+                speaker: guqing
+                text: 财务总监，请说明这两笔款项的审批人。
+              - type: dialogue
+                speaker: fang_lan
+                emotion: sad
+                text: 都是周办账号 Z-01 批的。2011 年是周副市长签，2026 年也是。
+            wrongText: 她说 2011 年后专项未用于政府事务；总账里 2026 年 120 万从同一个专项支付。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 本庭确认：安全整改专项 2011—2026 两笔支出均指向周秉坤办公室。休庭前，检方还有什么补充？
+          - type: dialogue
+            speaker: ji
+            text: 没有补充。明天上午，检察方将就 2011 年模板的作者申请法庭调查。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 本庭宣布休庭。明天上午继续审理 2011 年模板作者与责任归属。
+      - type: goto
+        scene: trial6_day2
+
+  - id: trial6_day2
+    title: 第六章·庭审第 2 天 · 模板的底层
+    music: turnabout
+    background: court
+    day: 11
+    location: 鹭港中院 · 刑一庭
+    turnabout: B-R30
+    steps:
+      - type: narration
+        text: >-
+          【第六章·庭审第 2 天】刑一庭的窗外没有雨。旁听席上，望潮村家属把九张旧照片并排放在膝上。
+          顾清敲下法槌，纪云开把 2011 年电子档案的光盘放进法庭电脑；周秉坤坐在被告席上，双手交握。
+      - type: dialogue
+        speaker: guqing
+        text: 继续开庭。今天先审理 2011 年《善后处置模板》的作者与使用经过。传证人许静。
+      - type: testimony
+        id: t6_xu2
+        title: 许静的证言 · 我只是临时记录员
+        speaker: xu_jing
+        health: 4
+        consult: 她说 2011 年只是临时记录员；看记录原稿的签名和页边批注。
+        intro:
+          - type: narration
+            text: 许静再次走上证人席。旧表还在左腕上，表盖没有再被摸；她把它转到了内侧。
+        statements:
+          - id: t6_xu2_s1
+            speaker: xu_jing
+            text: 2011 年我刚进市府办，只是临时记录员；8·20 会议纪要和我没关系，我也没见过什么模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 临时记录员也要在记录稿上签名。你签的是哪一页？
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sweat
+                text: 我……签了就交上去了，没留底。
+          - id: t6_xu2_s2
+            speaker: xu_jing
+            text: 我保存那张旧原稿，只是习惯；上面周市长的批注不是写给模板的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 便签上写“模板先做出来，明早交陆总”——这也是习惯？
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 那是 8 月 15 日凌晨，周市长让我先按格式整理一版……
+          - id: t6_xu2_s3
+            speaker: xu_jing
+            text: 9 月 18 日晚上周市长一直在直播会议，不可能口述封管。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 可 03:40 的录音里，背景有人说“别提我名字”。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 我……我不能再替他圆了。
+          - id: t6_xu2_s4
+            speaker: xu_jing
+            text: 22:08 的预案修改我不知道；应急办的账号从来不在我手里。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: Z-01 不是应急办账号，是周办总值班室账号。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: normal
+                text: 周办的账号，只有周市长和值班室能用。
+        rules:
+          - statement: t6_xu2_s1
+            evidence: e38_xu_2011_record
+            turnabout: B-R29
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 异议！这份 8·20 会议记录原稿页脚签着“记录员：许静”，页边还有周秉坤的批注——“把按老办法办写成会议决议，不要写我个人意见”！
+              - type: narration
+                text: >-
+                  投影上，原稿压痕与 2011 年纪要完全吻合；夹页便签写着“模板先做出来，明早交陆总”。
+                  许静的手一直按着左腕旧表，表盖内侧刻着“2011.08.20”。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 十五年前我二十三岁。周市长说，记录员只负责记，不负责判断……我记了，也替他藏了。
+              - type: dialogue
+                speaker: linche
+                text: 你不是只记了字。你记下了他怎样把一个人的话写成“集体决定”。
+              - type: dialogue
+                speaker: xu_jing
+                emotion: normal
+                text: 模板草稿是我照他的口述整理的。原始稿我一直留着，今天交出来。
+            wrongText: 她说只是临时记录员；找一份能证明她当年在场、并留下原始记录的证据。
+            penalty: 1
+          - statement: t6_xu2_s3
+            evidence: e35_duty_phone_recording
+            reply:
+              - type: narration
+                text: 03:40 通话备份里，许静说完“按老办法，先封后报”，背景立刻传来周秉坤的低声：“别提我名字。”
+              - type: dialogue
+                speaker: xu_jing
+                emotion: sad
+                text: 我当时就在周市长办公室。他让我打，我就打了。
+            wrongText: 她说周秉坤不可能口述封管；03:40 录音里背景声是谁？
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 证人许静，你刚才说没见过模板。请确认这份电子档案的创建信息。
+      - type: prosecutor
+        speaker: ji
+        evidence: e37_template_2011_draft
+        text: 审判长，检察方补充出示电子档案鉴定：2011 年《望潮村火灾善后处置模板 v1.0》的创建者账号是 zhou_bk，创建时间 2011-08-15 02:16。
+      - type: narration
+        text: >-
+          法庭大屏亮起模板 v1.0 的字段页。周秉坤坐直了一些，嘴唇动了动，像是在默背上面的条目。
+      - type: testimony
+        id: t6_zhou
+        title: 周秉坤的陈述 · 模板是集体财产
+        speaker: zhou_bingkun
+        health: 5
+        consult: 他说 8 月 15 日凌晨没碰电脑；看他的工作笔记与模板创建时间。
+        intro:
+          - type: narration
+            text: 周秉坤再次走上证人席。他没有戴眼镜，眼袋很重，声音比第五章时更低。
+        statements:
+          - id: t6_zhou_s1
+            speaker: zhou_bingkun
+            text: 2011 年 8 月 20 日会议纪要只是集体决定，模板是市府办集体整理的，不是我写的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 那为什么模板创建者账号是 zhou_bk，创建时间是 2011-08-15 02:16？
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 办公室账号大家共用，不能证明是我。
+          - id: t6_zhou_s2
+            speaker: zhou_bingkun
+            text: 2011 年 8 月 15 日凌晨我在医院探望伤员，没有碰过电脑，也没写过任何处置笔记。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 可你的工作笔记 02:10 写着“仓库烧了，陆来电。按老办法：先定纵火，再谈补助”。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 那、那是随手记的处置思路！
+          - id: t6_zhou_s3
+            speaker: zhou_bingkun
+            text: 2026 年 9 月 18 日晚上我在直播会议，22:06 的通话只是秘书代接；22:08 的更不是我的指令。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: Z-01 是你的专线账号，22:06 通话录音里有你的声音，22:08 修改日志也是 Z-01。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 账号可以共用……你们不能把每一条都算到我头上。
+          - id: t6_zhou_s4
+            speaker: zhou_bingkun
+            text: 04:00 封管是应急办按 8 月定稿预案执行；120 万服务费是正常企业共建。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 8 月定稿写“先取样”，22:08 才改成“先封后报”；合同也写明不得取样。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 那是下面的人擅自改的！
+        rules:
+          - statement: t6_zhou_s2
+            evidence: e31_zhou_work_note
+            reply:
+              - type: dialogue
+                speaker: linche
+                fx: objection
+                text: 请看你的工作笔记：2011-08-15 02:10，“仓库烧了，陆来电。省里下周查暗管。按老办法：先定纵火，再谈补助。苏家儿子在场，可用。”
+              - type: narration
+                text: >-
+                  投影上，笔记时间与模板创建时间只差六分钟；纸页边角与笔记本内页吻合。
+                  周秉坤的手一直按在证人席边缘，指节发白。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: sweat
+                text: 我……我记过。可那只是工作笔记，不代表我写了模板！
+              - type: update_testimony
+                message: 证词已更新：周秉坤承认记过“老办法”；请回头复查模板作者。
+                recheck: [t6_zhou_s1, t6_zhou_s2, t6_zhou_s3, t6_zhou_s4]
+                add:
+                  - id: t6_zhou_s5
+                    speaker: zhou_bingkun
+                    witness: zhou_bingkun
+                    text: 好吧，模板草稿是 8 月 15 日凌晨我让许静照着笔记整理的；那只是为了统一善后口径，不是责任切割。
+                rules:
+                  - statement: t6_zhou_s5
+                    evidence: e37_template_2011_draft
+                    turnabout: B-R30
+                    reply:
+                      - type: dialogue
+                        speaker: linche
+                        fx: objection
+                        text: 异议！这版模板创建于 2011-08-15 02:16，创建者 zhou_bk——就在你写下“先定纵火，再谈补助”六分钟后！
+                      - type: narration
+                        text: >-
+                          模板字段被逐条投影：先定性为意外或纠纷；签字领导只签集体纪要，不签具体指令；
+                          现场处置交应急办与企业，先封后取；善后资金由企业“安全整改专项”代缴；统一口径“注意影响”。
+                          页脚写着四个字：“按老办法办。”
+                      - type: dialogue
+                        speaker: linche
+                        text: 你不是在使用制度。你把“怎样让个人命令看起来像制度”写成了一张表。2011 年你用它把九条人命写成“善后”，2026 年你用它把封管令写成“预案”。
+                      - type: dialogue
+                        speaker: zhou_bingkun
+                        emotion: shock
+                        text: 我……我只是想把事情办得快一点。只要每一步都有纪要、有签字，就不会有人追到个人头上……
+                      - type: dialogue
+                        speaker: guqing
+                        text: 模板不是集体财产。它是被告人周秉坤为切割个人责任而设计的操作模板。书记官记录在案。
+                    wrongText: 他说模板只是为了统一善后口径；模板 v1.0 的字段和创建者账号都指向他。
+                    penalty: 1
+            wrongText: 他说 8 月 15 日凌晨没碰过电脑、没写过笔记；用 02:10 的工作笔记对照模板创建时间。
+            penalty: 1
+          - statement: t6_zhou_s3
+            evidence: e28_duty_call_record
+            reply:
+              - type: narration
+                text: 总值班室记录：22:06 陆鸿年打进周秉坤专线，通话 47 秒；22:08 Z-01 修改预案。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: angry
+                text: 一通电话不能说明什么！我每天接多少电话！
+            wrongText: 他说 22:06 只是秘书代接；值班室记录与项链录音都指向他的专线。
+            penalty: 1
+          - statement: t6_zhou_s4
+            evidence: e34_plan_revision_log
+            reply:
+              - type: narration
+                text: 8 月定稿第 4 条“先取样送检”被 22:08 修订覆盖；修订账号是 Z-01。
+              - type: dialogue
+                speaker: zhou_bingkun
+                emotion: shock
+                text: 那、那只是下面的人为了省时间改的！
+            wrongText: 他说 04:00 按 8 月定稿执行；实际预案在 22:08 被改成“先封后报”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: guqing
+            text: 证人，请解释《善后处置模板 v1.0》的字段：为什么写着“签字领导只签集体纪要，不签具体指令”？
+          - type: dialogue
+            speaker: zhou_bingkun
+            emotion: angry
+            text: 那是为了规范流程！换谁坐在这个位置上都会这么做！
+      - type: mechanism
+        id: m_c6_mood
+        kind: mood_matrix
+        prompt: 【B8 心理分析】周秉坤口口声声“集体决定”，情绪矩阵露出破绽。指出他愤怒背后的真实情绪。
+        rounds:
+          - prompt: 选择情绪矛盾的一格。
+            correct: [m_fear]
+            hint: 他说“换谁都会这么做”时，手一直压着模板投影。
+            targets:
+              - { id: m_fear, name: “换谁坐在这个位置上都会这么做”, emotion: angry, desc: 语速加快、手压模板：愤怒下面是被认出作者的恐惧 }
+              - { id: m_joy, name: “我为望潮村感到欣慰”, emotion: joy, desc: 庭审中从未出现 }
+              - { id: m_sad, name: “我对不起那九个名字”, emotion: sad, desc: 不是他的原话 }
+            success:
+              - type: narration
+                text: 情绪矛盾命中：他不是在维护制度，而是在害怕“老办法”被还原成他一个人的名字。
+      - type: breakdown
+        speaker: zhou_bingkun
+        text: 模板是我写的！可十五年来每个人都照着它办！为什么最后只有我一个人站在这里？！
+      - type: choice
+        prompt: 【B13 法官提问】审判长问：哪一份证据最直接证明《善后处置模板 v1.0》出自周秉坤？
+        penalty: 1
+        options:
+          - text: 2011-08-15 02:16 创建者账号 zhou_bk 的模板电子底稿
+            correct: true
+            steps:
+              - type: dialogue
+                speaker: guqing
+                text: 正确。创建时间与工作笔记相隔六分钟，字段与批注均指向周秉坤。
+          - text: 2011 年 8 月 20 日市长办公会纪要
+            correct: false
+            wrongText: 纪要能证明“按老办法办”成为会议决议，但不能直接锁定模板作者。
+          - text: 2026 年 9 月 19 日封管施工单
+            correct: false
+            wrongText: 施工单证明 2026 年封管执行链，不能单独证明 2011 年模板作者。
+      - type: mechanism
+        id: m_c6_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】听证团中仍有人相信“周秉坤只是执行集体制度”。指出四组矛盾，翻转全部 8 票。
+        votes: 8
+        consult: 四组矛盾依次是：模板作者、22:08 修订、2011 记录原稿、210 万安全整改专项。
+        rounds:
+          - prompt: 第一组：模板是谁写的？
+            votes: 2
+            correct: [d1]
+            targets:
+              - { id: d1, name: 模板 v1.0 创建者 zhou_bk，2011-08-15 02:16，与笔记相隔六分钟 }
+              - { id: d2, name: 模板是市府办集体整理，周秉坤只是签名 }
+              - { id: d3, name: 模板是陆鸿年从省里买来的标准文本 }
+            success:
+              - type: narration
+                text: 翻转 2 票：模板不是集体财产，是周秉坤在火灾后四小时亲手创建的。
+          - prompt: 第二组：2026 年 22:08 谁改了预案？
+            votes: 2
+            correct: [d4]
+            targets:
+              - { id: d4, name: Z-01 账号在 22:06 通话后两分钟改掉“先取样送检” }
+              - { id: d5, name: 应急办账号 R-02 按 8 月定稿执行 }
+              - { id: d6, name: 系统自动升级，不需要人工操作 }
+            success:
+              - type: narration
+                text: 翻转 2 票：22:08 的修改来自周秉坤办公室专线账号。
+          - prompt: 第三组：2011 年纪要怎样写成“集体决定”？
+            votes: 2
+            correct: [d7]
+            targets:
+              - { id: d7, name: 许静记录原稿页脚签名，页边周批注“写成会议决议，不要写我个人意见” }
+              - { id: d8, name: 许静独立起草，周秉坤完全不知情 }
+              - { id: d9, name: 纪要由法院书记员林澈代写 }
+            success:
+              - type: narration
+                text: 翻转 2 票：会议记录原稿证明周秉坤把个人指令改写成集体决议。
+          - prompt: 第四组：210 万“安全整改专项”是什么钱？
+            votes: 2
+            correct: [d10]
+            targets:
+              - { id: d10, name: 2011 补助 90 万 + 2026 封管 120 万，同科目“处置成本”，由 Z-01 签批 }
+              - { id: d11, name: 两笔都是企业自愿公益捐赠，与政府无关 }
+              - { id: d12, name: 只有 2011 年补助，2026 年 120 万是另一笔工程款 }
+            success:
+              - type: narration
+                text: 翻转 2 票：同一专项账户支付了十五年的善后与封口成本。
+        success:
+          - type: narration
+            text: >-
+              八票全部翻转。听证席后排，一位老人把九张旧照片举到胸前；
+              顾清让书记员把“责任切割模板”六个字写进庭审笔录，并注明模板创建时间与修改账号。
+      - type: verdict
+        result: guilty
+        title: 周秉坤罪名成立，“按老办法办”首次写入判决说理
+        text: >-
+          本庭宣判：被告人周秉坤犯滥用职权罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十五年，
+          剥夺政治权利三年。其以集体纪要掩盖个人指令、以企业“安全整改专项”置换善后支出、
+          于 2026 年 9 月 19 日凌晨修改预案并下令封堵暗管、毁灭取样条件的事实，证据确实、充分。
+          许静因主动交出 2011 年会议记录原稿、当庭作证，依法从轻处理；方岚、罗启明另案处理。
+          判决书首次写明：不得以“按老办法办”等集体程序名义，将个人意志转化为免责模板。
+      - type: dialogue
+        speaker: guqing
+        fx: gavel
+        text: 闭庭。模板可以复制，责任不能复制。退庭。
+      - type: dialogue
+        speaker: linche
+        emotion: normal
+        text: 十五年前，我抄下了一句话；今天，法庭终于写下了这句话的作者。
+      - type: dialogue
+        speaker: sumu
+        emotion: normal
+        text: 爸，这次连那张让你认罪的纸，也不再是“老办法”了。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 8
+    day: 12
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -2323,5 +3375,8 @@ scenes:
       - type: dialogue
         speaker: linche
         text: 不是替你。是替下一个还会抄下批示的年轻书记员，让他不用再锁十五年。
+      - type: dialogue
+        speaker: linche
+        text: 周秉坤在判决书上签了字。这一次，签字的不再是“集体决定”，而是一个有名字的被告人。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”

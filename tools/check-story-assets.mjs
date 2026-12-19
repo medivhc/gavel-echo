@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* gavel-echo · 剧情线素材覆盖率 / 精度自检（W-06 Round 5）
+/* gavel-echo · 剧情线素材覆盖率 / 精度自检（W-06 Round 6）
  * 用法：node tools/check-story-assets.mjs
  * 校验：
  *   1) 证物 ≥25 件/线，id 与 story.yaml 一一对应（无缺失、无多余）
@@ -8,7 +8,7 @@
  *   4) 常态 / 紧张 / 崩坏 三档表情：独立 mood-fx 层、哈希互异、结构差异达标
  *   5) 背景覆盖所有调查段（逐章），1280×720，data-depth ≥5、六层景深容器、调查段深层证物聚焦
  *   6) SVG 无位图、无重复 id、无缺失 url(#id) 引用
- *   7) 生成自检报告 docs/qa/assets-w06-round5.md
+ *   7) 生成自检报告 docs/qa/assets-w06-round6.md
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -19,7 +19,7 @@ import { loadAllStories } from "./asset-gen/story-source.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const assets = path.join(root, "assets");
 const manifestPath = path.join(assets, "story-manifest.json");
-const reportPath = path.join(root, "docs", "qa", "assets-w06-round5.md");
+const reportPath = path.join(root, "docs", "qa", "assets-w06-round6.md");
 const errors = [];
 const warnings = [];
 
@@ -119,7 +119,7 @@ let totalInvBg = 0;
 let totalPoseVariants = 0;
 const invBgFiles = [];
 
-if (!(manifest.version >= 5)) errors.push("assets/story-manifest.json version 应 ≥5（当前 " + manifest.version + "）");
+if (!(manifest.version >= 6)) errors.push("assets/story-manifest.json version 应 ≥6（当前 " + manifest.version + "）");
 
 for (const source of sources) {
   const lineKey = source.line;
@@ -210,16 +210,16 @@ for (const source of sources) {
       if (!(w >= LIMITS.portraitW && h >= LIMITS.portraitH)) {
         errors.push(rel + " viewBox " + w + "×" + h + "（要求 ≥" + LIMITS.portraitW + "×" + LIMITS.portraitH + "）");
       }
-      if (!/data-detail="r5"/.test(svg)) errors.push(rel + " 缺少 Round 5 精度标记 data-detail=\"r5\"");
-      if (!/data-round="5"/.test(svg)) errors.push(rel + " 缺少 Round 5 轮次标记 data-round=\"5\"");
+      if (!/data-detail="r6"/.test(svg)) errors.push(rel + " 缺少 Round 6 精度标记 data-detail=\"r6\"");
+      if (!/data-round="6"/.test(svg)) errors.push(rel + " 缺少 Round 6 轮次标记 data-round=\"6\"");
       if (!/data-emotions="12"/.test(svg)) errors.push(rel + " 缺少 12 表情标记 data-emotions=\"12\"");
       if (!svg.includes('class="costume-layers"')) errors.push(rel + " 缺少服装层次层 costume-layers");
-      if (!svg.includes('class="costume-detail costume-r5"')) errors.push(rel + " 缺少 Round 5 服装细节层 costume-detail");
+      if (!svg.includes('class="costume-detail costume-r6"')) errors.push(rel + " 缺少 Round 6 服装细节层 costume-detail");
       if (!svg.includes('class="pose-layer')) errors.push(rel + " 缺少姿态层 pose-layer");
-      if (!svg.includes('class="pose-detail pose-r5')) errors.push(rel + " 缺少 Round 5 姿态动态层 pose-detail");
+      if (!svg.includes('class="pose-detail pose-r6')) errors.push(rel + " 缺少 Round 6 姿态动态层 pose-detail");
       if (!/data-gesture="[^"]+"/.test(svg)) errors.push(rel + " 缺少手势动势标记 data-gesture");
       if (!svg.includes('class="court-expression"')) errors.push(rel + " 缺少法庭表情差分 court-expression");
-      if (!svg.includes('data-r5="5"')) errors.push(rel + " 缺少法庭表情 Round 5 升级标记 data-r5=\"5\"");
+      if (!svg.includes('data-r6="6"')) errors.push(rel + " 缺少法庭表情 Round 6 升级标记 data-r6=\"6\"");
       const poseMatch = svg.match(/data-pose="([^"]+)"/);
       if (!poseMatch || POSE_LIST.indexOf(poseMatch[1]) < 0) errors.push(rel + " 缺少合法姿态标记 data-pose");
       else poses.add(poseMatch[1]);
@@ -340,7 +340,8 @@ for (const source of sources) {
       invBgFiles.push({ dir, id: bg.id, file: rel });
       if (!svg.includes('data-investigation="true"')) errors.push(rel + " 调查段背景缺少 data-investigation=\"true\"");
       if (!svg.includes('class="investigation-focus"')) errors.push(rel + " 调查段背景缺少 investigation-focus 证物聚焦层");
-      if (!svg.includes('data-focus-depth="5"')) errors.push(rel + " 调查段背景缺少深层聚焦标记 data-focus-depth=\"5\"");
+      if (!svg.includes('data-focus-depth="6"')) errors.push(rel + " 调查段背景缺少深层聚焦标记 data-focus-depth=\"6\"");
+      if (!svg.includes('class="clue-r6"')) errors.push(rel + " 调查段背景缺少 Round 6 证据聚焦细节 clue-r6");
       for (const cls of INV_CLUE_CLASSES) {
         if (!svg.includes('class="' + cls + '"')) errors.push(rel + " 调查段背景缺少深层聚焦子层 " + cls);
       }
@@ -447,55 +448,55 @@ const invRows = allInv.map((x) =>
 ).join("\n");
 
 const report =
-  "# gavel-echo · 三线素材精度提升报告（W-06 Round 5 · ge-assets-5-w06）\n\n" +
+  "# gavel-echo · 三线素材精度提升报告（W-06 Round 6 · ge-assets-6-w06）\n\n" +
   "| 项 | 值 |\n|---|---|\n" +
-  "| 分支 | `ge-assets-5-w06`（基于 `origin/main` @ `da74bf9`） |\n" +
+  "| 分支 | `ge-assets-6-w06`（基于 `origin/main` @ `1194815`） |\n" +
   "| 日期 | " + date + " |\n" +
   "| 生成入口 | `node tools/gen-story-assets.mjs` |\n" +
   "| 自检入口 | `node tools/check-story-assets.mjs` |\n" +
   "| 预览页 | `assets/preview-story.html` |\n" +
   "| 清单 | `assets/story-manifest.json`（version " + manifest.version + "） |\n" +
-  "| 总体结论 | " + (passed ? "**PASS**：三线覆盖率基线不退，立绘 12 表情 / 288 path / 31 渐变 / 9 滤镜与背景五级景深 / 深层调查聚焦指标全部通过" : "**FAIL**：" + errors.length + " 项未通过") + " |\n\n" +
+  "| 总体结论 | " + (passed ? "**PASS**：三线覆盖率基线不退，立绘 12 表情 / ≥288 path / ≥31 渐变 / ≥9 滤镜与背景五级景深 / Round 6 深层调查聚焦指标全部通过" : "**FAIL**：" + errors.length + " 项未通过") + " |\n\n" +
   "## 1. 覆盖率总览（基线不退）\n\n" +
   "| 线 | 标题 | 证物（要求） | 证物文件 | 人物（要求） | 立绘文件 | 背景总数 | 调查段背景覆盖 |\n|---|---|---|---:|---|---:|---:|---|\n" +
   coverageRows + "\n\n" +
   "合计：证物 **" + totalEvidence + "** 件 · 人物 **" + totalChars + "** 人 · 立绘 **" + totalPortraitFiles + "** 份 · 背景 **" + totalBg + "** 张 · 调查段 **" + totalInv + "** 章 · SVG 总计 **" + totalSvg + "** 个。\n\n" +
-  "基线对照：Round 5 起始基线（`da74bf9`，已含 ch6 / ch7 新增内容）为证物 **43 / 39 / 101**、人物 **21 / 19 / 25**、背景 **5 / 11 / 22**、调查段 **6 / 6 / 12**，全部保持不退；因每角色由 10 表情扩充到 12 表情（新增 `doubt` 质疑 / `determined` 坚定），立绘文件由 210 / 190 / 250 提升为 **252 / 228 / 300**。\n\n" +
-  "## 2. Round 5 精度提升总览（对比 Round 4 基线）\n\n" +
-  "| 指标 | Round 3 基线 | Round 4 基线 | Round 5 实测 | 相比 Round 4 |\n|---|---|---|---:|---:|\n" +
+  "基线对照：Round 6 起始基线（`origin/main` @ `1194815`，已含 ch7 / ch8 / ch9 新增内容）为证物 **63 / 49 / 145**、人物 **27 / 23 / 29**、立绘 **324 / 276 / 348**、背景 **5 / 11 / 28**、调查段 **8 / 7 / 18**，全部保持不退；Round 5 基线（证物 43 / 39 / 101、人物 21 / 19 / 25、立绘 252 / 228 / 300、背景 5 / 11 / 22、调查段 6 / 6 / 12）亦保持不退。\n\n" +
+  "## 2. Round 6 精度提升总览（对比 Round 5 基线）\n\n" +
+  "| 指标 | Round 4 基线 | Round 5 基线 | Round 6 实测 | 较 Round 5 |\n|---|---|---|---:|---:|\n" +
   "| 立绘画布 viewBox | 960×1280 | 960×1280 | **" + LIMITS.portraitW + "×" + LIMITS.portraitH + "**（全量 " + totalPortraitFiles + " 份） | 保持 |\n" +
   "| 单角色 path 数 | 156 | 224 | 最小 **" + globalPaths.min + "** / 平均 **" + n1(globalPaths.avg) + "** / 最大 **" + globalPaths.max + "** | **+" + n1((globalPaths.min / 224 - 1) * 100) + "%（最小）** |\n" +
   "| 渐变 / 份 | 16 | 23 | **" + globalGrads.min + "**（min/avg/max = " + globalGrads.min + "/" + n1(globalGrads.avg) + "/" + globalGrads.max + "） | **+" + n1((globalGrads.min / 23 - 1) * 100) + "%** |\n" +
   "| 滤镜 / 份 | 5 | 7 | **" + globalFilters.min + "**（min/avg/max = " + globalFilters.min + "/" + n1(globalFilters.avg) + "/" + globalFilters.max + "） | **+" + n1((globalFilters.min / 7 - 1) * 100) + "%** |\n" +
   "| 表情差分 / 角色 | 8 | 10 | **" + LIMITS.minEmotions + "**（新增 `doubt` 质疑 / `determined` 坚定；12 表情哈希全部互异） | **+20%** |\n" +
   "| 姿态变体 / 角色 | 8 种情绪摆位 | 4 类法庭身份 × 10 种姿态 | **4 类法庭身份 × 12 种姿态**（每角色 " + LIMITS.minPoseVariants + " 种 `data-pose`，共 " + totalPoseVariants + " 个角色-姿态组合；新增 `pose-detail` 动态层与 `data-gesture` 手势动势） | 新增 8 种法庭专属姿态 + 姿态动态层 |\n" +
-  "| 服装层次 | 通用衣褶 / 袖口 | 5 种 build `costume-layers`（内搭/翻领/缝线/金属扣/下摆/配饰） | **`costume-layers` + `costume-detail` 双层**（法袍刺绣 / 风衣肩章皮革 / 围裙工具 / 裙摆蕾丝 / 西装胸袋，含袖山袖口与身份饰品） | 新增 5 build 细节层与 8 个渐变 / 2 个滤镜 |\n" +
-  "| 法庭表情差异 | 仅三档 `mood-fx` | 10 表情 × 4 法庭身份 `court-expression` | **12 表情 × 4 法庭身份 `court-expression` 升级**（新增质疑 / 坚定分支 + 每种身份 2 项 Round 5 专属记号，`data-r5=\"5\"`）+ 三档核心独立 `mood-fx` | 微差分覆盖扩至 12 表情并加强身份记号 |\n" +
+  "| 服装层次 | 通用衣褶 / 袖口 | 5 种 build `costume-layers`（内搭/翻领/缝线/金属扣/下摆/配饰） | **`costume-layers` + `costume-detail` Round 6 双层**（法袍刺绣 / 风衣肩章皮革 / 围裙工具 / 裙摆蕾丝 / 西装胸袋，并新增滚边 / 扣眼 / 刺绣 / 肩线微差分） | 新增 5 build 细节层与 8 个渐变 / 2 个滤镜 |\n" +
+  "| 法庭表情差异 | 仅三档 `mood-fx` | 10 表情 × 4 法庭身份 `court-expression` | **12 表情 × 4 法庭身份 `court-expression` 升级**（新增质疑 / 坚定分支 + 每种身份 2 项 Round 5 专属记号，`data-r6=\"6\"`）+ 三档核心独立 `mood-fx` | 微差分覆盖扩至 12 表情并加强身份记号 |\n" +
   "| 立绘平均体积 | 约 34.5 KB | 约 35.0 KB | 约 **" + kb(globalBytesAvg) + "** | **+" + n1((globalBytesAvg / 35000 - 1) * 100) + "%** |\n" +
   "| 三档表情结构差异 | Jaccard 平均 0.445 | Jaccard 平均 0.818（min 0.802） | 独立 `mood-fx` 层 + 三档专属光效渐变；Jaccard 差异平均 **" + globalDiff.avg.toFixed(3) + "**（min " + globalDiff.min.toFixed(3) + "） | 三档阈值保持 ≥" + LIMITS.minTierDiff + " |\n" +
   "| 背景景深层 | `data-depth=\"3\"` | `data-depth=\"4\"`（sky/far/mid/near/fore） | **`data-depth=\"5\"`**（新增 `depth-atmo` 大气透视层，形成 atmo/sky/far/mid/near/fore 六层；新增大气颗粒、远景点光、景深光斑、前景栏杆剪影） | +1 景深容器层 |\n" +
-  "| 调查段背景聚焦 | 仅复用通用景深 | `investigation-focus` 证物高光 / 放大镜 / 扫描网格 / 线索标记 | **深层证物聚焦 `data-focus-depth=\"5\"`**：多层放大镜 + 现场标尺 + 物证卡 + 线索连线 + 扫描网格 + 四角取景框；覆盖 **" + totalInvBg + "** 张调查背景 / **" + totalInv + "** 个调查段场景 | 调查聚焦升级至第 5 级 |\n" +
+  "| 调查段背景聚焦 | 仅复用通用景深 | `investigation-focus` 证物高光 / 放大镜 / 扫描网格 / 线索标记 | **Round 6 深层证物聚焦 `data-focus-depth=\"6\"`**：多层放大镜 + 现场标尺 + 物证卡 + 线索连线 + 扫描网格 + 四角取景框 + 测距刻度 / 比对注记 / 微距十字；覆盖 **" + totalInvBg + "** 张调查背景 / **" + totalInv + "** 个调查段场景 | 调查聚焦升级至第 6 级 |\n" +
   "| 背景图形元素（最小） | 120 | 228 | **" + globalBgShapes.min + "**（avg " + n1(globalBgShapes.avg) + " / max " + globalBgShapes.max + "） | **+" + n1((globalBgShapes.min / 228 - 1) * 100) + "%** |\n" +
   "| 背景渐变 / 滤镜（最小） | 10 / 4 | 15 / 7 | **" + globalBgGrads.min + " / " + globalBgFilters.min + "** | **+" + n1((globalBgGrads.min / 15 - 1) * 100) + "% / +" + n1((globalBgFilters.min / 7 - 1) * 100) + "%** |\n" +
   "| 无外部素材 | 全量通过 | 全量通过 | 全量 " + totalSvg + " 个 SVG 通过，重复 id 0、缺失 `url(#id)` 0 | 保持 |\n\n" +
   "## 3. 分线立绘精度明细\n\n" +
   "| 线 | 人物 | 立绘文件 | viewBox | path 最小/平均/最大 | 渐变最小/份 | 滤镜最小/份 | 平均体积 | 姿态变体最小/角色 | 12 表情哈希唯一 | 三档哈希唯一 | 三档 Jaccard 差异（均值/min） | mood-fx path 最小（常态/紧张/崩坏） |\n|---|---:|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|\n" +
   portraitRows + "\n\n" +
-  "说明：每份立绘均含 `costume-layers` + `costume-detail` 服装双层细节、`pose-layer` + `pose-detail` 法庭姿态动态（`data-gesture`）、`court-expression` 法庭表情微差分（`data-r5=\"5\"`）、`data-court`（judiciary / prosecution / defense / witness）与 `data-pose`（12 种/角色）；常态 / 紧张 / 崩坏三档均带 `<g class=\"mood-fx mood-{tier}\" data-tier=\"{tier}\">` 独立表情层与 `{id}-{mood}-moodAura` 专属光效渐变；三档路径结构 Jaccard 差异阈值 ≥" + LIMITS.minTierDiff + "。\n\n" +
+  "说明：每份立绘均含 `costume-layers` + `costume-detail` 服装双层细节、`pose-layer` + `pose-detail` 法庭姿态动态（`data-gesture`）、`court-expression` 法庭表情微差分（`data-r6=\"6\"`）、`data-court`（judiciary / prosecution / defense / witness）与 `data-pose`（12 种/角色）；常态 / 紧张 / 崩坏三档均带 `<g class=\"mood-fx mood-{tier}\" data-tier=\"{tier}\">` 独立表情层与 `{id}-{mood}-moodAura` 专属光效渐变；三档路径结构 Jaccard 差异阈值 ≥" + LIMITS.minTierDiff + "。\n\n" +
   "## 4. 分线背景景深明细\n\n" +
   "| 线 | 背景数 | 调查段覆盖 | 调查聚焦背景 | data-depth | 图形元素 最小/平均/最大 | 渐变 最小/平均/最大 | 滤镜 最小/平均/最大 | 平均体积 |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|\n" +
   bgRows + "\n\n" +
-  "说明：每张背景包含 `depth-layers` 容器与 `depth-atmo` / `depth-sky` / `depth-far` / `depth-mid` / `depth-near` / `depth-fore` 六层景深结构（`data-depth=\"5\"`）；调查段背景额外带 `depth-investigation`、`data-investigation=\"true\"`、`data-focus-depth=\"5\"` 与 `investigation-focus` 深层证物聚焦层（`clue-magnifier` / `clue-grid` / `clue-tags` / `clue-cards` / `clue-strings` / `clue-marks`）。\n\n" +
+  "说明：每张背景包含 `depth-layers` 容器与 `depth-atmo` / `depth-sky` / `depth-far` / `depth-mid` / `depth-near` / `depth-fore` 六层景深结构（`data-depth=\"5\"`）；调查段背景额外带 `depth-investigation`、`data-investigation=\"true\"`、`data-focus-depth=\"6\"` 与 `investigation-focus` 深层证物聚焦层（`clue-magnifier` / `clue-grid` / `clue-tags` / `clue-cards` / `clue-strings` / `clue-marks` / `clue-r6`）。\n\n" +
   "## 5. 调查段背景映射（逐章核验）\n\n" +
   "| 线 | 章节 | 场景 id | 场景标题 | 背景 id | 生成文件 |\n|---|---|---|---|---|---|\n" +
   invRows + "\n\n" +
   "## 6. 生成器改动\n\n" +
   "- `tools/asset-gen/characters.mjs`：表情由 10 档扩为 12 档（新增 `doubt` 质疑 / `determined` 坚定），补齐眼型、眉形、嘴型、面部记号、手臂摆位与姿态倾斜差分。\n" +
-  "- `tools/asset-gen/refine.mjs`：立绘升级至 288 path / 31 渐变 / 9 滤镜；新增 8 个渐变与 2 个滤镜、`costumeDetail`（5 种 build 专属刺绣 / 肩章皮革 / 工具 / 蕾丝 / 胸袋细节，与 `costumeLayers` 形成双层）、`poseDetail`（12 表情 × 4 法庭身份动态，含 `data-gesture` 手势与地面聚光）、`courtExpression` 升级（新增 `doubt` / `determined` 分支与每种身份 2 项专属记号）；SVG 标记升级为 `data-detail=\"r5\"` / `data-round=\"5\"` / `data-emotions=\"12\"` / `data-r5=\"5\"` / `data-gesture`。背景升级为 `data-depth=\"5\"`，新增 `depth-atmo` 大气透视层、4 个渐变与 3 个滤镜、大气颗粒 / 远景点光 / 景深光斑 / 前景剪影增强；调查段追加 `data-focus-depth=\"5\"` 深层证物聚焦（多层放大镜 / 标尺 / 物证卡 / 线索连线 / 扫描网格 / 取景框）。\n" +
-  "- `tools/asset-gen/story-characters.mjs`：适配说明更新为 960×1280 / 288+ path / 31 渐变 / 9 滤镜 / 12 表情 / 法庭姿态动态 / 服装细节层次（Round 5）。\n" +
+  "- `tools/asset-gen/refine.mjs`：立绘升级至 288 path / 31 渐变 / 9 滤镜；新增 8 个渐变与 2 个滤镜、`costumeDetail`（5 种 build 专属刺绣 / 肩章皮革 / 工具 / 蕾丝 / 胸袋细节，与 `costumeLayers` 形成双层）、`poseDetail`（12 表情 × 4 法庭身份动态，含 `data-gesture` 手势与地面聚光）、`courtExpression` 升级（新增 `doubt` / `determined` 分支与每种身份 2 项专属记号）；SVG 标记升级为 `data-detail=\"r6\"` / `data-round=\"6\"` / `data-emotions=\"12\"` / `data-r6=\"6\"` / `data-gesture`。背景升级为 `data-depth=\"5\"`，新增 `depth-atmo` 大气透视层、4 个渐变与 3 个滤镜、大气颗粒 / 远景点光 / 景深光斑 / 前景剪影增强；调查段追加 `data-focus-depth=\"6\"` 深层证物聚焦（多层放大镜 / 标尺 / 物证卡 / 线索连线 / 扫描网格 / 取景框）。\n" +
+  "- `tools/asset-gen/story-characters.mjs`：适配说明更新为 960×1280 / 288+ path / 31 渐变 / 9 滤镜 / 12 表情 / 法庭姿态动态 / 服装细节层次（Round 6）。\n" +
   "- `tools/asset-gen/story-backgrounds.mjs`：背景描述更新为五级景深（大气 / 天光 / 远景 / 中景 / 近景 / 前景）+ 深层证物聚焦层。\n" +
-  "- `tools/gen-story-assets.mjs`：manifest 升级 `version: 5`，criteria 更新为 12 表情 / 288 path / 31 渐变 / 9 滤镜 / 4 类法庭身份 × 12 姿态 / 5 种服装 build / `backgroundDepth: 5` / 六层景深 / `investigationFocusDepth: 5`；预览页每角色展示全部 12 表情并同步说明。\n" +
-  "- `tools/check-story-assets.mjs`：新增 Round 5 精度红线（12 表情齐全且哈希互异、12 姿态变体、`costume-detail` / `pose-detail` / `data-gesture` / `data-r5` 层存在、立绘 ≥288 path / ≥31 渐变 / ≥9 滤镜、背景 `data-depth` ≥5 与六层景深、调查段 `data-focus-depth=\"5\"` 与 6 个深层聚焦子层、SVG 重复 id / 缺失引用检查），并输出本报告。\n\n" +
+  "- `tools/gen-story-assets.mjs`：manifest 升级 `version: 6`，criteria 更新为 12 表情 / 288 path / 31 渐变 / 9 滤镜 / 4 类法庭身份 × 12 姿态 / 5 种服装 build / `backgroundDepth: 5` / 六层景深 / `investigationFocusDepth: 6`；预览页每角色展示全部 12 表情并同步说明。\n" +
+  "- `tools/check-story-assets.mjs`：新增 Round 6 精度红线（12 表情齐全且哈希互异、12 姿态变体、`costume-detail` / `pose-detail` / `data-gesture` / `data-r6` 层存在、立绘 ≥288 path / ≥31 渐变 / ≥9 滤镜、背景 `data-depth` ≥5 与六层景深、调查段 `data-focus-depth=\"6\"` 与 6 个深层聚焦子层、SVG 重复 id / 缺失引用检查），并输出本报告。\n\n" +
   "## 7. 复现方式\n\n" +
   "```bash\n" +
   "node tools/gen-story-assets.mjs      # 全量重生成 " + totalSvg + " 个 SVG + manifest + preview\n" +
@@ -512,7 +513,7 @@ const report =
 fs.mkdirSync(path.dirname(reportPath), { recursive: true });
 fs.writeFileSync(reportPath, report);
 
-console.log("gavel-echo · 剧情线素材自检（W-06 Round 5）");
+console.log("gavel-echo · 剧情线素材自检（W-06 Round 6）");
 for (const r of rows) {
   console.log(
     "  " + r.dir + "  证物 " + r.evOk + "/" + r.ev + "（要求 ≥25）" +

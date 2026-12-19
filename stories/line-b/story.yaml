@@ -1,7 +1,7 @@
 # =============================================================================
-# gavel-echo · 剧情线 B《潮退之后》· 十二章可玩正文
-# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码 → 模板的继承人
-# 105 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90/95/100/105 条为章节级反转。
+# gavel-echo · 剧情线 B《潮退之后》· 十三章可玩正文
+# 社会派：北堤浮尸 → 直播审判 → 十五年前的潮声 → 退潮之后 → 潮水退干净 → 模板的底层 → 模板的回声 → 模板的审判 → 示范文本 → 复权 → 模板的下一版 → 模板的源代码 → 模板的继承人 → 模板的遗嘱
+# 120 段反转全部登记；第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75/80/85/90/95/100/105/110/115/120 条为章节级反转。
 # 公平性：每条反转均登记 mechanism（A/B 机制）+ hintRefs + setupRefs；
 # QA-08 机制：A7 指纹/勘查 / A8 拖拽旋转 / B7 慢放 已嵌入调查段；
 # 第五章补入 A5 心灵枷锁 / A7 科学勘查 / A11 脑内整理 / B9 死者记忆 / B10 最终辩论；
@@ -12,6 +12,7 @@
 # 第十章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B6 多证人同席 / B7 看穿 / B10 最终辩论；十四组新证言含多证人同席、当庭翻供与再审复审。
 # 第十一章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审。
 # 第十二章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审，算法继承模板不能免责。
+# 第十三章补入 A7 科学勘查 / A9 逻辑整合 / A10 案件重建 / B9 死者记忆重建 / B10 最终辩论；十五组新证言含多证人同席、当庭翻供与再审复审，数字遗嘱与自动谅解仍在执行 1998—2028 模板。
 # =============================================================================
 meta:
   id: line-b-ebb
@@ -20,7 +21,7 @@ meta:
   chapter: 1
   line: B
   author: W-08
-  version: 9
+  version: 10
   start: prologue
   synopsis: >-
     调查记者沈知微死在北堤浅水区，外卖骑手苏木被直播成“勒索杀人”的凶手。
@@ -54,6 +55,12 @@ meta:
     “善后通 3.0”自动降级静音并写成“违规关闭报警”，系统在调查组成立前自动生成事故报告、保密协议与统一通稿；
     法庭通过训练数据集、规则锁定日志、2027 年原始检测记录与经开区推荐考核表，确认 1998—2027 四步模板源代码
     已被封装进算法四模块，判决温晓雨无罪，马国强、秦少华、舒妍责任链罪名成立，善后通 3.0 停用，算法继承模板不能免责。
+    第十三章追查 2028 年 7 月 18 日云汀颐养中心火灾：夜班护理员顾晚晴上报配电箱焦糊却被
+    “善行 1.0”按 TEMPLATE-04 自动锁闭防火门、静音烟感并写成“违规锁门关烟感”，系统在调查组成立前
+    自动生成事故报告并用五名住养老人旧语音合成“数字遗嘱”与家属谅解书；法庭通过原始维修工单、
+    配电箱电热熔痕、代码迁移日志、WILL-01/02 模块、96 万元购买服务合同与 8 家机构 384 万元台账，
+    确认善行 1.0 是善后通 3.0 的换名继承，判决顾晚晴无罪，蒋明远、罗佩文、陆行舟责任链罪名成立，
+    善行 1.0 停用，数字遗嘱与自动谅解无效，1998—2028 四步模板的遗嘱仍在自动执行。
 
 characters:
   - id: linche
@@ -438,6 +445,86 @@ characters:
     aliases:
       - 郑师傅
       - 老维护工
+  - id: gu_wanqing
+    name: 顾晚晴
+    color: '#d4e0e8'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      outfit: '#4b6570'
+      accent: '#d4e0e8'
+      skin: '#f0c9a8'
+    aliases:
+      - 顾护理员
+      - 夜班护理员
+  - id: jiang_mingyuan
+    name: 蒋明远
+    color: '#b8a58c'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3a3530'
+      accent: '#b8a58c'
+      skin: '#e6c3a0'
+    aliases:
+      - 蒋院长
+      - 颐养中心院长
+  - id: luo_peiwen
+    name: 罗佩文
+    color: '#d6b0b8'
+    side: center
+    art:
+      kind: portrait
+      hair: bun
+      outfit: '#4a3d48'
+      accent: '#d6b0b8'
+      skin: '#e6c3a0'
+    aliases:
+      - 罗副主任
+      - 智慧养老办主任
+  - id: lu_xingzhou
+    name: 陆行舟
+    color: '#9fc0b8'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#2f3c3a'
+      accent: '#9fc0b8'
+      skin: '#e6c3a0'
+    aliases:
+      - 陆总
+      - 归舟科技创始人
+  - id: qiu_yan
+    name: 邱雁
+    color: '#d9cfc0'
+    side: left
+    art:
+      kind: portrait
+      hair: long
+      outfit: '#4a4640'
+      accent: '#d9cfc0'
+      skin: '#f0c9a8'
+    aliases:
+      - 阿雁
+      - 遇难者家属
+  - id: geng_baoshan
+    name: 耿保山
+    color: '#c3cbb8'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3d4438'
+      accent: '#c3cbb8'
+      skin: '#d9ae86'
+    aliases:
+      - 耿师傅
+      - 维修电工
 backgrounds:
   - id: north_dike
     name: 北堤 · 退潮
@@ -493,6 +580,16 @@ backgrounds:
     art:
       kind: workshop
       seed: 215
+  - id: bg_c13_home
+    name: 云汀颐养中心 · 三层走廊
+    art:
+      kind: tower
+      seed: 216
+  - id: bg_c13_lab
+    name: 归舟科技 · 善行机房
+    art:
+      kind: workshop
+      seed: 217
 evidence:
   - id: e01_flashlight
     name: 手电筒
@@ -1650,6 +1747,215 @@ evidence:
       江禾：“秦院长，TEMPLATE-04 把夜班值班员优先归责，标签会不会太偏？”
       秦少华：“偏才稳。事故总要有人负责，系统只是把负责的人提前写好。”
       声纹比对：讲课人声纹与秦少华吻合度 98.8%。
+    art:
+      kind: tape
+      palette: '#707a80'
+  - id: e119_fire_scene_survey
+    name: 云汀颐养中心火灾现场勘查
+    desc: 三层东侧配电间起火，消防门处于电子锁闭“防走失模式”；烟感被设“测试静音”；手动释放按钮玻璃被砸碎，无违规大功率电器。
+    detail: |-
+      云汀颐养中心“7·18”火灾现场勘查（2028-07-19）：
+      起火点位于三层东侧配电间，配电箱进线端绝缘碳化、铜导线有电热熔痕；三层东侧防火门处于“防走失模式”电子锁闭，断电后仍无法从走廊侧开启。
+      三层烟感探测器被系统设为“测试静音”，消防广播未启动；走廊手动释放按钮外盖玻璃碎裂，按钮有被按压痕迹。
+      五个老人房间及护工休息区未发现电热毯、热得快等大功率电器；七名遇难者集中在三层东侧走廊与房间内。
+    art:
+      kind: photo
+      palette: '#8d7f6f'
+  - id: e120_fire_autopsy
+    name: 七名遇难者尸检与烟气报告
+    desc: 邱德顺、林秀英、周根生、陈文静、许阿福与护工吴春梅、赵小满死亡窗口 23:22—23:40；死因为烟气吸入与一氧化碳中毒，非烧死或违规用电。
+    detail: |-
+      七名遇难者：住养老人邱德顺、林秀英、周根生、陈文静、许阿福；夜班护工吴春梅、赵小满。
+      死亡窗口均为 23:22—23:40；血液碳氧血红蛋白浓度均超过 50%，死因为火灾烟气吸入与一氧化碳中毒，体表无大面积烧伤。
+      起火后 23:20 起三层东侧走廊烟感已探测到烟气，但广播静音、防火门锁闭；若 22:20 预警广播与消防门联动正常，七人可在 23:30 前撤离。
+      五名老人房间未发现电热毯等大功率电器。
+    art:
+      kind: document
+      palette: '#c9b27a'
+  - id: e121_smart_lock_log
+    name: 善行 1.0 消防门与烟感联动日志
+    desc: 21:45 蒋明远账号开启“示范点验收模式”；22:20 规则 TEMPLATE-04 自动降级顾晚晴工单并将三层烟感静音、防火门锁为“防走失模式”；22:30 归舟远程延长静音。
+    detail: |-
+      云汀颐养中心“善行 1.0”智慧养老平台日志（2028-07-18）：
+      21:45:10 管理员账号 YT-ADMIN（蒋明远）开启“示范点验收模式”：消防广播切测试静音、消防联动改“人工确认”。
+      22:10:06 工号 GWQ-07（顾晚晴）提交“三层东侧配电箱焦糊发热，申请断电停业、打开消防门”高风险工单。
+      22:20:18 规则 TEMPLATE-04 触发：“夜间护理员误报率 88%，降级为一般巡检建议”，同时将三层烟感设为“测试静音”，三层东侧防火门锁为“防走失模式”。
+      22:30:10 归舟科技远程账号 GZ-REMOTE 将三层烟感静音延长至次日 06:00。
+      23:26:41 顾晚晴按压三层手动释放按钮，系统返回“权限不足”；23:27:12 手动报警被拉下，仅二层广播启动。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e122_alarm_manual_log
+    name: 手动报警、119 通话与消防联动记录
+    desc: 23:24 顾晚晴拨打 119；23:26 按压手动释放按钮；23:27 拉响手动报警；23:36 消防破拆三层防火门。
+    detail: |-
+      消防与应急记录：
+      23:24:05 顾晚晴手机拨打 119，报告“云汀颐养中心三层东侧配电箱起火，有老人被困，消防门打不开”。
+      23:26:41 三层消防门手动释放按钮被按压并砸碎外盖，平台返回“管理员权限不足”。
+      23:27:12 三层走廊手动报警按钮被拉下；因系统广播切测试静音，仅二层本地警报器鸣响。
+      23:36:20 消防救援人员破拆三层东侧防火门；23:46 明火扑灭。
+      手动释放按钮与手动报警按钮均检出顾晚晴右手拇指及掌纹。
+    art:
+      kind: register
+      palette: '#7d8fa0'
+  - id: e123_wiring_fault_photo
+    name: 三层配电箱线路过热熔痕照片
+    desc: 配电箱进线端铜导线电热熔痕、绝缘长期碳化，非当晚瞬时短路；箱内积尘与 2028 年 6 月未更换的旧线一致。
+    detail: |-
+      现场照片与电气检验：三层东侧配电箱进线端铜导线呈电热熔痕，绝缘层由内向外碳化，箱内积尘厚重；接线端子有长期过热变色。
+      检验意见：起火源为配电箱进线端线路长期过载、绝缘老化发热，并非顾晚晴使用大功率电器或当晚瞬时短路。
+      箱内导线型号与 2028-06-30 原始维修工单照片一致，未更换新线。
+    art:
+      kind: photo
+      palette: '#8b7f6a'
+  - id: e124_2028_repair_original
+    name: 2028-06-30 电气维修原始工单
+    desc: 原始工单：三层东侧配电箱线路老化、空开发热，结论“立即停用更换”；耿保山签名，背面注“罗主任要求验收后再修，工单先改正常”。
+    detail: |-
+      《云汀颐养中心电气维修工单》（原始件，耿保山保存）：
+      日期 2028-06-30；故障：三层东侧配电箱进线绝缘老化、空开接线端发热，存在火灾隐患。
+      结论：“立即停用三层东侧配电箱，更换进线电缆及空开。”维修电工签名：耿保山。
+      背面铅笔字：“罗主任要求 7 月 20 日示范点验收后再修，工单先改‘正常’，否则扣维保款。”
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e125_2028_repair_archive
+    name: 2028-06-30 电气维修存档“正常”工单
+    desc: 存档工单结论“线路正常，已清洁”；编号日期与原始件相同，签名笔迹不符，页脚二次打印，故障描述改成“积尘清洁”。
+    detail: |-
+      《云汀颐养中心电气维修工单》（存档版）：
+      日期 2028-06-30；结论：“三层配电箱线路正常，已清洁积尘，可继续使用。”维修电工栏“耿保山”，签名笔迹与本人其他记录不符。
+      原始“绝缘老化、空开发热、立即停用更换”被改为“积尘、无明显异常”；页脚有 2028-07-01 二次打印与日期覆盖痕迹。
+    art:
+      kind: document
+      palette: '#b0a08c'
+  - id: e126_shanxing_manual
+    name: 《善行 1.0 智慧养老应急善后操作手册》
+    desc: 四模块沿用风险定性/现场管控/补偿代偿/统一口径；新增 WILL-01 数字遗嘱、WILL-02 自动谅解；内置善后通 3.0 与 1998—2027 文本。
+    detail: |-
+      《善行 1.0 智慧养老应急善后操作手册》（归舟科技，2028-04）：
+      模块一 风险定性：按岗位与历史标签自动生成事故初判，优先标注“夜间误报/违规操作/擅自留宿”。
+      模块二 现场管控：联动智能门锁、烟感与广播，异常工单可自动降级并锁闭“防走失”。
+      模块三 补偿代偿：自动生成一次性补偿及保密协议，内置放弃复议诉讼、不得受访条款。
+      模块四 统一口径：一键生成事故通报、媒体通稿与家属沟通纪要。
+      新增模块：WILL-01 数字遗嘱（用逝者语音/影像生成谅解与授权）；WILL-02 自动谅解（自动生成放弃追责与受访条款）。
+      附录列明：核心引擎来自善后通 3.0，并内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引。
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e127_shanxing_training_dataset
+    name: 善行 1.0 训练集与模板来源清单
+    desc: 训练集直接复制善后通 3.0 语料与 TEMPLATE-01—05，新增 2028 养老事故与家属语音样本；标签“夜间误报/违规操作/自动谅解”。
+    detail: |-
+      “善行 1.0”训练数据集清单（版本 1.0.3）：
+      基础语料：直接复制“善后通 3.0”训练集，含 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引与历次善后协议。
+      新增语料：2028 年养老机构事故报告、家属沟通录音、逝者生前语音与视频样本。
+      标注标签：“夜间误报”“违规操作”“擅自留宿”“自动谅解”“数字遗嘱”。
+      规则集：TEMPLATE-01 先定性；TEMPLATE-02 限制取证；TEMPLATE-03 一次补偿；TEMPLATE-04 夜间值班员优先归责；TEMPLATE-05 统一口径；WILL-01 数字遗嘱；WILL-02 自动谅解。
+    art:
+      kind: register
+      palette: '#a8b6a0'
+  - id: e128_shanxing_audit
+    name: 善行 1.0 模型决策与自动生成审计日志
+    desc: 21:45 验收模式；22:20 TEMPLATE-04 自动降级锁门静音；次日 04:10 自动生成报告，04:12 生成数字遗嘱，05:30 上传，06:15 蒋、06:30 罗确认。
+    detail: |-
+      善行 1.0 模型决策审计日志（不可修改只读副本）：
+      2028-07-18 21:45:10 管理员账号 YT-ADMIN 开启“示范点验收模式”。
+      22:20:18 规则 TEMPLATE-04 触发，将 GWQ-07 高风险工单降级并静音三层烟感、锁闭三层东侧防火门；22:30:10 GZ-REMOTE 延长静音至次日 06:00。
+      2028-07-19 04:10:12 自动生成事故调查报告草稿，作者 shanxing_auto。
+      04:12:40 规则 WILL-01/WILL-02 自动生成五名住养老人的“数字遗嘱”及七份“家属谅解确认书”。
+      05:30 自动上传云汀区民政局智慧养老平台；06:15 蒋明远电子签名确认；06:30 罗佩文账号确认；09:00 调查组成立。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e129_yunting_service_contract
+    name: 云汀区民政局“善行 1.0”购买服务合同
+    desc: 民政局作为购买方支付 96 万元/年，推荐 8 家养老机构接入；第 4 条约定事故结论与数字遗嘱由系统辅助生成，机构不得修改核心定性。
+    detail: |-
+      《云汀区智慧养老“善行 1.0”应急善后服务合同》（YT-MZ-2028-04）：
+      甲方：云汀区民政局（智慧养老办，罗佩文签字）；乙方：归舟科技；服务费 96 万元/年。
+      第 3 条：乙方每年为全区 8 家养老机构提供“善行 1.0”平台与事故善后服务。
+      第 4 条：事故结论、补偿方案与数字遗嘱由系统辅助生成，甲方与养老机构不得自行修改核心定性。
+      第 7 条：系统生成的调查报告、谅解书与统一通稿，机构确认后使用。
+    art:
+      kind: document
+      palette: '#b9ae90'
+  - id: e130_shanxing_client_ledger
+    name: 归舟科技客户台账与收费明细
+    desc: 8 家养老机构接入、合同总额 384 万元，民政局另付 96 万元/年；3 起事故结论由系统预生成，2 起写成“夜间误报、违规操作”。
+    detail: |-
+      归舟科技“善行 1.0”客户台账（2028）：
+      签约养老机构 8 家，机构合同总额 384 万元；云汀区民政局年度服务费 96 万元。
+      其中 3 家养老机构事故后使用“一键善后”，3 起事故初判结论均在系统内预生成，2 起写成“夜间误报、违规操作”，1 起写成“擅自留宿”。
+      台账备注：“家属听到逝者数字遗嘱后，平均 2.5 小时签署一次性补偿及谅解确认书。”
+    art:
+      kind: register
+      palette: '#a8b6a0'
+  - id: e131_2028_auto_report
+    name: 善行 1.0 自动生成的 2028 火灾调查报告与数字遗嘱
+    desc: 2028-07-19 04:10 自动生成：预填顾晚晴违规锁门关烟感、七名死者违规用电/擅自留宿；附五份合成数字遗嘱与七份谅解书；早于调查组成立近 5 小时。
+    detail: |-
+      《云汀颐养中心“7·18”火灾事故调查报告（草稿）》，创建时间 2028-07-19 04:10:12，作者 shanxing_auto：
+      事故原因：“夜班护理员顾晚晴违规锁闭三层消防通道、关闭烟感报警；七名死者违规使用大功率电器、擅自留宿。”
+      处理建议：“追究顾晚晴刑事责任；七名死者按违规操作处理；家属签署一次性补偿及数字遗嘱确认书。”
+      附件自动生成五份“数字遗嘱”、七份《家属谅解及补偿确认书》（每人 12 万元）；05:30 上传区民政局平台，06:15 蒋明远电子签名，06:30 罗佩文账号确认。
+      调查组 2028-07-19 09:00 才成立。
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e132_gu_wanqing_phone
+    name: 顾晚晴通话录音与手动报警记录
+    desc: 22:10 报告配电箱焦糊申请断电停业；蒋明远答“验收在即先别停”；23:24 拨打 119；23:26 按手动释放，23:27 拉响报警。
+    detail: |-
+      顾晚晴手机通话录音（2028-07-18 22:10—22:15）：
+      顾晚晴：“蒋院长，三层东侧配电箱焦糊味很重，盖板烫手，我申请马上断电、打开消防门、疏散老人。”
+      蒋明远：“明天区里示范点验收，现在停电停业谁负责？先别动，等明天维保来。系统会处理。”
+      23:24:05 顾晚晴拨打 119；23:26:41 按压三层消防门手动释放按钮，系统返回“权限不足”；23:27:12 拉下手动报警。
+    art:
+      kind: tape
+      palette: '#7d8fa0'
+  - id: e133_lu_xingzhou_transfer_log
+    name: 陆行舟代码迁移与授权日志
+    desc: 2028-03-28 陆行舟导出善后通 3.0 核心代码改名善行 1.0，保留 TEMPLATE-01—05 并新增 WILL-01/02；04-10 民政局签约。
+    detail: |-
+      归舟科技代码仓库迁移日志（陆行舟账号 LXZ-ADMIN）：
+      2028-03-28 02:14 从安澜数智清算备份导出 shanhoutong_core_v3，重命名 shanxing_core_v1；注释保留 TEMPLATE-01 至 05 与四模块，新增 WILL-01 数字遗嘱、WILL-02 自动谅解。
+      2028-04-02 内部邮件：“对外称公益版，文档删去善后通与安澜字样，核心规则不动。”
+      2028-04-10 云汀区民政局签署 96 万元/年服务合同。
+      2028-05-20 闭门培训录音确认“善后通停了，源代码还在我们手里”。
+    art:
+      kind: register
+      palette: '#8d99a6'
+  - id: e134_voice_original_and_will
+    name: 邱德顺原始语音与合成“数字遗嘱”比对
+    desc: 原声里父亲叫“阿雁”并伴咳嗽；数字遗嘱叫“小雁”、无咳嗽、背景有客服提示音，声纹拼接痕迹明显，含 WILL-01 水印。
+    detail: |-
+      邱雁保存的父亲邱德顺原始语音（2028-05 端午视频）：“阿雁，爸今天氧气机声音有点大，你别担心，咳、咳，下周你带小满来看我。”
+      家属 2028-07-19 07:10 收到的“数字遗嘱”：“小雁，我违规使用电热毯引发火灾，自愿谅解院方，不追究责任，同意 12 万元补偿，放弃复议诉讼与受访。”
+      比对意见：合成语音称呼“小雁”与原声“阿雁”不符；原声每句前有清嗓咳嗽，遗嘱无咳嗽；背景 1.8 秒处残留归舟客服回访提示音“请对本次服务评价”；声纹拼接点 3 处，元数据含 WILL-01 水印，生成时间 2028-07-19 04:12:40。
+    art:
+      kind: tape
+      palette: '#707a80'
+  - id: e135_luo_recommendation
+    name: 云汀区民政局推荐“善行 1.0”通知与 2028 考核表
+    desc: 推荐全区 8 家养老机构采购善行 1.0；考核表零上访、零诉讼、零舆情各加 5 分，事故负面报道一票否决；签发人罗佩文。
+    detail: |-
+      《关于推荐“善行 1.0”智慧养老应急善后平台的通知》（云民〔2028〕19 号）：
+      “经研究，推荐全区 8 家养老机构统一接入归舟科技‘善行 1.0’，纳入智慧养老示范点建设；接入情况与年度考核挂钩。”签发人：罗佩文。
+      附件《2028 云汀区养老机构安全稳定考核评分表》：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分；“因事故引发负面报道的，一票否决”。制表：区民政局智慧养老办。
+      页脚手写：“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情。”
+    art:
+      kind: document
+      palette: '#b5a88a'
+  - id: e136_shanxing_training_audio
+    name: 归舟科技“善行 1.0”闭门培训录音
+    desc: 2028-05-20 陆行舟原声：“善后通停了，源代码还在我们手里；老人不会上访，数字遗嘱一放，家属就签”；传授 WILL-01/02 用法。
+    detail: |-
+      2028-05-20 归舟科技闭门培训录音（叶蓁从参训干部处取得）：
+      陆行舟：“善后通停了没关系，源代码还在我们手里。养老院比企业更好善后：老人不会上访，数字遗嘱一放，家属就签了。
+      WILL-01 用老人自己的声音生成谅解书，WILL-02 自动塞进放弃复议诉讼条款；家属听到亲人的声音，一般不会做声纹鉴定。”
+      罗佩文：“7 月 20 日验收前平台要保证零信访、零舆情；真出了事，系统会先出报告。”
+      声纹比对：陆行舟吻合度 98.6%，罗佩文吻合度 98.1%。
     art:
       kind: tape
       palette: '#707a80'
@@ -2988,6 +3294,334 @@ turnabouts:
       - evidence:e110_shanhoutong_model_audit
       - scene:investigation12
       - evidence:e112_anlan_client_ledger
+  - id: B-R106
+    scene: trial13_day1
+    type: evidence
+    level: segment
+    title: 报警不是顾晚晴关的，是善行 1.0 按 TEMPLATE-04 自动锁闭消防门并静音烟感
+    description: 21:45 蒋明远账号开启验收模式；22:20 系统自动降级顾晚晴工单；23:26 她按手动释放，23:27 拉响手动报警。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e121_smart_lock_log
+      - evidence:e122_alarm_manual_log
+      - evidence:e132_gu_wanqing_phone
+      - statement:t13_gu1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e121_smart_lock_log
+      - scene:investigation13
+      - evidence:e132_gu_wanqing_phone
+  - id: B-R107
+    scene: trial13_day1
+    type: evidence
+    level: segment
+    title: 2028-06-30 维修工单不是正常，原始记录要求立即停用更换，存档件被改写
+    description: 原始工单写明三层东侧配电箱绝缘老化、空开发热、立即停用更换；存档“正常”签名不符、二次打印。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e125_2028_repair_archive
+      - evidence:e124_2028_repair_original
+      - evidence:e123_wiring_fault_photo
+      - statement:t13_jiang1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e125_2028_repair_archive
+      - scene:investigation13
+      - evidence:e124_2028_repair_original
+  - id: B-R108
+    scene: trial13_day1
+    type: evidence
+    level: segment
+    title: 三层配电箱不是当晚第一次故障，铜导线电热熔痕证明线路老化长期过热
+    description: 配电箱进线端有电热熔痕、绝缘由内向外碳化；未更换新线，排除当晚瞬时短路与大功率电器。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e123_wiring_fault_photo
+      - evidence:e119_fire_scene_survey
+      - evidence:e124_2028_repair_original
+      - statement:t13_geng1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e123_wiring_fault_photo
+      - scene:investigation13
+      - evidence:e119_fire_scene_survey
+  - id: B-R109
+    scene: trial13_day1
+    type: evidence
+    level: segment
+    title: 善行 1.0 不是独立公益软件，核心代码直接来自善后通 3.0 并保留 TEMPLATE-01—05
+    description: 陆行舟 2028-03-28 导出善后通核心代码改名善行 1.0；手册内置善后通与 1998—2027 文本，新增 WILL 模块。
+    mechanism:
+      - A7
+      - B3
+      - B4
+      - B6
+    hintRefs:
+      - evidence:e133_lu_xingzhou_transfer_log
+      - evidence:e126_shanxing_manual
+      - evidence:e127_shanxing_training_dataset
+      - statement:t13_luo1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e133_lu_xingzhou_transfer_log
+      - scene:investigation13
+      - evidence:e126_shanxing_manual
+  - id: B-R110
+    scene: trial13_day1
+    type: cognition
+    level: chapter
+    title: 数字遗嘱不是死者遗愿，是善行 1.0 用旧语音合成的自动谅解与封口
+    description: 邱德顺原声叫“阿雁”并伴咳嗽；数字遗嘱叫“小雁”、无咳嗽、背景有客服提示音，含 WILL-01 水印与拼接声纹。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B9
+      - B16
+    hintRefs:
+      - evidence:e134_voice_original_and_will
+      - evidence:e131_2028_auto_report
+      - evidence:e127_shanxing_training_dataset
+      - evidence:e126_shanxing_manual
+      - statement:t13_qiu1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e134_voice_original_and_will
+      - scene:investigation13
+      - evidence:e131_2028_auto_report
+  - id: B-R111
+    scene: trial13_day1
+    type: motive
+    level: segment
+    title: 民政局不是见证，是推荐 8 家养老机构采购善行 1.0 并纳入零上访零诉讼零舆情考核
+    description: 民政局支付 96 万元/年并签发推荐函；2028 考核表零上访、零诉讼、零舆情各加 5 分，负面报道一票否决。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e135_luo_recommendation
+      - evidence:e129_yunting_service_contract
+      - evidence:e130_shanxing_client_ledger
+      - statement:t13_lu1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e135_luo_recommendation
+      - scene:investigation13
+      - evidence:e129_yunting_service_contract
+  - id: B-R112
+    scene: trial13_day1
+    type: evidence
+    level: segment
+    title: 2028-06-30 维修不是忘了做，是验收前被压成“正常”，蒋明远与罗佩文要求不得停电
+    description: 耿保山提交正式工单要求停用更换；蒋明远、罗佩文要求改成“正常”等 7 月 20 日验收后再修。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e124_2028_repair_original
+      - evidence:e135_luo_recommendation
+      - evidence:e128_shanxing_audit
+      - statement:t13_jiang_geng_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e124_2028_repair_original
+      - scene:investigation13
+      - evidence:e135_luo_recommendation
+  - id: B-R113
+    scene: trial13_day2
+    type: evidence
+    level: segment
+    title: 蒋明远当庭翻供：验收模式由罗佩文、陆行舟要求开启，归舟远程延长烟感静音
+    description: 21:45 蒋明远按罗佩文、陆行舟要求开启验收模式；22:15 他让顾晚晴别停；22:30 归舟远程延长静音；23:24 顾晚晴拨打 119。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e121_smart_lock_log
+      - evidence:e122_alarm_manual_log
+      - evidence:e132_gu_wanqing_phone
+      - statement:t13_jiang2_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e121_smart_lock_log
+      - scene:investigation13
+      - evidence:e122_alarm_manual_log
+  - id: B-R114
+    scene: trial13_day2
+    type: evidence
+    level: segment
+    title: 三层配电箱不是顾晚晴违规用电，是原始维修工单要求停用更换被压住
+    description: 耿保山 2028-06-30 已检出线路老化、空开发热，要求立即停用更换；蒋明远、罗佩文要求改成正常等验收。
+    mechanism:
+      - A7
+      - B3
+      - B6
+    hintRefs:
+      - evidence:e124_2028_repair_original
+      - evidence:e125_2028_repair_archive
+      - evidence:e123_wiring_fault_photo
+      - statement:t13_geng2_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e124_2028_repair_original
+      - scene:investigation13
+      - evidence:e125_2028_repair_archive
+  - id: B-R115
+    scene: trial13_day2
+    type: cognition
+    level: chapter
+    title: 善行 1.0 不是公益创新，是善后通 3.0 源代码 + 1998—2028 四步模板 + WILL 数字遗嘱继承
+    description: 陆行舟当庭翻供：导出善后通核心代码改名善行 1.0，保留 TEMPLATE-01—05 与四模块，新增 WILL-01/02 生成数字遗嘱与自动谅解。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e133_lu_xingzhou_transfer_log
+      - evidence:e126_shanxing_manual
+      - evidence:e127_shanxing_training_dataset
+      - evidence:e128_shanxing_audit
+      - evidence:e134_voice_original_and_will
+      - evidence:e90_1998_restructure_plan
+      - statement:t13_lu2_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e133_lu_xingzhou_transfer_log
+      - scene:investigation13
+      - evidence:e127_shanxing_training_dataset
+  - id: B-R116
+    scene: trial13_day2
+    type: evidence
+    level: segment
+    title: 邱德顺的数字遗嘱不是本人录音，称呼、咳嗽习惯、客服提示音与 WILL-01 水印证明合成
+    description: 原声叫“阿雁”并伴咳嗽；数字遗嘱叫“小雁”、无咳嗽、残留客服回访提示音，三处声纹拼接，生成时间 04:12:40。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+      - B9
+    hintRefs:
+      - evidence:e134_voice_original_and_will
+      - evidence:e131_2028_auto_report
+      - statement:t13_qiu2_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e134_voice_original_and_will
+      - scene:investigation13
+      - evidence:e131_2028_auto_report
+  - id: B-R117
+    scene: trial13_day2
+    type: motive
+    level: segment
+    title: 民政局不是购买单一服务，96 万合同、8 家 384 万台账与考核表把数字遗嘱做成产品
+    description: 民政局支付 96 万元/年并推荐 8 家养老机构；归舟合同总额 384 万元，3 起事故结论预生成，台账注明数字遗嘱提高签约效率。
+    mechanism:
+      - B3
+      - B4
+      - B6
+      - B16
+    hintRefs:
+      - evidence:e129_yunting_service_contract
+      - evidence:e130_shanxing_client_ledger
+      - evidence:e135_luo_recommendation
+      - statement:t13_luo2_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e129_yunting_service_contract
+      - scene:investigation13
+      - evidence:e130_shanxing_client_ledger
+  - id: B-R118
+    scene: trial13_day2
+    type: evidence
+    level: segment
+    title: 七名遇难者不是违规用电或擅自留宿，死亡窗口 23:22—23:40，死于烟气与一氧化碳，门锁静音延误逃生
+    description: 七人死因为烟气吸入与一氧化碳中毒；体表无大面积烧伤；23:20 烟感已探测但广播静音、防火门锁闭，若 22:20 预警可在 23:30 前撤离。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B9
+    hintRefs:
+      - evidence:e120_fire_autopsy
+      - evidence:e121_smart_lock_log
+      - evidence:e119_fire_scene_survey
+      - statement:t13_du1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e120_fire_autopsy
+      - scene:investigation13
+      - evidence:e121_smart_lock_log
+  - id: B-R119
+    scene: trial13_day2
+    type: identity
+    level: segment
+    title: 陆行舟不是公益创业者，培训录音承认善行 1.0 是善后通的遗嘱版并教养老院用数字遗嘱压家属
+    description: 2028-05-20 录音原声：“善后通停了，源代码还在我们手里；老人不会上访，数字遗嘱一放，家属就签了”；罗佩文要求验收前零信访零舆情。
+    mechanism:
+      - A7
+      - B3
+      - B6
+      - B7
+    hintRefs:
+      - evidence:e136_shanxing_training_audio
+      - evidence:e131_2028_auto_report
+      - evidence:e135_luo_recommendation
+      - statement:t13_ye1_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e136_shanxing_training_audio
+      - scene:investigation13
+      - evidence:e131_2028_auto_report
+  - id: B-R120
+    scene: trial13_day2
+    type: cognition
+    level: chapter
+    title: 2028 报告不是调查后人工写的，是 04:10 善行自动预填顾晚晴违规并合成数字遗嘱；模板的遗嘱仍在自动执行
+    description: 报告 04:10:12 自动生成，04:12 生成数字遗嘱与谅解书，05:30 上传，06:15 蒋、06:30 罗确认，09:00 调查组成立；2027/2028 判决未终结模板，它换名善行 1.0 继承。
+    mechanism:
+      - A9
+      - B3
+      - B4
+      - B6
+      - B9
+      - B10
+      - B16
+    hintRefs:
+      - evidence:e131_2028_auto_report
+      - evidence:e128_shanxing_audit
+      - evidence:e130_shanxing_client_ledger
+      - evidence:e136_shanxing_training_audio
+      - evidence:e127_shanxing_training_dataset
+      - evidence:e134_voice_original_and_will
+      - statement:t13_final_s1
+    setupRefs:
+      - scene:investigation13
+      - evidence:e131_2028_auto_report
+      - scene:investigation13
+      - evidence:e128_shanxing_audit
+      - scene:investigation13
+      - evidence:e130_shanxing_client_ledger
 scenes:
   - id: prologue
     title: 序章 · 北堤浮尸
@@ -17350,13 +17984,2407 @@ scenes:
         speaker: lin_xiaoman
         text: 周海，1998 年那十二户的工龄社保在核查，东港十二户的复审恢复了，潮汐之眼六名死者的家属也收到再审判决书了。
       - type: goto
+        scene: investigation13
+
+  - id: investigation13
+    title: 第十三章·调查 · 模板的遗嘱
+    music: investigation
+    background: bg_c13_home
+    day: 37
+    location: 云汀颐养中心三层走廊 / 市医院法医检验室 / 智慧养老消控室 / 维修档案室 / 归舟科技机房 / 云汀区民政局智慧养老办 / 潮声工作室 / 遇难家属安置点
+    steps:
+      - type: narration
+        text: 【第十三章·调查】第十二章判决四个月后，2028 年 7 月 18 日深夜，鹭港市云汀区“云汀颐养中心”三层东侧配电间起火。七名夜班住养老人与护工在锁闭的消防门后因烟气吸入、一氧化碳中毒死亡。
+      - type: narration
+        text: 火灾后不到五小时，归舟科技“善行 1.0”智慧养老平台自动生成事故调查报告，将夜班护理员顾晚晴写成“违规锁闭消防通道、关闭烟感报警”，七名死者写成“违规使用大功率电器、擅自留宿”。系统同时用五名住养老人的旧语音合成五份“数字遗嘱”，附七份《家属谅解及补偿确认书》，每份 12 万元。
+      - type: dialogue
+        speaker: ji
+        text: 省检察院监督意见：顾晚晴 22:10 已上报配电箱焦糊并申请断电停业，22:20 被系统 TEMPLATE-04 自动降级为“夜间误报”并锁门静音；23:24 她拨打 119，23:26 按压手动释放按钮，23:27 拉响手动报警。调查组 09:00 才成立。
+      - type: dialogue
+        speaker: linche
+        text: 第十二章我们以为“善后通 3.0”停用就是终点。结果它改名“善行 1.0”，换了一个更安静的行业——养老院；连死者的声音都被拿来写谅解书。
+      - type: dialogue
+        speaker: ye
+        text: 我拿到归舟科技 5 月 20 日闭门培训录音。陆行舟在里面说：“善后通停了没关系，源代码还在我们手里；老人不会上访，数字遗嘱一放，家属就签了。”
+      - type: dialogue
+        speaker: laoya
+        text: 火灾现场、法医室、消控室、维修档案、归舟机房、民政局智慧养老办、潮声工作室、家属安置点——八处都查。把这份“数字遗嘱”拆到每一帧声纹。
+      - type: investigation
+        prompt: 调查云汀颐养中心火灾现场、尸检、智慧养老消控室、维修档案、归舟科技机房、民政局智慧养老办、潮声工作室与家属安置点，查清 7·18 火灾与善行 1.0 数字遗嘱生成链。
+        required:
+          - fire_scene
+          - autopsy
+          - smart_control
+          - maintenance_file
+          - shanxing_lab
+          - civil_affairs
+          - media_voice
+          - family
+        spots:
+          - id: fire_scene
+            name: 云汀颐养中心 · 三层火场
+            desc: 起火点为三层东侧配电箱，线路电热熔痕与旧线一致；消防门停在“防走失模式”电子锁闭；手动释放按钮玻璃被砸碎；无大功率电器。
+            steps:
+              - type: dialogue
+                speaker: laoya
+                text: 三层东侧整条走廊熏黑了，起火点在配电间，配电箱进线端都熔成铜瘤。防火门从外面刷卡也打不开，最后是消防破拆的；手动释放按钮的玻璃碎了一地。
+              - type: narration
+                text: 现场勘查：配电箱进线端铜导线电热熔痕、绝缘由内向外碳化；箱内积尘与 2028-06-30 未更换旧线一致。五名老人房间没有电热毯、热得快等大功率电器。
+              - type: add_evidence
+                evidence: e119_fire_scene_survey
+              - type: add_evidence
+                evidence: e123_wiring_fault_photo
+              - type: add_profile
+                profile: gu_wanqing
+              - type: add_profile
+                profile: geng_baoshan
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我 22:10 闻到配电箱焦糊味，盖板烫手，马上给蒋院长打电话申请断电、开消防门。他说区里验收在即，让我先别停，等明天维保。
+                emotion: sad
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 6 月 30 日我就查过，三层东侧进线绝缘老化、空开接线端发热，工单写的是立即停用更换。罗主任说 7 月 20 日验收完再修，让我先把工单改成正常。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 老化线路、被改的工单、停摆的消防门——这不是一晚发生的火灾，是每一步“先等验收”叠出来的。
+          - id: autopsy
+            name: 市医院 · 法医检验室
+            desc: 七名遇难者死亡窗口 23:22—23:40，死因为烟气吸入与一氧化碳中毒，非烧死；无大功率电器使用痕迹，23:20 烟感已探测烟气。
+            steps:
+              - type: dialogue
+                speaker: du
+                text: 我是杜衡。五名老人和两名夜班护工死亡窗口都在 23:22 到 23:40，血液碳氧血红蛋白超过 50%，死因是烟气吸入与一氧化碳中毒，体表没有大面积烧伤。
+              - type: dialogue
+                speaker: du
+                text: 三层烟感 23:20 已经探测到烟气，但广播静音、防火门锁着。如果 22:20 预警广播和消防门联动正常，七个人完全可以在 23:30 前撤到楼下。
+                emotion: sad
+              - type: add_evidence
+                evidence: e120_fire_autopsy
+              - type: dialogue
+                speaker: linche
+                text: 七个人不是被火烧死的，是被关在门里、被静音的通知里慢慢熏死的。报警静音的那一小时，就是他们和楼梯之间的距离。
+          - id: smart_control
+            name: 云汀颐养中心 · 智慧养老消控室
+            desc: 21:45 蒋明远账号开启示范点验收模式；22:20 TEMPLATE-04 自动降级顾晚晴工单并静音烟感、锁闭防火门；22:30 归舟远程延长静音；23:26 顾按手动释放，23:27 手动报警。
+            steps:
+              - type: narration
+                text: 善行 1.0 只读备份：21:45 管理员账号 YT-ADMIN（蒋明远）开启“示范点验收模式”，消防广播切测试静音、消防联动改人工确认；22:10 顾晚晴提交高风险工单；22:20 规则 TEMPLATE-04 自动降级并锁闭三层东侧防火门；22:30 归舟账号 GZ-REMOTE 延长烟感静音至次日 06:00。
+              - type: dialogue
+                speaker: laoya
+                text: 手动释放按钮和手动报警按钮上只有顾晚晴的指纹；23:24 她打 119，23:26 按释放，系统回“权限不足”，23:27 拉下手动报警。她不是关报警的人，她是唯一想把门打开、把警报拉响的人。
+              - type: add_evidence
+                evidence: e121_smart_lock_log
+              - type: add_evidence
+                evidence: e122_alarm_manual_log
+              - type: add_evidence
+                evidence: e132_gu_wanqing_phone
+              - type: dialogue
+                speaker: linche
+                text: 22:10 她报告，22:15 被要求等明天，22:20 系统把她的工单降成“夜间误报”，门被锁上。23:24 她打 119，门还是打不开。
+          - id: maintenance_file
+            name: 云汀颐养中心 · 维修档案室
+            desc: 存档工单写“线路正常”，原始工单写“绝缘老化、空开发热，立即停用更换”；编号相同，签名笔迹不符，背面写罗主任要求验收后修、工单改正常。
+            steps:
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 档案盒里两份工单编号都是 YT-WX-2028-0630。原始件写“立即停用三层东侧配电箱，更换进线电缆及空开”，背面是罗主任要求改正常才不扣维保款。
+              - type: narration
+                text: 原始检测/维修工单由耿保山签名，背面铅笔字：“罗主任要求 7 月 20 日示范点验收后再修，工单先改‘正常’，否则扣维保款。”存档版签名笔迹不符，页脚有 2028-07-01 二次打印与日期覆盖痕迹。
+              - type: add_evidence
+                evidence: e124_2028_repair_original
+              - type: add_evidence
+                evidence: e125_2028_repair_archive
+              - type: add_profile
+                profile: jiang_mingyuan
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 验收前不能停电停业，这是区里智慧养老办的要求。维修只是延后两天，谁也没想到 7 月 18 日会出事。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 把“立即停用”改成“线路正常”，只需要重打一页纸；七条命就压在这页纸上，直到 7 月 18 日晚上电弧点燃积尘。
+          - id: shanxing_lab
+            name: 归舟科技 · 善行机房
+            desc: 善行 1.0 核心代码来自善后通 3.0；保留 TEMPLATE-01—05 与四模块，新增 WILL-01 数字遗嘱、WILL-02 自动谅解；陆行舟账号 2028-03-28 迁移代码。
+            steps:
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 善行 1.0 是归舟科技独立研发的公益养老系统，核心代码 2028 年重写，与安澜数智、善后通 3.0 没有关系，也不生成事故结论或数字遗嘱。
+                emotion: normal
+              - type: narration
+                text: 代码迁移日志：2028-03-28 陆行舟账号导出 shanhoutong_core_v3，改名 shanxing_core_v1；保留 TEMPLATE-01 至 05 与四模块，新增 WILL-01 数字遗嘱、WILL-02 自动谅解。手册附录内置 1998—2027 全部文本。
+              - type: add_evidence
+                evidence: e126_shanxing_manual
+              - type: add_evidence
+                evidence: e127_shanxing_training_dataset
+              - type: add_evidence
+                evidence: e128_shanxing_audit
+              - type: add_evidence
+                evidence: e133_lu_xingzhou_transfer_log
+              - type: add_profile
+                profile: lu_xingzhou
+              - type: dialogue
+                speaker: linche
+                text: 核心文件一个字没改，只把文件名和系统名改了；四步还是四步，又加了两个新模块：替死者说“我原谅”，替家属说“我放弃”。
+          - id: civil_affairs
+            name: 云汀区民政局 · 智慧养老办
+            desc: 民政局支付 96 万元/年并推荐 8 家养老机构接入；机构合同总额 384 万元，3 起事故结论预生成；2028 考核表零上访、零诉讼、零舆情加分，负面报道一票否决。
+            steps:
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 我是罗佩文，云汀区民政局副局长、智慧养老办主任。民政局只是购买普惠养老服务，96 万元是技术服务费，没有推荐善行 1.0，也没有干预养老院经营。
+                emotion: normal
+              - type: narration
+                text: 《云汀区智慧养老“善行 1.0”购买服务合同》：民政局支付 96 万元/年，为全区 8 家养老机构统一接入，罗佩文签字；第 4 条约定事故结论、补偿方案与数字遗嘱由系统辅助生成，机构不得修改核心定性。
+              - type: narration
+                text: 云民〔2028〕19 号推荐函要求 8 家养老机构统一接入善行 1.0，与年度考核挂钩；2028 考核表：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决。归舟台账：8 家机构 384 万元、民政局 96 万元，3 起事故结论预生成。
+              - type: add_evidence
+                evidence: e129_yunting_service_contract
+              - type: add_evidence
+                evidence: e130_shanxing_client_ledger
+              - type: add_evidence
+                evidence: e135_luo_recommendation
+              - type: add_profile
+                profile: luo_peiwen
+              - type: dialogue
+                speaker: linche
+                text: 合同是你们签的，推荐函是你们发的，考核表把零上访零舆情写进加分。民政局不是购买服务，是替“善行 1.0”包下整个区的养老院。
+          - id: media_voice
+            name: 潮声工作室 · 通稿与声纹比对
+            desc: 04:10 系统自动生成报告，04:12 生成五份数字遗嘱与七份谅解书，05:30 上传，06:15 蒋、06:30 罗确认；陆行舟培训录音承认用老人声音让家属签字。
+            steps:
+              - type: dialogue
+                speaker: bai
+                text: 我是白晓。7 月 19 日早上我们收到的通稿写着“夜班护理员顾晚晴违规锁闭消防通道、关闭烟感，七名死者违规用电、擅自留宿”，来源标注云汀区民政局智慧养老办。
+              - type: dialogue
+                speaker: ye
+                text: 系统备份显示报告 04:10:12 就由 shanxing_auto 自动生成，04:12:40 生成五份数字遗嘱和七份谅解确认书，05:30 上传区民政局平台；06:15 蒋明远签名，06:30 罗佩文账号确认；调查组 09:00 才成立。
+              - type: narration
+                text: 闭门培训录音：陆行舟原声“善后通停了没关系，源代码还在我们手里；养老院比企业更好善后，老人不会上访，数字遗嘱一放，家属就签了……WILL-01 用老人自己的声音生成谅解书，WILL-02 自动塞进放弃复议诉讼条款”；罗佩文要求“7 月 20 日验收前零信访、零舆情”。声纹吻合度分别 98.6% 与 98.1%。
+              - type: add_evidence
+                evidence: e131_2028_auto_report
+              - type: add_evidence
+                evidence: e136_shanxing_training_audio
+              - type: dialogue
+                speaker: linche
+                text: 善后通不再需要开着服务器等事故，它换了一个名字，直接住进了养老院的消防门、烟感，还有死者的声音里。
+          - id: family
+            name: 遇难家属临时安置点
+            desc: 邱雁保存父亲五月端午原始视频；早上 07:10 收到合成数字遗嘱，称呼、咳嗽、背景客服提示音与 WILL-01 水印均不符。
+            steps:
+              - type: add_evidence
+                evidence: e134_voice_original_and_will
+              - type: add_profile
+                profile: qiu_yan
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我是邱雁，邱德顺的女儿。早上 7 点 10 分我收到一段语音，说“小雁，我违规用热毯引发火灾，自愿谅解院方，不追究责任，同意 12 万补偿，放弃复议诉讼和受访”。
+                emotion: sad
+              - type: dialogue
+                speaker: qiu_yan
+                text: 可我爸从来不叫我小雁，他叫我阿雁；他每句话前面都要清嗓子咳两下，这段语音一声咳嗽都没有。还有他床上根本没有电热毯，只有氧气机。我手机里存着五月端午他给我发的视频。
+                emotion: sad
+              - type: dialogue
+                speaker: lin_xiaoman
+                text: 所以这不是遗言，是拿他的声音剪出来的“同意书”。他们连死者最后一点声音都要拿来替院方签字。
+              - type: dialogue
+                speaker: sumu
+                text: 我爸当年被写成“违规”，现在他们连死人开口的权利都要抢。
+      - type: mechanism
+        id: m_c13_forensics
+        kind: forensics
+        prompt: 【A7 科学勘查】用金属探伤与指纹比对，核验三层配电箱电热熔痕，并确认 23:26 按压消防门手动释放按钮的人。
+        consult: 金属探伤查配电箱进线端铜导线长期电热熔痕与旧线一致；指纹比对查消防门手动释放按钮与手动报警按钮上的顾晚晴指纹。
+        rounds:
+          - prompt: 选择两种工具，核对配电箱熔痕与消防门手动释放按钮。
+            select: 2
+            correct:
+              - t_metal
+              - t_fingerprint
+            hint: 金属探伤显示进线端长期电热熔痕、绝缘由内向外碳化；手动释放按钮检出顾晚晴右手拇指与掌纹。
+            targets:
+              - id: t_metal
+                name: 金属探伤
+                tool: metal
+                desc: 三层配电箱进线端铜导线电热熔痕、绝缘由内向外碳化，属长期过热，非当晚瞬时短路
+              - id: t_fingerprint
+                name: 指纹比对
+                tool: fingerprint
+                desc: 消防门手动释放按钮与手动报警按钮检出顾晚晴指纹，证明她试图开门并拉响报警
+              - id: t_luminol
+                name: 鲁米诺试剂
+                tool: luminol
+                desc: 三层走廊无血迹反应
+              - id: t_toxin
+                name: 毒物检测
+                tool: toxin
+                desc: 七名遇难者血液碳氧血红蛋白均超过 50%
+            success:
+              - type: narration
+                text: 检验成立：三层配电箱进线端为长期电热熔痕，旧线未更换；手动释放按钮与手动报警按钮指纹均属于顾晚晴，她在 23:26 至 23:27 试图打开消防门并拉响警报。
+      - type: mechanism
+        id: m_c13_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把 1998 四步—善后通 3.0—善行 1.0 四模块—WILL-01/02 数字遗嘱连成模板继承链。
+        consult: 善行 1.0 手册四模块沿用善后通 3.0 与 1998 四步；新增 WILL-01 数字遗嘱、WILL-02 自动谅解；代码迁移日志保留 TEMPLATE-01—05。
+        rounds:
+          - prompt: 选择两条事实，连成 1998—2028 模板从善后通进入养老数字遗嘱的继承链。
+            select: 2
+            correct:
+              - f_template
+              - f_will
+            hint: 善行 1.0 核心代码来自善后通 3.0，保留 TEMPLATE-01—05；新增 WILL-01 数字遗嘱、WILL-02 自动谅解。
+            targets:
+              - id: f_template
+                name: 善行 1.0 核心代码由善后通 3.0 导出改名，保留 TEMPLATE-01—05 与 1998—2027 文本
+              - id: f_will
+                name: 新增 WILL-01 数字遗嘱、WILL-02 自动谅解，用逝者旧语音生成谅解书与放弃复议诉讼条款
+              - id: f_weather
+                name: 2028 年 7 月 18 日云汀区夜间气温 31 摄氏度
+              - id: f_new
+                name: 善行 1.0 已删除全部善后通代码与历史语料，只使用 2028 年养老数据
+            success:
+              - type: narration
+                text: 继承链成立：1998 四步经善后通 3.0 进入算法，再以善行 1.0 改名进入养老机构；WILL-01/02 把模板延伸到死者声音与家属谅解书，模板的遗嘱继续自动执行。
+      - type: mechanism
+        id: m_c13_recon
+        kind: reconstruction
+        prompt: 【A10 案件重建】用维修工单、消防门与烟感日志、自动报告和数字遗嘱比对，重建 7·18 火灾与自动善后时间线。
+        rounds:
+          - prompt: 第一步：2028-06-30 至 07-18 22:20，隐患如何被压住并被系统升级为锁门静音？
+            select: 2
+            correct:
+              - r_repair
+              - r_lock
+            hint: 原始工单要求立即停用更换，罗佩文要求改正常等验收；22:20 TEMPLATE-04 自动降级并锁门静音。
+            targets:
+              - id: r_repair
+                name: 2028-06-30 耿保山检出三层配电箱线路老化、空开发热要求立即停用更换，被要求改成正常等 7 月 20 日验收
+              - id: r_lock
+                name: 2028-07-18 21:45 蒋明远账号开启验收模式；22:10 顾晚晴上报；22:20 系统自动降级并锁闭防火门、静音烟感；22:30 归舟远程延长静音
+              - id: r_fixed
+                name: 2028-06-30 配电箱已更换全新电缆，7 月 18 日火灾由顾晚晴使用电热毯引起
+              - id: r_auto
+                name: 22:20 系统自动升级预警并打开消防门，但七人拒绝撤离
+            success:
+              - type: narration
+                text: 第一步成立：维修工单被改成“正常”，验收前不得停电停业；系统把顾晚晴的高风险工单降为“夜间误报”，同时锁闭防火门、静音烟感。
+          - prompt: 第二步：2028-07-18 23:18—07-19 09:00，火灾与自动善后发生了什么？
+            select: 2
+            correct:
+              - r_fire
+              - r_report
+            hint: 23:18 起火，23:24 顾打 119，23:27 手动报警仅二层响；次日 04:10 自动报告，04:12 生成数字遗嘱，05:30 上传，调查组 09:00 成立。
+            targets:
+              - id: r_fire
+                name: 23:18 三层配电间起火；23:24 顾晚晴拨打 119；23:26 按手动释放返回权限不足；23:27 手动报警仅二层响；23:36 消防破拆；七人 23:22—23:40 烟气中毒死亡
+              - id: r_report
+                name: 次日 04:10 善行 1.0 自动生成报告预填顾晚晴违规、死者违规用电；04:12 合成五份数字遗嘱与七份谅解书；05:30 上传；06:15 蒋、06:30 罗确认；09:00 调查组成立
+              - id: r_gu_fire
+                name: 23:18 顾晚晴在房间使用电热毯引发火灾后离岗，系统多次提醒被她忽略
+              - id: r_help
+                name: 04:12 系统自动拨打 119 并打开消防门，七名老人拒绝下楼
+            success:
+              - type: narration
+                text: 重建完成：06-30 隐患被改成正常—07-18 21:45 验收模式—22:10 顾晚晴上报—22:20 系统锁门静音—23:18 起火—23:24 拨打 119—23:27 手动报警—23:36 破拆—次日 04:10 自动报告—04:12 合成数字遗嘱—09:00 调查组成立。
+      - type: topics
+        prompt: 开庭前，还有什么要问顾晚晴的？
+        character: gu_wanqing
+        exitText: 问完了
+        topics:
+          - id: tp_c13_gu
+            name: 关于 22:10 那通电话
+            desc: 为什么没有直接断电？
+            once: true
+            requiresEvidence: e132_gu_wanqing_phone
+            steps:
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 配电总闸在三层配电间，钥匙在院长室；我是夜班护理员，没有权限拉总闸，只能报告院长、申请停业。他说验收在即，让我别动。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 他们用“验收”两个字让你等了 68 分钟；系统又把你的工单改成了“夜间误报”。
+      - type: topics
+        prompt: 邱雁还有什么要交给法庭的？
+        character: qiu_yan
+        exitText: 问完了
+        topics:
+          - id: tp_c13_qiu
+            name: 关于父亲的原始语音
+            desc: 为什么能确定数字遗嘱是假的？
+            once: true
+            requiresEvidence: e134_voice_original_and_will
+            steps:
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我爸五月端午还给我发过视频，叫我阿雁，咳了两声，说氧气机声音大让我别担心。数字遗嘱里他叫小雁，不咳嗽，还说电热毯——他床边根本没有电热毯。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 您保存的不只是视频，是证明死者不会替院方说话的那把声纹钥匙。
+      - type: gate
+        text: 第十三章的关键证物或人物档案还不齐，先把云汀颐养中心火场、法医室、消控室、维修档案室、归舟机房、民政局智慧养老办、潮声工作室与家属安置点再查一遍。
+        fallback: investigation13
+        requiresEvidence:
+          - e119_fire_scene_survey
+          - e120_fire_autopsy
+          - e121_smart_lock_log
+          - e122_alarm_manual_log
+          - e123_wiring_fault_photo
+          - e124_2028_repair_original
+          - e125_2028_repair_archive
+          - e126_shanxing_manual
+          - e127_shanxing_training_dataset
+          - e128_shanxing_audit
+          - e129_yunting_service_contract
+          - e130_shanxing_client_ledger
+          - e131_2028_auto_report
+          - e132_gu_wanqing_phone
+          - e133_lu_xingzhou_transfer_log
+          - e134_voice_original_and_will
+          - e135_luo_recommendation
+          - e136_shanxing_training_audio
+        requiresProfiles:
+          - gu_wanqing
+          - jiang_mingyuan
+          - luo_peiwen
+          - lu_xingzhou
+          - qiu_yan
+          - geng_baoshan
+      - type: dialogue
+        speaker: linche
+        text: 1998 年的模板只替活人写息访协议，2028 年的模板开始替死人写遗嘱；下一步它还会替谁决定该不该被记住？
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，你最后一封信写“按老办法办——不再合法”。现在老办法学会了模仿死者的声音。
+      - type: goto
+        scene: trial13_day1
+  - id: trial13_day1
+    title: 第十三章·庭审第 1 天 · 模板的遗嘱
+    music: turnabout
+    background: court
+    day: 38
+    location: 省高院 · 再审复审庭
+    turnabout: B-R106
+    steps:
+      - type: narration
+        text: 【第十三章·庭审第 1 天】再审复审庭把云汀颐养中心三层消防门的手动释放按钮、烧熔的配电箱进线端和一只播放“数字遗嘱”的扬声器并排放在证据台上。旁听席第一排，邱雁抱着父亲的旧手机，耿保山把原始维修工单压在膝盖上；顾晚晴被法警带上被告席时，她朝旁听席鞠了一躬。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在开庭。本庭审理云汀颐养中心“7·18”火灾事故再审案，以及归舟科技“善行 1.0”数字遗嘱与自动善后责任链一案。传顾晚晴、蒋明远。
+      - type: dialogue
+        speaker: ji
+        text: 原审意见：顾晚晴作为夜班护理员违规锁闭三层消防通道、关闭烟感报警，导致七名住养老人与护工未撤离死亡，构成重大责任事故罪；院方与归舟科技均称系统仅提供风险提示。
+      - type: dialogue
+        speaker: linche
+        text: 顾晚晴 22:10 上报配电箱焦糊并申请断电停业，22:20 被善行 1.0 自动降级并锁门静音；23:24 她拨打 119，23:26 按压手动释放，23:27 拉响手动报警。真正把七个人关在门里、把火写成“违规用电”的，是 04:10 自动生成的报告和 04:12 合成的数字遗嘱。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 辩护人，请依序询问证人。
+      - type: testimony
+        id: t13_gu1
+        title: 顾晚晴、蒋明远的证言 · 消防门是夜班护理员锁的
+        speaker: jiang_mingyuan
+        health: 5
+        consult: 21:45 蒋明远账号开启验收模式；22:20 善行 1.0 自动降级并锁门静音；23:26 顾晚晴按压手动释放，23:27 手动报警。
+        witnesses:
+          - id: gu_wanqing
+            name: 顾晚晴
+          - id: jiang_mingyuan
+            name: 蒋明远
+        intro:
+          - type: narration
+            text: 蒋明远把一份《善行 1.0 夜间巡检说明》放在证人席前，顾晚晴坐在他左侧，双手一直攥着那部旧手机。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 先由云汀颐养中心院长蒋明远陈述 7 月 18 日夜间情况。
+        statements:
+          - id: t13_gu1_s1
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 22:20 是顾晚晴用个人门禁卡锁闭三层东侧消防门，并把烟感调到测试静音；院方管理平台只做记录，不会自动锁门静音。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 21:45 开启验收模式的是管理员账号 YT-ADMIN，登记人蒋明远；22:20 执行降级锁门静音的是善行 1.0 规则 TEMPLATE-04，22:30 归舟远程账号又延长了烟感静音。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 那……可能是系统按验收流程自动联动。
+                emotion: sweat
+            reactions:
+              - speaker: gu_wanqing
+                text: 我 23:26 去按手动释放，系统回我“权限不足”。
+                emotion: sad
+          - id: t13_gu1_s2
+            witness: gu_wanqing
+            speaker: gu_wanqing
+            text: 22:10 我发现三层东侧配电箱焦糊发热，电话报告蒋院长申请断电停业、打开消防门；他说区里验收在即，让我先别停，等明天维保。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 22:10 通话录音里你说的是“配电箱盖板烫手、焦糊味很重，申请马上断电、打开消防门”；蒋明远答“明天区里验收，现在停电停业谁负责，先别动”。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我 23:24 打了 119，23:26 按了手动释放，23:27 拉了手动报警，可三层广播一直没响。
+                emotion: sad
+            reactions:
+              - speaker: jiang_mingyuan
+                text: 我只是让你等维保，没让你不报警。
+                emotion: angry
+          - id: t13_gu1_s3
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 23:18 起火后消防门打不开，是顾晚晴慌乱中从里面反锁；烟感静音也是她不会操作，把测试模式按错了。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 消防门日志显示 22:20 由系统锁为“防走失模式”，23:26 顾晚晴按下手动释放按钮后系统返回“权限不足”；烟感静音由 TEMPLATE-04 自动设置，22:30 又被 GZ-REMOTE 延长至次日 06:00。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 防走失模式……是养老院常规设置。
+                emotion: sweat
+            reactions:
+              - speaker: gu_wanqing
+                text: 我按了释放，也拉了报警，三层广播还是静音。
+                emotion: sad
+        rules:
+          - statement: t13_gu1_s1
+            evidence: e121_smart_lock_log
+            turnabout: B-R106
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！善行 1.0 日志写得清清楚楚：21:45:10 管理员账号 YT-ADMIN（蒋明远）开启“示范点验收模式”，消防广播切测试静音、消防联动改人工确认；22:10:06 顾晚晴提交高风险工单申请断电停业；22:20:18 规则 TEMPLATE-04 将她的工单降级为“夜间误报”，同时把三层烟感静音、三层东侧防火门锁为“防走失模式”；22:30:10 归舟远程账号 GZ-REMOTE 又把静音延长至次日 06:00。23:26:41 顾晚晴按压手动释放，系统返回“权限不足”……这不是她锁的门、关的烟感，是系统按规则锁上、按验收模式静音！
+                fx: objection
+              - type: narration
+                text: 投影展开善行 1.0 消防联动日志、21:45 验收模式截图与 22:20 TEMPLATE-04 触发记录；旁边并列顾晚晴 23:26 按压手动释放按钮的监控画面。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 验收模式是……区里要求开启的，为了检查时消防广播不误响。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 检查时不想让广播误响，于是真正起火时，整层楼都听不见警报。
+            wrongText: 蒋明远说消防门是顾晚晴锁的、烟感是她按错的；日志显示 YT-ADMIN 开启验收模式，TEMPLATE-04 自动锁门静音，顾晚晴按压手动释放被拒。
+            penalty: 1
+          - statement: t13_gu1_s2
+            evidence: e132_gu_wanqing_phone
+            reply:
+              - type: narration
+                text: 通话录音 22:10—22:15：顾晚晴“蒋院长，三层东侧配电箱焦糊味很重，盖板烫手，我申请马上断电、打开消防门、疏散老人。”蒋明远“明天区里示范点验收，现在停电停业谁负责？先别动，等明天维保来。系统会处理。”
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我按规程报了，也去拉报警了。你说等明天，可七个人没等到明天。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这段录音不是顾晚晴操作失误，是院方压住预警的直接指令。
+            wrongText: 蒋明远说顾晚晴只提了维保；录音里顾晚晴 22:10 申请断电停业开消防门，蒋明远要求验收前先别动。
+            penalty: 1
+          - statement: t13_gu1_s3
+            evidence: e122_alarm_manual_log
+            reply:
+              - type: narration
+                text: 手动报警、119 与消防联动记录：23:24:05 顾晚晴拨打 119；23:26:41 按压三层消防门手动释放按钮，系统返回“权限不足”；23:27:12 三层手动报警被拉下，仅二层本地警报器鸣响；23:36:20 消防破拆三层防火门。释放按钮与报警按钮均检出顾晚晴指纹。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我按了按钮，砸碎了外盖，还是打不开门。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 她不是关报警的人。她是最后一个还在试图让警报响、让门打开的人。
+            wrongText: 蒋明远说顾晚晴反锁消防门、按错烟感；记录显示 23:26 她按压手动释放被系统拒绝，23:27 拉响手动报警。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传蒋明远、罗佩文，核对 2028 年 6 月 30 日配电箱维修工单。
+      - type: testimony
+        id: t13_jiang1
+        title: 蒋明远、罗佩文的证言 · 2028 年维修工单已经合格
+        speaker: luo_peiwen
+        health: 5
+        consult: 原始维修工单写线路老化、空开发热、立即停用更换；存档版写“线路正常、已清洁”；民政局支付 96 万/年。
+        witnesses:
+          - id: jiang_mingyuan
+            name: 蒋明远
+          - id: luo_peiwen
+            name: 罗佩文
+        intro:
+          - type: narration
+            text: 罗佩文把一份盖着民政局印章的购买服务合同放在桌角，蒋明远面前摊着 2028 年 6 月 30 日的维修工单存档件。
+        statements:
+          - id: t13_jiang1_s1
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 2028 年 6 月 30 日耿保山提交的三层配电箱维修工单结论是线路正常、已清洁积尘；线路没有老化，7 月 18 日火灾是顾晚晴违规使用大功率电器引起。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 耿保山保存的原始工单编号 YT-WX-2028-0630，白纸黑字写着“三层东侧配电箱进线绝缘老化、空开接线端发热，立即停用更换进线电缆及空开”。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 存档件是……维保公司后来复检改的。
+                emotion: sweat
+            reactions:
+              - speaker: luo_peiwen
+                text: 验收前维保记录我们都是看存档件。
+                emotion: normal
+          - id: t13_jiang1_s2
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 云汀区民政局只是按普惠养老政策购买善行 1.0 服务，96 万元是技术服务费，没有推荐给养老机构，也没有要求验收前不得停电停业。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 购买服务合同第 3 条写明为全区 8 家养老机构统一接入；推荐函云民〔2028〕19 号要求 8 家养老机构统一接入善行 1.0 并纳入年度考核，签发人是你罗佩文。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 那是……统一推广智慧养老试点。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_mingyuan
+                text: 没有区里统一接入，我们不会把善行 1.0 设成主平台。
+                emotion: normal
+          - id: t13_jiang1_s3
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 耿保山从没说过线路要立即停用更换，他只在微信里提醒过我们“注意用电”。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始工单背面是耿保山写的“罗主任要求 7 月 20 日示范点验收后再修，工单先改正常，否则扣维保款”；耿保山签名与存档件笔迹不符。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 我……只是让他先别影响验收。
+                emotion: sad
+            reactions:
+              - speaker: luo_peiwen
+                text: 维修延后两天，不可能两天就起火。
+                emotion: normal
+        rules:
+          - statement: t13_jiang1_s1
+            evidence: e125_2028_repair_archive
+            turnabout: B-R107
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！存档工单写“线路正常、已清洁”，可耿保山保存的同一编号原始工单写得清清楚楚：三层东侧配电箱进线绝缘老化、空开接线端发热，结论“立即停用三层东侧配电箱，更换进线电缆及空开”！原始件有耿保山签名，背面写“罗主任要求 7 月 20 日示范点验收后再修，工单先改正常，否则扣维保款”；存档件签名笔迹不符，页脚有 7 月 1 日二次打印和日期覆盖！这不是线路正常，是有人把“立即停用”改成“正常”，把火灾隐患留到了 7 月 18 日！
+                fx: objection
+              - type: narration
+                text: 投影对比原始维修工单、存档“正常”工单、7 月 1 日二次打印记录与耿保山其他签名；旁边是现场配电箱电热熔痕与未更换旧线照片。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 我让维保先改存档，等验收过了再换线……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 等验收过了再换线，可七个人没有等到验收之后。
+            wrongText: 蒋明远说 6 月 30 日维修合格、线路正常；原始工单写明绝缘老化、空开发热要求立即停用更换，存档件被改写、签名不符。
+            penalty: 1
+          - statement: t13_jiang1_s2
+            evidence: e129_yunting_service_contract
+            reply:
+              - type: narration
+                text: 云汀区民政局购买服务合同 YT-MZ-2028-04：甲方云汀区民政局（罗佩文签字），服务费 96 万元/年，为全区 8 家养老机构统一接入善行 1.0；第 4 条事故结论、补偿方案与数字遗嘱由系统辅助生成，机构不得修改核心定性。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 合同是普惠养老项目，不是推荐。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 统一接入、统一平台、统一生成事故结论和数字遗嘱，还禁止机构改核心定性。这不是购买服务，是把整个区的养老院交给一套模板。
+            wrongText: 罗佩文说民政局未推荐也未要求停业；合同写明 8 家养老机构统一接入，系统生成事故结论与数字遗嘱。
+            penalty: 1
+          - statement: t13_jiang1_s3
+            evidence: e124_2028_repair_original
+            reply:
+              - type: narration
+                text: 原始维修工单 YT-WX-2028-0630：故障为三层东侧配电箱进线绝缘老化、空开接线端发热；结论“立即停用三层东侧配电箱，更换进线电缆及空开”；背面“罗主任要求 7 月 20 日示范点验收后再修，工单先改正常，否则扣维保款”。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 他只是提醒过用电……不，是我要求他改的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 一句“先改正常”，把耿保山的停用更换拖成了七条人命的火灾。
+            wrongText: 蒋明远说耿保山只微信提醒注意用电；原始工单写明立即停用更换，背面有罗佩文要求验收后修、工单改正常的批注。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传耿保山、顾晚晴，核对三层配电箱当晚是否第一次故障。
+      - type: testimony
+        id: t13_geng1
+        title: 耿保山、顾晚晴的证言 · 配电箱当晚才第一次故障
+        speaker: geng_baoshan
+        health: 5
+        consult: 配电箱进线端电热熔痕、绝缘由内向外碳化，旧线未更换；2028-06-30 原始工单已要求停用更换。
+        witnesses:
+          - id: geng_baoshan
+            name: 耿保山
+          - id: gu_wanqing
+            name: 顾晚晴
+        intro:
+          - type: narration
+            text: 耿保山戴着旧工帽坐在证人席，手里攥着原始维修工单；顾晚晴坐在他右侧，袖口还留着火灾当晚的灰痕。
+        statements:
+          - id: t13_geng1_s1
+            witness: geng_baoshan
+            speaker: geng_baoshan
+            text: 2028 年 6 月 30 日维修我检查过，三层东侧配电箱线路正常、空开也没发热，我在工单上签了“正常”；当晚火灾是突然过载，不是老线路。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 耿师傅，原始工单背面是您写的“线路老化、空开发热，立即停用更换”，还有罗主任要求改正常的批注；现场配电箱进线端铜导线电热熔痕、绝缘由内向外碳化，是长期过热。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 我是被逼签的“正常”，可我把原件留下来了。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 6 月 30 日之后配电箱一直有焦糊味。
+                emotion: sad
+          - id: t13_geng1_s2
+            witness: gu_wanqing
+            speaker: gu_wanqing
+            text: 22:10 我闻到三层东侧配电箱焦糊味，盖板烫手；我报告蒋院长申请停电、打开消防门，他让我别影响区里验收。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 现场配电箱进线端电热熔痕与原始工单照片一致，旧线未换；你 22:10 通话录音和 22:20 系统降级日志完全对应。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我 23:24 打了 119，23:26 按手动释放，23:27 拉了手动报警。
+                emotion: sad
+            reactions:
+              - speaker: geng_baoshan
+                text: 她一个护理员，根本不懂配电箱。
+                emotion: sad
+          - id: t13_geng1_s3
+            witness: geng_baoshan
+            speaker: geng_baoshan
+            text: 顾晚晴是夜班护理员，不懂配电，火灾前她没碰过配电箱；配电箱里也没有她使用的电热毯或大功率电器。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 现场勘查五个老人房间和护工休息区均无电热毯、热得快；尸检报告确认七人死于烟气吸入与一氧化碳中毒，不是电热毯起火。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 电热毯……是系统报告里写的？
+                emotion: sweat
+            reactions:
+              - speaker: gu_wanqing
+                text: 我连配电间钥匙都没有。
+                emotion: sad
+        rules:
+          - statement: t13_geng1_s1
+            evidence: e123_wiring_fault_photo
+            turnabout: B-R108
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！三层配电箱进线端铜导线呈电热熔痕，绝缘层由内向外碳化，接线端子长期过热变色，箱内积尘厚重；新换电缆不会在 18 天内烧成这样。现场导线型号与 2028-06-30 原始工单照片完全一致，根本没有更换新线！这不是当晚突然过载，是 6 月 30 日就要求立即停用更换的老线路，被硬撑到了 7 月 18 日！
+                fx: objection
+              - type: narration
+                text: 投影展开配电箱熔痕显微照片、旧线型号与原始工单照片；旁边并列存档“线路正常、已清洁”的二次打印件与 7 月 1 日重打时间。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 6 月 30 日就已经老化发热了，我写了立即停用更换，可罗主任不让停电。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 线路不是 7 月 18 日才坏的。它从 6 月 30 日被改成“正常”的那天起，就等着一个验收前的夜晚。
+            wrongText: 耿保山说配电箱当时正常、当晚突然过载；铜导线电热熔痕和未更换旧线证明长期过热，原始工单要求立即停用更换。
+            penalty: 1
+          - statement: t13_geng1_s2
+            evidence: e119_fire_scene_survey
+            reply:
+              - type: narration
+                text: 火灾现场勘查：起火点为三层东侧配电箱；顾晚晴 22:10 通话申请断电停业；21:45 验收模式已开启，消防联动改人工确认；配电间钥匙由院长室保管。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我没有配电间钥匙，只能报告院长申请断电。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 她做了夜班护理员能做的全部：发现、报告、申请、打 119、按释放、拉报警。剩下的是钥匙、验收模式和系统规则扣住的部分。
+            wrongText: 顾晚晴说已报告配电箱焦糊申请停业；现场勘查与通话记录证明她 22:10 上报，配电间钥匙不在她手中。
+            penalty: 1
+          - statement: t13_geng1_s3
+            evidence: e120_fire_autopsy
+            reply:
+              - type: narration
+                text: 七名遇难者尸检：死亡窗口 23:22—23:40；死因为烟气吸入与一氧化碳中毒，体表无大面积烧伤；五名老人房间未发现电热毯等大功率电器。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 原来他们是被烟熏死的，不是电热毯烧死的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 系统把火灾原因写成“违规用电”，只是为了让起火原因看起来像死者自己的错。
+            wrongText: 耿保山说火灾由电热毯等大功率电器引发；尸检和现场勘查确认无大功率电器，七人死于烟气与一氧化碳。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传陆行舟、罗佩文，核对善行 1.0 是否独立开发、是否自动生成事故结论。
+      - type: testimony
+        id: t13_luo1
+        title: 陆行舟、罗佩文的证言 · 善行 1.0 是独立公益软件
+        speaker: lu_xingzhou
+        health: 5
+        consult: 归舟科技核心代码由善后通 3.0 导出改名，保留 TEMPLATE-01—05 与四模块，新增 WILL-01/02；民政局支付 96 万/年。
+        witnesses:
+          - id: lu_xingzhou
+            name: 陆行舟
+          - id: luo_peiwen
+            name: 罗佩文
+        intro:
+          - type: narration
+            text: 陆行舟穿着深灰衬衫坐在左侧，罗佩文坐在右侧，面前摊着《善行 1.0 操作手册》。法庭大屏亮出归舟科技的启动页。
+        statements:
+          - id: t13_luo1_s1
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: 善行 1.0 是归舟科技为养老机构独立开发的公益版应急系统，核心代码 2028 年重写，与善后通 3.0 无关，也不会自动生成事故结论。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 代码迁移日志显示 2028-03-28 你从安澜清算备份导出 shanhoutong_core_v3，改名 shanxing_core_v1；注释保留 TEMPLATE-01 至 05 与四模块，还新增 WILL-01 数字遗嘱、WILL-02 自动谅解。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 那只是……复用了一些通用基础模块。
+                emotion: sweat
+            reactions:
+              - speaker: luo_peiwen
+                text: 归舟说善行 1.0 是全新公益平台。
+                emotion: normal
+          - id: t13_luo1_s2
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 云汀区民政局只是购买普惠养老服务，合同 96 万元是技术服务费，没有推荐，也没有把零上访、零诉讼、零舆情列入考核。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 云民〔2028〕19 号推荐函要求全区 8 家养老机构统一接入善行 1.0，纳入年度考核，签发人是你罗佩文；2028 考核表零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 那是……区里统一推广智慧养老。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 没有区民政局统一接入，我们进不了 8 家养老院。
+                emotion: normal
+          - id: t13_luo1_s3
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: 善行 1.0 只做巡检登记和风险提示，没有数字遗嘱、语音合成或自动谅解书功能。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 操作手册新增模块写得清清楚楚：WILL-01 数字遗嘱用逝者语音/影像生成谅解与授权，WILL-02 自动谅解自动生成放弃追责与受访条款；4 月 10 日签约前已经上线。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 手册是产品规划，不一定启用。
+                emotion: sweat
+            reactions:
+              - speaker: luo_peiwen
+                text: 培训时你们展示过数字遗嘱，说家属听了容易签。
+                emotion: sad
+        rules:
+          - statement: t13_luo1_s1
+            evidence: e133_lu_xingzhou_transfer_log
+            turnabout: B-R109
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！代码迁移日志记录得清清楚楚：2028-03-28 02:14，陆行舟账号 LXZ-ADMIN 从安澜数智清算备份导出 shanhoutong_core_v3，重命名 shanxing_core_v1；TEMPLATE-01 至 05、风险定性、现场管控、补偿代偿、统一口径四模块原封不动，新增 WILL-01 数字遗嘱、WILL-02 自动谅解！内部邮件还写着“对外称公益版，删去善后通与安澜字样，核心规则不动”……这不是独立公益软件，这是善后通 3.0 换皮再就业！
+                fx: objection
+              - type: narration
+                text: 投影展开代码迁移日志、内部邮件、善行 1.0 操作手册与善后通 3.0 旧手册；四模块与 TEMPLATE 编号逐项高亮，WILL-01/02 以红色标出。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 安澜的代码放在清算备份里也是浪费，我只是把它带到养老行业。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你带走的不是代码，是七个人本来应该听见的警报、打开的门，还有死者的声音。
+            wrongText: 陆行舟说善行 1.0 独立重写、与善后通无关；代码迁移日志显示直接导出善后通核心代码改名，保留 TEMPLATE-01—05 并新增 WILL 模块。
+            penalty: 1
+          - statement: t13_luo1_s2
+            evidence: e135_luo_recommendation
+            reply:
+              - type: narration
+                text: 云民〔2028〕19 号推荐函：要求全区 8 家养老机构统一接入归舟科技“善行 1.0”，纳入智慧养老示范点建设与年度考核，签发人罗佩文。附件 2028 考核表：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 考核表只是……稳定指标。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 稳定指标写得很明白：老人可以死，但不能上访、不能诉讼、不能有负面报道。
+            wrongText: 罗佩文说民政局未推荐、未将零上访零舆情列入考核；推荐函要求 8 家养老机构接入，考核表三项加分、负面报道一票否决。
+            penalty: 1
+          - statement: t13_luo1_s3
+            evidence: e126_shanxing_manual
+            reply:
+              - type: narration
+                text: 《善行 1.0 操作手册》新增模块：WILL-01 数字遗嘱（用逝者语音/影像生成谅解与授权）；WILL-02 自动谅解（自动生成放弃追责与受访条款）；四模块与善后通 3.0 相同，附录内置 1998—2027 文本。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 数字遗嘱是帮助家属寄托哀思，不是强制的。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 寄托哀思不需要生成放弃复议诉讼条款；这不是安慰家属，是替院方封住家属。
+            wrongText: 陆行舟说系统没有数字遗嘱、语音合成或自动谅解；手册明确新增 WILL-01 数字遗嘱与 WILL-02 自动谅解。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传邱雁、顾晚晴，核对邱德顺的“数字遗嘱”。
+      - type: testimony
+        id: t13_qiu1
+        title: 邱雁、顾晚晴的证言 · 父亲留下了数字遗嘱
+        speaker: qiu_yan
+        health: 5
+        consult: 邱德顺原声叫“阿雁”并伴咳嗽；数字遗嘱叫“小雁”、无咳嗽、背景残留客服提示音，含 WILL-01 水印与拼接声纹。
+        witnesses:
+          - id: qiu_yan
+            name: 邱雁
+          - id: gu_wanqing
+            name: 顾晚晴
+        intro:
+          - type: narration
+            text: 邱雁把父亲邱德顺的旧手机和一段播放到一半的语音放在证人席上。扬声器里传出一个温和的男声：“小雁，我违规使用电热毯引发火灾……”旁听席一片死寂。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人邱雁，请陈述你收到的数字遗嘱内容。
+        statements:
+          - id: t13_qiu1_s1
+            witness: qiu_yan
+            speaker: qiu_yan
+            text: 7 月 19 日早上 7:10 我收到父亲语音遗嘱：他说自己违规使用电热毯引发火灾，自愿谅解院方、不追究责任，还让我签 12 万补偿协议；声音很像他。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 这份语音的生成时间是 2028-07-19 04:12:40，比调查组成立早近五小时；你保存的父亲五月端午原声里，他叫你“阿雁”，每句话前都清嗓咳嗽，床边只有氧气机没有电热毯。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我爸从来不叫我小雁，他叫我阿雁。这段语音一声咳嗽都没有。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 七名死者里，邱伯是最早咳嗽的，他肺不好。
+                emotion: sad
+          - id: t13_qiu1_s2
+            witness: gu_wanqing
+            speaker: gu_wanqing
+            text: 我 23:24 就打了 119，23:26 按了三层消防门手动释放按钮，23:27 拉响手动报警；系统日志可以作证，我没关烟感也没锁门。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 119 通话、手动释放按钮指纹、手动报警记录与消防破拆时间全部吻合；消防门 22:20 由系统锁为“防走失模式”，23:26 的手动释放返回“权限不足”。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我砸碎了按钮外盖，门还是没开。
+                emotion: sad
+            reactions:
+              - speaker: qiu_yan
+                text: 顾护理员当晚一直在走廊喊人，我父亲手机里还有她拍门的声音。
+                emotion: sad
+          - id: t13_qiu1_s3
+            witness: qiu_yan
+            speaker: qiu_yan
+            text: 父亲生前最疼我，他要是留下遗嘱，一定会亲口叫我的名字；可这段语音从头到尾只有“家属请谅解”，连咳嗽都没有。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始语音比对：称呼“小雁”与原声“阿雁”不符；原声每句前清嗓咳嗽，遗嘱无咳嗽；1.8 秒处残留归舟客服回访提示音“请对本次服务评价”；三处声纹拼接，元数据含 WILL-01 水印。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 他们连我爸咳嗽的声音都不愿意留。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 那不是邱伯的声音，是机器拼出来的。
+                emotion: sad
+        rules:
+          - statement: t13_qiu1_s1
+            evidence: e134_voice_original_and_will
+            turnabout: B-R110
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是邱德顺的遗言，是善行 1.0 在 2028-07-19 04:12:40 合成的“数字遗嘱”！邱雁保存的五月端午原声里，邱德顺叫她“阿雁”，每句话前清嗓咳嗽，床边只有氧气机；而这份数字遗嘱称呼“小雁”，无咳嗽，背景残留归舟客服提示音，声纹拼接点三处，元数据带 WILL-01 水印！它让死者按系统预设说“我违规用电热毯、我自愿谅解、我放弃复议诉讼”……这不是死者的遗愿，是算法借死者的声音替院方封口！
+                fx: objection
+              - type: narration
+                text: 投影展开原始端午视频、合成数字遗嘱波形、声纹拼接点与 WILL-01 元数据；屏幕上并列“阿雁/小雁”“咳嗽缺失”“客服提示音”三处红框。旁听席上邱雁捂住嘴，耿保山低下头。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我爸最后跟我说的是“阿雁，下周带小满来看我”。他从来没说过电热毯。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 模板以前改写活人的笔录，现在开始替死人写遗嘱。它知道家属最不敢怀疑的，就是亲人的声音。
+            wrongText: 邱雁说收到父亲语音遗嘱，内容为违规用电热毯、自愿谅解院方；比对证明数字遗嘱由旧语音合成，称呼、咳嗽、背景音与 WILL-01 水印均不符。
+            penalty: 1
+          - statement: t13_qiu1_s2
+            evidence: e132_gu_wanqing_phone
+            reply:
+              - type: narration
+                text: 顾晚晴 22:10 通话录音申请断电停业；23:24:05 拨打 119；23:26:41 按压手动释放返回权限不足；23:27:12 拉下手动报警；按钮指纹均属顾晚晴。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我没有关烟感，也没有锁门。我只是没有权限打开那扇门。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你做了所有能做的，剩下的被验收模式、TEMPLATE-04 和归舟远程账号按住了。
+            wrongText: 顾晚晴说系统日志能证明她报警；通话、指纹与消防记录证明她 23:24 拨打 119、23:26 按释放、23:27 拉报警。
+            penalty: 1
+          - statement: t13_qiu1_s3
+            evidence: e131_2028_auto_report
+            reply:
+              - type: narration
+                text: 善行 1.0 自动报告（2028-07-19 04:10:12）：预填“顾晚晴违规锁闭三层消防通道、关闭烟感；七名死者违规使用大功率电器、擅自留宿”；附件自动生成五份数字遗嘱与七份谅解确认书；04:12:40 规则 WILL-01/WILL-02 执行记录完整。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 所以报告和遗嘱都是凌晨四点一起生成的……他们连调查都懒得等。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 报告先写死者的罪，遗嘱再替死者说原谅。事故还没调查，模板已经把结论和沉默都准备好了。
+            wrongText: 邱雁说语音遗嘱内容为父亲本人生前所留；自动报告和 WILL-01 日志证明数字遗嘱于 04:12 生成，与预填报告配套。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传罗佩文、陆行舟，核对民政局购买服务与 8 家养老机构合同。
+      - type: testimony
+        id: t13_lu1
+        title: 罗佩文、陆行舟的证言 · 民政局只是购买服务
+        speaker: luo_peiwen
+        health: 5
+        consult: 民政局支付 96 万/年并推荐 8 家养老机构；归舟机构合同总额 384 万；2028 考核表零上访、零诉讼、零舆情加分。
+        witnesses:
+          - id: luo_peiwen
+            name: 罗佩文
+          - id: lu_xingzhou
+            name: 陆行舟
+        intro:
+          - type: narration
+            text: 罗佩文把 96 万元购买服务合同推到桌角，陆行舟面前摊着归舟科技的客户台账。旁听席上八家养老机构的代表低头翻着考核表。
+        statements:
+          - id: t13_lu1_s1
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 云汀区民政局只是按普惠养老政策购买善行 1.0 服务，没有向 8 家养老机构推荐，也没有把零上访、零诉讼、零舆情纳入考核。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函云民〔2028〕19 号要求全区 8 家养老机构统一接入善行 1.0 并纳入年度考核，签发人是你；2028 考核表零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 那是……示范点统一建设。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 没有区民政局统一推荐，我们签不下 8 家养老院。
+                emotion: normal
+          - id: t13_lu1_s2
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: 8 家养老机构是自愿接入，归舟科技与机构合同总额只有 96 万元，不存在 384 万元产品化销售。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 归舟客户台账写得清清楚楚：8 家养老机构合同总额 384 万元，民政局另付年度服务费 96 万元；3 起事故结论由系统预生成，2 起写成夜间误报、违规操作。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 养老服务按机构规模收费，不是复制销售……
+                emotion: sweat
+            reactions:
+              - speaker: luo_peiwen
+                text: 8 家都是区里统一签的接入协议。
+                emotion: normal
+          - id: t13_lu1_s3
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 2028 年 7 月 20 日只是普通示范点验收，我们没要求养老院在验收前压住隐患或静音消防报警。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函页脚手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”；21:45 验收模式就是为这个验收开启的。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 手写批注……是工作提醒。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 验收前平台必须保持零报警、零舆情，否则区里不给我们续约。
+                emotion: sad
+        rules:
+          - statement: t13_lu1_s1
+            evidence: e135_luo_recommendation
+            turnabout: B-R111
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！云民〔2028〕19 号通知要求全区 8 家养老机构统一接入归舟科技“善行 1.0”，纳入智慧养老示范点建设与年度考核，签发人罗佩文！附件 2028 考核表：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决；页脚手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”……这不是购买服务，是民政局用推荐函和考核表把 8 家养老院绑上善行 1.0，再用考核分压住隐患和警报！
+                fx: objection
+              - type: narration
+                text: 投影展开推荐函、2028 考核表与 8 家养老机构接入名单；96 万元购买服务合同、384 万元机构台账并列展示，付款日期与平台上线日期重合。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 区里是想做智慧养老示范点，没想压事故……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你们想的不是压事故，是让事故在验收前不要出声。
+            wrongText: 罗佩文说民政局未推荐、未将零上访零舆情纳入考核；推荐函要求 8 家养老机构接入，考核表三项加分、负面报道一票否决。
+            penalty: 1
+          - statement: t13_lu1_s2
+            evidence: e130_shanxing_client_ledger
+            reply:
+              - type: narration
+                text: 归舟客户台账：8 家养老机构合同总额 384 万元，民政局年度服务费 96 万元；3 家事故后使用“一键善后”，3 起结论预生成，2 起“夜间误报、违规操作”，1 起“擅自留宿”；备注“家属听到数字遗嘱后平均 2.5 小时签谅解确认书”。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 台账只是业务统计……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 统计里写得很清楚：数字遗嘱不是安慰，是提高签约效率的催签工具。
+            wrongText: 陆行舟说合同总额只有 96 万、无产品化销售；台账显示 8 家机构 384 万、民政局 96 万，3 起事故结论预生成。
+            penalty: 1
+          - statement: t13_lu1_s3
+            evidence: e128_shanxing_audit
+            reply:
+              - type: narration
+                text: 善行 1.0 审计日志：2028-07-18 21:45:10 YT-ADMIN 开启“示范点验收模式”，消防广播切测试静音、消防联动改人工确认；22:20 TEMPLATE-04 自动降级锁门静音；22:30 GZ-REMOTE 延长静音；04:10 自动报告。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 验收模式是养老院自己开的……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 验收模式是系统为“示范点验收”准备的；你们要零报警、零舆情，系统就替你们把警报和门都按住了。
+            wrongText: 罗佩文说验收只是普通检查、未要求压隐患；审计日志显示验收模式关闭消防联动，触发自动锁门静音。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传蒋明远、耿保山，核对 2028-06-30 维修工单是谁要求改的。
+      - type: testimony
+        id: t13_jiang_geng
+        title: 蒋明远、耿保山的证言 · 维修工单只是提醒注意用电
+        speaker: jiang_mingyuan
+        health: 5
+        consult: 原始工单写明立即停用更换；罗佩文要求验收后再修、工单先改正常；21:45 蒋明远账号开启验收模式。
+        witnesses:
+          - id: jiang_mingyuan
+            name: 蒋明远
+          - id: geng_baoshan
+            name: 耿保山
+        intro:
+          - type: narration
+            text: 蒋明远把手机微信记录投到屏幕上，只有一句“注意用电”；耿保山坐在旁边，把那张背面写满铅笔字的原始工单摊开。
+        statements:
+          - id: t13_jiang_geng_s1
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 2028 年 6 月 30 日耿保山只在微信里提醒“注意用电”，没有提交正式维修工单；院方也没有让他停用三层配电箱。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 原始工单编号 YT-WX-2028-0630，故障写“进线绝缘老化、空开接线端发热”，结论“立即停用三层东侧配电箱，更换进线电缆及空开”；背面是罗佩文要求验收后再修、工单先改正常的批注。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 正式工单是……我让他补的。
+                emotion: sweat
+            reactions:
+              - speaker: geng_baoshan
+                text: 我 6 月 30 日就交了正式工单，是你让我重打一份“正常”。
+                emotion: angry
+          - id: t13_jiang_geng_s2
+            witness: geng_baoshan
+            speaker: geng_baoshan
+            text: 我提交了正式工单，写明三层东侧配电箱线路老化、空开发热，建议立即停用更换；蒋院长和罗主任让我先改成“正常”，等 7 月 20 日验收完再修。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函页脚手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”；存档工单 7 月 1 日二次打印，故障描述被改成“积尘清洁”。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 我改了存档，可我把原件藏起来了。
+                emotion: sad
+            reactions:
+              - speaker: jiang_mingyuan
+                text: 先改正常是权宜之计……
+                emotion: sad
+          - id: t13_jiang_geng_s3
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 7 月 18 日晚上是顾晚晴自己开验收模式，院方没有要求把消防联动改成人工确认，更没有让归舟远程延长烟感静音。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 21:45:10 开启验收模式的是管理员账号 YT-ADMIN，登记人蒋明远；22:30:10 延长三层烟感静音的是归舟账号 GZ-REMOTE；顾晚晴的账号没有管理员权限。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 验收模式是罗主任让开的……她说检查时广播不能响。
+                emotion: sad
+            reactions:
+              - speaker: geng_baoshan
+                text: 顾晚晴连配电间钥匙都没有，哪来的管理员权限。
+                emotion: normal
+        rules:
+          - statement: t13_jiang_geng_s1
+            evidence: e124_2028_repair_original
+            turnabout: B-R112
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是微信提醒，是正式维修工单 YT-WX-2028-0630：三层东侧配电箱进线绝缘老化、空开接线端发热，结论“立即停用三层东侧配电箱，更换进线电缆及空开”，维修电工耿保山签名！背面铅笔字“罗主任要求 7 月 20 日示范点验收后再修，工单先改正常，否则扣维保款”……你们不是没收到工单，是收到“立即停用”后把它改成了“正常”，还让电工等验收！
+                fx: objection
+              - type: narration
+                text: 投影展开原始工单、7 月 1 日二次打印的存档工单与微信“注意用电”截屏；签字笔迹、编号与日期逐项比对。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 我以为拖两天不会出事……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 两天不会有事，是你们以为；七条人命证明，从改成“正常”的那一秒起，事就已经在了。
+            wrongText: 蒋明远说耿保山只微信提醒注意用电、未交正式工单；原始工单写明立即停用更换，背面有罗佩文要求验收后修、工单改正常的批注。
+            penalty: 1
+          - statement: t13_jiang_geng_s2
+            evidence: e125_2028_repair_archive
+            reply:
+              - type: narration
+                text: 存档工单：结论“三层配电箱线路正常，已清洁积尘，可继续使用”；维修电工签名笔迹不符，页脚 2028-07-01 二次打印，原始“绝缘老化、空开发热”被改成“积尘”。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 我按他们要求改了存档，可原始件我留了一份。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 存档件用来应付验收，原始件才是那间配电箱真正说过的话。
+            wrongText: 耿保山说按蒋、罗要求改成正常等验收后修；存档工单二次打印、签名不符，原始故障描述被删除。
+            penalty: 1
+          - statement: t13_jiang_geng_s3
+            evidence: e121_smart_lock_log
+            reply:
+              - type: narration
+                text: 善行 1.0 日志：21:45:10 YT-ADMIN（蒋明远）开启验收模式；22:20:18 TEMPLATE-04 自动锁门静音；22:30:10 GZ-REMOTE 延长静音；顾晚晴账号 GWQ-07 仅提交高风险工单，无管理员权限。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 验收模式是我开的，罗主任说检查时不能响。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你开的是验收模式，关掉的是七个人最后能听见的警报。
+            wrongText: 蒋明远说顾晚晴自己开验收模式、院方未要求静音；日志显示 YT-ADMIN 开启验收模式，GZ-REMOTE 延长静音，顾晚晴无管理员权限。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 今天庭审到此。明天上午继续核对验收模式、代码迁移与数字遗嘱生成过程。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 现在休庭。
+        fx: gavel
+      - type: goto
+        scene: trial13_day2
+  - id: trial13_day2
+    title: 第十三章·庭审第 2 天 · 模板的遗嘱
+    music: turnabout
+    background: court
+    day: 39
+    location: 省高院 · 再审复审庭
+    turnabout: B-R113
+    steps:
+      - type: narration
+        text: 【第十三章·庭审第 2 天】再审复审庭把善行 1.0 只读服务器、三层消防门手动释放按钮、烧熔的配电箱进线端、五份数字遗嘱波形与 1998—2028 年模板文本并排放在证据台上。旁听席第一排，邱雁抱着父亲那只旧手机，耿保山把原始维修工单压在膝盖上；顾晚晴被带上被告席时，先回头看了一眼旁听席。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 继续开庭。传蒋明远、罗佩文，核对 7 月 18 日示范点验收模式与三层消防门锁闭、烟感静音经过。
+      - type: dialogue
+        speaker: ji
+        text: 原审认定蒋明远不知情、系统仅提供风险提示，顾晚晴违规锁闭消防通道、关闭烟感报警，七名死者违规使用大功率电器、擅自留宿。
+      - type: dialogue
+        speaker: linche
+        text: 21:45 开启验收模式的是蒋明远账号；22:20 是 TEMPLATE-04 自动锁门静音；22:30 归舟远程延长静音；23:24 顾晚晴拨打 119，23:26 按压手动释放，23:27 拉响手动报警。次日 04:10 系统自动生成报告，04:12 用死者旧语音合成数字遗嘱。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 辩护人，请依序询问证人。
+      - type: testimony
+        id: t13_jiang2
+        title: 蒋明远、罗佩文的证言 · 蒋明远当庭翻供：验收模式由区里和归舟要求开启
+        speaker: jiang_mingyuan
+        health: 5
+        consult: 21:45 蒋明远按罗佩文、陆行舟要求开启验收模式；22:15 他让顾晚晴先别停；22:30 归舟远程延长烟感静音；23:24 顾晚晴拨打 119。
+        witnesses:
+          - id: jiang_mingyuan
+            name: 蒋明远
+          - id: luo_peiwen
+            name: 罗佩文
+        intro:
+          - type: narration
+            text: 蒋明远从证人席站起，把一份纸质说明交给法警；罗佩文坐在他右侧，面前摊着云汀区民政局示范点验收通知。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人蒋明远，请就 7 月 18 日夜间验收模式与消防联动情况作证。
+        statements:
+          - id: t13_jiang2_s1
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 我当庭翻供。21:45 是我按罗佩文、陆行舟要求在善行 1.0 开启“示范点验收模式”；22:15 我让顾晚晴先别停；22:30 归舟远程延长烟感静音，23:24 顾晚晴拨打了 119。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善行 1.0 日志显示 21:45:10 管理员账号 YT-ADMIN 开启示范点验收模式；22:20:18 规则 TEMPLATE-04 自动降级顾晚晴工单并锁门静音；22:30:10 GZ-REMOTE 延长静音；23:24:05 顾晚晴拨打 119。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 是我点的验收模式，也是我让顾晚晴等明天维保。
+                emotion: sad
+            reactions:
+              - speaker: luo_peiwen
+                text: 验收模式是院方自己开的，区里没有要求。
+                emotion: angry
+          - id: t13_jiang2_s2
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 云汀区民政局只是要求养老机构做好示范点验收接待，没有要求开启验收模式，更没有要求把消防联动改成人工确认。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 推荐函页脚手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”；21:45 验收模式关闭消防广播与联动，22:20 系统自动锁门静音。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 手写批注只是工作提醒，不是指令。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_mingyuan
+                text: 罗主任说验收时广播不能响，我才开的验收模式。
+                emotion: sad
+          - id: t13_jiang2_s3
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 善行 1.0 在验收模式下只做记录，不会自动锁闭消防门或静音烟感；22:20 的锁门静音是顾晚晴在控制台操作的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审计日志显示 22:20:18 是规则 TEMPLATE-04 自动触发，把三层烟感设为测试静音、防火门锁为防走失模式；顾晚晴账号 GWQ-07 没有管理员权限，她 23:26 按手动释放还返回权限不足。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 我……不懂系统权限，只看过验收报告。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_mingyuan
+                text: 顾晚晴连配电间钥匙都没有，哪来的管理员权限。
+                emotion: sad
+        rules:
+          - statement: t13_jiang2_s1
+            evidence: e121_smart_lock_log
+            turnabout: B-R113
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！善行 1.0 日志记得清清楚楚：21:45:10 管理员账号 YT-ADMIN（蒋明远）开启“示范点验收模式”，消防广播切测试静音、消防联动改人工确认；22:10:06 顾晚晴提交“三层东侧配电箱焦糊发热，申请断电停业、打开消防门”的高风险工单；22:20:18 规则 TEMPLATE-04 自动把工单降级为“夜间误报”，同时把三层烟感设为测试静音、三层东侧防火门锁为“防走失模式”；22:30:10 归舟远程账号 GZ-REMOTE 又把静音延长到次日 06:00；23:24:05 顾晚晴拨打 119，23:26 按压手动释放返回权限不足，23:27 拉响手动报警！这不是顾晚晴关的报警，是蒋明远按区里、归舟要求开启的验收模式，再由系统规则和远程账号把门锁上、把警报按住的！
+                fx: objection
+              - type: narration
+                text: 投影展开善行 1.0 消防联动日志、21:45 验收模式截图、22:20 TEMPLATE-04 触发记录与 22:30 归舟远程延长记录；旁边并列顾晚晴 23:26 按压手动释放按钮的监控画面。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 验收模式是罗主任和陆总要求开的，说检查时广播不能响。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 检查时不想让广播误响，于是真正起火时，整层楼都听不见警报。
+            wrongText: 蒋明远原称顾晚晴自己开验收模式；翻供与日志证明 21:45 蒋明远按罗佩文、陆行舟要求开启验收模式，22:20 系统自动锁门静音，22:30 归舟远程延长静音。
+            penalty: 1
+          - statement: t13_jiang2_s2
+            evidence: e135_luo_recommendation
+            reply:
+              - type: narration
+                text: 云民〔2028〕19 号推荐函要求 8 家养老机构统一接入善行 1.0，纳入年度考核；页脚手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”。2028 考核表：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分，事故负面报道一票否决。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 考核表只是稳定指标，没有让院方关消防联动。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 稳定指标写得很明白：验收前不能停电停业、不能出事故舆情。验收模式不过是把这句话变成开关。
+            wrongText: 罗佩文说验收只是接待、未要求关闭消防联动；推荐函手写批注与考核表要求验收前不得停电停业、不得出现舆情。
+            penalty: 1
+          - statement: t13_jiang2_s3
+            evidence: e128_shanxing_audit
+            reply:
+              - type: narration
+                text: 善行 1.0 模型决策审计日志：2028-07-18 21:45:10 YT-ADMIN 开启“示范点验收模式”；22:10:06 顾晚晴提交高风险工单；22:20:18 规则 TEMPLATE-04 触发，自动降级并静音三层烟感、锁闭三层东侧防火门；22:30:10 GZ-REMOTE 延长静音；04:10:12 自动生成事故报告；06:15 蒋明远电子签名，06:30 罗佩文账号确认。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 验收模式一开，系统就把消防联动切到人工确认；顾晚晴的账号没有权限动那些开关。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 系统没有失控，它只是严格执行了你们为验收写下的规则。
+            wrongText: 罗佩文说验收模式只做记录、锁门静音是顾晚晴操作；审计日志显示 TEMPLATE-04 自动锁门静音，顾晚晴无管理员权限。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传耿保山、顾晚晴，核对 2028 年 6 月 30 日维修工单与起火原因。
+      - type: testimony
+        id: t13_geng2
+        title: 耿保山、顾晚晴的证言 · 三层配电箱是顾晚晴违规用电引燃
+        speaker: geng_baoshan
+        health: 5
+        consult: 原始工单要求立即停用更换；配电箱进线端电热熔痕、绝缘由内向外碳化；现场无电热毯等大功率电器；七人死于烟气与一氧化碳。
+        witnesses:
+          - id: geng_baoshan
+            name: 耿保山
+          - id: gu_wanqing
+            name: 顾晚晴
+        intro:
+          - type: narration
+            text: 耿保山把那张背面写满铅笔字的原始维修工单摊开，顾晚晴坐在他右侧，手里攥着 6 月 30 日之后的巡检记录。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人耿保山，请说明 2028 年 6 月 30 日三层配电箱的检查结论。
+        statements:
+          - id: t13_geng2_s1
+            witness: geng_baoshan
+            speaker: geng_baoshan
+            text: 2028 年 6 月 30 日我检查三层东侧配电箱，线路正常、已清洁，存档工单写的是“可继续使用”；7 月 18 日火灾是顾晚晴违规用电引燃。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 您保存的原始工单编号 YT-WX-2028-0630，故障写的是“三层东侧配电箱进线绝缘老化、空开接线端发热”，结论“立即停用三层东侧配电箱，更换进线电缆及空开”；背面还有“罗主任要求 7 月 20 日验收后再修，工单先改正常”。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 我按他们要求改了存档，可原件没舍得扔。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 6 月 30 日之后配电箱一直有焦糊味。
+                emotion: sad
+          - id: t13_geng2_s2
+            witness: gu_wanqing
+            speaker: gu_wanqing
+            text: 6 月 30 日之后配电箱没有异常，我 22:10 只是照常巡检，没有向蒋院长申请断电停业，也没让他打开消防门。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 22:10 通话录音里你说“配电箱焦糊味很重，盖板烫手，我申请马上断电、打开消防门、疏散老人”；蒋明远答“明天区里验收，现在停电停业谁负责，先别动”。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我……怕说重了，他们又说是我误报。
+                emotion: sad
+            reactions:
+              - speaker: geng_baoshan
+                text: 她 6 月底以后每次巡楼都说东侧有焦糊味。
+                emotion: sad
+          - id: t13_geng2_s3
+            witness: geng_baoshan
+            speaker: geng_baoshan
+            text: 配电箱进线端的熔痕是 7 月 18 日当晚瞬时短路造成的；五名老人房间里的电热毯才是起火源。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 配电箱进线端铜导线是电热熔痕，绝缘层由内向外碳化，接线端子长期过热变色；现场导线型号与 6 月 30 日原始工单照片一致，根本没有换线。五个老人房间和护工休息区没有电热毯、热得快等大功率电器。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 没换线……是我亲眼看着他们只换了封条。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 我爸也用氧气机，房间里根本没有电热毯。
+                emotion: sad
+        rules:
+          - statement: t13_geng2_s1
+            evidence: e124_2028_repair_original
+            turnabout: B-R114
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！档案里确实有一份“线路正常”的工单，可耿保山保存的同一编号原始工单写得清清楚楚：三层东侧配电箱进线绝缘老化、空开接线端发热，结论“立即停用三层东侧配电箱，更换进线电缆及空开”！原始件有耿保山签名，背面铅笔字“罗主任要求 7 月 20 日示范点验收后再修，工单先改正常，否则扣维保款”；存档件签名笔迹不符，页脚有 7 月 1 日二次打印和日期覆盖！这不是线路正常，是有人把“立即停用”改成“正常”，把火灾隐患留到了 7 月 18 日！
+                fx: objection
+              - type: narration
+                text: 投影对比原始维修工单、存档“正常”工单、7 月 1 日二次打印记录与耿保山其他签名；旁边并列现场配电箱电热熔痕与未更换旧线照片。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 6 月 30 日我就说要停用更换，罗主任让我先改成正常等验收。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 等验收过了再换线，可七个人没有等到验收之后。
+            wrongText: 耿保山先说 6 月 30 日检查线路正常；原始工单写明绝缘老化、空开发热、立即停用更换，存档正常工单被改写、签名不符。
+            penalty: 1
+          - statement: t13_geng2_s2
+            evidence: e132_gu_wanqing_phone
+            reply:
+              - type: narration
+                text: 顾晚晴 22:10—22:15 通话录音：顾晚晴“蒋院长，三层东侧配电箱焦糊味很重，盖板烫手，我申请马上断电、打开消防门、疏散老人。”蒋明远“明天区里示范点验收，现在停电停业谁负责？先别动，等明天维保来。系统会处理。”
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我按规程报了，也去拉报警了。你说等明天，可七个人没等到明天。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 这段录音不是顾晚晴操作失误，是院方压住预警的直接指令。
+            wrongText: 顾晚晴先说 22:10 只做了普通巡检、未申请停业；通话录音证明她 22:10 申请断电停业、打开消防门，蒋明远要求验收前先别动。
+            penalty: 1
+          - statement: t13_geng2_s3
+            evidence: e123_wiring_fault_photo
+            reply:
+              - type: narration
+                text: 配电箱熔痕显微照片与电气检验：进线端铜导线呈电热熔痕，绝缘层由内向外碳化，接线端子长期过热变色；箱内积尘厚重；导线型号与 2028-06-30 原始工单照片一致，未更换新线；起火源为线路长期过载、绝缘老化发热。
+              - type: dialogue
+                speaker: geng_baoshan
+                text: 那不是当晚短路，是 6 月 30 日就烧红过的老线。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 线路不是 7 月 18 日才坏的。它从被改成“正常”的那天起，就在等一个验收前的夜晚。
+            wrongText: 耿保山说熔痕是当晚瞬时短路、电热毯起火；铜导线电热熔痕与未更换旧线证明长期过热，现场无大功率电器。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传陆行舟、罗佩文，核对善行 1.0 代码来源与数字遗嘱功能。
+      - type: testimony
+        id: t13_lu2
+        title: 陆行舟、罗佩文的证言 · 善行 1.0 是独立公益创新
+        speaker: lu_xingzhou
+        health: 5
+        consult: 2028-03-28 陆行舟导出善后通 3.0 核心代码改名善行 1.0，保留 TEMPLATE-01—05 与四模块，新增 WILL-01/02；1998—2027 文本内置。
+        witnesses:
+          - id: lu_xingzhou
+            name: 陆行舟
+          - id: luo_peiwen
+            name: 罗佩文
+        intro:
+          - type: narration
+            text: 陆行舟把《善行 1.0 操作手册》推到桌角，罗佩文面前放着 96 万元购买服务合同。法庭大屏亮出代码迁移日志的时间戳。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人陆行舟，请说明善行 1.0 的开发来源与功能范围。
+        statements:
+          - id: t13_lu2_s1
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: 我当庭翻供。善行 1.0 不是独立公益软件，是 2028-03-28 从安澜数智清算备份导出的善后通 3.0 核心代码改名；TEMPLATE-01—05、风险定性、现场管控、补偿代偿、统一口径四个模块全在，还新增 WILL-01 数字遗嘱、WILL-02 自动谅解。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 代码迁移日志显示 2028-03-28 02:14 你用 LXZ-ADMIN 导出 shanhoutong_core_v3，重命名 shanxing_core_v1；内部邮件写“对外称公益版，删去善后通与安澜字样，核心规则不动”。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 安澜的代码放在清算备份里也是浪费，我只是把它带进养老行业。
+                emotion: sad
+            reactions:
+              - speaker: luo_peiwen
+                text: 归舟一直说善行 1.0 是完全重写的公益平台。
+                emotion: angry
+          - id: t13_lu2_s2
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 云汀区民政局只是购买普惠养老服务，合同只约定平台使用，没有要求归舟保留善后通代码，也没有约定系统自动生成事故结论和数字遗嘱。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同 YT-MZ-2028-04 第 4 条写明：事故结论、补偿方案与数字遗嘱由系统辅助生成，甲方与养老机构不得自行修改核心定性。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 那是……格式条款，为了统一服务标准。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 合同附件直接引用了《善行 1.0 操作手册》。
+                emotion: normal
+          - id: t13_lu2_s3
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: WILL-01 只生成纪念语音，不会生成谅解与授权；WILL-02 只是提醒家属注意情绪，不会附带放弃复议诉讼与受访条款。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 手册新增模块原文：WILL-01 数字遗嘱（用逝者语音/影像生成谅解与授权）；WILL-02 自动谅解（自动生成放弃追责与受访条款）。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 那只是产品规划里的功能说明。
+                emotion: sweat
+            reactions:
+              - speaker: luo_peiwen
+                text: 培训时你们演示过，数字遗嘱一放，家属当场就签了谅解书。
+                emotion: sad
+        rules:
+          - statement: t13_lu2_s1
+            evidence: e133_lu_xingzhou_transfer_log
+            turnabout: B-R115
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！代码迁移日志记录得清清楚楚：2028-03-28 02:14，陆行舟账号 LXZ-ADMIN 从安澜数智清算备份导出 shanhoutong_core_v3，重命名 shanxing_core_v1；TEMPLATE-01 至 05、风险定性、现场管控、补偿代偿、统一口径四模块原封不动，新增 WILL-01 数字遗嘱、WILL-02 自动谅解！内部邮件还写着“对外称公益版，删去善后通与安澜字样，核心规则不动”……这不是独立公益软件，这是善后通 3.0 换皮再就业，还把 1998 年四步模板延伸到了死者的声音里！
+                fx: objection
+              - type: narration
+                text: 投影展开代码迁移日志、内部邮件、善行 1.0 手册与善后通 3.0 旧手册；四模块与 TEMPLATE 编号逐项高亮，WILL-01/02 以红色标出，1998—2027 附录文本在屏幕底部滚动。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 我只是把现成的规则换个行业用，没想到会变成自动善后。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你带走的不是代码，是七个人本来应该听见的警报、打开的门，还有死者的声音。
+            wrongText: 陆行舟原说善行 1.0 独立开发；当庭翻供与迁移日志证明核心代码直接导出善后通 3.0 改名，保留 TEMPLATE-01—05 与四模块，并新增 WILL 模块。
+            penalty: 1
+          - statement: t13_lu2_s2
+            evidence: e129_yunting_service_contract
+            reply:
+              - type: narration
+                text: 云汀区民政局购买服务合同：服务费 96 万元/年，乙方每年为全区 8 家养老机构提供善行 1.0 平台与事故善后服务；第 4 条：事故结论、补偿方案与数字遗嘱由系统辅助生成，甲方与养老机构不得自行修改核心定性；第 7 条：系统生成的调查报告、谅解书与统一通稿，机构确认后使用。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 我们只是要求统一服务标准……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 统一到系统提前生成事故结论和数字遗嘱，还禁止机构修改核心定性。这不是购买服务，是把整个区的养老院交给一套模板。
+            wrongText: 罗佩文说合同未约定自动生成事故结论和数字遗嘱；合同第 4、7 条明确事故结论、补偿方案、数字遗嘱与通稿由系统生成，机构不得修改核心定性。
+            penalty: 1
+          - statement: t13_lu2_s3
+            evidence: e126_shanxing_manual
+            reply:
+              - type: narration
+                text: 《善行 1.0 智慧养老应急善后操作手册》新增模块：WILL-01 数字遗嘱（用逝者语音/影像生成谅解与授权）；WILL-02 自动谅解（自动生成放弃追责与受访条款）；四模块沿用善后通 3.0，附录内置 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 数字遗嘱是帮助家属寄托哀思，不是强制的。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 寄托哀思不需要生成放弃复议诉讼条款；这不是安慰家属，是替院方封住家属。
+            wrongText: 陆行舟说 WILL-01 只做纪念语音、WILL-02 不附带放弃条款；操作手册明确 WILL-01 生成谅解与授权、WILL-02 生成放弃追责与受访条款。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传邱雁、顾晚晴，核对邱德顺数字遗嘱的声纹与生成时间。
+      - type: testimony
+        id: t13_qiu2
+        title: 邱雁、顾晚晴的证言 · 父亲留下了真正的数字遗嘱
+        speaker: qiu_yan
+        health: 5
+        consult: 原始语音叫“阿雁”并伴咳嗽；数字遗嘱叫“小雁”、无咳嗽、背景有客服提示音，三处声纹拼接，WILL-01 水印，生成时间 04:12:40；现场无电热毯。
+        witnesses:
+          - id: qiu_yan
+            name: 邱雁
+          - id: gu_wanqing
+            name: 顾晚晴
+        intro:
+          - type: narration
+            text: 邱雁把父亲的旧手机和原始端午视频并排放在证物台上，顾晚晴坐在她右侧，手里是邱德顺房间的氧气机使用记录。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人邱雁，请说明你如何确认今天播放的数字遗嘱是你父亲本人所留。
+        statements:
+          - id: t13_qiu2_s1
+            witness: qiu_yan
+            speaker: qiu_yan
+            text: 今天播放的数字遗嘱就是我父亲邱德顺本人的声音；他叫我“小雁”，没有咳嗽是因为录音时状态好；他亲口说违规用电热毯、自愿谅解院方。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 你保存的五月端午原声里，邱德顺叫你“阿雁”，每句话前都清嗓咳嗽；数字遗嘱叫你“小雁”，一声咳嗽都没有，1.8 秒处还残留归舟客服回访提示音“请对本次服务评价”，声纹拼接点三处，元数据带 WILL-01 水印。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我爸从来不叫我小雁……这段语音不是他。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 邱伯肺不好，每句话前都要咳两下，我在走廊都听得见。
+                emotion: sad
+          - id: t13_qiu2_s2
+            witness: gu_wanqing
+            speaker: gu_wanqing
+            text: 邱伯房间里有电热毯，他晚上怕冷一直开着；火灾后数字遗嘱里说的电热毯是真的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 现场勘查五名老人房间及护工休息区没有发现电热毯、热得快等大功率电器；邱德顺床边只有氧气机。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我每天查房，确实没有电热毯，刚才是我顺着通稿说的。
+                emotion: sad
+            reactions:
+              - speaker: qiu_yan
+                text: 我爸只用氧气机，他连电热毯都没有。
+                emotion: sad
+          - id: t13_qiu2_s3
+            witness: qiu_yan
+            speaker: qiu_yan
+            text: 数字遗嘱是 7 月 19 日早上 7:10 我收到时才生成的，不是凌晨提前合成；里面也没有让我放弃复议诉讼和受访。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善行 1.0 审计日志显示 2028-07-19 04:10:12 自动生成报告，04:12:40 规则 WILL-01/WILL-02 生成五份数字遗嘱和七份谅解确认书，每份都含“同意 12 万元补偿，放弃复议诉讼与受访”；05:30 才上传区民政局平台。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我 7 点 10 分才收到，可它凌晨 4 点 12 分就替我爸说完了。
+                emotion: sad
+            reactions:
+              - speaker: gu_wanqing
+                text: 系统连调查都懒得等。
+                emotion: sad
+        rules:
+          - statement: t13_qiu2_s1
+            evidence: e134_voice_original_and_will
+            turnabout: B-R116
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是邱德顺的遗言，是善行 1.0 在 2028-07-19 04:12:40 合成的“数字遗嘱”！邱雁保存的五月端午原声里，邱德顺叫她“阿雁”，每句话前清嗓咳嗽，床边只有氧气机；而这份数字遗嘱称呼“小雁”，无咳嗽，背景残留归舟客服回访提示音，声纹拼接点三处，元数据带 WILL-01 水印！它让死者按系统预设说“我违规用电热毯、我自愿谅解、我放弃复议诉讼”……这不是死者的遗愿，是算法借死者的声音替院方封口！
+                fx: objection
+              - type: narration
+                text: 投影展开原始端午视频、合成数字遗嘱波形、声纹拼接点与 WILL-01 元数据；屏幕上并列“阿雁/小雁”“咳嗽缺失”“客服提示音”三处红框。旁听席上邱雁捂住嘴，耿保山低下头。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 我爸最后跟我说的是“阿雁，下周带小满来看我”。他从来没说过电热毯。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 模板以前改写活人的笔录，现在开始替死人写遗嘱。它知道家属最不敢怀疑的，就是亲人的声音。
+            wrongText: 邱雁说数字遗嘱是父亲原声；原始端午视频与声纹比对证明称呼、咳嗽、背景音、WILL-01 水印均不符，语音由旧样本合成。
+            penalty: 1
+          - statement: t13_qiu2_s2
+            evidence: e119_fire_scene_survey
+            reply:
+              - type: narration
+                text: 云汀颐养中心火灾现场勘查：起火点在三层东侧配电间；五个老人房间及护工休息区未发现电热毯、热得快等大功率电器；邱德顺床边只有氧气机；七名遇难者集中在三层东侧走廊与房间内。
+              - type: dialogue
+                speaker: gu_wanqing
+                text: 我每天查房，邱伯房间确实没有电热毯。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 数字遗嘱里的电热毯，是系统为了把火灾推给死者而补上的道具。
+            wrongText: 顾晚晴说邱德顺房间有电热毯；现场勘查无电热毯等大功率电器，床边只有氧气机。
+            penalty: 1
+          - statement: t13_qiu2_s3
+            evidence: e131_2028_auto_report
+            reply:
+              - type: narration
+                text: 善行 1.0 自动报告与数字遗嘱记录：2028-07-19 04:10:12 自动生成报告；04:12:40 规则 WILL-01/WILL-02 生成五份数字遗嘱、七份《家属谅解及补偿确认书》（每人 12 万元，含放弃复议诉讼与受访条款）；05:30 上传区民政局平台；06:15 蒋明远电子签名；06:30 罗佩文账号确认；09:00 调查组成立。
+              - type: dialogue
+                speaker: qiu_yan
+                text: 所以报告和遗嘱都是凌晨四点一起生成的……他们连调查都懒得等。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 报告先写死者的罪，遗嘱再替死者说原谅。事故还没调查，模板已经把结论和沉默都准备好了。
+            wrongText: 邱雁说数字遗嘱是早上 7:10 才生成、未含放弃条款；审计日志证明 04:12:40 已生成五份数字遗嘱及七份谅解书，含放弃复议诉讼与受访条款。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传罗佩文、陆行舟，核对民政局 96 万元合同与 8 家养老机构台账。
+      - type: testimony
+        id: t13_luo2
+        title: 罗佩文、陆行舟的证言 · 民政局只购买了一套普惠服务
+        speaker: luo_peiwen
+        health: 5
+        consult: 民政局支付 96 万/年并推荐 8 家养老机构；归舟机构合同 384 万；3 起事故结论预生成；2028 考核表零上访/零诉讼/零舆情各加 5 分，负面报道一票否决。
+        witnesses:
+          - id: luo_peiwen
+            name: 罗佩文
+          - id: lu_xingzhou
+            name: 陆行舟
+        intro:
+          - type: narration
+            text: 罗佩文把 96 万元合同放在桌角，陆行舟面前摊着 8 家养老机构的客户台账。旁听席上，八家机构代表低头翻看 2028 考核表。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人罗佩文，请说明民政局购买善行 1.0 的范围与考核方式。
+        statements:
+          - id: t13_luo2_s1
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 云汀区民政局只为区里购买了一套普惠养老应急服务，没有向 8 家养老机构推荐善行 1.0，也没有把数字遗嘱写进考核。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 合同写明民政局支付 96 万元/年，为全区 8 家养老机构统一接入；云民〔2028〕19 号推荐函要求 8 家养老机构统一接入并纳入年度考核，签发人是你罗佩文；附件考核表把零上访、零诉讼、零舆情各加 5 分，负面报道一票否决。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 那是……示范点统一建设，不是推荐。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 没有区民政局统一推荐，我们签不下 8 家养老院。
+                emotion: normal
+          - id: t13_luo2_s2
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: 归舟科技与 8 家养老机构是自愿签约，机构合同总额只有 96 万元，也没有任何事故结论由系统预生成。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 归舟客户台账写得清清楚楚：8 家养老机构合同总额 384 万元，民政局另付年度服务费 96 万元；3 起事故结论由系统预生成，2 起写成“夜间误报、违规操作”，1 起写成“擅自留宿”。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 养老服务按机构规模收费……台账只是业务统计。
+                emotion: sweat
+            reactions:
+              - speaker: luo_peiwen
+                text: 8 家都是区里统一签的接入协议。
+                emotion: normal
+          - id: t13_luo2_s3
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 2028 年考核表只考核安全生产和消防安全，不含零上访、零诉讼、零舆情，也没有负面报道一票否决。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 考核表白纸黑字：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分；“因事故引发负面报道的，一票否决”；页脚还有手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 手写批注……是工作提醒。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 验收前平台必须保持零报警、零舆情，否则区里不给我们续约。
+                emotion: sad
+        rules:
+          - statement: t13_luo2_s1
+            evidence: e129_yunting_service_contract
+            turnabout: B-R117
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是买一套普惠服务：合同写明民政局支付 96 万元/年，为全区 8 家养老机构统一接入善行 1.0；云民〔2028〕19 号推荐函要求 8 家养老机构统一接入并纳入年度考核，签发人罗佩文；合同第 4 条还约定事故结论、补偿方案与数字遗嘱由系统辅助生成，机构不得修改核心定性！购买服务、推荐函、考核表三件套，把整个区的养老院和数字遗嘱一起交给了归舟科技！
+                fx: objection
+              - type: narration
+                text: 投影展开 96 万元购买服务合同、云民〔2028〕19 号推荐函、8 家养老机构接入名单与归舟 384 万元客户台账；旁边并列 2028 考核表。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 区里是想做智慧养老示范点，没想压事故……
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你们想的不是压事故，是让事故在验收前不要出声，让家属在数字遗嘱后不要追问。
+            wrongText: 罗佩文说民政局只购买服务、未推荐 8 家机构；合同与推荐函证明民政局支付 96 万/年、要求 8 家养老机构统一接入并纳入考核，合同还约定系统生成数字遗嘱。
+            penalty: 1
+          - statement: t13_luo2_s2
+            evidence: e130_shanxing_client_ledger
+            reply:
+              - type: narration
+                text: 归舟科技客户台账：8 家养老机构合同总额 384 万元，云汀区民政局年度服务费 96 万元；其中 3 家事故后使用一键善后，3 起事故初判结论均在系统内预生成，2 起写成“夜间误报、违规操作”，1 起写成“擅自留宿”；备注“家属听到逝者数字遗嘱后，平均 2.5 小时签署一次性补偿及谅解确认书”。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 台账只是业务统计……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 统计里写得很清楚：数字遗嘱不是安慰，是提高签约效率的催签工具。
+            wrongText: 陆行舟说机构合同总额只有 96 万、无预生成结论；台账显示 8 家机构 384 万、民政局另付 96 万，3 起事故结论预生成。
+            penalty: 1
+          - statement: t13_luo2_s3
+            evidence: e135_luo_recommendation
+            reply:
+              - type: narration
+                text: 《2028 云汀区养老机构安全稳定考核评分表》：零上访加 5 分、零诉讼加 5 分、零舆情加 5 分；因事故引发负面报道的一票否决；页脚手写“7 月 20 日示范点验收前不得停电停业、不得出现事故舆情”。制表：区民政局智慧养老办。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 稳定指标只是……常规考核。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 稳定指标写得很明白：老人可以死，但不能上访、不能诉讼、不能有负面报道。
+            wrongText: 罗佩文说考核表只考核安全生产；考核表明确将零上访、零诉讼、零舆情纳入加分，并对事故负面报道一票否决。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传杜衡、白晓，核对七名遇难者死因与媒体通稿来源。
+      - type: testimony
+        id: t13_du1
+        title: 杜衡、白晓的证言 · 七名遇难者死于明火与违规用电
+        speaker: du
+        health: 5
+        consult: 死亡窗口 23:22—23:40；死因为烟气吸入与一氧化碳中毒，体表无大面积烧伤；现场无大功率电器；23:20 烟感已探测但广播静音、防火门锁闭。
+        witnesses:
+          - id: du
+            name: 杜衡
+          - id: bai
+            name: 白晓
+        intro:
+          - type: narration
+            text: 杜衡把七份尸检报告并排放在证物台，白晓坐在右侧，面前是 7 月 19 日早上区民政局智慧养老办发出的通稿。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人杜衡，请说明七名遇难者的死亡原因与死亡时间。
+        statements:
+          - id: t13_du1_s1
+            witness: du
+            speaker: du
+            text: 七名遇难者是在 23:40 以后的明火中烧死，体表严重烧伤；起火前走廊没有烟气，防火门和烟感与死亡无关。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 七份尸检报告死亡窗口均为 23:22—23:40，血液碳氧血红蛋白浓度均超过 50%，死因为烟气吸入与一氧化碳中毒，体表无大面积烧伤；23:20 三层烟感已探测到烟气，但广播静音、防火门锁闭。
+              - type: dialogue
+                speaker: du
+                text: 我……只看明火死亡时间，没有对照烟感记录。
+                emotion: sweat
+            reactions:
+              - speaker: bai
+                text: 通稿写的是烧伤，可尸检不是这么写的。
+                emotion: shock
+          - id: t13_du1_s2
+            witness: bai
+            speaker: bai
+            text: 我们 7 月 19 日的报道是独立采访养老院，没有拿区民政局智慧养老办通稿，也没有写顾晚晴违规锁门关烟感。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善行 1.0 自动报告 04:10:12 已预填“顾晚晴违规锁闭三层消防通道、关闭烟感报警，七名死者违规使用大功率电器、擅自留宿”，05:30 自动上传区民政局平台并生成通稿；你的报道措辞与报告逐句一致。
+              - type: dialogue
+                speaker: bai
+                text: 我……收到的是区民政局转来的通稿，没去现场。
+                emotion: sweat
+            reactions:
+              - speaker: du
+                text: 摘要里连尸检时间线都没有。
+                emotion: sad
+          - id: t13_du1_s3
+            witness: du
+            speaker: du
+            text: 五名老人房间里都有电热毯等大功率电器，起火是老人违规用电造成。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 现场勘查五个老人房间及护工休息区没有电热毯、热得快等大功率电器；起火点是三层东侧配电箱，进线端长期过热熔痕，旧线未更换。
+              - type: dialogue
+                speaker: du
+                text: 现场勘查确实没有发现大功率电器。
+                emotion: sad
+            reactions:
+              - speaker: bai
+                text: 可通稿第一句就写“违规使用大功率电器”。
+                emotion: sad
+        rules:
+          - statement: t13_du1_s1
+            evidence: e120_fire_autopsy
+            turnabout: B-R118
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！七份尸检报告写得清清楚楚：邱德顺、林秀英、周根生、陈文静、许阿福、吴春梅、赵小满死亡窗口均为 23:22—23:40，血液碳氧血红蛋白浓度均超过 50%，死因为火灾烟气吸入与一氧化碳中毒，体表无大面积烧伤！23:20 三层东侧烟感已探测到烟气，若 22:20 预警广播与消防门联动正常，七人可在 23:30 前撤离；他们不是违规用电烧死，是被锁闭的防火门和静音的广播困在烟气里！
+                fx: objection
+              - type: narration
+                text: 投影展开七份尸检报告时间轴、23:20 烟感探测记录与 22:20—23:27 消防联动日志：三层广播静音、防火门防走失模式锁闭，23:27 手动报警只响二层。
+              - type: dialogue
+                speaker: du
+                text: 我确认：死亡窗口 23:22—23:40，死因是烟气吸入与一氧化碳中毒；如果警报响了，他们本可以活着。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 23:20 烟感已经探测到烟气，可三层广播没有响。那 16 分钟，是七个房间和楼梯之间的距离。
+            wrongText: 杜衡说七人死于明火、烟感与死亡无关；尸检证明死亡窗口 23:22—23:40、死于烟气与一氧化碳，23:20 烟感已探测但广播静音、防火门锁闭。
+            penalty: 1
+          - statement: t13_du1_s2
+            evidence: e131_2028_auto_report
+            reply:
+              - type: narration
+                text: 善行 1.0 自动报告：2028-07-19 04:10:12 由 shanxing_auto 生成，预填“顾晚晴违规锁闭三层消防通道、关闭烟感报警；七名死者违规使用大功率电器、擅自留宿”；04:12:40 生成数字遗嘱与谅解书；05:30 自动上传区民政局智慧养老平台；06:15 蒋明远电子签名；06:30 罗佩文账号确认；09:00 调查组才成立。
+              - type: dialogue
+                speaker: bai
+                text: 我们只是照着区民政局转来的通稿发了报道。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 不是记者独立采访，是系统在调查前就替媒体写好了标题，也替死者写好了罪名。
+            wrongText: 白晓说报道系独立采访、未拿通稿；自动报告 04:10 已预填相同表述，05:30 上传区民政局平台并生成统一通稿。
+            penalty: 1
+          - statement: t13_du1_s3
+            evidence: e119_fire_scene_survey
+            reply:
+              - type: narration
+                text: 火灾现场勘查：起火点位于三层东侧配电间，配电箱进线端绝缘碳化、铜导线电热熔痕；三层东侧防火门处于防走失模式电子锁闭；三层烟感被设测试静音；五个老人房间及护工休息区未发现电热毯、热得快等大功率电器。
+              - type: dialogue
+                speaker: du
+                text: 原来五名老人房间里没有电热毯。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 系统把火灾原因写成“违规用电”，只是为了让起火原因看起来像死者自己的错。
+            wrongText: 杜衡说老人房间有大功率电器、起火为违规用电；现场勘查无电热毯等大功率电器，起火源为配电箱线路长期过热。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传叶蓁、白晓，核对善行 1.0 闭门培训录音。
+      - type: testimony
+        id: t13_ye1
+        title: 叶蓁、白晓的证言 · 培训录音只是公益养老介绍
+        speaker: ye
+        health: 5
+        consult: 2028-05-20 闭门培训录音：陆行舟原声“善后通停了，源代码还在我们手里；老人不会上访，数字遗嘱一放，家属就签了”；罗佩文要求验收前零信访零舆情；声纹吻合 98.6%/98.1%。
+        witnesses:
+          - id: ye
+            name: 叶蓁
+          - id: bai
+            name: 白晓
+        intro:
+          - type: narration
+            text: 叶蓁把一段录音波形投上大屏，白晓坐在她右侧，手里拿着 7 月 19 日区民政局智慧养老办发出的通稿传真。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证人叶蓁，请说明 2028 年 5 月 20 日归舟科技闭门培训录音的内容。
+        statements:
+          - id: t13_ye1_s1
+            witness: ye
+            speaker: ye
+            text: 2028-05-20 闭门培训只是养老护理培训，陆行舟没有说过“善后通源代码还在我们手里”，也没有教养老院用数字遗嘱压家属。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 录音里陆行舟原声说：“善后通停了没关系，源代码还在我们手里。养老院比企业更好善后：老人不会上访，数字遗嘱一放，家属就签了。”声纹与陆行舟吻合度 98.6%；罗佩文还说“7 月 20 日验收前平台要保证零信访、零舆情”。
+              - type: dialogue
+                speaker: ye
+                text: 这不是护理培训，是教他们怎么让死者替院方签字。
+                emotion: angry
+            reactions:
+              - speaker: bai
+                text: 我……也收到了那份通稿，来源标注区民政局智慧养老办。
+                emotion: shock
+          - id: t13_ye1_s2
+            witness: bai
+            speaker: bai
+            text: 我们 7 月 19 日的报道只写了火灾经过，没有收到区民政局通稿，也没有写顾晚晴违规锁门关烟感。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善行 1.0 自动报告 04:10:12 预填“顾晚晴违规锁闭三层消防通道、关闭烟感报警，七名死者违规使用大功率电器、擅自留宿”；05:30 自动上传并生成统一通稿，报道措辞与系统摘要逐句一致。
+              - type: dialogue
+                speaker: bai
+                text: 我收到的是区民政局转来的通稿，没去现场核实。
+                emotion: sweat
+            reactions:
+              - speaker: ye
+                text: 我当时就发现报道和尸检时间线对不上。
+                emotion: sad
+          - id: t13_ye1_s3
+            witness: ye
+            speaker: ye
+            text: 归舟科技培训录音里没有提到数字遗嘱 WILL-01、WILL-02，也没有说家属听到逝者声音就会签谅解书。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 操作手册新增 WILL-01 数字遗嘱、WILL-02 自动谅解；培训录音里陆行舟亲口说“WILL-01 用老人自己的声音生成谅解书，WILL-02 自动塞进放弃复议诉讼条款；家属听到亲人的声音，一般不会做声纹鉴定。”
+              - type: dialogue
+                speaker: ye
+                text: 录音和手册一字不差，这不是猜测。
+                emotion: angry
+            reactions:
+              - speaker: bai
+                text: 所以数字遗嘱是设计好的催签工具。
+                emotion: shock
+        rules:
+          - statement: t13_ye1_s1
+            evidence: e136_shanxing_training_audio
+            turnabout: B-R119
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！2028-05-20 归舟科技闭门培训录音里，陆行舟原声：“善后通停了没关系，源代码还在我们手里。养老院比企业更好善后：老人不会上访，数字遗嘱一放，家属就签了。WILL-01 用老人自己的声音生成谅解书，WILL-02 自动塞进放弃复议诉讼条款；家属听到亲人的声音，一般不会做声纹鉴定。”罗佩文在录音里要求“7 月 20 日验收前平台要保证零信访、零舆情；真出了事，系统会先出报告”。声纹比对陆行舟吻合度 98.6%、罗佩文 98.1%！这不是公益养老培训，是把 1998 年四步模板升级成会模仿死者声音的催签流水线！
+                fx: objection
+              - type: narration
+                text: 投影展开培训录音波形、声纹比对报告与文字整理稿；录音中陆行舟与罗佩文的声音逐句高亮，旁边并列善行 1.0 手册 WILL-01/02 页与归舟客户台账“平均 2.5 小时签谅解书”备注。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 培训里只是……举例说明产品效果。
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 举例会精确到用死者声音压家属签字？你不是在介绍公益产品，你是在教养老院怎么让死人闭嘴。
+            wrongText: 叶蓁说培训录音只是护理培训、未提源代码与数字遗嘱压家属；录音原声中陆行舟承认源代码仍在、数字遗嘱一放家属就签，并教 WILL-01/02 用法。
+            penalty: 1
+          - statement: t13_ye1_s2
+            evidence: e131_2028_auto_report
+            reply:
+              - type: narration
+                text: 善行 1.0 自动报告与通稿记录：04:10:12 生成报告，预填“顾晚晴违规锁闭三层消防通道、关闭烟感报警，七名死者违规使用大功率电器、擅自留宿”；05:30 自动上传区民政局平台并生成统一通稿。
+              - type: dialogue
+                speaker: bai
+                text: 我们收到的通稿和系统报告几乎一字不差。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 模板第四步“统一口径”以前是开会打招呼，现在是系统一键发给媒体。
+            wrongText: 白晓说报道只写火灾经过、未拿通稿；自动报告 04:10 已预填顾晚晴违规与死者违规用电，系统通稿与报道措辞一致。
+            penalty: 1
+          - statement: t13_ye1_s3
+            evidence: e126_shanxing_manual
+            reply:
+              - type: narration
+                text: 《善行 1.0 智慧养老应急善后操作手册》新增模块：WILL-01 数字遗嘱（用逝者语音/影像生成谅解与授权）；WILL-02 自动谅解（自动生成放弃追责与受访条款）；核心引擎来自善后通 3.0，内置 1998—2027 文本。
+              - type: dialogue
+                speaker: ye
+                text: 录音里陆行舟还说，家属听到亲人的声音，一般不会做声纹鉴定。
+                emotion: angry
+              - type: dialogue
+                speaker: linche
+                text: 他赌的是家属的悲伤；你们赌的是家属不会鉴定亲人的声音。
+            wrongText: 叶蓁说录音未提 WILL-01/02 或家属听到声音就签；操作手册与培训录音均明确 WILL-01/02 生成谅解书与放弃条款，并称家属一般不会做声纹鉴定。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 传陆行舟、蒋明远、罗佩文、罗守成，进行最后核对。
+      - type: testimony
+        id: t13_final
+        title: 陆行舟、蒋明远、罗佩文、罗守成的证言 · 2028 报告是调查后人工写的
+        speaker: lu_xingzhou
+        health: 6
+        consult: 善行 1.0 04:10:12 自动生成报告，04:12:40 生成数字遗嘱与谅解书，05:30 上传，06:15 蒋、06:30 罗确认，09:00 调查组成立；1998—2028 模板继承。
+        witnesses:
+          - id: lu_xingzhou
+            name: 陆行舟
+          - id: jiang_mingyuan
+            name: 蒋明远
+          - id: luo_peiwen
+            name: 罗佩文
+          - id: luo_shoucheng
+            name: 罗守成
+        intro:
+          - type: narration
+            text: 陆行舟、蒋明远、罗佩文、罗守成四人同席。旁听席上邱雁抱着父亲旧手机，耿保山把原始维修工单压在膝盖上，八家养老机构代表挤在后排。法庭大屏停在善行 1.0 自动报告的时间戳。
+          - type: dialogue
+            speaker: liang_suqin
+            text: 最后核对：2028 年 7 月 19 日报告由谁生成、何时生成，善行 1.0 与 1998—2027 年模板是什么关系。
+        statements:
+          - id: t13_final_s1
+            witness: lu_xingzhou
+            speaker: lu_xingzhou
+            text: 善行 1.0 只提供风险提示，2028-07-19 的事故报告是调查组成立后人工写的，不是 04:10 自动生成；善行 1.0 也没有继承善后通的模板。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审计日志显示报告创建时间 2028-07-19 04:10:12，作者 shanxing_auto，事故原因栏预填“顾晚晴违规锁闭三层消防通道、关闭烟感报警；七名死者违规使用大功率电器、擅自留宿”，处理建议预填追究顾晚晴刑责、死者按违规操作处理、家属签一次性补偿及数字遗嘱确认书；调查组 09:00 才成立。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 那……是系统自动摘要，后来人工完善。
+                emotion: sweat
+            reactions:
+              - speaker: jiang_mingyuan
+                text: 调查组还没成立，报告已经上传区民政局平台了。
+                emotion: sweat
+          - id: t13_final_s2
+            witness: jiang_mingyuan
+            speaker: jiang_mingyuan
+            text: 06:15 我电子签名时，报告内容是空白的；结论和五份数字遗嘱是调查组后来补写的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 审计日志逐条记录：04:10:12 自动生成报告；04:12:40 生成五份数字遗嘱与七份谅解书；05:30 自动上传区民政局平台；06:15 你电子签名；06:30 罗佩文账号确认；09:00 调查组成立。签名前报告已写完并上传。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 我点确认时，报告里已经写好了顾晚晴和七名死者。
+                emotion: sad
+            reactions:
+              - speaker: lu_xingzhou
+                text: 系统生成后不允许修改核心定性。
+                emotion: normal
+          - id: t13_final_s3
+            witness: luo_peiwen
+            speaker: luo_peiwen
+            text: 区民政局没有把数字遗嘱和自动谅解写进采购内容，也没有要求养老机构不得修改系统核心定性。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 购买服务合同第 4 条写明：事故结论、补偿方案与数字遗嘱由系统辅助生成，甲方与养老机构不得自行修改核心定性；第 7 条约定系统生成的调查报告、谅解书与统一通稿，机构确认后使用。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 那只是……系统辅助生成条款。
+                emotion: sweat
+            reactions:
+              - speaker: lu_xingzhou
+                text: 合同附件直接列了 WILL-01 数字遗嘱、WILL-02 自动谅解。
+                emotion: normal
+          - id: t13_final_s4
+            witness: luo_shoucheng
+            speaker: luo_shoucheng
+            text: 我已经服刑，2028 年的善行 1.0 与我无关；数字遗嘱和自动谅解不是从 1998 年四步模板继承来的。
+            press:
+              - type: dialogue
+                speaker: linche
+                text: 善行 1.0 训练集收录 1998 改制预案、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引、罗守成 2026 培训班讲话文本；规则 TEMPLATE-01—05 对应先定性、限制取证、专项代偿、统一口径，另加 WILL-01/02。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我人进来了，字还在训练集里替他们运行。
+                emotion: sad
+            reactions:
+              - speaker: lu_xingzhou
+                text: 历史语料只是公开资料……
+                emotion: sweat
+        rules:
+          - statement: t13_final_s1
+            evidence: e131_2028_auto_report
+            turnabout: B-R120
+            reply:
+              - type: dialogue
+                speaker: linche
+                text: 异议！这不是调查后人工写的报告：文件创建时间 2028-07-19 04:10:12，作者 shanxing_auto，事故原因栏预填“夜班护理员顾晚晴违规锁闭三层消防通道、关闭烟感报警；七名死者违规使用大功率电器、擅自留宿”，处理建议预填“追究顾晚晴刑责、七名死者按违规操作处理、家属签一次性补偿及数字遗嘱确认书”，04:12:40 已生成五份数字遗嘱与七份谅解书，05:30 上传区民政局平台！06:15 蒋明远电子签名，06:30 罗佩文账号确认，而调查组 09:00 才成立！2027 年判决没有让模板结束，它只是从善后通 3.0 的源代码搬进善行 1.0，从替活人写息访协议升级到替死人写遗嘱！
+                fx: objection
+              - type: narration
+                text: 投影展开 2028-07-19 自动报告、时间戳、电子签名、五份数字遗嘱与七份谅解书；并列善行 1.0 训练集、1998 改制预案、2010 示范文本、2024 安泰手册、2026/2027 指引与罗守成 2026 讲话文本，四步关键词从 1998 一直亮到 2028。
+              - type: dialogue
+                speaker: lu_xingzhou
+                text: 我以为把四步写进系统，就不会再有人追到文件上……
+                emotion: sad
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 区里只看了系统报告和通稿，没想到报告是凌晨自动生成的。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 算法不会背锅，写算法的人、买算法的人、用算法签字的人，一个都跑不掉。
+            wrongText: 陆行舟说善意系统只做风险提示、2028 报告是调查后人工写的、与善后通无关；报告 04:10 由善行 1.0 自动生成并预填顾晚晴违规与死者违规用电，04:12 合成数字遗嘱，早于调查组成立，规则继承善后通与 1998—2027 模板。
+            penalty: 1
+          - statement: t13_final_s2
+            evidence: e128_shanxing_audit
+            reply:
+              - type: narration
+                text: 善行 1.0 审计日志：2028-07-19 04:10:12 自动生成报告；04:12:40 生成五份数字遗嘱与七份谅解确认书；05:30 上传云汀区民政局智慧养老平台；06:15 蒋明远电子签名确认；06:30 罗佩文账号确认；09:00 调查组成立。
+              - type: dialogue
+                speaker: jiang_mingyuan
+                text: 我点签名时，报告已经写完了。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 你签的不是调查报告，是算法提前写好的认罪书；你替它按了确认键。
+            wrongText: 蒋明远说 06:15 签名时报告空白、结论事后补写；日志显示 04:10 报告已生成、04:12 数字遗嘱已合成、05:30 已上传，签名前内容完整。
+            penalty: 1
+          - statement: t13_final_s3
+            evidence: e129_yunting_service_contract
+            reply:
+              - type: narration
+                text: 云汀区民政局购买服务合同第 4 条：事故结论、补偿方案与数字遗嘱由系统辅助生成，甲方与养老机构不得自行修改核心定性；第 7 条：系统生成的调查报告、谅解书与统一通稿，机构确认后使用；服务费 96 万元/年，覆盖全区 8 家养老机构。
+              - type: dialogue
+                speaker: luo_peiwen
+                text: 我们只是要求统一服务标准……
+                emotion: sweat
+              - type: dialogue
+                speaker: linche
+                text: 统一到系统提前生成事故结论和数字遗嘱，还禁止机构修改核心定性。这不是购买服务，是把整个区的养老院交给一套模板。
+            wrongText: 罗佩文说合同未将数字遗嘱、自动谅解纳入采购，也未禁止修改定性；合同第 4、7 条明确约定系统生成事故结论、数字遗嘱与谅解书，机构不得修改核心定性。
+            penalty: 1
+          - statement: t13_final_s4
+            evidence: e127_shanxing_training_dataset
+            reply:
+              - type: narration
+                text: 善行 1.0 训练集与模板来源清单：基础语料直接复制善后通 3.0 训练集，含 1998 改制预案、1998-04-14 会议记录、2010 示范文本、2011 望潮模板、2024 安泰手册、2026/2027 指引、罗守成 2026 培训班讲话文本与历次善后协议；新增 2028 养老事故、家属语音视频样本；标签“夜间误报/违规操作/擅自留宿/自动谅解/数字遗嘱”；规则 TEMPLATE-01—05、WILL-01/02。
+              - type: dialogue
+                speaker: luo_shoucheng
+                text: 我人已经判了，四步还在训练集里跑。
+                emotion: sad
+              - type: dialogue
+                speaker: linche
+                text: 纸会烧掉，人会判刑，但复制出去的源代码会自己找下一台电脑。所以这次法庭要连代码一起判。
+            wrongText: 罗守成说善行 1.0 与其无关、数字遗嘱非继承 1998 四步模板；训练集直接复制善后通语料，收录 1998 预案、罗守成 2026 讲话与 1998—2027 全部模板文本。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liang_suqin
+            text: 证据调查结束。现在进行死者记忆重建与法庭最终辩论。
+      - type: mechanism
+        id: m_c13_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用尸检报告、烟感与消防联动日志、手动释放按钮指纹和数字遗嘱合成记录，还原邱德顺在 7·18 火灾最后看见、听见与感到的一切。
+        consult: 邱德顺死亡窗口 23:22—23:40；23:20 烟感已探测到烟气；三层广播切测试静音，防火门防走失模式锁闭；23:26 顾晚晴按压手动释放返回权限不足，23:27 手动报警仅二层响，23:36 消防破拆；数字遗嘱 04:12:40 合成。
+        rounds:
+          - prompt: 视觉：2028 年 7 月 18 日 23:20，邱德顺在房间门口最后看见的是什么？
+            sense: 视觉
+            correct:
+              - v_c13_door
+            hint: 三层东侧防火门锁为“防走失模式”，走廊烟感灯闪烁但三层广播面板停在“测试静音”。
+            targets:
+              - id: v_c13_door
+                name: 三层东侧防火门电子锁亮着“防走失模式”，烟感灯闪烁，走廊广播面板停在“测试静音”
+                desc: 防火门 22:20 被 TEMPLATE-04 锁闭；烟感静音、广播未启动
+              - id: v_c13_gu
+                name: 顾晚晴从外面把消防门反锁后离开，手里拿着电热毯
+                desc: 顾晚晴 23:26 按压手动释放被拒；现场无电热毯
+              - id: v_c13_floor
+                name: 消防门大敞，应急广播滚动播放撤离通知
+                desc: 消防门锁闭、广播静音，23:36 消防破拆
+            success:
+              - type: narration
+                text: 视觉修正：邱德顺最后看见的是亮着“防走失模式”的防火门、闪烁的烟感灯和停在“测试静音”的广播面板。
+          - prompt: 听觉：邱德顺最后听见的声音是什么？
+            sense: 听觉
+            correct:
+              - a_c13_gu
+            hint: 23:26 顾晚晴按压手动释放并拍门呼喊；23:27 手动报警仅二层响，三层广播静音。
+            targets:
+              - id: a_c13_gu
+                name: 顾晚晴拍门喊“三层东侧起火，消防门打不开”，远处只有二层传来的警报声
+                desc: 23:26 手动释放返回权限不足，23:27 手动报警仅二层广播启动
+              - id: a_c13_broadcast
+                name: 三层自动预警广播从 22:20 起持续响起“请立即撤离”
+                desc: 22:20 系统自动降级并静音，三层广播未响
+              - id: a_c13_silent
+                name: 整晚没有任何人呼救，也没有任何警报声
+                desc: 顾晚晴 23:24 拨打 119，23:26 拍门呼喊，23:27 手动报警
+            success:
+              - type: narration
+                text: 听觉修正：邱德顺最后听见的是顾晚晴的拍门声和迟来的二层警报。三层广播本可以在 22:20 叫醒所有人。
+          - prompt: 触觉与嗅觉：邱德顺最后感到的是什么？
+            sense: 触觉
+            correct:
+              - t_c13_smoke
+            hint: 七名遇难者死因为烟气吸入与一氧化碳中毒，死亡窗口 23:22—23:40，体表无大面积烧伤；现场无电热毯等大功率电器。
+            targets:
+              - id: t_c13_smoke
+                name: 浓烟从门缝灌入，喉咙灼痛、胸口发闷，空气越来越稀薄，身体逐渐失去力气
+                desc: 烟气吸入与一氧化碳中毒，死亡窗口 23:22—23:40，体表无大面积烧伤
+              - id: t_c13_burn
+                name: 电热毯先起火，火焰直接烧到床铺和身体
+                desc: 现场无电热毯等大功率电器，无大面积烧伤
+              - id: t_c13_blast
+                name: 配电箱爆炸冲击波将房门炸开，瞬间失去意识
+                desc: 现场无爆炸痕迹，防火门锁闭、消防破拆进入
+            success:
+              - type: narration
+                text: 记忆重建完成：22:10 顾晚晴上报—22:20 TEMPLATE-04 降级锁门静音—23:20 烟感探测—23:24 顾晚晴拨打 119—23:26 按压手动释放被拒—23:27 手动报警仅二层响—23:22 至 23:40 七人烟气与一氧化碳中毒死亡—04:10 系统自动生成“顾晚晴违规”报告—04:12 合成数字遗嘱。
+      - type: mechanism
+        id: m_c13_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】复审听证团仍有人相信“消防门是顾晚晴锁的、维修工单合格、善行 1.0 独立公益、民政局只买服务、2028 报告是调查后人工写的”。指出五组矛盾，翻转全部 10 票。
+        votes: 10
+        consult: 五组矛盾：验收模式与自动锁门静音、6 月 30 日原始维修工单、善行 1.0 代码迁移与 WILL 模块、民政局 96 万合同与 8 家 384 万台账、04:10 自动报告与 1998—2028 模板继承。
+        rounds:
+          - prompt: 第一组：7 月 18 日的消防门和烟感到底是谁锁的、谁静音的？
+            votes: 2
+            correct:
+              - d1
+            targets:
+              - id: d1
+                name: 21:45 蒋明远账号 YT-ADMIN 开启示范点验收模式；22:20 TEMPLATE-04 自动降级顾晚晴高风险工单并锁闭三层防火门、静音烟感；22:30 归舟 GZ-REMOTE 延长静音；23:24 顾晚晴拨打 119，23:26 按手动释放被拒，23:27 拉响手动报警
+              - id: d2
+                name: 顾晚晴用个人门禁卡锁闭三层防火门并关闭烟感，系统只做记录
+              - id: d3
+                name: 起火导致停电，消防门和烟感自动静音，与人和系统规则无关
+            success:
+              - type: narration
+                text: 翻转 2 票：防火门和烟感由验收模式、TEMPLATE-04 与归舟远程账号锁闭静音；顾晚晴是唯一拨打 119、按压手动释放并拉响手动报警的人。
+          - prompt: 第二组：2028 年 6 月 30 日三层配电箱维修真的合格吗？
+            votes: 2
+            correct:
+              - d4
+            targets:
+              - id: d4
+                name: 原始工单写明进线绝缘老化、空开接线端发热、立即停用更换；存档“线路正常”签名笔迹不符、7 月 1 日二次打印；配电箱进线端电热熔痕、旧线未更换；现场无电热毯等大功率电器
+              - id: d5
+                name: 6 月 30 日已更换全新电缆，7 月 18 日火灾由顾晚晴使用电热毯引起
+              - id: d6
+                name: 耿保山保存的原始工单是事后伪造，存档“线路正常”才是唯一真实结论
+            success:
+              - type: narration
+                text: 翻转 2 票：配电箱在 6 月 30 日已被检出线路老化并要求立即停用更换，存档“正常”工单是二次打印改写件。
+          - prompt: 第三组：善行 1.0 真的是独立公益软件、没有数字遗嘱功能吗？
+            votes: 2
+            correct:
+              - d7
+            targets:
+              - id: d7
+                name: 2028-03-28 陆行舟从善后通 3.0 清算备份导出核心代码改名善行 1.0，保留 TEMPLATE-01—05 与四模块；新增 WILL-01 数字遗嘱、WILL-02 自动谅解；手册内置 1998—2027 文本；04:12:40 合成五份数字遗嘱与七份谅解书
+              - id: d8
+                name: 善行 1.0 是 2028 年从零重写的公益软件，与善后通 3.0 没有代码或语料关系
+              - id: d9
+                name: 五份数字遗嘱是家属用 AI 软件自行合成的，与善行 1.0 和归舟科技无关
+            success:
+              - type: narration
+                text: 翻转 2 票：善行 1.0 是善后通 3.0 的换名继承版，四步模板与四模块原样保留，并新增 WILL-01/02 用死者声音生成谅解与放弃条款。
+          - prompt: 第四组：云汀区民政局与归舟科技真的只是购买一套服务吗？
+            votes: 2
+            correct:
+              - d10
+            targets:
+              - id: d10
+                name: 民政局支付 96 万元/年，推荐 8 家养老机构统一接入；归舟机构合同总额 384 万元、3 起事故结论预生成；合同第 4 条约定系统生成事故结论、补偿方案与数字遗嘱，机构不得修改核心定性；2028 考核表零上访/零诉讼/零舆情各加 5 分，负面报道一票否决
+              - id: d11
+                name: 民政局未推荐、未统一接入，8 家养老机构均为自行试用，善行 1.0 没有产品化销售
+              - id: d12
+                name: 2028 考核表只考核消防与食品安全，不涉及上访、诉讼、舆情或事故报道
+            success:
+              - type: narration
+                text: 翻转 2 票：民政局用 96 万元合同、推荐函和考核表把 8 家养老机构绑上善行 1.0，归舟以 384 万元机构合同将“数字遗嘱”做成催签产品。
+          - prompt: 第五组：2028 年 7 月 19 日的报告是调查后人工写的吗？模板是否随 2027 年判决结束？
+            votes: 2
+            correct:
+              - d13
+            targets:
+              - id: d13
+                name: 报告 04:10:12 由善行 1.0 自动生成并预填顾晚晴违规、七名死者违规用电/擅自留宿；04:12:40 生成数字遗嘱与谅解书；05:30 上传；06:15 蒋明远、06:30 罗佩文确认；09:00 调查组才成立；训练集收录 1998 改制预案、2024 安泰手册、2026/2027 指引与罗守成讲话文本，规则 TEMPLATE-01—05 与 WILL-01/02 继承 1998—2028 模板
+              - id: d14
+                name: 2028 报告是 09:00 调查组成立后人工调查撰写，系统只提供空白模板
+              - id: d15
+                name: 2027 年判决后四步模板已彻底消失，善行 1.0 是全新产品，与 1998—2027 年文件无关
+            success:
+              - type: narration
+                text: 翻转 2 票：报告在调查组成立前近 5 小时已自动生成并预填全部结论与数字遗嘱；2027 年判决没有终结模板，而是让它从纸面源代码变成善行 1.0 的自动执行文件。
+        success:
+          - type: narration
+            text: 十票全部翻转。旁听席上，邱雁把父亲的旧手机贴在胸前，耿保山举起原始维修工单，八家养老机构代表摘下“示范点”胸牌；梁素琴让书记员把 1998—2028 年模板源代码、善行 1.0 自动报告与 WILL 数字遗嘱生成链完整写入再审复审笔录。
+      - type: verdict
+        result: guilty
+        title: 顾晚晴无罪；蒋明远、罗佩文、陆行舟责任链罪名成立，善行 1.0 停用、数字遗嘱与自动谅解无效
+        text: 本庭再审复审宣判：一、被告人顾晚晴无罪，当庭释放；二、被告人蒋明远犯重大责任事故罪、不报谎报安全事故罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十七年；三、被告人罗佩文犯滥用职权罪、玩忽职守罪，数罪并罚，判处有期徒刑十三年；四、被告人陆行舟犯重大责任事故罪、提供虚假证明文件罪、帮助毁灭证据罪，数罪并罚，判处有期徒刑十九年，并处罚金；五、归舟科技“善行 1.0”系统及其 TEMPLATE-01 至 05 规则、WILL-01 数字遗嘱、WILL-02 自动谅解、自动事故报告与统一通稿模块立即停用；归舟科技、安澜数智相关违法所得依法追缴；六、2028 年 7 月 19 日 04:10 自动生成的“7·18”事故调查报告、04:12 合成的五份数字遗嘱、七份《家属谅解及补偿确认书》与统一通稿无效；云民〔2028〕19 号推荐函、2028 年考核表相关条款及 96 万元购买服务合同撤销。邱德顺、林秀英、周根生、陈文静、许阿福、吴春梅、赵小满系三层配电间线路长期过热起火后，因三层烟感静音、防火门锁闭吸入烟气与一氧化碳死亡，并非“违规使用大功率电器、擅自留宿”；顾晚晴在 22:10 已上报并申请断电停业，23:24 拨打 119、23:26 按压手动释放、23:27 拉响手动报警，不构成重大责任事故罪。七名遇难者家属与顾晚晴的复议、诉讼、追责、国家赔偿与受访权利不受任何协议或系统报告限制。
+      - type: dialogue
+        speaker: liang_suqin
+        text: 闭庭。模板从纸上走进代码，又学会替死人说话；但法庭只看谁开了验收模式，谁按下了静音，谁在调查前签了确认。退庭。
+        fx: gavel
+      - type: dialogue
+        speaker: linche
+        text: 1998 年他们改档案，2010 年印示范文本，2024 年装进安泰手册，2027 年写进指引，2028 年它住进消防门和死者的声音里。今天判的不是算法，是把算法当成免责借口的每一个人。
+      - type: dialogue
+        speaker: gu_wanqing
+        text: 我以为一个夜班护理员的声音没人会听。谢谢你们把 22:10 的电话、23:26 的按钮和 23:24 的 119 都听完。
+        emotion: sad
+      - type: dialogue
+        speaker: qiu_yan
+        text: 爸，他们再也用你的声音说“我原谅”了。你最后叫的是阿雁，不是遗嘱里的“小雁”。
+        emotion: sad
+      - type: dialogue
+        speaker: geng_baoshan
+        text: 三层配电箱那条线，我 6 月 30 日就写了立即停用。今天，工单终于写进了判决书。
+        emotion: sad
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，善后通停了以后，大家以为模板也停了。现在它连遗嘱都会写；可源代码里还留着 1998 年的字，我们还是把它翻出来了。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，望潮、东港、冷链、潮汐之眼，还有云汀养老院，都不再被写成“老办法”“违规操作”“误报”“违规用电”了。
+      - type: dialogue
+        speaker: lin_xiaoman
+        text: 周海，1998 年那十二户的工龄社保在核查，东港十二户的复审恢复了，潮汐之眼和云汀的家属也收到再审判决书了。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
     title: 尾声 · 退潮之后
     music: victory
     background: north_dike
-    day: 36
+    day: 40
     location: 北堤 · 退潮
     steps:
       - type: narration
@@ -17423,6 +20451,29 @@ scenes:
       - type: dialogue
         speaker: sumu
         text: 爸，潮汐之眼的人也不用再被写成“误报”了。
+      - type: dialogue
+        speaker: linche
+        text: 云汀颐养中心案也判了。顾晚晴无罪，蒋明远、罗佩文、陆行舟责任链罪名成立；善行 1.0 停用，自动报告、数字遗嘱与自动谅解无效，邱德顺、林秀英、周根生、陈文静、许阿福、吴春梅、赵小满不再被写成“违规用电、擅自留宿”。
+      - type: dialogue
+        speaker: gu_wanqing
+        text: 22:10 的电话、23:26 的按钮、23:24 的 119，法庭都听完了。以后夜班护理员上报异常，不会再被系统改写成“夜间误报”。
+      - type: dialogue
+        speaker: qiu_yan
+        emotion: sad
+        text: 爸，数字遗嘱作废了。你最后叫的是阿雁，不是系统合成的“小雁”。
+      - type: dialogue
+        speaker: geng_baoshan
+        emotion: sad
+        text: 6 月 30 日那张“立即停用更换”的原始工单，终于写进了判决书。
+      - type: dialogue
+        speaker: linche
+        text: 1998 年写在纸上，2016 年装进手册，2027 年写进指引，2028 年学会替死人写遗嘱。模板换了四代载体，今天法庭判的是每一个按下确认键的人。
+      - type: dialogue
+        speaker: ye
+        text: 知微姐，他们以为善后通停了就结束了；可善行 1.0 的源代码里还留着 1998 年的注释，连死者的声音都想拿来当收据。
+      - type: dialogue
+        speaker: sumu
+        text: 爸，云汀养老院的七个人也不用再被写成“违规用电”了。
       - type: narration
         text: 林澈把沈知微最后一封信折好，放进西装内袋。信纸背面，还有一行留给下一场庭审的小字：“按老办法办——不再合法。”
       - type: end
@@ -17443,5 +20494,9 @@ scenes:
           潮汐之眼事故再审：温晓雨无罪，马国强、秦少华、舒妍责任链罪名成立，善后通 3.0 停用；
           郑海、吴阿明、沈小舟、许冬生、何悦、孙小禾系锚栓应力腐蚀断裂导致平台坍塌死亡，2028 自动报告、保密协议与统一通稿无效；
           1998—2028 四步模板被确认封装进善后通训练数据与规则，算法继承模板不能免责。
+          云汀颐养中心火灾再审：顾晚晴无罪，蒋明远、罗佩文、陆行舟责任链罪名成立，善行 1.0 停用；
+          邱德顺、林秀英、周根生、陈文静、许阿福、吴春梅、赵小满系三层配电间线路长期过热起火后烟气与一氧化碳中毒死亡，
+          2028 自动报告、五份数字遗嘱、七份谅解确认书与统一通稿无效；
+          1998—2028 四步模板被确认由善后通 3.0 换名继承为善行 1.0，并以 WILL-01/02 把遗嘱与自动谅解纳入算法执行。
           退潮后的北堤露出排污暗管，沈知微留下的最后一封信有了归处。
-          剧情线 B《潮退之后》第一至十二章 完。
+          剧情线 B《潮退之后》第一至十三章 完。

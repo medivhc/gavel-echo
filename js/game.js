@@ -46,6 +46,8 @@
       this.stepIndex = 0;
       this.crossState = null;
       this.resumeCross = null;
+      this.investState = null;
+      this.resumeInvest = null;
     }
 
     char(id) { return this.charMap[id] || null; }
@@ -119,6 +121,7 @@
       this.consulted = {};
       this.discovered = Object.assign({}, save.discovered || {});
       this.resumeCross = save.cross || null;
+      this.resumeInvest = save.invest || null;
 
       this.ui.hideTitle();
       this.ui.hideEnding();
@@ -149,7 +152,8 @@
         profiles: this.profiles.slice(),
         health: this.health,
         discovered: Object.assign({}, this.discovered),
-        cross: this.crossState || null
+        cross: this.crossState || null,
+        invest: this.investState || null
       };
     }
 
@@ -320,8 +324,14 @@
           return null;
         }
         case "investigation": {
-          const examined = {};
           const spots = step.spots || [];
+          const key = step.id || (this.sceneId + ":" + this.stepIndex + ":" + (step.prompt || ""));
+          let examined = {};
+          if (this.resumeInvest && this.resumeInvest.key === key && this.resumeInvest.examined) {
+            examined = Object.assign({}, this.resumeInvest.examined);
+          }
+          this.resumeInvest = null;
+          this.investState = { key: key, examined: examined };
           while (true) {
             if (token !== this.token) return "aborted";
             const action = await this.ui.investigation(step, examined);
@@ -329,11 +339,16 @@
             if (action.type === "exit") break;
             const spot = spots.find((s) => s.id === action.id);
             if (!spot) continue;
-            examined[spot.id] = true;
-            this.autoSave();
             const r = await this.runSteps(spot.steps || [], 0, token, false);
-            if (r) return r;
+            if (r) {
+              this.investState = null;
+              return r;
+            }
+            examined[spot.id] = true;
+            this.investState = { key: key, examined: examined };
+            this.autoSave();
           }
+          this.investState = null;
           return null;
         }
         case "testimony": {

@@ -5,6 +5,7 @@
 """
 import json
 import os
+import re
 import shutil
 import socket
 import subprocess
@@ -134,7 +135,11 @@ def main():
             time.sleep(0.25)
         check("Service Worker 激活", sw_state == "activated", sw_state)
         cache_keys = ev("caches.keys().then(k=>k.join(','))", True) or ""
-        check("离线缓存已写入", "gavel-echo-w01b" in cache_keys, cache_keys)
+        with open(os.path.join(ROOT, "sw.js"), encoding="utf-8") as fh:
+            sw_match = re.search(r'const\s+VERSION\s*=\s*["\']([^"\']+)["\']', fh.read())
+        expected_cache = sw_match.group(1) if sw_match else ""
+        check("离线缓存已写入", bool(expected_cache) and expected_cache in cache_keys,
+              "expected=%s · got=%s" % (expected_cache, cache_keys))
         check("竖屏状态同步", ev("document.body.dataset.orient") == "portrait", ev("document.body.dataset.orient"))
 
         # 离线启动（Service Worker 导航回退 + 剧本 YAML 缓存）

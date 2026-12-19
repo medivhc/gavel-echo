@@ -1,5 +1,6 @@
 /* gavel-echo · Q版立绘生成器
- * 8 名跨线角色 × 6 种演出表情。全部由路径/渐变绘制，无位图、无外部字体依赖。
+ * 跨线角色 × 10 种演出表情（Round 4 新增 smug 得意 / think 沉思）。
+ * 全部由路径/渐变绘制，无位图、无外部字体依赖。
  */
 import { INK, shade, svgOpen, linear, radial } from "./palette.mjs";
 import { refineCharacter } from "./refine.mjs";
@@ -11,6 +12,8 @@ export const EMOTIONS = [
   { id: "shock", label: "震惊" },
   { id: "sweat", label: "冒汗" },
   { id: "sad", label: "低落" },
+  { id: "smug", label: "得意" },
+  { id: "think", label: "沉思" },
   { id: "tense", label: "紧张", tier: "tension" },
   { id: "breakdown", label: "崩坏", tier: "breakdown" }
 ];
@@ -250,7 +253,7 @@ export const CHARACTERS = [
   }
 ];
 
-const MOOD_TILT = { normal: 0, smile: -1.5, angry: 2, shock: -4, sweat: 2.5, sad: 4.5, tense: 3.2, breakdown: -7 };
+const MOOD_TILT = { normal: 0, smile: -1.5, angry: 2, shock: -4, sweat: 2.5, sad: 4.5, smug: -2.2, think: 1.2, tense: 3.2, breakdown: -7 };
 const MOOD_BASE = { tense: "angry", breakdown: "shock" };
 const MOUTH_FILL = "#7c3b3a";
 
@@ -392,6 +395,26 @@ function eye(cx, cy, r, mood, color) {
       '<path d="M' + (cx - r + 2) + " " + (cy - r * 0.38) + "l-7-5M" + (cx + r - 2) + " " + (cy - r * 0.36) + 'l7-5" fill="none" stroke="' + lash + '" stroke-width="4" stroke-linecap="round"/>'
     );
   }
+  if (mood === "smug") {
+    return (
+      '<ellipse cx="' + cx + '" cy="' + (cy + 2) + '" rx="' + r + '" ry="' + r * 0.82 + '" fill="' + white + '"/>' +
+      '<circle cx="' + (cx + 2) + '" cy="' + (cy + 3) + '" r="' + r * 0.52 + '" fill="' + iris + '"/>' +
+      '<circle cx="' + (cx + 2) + '" cy="' + (cy + 3) + '" r="' + r * 0.27 + '" fill="#171216"/>' +
+      '<circle cx="' + (cx + 6) + '" cy="' + (cy - 2) + '" r="3.4" fill="#fff"/>' +
+      '<path d="M' + (cx - r - 1) + " " + (cy - r * 0.18) + "q" + r + " -8 " + r * 2 + ' 2" fill="none" stroke="' + lash + '" stroke-width="8" stroke-linecap="round"/>' +
+      '<path d="M' + (cx - r + 2) + " " + (cy - r * 0.12) + "l-8-3M" + (cx + r - 2) + " " + (cy - r * 0.08) + 'l8-4" fill="none" stroke="' + lash + '" stroke-width="4" stroke-linecap="round"/>'
+    );
+  }
+  if (mood === "think") {
+    return (
+      '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + r + '" ry="' + r * 0.9 + '" fill="' + white + '"/>' +
+      '<circle cx="' + (cx + 5) + '" cy="' + (cy - 3) + '" r="' + r * 0.5 + '" fill="' + iris + '"/>' +
+      '<circle cx="' + (cx + 5) + '" cy="' + (cy - 3) + '" r="' + r * 0.25 + '" fill="#171216"/>' +
+      '<circle cx="' + (cx + 9) + '" cy="' + (cy - 7) + '" r="3" fill="#fff"/>' +
+      '<path d="M' + (cx - r) + " " + (cy - r * 0.42) + "q" + r + " -10 " + r * 2 + ' 1" fill="none" stroke="' + lash + '" stroke-width="7" stroke-linecap="round"/>' +
+      '<path d="M' + (cx - r) + " " + (cy - r * 0.36) + "l-7-5M" + (cx + r) + " " + (cy - r * 0.4) + 'l7-5" fill="none" stroke="' + lash + '" stroke-width="4" stroke-linecap="round"/>'
+    );
+  }
   return (
     '<ellipse cx="' + cx + '" cy="' + cy + '" rx="' + r + '" ry="' + r * 1.04 + '" fill="' + white + '"/>' +
     '<circle cx="' + cx + '" cy="' + (cy + 1) + '" r="' + r * 0.58 + '" fill="' + iris + '"/>' +
@@ -422,6 +445,12 @@ function brows(mood, color) {
   if (mood === "smile") {
     return '<path d="M158 176q26-14 52-4M270 172q26-10 52 4" ' + s + "/>";
   }
+  if (mood === "smug") {
+    return '<path d="M158 170q26-18 52-8M270 166q26 2 52 10" ' + s + "/>";
+  }
+  if (mood === "think") {
+    return '<path d="M158 180q26-8 52-12M270 166q26 4 52 12" ' + s + "/>";
+  }
   return '<path d="M158 176q26-8 52-4M270 172q26-4 52 4" ' + s + "/>";
 }
 
@@ -448,6 +477,18 @@ function mouth(mood) {
   }
   if (mood === "sad") {
     return '<path d="M218 306q22-18 44 0" fill="none" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/>';
+  }
+  if (mood === "smug") {
+    return (
+      '<path d="M216 292q24 18 50-8q-26 4-50 8z" fill="' + MOUTH_FILL + '" stroke="' + INK + '" stroke-width="4" stroke-linejoin="round"/>' +
+      '<path d="M258 292l12-10" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/>'
+    );
+  }
+  if (mood === "think") {
+    return (
+      '<path d="M226 298q14-5 28 0" fill="none" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/>' +
+      '<path d="M252 298q6 0 9-4" fill="none" stroke="' + INK + '" stroke-width="4" stroke-linecap="round"/>'
+    );
   }
   return '<path d="M224 294q16 10 32 0" fill="none" stroke="' + INK + '" stroke-width="5" stroke-linecap="round"/>';
 }
@@ -494,6 +535,20 @@ function faceExtras(ch, mood) {
       '<path d="M182 258q8 22 2 38-10-16-2-38zM302 256q8 24 2 40-10-16-2-40z" fill="#9fd6e8" stroke="#5d9cb4" stroke-width="3"/>' +
       '<path d="M150 158l-26-20M338 154l26-22M120 206l-30-6M366 202l30-8" stroke="#6d7f8a" stroke-width="6" stroke-linecap="round" opacity=".55"/>' +
       '<path d="M184 302q22 8 44 0M260 302q22 8 44 0" stroke="#7c3b3a" stroke-width="3" fill="none" opacity=".5"/>';
+  }
+  if (mood === "smug") {
+    out +=
+      '<path d="M368 138l4 12 12 4-12 4-4 12-4-12-12-4 12-4z" fill="' + ch.accent + '" opacity=".92"/>' +
+      '<path d="M112 186l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#ffe3a0" opacity=".72"/>' +
+      '<path d="M154 268q14 10 28 0M298 264q14 10 28 0" fill="none" stroke="#e08a7a" stroke-width="4" stroke-linecap="round" opacity=".35"/>' +
+      '<path d="M350 180q14-4 24 2" fill="none" stroke="' + shade(ch.hair, 0.1) + '" stroke-width="4" stroke-linecap="round" opacity=".65"/>';
+  }
+  if (mood === "think") {
+    out +=
+      '<path d="M360 150q10 0 14 10 0 10-10 14" fill="none" stroke="' + ch.accent + '" stroke-width="4" stroke-linecap="round" opacity=".6"/>' +
+      '<circle cx="390" cy="142" r="5" fill="#cfe4f2" opacity=".8"/><circle cx="402" cy="130" r="3.4" fill="#cfe4f2" opacity=".65"/><circle cx="410" cy="121" r="2.4" fill="#cfe4f2" opacity=".5"/>' +
+      '<path d="M154 256q18 8 34 2M292 258q18 6 34-2" fill="none" stroke="#6b7a86" stroke-width="3.4" stroke-linecap="round" opacity=".38"/>' +
+      '<path d="M360 230q10 12 2 22" fill="none" stroke="' + ch.skinShade + '" stroke-width="4" stroke-linecap="round" opacity=".45"/>';
   }
   return out;
 }
@@ -693,6 +748,8 @@ function arms(ch, mood) {
     shock: { l: [[170, 382], [128, 340], [114, 308]], r: [[310, 382], [352, 340], [366, 308]] },
     sweat: { l: [[170, 382], [144, 456], [150, 486]], r: [[310, 382], [346, 342], [326, 302]] },
     sad: { l: [[170, 382], [150, 470], [154, 500]], r: [[310, 382], [330, 470], [326, 500]] },
+    smug: { l: [[170, 382], [136, 430], [190, 444]], r: [[310, 382], [342, 420], [292, 436]] },
+    think: { l: [[170, 382], [148, 456], [152, 488]], r: [[310, 382], [338, 326], [286, 292]] },
     tense: { l: [[170, 382], [158, 438], [188, 476]], r: [[310, 382], [322, 438], [292, 476]] },
     breakdown: { l: [[170, 382], [128, 352], [112, 320]], r: [[310, 382], [352, 352], [368, 320]] }
   };

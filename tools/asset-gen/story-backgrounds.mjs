@@ -1,7 +1,7 @@
 /* gavel-echo · 剧情线场景背景生成器
  * 读取 story.yaml 的 backgrounds[]，为每条线生成 1280×720 背景。
  * 复用 W-05 的 6 张高精度场景，并为三线新增场景提供程序化分镜。
- * 所有场景经 refineBackground 叠加景深雾、透视引导线、地面反射与前景压暗。
+ * 所有场景经 refineBackground 叠加 4 级景深（天光/远景/中景/近景/前景），调查段追加证物聚焦层。
  */
 import { svgOpen, linear, radial, rng, round, shade, esc } from "./palette.mjs";
 import { refineBackground } from "./refine.mjs";
@@ -583,14 +583,14 @@ export function renderStoryBackgrounds(source) {
   for (const bg of source.backgrounds) {
     const id = "bg-" + source.line + "-" + bg.id;
     const title = bg.name || bg.id;
-    const desc = "《" + source.title + "》场景：" + title + "；1280×720 程序化 SVG，含景深雾、透视引导线、地面反射与前景压暗。";
+    const desc = "《" + source.title + "》场景：" + title + "；1280×720 程序化 SVG，含四级景深（天光远景/体积光束/浮尘散景/地面倒影/前景虚化），调查段追加证物聚焦层。";
     let raw = legacyRender(bg, { key: source.line, dir: source.dir }, source);
     if (raw) {
       raw = retitleLegacy(raw, id, title, desc);
     } else {
       raw = customScene(bg, { key: source.line, dir: source.dir }, source);
     }
-    const content = refineBackground(raw, id);
+    const content = refineBackground(raw, id, { investigation: Boolean((invByBg[bg.id] || []).length) });
     const rel = "backgrounds/" + source.dir + "/" + bg.id + ".svg";
     files.push({ path: rel, content });
     manifest.push({

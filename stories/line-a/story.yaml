@@ -1,16 +1,16 @@
 # =============================================================================
-# gavel-echo · 剧情线 A《钟塔回声》· 十四章正文
-# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响 / 闰日十三响十三层反转 / 40°C 修复室与百年第一声赝品，70 段反转全部登记。
-# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70 条为章节级反转。
+# gavel-echo · 剧情线 A《钟塔回声》· 十五章正文
+# 本格推理：密室 / 时间 / 凶器 / 旧案 / 旧案重审 / 铁胎新钟 / 融冰延时 / 伪证链 / 被改写的记忆 / 钟楼配重井 / 倒走潮汐钟 / 零点十二响 / 闰日十三响十三层反转 / 40°C 修复室与百年第一声赝品 / 雨夜旧工坊空心摆锤与子夜钟赝品，75 段反转全部登记。
+# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75 条为章节级反转。
 # =============================================================================
 meta:
   id: line-a-echo
   title: 钟塔回声
-  subtitle: 第一至十四章 · 回声钟楼密室
+  subtitle: 第一至十五章 · 回声钟楼密室
   chapter: 1
   line: A
   author: W-07
-  version: 11
+  version: 12
   start: prologue
   synopsis: >-
     旧法院钟楼管理员周鹤鸣死在停摆的钟室里。学徒沈青被控杀人，
@@ -27,6 +27,7 @@ meta:
     第十二章百年守夜礼零点，守夜礼总监死在守夜钟室，零点广播的十二响、被拆下的第十二响凸轮与 22:17 彩排带，牵出 300 万钟声版权费与十二票最终辩论；
     第十三章闰日零点，历钟馆长死在报时锤下，两处后脑伤、停摆怀表与仿铸第 366 齿凸轮，牵出 400 万修复基金、私铸纪念章与十三票最终辩论。
     第十四章封存礼前夜，钟声档案馆总编纂死在 40°C 修复室，音叉指纹、不变形的“百年第一声”与理事长离台的 43 分钟，揭开树脂赝品、600 万基金、1926 套预售与十四票终局辩论。
+    第十五章雨夜闭馆，钟表博物馆首席校音师死在旧工坊，环形伤口、实心配重与空心摆锤、两枚同批高仿机芯及木箱里的 1897-07 原机芯，揭开 1200 万私卖、3000 万保险与十五票终局辩论。
 
 characters:
   - id: suye
@@ -604,6 +605,95 @@ characters:
       - 尹知白
       - 小尹
       - 文保夜巡员
+
+  - id: gu_tingyun
+    name: 钟表修复学徒顾停云
+    color: '#8fc0c8'
+    side: left
+    art:
+      kind: portrait
+      hair: short
+      outfit: '#344a52'
+      accent: '#8fc0c8'
+      skin: '#f0c9a8'
+    aliases:
+      - 顾停云
+      - 小顾
+      - 被告顾
+  - id: wen_ruogu
+    name: 钟表博物馆首席校音师闻若谷
+    color: '#c8b06a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3b382f'
+      accent: '#c8b06a'
+      skin: '#d9ae86'
+    aliases:
+      - 闻若谷
+      - 闻师傅
+      - 闻校音师
+  - id: he_jingming
+    name: 钟表博物馆馆务主任贺景明
+    color: '#b696c8'
+    side: right
+    art:
+      kind: portrait
+      hair: short
+      accessory: glasses
+      outfit: '#3a3244'
+      accent: '#b696c8'
+      skin: '#e6c3a0'
+    aliases:
+      - 贺主任
+      - 贺景明
+      - 贺馆务
+  - id: qiao_anlan
+    name: 海雾拍卖行钟表鉴定师乔安澜
+    color: '#c49a6c'
+    side: left
+    art:
+      kind: portrait
+      hair: bun
+      outfit: '#423a32'
+      accent: '#c49a6c'
+      skin: '#d9ae86'
+    aliases:
+      - 乔鉴定师
+      - 乔安澜
+      - 乔鉴定
+  - id: tang_jin
+    name: 钟表博物馆库房管理员唐瑾
+    color: '#9fb3c8'
+    side: left
+    art:
+      kind: portrait
+      hair: bob
+      accessory: glasses
+      outfit: '#334455'
+      accent: '#9fb3c8'
+      skin: '#e6c3a0'
+    aliases:
+      - 唐瑾
+      - 小唐
+      - 唐库管
+  - id: lu_qingchuan
+    name: 钟表博物馆保安队长骆青川
+    color: '#9c8a6a'
+    side: center
+    art:
+      kind: portrait
+      hair: short
+      accessory: cap
+      outfit: '#3c4038'
+      accent: '#b8b09a'
+      skin: '#d9ae86'
+    aliases:
+      - 骆队长
+      - 骆青川
+      - 保安队长
 
 backgrounds:
   - id: courtroom
@@ -1881,6 +1971,135 @@ evidence:
       kind: document
       palette: '#a0784f'
 
+  - id: p153_workshop_scene
+    name: 钟表工坊现场照片
+    desc: 闻若谷倒在修复台旁，后脑有外环出血、中心肤色完好的环形凹陷伤；顾停云工具袋里有一只沾血的实心黄铜配重，T-07 校准摆上挂着空心摆锤，侧门锁孔有新鲜黄铜粉。
+    detail: |
+      位置：海雾钟表博物馆·旧钟表工坊，闻若谷俯卧在修复台与校准摆之间，后脑偏右有环形创口，中心约 1.1 厘米皮肤完好。
+      物证：顾停云敞开的工具袋里有一只直径 4.8 厘米实心黄铜配重，表面沾死者血迹，留有顾停云指纹；袋内还有他的摆轮游丝。
+      校准摆：T-07 校准摆上挂着外径 5.2 厘米、中心带 1.1 厘米螺纹孔的空心铜摆锤，外壁被擦得发亮。
+      门锁：工坊正门为电子刷卡门，侧门通向雨中庭院，侧门机械锁孔周围有新刮落的黄铜粉。
+  - id: p154_autopsy_ring
+    name: 闻若谷尸检与环形伤报告
+    desc: 后枕外径 5.2 厘米、内径 1.1 厘米环形凹陷骨折，中心皮肤完好、外环大片出血；单次重击迅速失去意识，无第二次击打；死亡窗口 20:15—20:55，最可能 20:40。
+    detail: |
+      伤痕：后枕偏右为环形凹陷骨折，外径 5.2 厘米、内径 1.1 厘米；外环颅骨粉碎并大片生活性出血，中心 1.1 厘米皮肤与颅骨完好。
+      推论：致伤物接触面为带中心孔的环形金属面，单次重击形成；若为实心圆面，应出现完整圆形凹陷，而非中心完好。
+      死亡时间：结合尸温、尸斑指压不褪色及胃内容排空，死亡窗口 20:15—20:55，最可能 20:40。
+      伤后状态：重击后立即失去意识，无第二次击打，20:40 后不可能呼救或活动；现场无防卫伤。
+  - id: p155_pendulum_compare
+    name: 实心配重与空心摆锤比对
+    desc: 顾停云包内实心配重直径 4.8 厘米、接触面完整，打不出中心完好的环形伤；T-07 空心摆锤外径 5.2 厘米、中心孔径 1.1 厘米，与伤口完全咬合。
+    detail: |
+      实心配重：直径 4.8 厘米，黄铜实心圆块，表面平整无孔；重量 1.9 公斤；沾有死者血迹，但接触面会形成完整圆形凹陷，不可能留下中心 1.1 厘米的皮肤完好区。
+      顾停云指纹：配重侧面有顾停云日常校准留下的指纹；工具袋里另有他惯用的摆轮游丝，符合他平时在此工坊工作的状态。
+      空心摆锤：T-07 校准摆摆锤外径 5.2 厘米，中心螺孔直径 1.1 厘米，环形接触面宽约 2.05 厘米，与尸检伤口尺寸、弧度一致。
+      重量：空心摆锤连同螺纹配重环约 1.7 公斤，足以造成单次环形凹陷骨折。
+  - id: p156_hollow_bob_trace
+    name: 空心摆锤内螺纹血迹鉴定
+    desc: T-07 空心摆锤外壁被溶剂擦净，但中心螺纹孔内检出闻若谷血迹、钟油与擦拭纤维；说明它被用作凶器后擦净外壁再挂回校准摆。
+    detail: |
+      外壁：空心摆锤外表面有溶剂擦拭痕，未检出指纹，但残留与工坊无尘布一致的纤维。
+      内孔：中心螺纹孔深处检出死者血迹、脑组织微量成分与工坊专用钟油，血液集中在孔内侧壁，符合环形面重击时血液被挤入中心孔。
+      擦拭：外壁纤维与溶剂配方来自工坊清洁台；擦拭只在外部进行，中心孔深处被漏掉。
+      结论：空心摆锤才是致命凶器；凶手行凶后擦净外壁，把它挂回 T-07 校准摆，企图让实心配重替罪。
+  - id: p157_door_audit
+    name: 工坊门禁与机械锁审计
+    desc: 主系统仅有顾停云 21:05:12 入、22:06:40 出；但本地控制器备份记录 20:38:52 机械钥匙开侧门、20:58:10 重新上锁，未上传主系统。
+    detail: |
+      正门电子记录：顾停云见习卡 21:05:12 刷入工坊，22:06:40 记录离开；此前主系统整晚无其他刷卡记录。
+      本地备份：工坊控制器独立存储卡记录 20:38:52“机械钥匙开锁-侧门”，20:58:10“机械钥匙上锁-侧门”，状态为待同步，未上传博物馆主门禁。
+      钥匙孔：侧门机械锁孔周围有新鲜黄铜碎屑与石墨粉，锁芯只能由带特定齿形的 M-01 机械总钥匙开启。
+      校时：控制器与博物馆母钟同步，时间误差小于 1 秒；20:38—20:58 期间正门无任何人刷卡。
+  - id: p158_raincoat_trace
+    name: 贺景明雨衣与鞋底检验
+    desc: 贺景明办公室衣柜里的深灰雨衣内侧检出闻若谷血迹与工坊钟油，袖口沾黄铜粉；皮鞋底有庭院湿泥和黄铜屑。他声称当晚从未离开行政楼。
+    detail: |
+      雨衣：深灰连帽雨衣挂在贺景明办公室内衣柜，袖口内侧检出死者血迹与 T-07 专用钟油，前襟检出工坊黄铜粉。
+      皮鞋：鞋底沟纹有雨后庭院的红褐色湿泥，泥中混有工坊侧门外的黄铜屑；鞋面已擦干，鞋底未清理。
+      行程：从行政楼办公室经雨中庭院到工坊侧门约 6 分钟；贺景明 20:30 离开贵宾厅，21:02 才重新出现。
+      辩解：贺景明称整晚在办公室整理文件，雨衣是白天检修时穿过的旧衣，但血迹与钟油均未干涸、无氧化变暗。
+  - id: p159_master_key
+    name: M-01 机械总钥匙
+    desc: 馆务主任保管的馆藏机械总钥匙，齿形唯一，可开旧工坊侧门；钥匙齿面有新磨出的黄铜亮痕，办公室抽屉内找到，贺景明称数月未用。
+    detail: |
+      形制：M-01 机械总钥匙，黄铜钥匙坯，齿形由建馆时专用锁芯配制，馆内无第二把副本；由馆务主任贺景明保管。
+      使用痕迹：钥匙齿面与侧门锁芯咬合处有新磨出的黄铜亮痕，与锁孔周围新鲜黄铜粉一致。
+      查获：钥匙在贺景明办公室抽屉的工具盒内找到，未按规定封存；他称“闭馆盘点后就没动过”。
+      约束：唐瑾只持有库房与展柜电子卡，不持 M-01；顾停云只有见习门禁卡，无法复制该机械锁芯。
+  - id: p160_display_replica
+    name: 展柜“子夜天文钟”机芯
+    desc: 展柜中的机芯虽装着 1897-07 旧夹板，但齿轮为现代 CNC 铣削、游丝为镍铁合金，属同批高仿品 A，不是 1897 年原机芯。
+    detail: |
+      外观：展柜内“子夜天文钟”夹板刻有 1897-07，铜绿与旧划痕自然，看似原件。
+      齿轮：擒纵轮、秒轮齿形由数控铣刀一次成型，齿面有均匀平行刀纹，无 19 世纪手工锉削的不规则纹路。
+      游丝：材料为现代镍铁合金，弹性模量稳定；原机芯应使用 1897 年蓝钢游丝，显微镜下可见旧式卷绕痕。
+      批次：夹板背面微刻 HZM-23-A，与馆藏任何旧编号不符，属于近两年复制工坊同一批高仿机芯。
+  - id: p161_locker_replica
+    name: 顾停云储物柜中的第二枚机芯
+    desc: 顾停云储物柜里的机芯为同批高仿 B，同样刻 HZM-23-B；柜锁无破坏，但备用钥匙封套被割开，封套印章属于馆务主任办公室。
+    detail: |
+      机芯：刻有 1897-07 仿制铭牌，齿轮与游丝同展柜机芯相同，夹板内侧微刻 HZM-23-B，亦为现代高仿。
+      对比：高仿 A、B 的 CNC 刀纹、螺丝槽口与镍铁游丝完全一致，均出自同一批 HZM-23 模具与加工线。
+      储物柜：锁芯完好无撬痕；备用钥匙封套被利器划开，封套上“馆务主任办公室封存”印章仍清晰。
+      顾停云陈述：他从未见过这枚机芯，当天工具袋里只放着常用实心配重与摆轮游丝；储物柜钥匙一直随身。
+  - id: p162_original_movement
+    name: 贺景明办公室木箱中的真机芯
+    desc: 贺景明办公室旧落地钟后的待运木箱标“教学模型”，箱内藏有“子夜天文钟”1897 年原机芯，手工锉齿、蓝钢游丝，编号 1897-07，收件方为远岬钟表收藏会。
+    detail: |
+      查获：木箱藏在贺景明办公室旧落地钟壳后，外标“钟表教学模型·复制品”，箱内泡沫夹层中是真机芯。
+      特征：手动锉削齿轮、蓝钢游丝、1897 年瑞士工坊钢印，编号 1897-07 与馆藏原始登记完全一致，为真品。
+      寄送：木箱外侧贴有国际物流面单，收件人“远岬钟表收藏会”，发件人为钟表博物馆馆务办公室。
+      状态：机芯已装入防震盒，箱内附英文品名“1897 original astronomical clock movement”，并非教学模型。
+  - id: p163_movement_appraisal
+    name: “子夜天文钟”机芯鉴定报告
+    desc: 乔安澜与石岩联合鉴定：展柜 A、储物柜 B 均为 HZM-23 现代高仿，贺景明办公室木箱内机芯为 1897-07 原件；原机芯保险估值 3000 万。
+    detail: |
+      展柜机芯：高仿 A，现代 CNC 加工、镍铁游丝，仅旧夹板为真，估价不足 3 万。
+      储物柜机芯：高仿 B，与 A 同批同工艺，亦为赝品，不是原机芯。
+      木箱机芯：1897-07 原件，手工加工与馆藏原始照片、编号、重量完全吻合；鉴定为真品，保险估值 3000 万元。
+      结论：所谓“顾停云用储物柜赝品调包展柜原件”不成立——两枚赝品同批，真原件从未在顾停云处出现。
+  - id: p164_sale_contract
+    name: 私人买卖真机芯合同与定金
+    desc: 贺景明以 1200 万向远岬收藏会私卖 1897-07 原机芯，300 万定金已进入其表弟账户；约定在闻若谷次晨公开鉴定前交货。
+    detail: |
+      合同：卖方贺景明，买方远岬钟表收藏会，标的“子夜天文钟 1897-07 原机芯”，成交价 1200 万元。
+      定金：300 万元已由境外账户转入贺景明表弟名下账户，附言“钟表展品首期”。
+      交期：合同要求次晨 09:00、闻若谷公开鉴定前将原机芯交到港口保税仓，越晚风险越高。
+      签名：合同末页有贺景明亲笔签名与私人印章，与博物馆公务合同笔迹一致。
+  - id: p165_insurance_claim
+    name: 3000 万馆藏盗抢保险单与理赔草稿
+    desc: 博物馆为“子夜天文钟原机芯”投保 3000 万盗抢险，受益与报案联系人为馆务主任贺景明；理赔草稿称原机芯被学徒盗走。
+    detail: |
+      保单：海雾钟表博物馆为 1897-07 原机芯投保 3000 万元盗抢险，保险期间一年，单次事故最高赔付 3000 万。
+      权限：保单约定盗抢报案、理赔材料提交由馆务主任贺景明负责，赔款进入博物馆账户后由馆务办公室统筹使用。
+      草稿：办公室电脑中存有未提交的《盗抢理赔说明》，称“修复学徒顾停云借检修调包原机芯，原机芯下落不明”，报案时间预留次日 10:30。
+      关联：若原机芯先被私卖、再以“被盗”索赔，可同时获得 1200 万货款与 3000 万保险金。
+  - id: p166_victim_report
+    name: 闻若谷《子夜天文钟鉴定报告》
+    desc: 闻若谷已完成鉴定：展柜机芯为现代高仿；原机芯失踪；报告注明贺景明要求改报告被拒，原定次晨 10:00 公开并报警、通知保险人。
+    detail: |
+      结论：展柜“子夜天文钟”机芯经显微与材料检验为现代高仿，仅夹板为旧件；原机芯不在馆内。
+      附记：三日前馆务主任贺景明要求将报告改为“原件完好”，并称“海外买家已付定金”，被闻若谷拒绝。
+      计划：闻若谷定于次晨 10:00 在“子夜天文钟特展”发布会公开鉴定，同时向文物主管部门、警方与保险公司报案。
+      保管：报告打印件在修复台抽屉中，电子副本已存入闻若谷个人加密盘；凶手只拿走了桌面一份草稿。
+  - id: p167_vip_room_log
+    name: 贵宾厅看样记录与离席时间
+    desc: 20:00—21:30 博物馆贵宾厅举行海外买家视频看样；贺景明 20:30 称去办公室取资料离开，直到 21:02 才回到贵宾厅，期间无人见他。
+    detail: |
+      活动：钟表博物馆贵宾厅与远岬钟表收藏会视频看样，唐瑾负责库房记录，乔安澜负责拍品讲解。
+      离席：值班登记写 20:30 贺景明称“回办公室取检测报告”离开贵宾厅；乔安澜与唐瑾均确认 20:30—21:02 未在贵宾厅见他。
+      返回：21:02 贺景明从侧廊回到贵宾厅，头发与裤脚微湿，称“外面下雨，打伞也溅到了”。
+      路线：行政楼办公室与旧工坊之间隔一座雨中庭院，经侧门步行往返约 12 分钟；工坊侧门机械锁只能用 M-01 打开。
+  - id: p168_key_inventory_log
+    name: 钥匙领用与展柜盘点记录
+    desc: 20:15 贺景明以“闭馆盘点”领走 M-01 机械总钥匙及展柜钥匙，21:20 归还；期间无人借用。顾停云只有见习门禁卡与自己的储物柜钥匙。
+    detail: |
+      领用：唐瑾登记 20:15 贺景明领走 M-01 机械总钥匙、子夜钟展柜钥匙，用途“闭馆保险盘点”；21:20 归还，钥匙上沾有少量石墨粉。
+      记录：当晚无其他人领用 M-01；顾停云只有见习门禁卡、个人工具及储物柜钥匙，无展柜或侧门权限。
+      对应：侧门本地控制器 20:38:52 开、20:58:10 锁，正好发生在贺景明领走 M-01 至归还之间。
+      附注：储物柜备用钥匙封套原由馆务办公室封存，20:15 盘点前已被人用刀片割开，封套后由贺景明交回唐瑾。
+
 turnabouts:
   - id: A01
     scene: trial1
@@ -2759,6 +2978,119 @@ turnabouts:
       - evidence:p143_cylinder_material_report
       - evidence:p149_freight_elevator_log
       - evidence:p150_remote_heating_log
+
+  - id: A71
+    scene: trial15_day1
+    type: evidence
+    level: segment
+    title: 环形伤口不是实心配重
+    description: 闻若谷后枕为外径 5.2 厘米、内径 1.1 厘米的环形凹陷，中心皮肤完好；顾停云包里直径 4.8 厘米的实心配重只能打出完整圆伤。真凶器是 T-07 校准摆的空心摆锤，内螺纹孔残留死者血迹，外壁被擦净后挂回原处。
+    mechanism: [A7, B3, B12]
+    hintRefs:
+      - evidence:p154_autopsy_ring
+      - evidence:p155_pendulum_compare
+      - evidence:p156_hollow_bob_trace
+      - evidence:p153_workshop_scene
+      - statement:t126-s4
+      - statement:t126-s2
+    setupRefs:
+      - scene:investigation15
+      - evidence:p154_autopsy_ring
+      - evidence:p155_pendulum_compare
+      - evidence:p156_hollow_bob_trace
+  - id: A72
+    scene: trial15_day1
+    type: evidence
+    level: segment
+    title: 21:05 的刷卡晚于死亡二十五分钟
+    description: 尸检结合尸温、尸斑与胃内容把死亡窗口修正为 20:15—20:55、最可能 20:40；顾停云 21:05:12 才刷卡进入，21:08 发现尸体并立刻呼救，三分钟行凶不成立。
+    mechanism: [B3, A7, B12]
+    hintRefs:
+      - evidence:p154_autopsy_ring
+      - evidence:p157_door_audit
+      - evidence:p153_workshop_scene
+      - evidence:p155_pendulum_compare
+      - statement:t125-s4
+      - statement:t125-s1
+    setupRefs:
+      - scene:investigation15
+      - evidence:p154_autopsy_ring
+      - evidence:p157_door_audit
+  - id: A73
+    scene: trial15_day1
+    type: identity
+    level: segment
+    title: 两枚赝品与木箱里的真机芯
+    description: 展柜机芯与顾停云储物柜里的机芯同属 HZM-23 现代高仿批次，均非原件；真正的 1897-07 原机芯藏在贺景明办公室待运木箱里，收件方正是他私下签约的远岬钟表收藏会。
+    mechanism: [B3, B4, B12]
+    hintRefs:
+      - evidence:p160_display_replica
+      - evidence:p161_locker_replica
+      - evidence:p162_original_movement
+      - evidence:p163_movement_appraisal
+      - evidence:p164_sale_contract
+      - evidence:p166_victim_report
+      - statement:t132-s4
+      - statement:t129-s3
+    setupRefs:
+      - scene:investigation15
+      - evidence:p160_display_replica
+      - evidence:p161_locker_replica
+      - evidence:p162_original_movement
+      - evidence:p163_movement_appraisal
+  - id: A74
+    scene: trial15_day2
+    type: identity
+    level: segment
+    title: M-01 机械钥匙与雨衣血迹
+    description: 侧门本地备份记录 20:38:52 机械钥匙开锁、20:58:10 上锁；能开该锁的 M-01 总钥匙当晚由贺景明以盘点名义领走，钥匙齿面有新磨黄铜痕，其雨衣袖口内侧检出死者血迹与工坊钟油，办公室到工坊只需六分钟。
+    mechanism: [B3, B5, A7]
+    hintRefs:
+      - evidence:p157_door_audit
+      - evidence:p158_raincoat_trace
+      - evidence:p159_master_key
+      - evidence:p167_vip_room_log
+      - evidence:p168_key_inventory_log
+      - statement:t137-s4
+      - statement:t133-s1
+    setupRefs:
+      - scene:investigation15
+      - evidence:p157_door_audit
+      - evidence:p159_master_key
+      - evidence:p168_key_inventory_log
+  - id: A75
+    scene: trial15_day2
+    type: cognition
+    level: chapter
+    title: 空心摆锤与子夜钟的终局归真
+    description: 贺景明私换“子夜天文钟”原机芯、私卖 1200 万并图谋 3000 万保险金；闻若谷鉴定揭假后，他 20:38 用 M-01 机械钥匙潜入旧工坊，20:40 用空心摆锤击杀闻若谷，擦净外壁挂回校准摆，再把血迹抹到顾停云实心配重上栽赃，21:02 回贵宾厅。五组证据与十五票终局辩论还原全程。
+    mechanism: [A10, B10, B3, B12]
+    hintRefs:
+      - evidence:p153_workshop_scene
+      - evidence:p154_autopsy_ring
+      - evidence:p155_pendulum_compare
+      - evidence:p156_hollow_bob_trace
+      - evidence:p157_door_audit
+      - evidence:p158_raincoat_trace
+      - evidence:p159_master_key
+      - evidence:p160_display_replica
+      - evidence:p161_locker_replica
+      - evidence:p162_original_movement
+      - evidence:p163_movement_appraisal
+      - evidence:p164_sale_contract
+      - evidence:p165_insurance_claim
+      - evidence:p166_victim_report
+      - evidence:p167_vip_room_log
+      - evidence:p168_key_inventory_log
+      - statement:t140-s4
+    setupRefs:
+      - scene:investigation15
+      - evidence:p154_autopsy_ring
+      - evidence:p156_hollow_bob_trace
+      - evidence:p157_door_audit
+      - evidence:p159_master_key
+      - evidence:p162_original_movement
+      - evidence:p166_victim_report
 
 scenes:
   - id: prologue
@@ -19341,13 +19673,2344 @@ scenes:
         speaker: suye
         text: 你没有伪造第一声，也没有杀他；你只是第一个走进那间热屋、想扶他起来的人。百年钟声该被记住的不是赝品，而是每一个替真相保温的人。
       - type: goto
+        scene: investigation15
+
+  - id: investigation15
+    title: 调查 · 雨夜旧工坊与空心摆锤
+    music: investigation
+    background: workshop
+    day: 38
+    location: 海雾钟表博物馆 · 旧钟表工坊
+    steps:
+      - type: narration
+        text: 雨夜闭馆后的旧钟表工坊，首席校音师闻若谷倒在修复台旁，后脑有一圈外环出血的环状伤口。展柜里的“子夜天文钟”即将在次晨公开鉴定，学徒顾停云的工具袋里却躺着沾血的实心配重。
+      - type: dialogue
+        speaker: yanduo
+        text: 顾停云 21:05 刷卡进入工坊，21:08 发现尸体；他的实心配重沾着闻若谷的血和指纹，储物柜里还搜出一枚刻着 1897-07 的机芯。检方起诉他为偷换馆藏原机芯、变卖文物而击杀老师。
+      - type: dialogue
+        speaker: suye
+        text: 可伤口中心皮肤完好，不像实心配重伤；顾停云入室时闻若谷可能已死去多时。先查尸检、摆锤、侧门机械锁、两枚机芯与馆务主任的行踪。
+      - type: investigation
+        prompt: 检查工坊现场与顾停云工具袋、尸检环形伤、T-07 空心摆锤、门禁与机械侧门、展柜和储物柜机芯、办公室木箱真机芯、变卖合同与保险单、贵宾厅记录与钥匙领用。
+        required:
+          - scene
+          - autopsy
+          - weapon
+          - door
+          - clock
+          - motive
+          - alibi
+        spots:
+          - id: scene
+            name: 工坊现场与发现经过
+            desc: 闻若谷俯卧在修复台旁；顾停云工具袋里沾血实心配重；T-07 校准摆空心摆锤外壁被擦亮；侧门锁孔有黄铜粉。
+            steps:
+              - type: dialogue
+                speaker: lu_qingchuan
+                text: 我是保安队长骆青川。21:10 接到顾停云电话赶来，他跪在闻师傅旁边，工具袋开着，里面的实心配重沾着血；他说一进门就看见尸体。
+              - type: add_profile
+                profile: gu_tingyun
+              - type: add_profile
+                profile: wen_ruogu
+              - type: add_profile
+                profile: lu_qingchuan
+              - type: add_evidence
+                evidence: p153_workshop_scene
+              - type: dialogue
+                speaker: gu_tingyun
+                text: 我 21:05 刷卡进来送摆轮游丝，看见闻师傅倒在摆架旁，立刻打电话；那只实心配重一直在我工具袋里，我从没碰过闻师傅。
+              - type: dialogue
+                speaker: suye
+                text: 实心配重直径 4.8 厘米、接触面完整；可尸检照片里伤口外环出血，中心约 1.1 厘米皮肤完好，这更像带孔的空心摆锤。
+          - id: autopsy
+            name: 尸检与环形伤报告
+            desc: 后枕外径 5.2 厘米、内径 1.1 厘米环形凹陷骨折，中心皮肤完好；单次重击后迅速失去意识；死亡窗口 20:15—20:55，最可能 20:40。
+            steps:
+              - type: dialogue
+                speaker: medical
+                text: 我是法医韩青。闻若谷后枕是环形凹陷骨折，外径 5.2 厘米、内径 1.1 厘米，中心皮肤和颅骨完好，外环大片生活性出血；单次重击，没有第二次击打。
+              - type: add_evidence
+                evidence: p154_autopsy_ring
+              - type: dialogue
+                speaker: medical
+                text: 结合尸温、尸斑指压不褪色和胃内容排空，死亡窗口应在 20:15 到 20:55，最可能 20:40；伤后立即失去意识，21:05 之后不可能再呼救或活动。
+              - type: dialogue
+                speaker: suye
+                text: 顾停云 21:05 才刷卡进门，发现尸体后马上呼救；死亡若在 20:40，他进门时闻若谷已经死去二十五分钟。
+          - id: weapon
+            name: 校准摆与空心摆锤
+            desc: 顾停云包里的实心配重打不出环形伤；T-07 校准摆的空心摆锤外径 5.2、中心孔径 1.1，内螺纹有死者血迹与钟油，外壁被溶剂擦净。
+            steps:
+              - type: dialogue
+                speaker: shi_yan
+                text: 我是铜字修复师石岩。实心配重直径 4.8 厘米，打下去只会留下完整圆伤，不会有中心 1.1 厘米的皮肤完好区；顾停云指纹在配重侧面，是他日常校准留下的。
+              - type: add_evidence
+                evidence: p155_pendulum_compare
+              - type: dialogue
+                speaker: shi_yan
+                text: T-07 校准摆的空心摆锤才吻合：外径 5.2、中心螺孔 1.1，环形接触面宽约 2.05 厘米。外壁被擦净，但中心螺纹孔深处还留着闻若谷的血迹、脑组织和工坊钟油。
+              - type: add_evidence
+                evidence: p156_hollow_bob_trace
+              - type: dialogue
+                speaker: suye
+                text: 凶手用空心摆锤重击后擦净外壁，把摆锤挂回校准摆，再把血抹到顾停云的实心配重上——凶器不是被查获的那只。
+          - id: door
+            name: 正门门禁与机械侧门
+            desc: 主系统只有顾停云 21:05 入、22:06 出；本地备份记录 20:38:52 机械钥匙开侧门、20:58:10 上锁；M-01 总钥匙当晚由贺景明借走。
+            steps:
+              - type: dialogue
+                speaker: guard
+                text: 我是门卫老赵。正门电子记录整晚只有顾停云 21:05:12 进、22:06:40 出；之前没有别人刷卡，所以检方说只有他能进工坊。
+              - type: add_evidence
+                evidence: p157_door_audit
+              - type: dialogue
+                speaker: lu_qingchuan
+                text: 可侧门机械锁的本地存储卡没同步到主系统：20:38:52 有人用机械钥匙开锁，20:58:10 才重新锁上；锁孔周围全是新刮的黄铜粉，只有馆务主任保管的 M-01 总钥匙能开。
+              - type: add_evidence
+                evidence: p159_master_key
+              - type: dialogue
+                speaker: archivist
+                text: 我是档案员林墨。钥匙领用簿写着 20:15 贺景明以闭馆盘点名义领走 M-01 和展柜钥匙，21:20 才归还；当晚没有第二个人碰过总钥匙。
+              - type: add_evidence
+                evidence: p168_key_inventory_log
+          - id: clock
+            name: 两枚赝品与木箱里的真机芯
+            desc: 展柜机芯 A 与顾停云储物柜机芯 B 均为 HZM-23 现代高仿；真 1897-07 原机芯藏在贺景明办公室待运木箱，收件方为远岬钟表收藏会。
+            steps:
+              - type: dialogue
+                speaker: qiao_anlan
+                text: 我是拍卖行钟表鉴定师乔安澜。展柜里的机芯夹板虽是旧件，但齿轮有均匀 CNC 刀纹、游丝是镍铁合金，夹板背面刻着 HZM-23-A，是高仿品。
+              - type: add_profile
+                profile: qiao_anlan
+              - type: add_evidence
+                evidence: p160_display_replica
+              - type: dialogue
+                speaker: qiao_anlan
+                text: 顾停云储物柜里那枚机芯也不是真品：同批 HZM-23-B、同样 CNC 刀纹和镍铁游丝；柜子备用钥匙封套被刀片割开，封套印章是馆务主任办公室。
+              - type: add_evidence
+                evidence: p161_locker_replica
+              - type: dialogue
+                speaker: shi_yan
+                text: 真正的 1897-07 原机芯在贺景明办公室旧落地钟后的木箱里，手工锉齿、蓝钢游丝；箱子标“教学模型”，却贴着寄往远岬钟表收藏会的面单。
+              - type: add_evidence
+                evidence: p162_original_movement
+              - type: add_evidence
+                evidence: p163_movement_appraisal
+          - id: motive
+            name: 1200 万私卖合同、3000 万保险与揭假报告
+            desc: 贺景明私卖原机芯成交 1200 万、定金 300 万；又准备以“学徒盗走”申请 3000 万盗抢险；闻若谷鉴定报告定于次晨公开并报警。
+            steps:
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我是财政监理方知微。贺景明以个人名义把 1897-07 原机芯卖给远岬钟表收藏会，成交 1200 万，300 万定金已进他表弟账户；交期写死在闻师傅次晨公开鉴定之前。
+              - type: add_evidence
+                evidence: p164_sale_contract
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 博物馆还为原机芯投了 3000 万盗抢险，报案与理赔材料由馆务主任提交；电脑里有未提交的理赔说明，已经把“学徒顾停云调包盗走”写成结论。
+              - type: add_evidence
+                evidence: p165_insurance_claim
+              - type: dialogue
+                speaker: archivist
+                text: 闻若谷的报告写完压在修复台抽屉里：展柜是赝品、原机芯失踪，还记着贺景明要求他改成“原件完好”被拒；报告计划次晨 10:00 公开并报警。
+              - type: add_evidence
+                evidence: p166_victim_report
+              - type: add_profile
+                profile: he_jingming
+          - id: alibi
+            name: 贵宾厅空档与雨衣血迹
+            desc: 贺景明 20:30 离开贵宾厅，21:02 才回来；办公室经庭院到工坊六分钟；其雨衣检出死者血迹和钟油，鞋底有工坊黄铜屑。
+            steps:
+              - type: dialogue
+                speaker: tang_jin
+                text: 我是库房管理员唐瑾。20:00 起贵宾厅与海外买家视频看样；贺主任 20:30 说去办公室取报告，直到 21:02 才回来，头发和裤脚都湿了。
+              - type: add_profile
+                profile: tang_jin
+              - type: add_evidence
+                evidence: p167_vip_room_log
+              - type: dialogue
+                speaker: lu_shengyao
+                text: 我是声学工程师陆声遥，协助警方检查物证。贺景明办公室衣柜里的雨衣袖口内侧检出闻若谷血迹与 T-07 专用钟油，前襟有工坊黄铜粉；皮鞋底还有庭院湿泥和黄铜屑。
+              - type: add_evidence
+                evidence: p158_raincoat_trace
+              - type: dialogue
+                speaker: suye
+                text: 20:15 领走 M-01，20:30 离开贵宾厅，20:38 机械钥匙开侧门，20:40 行凶，20:58 锁门，21:02 回到贵宾厅，21:20 归还钥匙。贺景明的空档和物证完全闭合。
+      - type: dialogue
+        speaker: suye
+        text: 贺景明为掩盖私卖 1897-07 原机芯、骗取 3000 万盗抢险并栽赃学徒，在闻若谷揭假前夜用空心摆锤杀人，再擦净摆锤、把血抹到顾停云工具袋里的实心配重上。
+      - type: gate
+        text: 两日终审前还缺关键证物。请把工坊现场、尸检环形伤、摆锤比对、侧门审计、两枚机芯与真机芯、合同保险、报告、贵宾厅与钥匙记录再查一遍。
+        fallback: investigation15
+        requiresEvidence:
+          - p153_workshop_scene
+          - p154_autopsy_ring
+          - p155_pendulum_compare
+          - p156_hollow_bob_trace
+          - p157_door_audit
+          - p158_raincoat_trace
+          - p159_master_key
+          - p160_display_replica
+          - p161_locker_replica
+          - p162_original_movement
+          - p163_movement_appraisal
+          - p164_sale_contract
+          - p165_insurance_claim
+          - p166_victim_report
+          - p167_vip_room_log
+          - p168_key_inventory_log
+        requiresProfiles:
+          - gu_tingyun
+          - wen_ruogu
+          - he_jingming
+          - qiao_anlan
+          - tang_jin
+          - lu_qingchuan
+      - type: goto
+        scene: trial15_day1
+
+  - id: trial15_day1
+    title: 终审第一日 · 雨夜旧工坊与空心摆锤
+    music: turnabout
+    background: courtroom
+    day: 39
+    location: 海雾镇旧法院 · 钟表博物馆特别法庭
+    turnabout: A71
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 现在开庭。海雾钟表博物馆首席校音师闻若谷死在旧钟表工坊，修复学徒顾停云被控盗窃馆藏机芯并故意杀人。检方请陈述起诉要旨。
+      - type: dialogue
+        speaker: yanduo
+        text: 顾停云 21:05 刷卡进入工坊，工具袋里的实心配重沾着闻若谷的血和指纹，储物柜中还有一枚刻着 1897-07 的机芯。他为偷换“子夜天文钟”原机芯、变卖文物，用配重击杀老师。
+      - type: dialogue
+        speaker: suye
+        text: 可伤口中心皮肤完好，是带孔摆锤造成的环形伤；死亡最可能在 20:40，而顾停云 21:05 才进门。先做科学搜查，再传召第一日证人。
+      - type: dialogue
+        speaker: judge
+        text: 准许辩护方进行科学搜查。传第一组证人。
+      - type: mechanism
+        id: m_c15_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】比对口供、伤口与物证，确认致命凶器和真实死亡时间。
+        consult: 尸检环形伤数据与 T-07 空心摆锤尺寸；顾停云正门刷卡时间与尸检死亡窗口。
+        rounds:
+          - prompt: 第一轮：闻若谷后枕的环形伤口，最吻合哪件物品？
+            correct:
+              - f_ring15
+            targets:
+              - id: f_ring15
+                name: T-07 校准摆的空心摆锤：外径 5.2cm、中心孔径 1.1cm，内螺纹检出死者血迹与钟油
+                desc: 环形接触面与中心皮肤完好完全吻合
+              - id: f_ring16
+                name: 顾停云工具袋里的实心黄铜配重：直径 4.8cm、表面平整无孔
+                desc: 实心面只能形成完整圆形凹陷
+              - id: f_ring17
+                name: 工坊地面的铜制钟锤：圆形锤面、无中心孔
+                desc: 与尸检中心 1.1cm 皮肤完好不符
+            success:
+              - type: narration
+                text: 搜查结论：真凶器是 T-07 空心摆锤，外壁被擦净后挂回原处，孔内血迹无法擦除；实心配重只是被抹血栽赃。
+          - prompt: 第二轮：顾停云 21:05 入室时，闻若谷是否还活着？
+            correct:
+              - f_time15
+            targets:
+              - id: f_time15
+                name: 已死亡约 25 分钟：死亡窗口 20:15—20:55，最可能 20:40；21:05 入室已无杀人的时间
+                desc: 尸检环形伤 + 尸温尸斑胃内容 + 门禁记录
+              - id: f_time16
+                name: 刚刚死亡：顾停云 21:05 入室三分钟内用配重行凶
+                desc: 与尸检死亡窗口及环形伤均冲突
+              - id: f_time17
+                name: 还活着：21:05 之后才遭空心摆锤重击
+                desc: 与死亡窗口 20:15—20:55 冲突
+            success:
+              - type: narration
+                text: 搜查结论：闻若谷最可能 20:40 遇害，顾停云 21:05 才进工坊，进门后三分钟即报警，不可能是凶手。
+      - type: testimony
+        id: t125
+        title: 门卫老赵与保安队长骆青川 · 正门记录与机械侧门
+        speaker: guard
+        health: 5
+        consult: 正门电子记录、侧门是否存在、机械锁是否还能使用、谁持有总钥匙、顾停云入室时间。
+        witnesses:
+          - id: guard
+            name: 门卫老赵
+          - id: lu_qingchuan
+            name: 保安队长骆青川
+        intro:
+          - type: narration
+            text: 老赵拿着正门刷卡单，骆青川抱着夜巡记录本；两人都认定雨夜工坊只有顾停云一人进出。
+        statements:
+          - id: t125-s1
+            speaker: guard
+            witness: guard
+            text: 正门记录整晚只有顾停云 21:05 进、22:06 出，之前绝对没人进过工坊。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: think
+                text: 可工坊侧面还有一道旧门通向庭院。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 主系统之外，门禁控制器有没有本地记录？
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 我……我只查了主系统，没看本地存储卡。
+          - id: t125-s2
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 侧门机械锁芯早就锈死，钥匙也丢了，不可能有人从那里进去。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 可锁孔周围有不少新刮下来的黄铜粉。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 侧门锁芯需要什么钥匙才能打开？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: sweat
+                text: 必须用建馆时的 M-01 机械总钥匙，馆内只有一把。
+          - id: t125-s3
+            speaker: guard
+            witness: guard
+            text: 机械钥匙一直锁在库房，顾停云只有见习卡，绝不可能拿到。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: think
+                text: 钥匙领用簿上好像有人借过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:15 到 21:20 之间，谁领走了 M-01？
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 是贺景明主任……他说闭馆盘点，21:20 才还。
+          - id: t125-s4
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 顾停云 21:05 进工坊，三分钟足够抓起配重砸死闻师傅，再假装发现尸体。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 可法医报告写的死亡时间好像更早。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 法医推定最可能的死亡时间是什么时候？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: sweat
+                text: 20:40……那顾停云进门时，闻师傅已经死了二十五分钟。
+        rules:
+          - statement: t125-s1
+            evidence: p157_door_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 主系统确实只有顾停云 21:05 刷卡，但控制器本地备份显示 20:38:52 机械钥匙打开侧门、20:58:10 才重新上锁，这组记录没上传主系统。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 20:38……那时候正门根本没记录。
+          - statement: t125-s2
+            evidence: p159_master_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 侧门锁芯没有锈死，锁孔周围是新鲜黄铜粉；M-01 总钥匙齿面有新磨亮的痕迹，只有它能开这把锁。
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: sweat
+                text: 我失职，没检查机械锁和钥匙齿面。
+          - statement: t125-s3
+            evidence: p168_key_inventory_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钥匙领用簿写明 20:15 贺景明以闭馆盘点名义领走 M-01 和展柜钥匙，21:20 归还；当晚没有第二个人领用。
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 是贺主任领走的……我先前以为钥匙一直在库房。
+          - statement: t125-s4
+            evidence: p154_autopsy_ring
+            turnabout: A72
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！尸检结合尸温、尸斑和胃内容，死亡窗口是 20:15—20:55、最可能 20:40；顾停云 21:05:12 才刷卡进门，21:08 发现尸体、21:10 报警，他进门时闻若谷已死去二十五分钟！
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: shock
+                text: 二十五个分钟……那三分钟行凶根本不可能！
+              - type: dialogue
+                speaker: judge
+                text: 死亡时间早于被告入室，检方的三分钟行凶说法不能成立。继续传证。
+      - type: testimony
+        id: t126
+        title: 法医韩青与铜字修复师石岩 · 环形伤口与实心配重
+        speaker: medical
+        health: 5
+        consult: 环形伤尺寸、实心配重接触面、尸检死亡窗口、实心与空心接触面的区别。
+        witnesses:
+          - id: medical
+            name: 法医韩青
+          - id: shi_yan
+            name: 铜字修复师石岩
+        intro:
+          - type: narration
+            text: 韩青把后枕伤痕拓片放在灯下，石岩举起直径 4.8 厘米的实心配重；拓片中心那块空白格外刺眼。
+        statements:
+          - id: t126-s1
+            speaker: medical
+            witness: medical
+            text: 我最初按现场情况估算死亡在 21:00 到 21:30，尸检修正数据也许不准。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 可尸斑指压不褪色，尸僵和胃内容都支持更早。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 按尸温、尸斑与胃内容重新计算，死亡窗口是什么？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 20:15 到 20:55，最可能 20:40；我最初的估算没有充分采用尸检数据。
+          - id: t126-s2
+            speaker: medical
+            witness: medical
+            text: 后脑是圆形凹陷，和现场沾血的实心配重正好匹配，凶器就是它。
+            reactions:
+              - speaker: shi_yan
+                emotion: think
+                text: 拓片中心约 1.1 厘米是完好的皮肤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 伤口中心为何没有凹陷和出血？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 因为那是环形伤，中心皮肤和颅骨未受撞击；实心圆面打不出这种伤。
+          - id: t126-s3
+            speaker: shi_yan
+            witness: shi_yan
+            text: 实心配重重 1.9 公斤，砸中后脑肯定能致死，不需要再看形状。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 重量够，但接触面形状必须与伤口吻合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 实心配重的直径和接触面是什么样？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 直径 4.8 厘米，完整实心圆面，无孔；如果砸下去会形成完整圆形凹陷。
+          - id: t126-s4
+            speaker: shi_yan
+            witness: shi_yan
+            text: 就算配重是实心圆面，也能打出外环出血、中心 1.1 厘米完好的环形伤。
+            reactions:
+              - speaker: medical
+                emotion: shock
+                text: 接触面整体受力，中心怎么可能完好？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 法医，环形伤需要什么形状的致伤物？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 带中心孔的环形金属面；外环 5.2、内孔 1.1 厘米，实心配重不可能留出中心空白。
+        rules:
+          - statement: t126-s1
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检报告写明死亡窗口 20:15—20:55、最可能 20:40；尸斑指压不褪色、胃内容排空与尸温都支持这个时间。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我确认修正后的死亡窗口，最可能 20:40。
+          - statement: t126-s2
+            evidence: p155_pendulum_compare
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 实心配重直径 4.8 厘米、无中心孔，无法解释伤口中心 1.1 厘米皮肤完好；配重形状与伤口根本不符。
+              - type: dialogue
+                speaker: shi_yan
+                text: 而且配重上的指纹只是顾停云日常校准留下的。
+          - statement: t126-s3
+            evidence: p155_pendulum_compare
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 配重虽重，但接触面完整，只能形成完整圆伤；尸检伤口是外径 5.2、内径 1.1 的环形凹陷，尺寸也不对。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sweat
+                text: 尺寸和形状确实都不吻合。
+          - statement: t126-s4
+            evidence: p155_pendulum_compare
+            turnabout: A71
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！实心圆面接触皮肤会整体压陷，不可能留下中心 1.1 厘米完好区；真正的凶器必须外径 5.2、中心孔径 1.1，正是 T-07 校准摆上的空心摆锤！
+              - type: dialogue
+                speaker: medical
+                emotion: shock
+                text: 对！环形伤只有带孔摆锤能形成，实心配重只是被抹血的道具。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 我检查过 T-07 空心摆锤，外壁被擦净，但内螺纹孔深处还有死者血迹和钟油！
+      - type: testimony
+        id: t127
+        title: 铜字修复师石岩与法医韩青复审 · 空心摆锤内螺纹
+        speaker: shi_yan
+        health: 5
+        consult: T-07 空心摆锤外壁与内孔、内螺纹血迹、擦拭痕迹、与伤口尺寸是否吻合。
+        witnesses:
+          - id: shi_yan
+            name: 铜字修复师石岩
+          - id: medical
+            name: 法医韩青
+        intro:
+          - type: narration
+            text: 石岩把 T-07 空心摆锤放在证物台，外壁亮得反常；韩青举着内窥镜照片，螺纹孔深处一线暗红清晰可见。
+        statements:
+          - id: t127-s1
+            speaker: shi_yan
+            witness: shi_yan
+            text: T-07 空心摆锤外壁擦得干干净净，没有血也没有指纹，不可能是凶器。
+            reactions:
+              - speaker: medical
+                emotion: think
+                text: 中心螺纹孔检查了吗？环形面重击时血会挤进孔里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 内孔鉴定结果是什么？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sweat
+                text: 孔深处有死者血迹、脑组织微量成分和工坊钟油……
+          - id: t127-s2
+            speaker: shi_yan
+            witness: shi_yan
+            text: 内孔里那些暗红东西只是旧钟油或铜锈，不是死者的血。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 检验报告已经确认是人血，而且属于闻若谷。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 擦拭纤维与溶剂来自哪里？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 与工坊清洁台的无尘布和溶剂一致；凶手只擦了摆锤外壁，漏掉了孔内。
+          - id: t127-s3
+            speaker: medical
+            witness: medical
+            text: 空心摆锤连同配重环约 1.7 公斤，接触面宽 2.05 厘米，不可能造成那么重的伤。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 1.7 公斤一次重击足够造成环形凹陷骨折。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 摆锤尺寸与伤口是否吻合？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 外径 5.2、内径 1.1 厘米，与后枕环形伤完全咬合，单次重击后伤者立即失去意识。
+          - id: t127-s4
+            speaker: shi_yan
+            witness: shi_yan
+            text: 摆锤挂回校准摆，也许是闻若谷自己维修时手受伤沾上去的。
+            reactions:
+              - speaker: medical
+                emotion: shock
+                text: 可外壁被溶剂擦过，孔内却有大量喷溅血。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 自己维修会把血挤压进中心螺孔、再仔细擦净外壁吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sad
+                text: 不会……这只能是行凶后擦外壁、挂回摆架。
+        rules:
+          - statement: t127-s1
+            evidence: p156_hollow_bob_trace
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 摆锤外壁被溶剂擦净，但中心螺纹孔深处检出闻若谷血迹、脑组织成分与工坊钟油；外壁擦拭痕迹来自工坊清洁台。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: shock
+                text: 凶手擦外壁时漏掉了中心孔。
+          - statement: t127-s2
+            evidence: p156_hollow_bob_trace
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定确认孔内是人血，DNA 与闻若谷一致；血迹集中在内壁，符合环形面重击时被挤入中心孔。
+              - type: dialogue
+                speaker: medical
+                text: 不是旧油或铜锈。
+          - statement: t127-s3
+            evidence: p155_pendulum_compare
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 摆锤连配重环重 1.7 公斤，接触环宽约 2.05 厘米，外径 5.2、内径 1.1 厘米，与尸检伤口尺寸弧度一致，足以一次致命。
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 重量、尺寸与形态全部吻合。
+          - statement: t127-s4
+            evidence: p156_hollow_bob_trace
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 血迹在孔内深处，外壁却有溶剂擦拭痕和清洁布纤维；自伤不会形成这种由外擦净、孔内残留的分布。
+              - type: dialogue
+                speaker: medical
+                text: 这是行凶后处理凶器的典型痕迹。
+      - type: testimony
+        id: t128
+        title: 修复学徒顾停云与保安队长骆青川 · 21:05 的发现
+        speaker: gu_tingyun
+        health: 5
+        consult: 顾停云入室时间、发现尸体经过、报警时间、实心配重和指纹来源。
+        witnesses:
+          - id: gu_tingyun
+            name: 修复学徒顾停云
+          - id: lu_qingchuan
+            name: 保安队长骆青川
+        intro:
+          - type: narration
+            text: 顾停云换了干净外套，手指仍微微发抖；骆青川把 21:10 的通话记录和工坊门禁单放在台前。
+        statements:
+          - id: t128-s1
+            speaker: gu_tingyun
+            witness: gu_tingyun
+            text: 我 21:05 刷卡进工坊送摆轮游丝，之前整晚都在宿舍，从没来过。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: normal
+                text: 门禁记录确实是 21:05:12 第一次刷卡。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你进工坊后做了什么？
+              - type: dialogue
+                speaker: gu_tingyun
+                emotion: sad
+                text: 看见闻师傅趴在地上，头边全是血，我喊他没反应，立刻打给骆队长。
+          - id: t128-s2
+            speaker: gu_tingyun
+            witness: gu_tingyun
+            text: 我进工坊时闻师傅刚遇害，身体还是热的，我扶他肩膀才沾了一手血。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: sweat
+                text: 可我到场时法医说他已经死去至少二十五分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你进工坊前有没有听见争执或钟摆声？
+              - type: dialogue
+                speaker: gu_tingyun
+                emotion: sad
+                text: 没有，工坊很安静，只有雨声，我叫他好几声都没回应。
+          - id: t128-s3
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 顾停云工具袋里的实心配重沾着死者的血和他的指纹，肯定是他拿配重砸了人。
+            reactions:
+              - speaker: gu_tingyun
+                emotion: shock
+                text: 那是我每天校摆用的配重，指纹当然是我的，可我没拿它打人！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 配重的形状与伤口吻合吗？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: sweat
+                text: 法医说伤口是环形的，中心皮肤完好……配重是实心圆面。
+          - id: t128-s4
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 顾停云发现尸体后很慌，先擦了 T-07 摆锤才报警，所以摆锤上没有他的指纹。
+            reactions:
+              - speaker: gu_tingyun
+                emotion: angry
+                text: 我根本不知道 T-07 摆锤上有什么，我进门就打电话！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 从 21:05 进门到 21:10 报警，时间线是怎样的？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: normal
+                text: 21:05:12 刷卡，21:08 他说发现尸体，21:10 打给我，我 21:15 到场。
+        rules:
+          - statement: t128-s1
+            evidence: p157_door_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 正门记录确实显示顾停云 21:05:12 首次刷卡进入；但 20:38:52 侧门由 M-01 机械钥匙打开，20:58:10 锁上，他入室时早已过了死亡时间。
+              - type: dialogue
+                speaker: gu_tingyun
+                text: 我真的 21:05 才到，之前一直在宿舍。
+          - statement: t128-s2
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡窗口 20:15—20:55、最可能 20:40，顾停云 21:05 进门时闻若谷已死去约二十五分钟；他说身体还热只是主观感觉。
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 现场空调关闭，尸僵与尸斑表现都支持死亡已有一段时间。
+          - statement: t128-s3
+            evidence: p155_pendulum_compare
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 实心配重直径 4.8 厘米、无孔，无法形成中心完好的环形伤；指纹只是顾停云日常校摆留下的，配重上的血是后来抹上去的。
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: shock
+                text: 所以配重只是被栽赃的道具？
+          - statement: t128-s4
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 21:05 入室时闻若谷已死，验尸确认现场无第二人搏斗痕迹；顾停云 21:08 发现、21:10 报警，三分钟内没有时间行凶、擦凶器再伪造现场。
+              - type: dialogue
+                speaker: gu_tingyun
+                emotion: sad
+                text: 我进门就看见闻师傅倒在那里，只想着叫人救他。
+      - type: testimony
+        id: t129
+        title: 库房管理员唐瑾与档案员林墨 · 子夜天文钟展柜
+        speaker: tang_jin
+        health: 5
+        consult: 展柜机芯真伪、展柜钥匙权限、储物柜机芯来源、顾停云是否可能调包。
+        witnesses:
+          - id: tang_jin
+            name: 库房管理员唐瑾
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 唐瑾翻开馆藏点交簿，林墨把 1897 年原始登记卡放在旁边；两处编号都是 1897-07，却像在互相质问。
+        statements:
+          - id: t129-s1
+            speaker: tang_jin
+            witness: tang_jin
+            text: 展柜里的机芯是 1897 年原机芯，夹板编号 1897-07，铜绿和旧划痕都自然。
+            reactions:
+              - speaker: archivist
+                emotion: think
+                text: 可齿轮的刀纹整齐得像现代机床加工。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 机芯背面有没有批次刻字？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: sweat
+                text: 夹板背面有 HZM-23-A……我以为是旧修复编号。
+          - id: t129-s2
+            speaker: tang_jin
+            witness: tang_jin
+            text: 展柜钥匙一直锁在库房，顾停云只是学徒，不可能打开展柜调包。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 20:15 贺主任领走了展柜钥匙，21:20 才归还。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 当晚谁领用过展柜钥匙？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: sweat
+                text: 贺景明主任，说是闭馆保险盘点……领用簿上有他签字。
+          - id: t129-s3
+            speaker: archivist
+            witness: archivist
+            text: 顾停云借检修之名把展柜真机芯换成赝品，再把赝品塞进自己储物柜，是典型监守自盗。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 可储物柜里的机芯也刻着 HZM-23-B。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜那枚机芯鉴定结果如何？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 也是现代高仿，和展柜那枚同批，根本不存在一真一假。
+          - id: t129-s4
+            speaker: tang_jin
+            witness: tang_jin
+            text: 既然储物柜里有带 1897-07 铭牌的机芯，那一定是从展柜换出来的真原件。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 鉴定报告说两枚都是仿品，真原件在贺主任办公室木箱里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜备用钥匙由谁保管？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: sweat
+                text: 备用钥匙封在馆务主任办公室的封套里，封套已经被刀割开。
+        rules:
+          - statement: t129-s1
+            evidence: p160_display_replica
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 展柜机芯齿轮有均匀 CNC 刀纹、游丝为镍铁合金，夹板背面刻着 HZM-23-A；它只是旧夹板配现代仿制机芯。
+              - type: dialogue
+                speaker: tang_jin
+                emotion: shock
+                text: 所以展柜里的不是原件？
+          - statement: t129-s2
+            evidence: p168_key_inventory_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 领用簿写明 20:15 贺景明领走 M-01 与展柜钥匙，21:20 归还；顾停云只有见习卡和个人储物柜钥匙，没有展柜权限。
+              - type: dialogue
+                speaker: tang_jin
+                text: 确实只有贺主任领过展柜钥匙。
+          - statement: t129-s3
+            evidence: p161_locker_replica
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜机芯刻有 HZM-23-B，与展柜高仿 A 同批同工艺，也是赝品；柜内备用钥匙封套被割开，印章属于馆务主任办公室。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 两枚都是赝品，那“偷换真品”根本不成立。
+          - statement: t129-s4
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定确认展柜 A、储物柜 B 均为 HZM-23 现代高仿；真的 1897-07 原机芯在贺景明办公室待运木箱里，根本不在顾停云处。
+              - type: dialogue
+                speaker: tang_jin
+                emotion: shock
+                text: 真机芯在贺主任办公室？
+      - type: testimony
+        id: t130
+        title: 馆务主任贺景明初审 · 盘点与行踪
+        speaker: he_jingming
+        health: 5
+        consult: 贺景明 20:30—21:02 行踪、是否领用 M-01、对子夜天文钟真伪是否知情。
+        witnesses:
+          - id: he_jingming
+            name: 馆务主任贺景明
+          - id: tang_jin
+            name: 库房管理员唐瑾
+        intro:
+          - type: narration
+            text: 贺景明整理着袖口走上证人席，语气镇定；唐瑾抱着钥匙领用簿坐在一旁，不敢抬头。
+        statements:
+          - id: t130-s1
+            speaker: he_jingming
+            witness: he_jingming
+            text: 20:30 到 21:02 我一直在行政楼办公室整理保险盘点文件，从未离开。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 可您回来时头发和裤脚都是湿的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 办公室到旧工坊要走多久？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 穿过庭院六分钟……我，我只是开窗透气被雨溅到。
+          - id: t130-s2
+            speaker: he_jingming
+            witness: he_jingming
+            text: 我整晚没动过 M-01 机械总钥匙，也没进过旧工坊。
+            reactions:
+              - speaker: tang_jin
+                emotion: shock
+                text: 可领用簿上是您 20:15 签字领走的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 领用簿用途栏写了什么？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: normal
+                text: “闭馆保险盘点”，领用人贺景明，归还时间 21:20。
+          - id: t130-s3
+            speaker: he_jingming
+            witness: he_jingming
+            text: 机械钥匙放在公共抽屉，顾停云这种学徒也能偷拿，不能证明我进过工坊。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 可 M-01 是您亲自锁在办公室抽屉里的。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 钥匙领用记录中，当晚还有别人接触 M-01 吗？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 没有……只有我领过。
+          - id: t130-s4
+            speaker: he_jingming
+            witness: he_jingming
+            text: 子夜天文钟是博物馆镇馆之宝，我绝不知道什么赝品，闻师傅报告也只是学术意见。
+            reactions:
+              - speaker: tang_jin
+                emotion: shock
+                text: 可您三日前还要求闻师傅把报告改成“原件完好”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 闻若谷报告附记里写了什么？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: normal
+                text: 贺主任要求改报告，还说海外买家已付定金，被闻师傅拒绝。
+        rules:
+          - statement: t130-s1
+            evidence: p167_vip_room_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 贵宾厅记录证实你 20:30 称去办公室取报告离开，直到 21:02 才回来；期间唐瑾和乔安澜都没见过你，而你裤脚头发被雨淋湿。
+              - type: dialogue
+                speaker: tang_jin
+                text: 21:02 您回来时雨衣还在滴水。
+          - statement: t130-s2
+            evidence: p168_key_inventory_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钥匙领用簿记录 20:15 你签字领走 M-01 与展柜钥匙，21:20 归还；侧门本地备份 20:38:52 用 M-01 开锁、20:58:10 上锁。
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 那……那只是盘点流程。
+          - statement: t130-s3
+            evidence: p159_master_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: M-01 齿形唯一、无副本，馆内仅此一把并由你保管；顾停云只有见习卡，既无机械钥匙也无法复制锁芯。
+              - type: dialogue
+                speaker: he_jingming
+                emotion: angry
+                text: 就算只有一把，也不能证明是我拿的！
+          - statement: t130-s4
+            evidence: p166_victim_report
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 闻若谷报告明确写着展柜机芯是高仿、原机芯失踪，还记下你要求改报告并称“海外买家已付定金”；报告定于次晨 10:00 公开并报警。
+              - type: dialogue
+                speaker: he_jingming
+                emotion: shock
+                text: 他……他真的写进了报告？
+      - type: testimony
+        id: t131
+        title: 拍卖行鉴定师乔安澜与铜字修复师石岩 · 两枚机芯与真原件
+        speaker: qiao_anlan
+        health: 5
+        consult: 展柜与储物柜机芯工艺、HZM-23 批次、办公室木箱中的机芯真伪。
+        witnesses:
+          - id: qiao_anlan
+            name: 钟表鉴定师乔安澜
+          - id: shi_yan
+            name: 铜字修复师石岩
+        intro:
+          - type: narration
+            text: 乔安澜把两枚机芯的显微照片并排投在屏幕上，石岩打开木箱夹层照片；三枚机芯的金属纹理截然不同。
+        statements:
+          - id: t131-s1
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: 展柜机芯的齿轮有手工倒角和不规则锉痕，是 1897 年原件的典型特征。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 可照片里的齿轮刀纹完全平行等距。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 显微镜下齿轮刀纹是什么形态？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: sweat
+                text: 数控铣削的均匀平行纹，还有 HZM-23-A 刻字……确实是现代工艺。
+          - id: t131-s2
+            speaker: shi_yan
+            witness: shi_yan
+            text: 储物柜里那枚机芯的游丝颜色和展柜不同，应该是 1897 年真原件。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: normal
+                text: 可两枚都是镍铁游丝，同样印着 HZM-23。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜机芯夹板内侧刻了什么？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sweat
+                text: HZM-23-B……和展柜那枚是同批高仿。
+          - id: t131-s3
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: HZM-23 是博物馆 1923 年旧藏编号，不能据此认定它们是现代仿品。
+            reactions:
+              - speaker: shi_yan
+                emotion: shock
+                text: 可 1923 年还没有数控铣床，也没有镍铁游丝。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 馆藏旧档里有 HZM-23 这个编号吗？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 没有，HZM-23 是近两年复制工坊的加工批次号，鉴定报告写得很清楚。
+          - id: t131-s4
+            speaker: shi_yan
+            witness: shi_yan
+            text: 办公室木箱里那枚机芯刻着 1897-07，但既然箱子写“教学模型”，里面肯定也是仿品。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: normal
+                text: 可它手工锉齿、蓝钢游丝，箱子附的英文品名是“original”。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 木箱内机芯的鉴定结果是什么？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 1897-07 真原件，手工加工与馆藏档案完全一致，保险估值 3000 万。
+        rules:
+          - statement: t131-s1
+            evidence: p160_display_replica
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 展柜机芯擒纵轮和秒轮齿面都是均匀 CNC 刀纹，游丝为镍铁合金，夹板背面微刻 HZM-23-A，是现代高仿而非 1897 原件。
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: sweat
+                text: 我重新核对显微照片，确实不是手工锉齿。
+          - statement: t131-s2
+            evidence: p161_locker_replica
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜机芯夹板内侧刻 HZM-23-B，CNC 刀纹、镍铁游丝与展柜高仿 A 完全一致，也是赝品，并非真原件。
+              - type: dialogue
+                speaker: shi_yan
+                text: 两枚赝品同批，真原件根本不在储物柜。
+          - statement: t131-s3
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告说明 HZM-23 是近两年复制工坊同一批高仿的加工编号，馆藏旧档没有此编号；A、B 两枚均出自该批。
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: shock
+                text: 我混淆了旧藏编号与复制批次号。
+          - statement: t131-s4
+            evidence: p162_original_movement
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 木箱内是手动锉削齿轮、蓝钢游丝、1897 年工坊钢印的真原件 1897-07；箱外贴国际物流面单，收件人正是远岬钟表收藏会。
+              - type: dialogue
+                speaker: qiao_anlan
+                text: “教学模型”只是伪装标签。
+      - type: testimony
+        id: t132
+        title: 档案员林墨与钟表鉴定师乔安澜复审 · 真机芯去向与私卖
+        speaker: archivist
+        health: 5
+        consult: 真机芯去向、木箱性质、馆务主任是否参与私卖、闻若谷报告与合同的关系。
+        witnesses:
+          - id: archivist
+            name: 档案员林墨
+          - id: qiao_anlan
+            name: 钟表鉴定师乔安澜
+        intro:
+          - type: narration
+            text: 林墨把 1897 年原始登记卡、木箱面单、买卖合同与闻若谷报告并排摆开；乔安澜用手指点着买方签名处。
+        statements:
+          - id: t132-s1
+            speaker: archivist
+            witness: archivist
+            text: 真机芯早被顾停云带出博物馆，办公室木箱只是他仓促藏赃的复制品。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: normal
+                text: 可箱内机芯钢印、手工锉齿与原始登记完全一致。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 箱内机芯编号与重量是多少？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 编号 1897-07，重量与原始登记丝毫不差，是真原件。
+          - id: t132-s2
+            speaker: archivist
+            witness: archivist
+            text: 木箱贴着“教学模型”标签，里面只是普通复制品，不能证明有人私卖文物。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: think
+                text: 可箱子英文品名写的是 original，收件人是境外收藏会。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 箱内机芯是否具有 1897 年原件特征？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 手工锉齿、蓝钢游丝、旧式卷绕痕，与原件特征完全吻合。
+          - id: t132-s3
+            speaker: archivist
+            witness: archivist
+            text: 贺景明只是按流程管理馆藏，没有私卖机芯的动机，也不知道闻若谷要公开揭假。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: shock
+                text: 可这份 1200 万合同上签的就是贺景明。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 合同交期为什么定在次晨 09:00？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 买方要求赶在闻若谷 10:00 公开鉴定前交货，否则赝品调包就会曝光。
+          - id: t132-s4
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: 结论还是顾停云调包：储物柜藏着从展柜换出的真品，办公室木箱只是他栽赃用的空箱。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 可储物柜那枚也是同批高仿，真品明明在贺景明办公室木箱里。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 展柜、储物柜与木箱三枚机芯的鉴定结论分别是什么？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: sweat
+                text: 展柜 A、储物柜 B 都是 HZM-23 高仿；木箱里的才是 1897-07 真原件。
+        rules:
+          - statement: t132-s1
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定确认展柜与储物柜机芯均为现代高仿，真正的 1897-07 原件在贺景明办公室木箱里；箱内重量、编号与原始登记完全一致。
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 真原件在主任办公室，不是顾停云藏赃。
+          - statement: t132-s2
+            evidence: p162_original_movement
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 木箱外标“教学模型”只是伪装；箱内是带 1897 年钢印、手工锉齿与蓝钢游丝的真原件，箱内英文品名直接写“original astronomical clock movement”。
+              - type: dialogue
+                speaker: qiao_anlan
+                text: 标签和内容物互相矛盾，显然是掩盖走私。
+          - statement: t132-s3
+            evidence: p164_sale_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 贺景明以个人名义与远岬钟表收藏会签下 1200 万买卖合同，300 万定金已进其表弟账户；交期特意定在闻若谷公开鉴定前，动机明确。
+              - type: dialogue
+                speaker: suye
+                text: 闻若谷报告还写明他拒绝改报告，并计划次晨报警、通知保险人。
+              - type: dialogue
+                speaker: archivist
+                text: 一旦报告公开，私卖和保险计划全完了。
+          - statement: t132-s4
+            evidence: p162_original_movement
+            turnabout: A73
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: take_that
+                text: 看招！“顾停云调包”完全不成立：展柜 A、储物柜 B 两枚都是同批 HZM-23 现代高仿；真正的 1897-07 原机芯藏在贺景明办公室待运木箱里，箱上收件人就是他私卖的买家远岬钟表收藏会！
+              - type: dialogue
+                speaker: archivist
+                emotion: shock
+                text: 两枚赝品都是同一批，真原件在贺主任办公室……他才是调包并私卖的人！
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: shock
+                text: 1200 万合同、300 万定金、3000 万保险，闻师傅的报告会同时掀翻他所有计划。
+      - type: dialogue
+        speaker: judge
+        text: 第一日庭审到此结束。明日继续审理贺景明的行踪、机械钥匙使用、雨衣血迹与全案真相。
+      - type: goto
+        scene: trial15_day2
+
+  - id: trial15_day2
+    title: 终审第二日 · 子夜钟的终局与十五票
+    music: turnabout
+    background: courtroom
+    day: 40
+    location: 海雾镇旧法院 · 钟表博物馆特别法庭
+    turnabout: A75
+    steps:
+      - type: dialogue
+        speaker: judge
+        text: 继续开庭。第一日已确认致命凶器是 T-07 空心摆锤，闻若谷最可能 20:40 遇害；真机芯藏在贺景明办公室待运木箱，展柜与储物柜两枚都是同批高仿。请控辩双方继续举证。
+      - type: dialogue
+        speaker: yanduo
+        text: 即使顾停云 21:05 才刷卡，也不能排除他更早从侧门进入；而且贺景明 20:30—21:02 一直在办公室整理文件，没有证据证明他离开过行政楼。
+      - type: dialogue
+        speaker: suye
+        text: 那请看侧门机械锁本地备份、M-01 总钥匙领用记录、雨衣血迹，以及贺景明在贵宾厅消失的 32 分钟。传召第二日证人。
+      - type: dialogue
+        speaker: judge
+        text: 先由钟表博物馆馆务主任贺景明作证。
+      - type: testimony
+        id: t133
+        title: 馆务主任贺景明复审 · 办公室里的三十二分钟
+        speaker: he_jingming
+        health: 5
+        consult: 贺景明 20:30—21:02 行踪、办公室到工坊路线、雨衣血迹来源、机械钥匙是否离身。
+        witnesses:
+          - id: he_jingming
+            name: 馆务主任贺景明
+          - id: tang_jin
+            name: 库房管理员唐瑾
+        intro:
+          - type: narration
+            text: 贺景明再次走上证人席，领带系得一丝不乱；唐瑾把钥匙领用簿放在台角，翻到 20:15 那一页。
+        statements:
+          - id: t133-s1
+            speaker: he_jingming
+            witness: he_jingming
+            text: 20:30 到 21:02 我一直在办公室整理盘点表，没离开过行政楼，更没去旧工坊。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 可那段时间贵宾厅没人见过您。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 有谁能证明你一直在办公室？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 办公室只有我一个人……但我没必要去工坊。
+          - id: t133-s2
+            speaker: he_jingming
+            witness: he_jingming
+            text: 就算离开办公室，去旧工坊也必须经过正门门卫，门卫没见我出去。
+            reactions:
+              - speaker: tang_jin
+                emotion: normal
+                text: 可行政楼和工坊之间隔着庭院，走侧门只要六分钟。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 旧工坊侧门用什么锁？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 机械锁……要用 M-01 总钥匙。
+          - id: t133-s3
+            speaker: he_jingming
+            witness: he_jingming
+            text: 雨衣上的血是白天在工坊检修时沾的，和闻若谷的死无关。
+            reactions:
+              - speaker: tang_jin
+                emotion: shock
+                text: 可检验说血迹未干、还混着 T-07 专用钟油。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 雨衣袖口内侧的血迹检验结果是什么？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: normal
+                text: 死者血迹、T-07 钟油和工坊黄铜粉，全都不是白天旧痕。
+          - id: t133-s4
+            speaker: he_jingming
+            witness: he_jingming
+            text: 我虽然领过 M-01，但钥匙一直锁在抽屉里，没人拿它开过侧门。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 可锁孔有新黄铜粉，侧门控制器也有本地记录。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:38:52 和 20:58:10，侧门发生了什么？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 我……我不知道什么本地记录。
+        rules:
+          - statement: t133-s1
+            evidence: p167_vip_room_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 贵宾厅记录写明你 20:30 离开、21:02 才返回；唐瑾和乔安澜都确认那 32 分钟没见你。你办公室窗户对面就是雨中庭院，裤脚与雨衣都成了证据。
+              - type: dialogue
+                speaker: tang_jin
+                text: 21:02 您回来时头发和裤脚都是湿的。
+          - statement: t133-s2
+            evidence: p157_door_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 不必经过正门：工坊侧门通向庭院，本地备份记录 20:38:52 机械钥匙开、20:58:10 锁，正好在你离开贵宾厅的 32 分钟内。
+              - type: dialogue
+                speaker: he_jingming
+                emotion: shock
+                text: 本地备份……那只是系统误记！
+          - statement: t133-s3
+            evidence: p158_raincoat_trace
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 雨衣袖口内侧血迹未干涸、无氧化变暗，且含死者血迹与 T-07 钟油；鞋底还有庭院湿泥和黄铜屑，绝非白天旧痕。
+              - type: dialogue
+                speaker: tang_jin
+                text: 检验报告写得很清楚，血迹是当晚留下的。
+          - statement: t133-s4
+            evidence: p168_key_inventory_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 钥匙领用簿写明 20:15 你领走 M-01、21:20 归还；当晚无第二人接触。M-01 齿面新磨出的黄铜亮痕与侧门锁孔吻合。
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 领用簿……只能证明我盘点过。
+      - type: testimony
+        id: t134
+        title: 库房管理员唐瑾与钟表鉴定师乔安澜复审 · 20:30—21:02 的空档
+        speaker: tang_jin
+        health: 5
+        consult: 贺景明离开与返回时间、鞋底状况、借钥匙用途、20:38—20:58 工坊进出可能。
+        witnesses:
+          - id: tang_jin
+            name: 库房管理员唐瑾
+          - id: qiao_anlan
+            name: 钟表鉴定师乔安澜
+        intro:
+          - type: narration
+            text: 唐瑾抱着领用簿，乔安澜拿着贵宾厅值班记录；两个时间戳把贺景明的 32 分钟空档钉在庭上。
+        statements:
+          - id: t134-s1
+            speaker: tang_jin
+            witness: tang_jin
+            text: 贺主任 20:30 离开贵宾厅，我以为他最多十分钟就回，没想到 21:02 才出现。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: normal
+                text: 海外买家还问馆长怎么一直不在。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 他离开时有没有带走什么？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: think
+                text: 他拎着一只黑色公文袋，说去取机芯检测报告。
+          - id: t134-s2
+            speaker: tang_jin
+            witness: tang_jin
+            text: 贺主任 21:20 还钥匙时鞋底是干的，说明他没走过雨中的庭院。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: think
+                text: 可检验报告说鞋底沟纹里有庭院湿泥和黄铜屑。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 皮鞋是什么状态？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: sweat
+                text: 鞋面擦干了，鞋底……鞋底确实有红褐色泥巴和亮黄铜屑。
+          - id: t134-s3
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: 贺主任借 M-01 和展柜钥匙只是例行保险盘点，他不可能去旧工坊。
+            reactions:
+              - speaker: tang_jin
+                emotion: normal
+                text: 可侧门本地记录正好在他借钥匙期间开过。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 领钥匙时间为 20:15，归还 21:20，期间侧门记录了哪两次开锁？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: shock
+                text: 20:38:52 开侧门，20:58:10 重新锁上，都是机械钥匙。
+          - id: t134-s4
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: 20:38 到 20:58 顾停云还没来，所以那段时间工坊根本没人能进去。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 有人用 M-01 开了侧门，怎么能说没人进去？
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 那段时间馆内还有谁持有 M-01？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: normal
+                text: 只有贺景明主任领走了，顾停云的卡记录是 21:05 才第一次出现。
+        rules:
+          - statement: t134-s1
+            evidence: p167_vip_room_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 贵宾厅值班记录写明贺景明 20:30 离席、21:02 返回，整整 32 分钟没人见他在贵宾厅；这段时间正好覆盖侧门开锁与关锁。
+              - type: dialogue
+                speaker: tang_jin
+                text: 我确实只看见他 20:30 出去、21:02 回来。
+          - statement: t134-s2
+            evidence: p158_raincoat_trace
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 检验确认鞋底沟纹有雨后庭院红褐湿泥，泥中混有工坊侧门外黄铜屑；鞋面虽擦干，鞋底没清，说明他走过庭院去过工坊。
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: shock
+                text: 鞋底还留着庭院泥和黄铜屑……
+          - statement: t134-s3
+            evidence: p157_door_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 库房记录显示贺景明 20:15 领走 M-01，21:20 归还；侧门本地备份记录 20:38:52 机械钥匙开、20:58:10 锁，正好落在他持钥匙期间。
+              - type: dialogue
+                speaker: tang_jin
+                text: 借钥匙期间唯一一次机械开锁，只能是他。
+          - statement: t134-s4
+            evidence: p168_key_inventory_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: M-01 当晚仅由贺景明一人领用，顾停云只有见习卡；20:38 到 20:58 顾停云在宿舍，21:05 才刷卡入工坊，进工坊的另有其人。
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: sweat
+                text: 顾停云没有机械钥匙，时间也对不上。
+      - type: testimony
+        id: t135
+        title: 财政监理方知微与档案员林墨 · 1200 万合同与 3000 万保险
+        speaker: fang_zhiwei
+        health: 5
+        consult: 子夜天文钟保险、海外成交与定金、贺景明财务动机、闻若谷报告对交易的影响。
+        witnesses:
+          - id: fang_zhiwei
+            name: 财政监理方知微
+          - id: archivist
+            name: 档案员林墨
+        intro:
+          - type: narration
+            text: 方知微把保险合同、境外汇款单和木箱面单摊开，林墨把闻若谷的鉴定报告压在中间；每条线都汇向贺景明。
+        statements:
+          - id: t135-s1
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 子夜天文钟只做了普通展品险，从未投保盗抢险，更不存在 3000 万理赔。
+            reactions:
+              - speaker: archivist
+                emotion: normal
+                text: 可保单明明写着 3000 万盗抢险和馆务主任报案权限。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 保单的投保金额与理赔联系人是谁？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 3000 万盗抢险，报案和理赔材料由馆务主任贺景明提交。
+          - id: t135-s2
+            speaker: fang_zhiwei
+            witness: fang_zhiwei
+            text: 远岬钟表收藏会只是正常展览交流，没有向任何人支付 1200 万，也没有 300 万定金。
+            reactions:
+              - speaker: archivist
+                emotion: shock
+                text: 可合同、汇款单和木箱面单都写着收藏会。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 300 万定金进了哪个账户？
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: sweat
+                text: 贺景明表弟的账户，附言“钟表展品首期”。
+          - id: t135-s3
+            speaker: archivist
+            witness: archivist
+            text: 贺景明只是替博物馆谈合作，没有个人财务动机，卖机芯的钱会进公账。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: normal
+                text: 可合同签名是他个人，定金进的是他表弟账户。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 合同卖方与收款人分别是谁？
+              - type: dialogue
+                speaker: archivist
+                emotion: sweat
+                text: 卖方贺景明个人，300 万定金进他表弟账户……
+          - id: t135-s4
+            speaker: archivist
+            witness: archivist
+            text: 闻若谷的报告只是学术意见，不会影响机芯交易，也不影响保险。
+            reactions:
+              - speaker: fang_zhiwei
+                emotion: shock
+                text: 可合同交期定在报告公开之前，报告还要报警。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 闻若谷计划何时公开报告，报告内容会带来什么后果？
+              - type: dialogue
+                speaker: archivist
+                emotion: normal
+                text: 次晨 10:00 公开并报警、通知保险人；展柜是赝品、原机芯失踪，交易和 3000 万保险都会崩盘。
+        rules:
+          - statement: t135-s1
+            evidence: p165_insurance_claim
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 保单写明博物馆为 1897-07 原机芯投保 3000 万盗抢险，报案与理赔权限在馆务主任贺景明；电脑里还有把顾停云写成盗贼的理赔草稿。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 我重新核对，确有 3000 万盗抢险。
+          - statement: t135-s2
+            evidence: p164_sale_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 合同写明贺景明以 1200 万向远岬钟表收藏会私卖 1897-07 原机芯，300 万定金已汇入其表弟账户，交期就在明早公开鉴定前。
+              - type: dialogue
+                speaker: fang_zhiwei
+                emotion: shock
+                text: 私下成交和定金都真实存在。
+          - statement: t135-s3
+            evidence: p164_sale_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 合同卖方是贺景明个人，定金进入他表弟账户；这不是公务合作，而是把馆藏原件私卖套利。
+              - type: dialogue
+                speaker: archivist
+                text: 难怪他催着在鉴定前交到港口保税仓。
+          - statement: t135-s4
+            evidence: p166_victim_report
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 报告结论是展柜机芯为现代高仿、原机芯失踪，并写明贺景明要求改报告被拒；报告定于次晨 10:00 公开、报警并通知保险人。
+              - type: dialogue
+                speaker: fang_zhiwei
+                text: 一旦公开，1200 万私卖和 3000 万保险同时完蛋。
+      - type: testimony
+        id: t136
+        title: 钟表鉴定师乔安澜与铜字修复师石岩复审 · 真机芯鉴定
+        speaker: qiao_anlan
+        health: 5
+        consult: 木箱机芯真伪、手工锉痕可否伪造、两枚赝品工艺是否同批、1897-07 铭牌含义。
+        witnesses:
+          - id: qiao_anlan
+            name: 钟表鉴定师乔安澜
+          - id: shi_yan
+            name: 铜字修复师石岩
+        intro:
+          - type: narration
+            text: 证物台上依次摆着展柜高仿 A、储物柜高仿 B 和木箱原件；三枚机芯在显微灯下呈现截然不同的金属语言。
+        statements:
+          - id: t136-s1
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: 木箱外写“教学模型”，所以箱内机芯肯定是仿品，不能当原件。
+            reactions:
+              - speaker: shi_yan
+                emotion: normal
+                text: 可箱内钢印、手工锉齿和蓝钢游丝都是 1897 年原件特征。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 箱内机芯的编号和英文品名是什么？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: sweat
+                text: 编号 1897-07，英文品名写的是“original astronomical clock movement”。
+          - id: t136-s2
+            speaker: shi_yan
+            witness: shi_yan
+            text: 手工锉痕也能仿造，所以木箱里那枚不能排除是高仿。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: normal
+                text: 可连同蓝钢游丝卷绕痕、重量、原始钢印都与 1897 年登记吻合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告如何确认它是原件？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 手工加工、材料、钢印、重量四项全与原始登记一致，是 1897-07 真原件。
+          - id: t136-s3
+            speaker: qiao_anlan
+            witness: qiao_anlan
+            text: 展柜和储物柜两枚机芯工艺不同，以一枚真一枚假，不可能都是仿品。
+            reactions:
+              - speaker: shi_yan
+                emotion: shock
+                text: 可两枚都刻着 HZM-23-A/B，CNC 刀纹和镍铁游丝完全一样。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 两枚机芯的批次与加工特征是什么？
+              - type: dialogue
+                speaker: shi_yan
+                emotion: normal
+                text: 同批 HZM-23，同一套 CNC 刀纹与镍铁游丝，都是现代高仿。
+          - id: t136-s4
+            speaker: shi_yan
+            witness: shi_yan
+            text: 展柜和储物柜机芯都刻着 1897-07，至少其中一枚是 1897 年原机芯。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: normal
+                text: 铭牌可以复制，但齿轮刀纹和游丝材料骗不了显微镜。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告对两枚刻 1897-07 的机芯结论是什么？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 展柜 A、储物柜 B 都是高仿，仅旧夹板配假铭牌；真原件只有木箱中的一枚。
+        rules:
+          - statement: t136-s1
+            evidence: p162_original_movement
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 木箱外标只是伪装；箱内机芯有 1897 年工坊钢印、手工锉齿、蓝钢游丝，编号 1897-07，英文品名直写 original，是真原件。
+              - type: dialogue
+                speaker: qiao_anlan
+                text: 标签和内容物相反，是走私伪装。
+          - statement: t136-s2
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 联合鉴定确认木箱机芯在手工加工、蓝钢游丝、重量和原始钢印四项均与 1897 年登记吻合，是真原件；两枚赝品的材料加工完全不同。
+              - type: dialogue
+                speaker: shi_yan
+                emotion: sweat
+                text: 我确认，木箱里的是真品。
+          - statement: t136-s3
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定报告写明展柜 A 与储物柜 B 都出自 HZM-23 同一批，CNC 刀纹、螺丝槽口和镍铁游丝完全一致，均属现代高仿。
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: shock
+                text: 两枚确实同批，都是赝品。
+          - statement: t136-s4
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 两枚 1897-07 铭牌都是仿刻；报告确认展柜 A、储物柜 B 均为现代高仿，真原件仅木箱中一枚，价值 3000 万。
+              - type: dialogue
+                speaker: shi_yan
+                text: 铭牌只是旧夹板上留下的伪装。
+      - type: testimony
+        id: t137
+        title: 保安队长骆青川与门卫老赵复审 · M-01 与侧门本地备份
+        speaker: lu_qingchuan
+        health: 5
+        consult: 侧门机械锁权限、本地备份记录真伪、门禁校时、谁能 20:38 进 20:58 出。
+        witnesses:
+          - id: lu_qingchuan
+            name: 保安队长骆青川
+          - id: guard
+            name: 门卫老赵
+        intro:
+          - type: narration
+            text: 骆青川把侧门控制器存储卡插入读取器，老赵举着钥匙领用簿；20:38:52 与 20:58:10 两行记录在屏幕上闪动。
+        statements:
+          - id: t137-s1
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 侧门机械锁只有库房管理员唐瑾能开，M-01 平时也归库房管。
+            reactions:
+              - speaker: guard
+                emotion: normal
+                text: 可领用簿写的是馆务主任贺景明保管并领走。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: M-01 由谁保管，20:15 谁领走？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: sweat
+                text: 按规定由馆务主任贺景明保管，20:15 他领走，21:20 归还。
+          - id: t137-s2
+            speaker: guard
+            witness: guard
+            text: 本地存储卡那两条机械开锁记录可能是顾停云后来伪造的，不能算数。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: think
+                text: 控制器存储卡封装在锁体内，顾停云没钥匙也拆不开。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 侧门记录需要什么钥匙，控制器时间准确吗？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: normal
+                text: 必须是 M-01 原钥匙；控制器与博物馆母钟同步，误差小于一秒。
+          - id: t137-s3
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 20:38 到 20:58 之间，正门没有刷卡记录，说明工坊里根本没人。
+            reactions:
+              - speaker: guard
+                emotion: think
+                text: 可侧门开了二十分钟，正是有人从庭院进去的时间。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 同一时段行政楼与贵宾厅发生了什么？
+              - type: dialogue
+                speaker: guard
+                emotion: normal
+                text: 贺主任 20:30 离开贵宾厅，21:02 才回来，办公室到侧门只要六分钟。
+          - id: t137-s4
+            speaker: guard
+            witness: guard
+            text: 所以 M-01 可能被偷走，任何人都能开侧门杀人，不能锁定贺主任。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: shock
+                text: 可 M-01 无副本，钥匙齿面有新磨黄铜痕，雨衣上还有死者血。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 当晚谁持有 M-01，谁能在 20:38 入、20:58 出、21:02 回到贵宾厅？
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: normal
+                text: 只有贺景明……21:20 是他还的钥匙。
+        rules:
+          - statement: t137-s1
+            evidence: p159_master_key
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: M-01 是馆务主任保管的唯一机械总钥匙，齿形无副本；唐瑾只有电子卡，顾停云只有见习卡，谁都无法复制。
+              - type: dialogue
+                speaker: lu_qingchuan
+                text: 是我记错保管人了，M-01 一直由贺主任保管。
+          - statement: t137-s2
+            evidence: p157_door_audit
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 本地备份记录在锁体独立存储卡内，记录 20:38:52 机械钥匙开、20:58:10 锁；控制器与母钟同步误差小于一秒，时间不能被顾停云篡改。
+              - type: dialogue
+                speaker: guard
+                emotion: sweat
+                text: 时间没错，记录也不是伪造。
+          - statement: t137-s3
+            evidence: p167_vip_room_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 20:38—20:58 正门无人刷卡，但侧门开了二十分钟；贺景明 20:30 离开贵宾厅、21:02 才回，办公室到侧门六分钟，空档完全覆盖。
+              - type: dialogue
+                speaker: guard
+                text: 他从庭院侧门进出，正门当然没记录。
+          - statement: t137-s4
+            evidence: p159_master_key
+            turnabout: A74
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！M-01 没有副本，当晚由贺景明 20:15 领走、21:20 归还；钥匙齿面有新磨黄铜痕，侧门本地记录 20:38:52 开、20:58:10 锁；他的雨衣袖口内侧有死者血迹与钟油。能在 20:38 入、20:58 出、21:02 回到贵宾厅的只有贺景明！
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: shock
+                text: 钥匙、侧门记录、雨衣血迹和 32 分钟空档，全部指向贺主任！
+              - type: dialogue
+                speaker: guard
+                emotion: shock
+                text: 我们守着正门，却让他从庭院侧门来去无踪。
+      - type: testimony
+        id: t138
+        title: 法医韩青与保安队长骆青川复审 · 20:40 死亡窗口
+        speaker: medical
+        health: 5
+        consult: 死亡时间是否可能晚于 21:05、环形伤击打次数、是否有自卫伤、顾停云发现尸体时间。
+        witnesses:
+          - id: medical
+            name: 法医韩青
+          - id: lu_qingchuan
+            name: 保安队长骆青川
+        intro:
+          - type: narration
+            text: 韩青把尸检时间轴投在庭上，骆青川拿着 21:05—21:10 的出警记录；两个时间点在屏幕上相隔二十五分钟。
+        statements:
+          - id: t138-s1
+            speaker: medical
+            witness: medical
+            text: 死亡窗口也可能延到 21:05 以后，顾停云入室时闻若谷或许还活着。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: normal
+                text: 可尸温、尸斑和胃内容都集中在 20:15—20:55。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 最可能死亡时间是什么时候？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 20:40；21:05 已超过尸检窗口，不可能还活着。
+          - id: t138-s2
+            speaker: medical
+            witness: medical
+            text: 环形伤可能是两次击打造成，顾停云 21:05 后补了第二击。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: shock
+                text: 可尸检写明单次重击、无第二次击打。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 伤口有几处、生活反应如何？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 只有一处环形凹陷，外环大片生活性出血，中心完好；一次重击后立即失去意识，无第二次击打。
+          - id: t138-s3
+            speaker: lu_qingchuan
+            witness: lu_qingchuan
+            text: 也许闻若谷自己摔倒撞上空心摆锤，顾停云只是事后移尸。
+            reactions:
+              - speaker: medical
+                emotion: normal
+                text: 后枕环形伤需要高举重击，现场无摔倒条件，也无防卫伤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 现场摆架位置与血迹分布说明什么？
+              - type: dialogue
+                speaker: medical
+                emotion: normal
+                text: 死者俯卧修复台与校准摆之间，血迹集中，无拖动痕迹，是原地遇袭。
+          - id: t138-s4
+            speaker: medical
+            witness: medical
+            text: 所以顾停云 21:05 入室时闻若谷刚死，三分钟内行凶仍有可能。
+            reactions:
+              - speaker: lu_qingchuan
+                emotion: normal
+                text: 可 21:05 距 20:40 已二十五分钟，顾停云 21:08 发现、21:10 报警。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检窗口与顾停云入室时间相差多久？
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 最可能 20:40 死亡，顾停云 21:05:12 才刷卡，相差二十五分钟。
+        rules:
+          - statement: t138-s1
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检报告结合尸温、尸斑指压不褪色与胃内容排空，确定死亡窗口 20:15—20:55、最可能 20:40；21:05 时闻若谷已死亡约二十五分钟。
+              - type: dialogue
+                speaker: medical
+                emotion: sweat
+                text: 我确认，21:05 已超出死亡窗口。
+          - statement: t138-s2
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检确认只有一处环形凹陷成伤，外环大片生活性出血，单次重击后立即失去意识，不存在第二次击打。
+              - type: dialogue
+                speaker: medical
+                text: 21:05 后再补击不可能留下这种生活反应。
+          - statement: t138-s3
+            evidence: p153_workshop_scene
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 现场照片显示闻若谷俯卧在修复台与校准摆之间，无拖动痕迹、无防卫伤；伤口外环出血中心完好，不是摔倒能形成。
+              - type: dialogue
+                speaker: lu_qingchuan
+                emotion: sweat
+                text: 现场确实不像意外摔倒。
+          - statement: t138-s4
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 死亡最可能 20:40，顾停云 21:05:12 入室，相差二十五分钟；他 21:08 发现、21:10 报警，三分钟行凶说法与尸检完全冲突。
+              - type: dialogue
+                speaker: medical
+                text: 时间上不可能是顾停云。
+      - type: testimony
+        id: t139
+        title: 修复学徒顾停云与库房管理员唐瑾复审 · 储物柜与栽赃
+        speaker: gu_tingyun
+        health: 5
+        consult: 储物柜机芯来源、备用钥匙封套、实心配重与空心摆锤、顾停云为何被选中顶罪。
+        witnesses:
+          - id: gu_tingyun
+            name: 修复学徒顾停云
+          - id: tang_jin
+            name: 库房管理员唐瑾
+        intro:
+          - type: narration
+            text: 顾停云把储物柜钥匙放在台前，唐瑾拿着被刀片割开的备用钥匙封套；封套上的馆务办公室印章清晰可见。
+        statements:
+          - id: t139-s1
+            speaker: gu_tingyun
+            witness: gu_tingyun
+            text: 储物柜里的机芯我从没见过，备用钥匙一直在我身上，我不知道它怎么进去的。
+            reactions:
+              - speaker: tang_jin
+                emotion: think
+                text: 可你连见过那枚机芯都不承认，柜子备用钥匙封套还被割了。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 你见过那枚刻 1897-07 的机芯吗？
+              - type: dialogue
+                speaker: gu_tingyun
+                emotion: sad
+                text: 从没见过；我柜里只有工装和笔记本，备用钥匙一直封在馆务办公室。
+          - id: t139-s2
+            speaker: tang_jin
+            witness: tang_jin
+            text: 储物柜备用钥匙只有顾停云能拿，封套不可能被别人打开。
+            reactions:
+              - speaker: gu_tingyun
+                emotion: shock
+                text: 备用封套上盖的是馆务主任办公室印章，20:15 盘点前已被割开。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 备用钥匙封套由谁封存，何时发现被割开？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: sweat
+                text: 由馆务办公室封存；20:15 贺主任说盘点前检查时就已割开。
+          - id: t139-s3
+            speaker: tang_jin
+            witness: tang_jin
+            text: 顾停云为偷真机芯，先把高仿放进储物柜，再把自己伪装成被栽赃。
+            reactions:
+              - speaker: gu_tingyun
+                emotion: angry
+                text: 储物柜里那枚也是 HZM-23 高仿，真原件在贺主任办公室！
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜机芯与展柜机芯的鉴定结果分别是什么？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: shock
+                text: 两枚都是 HZM-23 现代高仿，真原件 1897-07 在贺主任办公室木箱里。
+          - id: t139-s4
+            speaker: gu_tingyun
+            witness: gu_tingyun
+            text: 我工具袋里的实心配重确实沾了闻师傅的血，我无法解释，可能我真的是凶手。
+            reactions:
+              - speaker: tang_jin
+                emotion: shock
+                text: 可法医说真正凶器是空心摆锤，实心配重根本打不出环形伤。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 配重上的指纹与伤口形态说明什么？
+              - type: dialogue
+                speaker: tang_jin
+                emotion: normal
+                text: 指纹是顾停云日常校准留下，血是后来抹上；伤口吻合的是空心摆锤。
+        rules:
+          - statement: t139-s1
+            evidence: p161_locker_replica
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜机芯刻 HZM-23-B，与展柜高仿 A 同批，属于被放进柜中的栽赃物；顾停云从未见过它。
+              - type: dialogue
+                speaker: gu_tingyun
+                emotion: sad
+                text: 我真的从没见过那枚机芯。
+          - statement: t139-s2
+            evidence: p168_key_inventory_log
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 储物柜备用钥匙封套原由馆务主任办公室封存，20:15 盘点前已被刀片割开，封套后由贺景明交回；顾停云只有自己的随身钥匙。
+              - type: dialogue
+                speaker: tang_jin
+                text: 封套印章确实是馆务办公室的，备用钥匙早被人动过。
+          - statement: t139-s3
+            evidence: p163_movement_appraisal
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 鉴定确认储物柜 B 与展柜 A 均为 HZM-23 现代高仿，真原件 1897-07 藏在贺景明办公室木箱里；不存在顾停云用赝品换真品。
+              - type: dialogue
+                speaker: tang_jin
+                emotion: shock
+                text: 两枚都是假货，真品在贺主任办公室。
+          - statement: t139-s4
+            evidence: p155_pendulum_compare
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 实心配重直径 4.8 厘米、无孔，打不出中心 1.1 厘米完好的环形伤；配重指纹是日常校准留下，血迹是凶手抹上去的。
+              - type: dialogue
+                speaker: gu_tingyun
+                text: 所以配重只是替空心摆锤顶罪的假凶器。
+      - type: testimony
+        id: t140
+        title: 馆务主任贺景明终审对质 · 空心摆锤与子夜钟真相
+        speaker: he_jingming
+        health: 5
+        consult: 贺景明 20:38—20:58 行踪、机械钥匙、雨衣血迹、私卖合同与保险、闻若谷报告、全案闭环。
+        witnesses:
+          - id: he_jingming
+            name: 馆务主任贺景明
+          - id: qiao_anlan
+            name: 钟表鉴定师乔安澜
+        intro:
+          - type: narration
+            text: 贺景明第三次站上证人席，额角见汗；证物台上并排摆着 M-01 钥匙、空心摆锤、雨衣、真机芯木箱、合同与闻若谷报告。
+        statements:
+          - id: t140-s1
+            speaker: he_jingming
+            witness: he_jingming
+            text: 20:38 到 20:58 我一直在办公室，侧门记录和钥匙磨损都是巧合，不能证明我进工坊。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: shock
+                text: 可钥匙领用、侧门记录、雨衣血迹和 32 分钟空档全部闭合。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:30 离开贵宾厅后，你 32 分钟在哪里？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 我……在办公室……也许出去了一下。
+          - id: t140-s2
+            speaker: he_jingming
+            witness: he_jingming
+            text: 真机芯是顾停云偷偷藏进我办公室木箱里的，合同和保险我都不知情。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: angry
+                text: 可合同上有你的亲笔签名和私人印章，定金进了你表弟账户。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 合同买方、成交价与交期是什么？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 远岬钟表收藏会，1200 万，交期在闻若谷次晨公开鉴定前。
+          - id: t140-s3
+            speaker: he_jingming
+            witness: he_jingming
+            text: 闻若谷是 21:05 之后才被顾停云杀死，我就算进过工坊也没杀人。
+            reactions:
+              - speaker: qiao_anlan
+                emotion: shock
+                text: 可尸检死亡窗口最可能 20:40。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡窗口与顾停云刷卡时间是什么关系？
+              - type: dialogue
+                speaker: qiao_anlan
+                emotion: normal
+                text: 最可能 20:40 遇害，顾停云 21:05:12 才入室，已死亡二十五分钟。
+          - id: t140-s4
+            speaker: he_jingming
+            witness: he_jingming
+            text: 你们没有直接证据证明 20:40 那一击是我打的！空心摆锤上没有我的指纹，顾停云才是唯一进过工坊的人！
+            reactions:
+              - speaker: qiao_anlan
+                emotion: shock
+                text: 空心摆锤外壁被擦净，但孔内血迹、M-01、雨衣、合同和报告全指向他。
+            press:
+              - type: dialogue
+                speaker: suye
+                text: 20:40 前后，谁持有 M-01、谁穿沾血雨衣、谁有 1200 万与 3000 万动机？
+              - type: dialogue
+                speaker: he_jingming
+                emotion: angry
+                text: 我……我只是想赶在鉴定前把机芯送走！我没想杀他！
+        rules:
+          - statement: t140-s1
+            evidence: p158_raincoat_trace
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 你声称一直在办公室，但雨衣袖口内侧有未干涸的死者血迹与 T-07 钟油，鞋底有庭院湿泥和黄铜屑；侧门 20:38:52—20:58:10 正由你领走的 M-01 开启。
+              - type: dialogue
+                speaker: qiao_anlan
+                text: 办公室到工坊六分钟，32 分钟足够往返杀人。
+          - statement: t140-s2
+            evidence: p164_sale_contract
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 合同卖方是你个人、买方是远岬钟表收藏会，成交 1200 万，300 万定金进你表弟账户；交期特意赶在闻若谷公开鉴定前，顾停云根本不知情。
+              - type: dialogue
+                speaker: he_jingming
+                emotion: sweat
+                text: 合同……是我签的。
+          - statement: t140-s3
+            evidence: p154_autopsy_ring
+            reply:
+              - type: dialogue
+                speaker: suye
+                text: 尸检死亡窗口 20:15—20:55、最可能 20:40；顾停云 21:05:12 才刷卡入室，21:08 发现、21:10 报警，闻若谷早已死亡。
+              - type: dialogue
+                speaker: qiao_anlan
+                text: 21:05 之后的顾停云不可能是凶手。
+          - statement: t140-s4
+            evidence: p156_hollow_bob_trace
+            turnabout: A75
+            reply:
+              - type: dialogue
+                speaker: suye
+                fx: objection
+                text: 异议！你 20:15 领走 M-01 与展柜钥匙，20:30 离开贵宾厅，20:38:52 用 M-01 开侧门潜入旧工坊；20:40 闻若谷拿出揭假报告，你用 T-07 空心摆锤击碎他的后枕，擦净外壁挂回原处，再把血抹到顾停云的实心配重上！
+              - type: dialogue
+                speaker: suye
+                text: 20:58:10 你锁门回办公室，21:02 回到贵宾厅，21:20 归还钥匙；你把真机芯藏进待运木箱，准备私卖 1200 万并骗 3000 万盗抢险，把 21:05 才进门的顾停云推成替罪羊！
+              - type: breakdown
+                speaker: he_jingming
+                text: 我算了钥匙、算了盘点、算了 21:05 的刷卡……却没算到空心摆锤孔里擦不到血，也没算到雨衣和鞋底会把我带回那间工坊！
+              - type: dialogue
+                speaker: judge
+                text: 环形伤、空心摆锤内螺纹血迹、侧门本地记录、M-01 钥匙领用、雨衣血迹、真机芯木箱、合同保险与死亡时间完全吻合，记录在案。
+      - type: dialogue
+        speaker: suye
+        text: 审判长，辩护方请求进行终局辩论。十五名钟表评议员仍被“顾停云 21:05 入室用实心配重杀人、两枚刻 1897-07 机芯一真一假、贺景明整晚在办公室”的检方摘要误导，请让每一票重新面对证据。
+      - type: dialogue
+        speaker: judge
+        text: 准许。本次海雾钟表评议会共十五票，请辩护方开始终局辩论。
+      - type: mechanism
+        id: m_c15_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】十五名钟表评议员仍相信“实心配重砸死闻若谷、顾停云 21:05 行凶、贺景明一直在办公室”。指出五组矛盾，翻转全部 15 票。
+        votes: 15
+        consult: 五组矛盾：环形伤与空心摆锤、20:40 死亡窗口与 21:05 刷卡、两枚赝品与木箱真机芯、1200 万私卖与 3000 万保险、M-01 机械钥匙与雨衣血迹。
+        rounds:
+          - prompt: 第一组矛盾：闻若谷后枕的环形伤，是实心配重还是空心摆锤造成？
+            correct:
+              - c15_d1
+            votes: 3
+            targets:
+              - id: c15_d1
+                name: T-07 空心摆锤：外径 5.2、中心孔径 1.1，内螺纹检出死者血迹与钟油；实心配重直径 4.8 无孔，打不出中心完好的环形伤
+                desc: 尸检环形伤 + 摆锤比对 + 内螺纹血迹
+              - id: c15_d2
+                name: 顾停云工具袋里的实心黄铜配重：直径 4.8，沾血且有他的指纹
+                desc: 实心圆面只能形成完整圆形凹陷
+              - id: c15_d3
+                name: 闻若谷自己摔倒撞上校准摆锤
+                desc: 后枕环形伤、无防卫伤、无拖动痕迹，不符
+            success:
+              - type: narration
+                text: 翻转 3 票：真凶器是 T-07 空心摆锤；凶手擦净外壁挂回原处，孔内血迹无法擦除，实心配重只是被抹血栽赃。
+          - prompt: 第二组矛盾：顾停云 21:05 刷卡入室时，闻若谷是否还活着？
+            correct:
+              - c15_d4
+            votes: 3
+            targets:
+              - id: c15_d4
+                name: 最可能 20:40 已遇害：死亡窗口 20:15—20:55；顾停云 21:05:12 才刷卡，21:08 发现、21:10 报警
+                desc: 尸检死亡窗口 + 正门电子记录 + 报警时间
+              - id: c15_d5
+                name: 21:05 入室后三分钟内用配重行凶
+                desc: 与死亡窗口、环形伤、报警时间冲突
+              - id: c15_d6
+                name: 21:05 时还活着，之后才被空心摆锤击中
+                desc: 与 20:15—20:55 死亡窗口冲突
+            success:
+              - type: narration
+                text: 翻转 3 票：闻若谷最可能 20:40 死亡；顾停云 21:05 入室时已死亡约二十五分钟，三分钟行凶不成立。
+          - prompt: 第三组矛盾：展柜与储物柜的两枚“1897-07”机芯，哪一枚是真原件？
+            correct:
+              - c15_d7
+            votes: 3
+            targets:
+              - id: c15_d7
+                name: 两枚都是 HZM-23 同批现代高仿；真 1897-07 原机芯藏在贺景明办公室待运木箱，收件方为远岬钟表收藏会
+                desc: 展柜 A、储物柜 B 均 CNC 高仿；木箱原件手工锉齿蓝钢游丝
+              - id: c15_d8
+                name: 展柜里是赝品，顾停云储物柜里那枚是换出来的真原件
+                desc: 储物柜机芯刻 HZM-23-B，与展柜同批高仿
+              - id: c15_d9
+                name: 木箱标“教学模型”，里面机芯也是仿品
+                desc: 箱内为 1897-07 原件，英文品名 original
+            success:
+              - type: narration
+                text: 翻转 3 票：展柜 A 与储物柜 B 都是 HZM-23 高仿，所谓“顾停云调包”不成立；真原件藏在贺景明办公室待运木箱。
+          - prompt: 第四组矛盾：贺景明有没有私卖与骗保的动机，闻若谷的报告为何必须消失？
+            correct:
+              - c15_d10
+            votes: 3
+            targets:
+              - id: c15_d10
+                name: 贺景明私卖 1897-07 原机芯成交 1200 万、定金 300 万入表弟账户；又图谋 3000 万盗抢险；闻若谷定于次晨公开揭假并报警
+                desc: 买卖合同 + 保险单 + 理赔草稿 + 闻若谷报告
+              - id: c15_d11
+                name: 贺景明只是正常公务合作，没有个人获利
+                desc: 合同卖方为个人、定金进表弟账户，与公务无关
+              - id: c15_d12
+                name: 闻若谷报告只是学术争论，不影响交易与保险
+                desc: 合同交期赶在报告公开前，公开即报警
+            success:
+              - type: narration
+                text: 翻转 3 票：私卖合同、300 万定金、3000 万保险与揭假报告构成完整动机，闻若谷必须在次晨发布会前消失。
+          - prompt: 第五组矛盾：谁能在 20:38—20:58 进入工坊，并在 21:02 回到贵宾厅？
+            correct:
+              - c15_d13
+            votes: 3
+            targets:
+              - id: c15_d13
+                name: 贺景明：20:15 领走唯一 M-01，20:30 离贵宾厅，侧门本地记录 20:38:52 开、20:58:10 锁，雨衣有死者血与钟油，21:02 回贵宾厅、21:20 还钥匙
+                desc: 钥匙领用 + 侧门备份 + 雨衣鞋底 + 贵宾厅空档
+              - id: c15_d14
+                name: 顾停云：提前偷钥匙开侧门，21:05 再刷卡伪装发现尸体
+                desc: 无 M-01 权限，21:05 前无机械开锁钥匙，死亡窗口已排除
+              - id: c15_d15
+                name: 唐瑾：借盘点之便拿钥匙进工坊
+                desc: M-01 当晚仅贺景明领用，侧门记录在其持钥匙期间
+            success:
+              - type: narration
+                text: 翻转 3 票：钥匙、侧门记录、雨衣血迹鞋底、贵宾厅空档完整锁定贺景明；顾停云 21:05 才入室发现尸体，无罪。
+        success:
+          - type: narration
+            text: 十五票全部翻转。钟表评议席上，十五份删去环形伤、空心摆锤孔内血迹、侧门本地记录与木箱证据的检方摘要被依次合上；子夜钟的真相终于归真。
+      - type: verdict
+        result: not_guilty
+        title: 顾停云无罪，贺景明故意杀人、倒卖馆藏文物、保险诈骗未遂并案追诉
+        text: 本庭宣判：一、被告顾停云无罪，当庭释放；二、贺景明犯故意杀人罪、倒卖馆藏文物罪、职务侵占罪、保险诈骗罪，移交检察机关并案追诉，撤销馆务主任职务；三、追缴其私卖 1897-07 原机芯定金 300 万元，终止与远岬钟表收藏会合同，3000 万保险理赔申请作废；四、1897-07 真机芯归还钟表博物馆，展柜与储物柜两枚 HZM-23 高仿封存为证物，馆方依闻若谷报告恢复真实馆藏说明并公开致歉。
+      - type: dialogue
+        speaker: judge
+        fx: gavel
+        text: 钟表可以倒拨，指针可以伪装，但摆锤中心孔里的血会留下，机械锁的本地记录也会记住每一次开合。用学徒的指纹和一只实心配重换来的子夜钟声，终究只是空响。闭庭。
+      - type: dialogue
+        speaker: he_jingming
+        emotion: shock
+        text: 我算准了盘点、钥匙、刷卡时间，甚至算到把血抹在配重上……却没算到空心摆锤孔里擦不到血，也没算到雨衣和鞋底会替我留下路。
+      - type: dialogue
+        speaker: yanduo
+        fx: shock
+        text: 检方撤回对顾停云的起诉。我们只盯着 21:05 的正门刷卡和那只沾血配重，却漏掉了 20:38 的机械钥匙与摆锤内孔……这次是我输了。
+      - type: dialogue
+        speaker: gu_tingyun
+        emotion: sad
+        text: 我只想给闻师傅送一只修好的摆轮游丝，却在工坊里看见他倒在血中……谢谢你，苏律师。
+      - type: dialogue
+        speaker: suye
+        text: 你没有偷机芯，也没有杀老师；你只是在错误的时间推开了正确的门。子夜钟该记住的不是假货和合同，而是闻若谷留下的鉴定报告，以及每一个替真相校准时间的人。
+      - type: goto
         scene: epilogue
 
   - id: epilogue
-    title: 尾声 · 百年第一声归真后的清晨
+    title: 尾声 · 子夜钟归真后的清晨
     music: victory
     background: bellroom
-    day: 37
+    day: 41
     location: 钟楼 · 清晨
     steps:
       - type: narration
@@ -19357,7 +22020,7 @@ scenes:
         text: 苏律师，周叔说过，钟停了不可怕，可怕的是有人假装它还在响。现在连倒走的钟针，也终于只走自己的时间了。
       - type: dialogue
         speaker: suye
-        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟、零点被偷换的十二响、闰日锤下的两处伤，还有 40°C 修复室里不变形的“百年第一声”，每一记回声都找到了源头。
+        text: 旧案、假钟、机芯、伪证链、十二票、第十钟、倒走的潮汐钟、零点被偷换的十二响、闰日锤下的两处伤、40°C 修复室里不变形的“百年第一声”，还有雨夜工坊里藏血的空心摆锤，每一记回声都找到了源头。
       - type: dialogue
         speaker: archivist
         text: 初代契约、双层钟铭、裴审计官的防水记录器和许青岚的拓片，会一起收进档案室；岑鹤年总监的录音笔、第十二响凸轮、22:17 彩排带与季衡 23:06 鉴定通告也会归零归档。
@@ -19406,9 +22069,18 @@ scenes:
       - type: dialogue
         speaker: suye
         text: 尸体会记住室温，蜡筒会记住材质，手机也会记住每一次改温。用百年赝品换来的第一声，最后只留下了空响。
+      - type: dialogue
+        speaker: gu_tingyun
+        text: 苏律师，我把闻师傅的报告、M-01 钥匙和 1897-07 真机芯一起交回了博物馆。以后每一次校摆，我都会先看清接触面，也看清站在旁边的人。
+      - type: dialogue
+        speaker: qiao_anlan
+        text: 十五票翻转后，钟表评议会把所有 HZM-23 高仿与私卖合同都编进了反面教材。子夜钟重新走时，再没有人能用一只配重和一纸保险单偷走它的声音。
+      - type: dialogue
+        speaker: suye
+        text: 表盘可以倒拨，谎言可以擦净外壁，但中心孔里的血、机械锁的本地记录、雨衣内侧的痕迹都会记得真相。子夜钟归位，顾停云的自由也归位。
       - type: narration
-        text: —— 剧情线 A《钟塔回声》第一至十四章 完 ——
+        text: —— 剧情线 A《钟塔回声》第一至十五章 完 ——
       - type: end
         title: 钟塔回声 · 完
         ending: true_end
-        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。第十三章，史料部主任秦疏为掩盖仿铸第 366 齿闰日凸轮、套取 400 万修复基金与私铸 2800 枚纪念章，23:20 用十三齿锁轮击杀历钟馆长季衡，23:22 拔掉闰日锤保险销并移尸锤下，让 00:00 真第十三响只留下死后压痕；两处伤情、停摆怀表 23:20:14、死者记忆重建、石青编目手套纤维与十三票最终辩论还原全程，俞舟无罪，原铸闰日凸轮归还天历钟。第十四章，钟楼文化基金会理事长邵文渊为掩盖“百年第一声”实为环氧树脂赝品、套取 600 万修复基金与 1926 套复刻蜡筒预售款 1155.6 万，21:20 从货梯进入蜡筒修复室，21:40 用黄铜音叉握柄击杀总编纂钟叙白并擦净握柄，21:44 用本人手机令牌远程把修复室升至 40°C 拖慢尸冷、伪造 22:00—22:40 死亡时间，把 22:42 入室的见习编目员叶清禾推成替罪羊；尸温修正、树脂材质与 50Hz 市电哼声、货梯与手机令牌日志、十四票终局辩论还原全程，叶清禾无罪，赝品撤展、基金与预售款追缴。剧情线 A《钟塔回声》第一至十四章 完。
+        text: 清晨的钟声重新响起。旧案重审，白川彻与顾承业获罪；第五页复写纸被收进法院档案室，钟楼旧翼开始重建。铁胎假钟、融冰延时、伪证链与证物库案相继审结，闻守时的原装摆陀与乔振的五感记录归还钟楼。钟楼重建夜，温书禾用试钟定时器在 21:30 释放配重、杀害特派复核官宋知行，并将沈青引来当替罪羊；死者记忆重建与十五票最终辩论还原全程。第十一章，纪怀霜为掩盖纪氏基金会伪造“纪氏捐建”钟铭、侵占海雾渔会公产并申领 800 万修缮基金的真相，在潮汐钟室用钟铭压条击杀遗产审计官裴晚舟，再预设 22:58 虹吸放水伪装溺亡；倒走的潮汐钟、双层原铭、死者感官重建与九票最终辩论还原全程，顾南星无罪，原铭归还渔会后代。第十二章，守夜礼总务舒篱为掩盖“篱声文化”骗取 300 万钟声版权费与 120 万虚报布置费，在钟室用校音锤击杀守夜礼总监岑鹤年，拆走第十二响凸轮并切换 22:17 彩排带伪造零点十二响；死者记忆重建、广播频谱、白手套纤维与十二票最终辩论还原全程，阮桐无罪，百年钟声归还钟楼。第十三章，史料部主任秦疏为掩盖仿铸第 366 齿闰日凸轮、套取 400 万修复基金与私铸 2800 枚纪念章，23:20 用十三齿锁轮击杀历钟馆长季衡，23:22 拔掉闰日锤保险销并移尸锤下，让 00:00 真第十三响只留下死后压痕；两处伤情、停摆怀表 23:20:14、死者记忆重建、石青编目手套纤维与十三票最终辩论还原全程，俞舟无罪，原铸闰日凸轮归还天历钟。第十四章，钟楼文化基金会理事长邵文渊为掩盖“百年第一声”实为环氧树脂赝品、套取 600 万修复基金与 1926 套复刻蜡筒预售款 1155.6 万，21:20 从货梯进入蜡筒修复室，21:40 用黄铜音叉握柄击杀总编纂钟叙白并擦净握柄，21:44 用本人手机令牌远程把修复室升至 40°C 拖慢尸冷、伪造 22:00—22:40 死亡时间，把 22:42 入室的见习编目员叶清禾推成替罪羊；尸温修正、树脂材质与 50Hz 市电哼声、货梯与手机令牌日志、十四票终局辩论还原全程，叶清禾无罪，赝品撤展、基金与预售款追缴。第十五章，钟表博物馆馆务主任贺景明私换“子夜天文钟”1897-07 原机芯，以 1200 万私卖并图谋 3000 万盗抢险；闻若谷鉴定揭假后，贺景明 20:38 用 M-01 机械总钥匙开侧门潜入旧工坊，20:40 用 T-07 空心摆锤击杀闻若谷，擦净外壁挂回校准摆，再把血抹到学徒顾停云的实心配重上栽赃，21:02 返回贵宾厅；环形伤尺寸、内螺纹血迹、两枚同批 HZM-23 高仿、办公室木箱真机芯、私卖合同、保险草稿、侧门本地记录、雨衣血迹与十五票终局辩论还原全程，顾停云无罪，真机芯归还，赝品封存。剧情线 A《钟塔回声》第一至十五章 完。

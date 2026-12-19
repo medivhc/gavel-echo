@@ -4592,6 +4592,10 @@ scenes:
                 text: 发送人陈静默，收件人段思育，主题“按要求修改”。落款时间晚于邮件确认，说明笔录在落款后仍被修改。
               - type: add_evidence
                 evidence: p57_email_chain
+              - type: add_profile
+                profile: chen_jingmo
+              - type: add_profile
+                profile: duan_siyu
               - type: dialogue
                 speaker: archivist
                 text: 书记员 certified copy 入库时间为 23:10，晚于落款 22:40，入库人员签名也是陈静默。
@@ -4621,8 +4625,13 @@ scenes:
               - type: dialogue
                 speaker: suye
                 text: 与庭审录音转写对照，入库版本缺第 9、19 页，说明入库前笔录已被二次修改。
+              - type: dialogue
+                speaker: archivist
+                text: 档案袋里还夹着段思育 22:50 提交的回避申请书，要求苏叶回避，已被驳回。
               - type: add_evidence
                 evidence: p61_notary_archive
+              - type: add_evidence
+                evidence: p60_recusal_motion
           - id: plan
             name: 交叉质证提纲
             desc: 苏叶的交叉质证提纲，列出八处笔录与录音不一致。

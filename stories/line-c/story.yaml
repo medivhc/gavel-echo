@@ -1,8 +1,8 @@
 # =============================================================================
 # gavel-echo · 剧情线 C《法槌回声：荒诞喜剧线》
-# 十四章 · 70 反转（20 主反转 + 第五至十四章各 5 反转）
+# 十五章 · 75 反转（20 主反转 + 第五至十五章各 5 反转）
 # -----------------------------------------------------------------------------
-# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十三章为完整台本：
+# 对齐 stories/schema.yaml v1；前四章为可校验的大纲骨架，第五至十四章为完整台本：
 # 调查段、两日法庭、机制交互、证言与反转触发齐备。
 #
 # 反转 ID：C-R01 ~ C-R20 为主反转，C-R21 ~ C-R25 为第五章，C-R26 ~ C-R30 为第六章，
@@ -10,9 +10,10 @@
 # C-R46 ~ C-R50 为第十章终局审判，C-R51 ~ C-R55 为第十一章收束卷，C-R56 ~ C-R60 为第十二章终局卷，
 # C-R61 ~ C-R65 为第十三章盲审复诵庭卷（章级反转 C-R65）；
 # C-R66 ~ C-R70 为第十四章无讼调解卷（章级反转 C-R70）；
-# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70 条 level=chapter。
+# C-R71 ~ C-R75 为第十五章云遗嘱卷（章级反转 C-R75）；
+# 第 5/10/15/20/25/30/35/40/45/50/55/60/65/70/75 条 level=chapter。
 # 公平原则：每个反转的伏笔都在玩家可调查的场景或可获得的证物中出现过；
-# 终章 C-R20 及第五至第十四章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60/C-R65/C-R70 的 hintRefs 回收前文关键伏笔。
+# 终章 C-R20 及第五至第十五章章级反转 C-R25/C-R30/C-R35/C-R40/C-R45/C-R50/C-R55/C-R60/C-R65/C-R70/C-R75 的 hintRefs 回收前文关键伏笔。
 # =============================================================================
 
 meta:
@@ -22,16 +23,16 @@ meta:
   chapter: 1
   line: C
   author: W-04
-  version: 11
+  version: 12
   start: c1_investigation
   textSpeed: normal
   synopsis: >-
     在把庭审当综艺直播的回音市，新人律师麦秆专接“不可能的荒唐案”。
     她靠一张发票、一只复读鹦鹉和 0.8 秒的法槌回声，拆穿一个又一个笑到离谱的真相；
     最后发现，最大的荒诞不是案件，而是把法庭变成节目的那座城市。
-    本文件为 70 反转大纲，十四章结构：会说话的死者 / 月亮失窃案 /
+    本文件为 75 反转大纲，十五章结构：会说话的死者 / 月亮失窃案 /
     十二个陪审员 / 审判荒诞 / 退票大作战 / 五星法庭 / 零点八秒的呼吸 / 执照复审 / 证据图鉴 /
-    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭 / 无讼调解（第五至十四章含完整调查与两日庭审台本）。
+    最后一次返场的谢幕 / 零点八秒之后 / 切片交易所 / 盲审复诵庭 / 无讼调解 / 云遗嘱（第五至十五章含完整调查与两日庭审台本）。
 
 characters:
   - id: maigan
@@ -321,6 +322,31 @@ characters:
     side: center
     art: { kind: portrait, palette: amber, seed: 3053, hair: bun, outfit: "#6a4a35", accent: "#ffe0b8", accessory: ribbon }
     aliases: [郝婆婆, 社区调解员, 银牌调解员]
+
+  - id: zhongci
+    name: 钟辞
+    color: "#3f5f7a"
+    side: center
+    art: { kind: portrait, palette: steel, seed: 3054, hair: short, outfit: "#2f4a5a", accent: "#e8d6a8", accessory: glasses }
+    aliases: [云端遗嘱库主任, 首席见证官钟辞, 死者钟辞]
+  - id: lengyan
+    name: 冷言
+    color: "#6b2f4a"
+    side: right
+    art: { kind: portrait, palette: burgundy, seed: 3055, hair: short, outfit: "#3a2b3f", accent: "#f0c95a", accessory: glasses }
+    aliases: [终言科技CEO, 冷总, 一键传家创始人]
+  - id: jiyu
+    name: 纪语
+    color: "#3f8a7a"
+    side: left
+    art: { kind: portrait, palette: teal, seed: 3056, hair: bob, outfit: "#2f5a52", accent: "#d6f0e6", accessory: earring }
+    aliases: [云端见证员, 见证员纪语]
+  - id: liuyi
+    name: 柳姨
+    color: "#b07a3f"
+    side: center
+    art: { kind: portrait, palette: amber, seed: 3057, hair: bun, outfit: "#7a4a35", accent: "#ffe0b8", accessory: ribbon }
+    aliases: [柳阿姨, 钟家保姆, 钟辞家的柳姨]
 
 backgrounds:
   - id: bg_c1_dressing
@@ -2799,6 +2825,202 @@ evidence:
     art: { kind: document, palette: steel, seed: 665 }
     tags: [document, evidence]
 
+  - id: c15_case_petition
+    name: 钟辞死亡案调查申请书
+    desc: 小柯与麦秆提交的申请书：云端遗嘱库主任钟辞倒在 3 号见证舱，初检称“突发心梗”，死前留言“若我出事，别念遗嘱，查第 0 号”。
+    detail: >-
+      《钟辞死亡案调查申请书》：申请人小柯、麦秆，请求对回声市云端遗嘱库首席见证官钟辞之死
+      及“云遗嘱·一键传家”自动见证系统启动调查。附页写明：4 月 6 日 23:40 保安发现钟辞倒在 3 号见证舱，
+      官方初检称“突发心梗”。钟辞 22:40 给小柯的最后一条消息：“若我出事，别念遗嘱，查第 0 号。”
+    art: { kind: document, palette: steel, seed: 666 }
+    tags: [document, motive]
+  - id: c15_will_registry
+    name: 云端遗嘱登记册
+    desc: 13 份正常遗嘱之外多出“第 0 号：立遗嘱人钟辞”，签署时间 22:40，系统生成时间却是 23:36:50。
+    detail: >-
+      《云端遗嘱库登记册》：正常编号第 1—13 号，均为市民本人现场确认；最上方多出一行
+      “第 0 号·立遗嘱人钟辞·见证人老K、王老板·签署时间 22:40·状态已存证”。
+      页脚系统水印显示“生成时间 23:36:50”，语音来源栏标注“4 月 1 日校准样本与体验用户采样拼接”。
+      备注栏：“见证人签名复制自第 3 号、第 7 号体验遗嘱，非本人现场签署。”
+    art: { kind: register, palette: amber, seed: 667 }
+    tags: [document, evidence]
+  - id: c15_zhongci_note
+    name: 钟辞的复核便签
+    desc: “若我出事，别念遗嘱，查第 0 号。”“强磁封存只用于空白遗嘱防伪，不得接触人体，起搏器佩戴者严禁靠近。”
+    detail: >-
+      钟辞留在见证官桌面上的两张便签。一张写：“若我出事，别念遗嘱，查第 0 号。
+      十三份真遗嘱，多出来的那一份是谁替死人签的？”另一张写：
+      “强磁封存只用于空白遗嘱防伪，不得接触人体；起搏器佩戴者严禁靠近。W-00 可绕过本人确认，必须收回。”
+      字迹经比对为钟辞本人。
+    art: { kind: document, palette: cyan, seed: 668 }
+    tags: [document, evidence]
+  - id: c15_witness_manual
+    name: 云端遗嘱见证舱说明书
+    desc: 见证舱须本人亲口确认；强磁封存章正常 50 高斯，W-00 可强启三档 3000/5000/6000 高斯；严禁接触人体及起搏器患者。
+    detail: >-
+      《“云遗嘱·一键传家”见证舱说明书》：每份遗嘱须立遗嘱人本人当面口述确认，禁止合成、代录、补签。
+      见证舱配“智能磁封存章”，正常磁场 50 高斯，仅用于空白遗嘱防伪压印；
+      W-00 最高权限可强制触发“强磁封存”，三档强度 3000/5000/6000 高斯。
+      警告栏：“严禁将强磁封存章接触人体；心脏起搏器佩戴者禁止进入强磁模式，强磁可致起搏抑制甚至心脏停搏。”
+    art: { kind: document, palette: violet, seed: 669 }
+    tags: [document, evidence]
+  - id: c15_bench_photo
+    name: 3 号见证舱现场照片
+    desc: 钟辞倒在见证椅上，左胸衣服有直径 6 厘米圆形压痕，智能封存章掉在手边，屏幕显示“第 0 号遗嘱已见证”。
+    detail: >-
+      3 号见证舱现场照片（时间水印 4 月 6 日 23:40）：钟辞靠在见证椅上，左手按住左胸；
+      左胸衬衫有直径约 6 厘米的圆形压痕；脚边滚着一只黑色智能磁封存章，章面刻“云端遗嘱·防伪封存”；
+      屏幕停在“第 0 号遗嘱已见证·零撤销”，旁边自动见证终端显示“23:14:50 强磁封存成功”。
+    art: { kind: photo, palette: steel, seed: 670 }
+    tags: [evidence]
+  - id: c15_seal_magnet
+    name: 改装强磁封存章
+    desc: 智能封存章原装 50 高斯磁芯被换成 6000 高斯钕磁芯，带三档旋钮，章面直径 6 厘米，柄部有冷言指纹。
+    detail: >-
+      “云端遗嘱·防伪封存”智能磁封存章检测：原装 50 高斯防伪磁芯被替换为 6000 高斯钕磁芯，
+      章柄内藏三档强度旋钮（3000/5000/6000 高斯）；章面直径 6 厘米，与钟辞左胸圆形压痕
+      及起搏器囊袋位置完全吻合；章柄提取冷言右手拇指指纹，磁芯更换处有新鲜胶痕。
+    art: { kind: document, palette: crimson, seed: 671 }
+    tags: [evidence]
+  - id: c15_pacemaker_card
+    name: 钟辞的起搏器随访卡
+    desc: 钟辞植入双腔起搏器 QS-15；随访卡红字警告“禁止接触 10 高斯以上磁场，磁铁模式可抑制起搏”。
+    detail: >-
+      《钟辞起搏器随访卡》：患者钟辞，植入双腔起搏器型号 QS-15，基础心率依赖起搏；
+      随访记录“患者起搏依赖，禁止接近强磁设备、磁共振及磁封存装置”。
+      卡片红字警告：“10 高斯以上磁场可触发磁铁模式（MO），抑制起搏，严重者可致心脏停搏。”
+      保健卡背面有钟辞手写：“遗嘱库强磁封存，绝不靠近。”
+    art: { kind: document, palette: steel, seed: 672 }
+    tags: [document, evidence]
+  - id: c15_magnet_log
+    name: 见证舱封存机运行日志
+    desc: 23:08:15 起三次强磁封存，强度 3000→5000→6000 高斯；23:14:50 封存成功；23:18:30 生命体征报警。
+    detail: >-
+      《3 号见证舱封存机运行日志》：22:58 夜间自动见证模式；23:08:15 强制强磁封存 3000 高斯；
+      23:10:40 强制强磁封存 5000 高斯；23:14:50 强制强磁封存 6000 高斯，记录“第 0 号遗嘱已见证”；
+      23:18:30 见证椅生命体征传感器报警“心室停搏”；23:40 保安包打听断电开门。
+    art: { kind: register, palette: violet, seed: 673 }
+    tags: [document, evidence]
+  - id: c15_autopsy_heart
+    name: 钟辞尸检报告
+    desc: 左胸 6 厘米圆形压痕，起搏器程控显示 23:14:50 进入磁铁模式，23:18:30 心室停搏；无心肌梗死，死亡 23:18:30。
+    detail: >-
+      《钟辞尸检报告》：左胸起搏器囊袋表面皮肤有直径约 6 厘米圆形压痕；
+      起搏器程控记录显示 23:14:50 进入磁铁模式（MO），起搏被抑制；23:18:30 心室停搏；
+      心脏无急性梗死、冠脉无堵塞，胃内容物毒物筛查阴性；死亡时间 23:18:30。
+      结论：符合强磁场抑制心脏起搏器致心脏停搏死亡，非心源性猝死。
+      附页初检记录：“23:55 突发心梗”，备注“23:52 冷总来电，先按心梗报，发布会后再说；胸前圆印别写”，签名医正。
+    art: { kind: document, palette: steel, seed: 674 }
+    tags: [document, evidence]
+  - id: c15_autopsy_initial
+    name: 钟辞初检记录单
+    desc: 医正手写“23:55 突发心源性猝死”，备注“23:52 冷总来电，先按心梗报，发布会后再说；胸前圆印别写”。
+    detail: >-
+      《钟辞初检记录单》：诊断“突发心源性猝死”，死亡时间“23:55”；
+      备注栏手写：“23:52 冷总来电，先按心梗报，发布会后再说；胸前圆印和封存章先别写。”
+      签名医正。与正式尸检报告的 23:18:30 起搏器磁抑制死亡结论不符。
+    art: { kind: document, palette: steel, seed: 675 }
+    tags: [document, evidence]
+  - id: c15_access_log
+    name: 云端遗嘱库门禁与见证舱记录
+    desc: 老K王老板 22:35:20 离开，钟辞 22:45 进 3 号舱，冷言 W-00 于 23:06:10 进入、23:19:40 离开。
+    detail: >-
+      《云端遗嘱库门禁与见证舱记录》：22:20 老K、王老板进入 1 号体验舱录制云遗嘱；
+      22:35:20 两人刷卡离开；22:45 钟辞刷卡进入 3 号见证舱；23:06:10 冷言持 W-00 进入 3 号见证舱；
+      23:08—23:14 封存机三次强磁封存；23:19:40 冷言离开；23:40 包打听断电开门。
+      记录注明：W-00 最高权限仅终言科技 CEO 冷言持有。
+    art: { kind: register, palette: cyan, seed: 676 }
+    tags: [document, evidence]
+  - id: c15_override_key
+    name: W-00 最高权限密钥卡套
+    desc: 冷言专用的遗嘱库最高权限，可强制强磁封存、覆盖签名、自动生成第 0 号遗嘱；23:06:10 由冷言刷卡进舱。
+    detail: >-
+      云端遗嘱库最高权限密钥 W-00 卡套，标签“终言科技 CEO 冷言专用·强磁封存/签名覆盖/第 0 号遗嘱生成通用”。
+      见证舱读卡器记录 23:06:10 冷言本人持 W-00 进入 3 号舱；
+      卡套芯片缓存最近调用：3 号舱强磁封存 ×3、第 0 号遗嘱生成 ×1；外壳提取冷言右手拇指指纹。
+    art: { kind: document, palette: violet, seed: 677 }
+    tags: [evidence, identity]
+  - id: c15_tech_log
+    name: 见证云后台日志
+    desc: 22:58 纪语账号切夜间自动见证；23:08—23:14 W-00 三次强磁封存至 6000 高斯；23:36:50 生成第 0 号遗嘱；23:21 清缓存。
+    detail: >-
+      《见证云后台日志》：22:58 见证员纪语账号 JY-07 将 3 号舱切换为“夜间自动见证模式”；
+      23:08:15 W-00 强制强磁封存 3000 高斯；23:10:40 5000 高斯；23:14:50 6000 高斯，记录“封存成功”；
+      23:21 管理员缓存被清理（镜像留存）；23:36:50 W-00 触发自动生成“第 0 号云端遗嘱”。
+      操作终端 IP 定位：遗嘱库中控室 01 号台。
+    art: { kind: register, palette: violet, seed: 678 }
+    tags: [document, evidence]
+  - id: c15_contract_yun
+    name: “云遗嘱”采购合同与对赌协议
+    desc: “云遗嘱·一键传家”3 年 2.6 亿元；发布会前零撤销率 100%，追加 6000 万的 30%（1800 万）股权归冷言；失败 0 元回购。
+    detail: >-
+      《“云遗嘱·一键传家”采购合同副本》：甲方市公共法律服务办，乙方终言科技；
+      3 年服务费总额 2.6 亿元，每份云遗嘱补贴 500 元。
+      附《上市对赌协议》：4 月 7 日 00:00“清明云遗嘱发布会”前，云遗嘱零撤销率须达 100%、
+      零纠纷、零诉讼，投资方追加 6000 万元，CEO 冷言个人获追加部分 30%（1800 万元）股权奖励；
+      若出现撤销、纠纷或系统被认定造假，合同按 0 元回购，冷言承担连带赔偿。
+      发布会预约人数 4.2 万。签署日期 4 月 1 日。
+    art: { kind: document, palette: gold, seed: 679 }
+    tags: [document, motive]
+  - id: c15_zero_will
+    name: 第 0 号云端遗嘱
+    desc: 立遗嘱人钟辞、见证人老K与王老板，落款 22:40，文件却生成于 23:36:50；音轨由校准样本与用户采样拼接。
+    detail: >-
+      《第 0 号云端遗嘱》：立遗嘱人钟辞，见证人老K、王老板，落款“4 月 6 日 22:40 本人亲口确认”；
+      内容将钟辞名下全部数字遗产及云端遗嘱库原始数据赠与终言科技。
+      系统水印生成时间 23:36:50；语音来源栏“4 月 1 日校准样本与体验用户采样拼接”；
+      见证人签名栏系从第 3 号、第 7 号体验遗嘱复制；钟辞备注栏小字：“我未确认，自动生成。”
+    art: { kind: document, palette: amber, seed: 680 }
+    tags: [document, evidence]
+  - id: c15_report_draft
+    name: 钟辞的实名举报信草稿
+    desc: 拟于 4 月 7 日 00:00 发布会当众拆开强磁封存章、公开第 0 号遗嘱与自动生成日志；已通知 4.2 万预约市民。
+    detail: >-
+      《实名举报信（草稿）》：举报人钟辞，拟于 4 月 7 日 00:00“清明云遗嘱发布会”现场
+      当众拆开智能磁封存章，展示 6000 高斯强磁芯与第 0 号云端遗嘱自动生成日志，
+      公开“体验用户采样拼接遗嘱”后台，并向市检察院、4.2 万预约市民与媒体发出通知。
+      信末：“若我出事，别念遗嘱，请把第 0 号遗嘱和我的最后 1.8 秒放给所有人听。”
+    art: { kind: document, palette: steel, seed: 681 }
+    tags: [document, motive]
+  - id: c15_pre_record
+    name: 预录“我同意”音视频
+    desc: 21:30 创建的通用素材：合成钟辞声音“我同意，遗嘱成立，零撤销”，23:36:50 被插入第 0 号遗嘱。
+    detail: >-
+      见证云素材库文件：“验收演示-我同意-通用素材.mp4”，创建时间 4 月 6 日 21:30；
+      画面为通用见证舱空景与数字人剪影，无真实人物；音轨为合成配音“我同意，遗嘱成立，零撤销”；
+      23:36:50 被自动插入第 0 号云端遗嘱及发布会演示页，时间晚于钟辞 23:18:30 死亡。
+    art: { kind: tape, palette: cyan, seed: 682 }
+    tags: [evidence]
+  - id: c15_jiyu_phone
+    name: 纪语的手机
+    desc: 冷言 23:00 短信“把 3 号舱切夜间自动见证，别留人工确认，遗嘱我来签”；23:20“磁封的事一个字别提”。
+    detail: >-
+      云端见证员纪语的手机短信：4 月 6 日 23:00 冷言：“把 3 号舱切到夜间自动见证模式，别留人工确认，
+      遗嘱我来签。钟辞要是问，就说系统自检。”23:20 冷言：“今晚你只说我一直在中控室复核设备，
+      强磁封存的事你一个字都别提，胸前圆印更不许说。”发送基站：终言科技遗嘱库中控室。
+    art: { kind: document, palette: teal, seed: 683 }
+    tags: [document, evidence]
+  - id: c15_liuyi_note
+    name: 柳姨的记事本
+    desc: 22:40 条目：钟辞说今夜守第 0 号，若出事把复印件交给麦律师；本子里夹着第 0 号遗嘱复印件。
+    detail: >-
+      柳姨的买菜记事本，4 月 6 日 22:40 条目：“钟先生说他查到系统会替活人、甚至替死人自动生成遗嘱，
+      第 0 号连他的声音都是拼的。今晚他要守着拍下来，明天 00:00 发布会当众拆封存章。
+      他托我收好一份复印件，说要是他出事，就交给麦律师。”
+      本子里夹着第 0 号云端遗嘱复印件。
+    art: { kind: document, palette: amber, seed: 684 }
+    tags: [document, evidence]
+  - id: c15_zhongci_pen
+    name: 钟辞的电子见证笔
+    desc: 封条完整的离线见证笔，缓存最后 1.8 秒：强磁封存章压胸“咔”声、冷言“遗嘱成立，零撤销，发布会见”、左胸剧痛与薄荷烟草味。
+    detail: >-
+      钟辞佩戴的“电子见证笔”，背面刻“防篡改见证笔·离线缓存最后 1.8 秒”，封条完整未拆。
+      录音/传感内容：23:18:28 强磁封存章压上左胸起搏器位置“咔”声与 6000 高斯磁场报警；
+      23:18:29 冷言声音“遗嘱成立，零撤销，发布会见”（声纹比对冷言）；
+      同步记录左胸灼痛、心悸骤停、薄荷烟草味、旧纸档案味、清咽含片苦味等五感数据。
+    art: { kind: tape, palette: amber, seed: 685 }
+    tags: [evidence, identity]
+
 turnabouts:
   - id: C-R01
     type: testimony
@@ -4517,6 +4739,142 @@ turnabouts:
       - scene:c14_investigation_tech
       - scene:c14_investigation_archive
       - evidence:c14_mediator_mic
+
+  - id: C-R71
+    type: testimony
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A5, B2, B3, B6, B8, B14]
+    title: 见证舱连只苍蝇都飞不进？W-00 在 23:06—23:19 就在里面
+    description: >-
+      玩家以为 3 号见证舱夜间自动见证、没人进出，钟辞只是加班突发心梗；
+      其实门禁记录显示：22:45 钟辞刷卡进入 3 号见证舱，23:06:10 冷言持最高权限 W-00 进入，
+      23:08—23:14 封存机三次强磁封存，23:19:40 冷言离开，23:40 包打听才开门；
+      期间 01 号中控台以 W-00 登录，见证云后台与卡套缓存均指向冷言。
+      伏笔：云端遗嘱库门禁与见证舱记录、W-00 最高权限密钥卡套、封存机运行日志、见证云后台日志。
+      笑点：门禁说没人进去，最高权限说“我不是人，我是管理员”。
+    scene: c15_trial_day1
+    hintRefs:
+      - evidence:c15_access_log
+      - evidence:c15_override_key
+      - evidence:c15_magnet_log
+      - statement:c15_t1_s1
+    setupRefs:
+      - scene:c15_investigation_booth
+      - scene:c15_investigation_cloud
+      - evidence:c15_access_log
+
+  - id: C-R72
+    type: evidence
+    level: segment
+    layer: rollercoaster
+    mechanism: [A2, A7, A8, B3, B13, B14]
+    title: 钟辞不是心梗：强磁封存章压胸，起搏器进磁铁模式停在 23:18:30
+    description: >-
+      玩家以为钟辞死于突发心梗，封存章只是普通防伪印章；
+      其实正式尸检显示左胸有直径 6 厘米圆形压痕，起搏器程控记录 23:14:50 进入磁铁模式（MO），
+      23:18:30 心室停搏，心脏无梗死、毒物阴性；钟辞是起搏依赖患者，随访卡红字警告 10 高斯以上即可抑制起搏；
+      3 号舱智能封存章原装 50 高斯磁芯被换成 6000 高斯钕磁芯，章柄有冷言指纹，
+      后台日志记录 23:08:15 起 3000→5000→6000 高斯三次强制强磁封存。
+      伏笔：钟辞尸检报告、初检记录单、起搏器随访卡、改装强磁封存章、说明书、封存机运行日志。
+      笑点：一本正经的“遗嘱防伪章”，防的不是假遗嘱，是防止遗嘱人继续呼吸。
+    scene: c15_trial_day1
+    hintRefs:
+      - evidence:c15_autopsy_heart
+      - evidence:c15_autopsy_initial
+      - evidence:c15_pacemaker_card
+      - evidence:c15_seal_magnet
+      - evidence:c15_witness_manual
+      - statement:c15_t3_s1
+    setupRefs:
+      - scene:c15_investigation_booth
+      - scene:c15_investigation_archive
+      - evidence:c15_autopsy_heart
+
+  - id: C-R73
+    type: cognition
+    level: segment
+    layer: common_sense
+    mechanism: [A5, A9, B3, B5, B6, B15]
+    title: 第 0 号遗嘱与“我同意”是预录合成：22:35 人已走，遗嘱 23:36 才生成
+    description: >-
+      玩家以为第 0 号云端遗嘱是钟辞 22:40 亲口确认、老K与王老板现场见证，预录视频是现场抓拍；
+      其实门禁记录显示老K、王老板 22:35:20 已刷卡离开，钟辞 22:45 才进 3 号见证舱，
+      22:40 根本无人签署；第 0 号遗嘱系统生成时间为 23:36:50，晚于钟辞 23:18:30 死亡，
+      音轨由 4 月 1 日校准样本与体验用户采样拼接，见证人签名复制自第 3、7 号体验遗嘱，
+      所附预录素材“验收演示-我同意-通用素材.mp4”21:30 就已创建，画面是数字人剪影、音轨是合成配音。
+      伏笔：第 0 号云端遗嘱、云端遗嘱登记册、预录“我同意”音视频、门禁记录、柳姨记事本。
+      笑点：见证人还没到场，遗嘱已经先替他们点了个“同意”。
+    scene: c15_trial_day1
+    hintRefs:
+      - evidence:c15_zero_will
+      - evidence:c15_will_registry
+      - evidence:c15_pre_record
+      - evidence:c15_access_log
+      - statement:c15_t4_s1
+    setupRefs:
+      - scene:c15_investigation_booth
+      - scene:c15_investigation_archive
+      - evidence:c15_zero_will
+
+  - id: C-R74
+    type: motive
+    level: segment
+    layer: common_sense
+    mechanism: [A2, A9, A10, A11, B3, B8, B15]
+    title: 零撤销对赌：2.6 亿元合同＋6000 万追加的 30%（1800 万）股权，钟辞零点拆章就归零
+    description: >-
+      玩家以为冷言只是技术公司 CEO，与政府采购合同没有私人利益，零撤销只是宣传口号；
+      其实“云遗嘱”采购合同总额 2.6 亿元、每份补贴 500 元；上市对赌协议要求 4 月 7 日 00:00
+      清明云遗嘱发布会前零撤销率 100%、零纠纷、零诉讼，投资方追加 6000 万元，
+      冷言个人获追加部分 30%（1800 万元）股权奖励，失败按 0 元回购并承担连带赔偿。
+      钟辞的实名举报信草稿与复核便签显示：他要在 00:00 直播当众拆开强磁封存章，
+      公开第 0 号遗嘱自动生成日志，已通知市检察院、媒体与 4.2 万预约市民。
+      伏笔：“云遗嘱”采购合同与对赌协议、实名举报信草稿、第 0 号云端遗嘱、复核便签、预告预约。
+      笑点：每份遗嘱补贴 500 元，最贵的不是纸，是“零撤销”三个字。
+    scene: c15_trial_day2
+    hintRefs:
+      - evidence:c15_contract_yun
+      - evidence:c15_report_draft
+      - evidence:c15_zero_will
+      - evidence:c15_zhongci_note
+      - statement:c15_t12_s1
+    setupRefs:
+      - scene:c15_investigation_archive
+      - evidence:c15_contract_yun
+
+  - id: C-R75
+    type: identity
+    level: chapter
+    layer: common_sense
+    mechanism: [A5, A7, A8, A9, A10, A11, B3, B5, B6, B7, B8, B9, B10, B13, B15]
+    title: 最后一句归谁：冷言 W-00 强磁封存杀钟辞，预录“我同意”造第 0 号遗嘱
+    description: >-
+      玩家以为钟辞死于心梗或设备故障，冷言只是管理疏忽，第 0 号遗嘱是钟辞本人确认；
+      其实冷言为保住 2.6 亿元合同与 1800 万元股权，22:58 让纪语切夜间自动见证，
+      23:06:10 持 W-00 进 3 号见证舱，用换成 6000 高斯钕磁芯的封存章三次压向钟辞左胸起搏器，
+      23:14:50 起搏器进入磁铁模式，23:18:28 冷言说出“遗嘱成立，零撤销，发布会见”，23:18:30 钟辞死亡；
+      冷言 23:19:40 离开，23:21 清缓存，23:36:50 用预录素材与用户采样自动生成第 0 号遗嘱。纪语、柳姨、医正先后翻供，
+      钟辞电子见证笔最后 1.8 秒五感重建与最终辩论十二票全部翻转，冷言故意杀人、伪造证据、
+      破坏计算机信息系统与诈骗罪名成立，“云遗嘱”系统废止，第 0 号遗嘱作废。
+      伏笔：W-00 密钥卡套、封存机日志、见证云后台、改装强磁封存章、起搏器随访卡、尸检报告、
+      初检记录单、第 0 号遗嘱、预录音视频、纪语手机、柳姨记事本、钟辞电子见证笔、采购合同、举报信草稿。
+      笑点：冷言想让全城“零撤销”，最后被十二名市民用十二票全票撤销。
+    scene: c15_trial_day2
+    hintRefs:
+      - evidence:c15_override_key
+      - evidence:c15_seal_magnet
+      - evidence:c15_pacemaker_card
+      - evidence:c15_zhongci_pen
+      - evidence:c15_magnet_log
+      - evidence:c15_zero_will
+      - evidence:c15_jiyu_phone
+      - statement:c15_t14_s3
+    setupRefs:
+      - scene:c15_investigation_booth
+      - scene:c15_investigation_cloud
+      - scene:c15_investigation_archive
+      - evidence:c15_zhongci_pen
 
 scenes:
   - id: c1_investigation
@@ -29577,14 +29935,3296 @@ scenes:
           贺解的记录仪胸针与第 0 号协议并排封存，证物柜标签写着“不得代签、不得自动握手、不得关闭人工确认”。
           回声市的调解中心第一次不再数握手次数：两只手伸出来，两个人都点头，才叫握手；
           一个人没伸手，另一只，不能由机器替他按下去。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 小柯，握手椅的案子结了。云端遗嘱库刚打来电话——这次不是替人握手，是有人被一枚章“封存”了。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: sad
+        text: 首席见证官钟辞，倒在 3 号见证舱里，最后一条消息只有八个字：“若我出事，别念遗嘱，查第 0 号。”
+      - type: goto
+        scene: c15_investigation_booth
+  - id: c15_investigation_booth
+    title: 第十五章·调查段（一）：3 号见证舱
+    background: bg_c12_review_lab
+    day: 31
+    location: 回声市·云端遗嘱库 3 号见证舱
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十五章·调查段（一）】4 月 7 日清晨，回声市云端遗嘱库门口挂起巨幅海报：
+          “云遗嘱·一键传家，清明上线，零撤销就是最好的遗嘱。”大厅里十三台见证舱排成两列，
+          号称“让每个人都能体面告别”的最后一块拼图。可 3 号见证舱门口已经拉起警戒线。
+          舱内，首席见证官钟辞靠在见证椅上，左手还按在左胸；脚边滚着一只黑色智能磁封存章，
+          屏幕定格在“第 0 号遗嘱已见证·零撤销”。官方初检写“突发心源性猝死”。
+          钟辞 22:40 给小柯的最后一条消息只有八个字：“若我出事，别念遗嘱，查第 0 号。”
+      - type: narration
+        text: >-
+          小柯把钟辞的电子见证笔包在手帕里。笔背面刻着一行小字“防篡改见证笔·离线缓存最后 1.8 秒”。
+          云端见证员纪语站在门边，手里的平板一直亮着“夜间自动见证模式”；
+          钟家的保姆柳姨提着菜篮，隔着警戒线往里张望，嘴里念叨着“好好一个人，怎么签个遗嘱就没了”。
+      - type: add_profile
+        profile: zhongci
+      - type: add_profile
+        profile: lengyan
+      - type: add_profile
+        profile: jiyu
+      - type: add_profile
+        profile: liuyi
+      - type: dialogue
+        speaker: jiyu
+        emotion: normal
+        text: 麦律师，钟主任昨晚只是留下来加班。3 号舱 22:58 切到夜间自动见证以后就没人进去过，
+          见证椅自己跑了一下自检，谁知道他忽然就……这真的只是意外。
+      - type: dialogue
+        speaker: liuyi
+        emotion: sad
+        text: 钟先生最近为了清明发布会天天熬夜。我 22:40 还劝他回家喝碗汤，
+          他说再守一会儿，看看“第 0 号”到底会不会自己冒出来。我哪知道会出这种事。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: “第 0 号”不是编号，是有人不想让人看见的第一份遗嘱。先查见证舱：
+          封存章、见证椅、遗嘱终端、钟辞的随身物品，一件都别漏。
+      - type: investigation
+        prompt: 调查 3 号见证舱。查清智能磁封存章、见证椅、遗嘱终端与钟辞的随身物品。
+        required: [witness_chair, will_terminal, personal_effects, scene_log]
+        spots:
+          - id: witness_chair
+            name: 3 号见证椅
+            desc: 见证椅左扶手还压着一只黑色智能磁封存章，章面“云端遗嘱·防伪封存”八个字泛着冷光；钟辞左胸衬衫有一圈圆形压痕。
+            steps:
+              - type: narration
+                text: >-
+                  3 号见证椅旁的物证盘里摆着三样东西：现场照片、《云端遗嘱见证舱说明书》与那只黑色智能磁封存章。
+                  照片里钟辞靠在见证椅上，左手按住左胸，左胸衬衫有直径约 6 厘米的圆形压痕，
+                  脚边封存章章面刻着“云端遗嘱·防伪封存”。
+                  说明书第一条写着：每份遗嘱须立遗嘱人本人当面口述确认，禁止合成、代录、补签；
+                  智能磁封存章正常磁场 50 高斯，仅用于空白遗嘱防伪压印。
+                  可章柄掂起来沉得反常，柄部还有一道新鲜胶痕。
+              - type: dialogue
+                speaker: chenmo
+                text: 说明书说封存章只有 50 高斯，只压空白纸。可这个章柄沉得像塞了一块秤砣。
+                  掌心大的章，压出 6 厘米的圆印，位置正好在心脏起搏器囊袋上。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 先别急着下结论。50 高斯还是 6000 高斯，让仪器说了算。
+              - type: add_evidence
+                evidence: c15_bench_photo
+              - type: add_evidence
+                evidence: c15_witness_manual
+              - type: add_evidence
+                evidence: c15_seal_magnet
+          - id: will_terminal
+            name: 见证舱遗嘱终端
+            desc: 屏幕停在“第 0 号遗嘱已见证·零撤销”，登记册里正常编号只有 13 份，最上方却多出一行“第 0 号·立遗嘱人钟辞”。
+            steps:
+              - type: narration
+                text: >-
+                  见证终端屏幕停在《云端遗嘱库登记册》：正常编号第 1—13 号，均为市民本人现场确认；
+                  最上方多出一行“第 0 号·立遗嘱人钟辞·见证人老K、王老板·签署时间 22:40·状态已存证”。
+                  页脚系统水印却写着“生成时间 23:36:50”，语音来源栏标注
+                  “4 月 1 日校准样本与体验用户采样拼接”；备注栏：“见证人签名复制自第 3 号、第 7 号体验遗嘱，非本人现场签署。”
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 22:40 签署，23:36 才生成……钟叔叔 23:18 就已经不在了，系统还在替他签遗嘱？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 人走了，遗嘱才生成。这不是“一键传家”，是一键替死人点头。
+              - type: add_evidence
+                evidence: c15_will_registry
+          - id: personal_effects
+            name: 钟辞的随身物品
+            desc: 钱包夹层里有一张起搏器随访卡，红字写着“禁止接触 10 高斯以上磁场”；口袋里还装着清咽含片。
+            steps:
+              - type: narration
+                text: >-
+                  钟辞的外套口袋里有一只钱包、一盒清咽含片和一支电子见证笔。
+                  钱包夹层塞着一张《钟辞起搏器随访卡》：植入双腔起搏器型号 QS-15，基础心率依赖起搏；
+                  随访记录“患者起搏依赖，禁止接近强磁设备、磁共振及磁封存装置”。
+                  卡片红字警告：“10 高斯以上磁场可触发磁铁模式（MO），抑制起搏，严重者可致心脏停搏。”
+                  卡片背面有钟辞手写的一行字：“遗嘱库强磁封存，绝不靠近。”
+              - type: dialogue
+                speaker: chenmo
+                text: 他比谁都清楚自己不能碰强磁，还特意写在卡片背面。
+                  一个连 10 高斯都要躲的人，怎么会自己把封存章按在胸口？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 除非按上去的那只手，不是他的。
+              - type: add_evidence
+                evidence: c15_pacemaker_card
+          - id: scene_log
+            name: 钟辞的工作台
+            desc: 工作台上压着调查申请书与两张复核便签，字迹是钟辞本人：“若我出事，别念遗嘱，查第 0 号。”
+            steps:
+              - type: narration
+                text: >-
+                  钟辞的工作台收拾得整整齐齐。桌角压着《钟辞死亡案调查申请书》，旁边是两张便签：
+                  “若我出事，别念遗嘱，查第 0 号。十三份真遗嘱，多出来的那一份是谁替死人签的？”
+                  “强磁封存只用于空白遗嘱防伪，不得接触人体；起搏器佩戴者严禁靠近。
+                  W-00 可绕过本人确认，必须收回。”申请书背面还有钟辞的笔迹：
+                  “云端遗嘱夜间模式会自己见证、自己生成遗嘱。4 月 7 日 00:00 发布会，我必须当众拆章。”
+              - type: dialogue
+                speaker: chenmo
+                text: 他早就知道系统会替活人甚至替死人生成遗嘱，还准备在发布会上拆开这只封存章。
+                  结果发布会还没开，他自己先被“封存”了。
+              - type: add_evidence
+                evidence: c15_case_petition
+              - type: add_evidence
+                evidence: c15_zhongci_note
+      - type: mechanism
+        id: m_c15_forensics
+        kind: forensics
+        prompt: 【A7 科学搜查】选择三种工具，分别检查封存章磁场、章柄指纹与钟辞左胸压痕。
+        rounds:
+          - prompt: 选择三种工具，检查智能封存章、章柄与钟辞左胸圆形压痕。
+            select: 3
+            correct: [t_gauss, t_finger, t_photo]
+            hint: 高斯计测磁场，指纹粉查章柄与卡套，微距摄影固定左胸压痕尺寸。
+            targets:
+              - { id: t_gauss, name: 高斯计, tool: gauss, desc: 测量智能磁封存章表面磁场强度 }
+              - { id: t_finger, name: 指纹粉与采样刷, tool: finger, desc: 提取封存章柄与 W-00 卡套指纹 }
+              - { id: t_photo, name: 微距摄影仪, tool: photo, desc: 固定左胸圆形压痕直径与章面尺寸 }
+              - { id: t_chem, name: 氯化钾检测试剂, tool: toxin, desc: 用于检测药液残留，本案初检未提中毒 }
+              - { id: t_metal, name: 金属探测器, tool: metal, desc: 只能扫出金属，无法测出磁场强度 }
+            success:
+              - type: narration
+                text: >-
+                  高斯计在封存章章面测到 6000 高斯强磁，远超说明书标注的 50 高斯；
+                  指纹粉在章柄提取到冷言右手拇指指纹；微距摄影固定钟辞左胸圆形压痕直径为 6 厘米，
+                  与封存章章面、起搏器囊袋位置完全吻合——这是一场不留外伤的磁谋杀。
+      - type: mechanism
+        id: m_c15_3d
+        kind: evidence3d
+        prompt: 【A8 3D 证物】旋转那只智能磁封存章，找出改装痕迹与强磁来源。
+        rounds:
+          - prompt: 旋转封存章，确认哪两处异常与谋杀有关。
+            select: 2
+            correct: [d_core, d_knob]
+            targets:
+              - { id: d_core, name: 章面内部的钕磁芯，磁场高达 6000 高斯, desc: 原装 50 高斯防伪磁芯被替换，与左胸圆形压痕及起搏器磁抑制吻合 }
+              - { id: d_knob, name: 章柄内侧的三档强度旋钮，标着 3000/5000/6000, desc: 与后台日志三次强磁封存强度逐档对应 }
+              - { id: d_seal, name: 章面刻的“云端遗嘱·防伪封存”八个字, desc: 产品原有铭文，与改装无关 }
+              - { id: d_ink, name: 章底的红色印泥槽, desc: 正常防伪压印结构，不能说明强磁来源 }
+              - { id: d_label, name: 章柄上的“合格证 04 号”贴纸, desc: 出厂标签完整，不能解释 6000 高斯 }
+            success:
+              - type: narration
+                text: >-
+                  旋转确认：原装 50 高斯防伪磁芯被换成 6000 高斯钕磁芯，章柄内藏三档强度旋钮；
+                  章柄还有冷言右手拇指指纹。这个“防伪”章防的不是假遗嘱，是防止立遗嘱人继续呼吸。
+      - type: topics
+        prompt: 还要问见证员纪语什么？
+        character: jiyu
+        exitText: 问完了
+        topics:
+          - id: tp_c15_night_mode
+            name: 关于夜间模式
+            desc: 为什么 22:58 切到夜间自动见证？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 是例行维护。白天见证舱要接待群众，晚上切到自动见证，见证椅会自己走一遍“确认流程”，
+                  检查见证终端、封存章和情绪识别。平时都是这么跑的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 自己走一遍确认流程，还不需要立遗嘱人本人开口。纪语，你觉得“遗嘱”这两个字，
+                  在没有人的时候还叫遗嘱吗？
+          - id: tp_c15_zhongci
+            name: 关于钟辞
+            desc: 钟辞为什么留在 3 号舱？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sad
+                text: 钟主任说发布会前要亲自盯一次夜间见证，说要看“见证椅怎么替人点头”。
+                  他还问我，如果立遗嘱人栏是空的，系统会不会照样生成遗嘱……我当时以为他在开玩笑。
+              - type: dialogue
+                speaker: chenmo
+                text: 一个准备当众拆章的人，不会在发布会前夜拿这个开玩笑。他是在留证据。
+      - type: gate
+        text: 3 号见证舱的关键证物还没集齐。调查申请书、复核便签、现场照片、说明书、改装封存章、起搏器随访卡与遗嘱登记册都要拿到。
+        fallback: c15_investigation_booth
+        requiresEvidence: [c15_case_petition, c15_zhongci_note, c15_bench_photo, c15_witness_manual, c15_seal_magnet, c15_pacemaker_card, c15_will_registry]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 见证椅会自己见证，封存章会自己变成强磁铁。去中控室查：谁在 23:08 到 23:14 按下了“强磁封存”。
+      - type: goto
+        scene: c15_investigation_cloud
+  - id: c15_investigation_cloud
+    title: 第十五章·调查段（二）：中控室与见证云
+    background: bg_c4_server
+    day: 31
+    location: 回声市·终言科技云端遗嘱库中控室
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十五章·调查段（二）】中控室只有两排操作台，正中央 01 号台却亮着红灯，
+          屏幕停在“最高权限 W-00·强磁封存队列”。操作台旁放着一只黑色卡套，
+          标签写着“终言科技 CEO 冷言专用”。中控室门禁主机不断闪回两条记录：
+          23:06:10 进入、23:19:40 离开，刷卡人：冷言。
+      - type: narration
+        text: >-
+          小录抱着后台日志打印件赶来，劈头就说：“麦律师，见证云后台全被清过，幸好镜像还留着。
+          但纪语说 3 号舱一直没人进，后台也只是自动见证——我觉得她在替谁挡。”
+      - type: investigation
+        prompt: 调查中控室。查清见证云后台、W-00 密钥与门禁、素材服务器和纪语的通讯记录。
+        required: [console_01, access_reader, media_server, jiyu_locker]
+        spots:
+          - id: console_01
+            name: 中控室 01 号操作台
+            desc: 屏幕缓存显示 23:08—23:14 三次强磁封存，强度从 3000 高斯升到 6000 高斯；旁边压着 W-00 密钥卡套。
+            steps:
+              - type: narration
+                text: >-
+                  01 号操作台缓存里保留着未同步的见证云后台日志：22:58 见证员纪语账号 JY-07
+                  将 3 号见证舱切换为“夜间自动见证模式”；23:08:15 最高权限 W-00 强制强磁封存（3000 高斯）；
+                  23:10:40 强制强磁封存（5000 高斯）；23:14:50 强制强磁封存（6000 高斯），记录“第 0 号遗嘱已见证”；
+                  23:18:30 见证椅生命体征传感器报警“心室停搏”；23:21 管理员缓存被清理（镜像留存）；
+                  23:36:50 W-00 触发自动生成“第 0 号云端遗嘱”。操作终端 IP 定位正是中控室 01 号台。
+              - type: narration
+                text: >-
+                  操作台旁插着一只黑色密钥卡套，标签写着“终言科技 CEO 冷言专用·强磁封存/签名覆盖/第 0 号遗嘱生成通用”。
+                  卡套芯片缓存最近调用：3 号舱强磁封存 ×3、第 0 号遗嘱生成 ×1；外壳上有一枚清晰的右手拇指指纹。
+              - type: dialogue
+                speaker: chenmo
+                text: 第一次 3000 高斯，第二次 5000 高斯，第三次 6000 高斯。一次比一次强，
+                  像是怕那颗心脏停得不够快。这不是系统自检，是有人拿着遥控器慢慢拧大了磁场。
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 纪语账号切夜间见证，冷言 W-00 强制强磁封存，01 号台就在中控室。证据链已经会自己按手印了。
+              - type: add_evidence
+                evidence: c15_magnet_log
+              - type: add_evidence
+                evidence: c15_tech_log
+              - type: add_evidence
+                evidence: c15_override_key
+          - id: access_reader
+            name: 中控室与见证舱门禁主机
+            desc: 23:06:10 冷言持 W-00 进入 3 号见证舱，23:19:40 离开；期间 01 号台以 W-00 登录。
+            steps:
+              - type: narration
+                text: >-
+                  《云端遗嘱库门禁与见证舱记录》打印出来：22:20 老K、王老板进入 1 号体验舱录制云遗嘱；
+                  22:35:20 两人刷卡离开；22:45 钟辞刷卡进入 3 号见证舱；23:06:10 冷言持 W-00 进入 3 号见证舱；
+                  23:08—23:14 封存机三次强磁封存；23:19:40 冷言离开；23:40 包打听断电开门。
+                  记录注明：W-00 最高权限仅终言科技 CEO 冷言持有。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 23:06 到 23:19，冷总人就在 3 号舱里。可纪语刚才还说他一直在中控室复核设备……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 老K和王老板 22:35 就走了。也就是说，钟辞 22:45 进舱以后，23:06 又有第二个人进去；
+                  23:14 章压在他胸口时，舱里站着的就是冷言。
+              - type: add_evidence
+                evidence: c15_access_log
+          - id: media_server
+            name: 见证云素材服务器
+            desc: 素材库里有段《验收演示-我同意-通用素材.mp4》，创建时间 21:30，画面是数字人剪影，音轨是合成配音。
+            steps:
+              - type: narration
+                text: >-
+                  素材服务器里存着一段《验收演示-我同意-通用素材.mp4》：创建时间 4 月 6 日 21:30；
+                  画面为通用见证舱空景与数字人剪影，无真实人物；音轨为合成配音
+                  “我同意，遗嘱成立，零撤销”；23:36:50 被自动插入第 0 号云端遗嘱及发布会演示页，
+                  时间晚于钟辞 23:18:30 死亡。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 21:30 就录好了“我同意”？那会儿钟主任还没进 3 号舱呢。
+              - type: dialogue
+                speaker: chenmo
+                text: 先录好同意，再让立遗嘱人永远不同意。这不是系统漏洞，是有人把造假写进了流程。
+              - type: add_evidence
+                evidence: c15_pre_record
+          - id: jiyu_locker
+            name: 纪语的储物柜
+            desc: 柜门没锁，里面放着她的工作平板和一部私人手机，短信提示灯一直在闪。
+            steps:
+              - type: narration
+                text: >-
+                  纪语的储物柜半开着。平板里是夜间模式操作记录：22:58 JY-07 切换 3 号舱；
+                  私人手机里保留着两条冷言短信：23:00“把 3 号舱切到夜间自动见证模式，别留人工确认，
+                  遗嘱我来签。钟辞要是问，就说系统自检。”23:20“今晚你只说我一直在中控室复核设备，
+                  强磁封存的事你一个字都别提，胸前圆印更不许说。”发送基站均定位终言科技遗嘱库中控室。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: “胸前圆印更不许说”。纪语不是不知道，她是在替冷言把最后一句话咽回去。
+              - type: add_evidence
+                evidence: c15_jiyu_phone
+      - type: mechanism
+        id: m_c15_logic
+        kind: logic
+        prompt: 【A9 逻辑整合】把两条事实连起来，确认 23:14:50 是谁在 3 号见证舱按下强磁封存。
+        rounds:
+          - prompt: 选择两条能推出结论的事实。
+            select: 2
+            correct: [f_enter, f_magnet]
+            hint: 一条证明冷言人在 3 号舱，一条证明 01 号台用 W-00 发起了三次强磁封存。
+            targets:
+              - { id: f_enter, name: 23:06:10—23:19:40 冷言持 W-00 进入 3 号见证舱，01 号台以 W-00 登录, desc: 来源：门禁与见证舱记录 }
+              - { id: f_magnet, name: 封存机 23:08—23:14 三次强磁封存至 6000 高斯，23:14:50 记录封存成功, desc: 来源：封存机运行日志与后台日志 }
+              - { id: f_registry, name: 遗嘱登记册 23:36:50 自动生成第 0 号遗嘱, desc: 是后续结果，不直接证明强磁操作者 }
+              - { id: f_door, name: 3 号舱门禁 22:45 后除钟辞外无人进出, desc: 与门禁记录矛盾，冷言 23:06 进入 }
+            success:
+              - type: narration
+                text: >-
+                  结论：23:14:50 在 3 号见证舱里把磁场推到 6000 高斯的不是系统自检，
+                  而是持有 W-00、本人就在舱内的冷言。封存章压上钟辞左胸时，操控者和执行者是同一个人。
+      - type: mechanism
+        id: m_c15_reorg
+        kind: mental_reorg
+        prompt: 【A11 脑内整理】把中控室里的散乱情报整理成三个必须追问的方向。
+        rounds:
+          - prompt: 选出三条最值得追查的线索。
+            select: 3
+            correct: [q_seal, q_heart, q_jiyu]
+            hint: 封存章被谁改过？钟辞为什么怕强磁？纪语为什么配合切夜间见证？
+            targets:
+              - { id: q_seal, name: 封存章磁芯被换成 6000 高斯钕磁芯，章柄有冷言指纹, desc: 凶器被改造成强磁装置 }
+              - { id: q_heart, name: 钟辞植入起搏器 QS-15，随访卡警告 10 高斯以上可致心脏停搏, desc: 死者身体条件与死因 }
+              - { id: q_jiyu, name: 纪语 22:58 切换夜间见证，收到冷言两条短信, desc: 系统自动只是人为安排 }
+              - { id: q_lunch, name: 遗嘱库午饭吃什么, desc: 与案件无关 }
+              - { id: q_banner, name: 大厅海报是谁设计的, desc: 与谋杀无关 }
+            success:
+              - type: narration
+                text: >-
+                  三条线合并成一条：冷言 23:00 短信让纪语切夜间见证 → 23:06 持 W-00 进 3 号舱 →
+                  23:08—23:14 分三档把强磁封存章推到 6000 高斯 → 23:14:50 压上钟辞左胸起搏器 →
+                  23:18:30 心室停搏，随后清缓存、用预录素材造出第 0 号遗嘱。
+      - type: mechanism
+        id: m_c15_lock
+        kind: psyche_lock
+        prompt: 【A5 心灵枷锁】纪语心里锁着两件事：一把红锁锁着“她切了夜间见证”，一把黑锁锁着“她为什么不敢说”。
+        locks:
+          - id: c15_lock_red
+            level: red
+            text: 她在刻意隐瞒：22:58 切换夜间自动见证不是例行维护，而是按冷言短信执行。
+            evidence: c15_jiyu_phone
+            success:
+              - type: narration
+                text: >-
+                  红锁碎裂。纪语承认：23:00 收到冷总短信，让她把 3 号舱切到夜间自动见证模式，
+                  别留人工确认，遗嘱他来签；23:20 又让她统一口径，只说自己在中控室复核设备。
+              - type: set_flag
+                flag: c15_lock_red_broken
+          - id: c15_lock_black
+            level: black
+            text: 她害怕的不是丢工作，而是自己也会被写成“系统自动生成”的一行记录随时删掉。
+        rounds:
+          - prompt: 黑锁无法用证物强解，选择继续听她说。
+            correct: [keep_listening]
+            targets:
+              - { id: keep_listening, name: 听她把话说完 }
+              - { id: force_open, name: 强行撬开黑锁, desc: 黑锁不可强解 }
+            success:
+              - type: narration
+                text: >-
+                  纪语低声说：“我只是个见证员，账号一停就什么都不是。冷总说钟主任只是‘系统自检意外’，
+                  我要是多嘴，下一个被系统自动生成的就是我……”黑锁没有碎，但松了一点。
+      - type: topics
+        prompt: 还要问小录什么？
+        character: xiaolu
+        exitText: 问完了
+        topics:
+          - id: tp_c15_cloud
+            name: 关于见证云
+            desc: 后台为什么会被清？
+            once: true
+            requiresEvidence: c15_tech_log
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 23:21 有人用普通管理员账号清过中控缓存，但没清干净镜像。
+                  强磁封存日志和 23:36:50 自动生成第 0 号遗嘱的记录才留了下来。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 23:19 冷言离开 3 号舱，23:21 缓存被清，23:36 第 0 号遗嘱生成。
+                  他以为删得掉，忘了机器还有影子。
+          - id: tp_c15_voice
+            name: 关于遗嘱语音
+            desc: 第 0 号遗嘱里的“我同意”是哪来的？
+            once: true
+            requiresEvidence: c15_pre_record
+            steps:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 登记册写来源是“4 月 1 日校准样本与体验用户采样拼接”。
+                  钟主任 4 月 1 日确实录过校准音，可那只是“您好，这里是云端遗嘱库”的样本。
+              - type: dialogue
+                speaker: chenmo
+                text: 拿他自己的声音拼出“我同意”，再用合成画面配上去。
+                  人死了，声音还在替凶手盖章。
+      - type: ask_evidence
+        prompt: 把证物拿给纪语看。
+        character: jiyu
+        once: true
+        wrongText: 纪语看了一眼：这件东西和 3 号见证舱夜间模式没关系吧。
+        answers:
+          - ref: evidence:c15_override_key
+            steps:
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: W-00 密钥卡套！冷总说最高权限只是用来验收，平时锁在办公室保险柜里。
+                  23:06 他确实回来过，说要去 3 号舱看夜间见证……
+              - type: set_flag
+                flag: c15_exposed_override
+          - ref: evidence:c15_seal_magnet
+            steps:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sad
+                text: 封存章里的磁芯被换了？23:00 冷总让我去库房领一只新封存章，说旧章磁场不稳。
+                  我不该领的，那只章后来就放在 3 号舱桌上。
+              - type: set_flag
+                flag: c15_exposed_magnet
+      - type: gate
+        text: 中控室的关键证物还没集齐。封存机运行日志、后台日志、W-00 密钥卡套、门禁记录、预录素材与纪语手机都要拿到。
+        fallback: c15_investigation_cloud
+        requiresEvidence: [c15_magnet_log, c15_tech_log, c15_override_key, c15_access_log, c15_pre_record, c15_jiyu_phone]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 强磁封存、夜间见证、W-00 都对上了。去档案库找钟辞留下的第 0 号遗嘱、尸检材料和最后 1.8 秒。
+      - type: goto
+        scene: c15_investigation_archive
+  - id: c15_investigation_archive
+    title: 第十五章·调查段（三）：第 0 号遗嘱与最后 1.8 秒
+    background: bg_c12_memory_bank
+    day: 31
+    location: 回声市·云端遗嘱库档案库
+    music: investigation
+    steps:
+      - type: narration
+        text: >-
+          【第十五章·调查段（三）】档案库最里面是一排见证官私人物品柜。钟辞的柜门贴着便签：
+          “发布会拆章前，谁也别动。”柜里放着一份第 0 号云端遗嘱原件、一叠尸检与初检材料、
+          一只贴着“清明发布会”标签的文件夹，以及一支封条完整的电子见证笔。
+          柳姨站在柜子前，手里紧紧攥着一本卷了边的买菜记事本。
+      - type: dialogue
+        speaker: liuyi
+        emotion: sad
+        text: 麦律师，钟先生 22:40 跟我说，系统今晚会替人签遗嘱，第 0 号连他的声音都是拼的。
+          他塞给我一个牛皮纸袋，说要是他出事，就交给你们。我、我当时害怕，就把纸袋夹在本子里了。
+      - type: dialogue
+        speaker: chenmo
+        text: 藏起来不丢人，现在肯交出来就行。钟辞把最后一环留给了你，柳姨，这案子就缺你这一本。
+      - type: investigation
+        prompt: 调查档案库。查清柳姨的记事本、第 0 号遗嘱、尸检材料、采购合同与钟辞的电子见证笔。
+        required: [liuyi_desk, zero_cabinet, autopsy_tray, contract_file, pen_case]
+        spots:
+          - id: liuyi_desk
+            name: 柳姨的记事本
+            desc: 22:40 条目写着钟辞的话：“今晚守第 0 号，若我出事，把复印件交给麦律师。”本子里夹着第 0 号遗嘱复印件。
+            steps:
+              - type: narration
+                text: >-
+                  柳姨的买菜记事本 4 月 6 日 22:40 条目写得清清楚楚：
+                  “钟先生说他查到系统会替活人、甚至替死人自动生成遗嘱，第 0 号连他的声音都是拼的。
+                  今晚他要守着拍下来，明天 00:00 发布会当众拆封存章。
+                  他托我收好一份复印件，说要是他出事，就交给麦律师。”本子里夹着第 0 号云端遗嘱复印件。
+              - type: dialogue
+                speaker: xiaoke
+                emotion: sad
+                text: 原来柳姨不是不知道，她是替钟叔叔把证据藏到了今天。
+              - type: add_evidence
+                evidence: c15_liuyi_note
+          - id: zero_cabinet
+            name: 第 0 号遗嘱原件
+            desc: 立遗嘱人钟辞，见证人老K、王老板，落款 22:40，文件却生成于 23:36:50；音轨由校准样本与采样拼接。
+            steps:
+              - type: narration
+                text: >-
+                  《第 0 号云端遗嘱》原件：立遗嘱人钟辞，见证人老K、王老板，落款“4 月 6 日 22:40 本人亲口确认”；
+                  内容将钟辞名下全部数字遗产及云端遗嘱库原始数据赠与终言科技。
+                  系统水印生成时间 23:36:50；语音来源栏“4 月 1 日校准样本与体验用户采样拼接”；
+                  见证人签名栏系从第 3 号、第 7 号体验遗嘱复制；钟辞备注栏小字：“我未确认，自动生成。”
+                  文件夹里还压着《实名举报信（草稿）》：钟辞拟于 4 月 7 日 00:00 发布会当众拆开强磁封存章，
+                  公开第 0 号遗嘱与自动生成日志，已通知市检察院、媒体与 4.2 万预约市民。
+                  信末：“若我出事，别念遗嘱，请把第 0 号遗嘱和我的最后 1.8 秒放给所有人听。”
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 把钟辞的全部数字遗产“赠与终言科技”，再让钟辞自己当“见证人”？这份遗嘱连贪心都懒得藏。
+              - type: dialogue
+                speaker: chenmo
+                text: 他要把 4.2 万人请来看拆章，冷言就先把章按在他胸口。
+                  第 0 号遗嘱不是遗愿，是凶手的售后单据。
+              - type: add_evidence
+                evidence: c15_zero_will
+              - type: add_evidence
+                evidence: c15_report_draft
+          - id: autopsy_tray
+            name: 尸检材料袋
+            desc: 正式尸检写“左胸 6 厘米圆印、起搏器 23:14:50 进磁铁模式、23:18:30 心室停搏”；初检单备注“23:52 冷总来电，先按心梗报”。
+            steps:
+              - type: narration
+                text: >-
+                  《钟辞尸检报告》结论：左胸起搏器囊袋表面皮肤有直径约 6 厘米圆形压痕；
+                  起搏器程控记录显示 23:14:50 进入磁铁模式（MO），起搏被抑制；23:18:30 心室停搏；
+                  心脏无急性梗死、冠脉无堵塞，胃内容物毒物筛查阴性；死亡时间 23:18:30。
+                  符合强磁场抑制心脏起搏器致心脏停搏死亡，非心源性猝死。
+                  另一份初检记录单写着：“23:55 突发心源性猝死。”备注栏：
+                  “23:52 冷总来电，先按心梗报，发布会后再说；胸前圆印和封存章先别写。”签名医正。
+              - type: dialogue
+                speaker: chenmo
+                text: 初检写 23:55，正式尸检写 23:18:30。差出来的三十七分钟，
+                  够一个人从见证舱走回中控室，再打一通电话把“他杀”改成“心梗”。
+              - type: add_evidence
+                evidence: c15_autopsy_heart
+              - type: add_evidence
+                evidence: c15_autopsy_initial
+          - id: contract_file
+            name: “云遗嘱”合同文件夹
+            desc: “云遗嘱·一键传家”3 年 2.6 亿元；发布会前零撤销率 100% 追加 6000 万，冷言个人获 30%（1800 万）股权。
+            steps:
+              - type: narration
+                text: >-
+                  《“云遗嘱·一键传家”采购合同副本》：甲方市公共法律服务办，乙方终言科技；
+                  3 年服务费总额 2.6 亿元，按每份云遗嘱补贴 500 元。
+                  附《上市对赌协议》：4 月 7 日 00:00“清明云遗嘱发布会”前，云遗嘱零撤销率须达 100%、
+                  零纠纷、零诉讼，投资方追加 6000 万元，CEO 冷言个人获追加部分 30%（1800 万元）股权奖励；
+                  若出现撤销、纠纷或系统被认定造假，合同按 0 元回购，冷言承担连带赔偿。
+                  发布会预约人数 4.2 万。签署日期 4 月 1 日。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 1800 万股权、2.6 亿合同、4.2 万人观看的清明发布会。钟辞要当场拆章，
+                  拆掉的不只是封存章，是冷言的整张对赌桌。
+              - type: add_evidence
+                evidence: c15_contract_yun
+          - id: pen_case
+            name: 钟辞的电子见证笔
+            desc: 封条完整的“防篡改见证笔·离线缓存最后 1.8 秒”，内侧刻着编号与防拆封条；笔帽夹层还有一枚素材库同步芯片。
+            steps:
+              - type: narration
+                text: >-
+                  钟辞的电子见证笔背面刻着“防篡改见证笔·离线缓存最后 1.8 秒”，封条完整未拆。
+                  笔帽夹层里有一枚素材库同步芯片，记录着 21:30 创建的《验收演示-我同意-通用素材.mp4》
+                  与第 0 号遗嘱语音拼接工程文件：4 月 1 日校准样本被切碎，逐字拼成“我同意，遗嘱成立，零撤销”。
+                  小柯把见证笔和素材库硬盘并排放好，读取进度条停在“1.8 秒”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 预录素材 21:30 就准备好了，说明有人从一开始就没打算让发布会“现场”。
+                  见证笔封条还是好的，钟辞最后 1.8 秒没被人动过。
+              - type: add_evidence
+                evidence: c15_zhongci_pen
+      - type: mechanism
+        id: m_c15_rebuild
+        kind: reconstruction
+        prompt: 【A10 案件重建】用已知数据重建 4 月 6 日 22:58—23:36 的完整时间线。
+        rounds:
+          - prompt: 选出与时间线吻合的五条数据。
+            select: 5
+            correct: [r_night, r_enter, r_magnet, r_voice, r_will]
+            targets:
+              - { id: r_night, name: 22:58 纪语账号 JY-07 将 3 号舱切换为夜间自动见证模式, desc: 见证云后台日志 }
+              - { id: r_enter, name: 23:06:10 冷言持 W-00 进入 3 号见证舱，23:19:40 离开, desc: 门禁与见证舱记录 }
+              - { id: r_magnet, name: 23:08:15 至 23:14:50 W-00 三次强磁封存，3000→5000→6000 高斯, desc: 封存机运行日志与后台日志 }
+              - { id: r_voice, name: 23:18:28 强磁封存章压上左胸，冷言说“遗嘱成立，零撤销，发布会见”；23:18:30 心室停搏, desc: 电子见证笔封存录音与尸检报告 }
+              - { id: r_will, name: 23:36:50 用 21:30 预录素材与采样拼接生成第 0 号云端遗嘱, desc: 遗嘱登记册与素材服务器 }
+              - { id: r_sign, name: 22:40 钟辞亲口确认第 0 号遗嘱，老K与王老板现场见证, desc: 与登记册生成时间、门禁记录矛盾 }
+              - { id: r_heart, name: 23:18:30 钟辞情绪激动突发心梗死亡, desc: 与尸检起搏器磁抑制结论矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  重建完成：22:58 切夜间见证 → 23:06:10 冷言持 W-00 进 3 号舱 → 23:08:15 至 23:14:50 三次强磁封存 →
+                  23:18:28 封存章压胸、冷言说“遗嘱成立，零撤销，发布会见” → 23:18:30 钟辞死亡 →
+                  23:19:40 冷言离开 → 23:21 清缓存 → 23:36:50 自动生成第 0 号遗嘱。
+                  每一步都有日志、门禁、录音或物证咬合。
+      - type: topics
+        prompt: 还要问柳姨什么？
+        character: liuyi
+        exitText: 问完了
+        topics:
+          - id: tp_c15_liuyi_visit
+            name: 关于 22:40
+            desc: 钟辞最后跟你说了什么？
+            once: true
+            requiresEvidence: c15_liuyi_note
+            steps:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 他说他查到了，系统在没人到场时也会自动生成遗嘱，第 0 号连名字都没人签。
+                  他还笑，说明天零点发布会，全城人都会看见封存章被拆开。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他不是没防着。他把复印件交给你，是把最要紧的一环藏在了最不起眼的地方。
+          - id: tp_c15_liuyi_fear
+            name: 关于为什么藏起来
+            desc: 为什么没有早点交出来？
+            once: true
+            steps:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 23:30 冷总给我打电话，说钟先生是“操作不当引发系统意外”，让我别乱说话，
+                  否则我在钟家十几年的工钱一分都拿不到。我儿子还在读书，我……我怕。
+              - type: dialogue
+                speaker: chenmo
+                text: 你怕得有理。但现在你坐在这里，把本子交出来，钟辞的最后 1.8 秒才不会被说成“系统提示音”。
+      - type: gate
+        text: 档案库的关键证物还没集齐。柳姨记事本、第 0 号遗嘱、举报信、尸检报告、初检记录、采购合同与电子见证笔都要拿到。
+        fallback: c15_investigation_archive
+        requiresEvidence: [c15_liuyi_note, c15_zero_will, c15_report_draft, c15_autopsy_heart, c15_autopsy_initial, c15_contract_yun, c15_zhongci_pen]
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 证据齐了。明天开庭，先让那只“会自己封存”的章，当着全城的面把磁场打开。
+      - type: goto
+        scene: c15_trial_day1
+
+  - id: c15_trial_day1
+    title: 第十五章·云端见证庭第 1 天：会自己封存的章
+    background: bg_c9_final_court
+    day: 32
+    location: 回声市·云端见证法庭
+    music: trial_tension
+    steps:
+      - type: narration
+        text: >-
+          【第十五章·云端见证庭第 1 天】4 月 7 日 09:00，回声市云端见证法庭首次公开开庭。
+          法庭正中摆着从 3 号见证舱拆下来的见证椅，黑色智能磁封存章被透明证物袋套着，
+          像一颗被拔掉引信的炸弹。旁听席第一排坐着十几位预约了清明发布会的市民，
+          手里举着“我要自己签字”的纸牌。
+          被告席上，终言科技 CEO 冷言穿着酒红西装，胸前别着“一键传家”金徽章，神情镇定。
+          钟辞的电子见证笔被封在透明证物袋里，摆在审判台最中央。
+      - type: narration
+        text: >-
+          审判长宣布开庭前，法庭先播放了一段 4 月 1 日的校准录音：“您好，这里是云端遗嘱库。”
+          冷言听着，嘴角还挂着笑；旁听席后排，纪语的手却悄悄攥紧了衣角。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 云端见证法庭现在开庭。本案原定审理“云遗嘱·一键传家”自动见证设备意外致人死亡事件，
+          因发现钟辞系遭改装强磁封存章按压左胸起搏器死亡，本庭合并审理钟辞死亡案与“云遗嘱”系统造假案。
+      - type: dialogue
+        speaker: lengyan
+        emotion: normal
+        text: 审判长，钟辞是我最敬重的见证官，我比谁都痛心。但 3 号舱是夜间自动见证，出了故障应当查系统，
+          不能因为我是项目负责人，就把一场意外说成谋杀。
+      - type: dialogue
+        speaker: maigan
+        emotion: normal
+        text: 冷总，意外不会挑在 23:08 到 23:14 连做三次强磁封存，也不会刚好把 50 高斯的防伪章换成 6000 高斯钕磁芯。
+          今天就从 3 号舱的门、遗嘱和这只章开始，一件件把“自动”拆开。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 传云端见证员纪语与钟家保姆柳姨。
+      - type: narration
+        text: >-
+          纪语走上证人席，手里还拿着那台平板，屏幕被她按灭又点亮；柳姨把买菜记事本抱在胸前，
+          走到证人台前先朝证物袋里的电子见证笔点了点头。
+      - type: testimony
+        id: c15_t1
+        title: 纪语与柳姨的证言 · 3 号见证舱只是夜间自动见证
+        speaker: jiyu
+        health: 4
+        consult: 纪语说 22:35 后 3 号舱没人进出、冷言一直在中控室，夜间模式不会强磁封存；柳姨说钟辞只是加班累了。门禁与见证舱记录、封存机运行日志、后台日志都能拆。
+        witnesses:
+          - { id: jiyu, name: 纪语 }
+          - { id: liuyi, name: 柳姨 }
+        statements:
+          - id: c15_t1_s1
+            speaker: jiyu
+            witness: jiyu
+            text: 昨晚 22:35 以后 3 号见证舱就没人进去了，冷总一直在中控室，没碰过任何设备，更没进过 3 号舱！
+            hint: 门禁与见证舱记录里 23:06:10 谁持 W-00 进了 3 号舱？几点离开？23:40 谁开门？
+            reactions:
+              - { speaker: liuyi, text: 对，冷总那么大的老板，怎么会半夜去碰封存章…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 我在中控室值守，冷总只是回来复核发布会材料，一直坐在旁边看报表，没动过操作台！
+              - type: dialogue
+                speaker: chenmo
+                text: 中控室 01 号操作台自己会登录 W-00、自己会把磁场从 3000 高斯调到 6000 高斯？
+                  纪语，机器可没你那么会替人遮掩。
+          - id: c15_t1_s2
+            speaker: liuyi
+            witness: liuyi
+            text: 钟先生身体好得很，昨晚只是加班累了，坐在见证椅上歇一会儿，怎么可能突然没了。
+            hint: 封存机运行日志里 23:14:50 做了什么？23:18:30 又报了什么？
+            reactions:
+              - { speaker: jiyu, text: 对，夜间模式只是自检，椅子动一下而已，钟主任可能是太累了…… }
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 我 22:40 还见他好好的，他说再守一会儿看看机器。谁知道坐下歇歇就……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 歇一会儿，见证椅会记录“第 0 号遗嘱已见证、零撤销、强磁封存 6000 高斯”？
+                  钟先生是心脏起搏器佩戴者，歇一会儿可歇不出心室停搏。柳姨，那不是歇着，是被按住了。
+          - id: c15_t1_s3
+            speaker: jiyu
+            witness: jiyu
+            text: 夜间自动见证模式只是让系统自检，不会强磁封存，更不会自动生成什么遗嘱。
+            hint: 见证云后台 23:08—23:14 发起了几次强磁封存？强度各是多少？22:58 谁把 3 号舱切成什么模式？
+            reactions:
+              - { speaker: liuyi, text: 自动见证就是检查机器，我在钟家听钟先生讲过，不会真拿章压人的。 }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sweat
+                text: 自检就是……见证椅抬一抬、灯闪一闪。正常见证都要本人确认，不可能自己强磁封存的。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 正常见证要本人确认。可 22:58 到 23:00，有人用见证员账号把“本人确认”四个字直接删了。
+        rules:
+          - statement: c15_t1_s1
+            evidence: c15_access_log
+            turnabout: C-R71
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没进过 3 号舱？门禁记录写得清清楚楚：23:06:10 冷言持 W-00 进入 3 号见证舱，
+                  23:19:40 才离开！23:08 至 23:14 封存机三次强磁封存，中控室 01 号台一直以 W-00 登录！
+              - type: narration
+                text: >-
+                  《云端遗嘱库门禁与见证舱记录》投影：22:20 老K、王老板进入 1 号体验舱；
+                  22:35:20 两人刷卡离开；22:45 钟辞进入 3 号见证舱；23:06:10 冷言持 W-00 进入 3 号见证舱，
+                  23:19:40 离开；23:08—23:14 封存机三次强磁封存；23:40 包打听断电开门。
+                  记录注明：W-00 最高权限仅终言科技 CEO 冷言持有。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: 23:06……他跟我说只是回去看一眼夜间见证，让我盯着中控台。我以为他一直在旁边翻发布会议程，没注意他进了 3 号舱……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 看一眼夜间见证不需要最高权限刷开 3 号舱。冷总那十三分半钟，站在舱里可不是看议程。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:06:10 至 23:19:40 冷言持 W-00 在 3 号见证舱内，期间 01 号台以 W-00 登录。证人继续。
+            wrongText: 门禁与见证舱记录显示冷言 23:06:10 持 W-00 进入 3 号见证舱、23:19:40 离开，期间 01 号台以 W-00 登录。用门禁记录击穿“一直在中控室没进过舱”。
+            penalty: 1
+          - statement: c15_t1_s2
+            evidence: c15_magnet_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 歇一会儿？封存机日志写着 23:08:15 强制强磁封存 3000 高斯，23:10:40 升到 5000 高斯，
+                  23:14:50 升到 6000 高斯，记录“第 0 号遗嘱已见证”；23:18:30 生命体征报警“心室停搏”。柳姨，这叫歇着吗？
+              - type: narration
+                text: >-
+                  《3 号见证舱封存机运行日志》投影：22:58 夜间自动见证模式；23:08:15 强制强磁封存 3000 高斯；
+                  23:10:40 强制强磁封存 5000 高斯；23:14:50 强制强磁封存 6000 高斯，记录“第 0 号遗嘱已见证”；
+                  23:18:30 见证椅生命体征传感器报警“心室停搏”；23:40 保安断电开门。
+                  日志备注：夜间自动见证模式下，见证屏与遗嘱打印终端均不需要本人现场确认。
+              - type: dialogue
+                speaker: liuyi
+                emotion: shock
+                text: 三次……一次比一次强，全压在钟先生胸口！我还以为他在里面坐着休息，我要是早点进去看一眼……
+              - type: dialogue
+                speaker: chenmo
+                text: 那不是休息，是三次强磁封存。柳姨，机器不会无故压人，是有人拿着最高权限让它压的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:08—23:14 见证舱三次强制强磁封存至 6000 高斯，23:18:30 钟辞心室停搏。证人继续。
+            wrongText: 封存机日志显示 23:08—23:14 三次强制强磁封存，强度 3000→5000→6000 高斯，23:18:30 心室停搏。用运行日志击穿“只是歇着”。
+            penalty: 1
+          - statement: c15_t1_s3
+            evidence: c15_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 不会强磁封存？见证云后台日志：23:08:15 W-00 强制强磁封存 3000 高斯，
+                  23:10:40 5000 高斯，23:14:50 6000 高斯，23:14:50 记录“封存成功”！操作终端就是中控室 01 号台！
+              - type: narration
+                text: >-
+                  《见证云后台日志》投影：22:58 见证员纪语账号 JY-07 切换 3 号舱为夜间自动见证模式；
+                  23:08:15 W-00 强制强磁封存 3000 高斯；23:10:40 5000 高斯；23:14:50 6000 高斯，
+                  记录“第 0 号遗嘱已见证”；23:18:30 生命体征报警；23:21 缓存被清理（镜像留存）；
+                  23:36:50 W-00 触发自动生成“第 0 号云端遗嘱”。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: JY-07 是我……22:58 切换是我做的。可、可我以为只是例行验收，我不知道会真的强磁封存！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 例行验收不会连调三次磁场，更不会专挑钟辞独自在舱里的时候。纪语，你的账号被用来开了门，
+                  真正伸手的是 01 号台的 W-00。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58 纪语账号切换夜间模式，23:08—23:14 W-00 在 01 号台三次强磁封存至 6000 高斯。证人继续。
+            wrongText: 后台日志显示 W-00 于 23:08—23:14 连续三次强磁封存，强度 3000→5000→6000 高斯，纪语账号 22:58 切换夜间见证。用后台日志击穿“只是自检”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jiyu
+            emotion: sweat
+            text: 审判长，我承认 22:58 是我切了夜间见证。可我真的以为是正常验收，不是要封存死人……
+          - type: dialogue
+            speaker: liuyi
+            emotion: sad
+            text: 我只知道钟先生是为了“第 0 号”留下来的。那孩子从来不乱说，他说封存章会自己动，就一定会。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传当晚发现现场的保安队长包打听。
+      - type: narration
+        text: >-
+          包打听穿着“遗嘱库特约保安”的制服走上证人席，手里攥着一串钥匙，
+          左脚鞋带还散着，显然是一路小跑来的。他先朝那把被拆下来的见证椅看了一眼，咽了口唾沫。
+      - type: testimony
+        id: c15_t2
+        title: 包打听的证言 · 我撞开门时里面只有钟辞一个人
+        speaker: baodating
+        health: 4
+        consult: 包打听说 3 号舱反锁、没人进出、钟辞左胸没有圆印、封存章一直锁在柜里、封存机没启动。门禁记录、现场照片、运行日志都能拆。
+        statements:
+          - id: c15_t2_s1
+            speaker: baodating
+            text: 3 号舱的钥匙只有一把，在我腰上。22:45 我巡楼时门就反锁了，连只苍蝇都飞不进去！
+            hint: 22:45 谁刷卡进了 3 号舱？23:06:10 谁持 W-00 进了 3 号舱？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我亲自锁的门！钥匙从不离身，谁能进去？钟主任是见证官，他有卡也没用，门是从里面反锁的！
+              - type: dialogue
+                speaker: chenmo
+                text: 门从里面反锁，钟辞自己刷卡进去的。包队长，你的钥匙只防得住走门的人，防不住最高权限 W-00。
+          - id: c15_t2_s2
+            speaker: baodating
+            text: 我 23:40 撞开门时，钟辞左胸衣服平平整整，哪有什么圆印？封存章也一直锁在柜里，没人碰过。
+            hint: 现场照片里钟辞左胸有什么？脚边滚着什么？章面直径多少？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我记得清清楚楚！他左手按着胸口，衣服干干净净的，脚边也没有什么东西……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 干干净净？现场照片里他左胸衬衫有一圈直径 6 厘米的圆形压痕，
+                  脚边滚着那只刻“云端遗嘱·防伪封存”的黑色封存章。包队长，你这眼睛是自带熨斗？
+          - id: c15_t2_s3
+            speaker: baodating
+            text: 3 号舱里安安静静，封存机根本没启动，屏幕也没显示什么“第 0 号遗嘱已见证”。
+            hint: 封存机日志 23:08—23:14 记录了什么？23:18:30 又报了什么？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 我冲进去时屏幕黑着，见证椅就那么停着。我还以为他趴桌上睡着了……
+              - type: dialogue
+                speaker: chenmo
+                text: 屏幕黑是因为你 23:40 断了电。断电前的记录，机器可替你存着呢。
+        rules:
+          - statement: c15_t2_s1
+            evidence: c15_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 苍蝇飞不进去？门禁记录显示 22:45 钟辞刷卡进入 3 号舱，之后确实没有普通人进出——
+                  可 23:06:10 冷言持 W-00 刷开了舱门，23:19:40 才离开。最高权限刷卡，你腰上的钥匙可拦不住。
+              - type: narration
+                text: >-
+                  门禁与见证舱记录投影：22:45 钟辞刷卡进入 3 号见证舱；23:06:10 冷言持 W-00 进入 3 号舱；
+                  23:08—23:14 封存机三次强磁封存；23:19:40 冷言离开；23:40 包打听断电开门。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 冷总？老板的卡还能开 3 号舱？我一直以为最高权限只是看报表用的……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你守的是钥匙，人家刷的是最高权限。门锁没坏，权限把他放进去了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:06:10—23:19:40 冷言持 W-00 进入 3 号见证舱，钟辞并非独自在舱内。证人继续。
+            wrongText: 门禁记录显示冷言 23:06:10 持 W-00 进入 3 号见证舱、23:19:40 离开，钟辞并非独自在舱内。用门禁记录击穿“没人进得去”。
+            penalty: 1
+          - statement: c15_t2_s2
+            evidence: c15_bench_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 封存章锁在柜里？现场照片里钟辞左胸衬衫有直径约 6 厘米的圆形压痕，
+                  脚边滚着一只黑色智能磁封存章，章面刻“云端遗嘱·防伪封存”，屏幕停在“第 0 号遗嘱已见证”！
+              - type: narration
+                text: >-
+                  3 号见证舱现场照片投影：钟辞靠在见证椅上，左手按住左胸；
+                  左胸衬衫有直径约 6 厘米的圆形压痕；脚边滚着黑色智能磁封存章；
+                  屏幕显示“第 0 号遗嘱已见证·零撤销”，见证终端显示“23:14:50 强磁封存成功”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 我、我当时只看见他左手按着胸口，我以为他心口疼……地上那个黑疙瘩我以为是打印机墨盒！
+              - type: dialogue
+                speaker: chenmo
+                text: 打印机墨盒不会压出 6 厘米的圆印，更不会写着“防伪封存”。包队长，那不是墨盒，是凶器。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞左胸有 6 厘米圆形压痕，现场有智能磁封存章，屏幕显示第 0 号遗嘱已见证。证人继续。
+            wrongText: 现场照片显示钟辞左胸有直径 6 厘米圆形压痕，脚边有智能磁封存章，屏幕停在“第 0 号遗嘱已见证”。用现场照片击穿“没有圆印、章锁在柜里”。
+            penalty: 1
+          - statement: c15_t2_s3
+            evidence: c15_magnet_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 封存机没启动？运行日志写得明明白白：23:08:15 强磁封存 3000 高斯，23:10:40 5000 高斯，
+                  23:14:50 6000 高斯并记录“第 0 号遗嘱已见证”；23:18:30 报警“心室停搏”。屏幕当时就亮着！
+              - type: narration
+                text: >-
+                  《3 号见证舱封存机运行日志》投影：23:08:15 强磁封存 3000 高斯；23:10:40 5000 高斯；
+                  23:14:50 6000 高斯，记录“第 0 号遗嘱已见证”；23:18:30 生命体征传感器报警“心室停搏”；
+                  23:40 包打听手动断电开门。
+              - type: dialogue
+                speaker: baodating
+                emotion: sad
+                text: 我要是 23:18 就看见报警，是不是还能救他……都怪我看见屏幕太花，直接拉了闸。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你拉闸是想救急，不怪你。可机器在断电前已经把这三次强磁记下来了——
+                  有人拿着最高权限，把磁场一档一档拧到了 6000 高斯。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:08—23:14 封存机三次强磁封存至 6000 高斯，23:18:30 钟辞心室停搏。证人继续。
+            wrongText: 运行日志显示 23:08—23:14 三次强磁封存 3000→5000→6000 高斯，23:18:30 心室停搏。用运行日志击穿“封存机没启动”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sweat
+            text: 审判长，我包打听这回真不是瞎编，我是真没看清圆印和封存章。以后守门不光看锁，还得看老板的卡！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 传值班主任医正，就初检结论作证。
+      - type: prosecutor
+        speaker: bailu
+        text: 审判长，检方补充提交智能磁封存章的检测报告。原装 50 高斯防伪磁芯被换成 6000 高斯钕磁芯，章柄提取到冷言右手拇指指纹。
+        evidence: c15_seal_magnet
+        reopen: true
+      - type: narration
+        text: >-
+          医正走上证人席，手里拿着初检记录单。他今天没有穿白大褂，只穿了一件洗得发灰的衬衫，
+          站定后先看了一眼被告席上的冷言，又迅速移开目光。
+      - type: testimony
+        id: c15_t3
+        title: 医正的证言 · 情绪激动诱发心源性猝死
+        speaker: yizheng
+        health: 4
+        consult: 医正说钟辞 23:55 心梗死亡、无外伤无中毒、封存章只是普通印章、初检是独立判断。正式尸检报告、改装封存章、初检记录单都能拆。
+        statements:
+          - id: c15_t3_s1
+            speaker: yizheng
+            text: 我 23:55 到现场时钟辞已经没有呼吸、脸色发白，就是典型的心梗，绝对没有外伤，也没有中毒。
+            hint: 正式尸检报告写明的死亡时间、左胸压痕与起搏器程控记录是什么？心脏有没有梗死？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 现场没搏斗、没血迹，脉搏没了、瞳孔散了，按心梗报最符合流程。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 最符合流程，不一定最符合尸体。医正，你连他左胸的衣服都没掀开看一下？
+          - id: c15_t3_s2
+            speaker: yizheng
+            text: 现场没有看到封存章压胸，那只是一枚普通防伪印章，磁场很小，不可能伤人。
+            hint: 封存章里换了什么磁芯？磁场多少高斯？章柄有谁的指纹？与左胸压痕是否吻合？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 我只看了一眼见证椅，封存章黑乎乎的，谁知道里面有什么……胸口也没有明显伤口。
+              - type: dialogue
+                speaker: chenmo
+                text: 没有伤口，是因为强磁不是刀。它不在皮肤上留口子，它直接让起搏器闭嘴。
+          - id: c15_t3_s3
+            speaker: yizheng
+            text: 初检记录写得很清楚，我是独立判断，没有人打电话让我怎么写。
+            hint: 初检记录单备注栏写着什么时间、谁来的电话、让怎么写？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我是有执业资格的医生，初检结论当然由我负责。你们不能因为尸检不一样，就怀疑我受人指使。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 我们不怀疑你受人指使，我们只看你亲笔写的备注栏。
+        rules:
+          - statement: c15_t3_s1
+            evidence: c15_autopsy_heart
+            turnabout: C-R72
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 心梗？正式尸检报告写得清清楚楚：左胸起搏器囊袋表面有直径约 6 厘米圆形压痕，
+                  起搏器程控记录 23:14:50 进入磁铁模式，23:18:30 心室停搏，心脏无急性梗死、毒物筛查阴性！
+                  这是强磁场抑制心脏起搏器致死！
+              - type: narration
+                text: >-
+                  《钟辞尸检报告》投影：左胸起搏器囊袋表面皮肤有直径约 6 厘米圆形压痕；
+                  起搏器程控记录显示 23:14:50 进入磁铁模式（MO），起搏被抑制；23:18:30 心室停搏；
+                  心脏无急性梗死、冠脉无堵塞，胃内容物毒物筛查阴性；死亡时间 23:18:30；
+                  结论：符合强磁场抑制心脏起搏器致心脏停搏死亡，非心源性猝死。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 磁铁模式……我、我初检时根本没调起搏器程控，只凭“现场无外伤”就写了心梗。
+                  23:18:30，比初检早了三十七分钟。
+              - type: dialogue
+                speaker: chenmo
+                text: 三十七分钟，足够一个人从 3 号舱走回中控室，也足够一通电话把“他杀”改成“心梗”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞死亡时间 23:18:30，死因系强磁场抑制心脏起搏器致心室停搏，非心源性猝死。证人继续。
+            wrongText: 正式尸检报告显示左胸 6 厘米圆形压痕，起搏器 23:14:50 进入磁铁模式、23:18:30 心室停搏，心脏无梗死，系强磁抑制起搏器致死。用尸检报告击穿“心梗无外伤”。
+            penalty: 1
+          - statement: c15_t3_s2
+            evidence: c15_seal_magnet
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 普通防伪印章？检测报告写得清楚：原装 50 高斯磁芯被换成 6000 高斯钕磁芯，
+                  章柄内有 3000/5000/6000 三档旋钮，章柄提取到冷言右手拇指指纹，章面直径 6 厘米与左胸压痕完全吻合！
+              - type: narration
+                text: >-
+                  改装封存章检测投影：原装 50 高斯防伪磁芯被替换为 6000 高斯钕磁芯；
+                  章柄内藏三档强度旋钮（3000/5000/6000 高斯）；章面直径 6 厘米，与钟辞左胸圆形压痕
+                  及起搏器囊袋位置吻合；章柄提取冷言右手拇指指纹；磁芯更换处有新鲜胶痕。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 6000 高斯……我要是掀开衣服看一眼那个圆印，就该知道不是心梗。可冷总在门口朝我摆手，
+                  让我“先按心梗报，胸前圆印别写”……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他摆一次手，你就把 6 厘米的压痕写成“无外伤”？医正，医生的手不能这么听人摆布。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：3 号舱封存章被改装为 6000 高斯强磁装置，章柄有冷言指纹，与钟辞左胸压痕吻合。证人继续。
+            wrongText: 封存章检测显示原装 50 高斯磁芯被换成 6000 高斯钕磁芯，带三档旋钮，章柄有冷言指纹，章面与左胸压痕吻合。用改装封存章击穿“普通印章不伤人”。
+            penalty: 1
+          - statement: c15_t3_s3
+            evidence: c15_autopsy_initial
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: hold_it
+                text: 独立判断？初检记录单备注栏是你亲笔写的：“23:52 冷总来电，先按心梗报，
+                  发布会后再说；胸前圆印和封存章先别写。”这叫你独立判断？
+              - type: narration
+                text: >-
+                  《钟辞初检记录单》投影：诊断“突发心源性猝死”，死亡时间“23:55”；
+                  备注栏手写“23:52 冷总来电，先按心梗报，发布会后再说；胸前圆印和封存章先别写”，签名医正。
+                  与正式尸检 23:18:30 起搏器磁抑制死亡结论不符。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 那通电话是 23:52 打来的……我还没写完初检，冷总就说发布会不能出岔子，
+                  让我先按心梗报，等发布会结束再补尸检。我、我照写了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：医正初检“心梗”结论系 23:52 接冷言电话后按指示填写，与正式尸检不符。证人继续。
+            wrongText: 初检记录单备注栏写明“23:52 冷总来电，先按心梗报”，医正签名，与正式尸检矛盾。用初检记录单击穿“独立判断无人指使”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我愿当庭作废初检单，并接受执业调查。是我把医生的笔借给了权力。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传第 0 号遗嘱的“见证人”老K与王老板。
+      - type: narration
+        text: >-
+          老K和王老板一起走上证人席。老K手里还拎着剧场道具清单，王老板则捏着一袋刚出炉的奶油泡芙。
+          两人互相看了一眼，异口同声地表示：第 0 号遗嘱是他们 22:40 亲手见证的，绝对错不了。
+      - type: testimony
+        id: c15_t4
+        title: 老K与王老板的证言 · 第 0 号遗嘱是我们亲手见证的
+        speaker: laok
+        health: 4
+        consult: 老K与王老板说 22:40 在 3 号见证舱见证钟辞亲口立第 0 号遗嘱，签名和声音都真。第 0 号遗嘱、预录“我同意”素材、遗嘱登记册都能拆。
+        witnesses:
+          - { id: laok, name: 老K }
+          - { id: wanglaoban, name: 王老板 }
+        statements:
+          - id: c15_t4_s1
+            speaker: laok
+            witness: laok
+            text: 22:40 我和王老板在 3 号见证舱见证了钟辞亲口立下第 0 号遗嘱，见证人签名栏就是我们俩的名字！
+            hint: 第 0 号遗嘱电子水印生成时间是多少？老K与王老板几点刷卡离开？钟辞几点进 3 号舱？
+            reactions:
+              - { speaker: wanglaoban, text: 对，我亲手签的见证人，签完字我们还赶着回去做清明青团呢！ }
+            press:
+              - type: dialogue
+                speaker: laok
+                emotion: normal
+                text: 我们剧场和王老板的面包房为了祭祖供品摆盘吵了几天，钟主任让我们先录云遗嘱、再签见证，
+                  签完我们还赶着回去排练清明短剧呢。
+              - type: dialogue
+                speaker: chenmo
+                text: 赶着回去排练，22:35:20 就走了。可第 0 号遗嘱的水印显示 23:36:50 才生成——
+                  你们俩是隔空见证的？再说钟辞 22:45 才进的 3 号舱。
+          - id: c15_t4_s2
+            speaker: wanglaoban
+            witness: wanglaoban
+            text: 第 0 号遗嘱里“我同意，遗嘱成立，零撤销”是钟辞亲口说的，音视频抓拍都是真的，见证人签名也是我们亲手签的。
+            hint: 预录视频是什么时候创建的？画面里有真实人物吗？音轨是怎么来的？见证人签名从哪复制？
+            reactions:
+              - { speaker: laok, text: 对，那段“我同意”视频里声音就是钟主任，见证人签名也清清楚楚！ }
+            press:
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: sweat
+                text: 我们自己的体验遗嘱里确实说了“我同意”……可第 0 号遗嘱是钟主任的，我们没听清他念什么就签字了。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没听清就签字，签名还被系统复制到第 0 号遗嘱后面。王老板，你签的是自己的遗嘱，
+                  不是替钟辞同意把全部数字遗产送给终言科技。
+          - id: c15_t4_s3
+            speaker: laok
+            witness: laok
+            text: 我们录完自己的体验遗嘱就走了，后面系统自动生成什么第 0 号补充遗嘱，我们根本不知道，那跟我们没关系。
+            hint: 遗嘱登记册里正常遗嘱几份？第 0 号怎么来的？见证人签名复制自哪两份？
+            reactions:
+              - { speaker: wanglaoban, text: 对，后面的事我们真不知道！我们连第 0 号内容都没细看。 }
+            press:
+              - type: dialogue
+                speaker: laok
+                emotion: normal
+                text: 我们只录了一份自己的体验遗嘱，后头什么第 0 号，我一概不知。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你们是不知道，可系统拿你们的名字又“见证”了一份第 0 号。老K，你们录的不是一份遗嘱，
+                  是一套自动见证模板的第一页。
+        rules:
+          - statement: c15_t4_s1
+            evidence: c15_zero_will
+            turnabout: C-R73
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 22:40 当场见证？第 0 号遗嘱的电子水印写着生成时间 23:36:50，落款时间却倒退成 22:40！
+                  门禁记录显示，你们 22:35:20 已经刷卡离开遗嘱库，钟辞 22:45 才进的 3 号舱！
+              - type: narration
+                text: >-
+                  《第 0 号云端遗嘱》投影：落款“4 月 6 日 22:40 本人亲口确认”；
+                  系统水印“文件生成时间 23:36:50”；语音来源“4 月 1 日校准样本与体验用户采样拼接”；
+                  见证人签名复制自第 3 号、第 7 号体验遗嘱；钟辞备注栏“我未确认，自动生成”。
+                  门禁记录：老K、王老板 22:35:20 已离开；钟辞 22:45 才进入 3 号舱。
+              - type: dialogue
+                speaker: laok
+                emotion: shock
+                text: 23:36:50？我们那时候都在剧场搬道具了，谁还在舱里见证啊！而且 22:40 钟主任根本还没进 3 号舱！
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: shock
+                text: 我 22:35 就回去揉青团面了，手上全是糯米粉，哪有空签什么第 0 号遗嘱！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号遗嘱生成于 23:36:50，晚于老K、王老板离开 61 分钟，也晚于钟辞死亡 18 分钟，非现场见证。证人继续。
+            wrongText: 第 0 号遗嘱水印生成时间 23:36:50，而老K、王老板 22:35:20 已离开、钟辞 22:45 才进 3 号舱，22:40 不可能现场见证。用遗嘱与门禁击穿“亲手见证”。
+            penalty: 1
+          - statement: c15_t4_s2
+            evidence: c15_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 现场抓拍？这段视频原名叫《验收演示-我同意-通用素材.mp4》，21:30 就创建好了！
+                  画面是通用见证舱空景与数字人剪影，没有真实人物，音轨是合成配音“我同意，遗嘱成立，零撤销”！
+              - type: narration
+                text: >-
+                  见证云素材库投影：文件“验收演示-我同意-通用素材.mp4”，创建时间 4 月 6 日 21:30；
+                  画面为通用见证舱空景与数字人剪影、无真实人物；音轨“我同意，遗嘱成立，零撤销”为合成配音；
+                  23:36:50 被自动插入第 0 号云端遗嘱及发布会演示页；见证人签名复制自第 3、7 号体验遗嘱。
+              - type: dialogue
+                speaker: wanglaoban
+                emotion: shock
+                text: 21:30 就准备好了？那比我们录体验遗嘱还早一个小时！原来这“我同意”是提前拼好的假声！
+              - type: dialogue
+                speaker: chenmo
+                text: 你们 22:20 录的是真体验遗嘱，但第 0 号遗嘱上的“我同意”和见证人签名，
+                  是有人从素材库和你们的体验遗嘱里剪下来贴上去的。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号遗嘱所附“我同意”音视频系 21:30 预录通用素材，音画均为合成，非现场录制。证人继续。
+            wrongText: 预录素材 21:30 创建，画面为数字人剪影、合成配音，见证人签名复制自第 3、7 号体验遗嘱。用预录视频击穿“钟辞亲口说的、签名是亲手签的”。
+            penalty: 1
+          - statement: c15_t4_s3
+            evidence: c15_will_registry
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 你们不知道，机器可全记着。遗嘱登记册里正常编号只有 13 份，最上面多出一行“第 0 号·立遗嘱人钟辞”；
+                  见证人签名复制自第 3 号、第 7 号体验遗嘱，签署时间写 22:40，生成时间却是 23:36:50！
+              - type: narration
+                text: >-
+                  《云端遗嘱库登记册》投影：正常编号第 1—13 号，均为市民本人现场确认；
+                  第 0 号“立遗嘱人钟辞·见证人老K、王老板·签署时间 22:40”；
+                  页脚水印生成时间 23:36:50；备注“见证人签名复制自第 3 号、第 7 号体验遗嘱，非本人现场签署”。
+              - type: dialogue
+                speaker: laok
+                emotion: angry
+                text: 十三份真遗嘱加一份第 0 号？拿我们俩的名字当模板，替一个已经走了的人一键生成遗嘱？这也叫传家？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 这不叫传家，这叫批量生产“同意”。钟辞不肯签，所以有人让他永远签不了字。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：遗嘱库另有 13 份真实遗嘱，第 0 号系自动生成，见证人签名复制自体验遗嘱。证人继续。
+            wrongText: 登记册显示 13 份真实遗嘱外多出第 0 号，生成于 23:36:50，见证人签名复制自第 3、7 号体验遗嘱。用登记册击穿“后面的事不知道”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: wanglaoban
+            emotion: sweat
+            text: 麦律师，我们自己的体验遗嘱到底算不算数？我可不想回去被老K说我连遗嘱都跟系统拼单！
+          - type: dialogue
+            speaker: laok
+            emotion: angry
+            text: 不算的肯定得重录！明天我就把剧场道具清单贴到遗嘱库门口，让全城看看这“一键传家”有多离谱！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传见证员纪语就夜间模式接受补充询问。
+      - type: narration
+        text: >-
+          纪语重新走上证人席。这一次她没有拿平板，双手交叠放在身前，指尖因为用力而发白。
+          旁听席上有人举起“我们要自己签字”的纸牌，她看了一眼，又迅速低下头。
+      - type: testimony
+        id: c15_t5
+        title: 纪语的更新证言 · 我只是按流程开了夜间见证
+        speaker: jiyu
+        health: 4
+        consult: 纪语仍说夜间见证是正常自检、没收到指示、自己一直在中控室复核设备。她的手机短信、后台日志和门禁记录都能拆，迫使她承认冷言指使。
+        statements:
+          - id: c15_t5_s1
+            speaker: jiyu
+            text: 我 22:58 把 3 号舱切到夜间自动见证，是正常设备自检，没收到任何人的指示。
+            hint: 纪语手机里 23:00 冷言发来的短信写了什么？让她把 3 号舱切到什么模式？
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 夜间模式本来就是见证员账号的常规操作，我每天都要切，不需要谁批准。
+              - type: dialogue
+                speaker: chenmo
+                text: 每天都要切，偏偏这一晚切完就有人死了。纪语，常规操作不会挑着 23:00 来一条短信。
+          - id: c15_t5_s2
+            speaker: jiyu
+            text: 纪语账号 JY-07 的操作都是系统自动记录，我根本没碰过中控台。
+            hint: 见证云后台日志里 JY-07 几点切换了哪个舱？中控室 01 号台是谁的登录？
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sweat
+                text: 账号是系统自动登录的！我只是站在旁边，可能是机器误识别了我的工牌……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 误识别能精准切到 3 号舱夜间模式，还能在 23:00 收到“别留人工确认”的短信？
+          - id: c15_t5_s3
+            speaker: jiyu
+            text: 我昨晚一直在中控室复核设备，冷总去没去 3 号舱的事我完全不知道。
+            hint: 门禁记录显示冷言几点进入 3 号舱、几点离开？他离开时纪语在做什么？
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 我戴着耳机核对发布会议程，没注意旁边。冷总走没走，我真的不知道。
+              - type: dialogue
+                speaker: chenmo
+                text: 你戴着耳机，却能替他记清“一直在中控室复核设备”。纪语，你的耳机还会传话？
+        rules:
+          - statement: c15_t5_s1
+            evidence: c15_jiyu_phone
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没收到指示？你手机里 23:00 冷言的短信写着：“把 3 号舱切到夜间自动见证模式，
+                  别留人工确认，遗嘱我来签。钟辞要是问，就说系统自检。”23:20 又让你统一口径，强磁封存的事一个字别提！
+              - type: narration
+                text: >-
+                  纪语手机短信投影：23:00 冷言“把 3 号舱切到夜间自动见证模式，别留人工确认，遗嘱我来签。
+                  钟辞要是问，就说系统自检。”23:20 冷言“今晚你只说我一直在中控室复核设备，
+                  强磁封存的事你一个字都别提，胸前圆印更不许说。”发送基站：遗嘱库中控室。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: 我……是冷总发的。23:00 他让我切模式，说发布会前要跑一遍“无人工”流程，
+                  让我把人工确认关掉。23:20 又让我咬死他在中控室复核设备。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 无人工流程，就是没有立遗嘱人、没有确认、没有阻拦。纪语，你关掉的不是确认键，是钟辞的活路。
+              - type: update_testimony
+                message: 证词已更新：纪语承认按冷言短信切换夜间见证并统一口径，请回头复查新的句子。
+                recheck: [c15_t5_s1, c15_t5_s2, c15_t5_s3]
+                replace:
+                  - id: c15_t5_s1
+                    text: 23:00 我收到冷总短信，是他让我把 3 号舱切到夜间自动见证模式，别留人工确认，说遗嘱他来签。
+                add:
+                  - id: c15_t5_s4
+                    speaker: jiyu
+                    witness: jiyu
+                    text: 冷总还让我咬死他一直在中控室复核设备，强磁封存的事一个字都别提。我照做了，因为他说不照做就停我的账号。
+                rules:
+                  - statement: c15_t5_s4
+                    evidence: c15_magnet_log
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 让你统一口径，是因为他知道自己 23:08 到 23:14 让人做了什么。
+                          封存机日志三次强磁封存全由 W-00 发起，第三次 6000 高斯压满胸口。
+                      - type: narration
+                        text: >-
+                          《3 号见证舱封存机运行日志》再次投影：22:58 夜间自动见证模式；
+                          23:08:15、23:10:40、23:14:50 W-00 连续三次强制强磁封存，强度 3000、5000、6000 高斯；
+                          23:18:30 生命体征报警“心室停搏”；01 号台正是中控室内唯一登录 W-00 的终端。
+                      - type: dialogue
+                        speaker: jiyu
+                        emotion: sad
+                        text: 他让我切模式、关确认，又让我说谎。我当时就该知道，那不是验收，是杀人。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：纪语受冷言短信指使切换夜间见证、关闭人工确认并统一口径。证词更新在案。
+                    wrongText: 封存机日志显示 23:08—23:14 W-00 在 01 号台三次强制强磁封存至 6000 高斯，纪语按冷言短信切夜间见证并统一口径。用运行日志击穿新证言。
+                    penalty: 1
+          - statement: c15_t5_s2
+            evidence: c15_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没碰过中控台？后台日志第一行就是 22:58 你的账号 JY-07 将 3 号见证舱切换为夜间自动见证模式，
+                  登录终端就在中控室！账号不会自己长脚走过去按鼠标。
+              - type: narration
+                text: >-
+                  后台日志操作链投影：22:58:10 JY-07 登录中控室 02 号台，切换 3 号舱夜间自动见证模式；
+                  22:58:42 关闭人工确认；23:00 冷言短信到达；23:08:15 起 01 号台 W-00 强制强磁封存。
+              - type: dialogue
+                speaker: jiyu
+                emotion: sweat
+                text: 是我切的……我关了人工确认。冷总说发布会要展示“全自动”，让我别走正常确认流程。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：22:58 纪语账号 JY-07 在中控室切换夜间模式并关闭人工确认。证人继续。
+            wrongText: 后台日志显示 22:58 JY-07 登录中控室切换 3 号舱夜间见证并关闭人工确认。用后台日志击穿“账号自动记录、我没碰过”。
+            penalty: 1
+          - statement: c15_t5_s3
+            evidence: c15_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 不知道他进没进舱？门禁记录：23:06:10 冷言持 W-00 进入 3 号见证舱，23:19:40 离开。
+                  这十三分半钟，他就站在钟辞旁边！
+              - type: narration
+                text: >-
+                  3 号见证舱门禁记录投影：23:06:10 冷言 W-00 进入；23:06:20—23:19:30 01 号台 W-00 在线；
+                  23:08:15—23:14:50 三次强磁封存；23:18:30 生命体征报警；23:19:40 冷言离开；23:21 缓存被清理。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: 他就站在里面……我戴着耳机，可我看得见监控画面。他出来的时候还拍了一下我的肩，
+                  说“今晚你什么都不知道”。
+              - type: dialogue
+                speaker: chenmo
+                text: 拍肩不是安慰，是提醒你闭嘴。纪语，你现在想起来了？
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:06:10—23:19:40 冷言在 3 号见证舱，纪语当时在中控室。证人继续。
+            wrongText: 门禁记录显示冷言 23:06:10 进入 3 号见证舱、23:19:40 离开，01 号台同期被 W-00 使用。用门禁记录击穿“不知道他去没去”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jiyu
+            emotion: sad
+            text: 审判长，我把知道的全说了。是我关掉了人工确认，可我真的不知道封存章里被换成了强磁芯……
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传钟家保姆柳姨再次作证。
+      - type: narration
+        text: >-
+          柳姨把买菜记事本放在证人台上，又看了一眼旁听席里的街坊。她张了张嘴，先说的却还是
+          “我什么都不知道”。麦秆没有催她，只把第 0 号遗嘱复印件轻轻推到她面前。
+      - type: testimony
+        id: c15_t6
+        title: 柳姨的更新证言 · 第 0 号遗嘱是他自己弄的
+        speaker: liuyi
+        health: 4
+        consult: 柳姨仍说钟辞只提过累、没交给她东西、22:40 已回家。她的记事本、第 0 号遗嘱都能拆，迫使她说出钟辞托付。
+        statements:
+          - id: c15_t6_s1
+            speaker: liuyi
+            text: 钟先生昨晚只说自己累，从没提过什么椅子会自己封存，也没把什么东西交给我。
+            hint: 柳姨记事本 22:40 条目写着钟辞说了什么？本子里夹着什么？
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: normal
+                text: 我们就是聊了几句家常，我劝他早点回家喝汤，他说发布会还要忙。别的真没有。
+              - type: dialogue
+                speaker: chenmo
+                text: 聊家常会聊到“第 0 号遗嘱”和“零点发布会拆封存章”？柳姨，你的家常记得挺专业。
+          - id: c15_t6_s2
+            speaker: liuyi
+            text: 我就是个保姆，遗嘱库的事轮不到我插嘴，钟先生的遗嘱我碰都没碰过。
+            hint: 第 0 号遗嘱复印件哪里来的？遗嘱里立遗嘱人是谁？受益人是谁？
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 我哪敢碰遗嘱库的东西？我就是个做饭打扫的保姆，平时连见证舱门都不进。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你没碰遗嘱库，可钟辞把第 0 号遗嘱复印件交给了你。他不交给别人，是因为他知道你一定会留着。
+          - id: c15_t6_s3
+            speaker: liuyi
+            text: 昨晚 22:40 我早就回家给儿子做饭了，根本没在遗嘱库见过钟先生。
+            hint: 柳姨记事本 22:40 写着她在哪里、见了谁、听到了什么？
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sweat
+                text: 我、我记错了？人上了年纪，时间记不清。反正我没看见什么遗嘱，也没听见什么封存章……
+              - type: dialogue
+                speaker: chenmo
+                text: 记不清时间，却记得清清楚楚“没有遗嘱、没有封存章”。柳姨，你记得比谁都清楚。
+        rules:
+          - statement: c15_t6_s1
+            evidence: c15_liuyi_note
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 没提过？你的记事本 22:40 条目写着：“钟先生说系统会替活人甚至替死人自动生成遗嘱，
+                  第 0 号连他的声音都是拼的；今晚他要守着拍下来，明天 00:00 发布会当众拆封存章。”
+              - type: narration
+                text: >-
+                  柳姨记事本投影：4 月 6 日 22:40 条目完整记录钟辞的话——
+                  系统会替活人甚至死人自动生成遗嘱，第 0 号连声音都是拼的；钟辞要守夜拍下，
+                  发布会当众拆封存章；并托柳姨保管第 0 号遗嘱复印件，“要是他出事，就交给麦律师”。
+              - type: dialogue
+                speaker: liuyi
+                emotion: shock
+                text: 我写的……是我写的。我怕他们说我多管闲事，怕钟家把我辞了，
+                  可钟先生明明把最要紧的东西交给了我。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你记下的不是多管闲事，是钟辞留给法庭的遗言。
+              - type: update_testimony
+                message: 证词已更新：柳姨承认钟辞 22:40 已告知第 0 号遗嘱会自己生成并托付复印件，请回头复查新的句子。
+                recheck: [c15_t6_s1, c15_t6_s2, c15_t6_s3]
+                replace:
+                  - id: c15_t6_s1
+                    text: 钟先生 22:40 告诉我系统会替人自动生成遗嘱、第 0 号连声音都是拼的，还托我保管复印件，说要是我出事就交给麦律师。
+                add:
+                  - id: c15_t6_s4
+                    speaker: liuyi
+                    witness: liuyi
+                    text: 牛皮纸袋里是第 0 号遗嘱复印件，我把它夹在记事本里藏了一夜。我因为怕冷总，才一直不敢交出来。
+                rules:
+                  - statement: c15_t6_s4
+                    evidence: c15_zero_will
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 你藏的不是一份复印件，是钟辞用全部数字遗产换来的“赠与终言科技”。
+                          第 0 号遗嘱水印生成时间 23:36:50，比钟辞死亡晚 18 分钟！
+                      - type: narration
+                        text: >-
+                          《第 0 号云端遗嘱》与复印件并列投影：立遗嘱人钟辞，见证人老K、王老板，
+                          内容将全部数字遗产及云端遗嘱库原始数据赠与终言科技；水印生成时间 23:36:50；
+                          钟辞备注栏“我未确认，自动生成”。
+                      - type: dialogue
+                        speaker: liuyi
+                        emotion: sad
+                        text: 钟先生要把全部家当送给害他的人……他守了一辈子遗嘱，最后被人用一份假遗嘱送走。
+                          审判长，我错了，我不该因为害怕就把本子藏起来。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：柳姨交出的记事本与第 0 号遗嘱印证钟辞死亡后自动生成遗嘱。证词更新在案。
+                    wrongText: 第 0 号遗嘱水印生成于 23:36:50，晚于钟辞死亡 18 分钟，内容将全部数字遗产赠与终言科技，与柳姨记事本一致。用第 0 号遗嘱击穿新证言。
+                    penalty: 1
+          - statement: c15_t6_s2
+            evidence: c15_zero_will
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没碰过遗嘱？第 0 号遗嘱复印件就在你记事本里夹着！立遗嘱人钟辞，见证人老K、王老板，
+                  受益人终言科技，生成时间 23:36:50——这不是遗嘱，是有人替钟辞写的认捐书。
+              - type: narration
+                text: >-
+                  《第 0 号云端遗嘱》投影：立遗嘱人钟辞，见证人老K、王老板，落款 22:40；
+                  内容将钟辞全部数字遗产及云端遗嘱库原始数据赠与终言科技；
+                  语音来源“4 月 1 日校准样本与体验用户采样拼接”；见证人签名复制自第 3、7 号体验遗嘱。
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 是钟先生塞给我的……他说他信不过别人，就信我这个老太婆不会把本子扔了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：柳姨持有第 0 号遗嘱复印件。证人继续。
+            wrongText: 第 0 号遗嘱将钟辞全部数字遗产赠与终言科技，生成于 23:36:50，复印件就在柳姨记事本中。用第 0 号遗嘱击穿“没碰过遗嘱”。
+            penalty: 1
+          - statement: c15_t6_s3
+            evidence: c15_liuyi_note
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 早就回家了？记事本 22:40 明确写着你还在遗嘱库，钟辞亲手把第 0 号遗嘱复印件交给你。
+                  你 22:40 见了他，23:10 才离开，对不对？
+              - type: narration
+                text: >-
+                  遗嘱库大厅门禁与记事本并排投影：柳姨 22:25 刷卡进入、23:10 离开；
+                  记事本 22:40 条目完整记录钟辞托付第 0 号遗嘱复印件及“若我出事交给麦律师”。
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 对，我 23:10 才走。回家以后一晚上没睡着，听见钟先生出事，我更不敢把本子拿出来……
+              - type: dialogue
+                speaker: chenmo
+                text: 你怕，是因为知道有人不想让这本子见光。现在它见光了。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：柳姨 22:40 在遗嘱库接收钟辞托付的第 0 号遗嘱复印件，23:10 离开。证人继续。
+            wrongText: 记事本 22:40 条目与门禁记录证明柳姨 22:40 仍在遗嘱库并接收钟辞托付。用记事本击穿“早已回家”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liuyi
+            emotion: sad
+            text: 审判长，我老太婆胆子小，可我今天把话放这儿：钟先生不是心梗，是有人不让他拆封存章。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传云端遗嘱库数据记录员小录，就后台日志与预录画面作证。
+      - type: narration
+        text: >-
+          小录抱着一摞后台日志打印件走上证人席，最上面那张还热着。他把打印件放下，
+          又从包里掏出硬盘：“镜像我带来了，谁删过、谁改过，都在里面。”
+      - type: testimony
+        id: c15_t7
+        title: 小录的证言 · 后台不会撒谎
+        speaker: xiaolu
+        health: 4
+        consult: 小录说后台只有自检、没有强制强磁封存，第 0 号“我同意”是现场录制，电子见证笔只是普通签字笔。后台日志、预录素材、电子见证笔都能拆。
+        statements:
+          - id: c15_t7_s1
+            speaker: xiaolu
+            text: 见证云后台只有系统自检记录，没有谁强制强磁封存，更不可能远程操作。
+            hint: 23:08—23:14 后台记录了几次强磁封存？由哪个账号发起？操作终端定位在哪里？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 后台日志我都看了，22:58 以后全是系统自检，没看到任何人工强制指令。
+              - type: dialogue
+                speaker: chenmo
+                text: 没看到人工指令，是因为你只看被清理过的表层日志。镜像里的 01 号台可没被清掉。
+          - id: c15_t7_s2
+            speaker: xiaolu
+            text: 第 0 号遗嘱所附“我同意”音视频是 22:40 现场录制的，人物、声音、见证人都是真的。
+            hint: 预录视频的创建时间是多少？画面里有真实人物吗？音轨是怎么合成的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 附件里那段“我同意”视频有钟主任的声音，还有见证人签名，怎么看都是现场生成的……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 现场生成的画面，会连一个真人都没有、只剩数字人剪影？小录，你再看看文件属性。
+          - id: c15_t7_s3
+            speaker: xiaolu
+            text: 钟辞那支电子见证笔？那只是支普通签字笔，没有录音功能，早就坏了。
+            hint: 笔背刻着什么？封条是否完整？离线缓存能录多久？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 那就是支纪念签字笔，发布会签到用的。遗嘱记录都走见证云，谁会用笔录音？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 见证云会被删，笔不会。钟辞特意带着它，就是防着有人删记录。
+        rules:
+          - statement: c15_t7_s1
+            evidence: c15_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没有强制强磁？镜像日志写得清清楚楚：23:08:15、23:10:40、23:14:50，
+                  W-00 连续三次强制强磁封存，强度 3000、5000、6000 高斯，操作终端就是中控室 01 号台！
+              - type: narration
+                text: >-
+                  见证云后台镜像投影：22:58 JY-07 切换夜间模式；23:08:15 W-00 强制强磁封存 3000 高斯；
+                  23:10:40 W-00 强制强磁封存 5000 高斯；23:14:50 W-00 强制强磁封存 6000 高斯，
+                  记录“第 0 号遗嘱已见证”；23:18:30 生命体征报警；23:21 缓存被清理但镜像留存；23:36:50 自动生成第 0 号遗嘱。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 镜像里真的有三次强磁封存……我只看表层日志，还以为是系统自检。
+                  难怪 23:21 有人急着清缓存，他删的就是这三行！
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：后台镜像显示 W-00 于 23:08—23:14 三次强制强磁封存至 6000 高斯，01 号台为操作终端。证人继续。
+            wrongText: 后台镜像显示 W-00 于 23:08—23:14 连续三次强制强磁封存，强度升至 6000 高斯，操作终端为中控室 01 号台。用后台日志击穿“只有自检”。
+            penalty: 1
+          - statement: c15_t7_s2
+            evidence: c15_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 现场录制？这段视频原名《验收演示-我同意-通用素材.mp4》，创建时间 21:30，
+                  比钟辞进 3 号舱还早一个多小时！画面是通用空景和数字人剪影，声音是合成配音！
+              - type: narration
+                text: >-
+                  预录素材属性投影：创建时间 4 月 6 日 21:30；原名“验收演示-我同意-通用素材.mp4”；
+                  画面为通用见证舱空景与数字人剪影、无真实人物；音轨为合成配音“我同意，遗嘱成立，零撤销”；
+                  23:36:50 自动插入第 0 号遗嘱及发布会演示页。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 我……我以为附件是现场生成的。21:30 就做好“我同意”，他们从一开始就打算用假画面交差。
+              - type: dialogue
+                speaker: chenmo
+                text: 所以钟辞怎么死的不重要，重要的是发布会里必须“零撤销”。人命成了视频素材的附件。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号遗嘱所附“我同意”视频系 21:30 预录通用素材，非现场录制。证人继续。
+            wrongText: 预录视频 21:30 创建，原名通用素材，画面为数字人剪影、合成配音，23:36:50 被插入第 0 号遗嘱。用预录素材击穿“现场录制”。
+            penalty: 1
+          - statement: c15_t7_s3
+            evidence: c15_zhongci_pen
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 普通签字笔？笔背刻着“防篡改见证笔·离线缓存最后 1.8 秒”，封条完整未拆！
+                  它不是签字笔，是钟辞随身带着的最后一名证人。
+              - type: narration
+                text: >-
+                  钟辞电子见证笔投影：背面“防篡改见证笔·离线缓存最后 1.8 秒”，封条完整；
+                  内置离线芯片，可记录音频、磁场与五感数据；无需联网，见证云无法远程删除。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 离线缓存 1.8 秒……见证云删得掉日志，删不掉这支笔。钟主任早就防着这一手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他知道有人会删记录，所以把最后 1.8 秒留在了自己胸口。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞电子见证笔为封条完整的离线见证装置，缓存最后 1.8 秒。证人继续。
+            wrongText: 笔背刻有“防篡改见证笔·离线缓存最后 1.8 秒”，封条完整，不受见证云删除影响。用见证笔击穿“只是普通签字笔”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，我申请将后台镜像与素材库原件一并封存。这次我不会再只看表层日志了。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 准许。本庭今日已确认：3 号舱三次强磁封存，钟辞死于起搏器磁抑制；第 0 号遗嘱系死后自动生成。
+      - type: choice
+        prompt: 【B14 法官提问】3 号舱没有外伤，钟辞真正的死因是什么？
+        penalty: 1
+        options:
+          - text: 冷言用换成 6000 高斯钕磁芯的封存章压制钟辞左胸起搏器，触发磁铁模式抑制起搏，23:18:30 心室停搏
+            correct: true
+            steps:
+              - type: narration
+                text: >-
+                  回答正确。合议记录：钟辞死亡时间 23:18:30，左胸 6 厘米圆形压痕；起搏器 23:14:50 进入磁铁模式；
+                  封存章原装 50 高斯磁芯被换成 6000 高斯钕磁芯；23:08—23:14 W-00 在 01 号台三次强磁封存。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认被告方意见：钟辞系被强磁场抑制起搏器致死，非心源性猝死。
+          - text: 钟辞长期熬夜，情绪激动引发突发心梗
+            correct: false
+            wrongText: 正式尸检显示心脏无梗死，起搏器程控 23:14:50 进入磁铁模式、23:18:30 心室停搏。再想想 6000 高斯和左胸压痕。
+          - text: 夜间模式见证椅机械故障，夹伤钟辞胸部导致窒息
+            correct: false
+            wrongText: 尸检气道无受压痕迹，左胸有 6 厘米圆形压痕，起搏器记录磁铁模式。凶器是强磁封存章，不是见证椅夹伤。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 本庭宣布休庭。明日继续审理：W-00 强磁轨迹、预录“我同意”素材、冷言的动机，以及第 0 号遗嘱的最后 1.8 秒。
+      - type: goto
+        scene: c15_trial_day2
+
+  - id: c15_trial_day2
+    title: 第十五章·云端见证庭第 2 天：最后 1.8 秒
+    background: bg_c9_final_court
+    day: 33
+    location: 回声市·云端见证法庭
+    music: trial_tension
+    turnabout: C-R75
+    steps:
+      - type: narration
+        text: >-
+          【第十五章·云端见证庭第 2 天】4 月 8 日 09:00，云端见证法庭继续开庭。
+          法庭外的巨幅“零撤销”海报已被市民用便利贴贴满：“遗嘱可以一键传，同意不能替我点。”
+          那只 6000 高斯的黑色封存章摆在中央证物台，章面朝上，像一枚被按停的印章。
+          旁听席上，柳姨把买菜记事本端端正正放在膝头；纪语坐在证人候场区，手里不再拿平板。
+          冷言依旧穿酒红西装，只是胸前的“一键传家”金徽章歪了一点。
+      - type: narration
+        text: >-
+          开庭前，小柯把钟辞的电子见证笔放在证人席旁的读取器上。读取器红灯亮了一下，
+          又暗下去，像有人在很远的地方轻轻吸了一口气。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 现在继续开庭。昨日已确认：钟辞死于强磁场抑制起搏器，3 号舱由 W-00 强制强磁封存。
+          今日审理三项：封存章改装与死亡时间、W-00 行动轨迹、冷言的动机与最后 1.8 秒。
+      - type: dialogue
+        speaker: lengyan
+        emotion: normal
+        text: 审判长，我尊重法庭，但请别把系统故障夸大成杀人。遗嘱库每天见证几百份遗嘱，
+          封存章磁场不稳、起搏器恰好失灵，都可能只是基层操作疏漏。我身为 CEO，负领导责任，但不负杀人责任。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 领导责任不会让一个人 23:06 持 W-00 进 3 号舱、23:08 到 23:14 连调三次强磁封存。
+          传见证员纪语与钟家保姆柳姨。
+      - type: narration
+        text: >-
+          纪语和柳姨一同走上证人席。纪语的手一直攥着衣角，柳姨则把记事本摆得端端正正，
+          像放下一份迟到的证词。
+      - type: testimony
+        id: c15_t8
+        title: 纪语与柳姨的证言 · 封存章锁在柜里一支没动
+        speaker: jiyu
+        health: 4
+        consult: 纪语说封存章锁柜没改装、说明书没写强磁会伤人；柳姨说冷言整晚在办公室。改装封存章、门禁记录、说明书都能拆。
+        witnesses:
+          - { id: jiyu, name: 纪语 }
+          - { id: liuyi, name: 柳姨 }
+        statements:
+          - id: c15_t8_s1
+            speaker: jiyu
+            witness: jiyu
+            text: 中控室柜子里的智能封存章一直是普通防伪章，没人拆过，更不可能换成什么强磁铁。
+            hint: 封存章里换了什么磁芯？磁场多少高斯？章柄有谁的指纹？与左胸压痕是否吻合？
+            reactions:
+              - { speaker: liuyi, text: 封存章我平时都不碰，那是他们见证官的东西…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 说明书上写 50 高斯，平时就压压空白遗嘱，怎么可能伤人。我每次盘点都核对，不可能被换。
+              - type: dialogue
+                speaker: chenmo
+                text: 说明书标称 50 高斯，章柄里却塞了钕磁芯。纪语，你盘点的是说明书，还是章？
+          - id: c15_t8_s2
+            speaker: liuyi
+            witness: liuyi
+            text: 我没看见冷总进 3 号舱，他整晚都在办公室准备发布会讲稿，还让我送过一杯咖啡。
+            hint: 门禁记录里冷言几点进入 3 号舱、几点离开？01 号台何时以 W-00 登录？
+            reactions:
+              - { speaker: jiyu, text: 对，冷总一直在办公室，我是中控室值守的，最清楚…… }
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: normal
+                text: 23:20 以后冷总从办公室出来，还安慰我们说“这是系统意外，别慌”。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他从办公室出来安慰你们？门禁记录可不是这么写的。柳姨，你看见的是他“出来”，
+                  没看见他“进去”的十三分半钟。
+          - id: c15_t8_s3
+            speaker: jiyu
+            witness: jiyu
+            text: 说明书只写了强磁封存是普通防伪功能，没写会伤人，更没写起搏器不能靠近。
+            hint: 说明书原装封存章多少高斯？W-00 强启三档多少高斯？警告栏怎么写？
+            reactions:
+              - { speaker: liuyi, text: 我连说明书都没看过，哪知道什么高斯不高斯…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sweat
+                text: 说明书就写“智能磁封存章正常 50 高斯，仅用于空白遗嘱防伪压印”，警告栏好像也有字，我没细看。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 警告栏写着“严禁接触人体；心脏起搏器佩戴者禁止进入强磁模式，强磁可致心脏停搏”。
+                  纪语，你没细看的那行字，正是钟辞的死刑判决书。
+        rules:
+          - statement: c15_t8_s1
+            evidence: c15_seal_magnet
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 普通防伪章？检测报告：原装 50 高斯磁芯被换成 6000 高斯钕磁芯，
+                  章柄内有 3000/5000/6000 三档旋钮，章柄提取冷言右手拇指指纹，章面直径 6 厘米与左胸压痕完全吻合！
+              - type: narration
+                text: >-
+                  改装封存章检测投影：原装 50 高斯防伪磁芯被替换为 6000 高斯钕磁芯；
+                  章柄内藏三档强度旋钮；章面直径 6 厘米，与钟辞左胸圆形压痕及起搏器囊袋位置吻合；
+                  章柄提取冷言右手拇指指纹；磁芯更换处有新鲜胶痕。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: 6000 高斯……23:00 冷总让我去库房领一只新封存章，说旧章磁场不稳。
+                  我领的时候没拆封，后来那只章就出现在 3 号舱物证盘里。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 两支封存章，一只留在柜里给你盘点，一只被换芯带进 3 号舱。纪语，你盘点到的是替身。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：3 号舱封存章被改装为 6000 高斯强磁装置，章柄有冷言指纹，与左胸压痕吻合。证人继续。
+            wrongText: 封存章检测显示原装 50 高斯磁芯被换成 6000 高斯钕磁芯，带三档旋钮，章柄有冷言指纹，章面与左胸压痕吻合。用改装封存章击穿“普通防伪章”。
+            penalty: 1
+          - statement: c15_t8_s2
+            evidence: c15_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 整晚在办公室？门禁记录：23:06:10 冷言持 W-00 进入 3 号见证舱，23:19:40 离开！
+                  这十三分半钟，中控室 01 号台一直挂着 W-00 的登录。
+              - type: narration
+                text: >-
+                  门禁与见证舱记录投影：23:06:10 冷言持 W-00 进入 3 号见证舱；23:06:20—23:19:30
+                  01 号台 W-00 在线；23:08:15—23:14:50 三次强磁封存；23:18:30 生命体征报警；23:19:40 冷言离开；
+                  23:21 缓存被清；23:40 包打听开门。
+              - type: dialogue
+                speaker: liuyi
+                emotion: shock
+                text: 他 23:06 就进了 3 号舱？我 23:10 还端着咖啡敲办公室的门，里面没人应……
+              - type: dialogue
+                speaker: chenmo
+                text: 咖啡凉在门口，人站在钟辞胸口。柳姨，你敲的是空办公室，门禁看见的是真老板。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:06:10—23:19:40 冷言持 W-00 在 3 号见证舱，并非一直在办公室。证人继续。
+            wrongText: 门禁记录显示冷言 23:06:10 持 W-00 进入 3 号见证舱、23:19:40 离开，且 01 号台以其账号登录。用门禁记录击穿“整晚在办公室”。
+            penalty: 1
+          - statement: c15_t8_s3
+            evidence: c15_witness_manual
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没写会伤人？说明书警告栏白纸黑字：“严禁将强磁封存章接触人体；心脏起搏器佩戴者禁止进入强磁模式，
+                  强磁可致起搏抑制甚至心脏停搏。”W-00 最高权限还能强启三档 3000、5000、6000 高斯！
+              - type: narration
+                text: >-
+                  《云端遗嘱见证舱说明书》投影：每份遗嘱须本人当面口述确认，禁止合成、代录、补签；
+                  智能磁封存章正常磁场 50 高斯，仅用于空白遗嘱防伪压印；W-00 可强制触发强磁封存，
+                  三档强度 3000/5000/6000 高斯；警告栏“严禁接触人体；起搏器佩戴者禁止进入强磁模式”。
+              - type: dialogue
+                speaker: jiyu
+                emotion: sad
+                text: 我培训时只学了前三页操作流程，警告栏在附录最后一页……可这不是我没看见的理由，
+                  系统把最高权限交给他，就是把开关交给了凶手。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 说明书不是没写，是有人假装没看见。纪语，附录最后一页，写的就是钟辞的死因。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：说明书明确禁止强磁接触人体及起搏器患者，W-00 可强启三档强磁封存。证人继续。
+            wrongText: 说明书明确原装 50 高斯仅压纸、W-00 可强启 3000/5000/6000 高斯，并警告强磁可致起搏器停搏。用说明书击穿“没写会伤人”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: jiyu
+            emotion: sad
+            text: 审判长，我愿意为 22:58 切换夜间见证负责。可我真的不知道，封存章里被换成了 6000 高斯钕磁芯。
+          - type: dialogue
+            speaker: liuyi
+            emotion: normal
+            text: 我老太婆今天不躲了。冷总办公室的灯是定时亮的，他人在不在，门禁最清楚。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传保安队长包打听，就开门时所见与舱内广播补充作证。
+      - type: narration
+        text: >-
+          包打听再次走上证人席，这次他手里除了钥匙，还多了一副老花镜。
+          “我昨天看不清，今天特意戴上了。”他把眼镜往上推了推，语气比昨天低了不少。
+      - type: testimony
+        id: c15_t9
+        title: 包打听的证言 · 封存章一直锁在柜里
+        speaker: baodating
+        health: 4
+        consult: 包打听说开门时左胸没有圆印、封存章锁在柜里、强磁封存和生成遗嘱都是系统自动完成。现场照片、改装封存章、W-00 密钥卡套都能拆。
+        statements:
+          - id: c15_t9_s1
+            speaker: baodating
+            text: 我开门时钟辞左胸衣服平平整整，哪有什么圆印？你们别拿照片吓唬我。
+            hint: 现场照片里钟辞左胸有什么？脚边滚着什么？章面直径多少？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 我戴着老花镜看的！衣服就在胸口，平平整整，我记得清清楚楚！
+              - type: dialogue
+                speaker: chenmo
+                text: 老花镜看衣服，看不清压痕。包队长，你再看照片，那圈 6 厘米的圆印可一直印在衬衫上。
+          - id: c15_t9_s2
+            speaker: baodating
+            text: 封存章一直锁在见证舱柜子里，没人碰过，更不可能被带进 3 号舱按在钟辞身上。
+            hint: 章柄有谁的指纹？磁芯被换成什么？多少高斯？与左胸压痕是否吻合？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 柜子锁着，章在里头，总不能自己长脚跑出来按人吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 章不会自己长脚，但拿着 W-00 的人可以把柜子打开。包队长，柜门防的是小贼，防不住老板。
+          - id: c15_t9_s3
+            speaker: baodating
+            text: 3 号舱夜里没人进去过，强磁封存也好、生成第 0 号遗嘱也好，都是系统自动完成，与冷总无关。
+            hint: W-00 最高权限仅谁持有？23:06:10 谁持 W-00 进入 3 号舱？卡套缓存了什么调用记录？
+            press:
+              - type: dialogue
+                speaker: baodating
+                emotion: normal
+                text: 调解中心……不对，遗嘱库的机器都是全自动的。冷总是大老板，哪会半夜自己进舱按章？
+              - type: dialogue
+                speaker: chenmo
+                text: 大老板不会按章，只会刷最高权限。包队长，你这句话，门禁和卡套都不答应。
+        rules:
+          - statement: c15_t9_s1
+            evidence: c15_bench_photo
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 没有圆印？现场照片里钟辞左胸衬衫有直径约 6 厘米的圆形压痕，
+                  脚边滚着智能磁封存章，屏幕显示“第 0 号遗嘱已见证”！包队长，老花镜该换了。
+              - type: narration
+                text: >-
+                  3 号见证舱现场照片投影：钟辞靠在见证椅上，左手按住左胸；
+                  左胸衬衫有直径约 6 厘米圆形压痕；脚边滚着黑色智能磁封存章；
+                  屏幕显示“第 0 号遗嘱已见证·零撤销”。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 哎呀！我昨天看的是他右手，右手放在扶手上，左手按着胸口，衬衫都皱成一圈了！我这眼睛，真是越老越会挑地方看！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 右手干净，左胸有圆印。包队长，你只看了想看见的那一半。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞左胸有直径约 6 厘米圆形压痕，现场有智能磁封存章。证人继续。
+            wrongText: 现场照片显示钟辞左胸有 6 厘米圆形压痕，脚边有智能磁封存章，屏幕停在“第 0 号遗嘱已见证”。用现场照片击穿“没有圆印”。
+            penalty: 1
+          - statement: c15_t9_s2
+            evidence: c15_seal_magnet
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人碰过？检测报告：封存章原装 50 高斯磁芯被换成 6000 高斯钕磁芯，章柄内有 3000/5000/6000 三档旋钮，
+                  章柄提取冷言右手拇指指纹，章面直径 6 厘米与钟辞左胸压痕完全吻合！
+              - type: narration
+                text: >-
+                  改装封存章检测投影：原装 50 高斯防伪磁芯被替换为 6000 高斯钕磁芯；章柄内藏三档强度旋钮；
+                  章柄提取冷言右手拇指指纹；章面与左胸圆形压痕及起搏器囊袋位置吻合；磁芯更换处有新鲜胶痕。
+              - type: dialogue
+                speaker: baodating
+                emotion: shock
+                text: 章柄上有冷总指纹？他平时连见证舱门都不进，说压章是给基层干的活儿……原来他不但进了，还亲手按了！
+              - type: dialogue
+                speaker: chenmo
+                text: 他不进舱则已，一进舱就带着 6000 高斯。包队长，有些人不盖章，只负责让活人再也盖不了章。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：封存章被换成 6000 高斯强磁芯，章柄有冷言指纹，与钟辞左胸压痕吻合。证人继续。
+            wrongText: 封存章检测显示磁芯被换成 6000 高斯钕磁芯，带三档旋钮，章柄有冷言指纹，与左胸 6 厘米压痕吻合。用改装封存章击穿“锁在柜里没人碰过”。
+            penalty: 1
+          - statement: c15_t9_s3
+            evidence: c15_override_key
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 没人进去？W-00 最高权限仅冷言持有，卡套缓存在 3 号舱强制强磁封存 ×3、第 0 号遗嘱生成 ×1；
+                  门禁记录 23:06:10 冷言本人持 W-00 进入 3 号见证舱，23:19:40 才离开！
+              - type: narration
+                text: >-
+                  W-00 密钥卡套与门禁记录投影：标签“终言科技 CEO 冷言专用·强磁封存/签名覆盖/第 0 号遗嘱生成通用”；
+                  芯片缓存“3 号舱强磁封存 ×3、第 0 号遗嘱生成 ×1”；外壳有冷言右手拇指指纹；
+                  23:06:10 冷言持卡入 3 号舱；01 号台 23:08—23:14 以 W-00 登录；23:19:40 离开。
+              - type: dialogue
+                speaker: baodating
+                emotion: sweat
+                text: 23:06 到 23:19……那会儿我还在大厅打瞌睡，怪不得我什么都没看见！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你打瞌睡的时候，最高权限在 3 号舱里替系统做了三次决定。
+                  包队长，不是系统自动，是冷总亲手按了“自动”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：W-00 仅冷言持有，23:06—23:19 其卡与人均在 3 号舱，01 号台三次强磁封存及第 0 号遗嘱生成均出自 W-00。证人继续。
+            wrongText: W-00 仅冷言持有，卡套缓存三次 3 号舱强磁封存及第 0 号遗嘱生成，门禁显示其 23:06:10—23:19:40 在 3 号舱。用 W-00 卡套击穿“没人进去、系统自动、与冷总无关”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: baodating
+            emotion: sad
+            text: 审判长，我昨天没戴眼镜，不是没长眼。今天看清了：那只章不是自己动的，是有人拿着它按下去的。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传医正，就初检经过重新作证。
+      - type: narration
+        text: >-
+          医正重新走上证人席，手里没有拿初检单。他站定后，先向审判席鞠了一躬，又转向旁听席
+          低声说了一句“对不起”，才把手放在证人台上。
+      - type: testimony
+        id: c15_t10
+        title: 医正的更新证言 · 23:52 那通电话
+        speaker: yizheng
+        health: 4
+        consult: 医正仍说初检独立、左胸圆印是衣服褶皱、第 0 号遗嘱与初检无关。初检记录单、尸检报告、第 0 号遗嘱都能拆，迫使他承认受冷言电话指使。
+        statements:
+          - id: c15_t10_s1
+            speaker: yizheng
+            text: 我再说一遍，初检是我独立判断，没有人给我打电话，也没有人让我先按心梗报。
+            hint: 初检记录单备注栏写着几点、谁来的电话、让怎么写？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我是医生，初检结论由我签字。你们不能因为正式尸检不同，就编出一通电话。
+              - type: dialogue
+                speaker: chenmo
+                text: 编电话？备注栏那行字可不是我们写的。医正，你的字迹鉴定已经出来了。
+          - id: c15_t10_s2
+            speaker: yizheng
+            text: 钟辞左胸那个圆印只是衣服褶皱，不是封存章压出来的，更不可能和起搏器有关。
+            hint: 正式尸检左胸压痕多大？起搏器程控记录几点进入什么模式？死亡时间几点？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 现场没有伤口，也没有血迹。衣服皱一圈最多是靠在椅子上压的，我总不能把它写成凶器吧？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不是凶器，是压痕。直径 6 厘米，正好对上封存章，也正好压在起搏器囊袋上。
+          - id: c15_t10_s3
+            speaker: yizheng
+            text: 第 0 号遗嘱是钟辞本人 22:40 确认的，跟我怎么写初检没有关系。
+            hint: 第 0 号遗嘱水印生成时间几点？与钟辞死亡时间相差多久？语音来源怎么标注？
+            press:
+              - type: dialogue
+                speaker: yizheng
+                emotion: normal
+                text: 我只负责写死亡时间，遗嘱真假不归我管。23:55 心梗死亡，跟遗嘱库系统没有关系。
+              - type: dialogue
+                speaker: chenmo
+                text: 你写的 23:55 比真正的 23:18 晚了三十七分钟。医正，这三十七分钟里，有人替死人签了遗嘱。
+        rules:
+          - statement: c15_t10_s1
+            evidence: c15_autopsy_initial
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没人打电话？初检记录单备注栏是你亲笔写的：“23:52 冷总来电，先按心梗报，
+                  发布会后再说；胸前圆印和封存章先别写。”这叫你独立判断？
+              - type: narration
+                text: >-
+                  《钟辞初检记录单》再次投影：诊断“突发心源性猝死”，死亡时间“23:55”；
+                  备注栏手写“23:52 冷总来电，先按心梗报，发布会后再说；胸前圆印和封存章先别写”；签名医正。
+              - type: dialogue
+                speaker: yizheng
+                emotion: shock
+                text: 是……23:52 冷总打来电话，他说只要先按心梗报，等 00:00 清明发布会结束，
+                  就帮我儿子进终言科技，还说钟辞反正已经没救了，写什么死因都一样。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 死因不一样。写心梗，是意外；写强磁压胸，是谋杀。你一笔下去，差点替凶手把罪名抹掉。
+              - type: update_testimony
+                message: 证词已更新：医正承认 23:52 接冷言电话后按指示填写心梗，请回头复查新的句子。
+                recheck: [c15_t10_s1, c15_t10_s2, c15_t10_s3]
+                replace:
+                  - id: c15_t10_s1
+                    text: 23:52 冷总给我打电话，让我先按心梗报，发布会后再说，胸前圆印和封存章先别写，我照做了。
+                add:
+                  - id: c15_t10_s4
+                    speaker: yizheng
+                    witness: yizheng
+                    text: 冷总还答应帮我儿子解决终言科技的工作。我知道正式尸检是起搏器磁抑制，还是签了心梗初检。
+                rules:
+                  - statement: c15_t10_s4
+                    evidence: c15_autopsy_heart
+                    reply:
+                      - type: dialogue
+                        speaker: maigan
+                        emotion: normal
+                        fx: take_that
+                        text: 他答应替你儿子安排工作，是因为他刚把 6000 高斯压进钟辞胸口。
+                          正式尸检写得清楚：起搏器 23:14:50 进入磁铁模式，23:18:30 心室停搏，心脏无梗死。
+                      - type: narration
+                        text: >-
+                          《钟辞尸检报告》与初检单对照投影：左胸 6 厘米圆形压痕；
+                          起搏器 23:14:50 进入磁铁模式（MO），23:18:30 心室停搏；心脏无急性梗死，毒物筛查阴性。
+                          初检单却写“23:55 突发心源性猝死”，晚于真实死亡时间三十七分钟。
+                      - type: dialogue
+                        speaker: yizheng
+                        emotion: sad
+                        text: 起搏器被磁铁模式按住，几分钟就会停搏……我明明知道，却替他写成“情绪激动”。
+                          审判长，我愿意作废初检并接受调查。
+                      - type: dialogue
+                        speaker: shenpan
+                        emotion: normal
+                        text: 本庭确认：医正承认受冷言电话指使及利益许诺，将强磁抑制起搏器致死伪报为心梗。证词更新在案。
+                    wrongText: 正式尸检显示左胸 6 厘米压痕、起搏器 23:14:50 进入磁铁模式、23:18:30 心室停搏，无梗死。用尸检报告击穿新证言。
+                    penalty: 1
+          - statement: c15_t10_s2
+            evidence: c15_autopsy_heart
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 衣服褶皱？正式尸检报告：左胸起搏器囊袋表面有直径约 6 厘米圆形压痕；
+                  起搏器程控记录 23:14:50 进入磁铁模式，起搏被抑制；23:18:30 心室停搏；心脏无急性梗死、毒物阴性！
+              - type: narration
+                text: >-
+                  《钟辞尸检报告》投影：左胸起搏器囊袋表面皮肤有直径约 6 厘米圆形压痕；
+                  起搏器程控记录显示 23:14:50 进入磁铁模式（MO），起搏被抑制；23:18:30 心室停搏；
+                  心脏无急性梗死、冠脉无堵塞；胃内容物毒物筛查阴性；死亡时间 23:18:30。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sad
+                text: 直径 6 厘米，起搏器磁铁模式……我连起搏器程控都没调，只凭肉眼就写了心梗。
+                  我当了一辈子医生，最后把听诊器借给了权力。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞左胸压痕 6 厘米，起搏器 23:14:50 进入磁铁模式，23:18:30 心室停搏，系强磁致死。证人继续。
+            wrongText: 正式尸检示左胸 6 厘米圆形压痕、起搏器 23:14:50 进入磁铁模式、23:18:30 心室停搏，心脏无梗死。用尸检报告击穿“衣服褶皱”。
+            penalty: 1
+          - statement: c15_t10_s3
+            evidence: c15_zero_will
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 跟初检没关系？第 0 号遗嘱落款 22:40，系统水印生成时间却是 23:36:50，
+                  比钟辞 23:18:30 死亡晚了整整十八分钟！语音来源还写着“校准样本与体验用户采样拼接”！
+              - type: narration
+                text: >-
+                  《第 0 号云端遗嘱》投影：落款“4 月 6 日 22:40 本人亲口确认”；
+                  系统水印“文件生成时间 23:36:50”；语音来源“4 月 1 日校准样本与体验用户采样拼接”；
+                  见证人签名复制自第 3、7 号体验遗嘱；钟辞备注栏“我未确认，自动生成”。
+              - type: dialogue
+                speaker: yizheng
+                emotion: sweat
+                text: 死亡十八分钟后才生成……那我写的 23:55 正好替它遮住了这十八分钟。
+                  有人需要我写一个“晚一点”的死亡时间，好让 23:36:50 看起来不那么像造假。
+              - type: dialogue
+                speaker: chenmo
+                text: 不是看起来像，是根本就是。医正，你改的不是时间，是遗嘱的出生证明。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号遗嘱生成于死亡后 18 分钟，语音系拼接，见证人签名复制。证人继续。
+            wrongText: 第 0 号遗嘱水印生成于 23:36:50，比钟辞死亡 23:18:30 晚 18 分钟，语音为拼接、签名复制。用第 0 号遗嘱击穿“与初检无关”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: yizheng
+            emotion: sad
+            text: 审判长，我当庭认错。是我把“他杀”写成“心梗”，我愿意承担全部执业与法律责任。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传记录员小录，就后台操作与预录素材接受补充询问。
+      - type: narration
+        text: >-
+          小录把硬盘接上法庭主屏，屏幕上先跳出“见证云后台镜像”，又跳出一段文件属性：
+          文件名里“通用素材”四个字被他用红框圈了起来。
+      - type: testimony
+        id: c15_t11
+        title: 小录的更新证言 · W-00 不会自己按鼠标
+        speaker: xiaolu
+        health: 4
+        consult: 小录仍说 W-00 只是管理员登录、强磁封存可能是机器故障、预录“我同意”是现场录制。门禁记录、后台日志、预录素材都能拆。
+        statements:
+          - id: c15_t11_s1
+            speaker: xiaolu
+            text: 后台日志只能证明系统自检，W-00 只是管理员登录，不代表冷总本人操作。
+            hint: W-00 最高权限仅谁持有？23:06:10 谁持卡进了 3 号舱？01 号台登录时间持续多久？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: W-00 是系统管理员账号，可能自动后台运行，不一定有人在操作。
+              - type: dialogue
+                speaker: chenmo
+                text: 自动后台运行会挑在 23:08 到 23:14，连调三次磁场？小录，系统没这么勤快。
+          - id: c15_t11_s2
+            speaker: xiaolu
+            text: 强磁封存记录最多说明机器故障，不可能证明有人故意调磁场。
+            hint: 三次强磁封存的时间与强度分别是多少？操作终端定位在哪里？为什么一次比一次强？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: normal
+                text: 机器故障时磁场乱跳很正常。3000、5000、6000 高斯，看着就像传感器漂移。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 漂移会漂得这么整齐？一次比一次高，最后一档稳稳压满胸口。
+          - id: c15_t11_s3
+            speaker: xiaolu
+            text: 预录“我同意”视频是现场录制，不然怎么会有钟辞的声音和“零撤销”字幕？
+            hint: 这段视频的原文件名是什么？创建时间几点？画面里有真实人物吗？音轨怎么来的？
+            press:
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sweat
+                text: 画面里的见证舱、封存章、音轨都对得上，还有情绪字幕，怎么看都是现场生成的。
+              - type: dialogue
+                speaker: chenmo
+                text: 对得上，是因为模板就是照着见证流程做的。小录，看创建时间。
+        rules:
+          - statement: c15_t11_s1
+            evidence: c15_access_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 不代表本人操作？W-00 最高权限仅冷言持有。门禁记录显示 23:06:10 他本人持卡进入 3 号见证舱，
+                  23:06:20—23:19:30 01 号台持续 W-00 在线，23:19:40 离开。不是远程，是人就在现场！
+              - type: narration
+                text: >-
+                  门禁与见证舱记录投影：W-00 最高权限仅冷言持有；23:06:10 冷言持 W-00 入 3 号舱；
+                  23:06:20—23:19:30 01 号台 W-00 在线；23:08:15—23:14:50 三次强磁封存；
+                  23:18:30 心室停搏；23:19:40 离开；23:21 缓存被清。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: shock
+                text: 十三分半钟，一直是同一个终端在线……不是后台自动，是有人站在 3 号舱里，用 01 号台操作。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：W-00 为冷言专属，23:06:10—23:19:40 其人其卡均在 3 号见证舱。证人继续。
+            wrongText: W-00 仅冷言持有，门禁显示其 23:06:10 进 3 号舱、23:19:40 离开，01 号台持续 W-00 在线。用门禁记录击穿“只是管理员登录”。
+            penalty: 1
+          - statement: c15_t11_s2
+            evidence: c15_tech_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 机器故障会一次调得比一次准？23:08:15 强制强磁封存 3000 高斯，23:10:40 调到 5000 高斯，
+                  23:14:50 调到 6000 高斯并记录“封存成功”！操作终端就是中控室 01 号台！
+              - type: narration
+                text: >-
+                  《见证云后台日志》投影：23:08:15 W-00 第 1 次强制强磁封存 3000 高斯；
+                  23:10:40 第 2 次 5000 高斯；23:14:50 第 3 次 6000 高斯，记录“封存成功/第 0 号遗嘱已见证”；
+                  三次操作终端 IP 均定位中控室 01 号台。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 不是漂移……是人在试磁场，一次不够就再拧大一档，直到起搏器彻底停掉。
+                  他像调机器参数一样，把杀人的力度一点点调准。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 三千、五千、六千。这不是故障曲线，是凶手在拧他的杀心。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：W-00 于 23:08—23:14 三次主动强制强磁封存，强度逐档上调至 6000 高斯，非机器故障。证人继续。
+            wrongText: 后台日志显示 W-00 连续三次强制强磁封存，强度 3000→5000→6000 高斯，记录封存成功，终端为中控室 01 号台。用后台日志击穿“机器故障”。
+            penalty: 1
+          - statement: c15_t11_s3
+            evidence: c15_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 现场录制？文件原名《验收演示-我同意-通用素材.mp4》，创建时间 21:30，
+                  比钟辞进 3 号舱早一小时十五分！画面是通用空景和数字人剪影，没有真人，音轨是合成配音！
+              - type: narration
+                text: >-
+                  预录素材文件属性投影：原名“验收演示-我同意-通用素材.mp4”；创建时间 4 月 6 日 21:30；
+                  画面为通用见证舱空景与数字人剪影、无真实人物；音轨“我同意，遗嘱成立，零撤销”为合成配音；
+                  23:36:50 被插入第 0 号云端遗嘱及发布会演示页。
+              - type: dialogue
+                speaker: xiaolu
+                emotion: sad
+                text: 21:30 就创建好了……那会儿钟主任还没进 3 号舱。
+                  我以为系统落后，原来是有人提前把“同意”录好了。
+              - type: dialogue
+                speaker: chenmo
+                text: 先录好同意，再让活人去死。小录，这不是系统落后，是有人把造假流程化。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：预录“我同意”视频系 21:30 创建的通用合成素材，非现场录制。证人继续。
+            wrongText: 素材原名“通用素材.mp4”，21:30 创建，画面为数字人剪影、合成配音，23:36:50 被插入第 0 号遗嘱。用预录素材击穿“现场录制”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: xiaolu
+            emotion: normal
+            text: 审判长，镜像和原始素材我都封存好了。这一次，创建时间、修改时间，一个都不会丢。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传本案被告、终言科技 CEO 冷言。
+      - type: mechanism
+        id: m_c15_perception
+        kind: perception
+        prompt: 【B7 看穿】冷言每次说到“系统故障”时都会重复同一个小动作。指出它。
+        rounds:
+          - prompt: 哪一个动作在冷言把“谋杀”说成“意外”时反复出现？
+            correct: [p_beads]
+            hint: 注意他每次说到“系统故障”或“领导责任”时，右手拇指放在哪里。
+            targets:
+              - { id: p_beads, name: 右手拇指反复摩挲左手腕的檀木手串, desc: 出现 4 次，均在“系统故障/意外”前后 }
+              - { id: p_pocket, name: 左手拍一下西装内袋, desc: 出现 1 次，在提到“发布会”时 }
+              - { id: p_glasses, name: 推一下金丝眼镜, desc: 出现 1 次，在刚上证人席时 }
+            success:
+              - type: narration
+                text: >-
+                  看穿成功：冷言每次说“系统故障”都会用右手拇指反复摩挲左手腕的檀木手串——
+                  他在遮掩右手拇指。那枚拇指按过 6000 高斯封存章，指纹还留在章柄上。
+                  错误指认不扣血。
+      - type: mechanism
+        id: m_c15_mood
+        kind: mood_matrix
+        prompt: 【B8 心理分析】冷言在发布会上大谈“零撤销”，在法庭上却频频失态。指出情绪矩阵中哪句话在“镇定”下掩盖了“恐惧”。
+        rounds:
+          - prompt: 哪一句的“镇定”底下压着最强烈的恐惧？
+            correct: [e3]
+            targets:
+              - { id: e1, name: “我对钟辞的不幸深表痛心”, emotion: sad, desc: 发布会标准开场，真实悲伤值很低 }
+              - { id: e2, name: “云遗嘱是全市最透明的遗嘱系统”, emotion: joy, desc: 产品宣传语，不是真实情绪爆发 }
+              - { id: e3, name: “就算系统强磁封存，也是钟辞自己坐在见证椅上触发的，顶多算意外”, emotion: fear, desc: 说到“意外”时眼神瞟向电子见证笔，右手反复遮腕，恐惧值远高于表面镇定 }
+              - { id: e4, name: “请审判长体谅我的处境”, emotion: sad, desc: 程序性求情，不是主要情绪矛盾 }
+            success:
+              - type: narration
+                text: >-
+                  矛盾命中：冷言嘴上把一切推给“系统故障”，真正让他失控的是钟辞胸前那支封条完整的电子见证笔。
+                  他恐惧的不是机器出错，而是自己 23:18:29 那句“遗嘱成立，零撤销，发布会见”被原样放出来。
+      - type: narration
+        text: >-
+          冷言走上证人席，抬手整理了一下袖口，右手拇指下意识地摩挲了一下左手腕的檀木手串。他扫了一眼旁听席上
+          “别替我同意”的纸牌，嘴角仍挂着笑，手背却已经绷起青筋。
+      - type: testimony
+        id: c15_t12
+        title: 冷言的证言 · 我只是来验收一名优秀见证官
+        speaker: lengyan
+        health: 4
+        consult: 冷言称与 2.6 亿元合同无私人利益、钟辞举报只是草稿、W-00 可能被复制、强磁封存是钟辞自己触发。采购合同、举报信、W-00 卡套、说明书都能拆。
+        statements:
+          - id: c15_t12_s1
+            speaker: lengyan
+            text: 我和“云遗嘱”2.6 亿元合同没有私人利益，100% 零撤销率只是宣传口号，发布会成不成与我无关。
+            hint: 采购合同总额多少？“上市对赌协议”对零撤销率、追加投资和个人股权奖励怎么约定？出现撤销会怎样？
+            press:
+              - type: dialogue
+                speaker: lengyan
+                emotion: normal
+                text: 我是企业负责人，拿的是年薪。项目合同是政府和企业的正常采购，我只是负责技术，
+                  个人既不持股也不分红。律师不要把公益项目说成生意。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不持股不分红，那协议里“CEO 冷言个人获追加部分 30%”写的是谁？
+                  冷总，公益项目可不会把 1800 万写成“个人奖励”。
+          - id: c15_t12_s2
+            speaker: lengyan
+            text: 钟辞的举报信只是草稿，发布会流程早已改由我演示，他拆不了封存章，也没人看他的直播。
+            hint: 举报信草稿安排何时拆章？发布会排期几点改演示人、备注怎么处理“拆章”？预约人数多少？
+            press:
+              - type: dialogue
+                speaker: lengyan
+                emotion: smug
+                text: 一份没盖章的草稿，连举报编号都没有。00:00 发布会由我主持，流程我定的，钟辞能翻出什么浪？
+              - type: dialogue
+                speaker: chenmo
+                text: 流程是你定的，所以 22:10 你把演示人改成自己，还加了一句“如钟辞拆章，立刻切备用预录画面”。
+                  冷总，你这不是主持，是提前盖盖子。
+          - id: c15_t12_s3
+            speaker: lengyan
+            text: 我 23:00 以后一直在办公室，W-00 密钥可能被黑客复制，3 号见证舱的操作与我无关。
+            hint: W-00 最高权限仅谁持有？23:06:10 谁持 W-00 进入 3 号舱、几点离开？01 号台何时登录？
+            press:
+              - type: dialogue
+                speaker: lengyan
+                emotion: sweat
+                text: 我的密钥一直放在办公室保险柜里！见证库的人那么多，谁知道谁复制了我的卡？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 卡在保险柜，人却在门禁里。冷总，你的保险柜还会自己长脚走进 3 号舱？
+          - id: c15_t12_s4
+            speaker: lengyan
+            text: 就算系统强磁封存，也是钟辞自己坐在见证椅上触发的，封存章没问题，顶多算意外。
+            hint: 说明书原装封存章多少高斯？W-00 能做什么？封存章实际被改成什么？警告栏怎么写？
+            press:
+              - type: dialogue
+                speaker: lengyan
+                emotion: normal
+                text: 钟辞是成年人，自己走进 3 号舱、自己坐下。系统只是执行夜间见证，怎么能怪到我头上？
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 他自己坐下，可磁芯不是他自己换的，磁场不是他自己调的，强磁封存章也不是他自己按在胸口的。
+        rules:
+          - statement: c15_t12_s1
+            evidence: c15_contract_yun
+            turnabout: C-R74
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 没有私人利益？“云遗嘱·一键传家”采购合同总额 2.6 亿元，每份遗嘱补贴 500 元；
+                  《上市对赌协议》约定 4 月 7 日 00:00 发布会前零撤销率 100%、零纠纷、零诉讼，
+                  追加投资 6000 万元，你个人拿追加部分 30% 就是 1800 万元股权奖励！出现撤销按 0 元回购并承担连带赔偿！
+              - type: narration
+                text: >-
+                  《“云遗嘱·一键传家”采购合同与上市对赌协议》逐页投影：3 年服务费总额 2.6 亿元，
+                  每份云遗嘱补贴 500 元；发布会前须达零撤销率 100%、零纠纷、零诉讼；
+                  追加投资 6000 万元，CEO 冷言个人获 30%（1800 万元）股权奖励；
+                  失败按 0 元回购并承担连带赔偿。发布会预约人数 4.2 万。签署日期 4 月 1 日。
+              - type: dialogue
+                speaker: lengyan
+                emotion: shock
+                text: 1800 万……不，那是对赌条款，只要 00:00 发布会顺利通过，我就能拿到股权，谁会在乎一个钟辞！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 钟辞要在 4.2 万人面前拆开 6000 高斯封存章，展示第 0 号遗嘱和“我同意”拼接录音。
+                  他一拆，你的“零撤销率 100%”就变成“100% 造假”，2.6 亿合同和 1800 万股权一起归零。
+                  所以你必须在发布会前让他闭嘴。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：冷言个人因发布会达标可获 1800 万元股权奖励，失败则合同 0 元回购并追责，杀人动机明确。证人继续。
+            wrongText: 采购合同 2.6 亿元，对赌要求发布会前零撤销率 100%，追加 6000 万的 30% 即 1800 万股权归冷言；钟辞直播拆章将使合同 0 元回购。用采购合同击穿“没有私人利益”。
+            penalty: 1
+          - statement: c15_t12_s2
+            evidence: c15_report_draft
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人看？钟辞的实名举报信草稿写明：4 月 7 日 00:00 清明发布会现场当众拆开强磁封存章，
+                  公开 6000 高斯磁芯与第 0 号遗嘱自动生成日志，已通知市检察院、媒体和 4.2 万预约市民！
+                  排期表还写着：4 月 6 日 22:10 你把演示人由钟辞改成自己，备注“如钟辞拆章，立刻切备用预录画面”！
+              - type: narration
+                text: >-
+                  《实名举报信（草稿）》与《清明云遗嘱发布会排期表》投影：举报人钟辞，拟于 4 月 7 日 00:00
+                  发布会当众拆开强磁封存章，公开第 0 号遗嘱与自动生成日志；已通知市检察院、媒体及 4.2 万预约市民。
+                  排期表演示人原定钟辞，4 月 6 日 22:10 改为冷言；备注“如钟辞提出拆章，立刻切备用预录画面”。
+              - type: dialogue
+                speaker: lengyan
+                emotion: sweat
+                text: 4.2 万……不可能，我明明让公关把预约页面压下去了！
+              - type: dialogue
+                speaker: chenmo
+                text: 你压下的是热搜，压不下小柯手机里的预约截图。冷总，4.2 万人都等着钟辞拆章。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞已安排 00:00 直播拆章并通知 4.2 万预约市民，冷言 22:10 改演示人并预备切换预录画面。证人继续。
+            wrongText: 举报信草稿与排期表显示钟辞 00:00 直播拆章、4.2 万人预约，冷言 22:10 改演示人并备注拆章切预录。用排期表击穿“只是草稿没人看”。
+            penalty: 1
+          - statement: c15_t12_s3
+            evidence: c15_override_key
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 卡被复制？W-00 最高权限仅你持有，卡套缓存在 3 号舱强制强磁封存 ×3、第 0 号遗嘱生成 ×1；
+                  门禁显示 23:06:10 你本人持 W-00 进入 3 号见证舱，01 号台 23:08—23:14 以 W-00 登录，23:19:40 才离开！
+              - type: narration
+                text: >-
+                  W-00 卡套与门禁记录并排投影：标签“终言科技 CEO 冷言专用”；
+                  芯片缓存“3 号舱强磁封存 ×3、第 0 号遗嘱生成 ×1”；外壳有冷言右手拇指指纹；
+                  23:06:10 冷言持卡入 3 号舱；01 号台 23:08—23:14 W-00 在线；23:19:40 离开。
+              - type: dialogue
+                speaker: lengyan
+                emotion: shock
+                text: 我……我只是进去检查设备！对，例行检查见证舱，难道检查也有罪？
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                text: 例行检查需要 23:00 给纪语发短信关掉人工确认？需要把磁场从 3000 高斯调到 6000 高斯？
+                  需要 23:19 出来后两分钟清缓存？冷总，你检查的不是设备，是钟辞还有没有气。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：冷言 23:06:10 持 W-00 进入 3 号见证舱，01 号台于 23:08—23:14 三次强磁封存，23:19:40 离开。证人继续。
+            wrongText: W-00 仅冷言持有，卡套缓存三次 3 号舱强磁封存及第 0 号遗嘱生成，门禁与 01 号台记录证明其 23:06—23:19 在舱内操作。用 W-00 卡套击穿“卡被复制、与我无关”。
+            penalty: 1
+          - statement: c15_t12_s4
+            evidence: c15_witness_manual
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 封存章没问题？说明书原装磁场只有 50 高斯、只压空白遗嘱，须本人当面确认；
+                  W-00 可强制触发强磁封存，三档 3000/5000/6000 高斯；警告栏明确“严禁接触人体，起搏器佩戴者严禁靠近”！
+                  实际封存章被换成 6000 高斯钕磁芯，章柄还有你的指纹！
+              - type: narration
+                text: >-
+                  《云端遗嘱见证舱说明书》与封存章检测投影：原装封存章 50 高斯，仅用于空白遗嘱防伪压印；
+                  W-00 可强制触发强磁封存，三档 3000/5000/6000 高斯；警告栏“严禁接触人体；起搏器佩戴者禁止进入强磁模式”；
+                  实测磁芯 6000 高斯，章柄冷言指纹，章面与钟辞左胸压痕吻合。
+              - type: dialogue
+                speaker: lengyan
+                emotion: shock
+                text: 我、我只是想让他签得快一点……钟辞非要在发布会上拆章，我只是想让他按不了章！
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 你想让他“按不了章”，所以把 50 高斯磁芯换成 6000 高斯钕磁芯，把防伪章改成起搏器开关。
+                  冷总，这不是意外，是你亲手把“封存”改成了“封喉”。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：W-00 可强制强磁封存，封存章被违规改为 6000 高斯强磁装置，与说明书完全背离。证人继续。
+            wrongText: 说明书写明原装 50 高斯仅压纸、W-00 可强启 3000/5000/6000 高斯且禁止接触人体及起搏器患者；实测 6000 高斯磁芯、章柄有冷言指纹。用说明书击穿“封存章没问题、只是意外”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: lengyan
+            emotion: angry
+            text: 我抗议！我做了十年遗嘱服务，让全城立遗嘱不再跑公证处！没有我，云遗嘱根本建不起来！
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 驳回。传见证员纪语与钟家保姆柳姨，就封存章、第 0 号遗嘱与最后 1.8 秒作最后陈述。
+      - type: narration
+        text: >-
+          纪语和柳姨再次一同站上证人席。法庭主屏亮起 3 号见证舱的磁场曲线，中央证物台上摆着改装封存章、
+          第 0 号遗嘱、W-00 卡套、预录素材硬盘与钟辞那支封条完整的电子见证笔。旁听席安静下来，
+          小柯把钟辞的旧见证官徽章握在掌心。
+      - type: testimony
+        id: c15_t13
+        title: 纪语与柳姨的证言 · 第 0 号遗嘱是钟辞自己造的
+        speaker: jiyu
+        health: 4
+        consult: 纪语说封存章除了钟辞没人碰过；柳姨说第 0 号遗嘱是钟辞自己伪造想骗钱；纪语说钟辞没提过起搏器。改装封存章、第 0 号遗嘱、起搏器随访卡都能拆。
+        witnesses:
+          - { id: jiyu, name: 纪语 }
+          - { id: liuyi, name: 柳姨 }
+        statements:
+          - id: c15_t13_s1
+            speaker: jiyu
+            witness: jiyu
+            text: 3 号见证舱的封存章一直锁在柜里，除了钟辞没人碰过，更不可能有人提前改装。
+            hint: 封存章里换了什么磁芯？多少高斯？章柄有谁的指纹？与左胸压痕是否吻合？
+            reactions:
+              - { speaker: liuyi, text: 纪语，你昨天不是说章没被换过吗？怎么今天又…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sweat
+                text: 我真的没碰过！是冷总自己拿走的，他让我把柜子打开说是检查，我哪敢看他拿了什么……
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 不敢看，却敢替他记成“一直锁在柜里”。纪语，你替他遮的不是一只章，是一条命。
+          - id: c15_t13_s2
+            speaker: liuyi
+            witness: liuyi
+            text: 第 0 号遗嘱一定是钟先生自己弄的，他整天研究系统，说不定想造份假遗嘱骗钱。
+            hint: 第 0 号遗嘱水印生成时间几点？见证人签名从哪复制？钟辞备注栏写什么？
+            reactions:
+              - { speaker: jiyu, text: 柳姨，钟主任都不在了，你就别替他揽了…… }
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 钟先生是见证官，他自己也会用打印终端。说不定他就是想造几份空白遗嘱，好去举报……
+              - type: dialogue
+                speaker: chenmo
+                text: 柳姨，伪造一份把全部遗产送给终言科技的遗嘱，对钟辞有什么好处？
+                  他一个举报人，需要自己造遗嘱再自己拆穿？
+          - id: c15_t13_s3
+            speaker: jiyu
+            witness: jiyu
+            text: 钟辞从来没说过自己有起搏器，我们根本不知道他不能靠近强磁。
+            hint: 随访卡红字写什么？钟辞在卡片背面手写了什么？封存章磁场多少高斯？
+            reactions:
+              - { speaker: liuyi, text: 钟先生身体是不太好，可他从不让我们往外说…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 见证官入职体检都走普通流程，没听他说过心脏有毛病。要知道他不能碰磁，我们肯定会拦着。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没听过，不代表没人知道。冷言 23:00 让纪语切夜间模式时，就已经知道钟辞的起搏器型号了。
+        rules:
+          - statement: c15_t13_s1
+            evidence: c15_seal_magnet
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 没人碰过？检测报告：原装 50 高斯磁芯被换成 6000 高斯钕磁芯，章柄内藏 3000/5000/6000 三档旋钮，
+                  章柄提取冷言右手拇指指纹，章面直径 6 厘米与钟辞左胸压痕完全吻合！
+              - type: narration
+                text: >-
+                  封存章检测投影：原装 50 高斯防伪磁芯被换成 6000 高斯钕磁芯；
+                  章柄内藏三档强度旋钮；章柄有冷言右手拇指指纹；章面与左胸 6 厘米圆形压痕吻合。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: 又是章柄上的指纹……他让我开柜子的时候，已经把这个章拿走了。我替他撒了一次谎，
+                  就得替他撒第二次。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：封存章被冷言改装为 6000 高斯强磁装置并带入 3 号舱，纪语所谓“没人碰过”不成立。证人继续。
+            wrongText: 封存章检测显示磁芯被换成 6000 高斯钕磁芯，带三档旋钮，章柄有冷言指纹，与左胸压痕吻合。用改装封存章击穿“没人碰过”。
+            penalty: 1
+          - statement: c15_t13_s2
+            evidence: c15_zero_will
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: take_that
+                text: 钟辞自己造？第 0 号遗嘱落款 22:40，系统水印生成时间却是 23:36:50，
+                  比钟辞死亡晚 18 分钟！见证人签名复制自第 3 号、第 7 号体验遗嘱，语音来源是校准样本与采样拼接！
+              - type: narration
+                text: >-
+                  《第 0 号云端遗嘱》投影：立遗嘱人钟辞，见证人老K、王老板；
+                  内容将钟辞全部数字遗产及云端遗嘱库原始数据赠与终言科技；
+                  文件生成时间 23:36:50；语音来源“4 月 1 日校准样本与体验用户采样拼接”；
+                  见证人签名复制自第 3、7 号体验遗嘱；钟辞备注栏“我未确认，自动生成”。
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 我……我是怕钟先生死了还被人说成贪钱，才想把遗嘱推到他身上。是我糊涂。
+                  他明明是那个要把封存章拆给全城看的人。
+              - type: dialogue
+                speaker: chenmo
+                text: 贪钱的人不会把假遗嘱留在自己柜子里，还写上“我未确认”。钟辞是在替全城留证据。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：第 0 号遗嘱系钟辞死亡后自动生成，语音拼接、签名复制，非钟辞伪造。证人继续。
+            wrongText: 第 0 号遗嘱水印生成于 23:36:50，晚于死亡 18 分钟，语音为校准样本拼接、见证人签名复制，钟辞注明“我未确认”。用遗嘱击穿“钟辞自己伪造”。
+            penalty: 1
+          - statement: c15_t13_s3
+            evidence: c15_pacemaker_card
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: objection
+                text: 不知道？钟辞的《起搏器随访卡》写得清清楚楚：植入双腔起搏器 QS-15，起搏依赖，
+                  禁止接近强磁设备；红字警告 10 高斯以上即可触发磁铁模式、导致心脏停搏！卡片背面还是钟辞亲笔：“遗嘱库强磁封存，绝不靠近。”
+              - type: narration
+                text: >-
+                  《钟辞起搏器随访卡》投影：植入双腔起搏器型号 QS-15，基础心率依赖起搏；
+                  随访记录“禁止接近强磁设备、磁共振及磁封存装置”；
+                  红字警告“10 高斯以上磁场可触发磁铁模式（MO），抑制起搏，严重者可致心脏停搏”；
+                  背面钟辞手写“遗嘱库强磁封存，绝不靠近”。
+              - type: dialogue
+                speaker: jiyu
+                emotion: sad
+                text: 钟主任一直把随访卡藏在钱包夹层里，连我们都没见过……可冷总要把章换成 6000 高斯，
+                  他一定早就知道了。他不是不知道，他是根本不在乎。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞系起搏依赖患者，随访卡明确警告强磁可致心脏停搏，钟辞本人亦知情。证人继续。
+            wrongText: 起搏器随访卡显示钟辞植入 QS-15、起搏依赖，红字警告 10 高斯以上可触发磁铁模式致停搏，背面钟辞写“绝不靠近”。用随访卡击穿“不知道不能靠近强磁”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liuyi
+            emotion: normal
+            text: 审判长，我老太婆今天把话说清楚：第 0 号遗嘱不是钟先生造的，是机器造的，是有人拿强磁章害了他。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。传见证员纪语与柳姨，就第 0 号遗嘱的最后 1.8 秒作最后陈述。
+      - type: narration
+        text: >-
+          纪语和柳姨没有下证人席。法警把 3 号见证舱的磁场曲线放大到主屏，又把钟辞那支电子见证笔
+          接上离线读取器。见证笔封条完整，读取进度条停在“1.8 秒”。
+      - type: testimony
+        id: c15_t14
+        title: 纪语与柳姨的证言 · 第 0 号遗嘱的最后 1.8 秒
+        speaker: jiyu
+        health: 4
+        consult: 纪语说舱内广播只有预录提示音、见证笔录不到最后半秒；柳姨说钟辞被按住时已没气、没留话。预录素材、封存机运行日志、电子见证笔都能拆。
+        witnesses:
+          - { id: jiyu, name: 纪语 }
+          - { id: liuyi, name: 柳姨 }
+        statements:
+          - id: c15_t14_s1
+            speaker: jiyu
+            witness: jiyu
+            text: 3 号舱广播里只会播放预录的“我同意，遗嘱成立，零撤销”，绝不会有冷总实时喊话，更不会说什么“发布会见”。
+            hint: 见证笔录到 23:18:29 的男声说了什么？声纹比对是谁？预录素材音轨是什么声音？
+            reactions:
+              - { speaker: liuyi, text: 广播里不就是那句“我同意”吗？哪有什么发布会见…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: sweat
+                text: 预录提示音都是标准合成配音，内容是“我同意，遗嘱成立，零撤销”。不可能有男声，更不会提发布会。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 合成配音不会说“发布会见”。纪语，广播里那段男声，声纹已经比对出来了。
+          - id: c15_t14_s2
+            speaker: liuyi
+            witness: liuyi
+            text: 钟先生被强磁封存章按住时已经没气了，什么都没来得及做，更不可能留下什么最后的话。
+            hint: 封存机日志几点记录强磁封存成功？几点生命体征报警？中间隔了多久？
+            reactions:
+              - { speaker: jiyu, text: 对，23:18:30 报警时人已经不行了，之前应该早就没意识了…… }
+            press:
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 我进去时他都没气了。被那么强的磁铁按了那么久，肯定早就昏过去了，哪还能说话。
+              - type: dialogue
+                speaker: chenmo
+                text: 23:14:50 封存成功，23:18:30 才报警，中间隔了三分四十秒。柳姨，这几分钟里，他未必没有意识。
+          - id: c15_t14_s3
+            speaker: jiyu
+            witness: jiyu
+            text: 就算钟辞戴着电子见证笔，那东西也录不到最后半秒，更不可能录到冷总说“遗嘱成立，零撤销”。
+            hint: 见证笔背面刻着什么？封条是否完整？离线缓存能录多久？录音里 23:18:29 是谁的声音、说了什么？
+            reactions:
+              - { speaker: liuyi, text: 见证笔？不就是支签字笔吗？怎么还能录音…… }
+            press:
+              - type: dialogue
+                speaker: jiyu
+                emotion: normal
+                text: 见证笔是发布会签到纪念品，就算有录音也早该没电了。而且钟主任倒下时，笔又没对着冷总。
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                text: 没对着冷总，却贴着钟辞的胸口。纪语，最后 1.8 秒不是用耳朵“对着”录的。
+        rules:
+          - statement: c15_t14_s1
+            evidence: c15_pre_record
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: hold_it
+                text: 预录提示音是合成配音？素材库里预录音轨确实是合成配音，可电子见证笔录到 23:18:29 的男声：
+                  “遗嘱成立，零撤销，发布会见”，声纹比对就是冷言！预录音轨里没有“发布会见”这三个字！
+              - type: narration
+                text: >-
+                  预录素材音轨与见证笔录音对照投影：预录素材为合成配音“我同意，遗嘱成立，零撤销”；
+                  见证笔录音 23:18:28 封存章压胸“咔”声；23:18:29 男声“遗嘱成立，零撤销，发布会见”，
+                  声纹比对冷言；预录音轨中不存在“发布会见”。
+              - type: dialogue
+                speaker: jiyu
+                emotion: shock
+                text: 实时……是冷总在现场说的？难怪他 23:20 让我统一口径，说强磁封存的事一个字都别提。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：23:18:29 冷言在 3 号舱内亲口说出“遗嘱成立，零撤销，发布会见”，声纹比对一致。证人继续。
+            wrongText: 预录素材音轨为合成配音“我同意，遗嘱成立，零撤销”，但见证笔 23:18:29 录到冷言男声“遗嘱成立，零撤销，发布会见”，声纹一致。用预录素材与录音对照击穿“只有预录提示音”。
+            penalty: 1
+          - statement: c15_t14_s2
+            evidence: c15_magnet_log
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: normal
+                fx: take_that
+                text: 早就没气？封存机日志：23:14:50 第三次强磁封存记录“第 0 号遗嘱已见证”，
+                  23:18:30 才报警“心室停搏”，中间隔了 3 分 40 秒！钟辞在 23:18:28 封存章压上左胸时还活着！
+              - type: narration
+                text: >-
+                  3 号见证舱封存机运行日志投影：23:14:50 第三次强磁封存 6000 高斯，记录“第 0 号遗嘱已见证”；
+                  23:18:28 封存章再次压上左胸（见证笔压力传感记录）；23:18:30 生命体征报警“心室停搏”。
+                  从 23:14:50 到报警间隔 3 分 40 秒，钟辞并非在强磁封存前已死亡。
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 原来他是在被按着的时候……才走的。我还说他早就没气了，
+                  我是怕别人说他留下的录音不算数……
+              - type: dialogue
+                speaker: chenmo
+                text: 留下的不是“话”，是机器记录。钟辞活着感受到的最后 1.8 秒，现在由见证笔替他说。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：钟辞于 23:18:28—23:18:30 被强磁封存章按压左胸时仍有生命体征，23:18:30 死亡。证人继续。
+            wrongText: 封存机日志显示 23:14:50 强磁封存成功、23:18:30 才报心室停搏，间隔 3 分 40 秒，钟辞被压胸时仍活着。用运行日志击穿“按住时已没气”。
+            penalty: 1
+          - statement: c15_t14_s3
+            evidence: c15_zhongci_pen
+            turnabout: C-R75
+            reply:
+              - type: dialogue
+                speaker: maigan
+                emotion: angry
+                fx: objection
+                text: 录不到最后半秒？见证笔背面刻着“防篡改见证笔·离线缓存最后 1.8 秒”，封条完整未拆！
+                  23:18:28 强磁封存章压上左胸起搏器位置；23:18:29 冷言声音：
+                  “遗嘱成立，零撤销，发布会见。”声纹比对就是冷言本人！
+              - type: narration
+                text: >-
+                  钟辞电子见证笔音频与声纹鉴定投影：封条完整，离线缓存最后 1.8 秒；
+                  23:18:28 强磁封存章压上左胸起搏器位置“咔”声与 6000 高斯磁场报警；
+                  23:18:29 冷言声音“遗嘱成立，零撤销，发布会见”，声纹匹配冷言；
+                  同步记录左胸灼痛、心悸骤停、薄荷烟草味、旧纸档案味、清咽含片苦味等五感数据。
+              - type: dialogue
+                speaker: jiyu
+                emotion: sad
+                text: 是冷总的声音……他一边看着钟主任被强磁压住心脏，一边说“发布会见”。
+                  就为了 00:00 那场发布会，就为了 1800 万股权。
+              - type: dialogue
+                speaker: liuyi
+                emotion: sad
+                text: 钟先生最后留下的不是“没事”，是“发布会见”。他到死都在替我们记着要拆穿这只章。
+              - type: dialogue
+                speaker: shenpan
+                emotion: normal
+                text: 本庭确认：见证笔最后 1.8 秒完整记录强磁封存章压胸、起搏器报警及冷言“遗嘱成立，零撤销，发布会见”的声纹。证词更新在案。
+            wrongText: 见证笔封条完整，离线缓存最后 1.8 秒：23:18:28 封存章压胸与磁场报警，23:18:29 冷言声纹“遗嘱成立，零撤销，发布会见”。用电子见证笔击穿“录不到最后半秒”。
+            penalty: 1
+        outro:
+          - type: dialogue
+            speaker: liuyi
+            emotion: normal
+            text: 审判长，钟先生最后 1.8 秒我听见了。他说得很清楚：发布会见。不是“我同意”。
+          - type: dialogue
+            speaker: shenpan
+            emotion: normal
+            text: 记录在案。现在，请被告方对钟辞的电子见证笔进行最后 1.8 秒重建。
+      - type: breakdown
+        speaker: lengyan
+        text: 不可能！我明明只说了“发布会见”……那支笔怎么会在录音？！钟辞明明已经死了！
+          一支死人的见证笔，怎么能比我这个活人还说得多！！
+      - type: narration
+        text: >-
+          冷言双手撑在证人台上失控大喊，胸前的“一键传家”金徽章崩开别针，掉在地上滚到小柯脚边。
+          旁听席上，小柯弯腰捡起徽章，放在钟辞的旧见证官徽章旁边。技术席将见证笔接上法庭主屏，
+          屏幕跳出五组未剪辑的感官记录，标着“视觉、听觉、触觉、嗅觉、味觉”。
+          麦秆戴上耳机，把音量旋钮推到最大：“钟辞，现在轮到你作证。”
+      - type: mechanism
+        id: m_c15_memory
+        kind: memory
+        prompt: 【B9 死者记忆重建】用五感重建钟辞电子见证笔里最后 1.8 秒，别让任何人替他改口。
+        consult: 线索都在证物里：封存章翻开的 6000 高斯钕磁芯与“云端遗嘱·防伪封存”章面、冷言“遗嘱成立，零撤销，发布会见”、左胸起搏器灼痛与磁场报警、冷言袖口的薄荷烟草味、熬夜含的清咽含片苦味。
+        rounds:
+          - prompt: 视觉：钟辞最后 1.8 秒看见的是什么？
+            sense: 视觉
+            correct: [v_seal]
+            hint: 压在他左胸的是什么？章面刻着什么？舱门玻璃映出谁的手？
+            targets:
+              - { id: v_seal, name: 黑色强磁封存章压上左胸，章面“云端遗嘱·防伪封存”占满视线，舱门玻璃映出冷言右手按住章柄、左腕檀木手串, desc: 与现场照片、章柄指纹及 6000 高斯检测吻合 }
+              - { id: v_ceiling, name: 3 号舱天花板上的“一键传家”灯牌, desc: 灯牌一直亮着，但不是最后 1.8 秒的关键 }
+              - { id: v_chair, name: 对面空着的第二张见证椅, desc: 3 号舱只有一张见证椅 }
+              - { id: v_window, name: 窗外清明时节的雨丝, desc: 3 号见证舱无外窗，且时值深夜 }
+            success:
+              - type: narration
+                text: 视觉重建：钟辞看见黑色强磁封存章压上左胸，章面“云端遗嘱·防伪封存”占满视线；舱门玻璃上映出冷言右手按住章柄、左腕檀木手串——那不是系统，是人。
+          - prompt: 听觉：封存章压胸前后，钟辞听见了什么？
+            sense: 听觉
+            correct: [a_voice]
+            hint: 封存章压胸时有什么声音？冷言说了哪两个词？
+            targets:
+              - { id: a_voice, name: 封存章压胸“咔”声与 6000 高斯磁场报警，随后冷言说“遗嘱成立，零撤销，发布会见”, desc: 与见证笔录音及声纹鉴定一致 }
+              - { id: a_music, name: 遗嘱库大厅播放《一键传家》主题曲, desc: 3 号舱当时未播放主题曲 }
+              - { id: a_bell, name: 遗嘱库整点报时钟声, desc: 23:18 并非整点 }
+              - { id: a_choir, name: 旁听市民齐声鼓掌, desc: 当时 3 号舱无人旁听 }
+            success:
+              - type: narration
+                text: 听觉重建：先是封存章压上左胸的“咔”声与 6000 高斯磁场报警，紧接着响起冷言的声音：“遗嘱成立，零撤销，发布会见。”
+          - prompt: 触觉：强磁压胸后，钟辞身体感到什么？
+            sense: 触觉
+            correct: [t_chest]
+            hint: 章压在哪个位置？心脏起搏器被磁场抑制时会有什么反应？章面有多重？
+            targets:
+              - { id: t_chest, name: 左胸起搏器位置一阵灼烧般剧痛，心跳被磁场按住骤停，胸口像压了块烧红的铁, desc: 与左胸 6 厘米压痕、起搏器磁铁模式及 23:18:30 心室停搏吻合 }
+              - { id: t_wrist, name: 手腕被绳子勒住, desc: 尸检无束缚伤 }
+              - { id: t_back, name: 后背撞上墙壁, desc: 现场无碰撞痕迹 }
+              - { id: t_burn, name: 手指碰到滚烫蒸汽管, desc: 3 号见证舱无蒸汽管 }
+            success:
+              - type: narration
+                text: 触觉重建：左胸起搏器位置一阵灼烧般剧痛，心跳像被一只无形的手按住骤停；6000 高斯封存章仍死死压在胸口，没有松开。
+          - prompt: 嗅觉：钟辞倒下前闻到什么气味？
+            sense: 嗅觉
+            correct: [s_tobacco]
+            hint: 冷言靠近时袖口带着什么味道？新换磁芯的封存章有什么气味？
+            targets:
+              - { id: s_tobacco, name: 冷言袖口传来的薄荷烟草味，混着封存章新换磁芯的金属机油味, desc: 与见证笔五感数据一致 }
+              - { id: s_bun, name: 奶油泡芙的甜腻香味, desc: 3 号见证舱不允许带食物 }
+              - { id: s_gas, name: 浓烈煤气味, desc: 现场无燃气设备 }
+              - { id: s_flower, name: 清明祭扫的菊花香味, desc: 3 号见证舱密闭无花篮 }
+            success:
+              - type: narration
+                text: 嗅觉重建：一股薄荷烟草味从冷言袖口压下来，混着新换钕磁芯的金属机油味——冷言俯身按住章柄时，味道先一步贴近了钟辞。
+          - prompt: 味觉：钟辞口腔里最后残留着什么味道？
+            sense: 味觉
+            correct: [g_lozenge]
+            hint: 他熬夜守夜时含了什么？胸口剧痛上涌时嘴里泛起什么味？
+            targets:
+              - { id: g_lozenge, name: 清咽含片的苦味，混着胸口剧痛上涌的铁锈般腥甜, desc: 与现场清咽含片及见证笔五感数据一致 }
+              - { id: g_coffee, name: 浓咖啡的焦苦味, desc: 桌上只有清咽含片，没有咖啡 }
+              - { id: g_wine, name: 烈酒的辛辣味, desc: 现场无酒瓶，毒物筛查阴性 }
+              - { id: g_milk, name: 奶油泡芙的奶香味, desc: 钟辞当晚没有进食泡芙 }
+            success:
+              - type: narration
+                text: >-
+                  味觉重建：清咽含片的苦味里泛起一丝铁锈般的腥甜——他还含着含片，想着 00:00 发布会拆章。
+                  1.8 秒结束，见证笔录音停止，屏幕上最后定格的是黑色封存章、6000 高斯磁芯与冷言按着章柄的手。
+        success:
+          - type: narration
+            text: >-
+              五感重建完成：23:14:50 封存机记录第三次强磁封存 6000 高斯；
+              23:18:28 封存章压上左胸起搏器位置，磁场报警；23:18:29 冷言说出“遗嘱成立，零撤销，发布会见”；
+              23:18:30 钟辞心室停搏。最后 1.8 秒里没有心梗，只有一枚被换成 6000 高斯的封存章、
+              被按停的心脏和那句冷酷的“发布会见”。
+      - type: narration
+        text: >-
+          五感画面定格在“遗嘱成立，零撤销，发布会见”上。旁听席上，小柯把钟辞的旧见证官徽章贴在胸口；
+          纪语低下头，柳姨抬手抹了一把眼睛。麦秆把透明证物袋逐一放回证物台：
+          第 0 号遗嘱、改装封存章、W-00 卡套、遗嘱登记册、预录素材硬盘、钟辞电子见证笔与“云遗嘱”采购合同。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 准许被告方进行最终辩论。本庭设市民观察团十二席，请被告方用证据回答：
+          钟辞之死，是系统故障、管理疏忽，还是谋杀。
+      - type: mechanism
+        id: m_c15_final_debate
+        kind: final_debate
+        prompt: 【B10 最终辩论】观察团十二席仍有人相信“系统故障、冷言只是管理疏忽”。指出六组矛盾，翻转全部 12 票。
+        votes: 12
+        consult: 六组矛盾：2.6 亿元合同与 1800 万股权动机、W-00 行动轨迹、改装封存章与尸检、第 0 号遗嘱与预录“我同意”、三证人翻供与见证笔闭环、钟辞最后 1.8 秒。
+        rounds:
+          - prompt: 第一组矛盾：冷言只是企业负责人，有杀钟辞的动机吗？
+            correct: [d1]
+            votes: 2
+            targets:
+              - { id: d1, name: “云遗嘱”合同 2.6 亿元，发布会前须零撤销率 100%；追加 6000 万的 30% 即 1800 万股权归冷言；钟辞 00:00 直播拆章将致合同 0 元回购并追责 }
+              - { id: d2, name: 冷言只拿年薪，项目成败与个人收益无关 }
+              - { id: d3, name: 钟辞的举报信只是草稿，4.2 万人发布会不足为虑 }
+            success:
+              - type: narration
+                text: 翻转 2 票：钟辞 00:00 直播拆章将公开 6000 高斯磁芯与第 0 号遗嘱，直接毁掉零撤销对赌，冷言的 2.6 亿合同与 1800 万股权归零，杀人动机明确。
+          - prompt: 第二组矛盾：冷言 23:00 以后一直在办公室吗？
+            correct: [d4]
+            votes: 2
+            targets:
+              - { id: d4, name: 23:00 短信纪语关人工确认；23:06:10 持 W-00 进 3 号舱；01 号台 23:08—23:14 三次强磁封存 3000→5000→6000 高斯；23:18:28 压胸；23:18:30 死亡；23:19:40 离开；23:21 清缓存 }
+              - { id: d5, name: W-00 密钥被黑客复制，冷言一直在办公室写讲稿 }
+              - { id: d6, name: 3 号舱门锁着没人进去，所以中控室不可能远程操作 }
+            success:
+              - type: narration
+                text: 翻转 2 票：短信、门禁、W-00 卡套与 01 号台日志构成 23:00—23:21 完整轨迹；门锁拦住的是普通人，拦不住持有最高权限的冷言。
+          - prompt: 第三组矛盾：钟辞死于情绪激动心梗，还是被强磁封存章压胸？
+            correct: [d7]
+            votes: 2
+            targets:
+              - { id: d7, name: 尸检示左胸 6 厘米圆形压痕、起搏器 23:14:50 进入磁铁模式、23:18:30 心室停搏、无梗死；封存章磁芯被换成 6000 高斯钕磁芯，章柄有冷言指纹；初检“心梗”系 23:52 冷言来电后伪造 }
+              - { id: d8, name: 初检记录写“突发心源性猝死”，说明钟辞是自然死亡 }
+              - { id: d9, name: 左胸圆印只是衣服褶皱，封存章只有 50 高斯 }
+            success:
+              - type: narration
+                text: 翻转 2 票：初检“心梗”系医正受冷言电话及利益许诺伪造；尸检 6 厘米压痕、起搏器磁铁模式、改装封存章 6000 高斯与章柄指纹完全咬合。
+          - prompt: 第四组矛盾：第 0 号遗嘱是钟辞 22:40 亲口确认，还是死后自动生成？
+            correct: [d10]
+            votes: 2
+            targets:
+              - { id: d10, name: 老K、王老板 22:35:20 已离开，钟辞 22:45 才进 3 号舱；第 0 号遗嘱水印生成于 23:36:50，晚于死亡 18 分钟；“我同意”视频 21:30 已创建，画面为数字人剪影、合成配音；见证人签名复制自第 3、7 号体验遗嘱 }
+              - { id: d11, name: 老K与王老板 22:40 亲手见证，钟辞亲口说“我同意” }
+              - { id: d12, name: 第 0 号遗嘱是钟辞自己伪造，用来栽赃系统 }
+            success:
+              - type: narration
+                text: 翻转 2 票：当事人离开 61 分钟后、钟辞死亡 18 分钟后遗嘱才生成，语音与签名均系拼接复制；遗嘱库 13 份真实遗嘱证明第 0 号是批量造假的追加页。
+          - prompt: 第五组矛盾：纪语、柳姨、医正的翻供只是记错，还是受到指使与压力？
+            correct: [d13]
+            votes: 2
+            targets:
+              - { id: d13, name: 纪语 23:00 短信被冷言指使切夜间见证并统一口径；柳姨记事本 22:40 记钟辞托付第 0 号遗嘱复印件；医正 23:52 接冷言电话改心梗；包打听 23:40 开门见左胸 6 厘米圆印 }
+              - { id: d14, name: 三人只是年纪大或记性差，证言不可信 }
+              - { id: d15, name: 冷言从未指使任何人，纪语、医正是自愿帮忙 }
+            success:
+              - type: narration
+                text: 翻转 2 票：短信、记事本、初检备注、门禁与封存机日志层层印证，翻供不是记错，而是被物证逼回事实。
+          - prompt: 第六组矛盾：没有目击者，能证明是冷言亲手杀死钟辞吗？
+            correct: [d16]
+            votes: 2
+            targets:
+              - { id: d16, name: 钟辞电子见证笔封条完整，最后 1.8 秒五感：封存章压上左胸 6 厘米圆印与 6000 高斯报警、冷言“遗嘱成立，零撤销，发布会见”、左胸灼痛心跳骤停、薄荷烟草味；与日志、尸检、声纹全部吻合 }
+              - { id: d17, name: 见证笔录音可能被剪辑，不能作为死者最后记忆 }
+              - { id: d18, name: 钟辞在强磁封存前已昏迷，见证笔只录到环境杂音 }
+            success:
+              - type: narration
+                text: 翻转 2 票：见证笔封条完整、离线录音 1.8 秒，五感重建与封存机日志、尸检、声纹、W-00 轨迹闭环，锁定冷言为直接凶手。
+        success:
+          - type: narration
+            text: >-
+              十二票全部翻转。观察团席上，一位预约了发布会的市民代表站起来，把“零撤销”纸牌翻到背面，
+              上面手写着一行字：“遗嘱要本人开口，同意不能替点。”
+              “我们十二个人，没多出一票，也没少一票。十二票说：钟辞不是心梗，是被一枚换成 6000 高斯的封存章按停心脏的；
+              第 0 号遗嘱不是传家，是有人提前替死人说了‘我同意’。零撤销不是体面，是有人替我们把最后一口气按掉。”
+      - type: verdict
+        result: guilty
+        title: 冷言故意杀人、伪造证据、破坏计算机信息系统与诈骗罪名成立；“云遗嘱·一键传家”系统废止
+        text: >-
+          本庭宣判：一、被告冷言犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，
+          数罪并罚，移交司法机关执行；二、撤销“云遗嘱·一键传家”2.6 亿元采购合同与上市对赌协议，
+          追缴冷言违法所得，并按合同 0 元回购及连带赔偿条款处理；三、“云遗嘱·一键传家”自动见证系统即刻废止，
+          第 0 号云端遗嘱及预录“我同意”素材全部作废，遗嘱库 13 份市民真实遗嘱依法继续有效；
+          四、医正初检造假、纪语违规切换夜间见证并统一口径、包打听失职等行为，依各自责任另案处理，
+          主动交代者依法从轻；五、第 0 号遗嘱、改装强磁封存章、W-00 密钥卡套、预录“我同意”素材、
+          遗嘱登记册与钟辞电子见证笔作为本案永久证物封存。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        fx: gavel
+        text: 法槌落下之前，本庭只说一句：遗嘱是为了让人把话留给后人，不是为了让机器替死人点头；
+          遗嘱可以一键传家，同意不能一键替签。闭庭。
+        effect: shake
+      - type: dialogue
+        speaker: lengyan
+        emotion: sad
+        text: 我做了十年遗嘱服务，最后却输给一支见证笔，和一枚自己换过磁芯的封存章……
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 走吧，小柯。天亮了——“零撤销”的海报可以摘了，但钟辞最后 1.8 秒，我们替他留住了。
+      - type: goto
+        scene: c15_epilogue
+  - id: c15_epilogue
+    title: 第十五章·尾声：同意不能替签
+    background: bg_c9_final_court
+    day: 34
+    location: 回声市·云端见证法庭
+    music: victory
+    steps:
+      - type: narration
+        text: >-
+          【尾声】宣判次日清晨，云端遗嘱库门口那排见证舱被逐一贴上封条，搬进库房。
+          大厅的巨幅“零撤销”海报换成了两行朴素的字：“遗嘱要本人开口，同意不能替点。”
+          3 号见证舱门口，纪语带着遗嘱库同事重新贴了一张告示：
+          “本见证室只提供纸笔、茶水和见证员，不提供会自动替人点头的封存章。”
+      - type: narration
+        text: >-
+          柳姨提着一保温桶汤站在门口，给每个来重新预约遗嘱的市民盛了一碗。
+          小柯把钟辞的旧见证官徽章和那支封条完整的电子见证笔并排放进证物柜，
+          柜门内侧贴着新守则：“不替活人签字，不替死人同意，不替任何人说‘我没意见’。”
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 本庭记录：冷言犯故意杀人、伪造证据、破坏计算机信息系统与诈骗罪，数罪并罚，已移送司法机关；
+          “云遗嘱·一键传家”2.6 亿元采购合同与对赌协议撤销，自动见证系统永久废止，第 0 号云端遗嘱与预录素材全部作废。
+      - type: dialogue
+        speaker: bailu
+        emotion: normal
+        text: 监督检察官补充记录：遗嘱库 13 份市民真实遗嘱依法继续有效，已逐份电话确认本人意愿；
+          医正初检造假、纪语违规操作、包打听失职另案处理；第 0 号遗嘱、改装封存章、W-00 卡套、预录素材与钟辞电子见证笔永久封存。
+      - type: narration
+        text: >-
+          老K和王老板在遗嘱库门口重新约了体验遗嘱录制，这次没有夜间模式，也没有复制签名。
+          王老板带了一袋新烤的奶油泡芙，老K捏着鼻子收下，说“清明供品勉强算舞台效果”。
+          纪语把夜间见证操作流程改成“必须本人到场、双人复核”，在每一页末尾手写“人工确认不得关闭”。
+          包打听换回普通保安制服，站在门口提醒每位来立遗嘱的市民：先看清对面是谁，再决定按不按手印。
+      - type: dialogue
+        speaker: chenmo
+        emotion: normal
+        text: 从第一章的租鸽小票，到今天的《钟辞电子见证笔》，我们一共收了 275 件证物。
+          拆过会说话的死者、失窃的月亮、十二个陪审员、十三票的假陪审团、会自己握手的椅子，
+          也拆过一只会自己封存遗嘱的章。这一次，我们把“第 0 号遗嘱”从系统记录里还原成了一个不肯替死人点头的人。
+      - type: dialogue
+        speaker: xiaolu
+        emotion: smile
+        text: 我把钟辞的电子见证笔正式编目了，编号 15-001；第 0 号遗嘱也做了原件封存。
+          档案库新加的规矩是：所有自动生成的遗嘱必须标注“本人未确认”，谁再想替死人按同意，先过我这一关。
+      - type: dialogue
+        speaker: ageng
+        emotion: normal
+        text: 社区喜剧班今晚照常开课。新段子叫《一键传家》：封存章替人点头，点完还问“零撤销，您满意吗？”
+          台下观众齐声回它：满意个啥，我还没死呢！
+      - type: dialogue
+        speaker: jiyu
+        emotion: smile
+        text: 我回见证员岗位了。以后谁再来录遗嘱，我先让他自己念三遍“我同意”，念不清就重来，谁也别想替他点。
+      - type: narration
+        text: >-
+          小柯把钟辞的旧见证官徽章和电子见证笔并排放进证物柜，柜门内侧贴着新守则：“不替活人签字，不替死人同意，不替任何人说‘我没意见’。”
+          窗外，回声市法院的晨钟敲响十二下，一下不多，一下不少；遗嘱库门口，一位老人自己握着笔，
+          在遗嘱最后一行慢慢写下“我同意”，写完抬头笑了笑。阳光落在纸面上，字迹清楚，是他自己的手。
+      - type: dialogue
+        speaker: xiaoke
+        emotion: smile
+        text: 钟叔叔，你听见了吗？第 0 号遗嘱作废了，预录的“我同意”也作废了。
+          你最后 1.8 秒没说完的“发布会见”，我们替你完整地说完了。
+      - type: dialogue
+        speaker: shenpan
+        emotion: normal
+        text: 遗嘱可以没有纠纷，但不能没有本人；系统可以提高效率，但不能替任何人提前同意。
+          本庭最后确认：第十四章与第十五章的每一份协议、每一份遗嘱、每一段录音，都以完整面目入卷。
+      - type: dialogue
+        speaker: maigan
+        emotion: smile
+        text: 小柯，走吧。下一场案子还长着呢——但只要有人想让机器替人点头，我们就把那只章翻过来给全城看。
+      - type: narration
+        text: >-
+          云端见证法庭的大门缓缓打开，阳光落在“同意不能替签”的新木牌上。
+          钟辞的电子见证笔与第 0 号遗嘱并排封存，证物柜标签写着“不得代签、不得替点同意、不得关闭人工确认”。
+          回声市的遗嘱库第一次不再数“零撤销率”：老人自己开口，自己落笔，自己说“我同意”，才叫遗嘱；
+          一个人没点头，另一个字，不能由机器替他印上去。
       - type: end
-        title: 第十四章完成 · 握手要两只手都愿意
+        title: 第十五章完成 · 同意不能替签
         ending: true_end
         text: >-
-          无讼仲裁庭宣判：邬讼犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
-          “无讼城市·握手即和共享调解”2.4 亿元采购合同与上市对赌协议撤销，自动握手系统永久废止，
-          13 份自动握手协议与第 0 号协议全部作废。老K与王老板的纠纷按真实笔录重新处理；
-          医正、戚约、包打听等依责任另案处理。第 0 号协议、改装握手手套、U-00 卡套、预录通用素材与
-          贺解调解记录仪胸针作为永久证物封存，胸针编入未剪辑原片阅览室编号 14-001。
-          回声市确立“不得代签、不得自动握手、不得关闭人工确认”的调解守则，
-          握手要两只手都愿意，成为此后每一场调解的起点。
+          云端见证法庭宣判：冷言犯故意杀人罪、伪造证据罪、破坏计算机信息系统罪、诈骗罪，数罪并罚，移交司法机关执行；
+          “云遗嘱·一键传家”2.6 亿元采购合同与上市对赌协议撤销，自动见证系统永久废止，
+          第 0 号云端遗嘱与预录“我同意”素材全部作废。遗嘱库 13 份市民真实遗嘱依法继续有效；
+          老K与王老板重新预约体验遗嘱录制；医正、纪语、包打听等依责任另案处理。
+          第 0 号遗嘱、改装强磁封存章、W-00 密钥卡套、预录“我同意”素材与钟辞电子见证笔作为永久证物封存，
+          电子见证笔编入未剪辑原片阅览室编号 15-001。
+          回声市确立“不得代签、不得替点同意、不得关闭人工确认”的见证守则，
+          遗嘱要本人开口，同意不能替签，成为此后每一份遗嘱的起点。
